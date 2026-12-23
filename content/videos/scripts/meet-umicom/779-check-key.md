@@ -37,21 +37,25 @@ MIT
     return three && one && empty ? 0 : 1;
 ~~~
 
-**Sammy** “Read the three checks from left to right. Each check has a result from the function and a condition that must also hold.”
+**Islam** “Will a failure in the first check stop the other checks?”
+
+**Sammy** “The three results are calculated in separate statements. Each gets its own chance to run. Read all three printed values before looking at the combined status.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change the first expected numerator and the single-value expectation. Leave the final expectation alone.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the function status beside the output value for each call. Keep the previous value visible when the empty input is rejected.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The flags become 0, 0 and 1. The checks still execute in order.”
 
-**Sammy** “Here’s a question for the next step. Why return zero when the checks print ones?”
+*Next question on @image1 · Why return zero when the checks print ones?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-tests-c/07-check-key.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-tests-c/07-check-key.md) on screen.*
+
+[Work through the example](../../../start/visitor-tests-c/07-check-key.md) · [Previous episode](778-check-spelling-first.md) · [Next episode](780-check-suite.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Why can’t I just pick the matching name?”
 
 [Work through the example](../../../start/visitor-tests-c/07-check-key.md) · [Previous episode](778-check-spelling-first.md) · [Next episode](780-check-suite.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Read the three checks from left to right. Each check has a result from the function and a condition that must also hold.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-tests-c/07-check-key.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why return zero when the checks print ones?”
 -->

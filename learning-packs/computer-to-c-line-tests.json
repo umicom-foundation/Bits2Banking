@@ -2,10 +2,10 @@
   "schema": "umicom.learning.pack",
   "version": 1,
   "id": "bits2banking.computer-to-c-line-tests",
-  "title": "Testing a file comparison in C",
+  "title": "Test a file comparison in C",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 2,
+  "revision": 3,
   "compatibility": {
     "minimum": [
       0,
@@ -21,11 +21,11 @@
   "resources": [
     {
       "id": "resource-0c2ec232977c4bbb4a9e8881",
-      "title": "Testing a file comparison in C",
+      "title": "Test a file comparison in C",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/index.md",
       "kind": "guide",
-      "sha256": "643816c538929140772f28072e90ab2ffce49bc17e7b1cf50f9638e98925d17b"
+      "sha256": "bbd39a80f5ed83d1786eeb20dec2d692728d324924f7c9acba3d2e49c81f0897"
     },
     {
       "id": "resource-62016e1f58c0e4a04252be24",
@@ -53,571 +53,587 @@
     },
     {
       "id": "resource-7b82061d49a0cef22eb4f0f1",
-      "title": "Prepare the comparison checks",
+      "title": "Prepare the comparison test exercises",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/00-files.md",
       "kind": "lesson",
-      "sha256": "4278e211b63fc0e966d3034df96d614ec2d83fdf1d5c40d65d5bf215f20b8187"
+      "sha256": "a353194ba9ee0d3a4949eb722e828de51cddf102a1bea1bbb0562517b8316ca4"
     },
     {
       "id": "resource-03dae0eedd0075465896b5ef",
-      "title": "Test a change you made on purpose",
+      "title": "Test a difference you expect",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/01-expected-change.md",
       "kind": "lesson",
-      "sha256": "e40c81f87c09043e38ec86b196cedcdc3ffdc7c7b50f38ebf3d6b577fc777b30"
+      "sha256": "9586687ede4764c56ff985219a454a616f4512002002f6044a5c8929e6290790"
     },
     {
       "id": "resource-9eb8ef927d6db4fa6c9328ea",
-      "title": "Check the column as well as the reply",
+      "title": "Check the exact byte column",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/02-check-the-column.md",
       "kind": "lesson",
-      "sha256": "2df7356b8277b27c6bc3a35a2cd4641c83d00105db0e6a3caa38e97bf9397966"
+      "sha256": "cc222e7159a90bf59528e0483b4a88da581389be942f800fa38fe9ce07cab98c"
     },
     {
       "id": "resource-dbf543a22634edf1c78dc5a7",
-      "title": "Test the smallest possible pair of files",
+      "title": "Test empty input and a blank line",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/03-blank-against-empty.md",
       "kind": "lesson",
-      "sha256": "5b9cca730ef3b35561a59717de96ff9a64a1c5b1897fdd840dc80e65a627b1e1"
+      "sha256": "20b3f22681268f0b36d25bb50700c0cdd60abf6563841c7c84a5693b8f141181"
     },
     {
       "id": "resource-f66370c5a3a03c0945cbb210",
-      "title": "Check a sequence of replies",
+      "title": "Read the title after a blank line",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/04-after-the-gap.md",
       "kind": "lesson",
-      "sha256": "927901fd8edc8014dc94cf372368416f1c7a78349b2127023fd28d4256e5a4ae"
+      "sha256": "58c23702a3b5fae206d41386e436a8e096967277e93f785e0e64bf3a0ea5b2a9"
     },
     {
       "id": "resource-324fc11a58999ffb4b45062c",
-      "title": "Give a reusable check your own predictions",
+      "title": "Put expected results in a table",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/05-proof-expectations.md",
       "kind": "lesson",
-      "sha256": "95154b427e95a64a8da534eb7a3dc6e9e7fb366a159df971b5f49cddaf7ebd17"
+      "sha256": "9f04ebd5703d4012742845e62fba94711fdc0aa5b7d77560fce6e0c1383aefa7"
     },
     {
       "id": "resource-634a0aa51c7a337d5d16e3a1",
-      "title": "Check a comparison in both directions",
+      "title": "Reverse the order of the strings",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/06-reverse-the-proof.md",
       "kind": "lesson",
-      "sha256": "86cda822c9ba3be29c023d88fab258e6e84825c78b59b1152c18f451b95b7d3c"
+      "sha256": "755aaf558bf5d530aa42f2f215814896b28cb6af49a37f1455678a189ec3323b"
     },
     {
       "id": "resource-906c14cf6ebf5ec944150dd0",
-      "title": "Check what a tab does to a caption",
+      "title": "Compare a tab with a space",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/07-tab-at-the-desk.md",
       "kind": "lesson",
-      "sha256": "c7e081a660d800d39b931b0a7366e16a09da92f2366faeb8fb1a9c2d76d5bd5f"
+      "sha256": "6d41901891ac19e23fdb6a1d9aeed8f772193cee2d3385844550373c7d49a7a7"
     },
     {
       "id": "resource-eb9f3d2d3745fefe212d293d",
-      "title": "Test a zero byte inside a sample",
+      "title": "Put a zero byte inside the input",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/08-inside-the-string.md",
       "kind": "lesson",
-      "sha256": "b8cf626854dc5b2b231966304aca358f3e13c32306ff0438519d8d29d88f31c3"
+      "sha256": "577c01d1e42ab99e63edc5262cd63cb6e97fc899b0f7ff3d81c8fda6f1bbb38c"
     },
     {
       "id": "resource-62b53e91345e745c0c4480cc",
-      "title": "Check for invalid input after a difference",
+      "title": "Keep checking after a difference",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/09-read-past-a-change.md",
       "kind": "lesson",
-      "sha256": "848ea35c76dcad9011ac727c9b10fb071920a41e3b40ea5d7a7d0f51b931860b"
+      "sha256": "a556f45e0e787eedf82472df974d33b22425ab1466f98960070f3ddf5edebc63"
     },
     {
       "id": "resource-f5689509d31c92f9747146dd",
-      "title": "Place a change at a known distant column",
+      "title": "Check a change at column 74",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/10-far-column.md",
       "kind": "lesson",
-      "sha256": "8ac760918669a6ab719168914d5e12044dfda0188d8f279f8164d707aa72c30e"
+      "sha256": "7c874dca9926d283b322e8b12c0a677cbc0205ae7754d162b91638fcc692f1dd"
     },
     {
       "id": "resource-d276432be9b6a89abb950047",
-      "title": "Turn a decision table into C test cases",
+      "title": "Test three ways a line can end",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/11-endings-table.md",
       "kind": "lesson",
-      "sha256": "eb2e90394a0ef3c9ecf0774d89c7d9726c705e8b3a3465ae3a9f296ecdf149a7"
+      "sha256": "3553a0bad93d08c6a2c6d82e34ba397f3c674a30de21e2deb46a7dbf12d3f37b"
     },
     {
       "id": "resource-f3cda01c19f519e5cec68301",
-      "title": "Run a small regression suite for the line reader",
+      "title": "Run seven named regression checks",
       "topic": "computer-to-c-line-tests",
       "path": "content/start/computer-to-c/line-tests/12-proof-suite.md",
       "kind": "lesson",
-      "sha256": "aa37645547bbe595b972b55cf79a3d7e2c4586e8ebb808f30549fba2ce236680"
+      "sha256": "e4ae1c0433cf945ba03bb7407b94d9ee1828833906354fbb733b66ae303c4ec7"
     },
     {
       "id": "resource-950c7980f359470e6cf1243c",
-      "title": "Add a check for a trailing space",
+      "title": "Add a regression check for a trailing space",
       "topic": "computer-to-c-line-tests",
       "path": "content/simple-steps/add-a-proof-check.md",
       "kind": "guide",
-      "sha256": "14a6ee496ff45d354ea252360265d4ecf0310eb998d6386fd72b9f355e0d515b"
+      "sha256": "fdad05792eab255f79c46181994a49d5e3c1bec56a7757eecaba44c67ad4e9e6"
     },
     {
       "id": "resource-e0f845ef9f42062dbfc36448",
-      "title": "Read a comparison test result",
+      "title": "Which files do I need for the comparison test programs?",
       "topic": "computer-to-c-line-tests",
       "path": "content/wiki/line-tests.md",
       "kind": "guide",
-      "sha256": "7fd4c5dbb90bf528f694fcd67aa8a65b4c00e6e18a757e8a2bc203de97208d8a"
+      "sha256": "70baeb11937de7dde3f3ebecc0031f973427a94149ecc48e744375e39c52eb46"
     },
     {
       "id": "resource-280271bb74d7cff297959ca1",
-      "title": "Office conversation 529 — How can a difference be a pass?",
+      "title": "Why should a test pass when the titles differ?",
       "topic": "computer-to-c-line-tests",
       "path": "content/videos/scripts/meet-umicom/529-expected-change.md",
       "kind": "guide",
-      "sha256": "c8075907d5517bff3e8f590004a36d1321d7841dff7e8aed0277ee57b381aced"
+      "sha256": "9f82538bcfba2efb1ad3c571c97c0f7ff7330d9c993113ec4921caf4ec06afc2"
     },
     {
       "id": "resource-b58b087a1e57bb59f3f003df",
-      "title": "Office conversation 530 — What if the program points at the wrong letter?",
+      "title": "Would the test notice a wrong position?",
       "topic": "computer-to-c-line-tests",
       "path": "content/videos/scripts/meet-umicom/530-check-the-column.md",
       "kind": "guide",
-      "sha256": "46f2c41a62d98efa075156f5b86903bee3c2fbeb1c72d2ca83c504e2eab3751a"
+      "sha256": "9962d6a992305fae8887421d9d0d97f9dbdd00698c6c9230cd471cf867d0cf0e"
     },
     {
       "id": "resource-215e055ef66d9301df9a9340",
-      "title": "Office conversation 531 — Is a blank line the same as an empty file?",
+      "title": "Can two inputs with no letters give different results?",
       "topic": "computer-to-c-line-tests",
       "path": "content/videos/scripts/meet-umicom/531-blank-against-empty.md",
       "kind": "guide",
-      "sha256": "f1daf69255f1f8a99eb9b59ad0b15f0e97c3ac020eae022a903533bee938e5e5"
+      "sha256": "410f4d178906d7fe8451c6c8e4d6d28bf28288cb03e719e37c654d317fb1b175"
     },
     {
       "id": "resource-bf0e083e2a8cf41601d59306",
-      "title": "Office conversation 532 — Will the next photograph still match?",
+      "title": "How do we check that the reader carries on?",
       "topic": "computer-to-c-line-tests",
       "path": "content/videos/scripts/meet-umicom/532-after-the-gap.md",
       "kind": "guide",
-      "sha256": "78cfeef697530c3aea95dc0189837c34f3cdad00aaf6e3eb38713ef62c2523af"
+      "sha256": "e0c6fffdb8776647b9c92be2e2e09386349acf66a9a001aa2cc3f6c103799e78"
     },
     {
       "id": "resource-2df858cba53313d26ab620d0",
-      "title": "Office conversation 533 — Do I have to write that loop every time?",
+      "title": "How do we check several titles with one loop?",
       "topic": "computer-to-c-line-tests",
       "path": "content/videos/scripts/meet-umicom/533-proof-expectations.md",
       "kind": "guide",
-      "sha256": "d5bb78f0fb3d350a2a48a9e0bc5c260cf966089b197a7c3327421236a10d7c85"
+      "sha256": "ca4189b8e352bed1bbd3e13a420fb0c0091405724160ac272aaa3e573d102ebc"
     },
     {
       "id": "resource-fa16dd25ee115e4be2dfad67",
-      "title": "Office conversation 534 — What changes if I swap the files?",
+      "title": "Does the first difference move when the inputs change sides?",
       "topic": "computer-to-c-line-tests",
       "path": "content/videos/scripts/meet-umicom/534-reverse-the-proof.md",
       "kind": "guide",
-      "sha256": "7a996fc8a2c25febfb2d2bb062468d9498bd65b774a49cb4cc171f798a04b042"
+      "sha256": "49e8f978ac8c069068e4850acde7566bc68295943c1a33c1631d6eca78dc8d35"
     },
     {
       "id": "resource-7c4f7279cf44070a3665342c",
-      "title": "Office conversation 535 — Why did the text line up in one editor and move in another?",
+      "title": "Why can equal lengths still give a different column?",
       "topic": "computer-to-c-line-tests",
       "path": "content/videos/scripts/meet-umicom/535-tab-at-the-desk.md",
       "kind": "guide",
-      "sha256": "de43767547008a7f9b7112ec5c950c476bb3dfb47813c1955a15cc5829b4c924"
+      "sha256": "01315cd27a16cbbc83778195287221df20db65db5f6538ee692a06d80076dba1"
     },
     {
       "id": "resource-d11e43d96fc93fce91c53b78",
-      "title": "Office conversation 536 — Where did the rest of the sign go?",
+      "title": "Why does strlen miss part of the test file?",
       "topic": "computer-to-c-line-tests",
       "path": "content/videos/scripts/meet-umicom/536-inside-the-string.md",
       "kind": "guide",
-      "sha256": "24c9ab2546a69a67711928d2afdec2d93002f3a87900a87588a94d1ce6586c26"
+      "sha256": "17a7771c2047d3fd18d731bd1bfd951fef1fbf6435a86f5e8f179a4ce1439590"
     },
     {
       "id": "resource-3f89deb6c6a42620a5ad59a6",
-      "title": "Office conversation 537 — If we have found the mistake, why keep reading?",
+      "title": "How can a test tell whether the loop read the next pair?",
       "topic": "computer-to-c-line-tests",
       "path": "content/videos/scripts/meet-umicom/537-read-past-a-change.md",
       "kind": "guide",
-      "sha256": "7588041547c65ca3d1d16072a7a316f30f9c120292facd7950463f6ad7107f6c"
+      "sha256": "a622e0b3b9efe36324c28aedddea45cb66b392a9de729df94c0115eadc9d0092"
     },
     {
       "id": "resource-79cb0ce42884d180c5c8bb12",
-      "title": "Office conversation 538 — How can I test a long line without typing it?",
+      "title": "Did the longer title survive the allocation change?",
       "topic": "computer-to-c-line-tests",
       "path": "content/videos/scripts/meet-umicom/538-far-column.md",
       "kind": "guide",
-      "sha256": "f562726b50148b56d985810d6e77ec1dc0074ea29081182788fd7829c569a4be"
+      "sha256": "be377660d98590623e2dda298665ec358f788aea59332c13465c355b641e7704"
     },
     {
       "id": "resource-b4f7af7cf92732dfe054e753",
-      "title": "Office conversation 539 — Can I keep the rule for line endings in one place?",
+      "title": "What should stay the same when the line ending changes?",
       "topic": "computer-to-c-line-tests",
       "path": "content/videos/scripts/meet-umicom/539-endings-table.md",
       "kind": "guide",
-      "sha256": "dd210c8d4a0fef901241e0237c603d18072f01b789bfa944ed6077b5f0cb4ecd"
+      "sha256": "ec67137b3e2ef2ccf3b4c7212d3243c9bfb399837e191dc5892403a21317888b"
     },
     {
       "id": "resource-30c793dc75a9950819a4b9b7",
-      "title": "Office conversation 540 — Which checks should I keep for the next change?",
+      "title": "How will I know which check failed after a change?",
       "topic": "computer-to-c-line-tests",
       "path": "content/videos/scripts/meet-umicom/540-proof-suite.md",
       "kind": "guide",
-      "sha256": "2badaea063f3014031d43361b631b85169dec9ce33bea78df62f5c7dc094ff04"
+      "sha256": "8ad728bcf49c099c2a947c71aaa01a46dee36b82c6765ceb59a323c3fe0c1fca"
     },
     {
-      "id": "resource-3275e3448c244b84e84a7c3b",
-      "title": "What are you checking?",
+      "id": "resource-48c4681b9a963e58c724df03",
+      "title": "Separate the two questions",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-expected-change-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-01-trace.svg",
       "kind": "image",
-      "sha256": "12afffc0f1a375f8a150ade8a03337c9e1e55d453b80e0bee3a02597614f36c3"
+      "sha256": "b07da9d9c0c60c40c27d2da07f64d659e3a51d910151d7cdd34257187465cc7a"
     },
     {
-      "id": "resource-54a94cf00c3f8fc91d4f9546",
-      "title": "Both answers can be right",
+      "id": "resource-f311b7a45bee406f38d615e8",
+      "title": "Check the decision",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-expected-change-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-01-result.svg",
       "kind": "image",
-      "sha256": "51db8848456255822fae1009a4cd3200597b3cf4106a24c1d0792a36db2e1801"
+      "sha256": "2563243e2bd98b64ed04f20b2871033c9a1e9b21ddc031dc9f7d518a1c1b6fba"
     },
     {
-      "id": "resource-d56219fb7bc1a6826d9ff1bf",
-      "title": "Give the printer a column",
+      "id": "resource-8f12ba99240ee06046451a7e",
+      "title": "Count the prefix",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-check-the-column-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-02-trace.svg",
       "kind": "image",
-      "sha256": "405c0d33b6e16c36aa9232c8677cf7436615a1b712197f173750c5a1366523e3"
+      "sha256": "6fe56b4941d7654f962662aa97351684511ffcf5a5c80a670d52aa0454124d8e"
     },
     {
-      "id": "resource-915ed7ff50a3e6815ccd10bb",
-      "title": "Can you tell what went wrong?",
+      "id": "resource-ba1fd3b03a1517611fe03fc9",
+      "title": "Compare the two numbers",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-check-the-column-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-02-result.svg",
       "kind": "image",
-      "sha256": "49e2a14e9de36b005724eafca4187018cec2e61d26cee808989d17070d8f5daa"
+      "sha256": "2c2b9d7f32fc0ea84db369593955c568d52966304078bac7b6308f17fdcf2c92"
     },
     {
-      "id": "resource-1c19c19e6889b30835af39be",
-      "title": "Two blank editor windows",
+      "id": "resource-5d2a7607f020d7daa676b51b",
+      "title": "Keep the inputs distinct",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-blank-against-empty-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-03-trace.svg",
       "kind": "image",
-      "sha256": "71c4b8799c14291c28629c6d5755b0c96c3ec47b5a69ce215a324ed0c1972f65"
+      "sha256": "02ea0a6b0011a086328210867b138620d4b7d8d3072e706e0f51c27c4aa6f266"
     },
     {
-      "id": "resource-b4d4446b0b1eca2aaffd5f48",
-      "title": "Ask again after the first reply",
+      "id": "resource-892079f77454f3d45698ec7f",
+      "title": "Check both predictions",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-blank-against-empty-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-03-result.svg",
       "kind": "image",
-      "sha256": "33ca3616124eb1b10002225a13a48744c49cbc3337fb8e2dcd7fec6c7896c053"
+      "sha256": "ef4e761a946e199411da83229d7d1417472f1983c92a5f225410cf5a32675f6f"
     },
     {
-      "id": "resource-d9c95a59f1396abc280a3f23",
-      "title": "Give each call an answer",
+      "id": "resource-7d30e62adf9aaff98a4a14a8",
+      "title": "Plan three reads",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-after-the-gap-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-04-trace.svg",
       "kind": "image",
-      "sha256": "40ec45c528dfdf97eeb5d660323026d30d818d7a79a5ea697e840093d169b8f9"
+      "sha256": "4731d9652c71770c0cfcb4edc43614e30e45ff028eef4cb6e957d2ebf1b2aa4e"
     },
     {
-      "id": "resource-69ad33d44b729dcededf206c",
-      "title": "After changing ramp to Ramp",
+      "id": "resource-0424dbc2ad34ec138be18e05",
+      "title": "Record the three answers",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-after-the-gap-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-04-result.svg",
       "kind": "image",
-      "sha256": "a7951e8b122c3de097848948ac98698f3c87187488378b73af3e2d003d5a8a9b"
+      "sha256": "0c97b6dec2d28ee83c414db711038c39945318c5d385e0139796cd18c322c61b"
     },
     {
-      "id": "resource-ce2c53d46dea91f5e829e8bc",
-      "title": "Write only the three predictions",
+      "id": "resource-fdedc88261a6d7e36364faf6",
+      "title": "Choose three different cases",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-proof-expectations-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-05-trace.svg",
       "kind": "image",
-      "sha256": "1195586bbed7a5d90748522a0c305a0224c16549575de74aaffba6617af3bdac"
+      "sha256": "c05eb1246085954572fe962170e290c9859946f9c77a7c8e1c2ab032e6e4c189"
     },
     {
-      "id": "resource-f8bca3fd5405809074c2504d",
-      "title": "Who checks for the end?",
+      "id": "resource-0f661ee90b31a20ef09011a6",
+      "title": "Follow the table",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-proof-expectations-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-05-result.svg",
       "kind": "image",
-      "sha256": "b10ae824da17fcf0ae4217cd24dbf24e67e111ecd9fc5ef9b88f5541e909f52f"
+      "sha256": "b2a75d4e16ce993e53bf353cb8c84febd89a8337d81fb69117b270611b15ab64"
     },
     {
-      "id": "resource-7d73ead8b118d663bfcb4e8c",
-      "title": "Put the longer file on each side",
+      "id": "resource-cf830e268bbad5fced780fd5",
+      "title": "Look at the first unequal byte",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-reverse-the-proof-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-06-trace.svg",
       "kind": "image",
-      "sha256": "d281152eb9b0248d41f89f73938a5f99d6a5be4091f2e4ddee8211deac2eb81c"
+      "sha256": "90578ec576163ea0959dc71f5bfae90dc1dc40384cd903af11defa2a1fbfbb65"
     },
     {
-      "id": "resource-d097c0558457599ddbab6cc9",
-      "title": "Predict what will move",
+      "id": "resource-fc79bbac9d6b1bbd657d3e04",
+      "title": "Read the two positions",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-reverse-the-proof-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-06-result.svg",
       "kind": "image",
-      "sha256": "396a8053daf16029c21a909fa90c41a35f79d3b6d7955bbc43277a8726cfedb6"
+      "sha256": "c7b5b3c0084262839ac385f61d78c2ec2d093850a573410f81ec96c4677154ef"
     },
     {
-      "id": "resource-18ae9c6ca73d77b372afe66e",
-      "title": "What did the editor save?",
+      "id": "resource-c306a1bdac30102f9010c5d9",
+      "title": "Compare bytes rather than screen width",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-tab-at-the-desk-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-07-trace.svg",
       "kind": "image",
-      "sha256": "f94f7e8ece6aebff6faece54579e295eb6ce717f2c05510a89fe458935819cdb"
+      "sha256": "2ada9012025d24ea4ec26d0d9dcbd85a0b1a05930e5596bc2ff06779a11ed4b6"
     },
     {
-      "id": "resource-267bf9c9c1468ef87edb176e",
-      "title": "Change one tab to two spaces",
+      "id": "resource-0f34f941823216fb13d559d1",
+      "title": "Read the lengths and the position",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-tab-at-the-desk-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-07-result.svg",
       "kind": "image",
-      "sha256": "e0c8a6fdd401a1e673796dbfede81f77f7844767692f7b1365f190aa5a18f3ff"
+      "sha256": "90540f68f846f50aba52a729edf6bac7970d3c6326d239c02ccb7a67dcd0e1ec"
     },
     {
-      "id": "resource-a76d1f1bbf45f6e87b01522a",
-      "title": "Two zeros with different jobs",
+      "id": "resource-cec7b1ceb0f9b6e717dbe963",
+      "title": "Count what reaches the stream",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-inside-the-string-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-08-trace.svg",
       "kind": "image",
-      "sha256": "1b340397bd844d33236e40fec4af8fbf81549883e43e3668276518fa9d5505bc"
+      "sha256": "ecfe2167425eafbfc6919a672b9aaf29aa2bdfd5fad3de82eca0acc1da81677a"
     },
     {
-      "id": "resource-a0259c4c579aeae16e629fe9",
-      "title": "Which size reaches the reader?",
+      "id": "resource-b68863f98b4eb0db41a8920b",
+      "title": "Check the actual sample size",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-inside-the-string-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-08-result.svg",
       "kind": "image",
-      "sha256": "e0b1d3c67b2b2beb8a4774653d059720b1eb06d40b65b34bde162756a75a52be"
+      "sha256": "5b23a126dfc16bfdb16d62a02a88d994c9a3269c5840677b5e1b43af72477a9f"
     },
     {
-      "id": "resource-7fa257d87b7a0bdae693ef68",
-      "title": "Keep reading after column three",
+      "id": "resource-dcb996c33ed1e5600aa1cb32",
+      "title": "Plan two different results",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-read-past-a-change-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-09-trace.svg",
       "kind": "image",
-      "sha256": "48bb304acfa921b4bbfb36f1cc9a3bbc5c28d03518e5ae52816e9df887061d71"
+      "sha256": "f30b599dcaaae30dd5dc50bdc173c7747e0bb58287637eb4e91d56b2f806181f"
     },
     {
-      "id": "resource-a90e9a156d4380cc7e78c86a",
-      "title": "What can you report?",
+      "id": "resource-83f20c7fc71bae8d01f59e6e",
+      "title": "Read the second answer",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-read-past-a-change-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-09-result.svg",
       "kind": "image",
-      "sha256": "337bf65f308fe1737be149d9b249a80215f59f6b0777862c957a446105f85b9d"
+      "sha256": "234bb1695ae627a98d27d7d0df2ed575ab6bca0ba4cf83c559adbb21f0aa81b1"
     },
     {
-      "id": "resource-8fe197223d68264b68a5fda9",
-      "title": "Practise with three spaces",
+      "id": "resource-0837b7b339f57d264f03de3a",
+      "title": "Trace the changed byte",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-far-column-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-10-trace.svg",
       "kind": "image",
-      "sha256": "07de9b0f4e2d93d03168b227d0a232841c3f8499592b7ce5e41e145bb4b64d49"
+      "sha256": "026207216e70d02e2f8c2f9da2e2f1a60acc6ac9feb0922bf6d08adea7d41a59"
     },
     {
-      "id": "resource-6aab1776cb34c07815619c59",
-      "title": "Where does the change belong?",
+      "id": "resource-5a459e29b507ca9a855c44b9",
+      "title": "Check length before content",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-far-column-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-10-result.svg",
       "kind": "image",
-      "sha256": "4ca2a5a02ea69a12953fbeca05e71917ac972c8cd7fa5de5ceed5da533afc328"
+      "sha256": "6f043f3fe29e788d94d4e6c6fbff95dc5042df5677bb39bbb9d0acd727805b03"
     },
     {
-      "id": "resource-e1e34ee15537f6844fe1fc8f",
-      "title": "Keep the letters the same",
+      "id": "resource-483bff8067197ef40477e0f9",
+      "title": "Separate text from its ending",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-endings-table-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-11-trace.svg",
       "kind": "image",
-      "sha256": "9596eb289986dd771cab40f466bd76c11a96fc05dd5955a2f46f7e6fd8fcdc4b"
+      "sha256": "ab76dda692c19bf5b00823a64b545fd1c5d21f33a9228e3a7eb8a6c303054045"
     },
     {
-      "id": "resource-25960501ef02fe17c4261fd2",
-      "title": "After one wrong prediction",
+      "id": "resource-87a3a88b19cae4da4995cec5",
+      "title": "Run all three cases",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-endings-table-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-11-result.svg",
       "kind": "image",
-      "sha256": "cd9d90ba436b974f0f2e6c248163d092e57531adbb9eeac707c6fcfe6d0e59d6"
+      "sha256": "ed22df3a86ff105c71922ac2e380baed46dca3f5aaa4902682504f1bbd05c140"
     },
     {
-      "id": "resource-19fe600439b1277fa3f5fd6e",
-      "title": "Which old problem might come back?",
+      "id": "resource-031d01c99007873b7fcf0acd",
+      "title": "Group the seven checks",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-proof-suite-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-12-trace.svg",
       "kind": "image",
-      "sha256": "4a41d3a5320dda17118d0e46ae975a510e6ad24cbc450ae8f4920c9dc1523dab"
+      "sha256": "fb303b2e1d3d735feca7741bc6565cb6bec502ab32a52fabd59e069a802e246b"
     },
     {
-      "id": "resource-ed93a74286e3d2c9e597cfd3",
-      "title": "Read the count before you finish",
+      "id": "resource-28e0558a383d5a0b06a499d6",
+      "title": "Inspect the named results",
       "topic": "computer-to-c-line-tests",
-      "path": "content/assets/illustrations/office-video/checks-proof-suite-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/reader-check-12-result.svg",
       "kind": "image",
-      "sha256": "242d680a3979f87429e0b2b93a491fb514f9454afc723aee1fb153c068db8b98"
+      "sha256": "2aa8f325d2590cb98418135edf5dae3e4f51979e712c2906ac378345ae96cd6d"
     },
     {
-      "id": "resource-0d9a1631d01153dea740527c",
-      "title": "proof-check.h — Describe the two sample inputs and the exact replies expected at successive positions.",
+      "id": "resource-93b1b0bc357d2658b6b7e643",
+      "title": "check-outline-case.c — Require the comparison to detect a changed letter in a known course title.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/proof-check.h",
+      "path": "content/labs/native/score-series/check-outline-case.c",
       "kind": "example",
-      "sha256": "4003670bab3622487a8f1b6b39e04cf9dc0cf64c5cba6b2f89a7b3e0d506243d"
+      "sha256": "682185809598708dc3d393631d8f27a4a9a3fee573534ad0fed0fc83e9c1962b"
     },
     {
-      "id": "resource-98790e46029c87ecd692e562",
-      "title": "proof-check.c — Compare a predicted sequence with the actual replies and distinguish a setup problem from a mismatch.",
+      "id": "resource-2f6aec15b7b79cd809e62bbe",
+      "title": "check-loop-column.c — Check the exact position of the changed letter instead of accepting any difference.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/proof-check.c",
+      "path": "content/labs/native/score-series/check-loop-column.c",
       "kind": "example",
-      "sha256": "43e6f6b5fc593974f9426df1d0fd4f77ae6a160d2079020726dabe8cac6bb87c"
+      "sha256": "c0a963e428690608a0c665b14bc8ff1c0ab12a0324a4bda59828f43158bf4097"
     },
     {
-      "id": "resource-7afccfb124b93370588e8ff7",
-      "title": "expected-change.c — Write down the expected answer before calling the comparison function.",
+      "id": "resource-ee48fd2849dc24e5ccf8882f",
+      "title": "course-sample.h — Prepare an exact sequence of bytes for a line reader exercise.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/expected-change.c",
+      "path": "content/labs/native/score-series/course-sample.h",
       "kind": "example",
-      "sha256": "c8072b7b5b03357fc4ef811fdc1b6c272552c2f033287bad960e7fc008a67b96"
+      "sha256": "ee60d94db5fe32f972f2cc40eb25a1b3e88d5d3361ea52fb27ffe7db79c63a6f"
     },
     {
-      "id": "resource-4dcd25fa46dc840af1b47784",
-      "title": "check-the-column.c — Catch an answer that names a real change but points to the wrong position.",
+      "id": "resource-31bdaa66e2ad7708df926f5f",
+      "title": "course-sample.c — Create a temporary input without editor changes to spaces or line endings.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/check-the-column.c",
+      "path": "content/labs/native/score-series/course-sample.c",
       "kind": "example",
-      "sha256": "57522c93d415706322d970d84c71dea66d2cfb590696eb79b07cdbaa4f2d8f0a"
+      "sha256": "a6869358878cac2fb93a49943e7c55bdda4dd207a1fa862b07bd8857fceb8f95"
     },
     {
-      "id": "resource-a6bf1ec4783e08197ab2d8dd",
-      "title": "blank-against-empty.c — Prove that one line break is different from no input at all.",
+      "id": "resource-2ee15ba5a59615cc08043f59",
+      "title": "check-no-title.c — Distinguish a file of zero bytes from one terminated empty line.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/blank-against-empty.c",
+      "path": "content/labs/native/score-series/check-no-title.c",
       "kind": "example",
-      "sha256": "afc35de9561cf6296fb2db54db0d14e2dd61223b70238e10f711afaf303395b0"
+      "sha256": "0f189190cab3c136a7f318dbe08824cd1d1d0232e3e75d758a5f941913874621"
     },
     {
-      "id": "resource-d03931dd754e18d92a838761",
-      "title": "after-the-gap.c — Verify that a shorter line leaves the next pair intact.",
+      "id": "resource-a27f93091b8d1a33e0a197bd",
+      "title": "check-next-title.c — Check the contents following an empty line and require a clean end.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/after-the-gap.c",
+      "path": "content/labs/native/score-series/check-next-title.c",
       "kind": "example",
-      "sha256": "72826d9372a9182049a388259b9b1b8b2c31939da2f3df6cbbc3f2f3fd113c57"
+      "sha256": "8cba657f28bc885796dbff24cd01396c767c286457274558aaa74c8d3e06915b"
     },
     {
-      "id": "resource-cfd813022dc1cc7fc645f88e",
-      "title": "proof-expectations.c — Write a small test case with two samples and an array of expected results.",
+      "id": "resource-fa11d9c5a3c32a4d809dc49d",
+      "title": "check-title-table.c — Record expected columns for equal text, a case change and a missing suffix.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/proof-expectations.c",
+      "path": "content/labs/native/score-series/check-title-table.c",
       "kind": "example",
-      "sha256": "a65e632b9ce6f3f370dec7777d1963496db519c63b6800283715aeb2545c627a"
+      "sha256": "0d1b6d388a3b764e5fe2dfa0eab0bc121691eb504d13ffa5a38f43cc1adb8c64"
     },
     {
-      "id": "resource-b202d844774745338762f8f8",
-      "title": "reverse-the-proof.c — Reverse the inputs and keep the expected column while changing the side with an extra line.",
+      "id": "resource-4eefaceb0bcc9b9e0ebe550a",
+      "title": "check-both-orders.c — Reverse the inputs and require the same first differing position in both orders.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/reverse-the-proof.c",
+      "path": "content/labs/native/score-series/check-both-orders.c",
       "kind": "example",
-      "sha256": "47ae01a32f809981f9f3b3d1e4022bcc121cd3847d5cc0115c12d3085eb0de80"
+      "sha256": "d0c7c6014b33393bec7e8159ca385eed0c2d4c40f5895d435a8985980e88ef22"
     },
     {
-      "id": "resource-01526c56e06c868007c59c1a",
-      "title": "tab-at-the-desk.c — Recognise a tab as one byte outside the accepted input format.",
+      "id": "resource-30f28e81d5dc9e264dbdbeb9",
+      "title": "check-tab-byte.c — Distinguish one tab from one space at the same byte position.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/tab-at-the-desk.c",
+      "path": "content/labs/native/score-series/check-tab-byte.c",
       "kind": "example",
-      "sha256": "5d4a0fb36f6936e5f03e469ac335d2514c8904743f2344f949dc1e90ceb9596c"
+      "sha256": "ac0e40dcc0fec7f64e161e0df5ba13d416d2ce44e698a7a69c80f626cb9887c5"
     },
     {
-      "id": "resource-ba542aee109f5eda7d976290",
-      "title": "inside-the-string.c — Preserve bytes after an embedded zero when preparing a test.",
+      "id": "resource-cc9c4197ca7a3d4e5560c17d",
+      "title": "check-zero-byte.c — Use an explicit byte count to preserve an embedded zero in a rejected input.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/inside-the-string.c",
+      "path": "content/labs/native/score-series/check-zero-byte.c",
       "kind": "example",
-      "sha256": "ca518f5e92b89641aaa5df23601dc7fa5018fe6a892fd3c369176d481a7c48ee"
+      "sha256": "138ec39b0c134b141cc7ca2bc05a54ac24cac3c4c178be97ae8749d0c28a6ce7"
     },
     {
-      "id": "resource-034b0a81612ebbb018b75eb2",
-      "title": "read-past-a-change.c — Make sure an earlier spelling change cannot hide a later input problem.",
+      "id": "resource-27d5a7bcfeb8e8a31bbfd64b",
+      "title": "check-scan-continues.c — Verify that a mismatch does not hide a matching line later in the file.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/read-past-a-change.c",
+      "path": "content/labs/native/score-series/check-scan-continues.c",
       "kind": "example",
-      "sha256": "03e6dcd72c72cdca1802a142e9e725bcaef76561804c658ff0a590063c8c7f4d"
+      "sha256": "12a7d0847bc1861db977882c3f012118ee69fc76f2e839b83dcb25f606aea8ae"
     },
     {
-      "id": "resource-5114c6063e16b3993bc8854c",
-      "title": "far-column.c — Prepare a long sample and check the first byte after a chosen boundary.",
+      "id": "resource-a62bf97e34a8faf5e1b211b5",
+      "title": "check-late-byte.c — Verify that the changed letter survives the first increase in capacity.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/far-column.c",
+      "path": "content/labs/native/score-series/check-late-byte.c",
       "kind": "example",
-      "sha256": "935ed22c8c658d4d20340b4d856769cf241438981b4d9edec5646aa3f2982509"
+      "sha256": "ec54095ee16fa72d55f7c6d53f22189d39de4ebe47302a710f1db99baa12e32b"
     },
     {
-      "id": "resource-9a482cfbcbe0bb8a52499ca5",
-      "title": "endings-table.c — Run several checks against the same caption with different endings.",
+      "id": "resource-6183974810645e7d4a487384",
+      "title": "course-expect.h — Specify the observable properties of a single successful line read.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/endings-table.c",
+      "path": "content/labs/native/score-series/course-expect.h",
       "kind": "example",
-      "sha256": "5910a94a4eeb59c296a764fcd20e76bf5cf5ba751302d08bc2041a7cc6879d05"
+      "sha256": "0561d921d33b59d482bd08dc63cd7674b463078c18b3be266104ea737396e911"
     },
     {
-      "id": "resource-423dc5bab87f7e8eabe35dea",
-      "title": "proof-suite.c — Keep independent checks for the cases most likely to break when the reader changes.",
+      "id": "resource-873a140251b2f26dacbc84a9",
+      "title": "course-expect.c — Check text, newline presence and the next stream result for one supplied line.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/proof-suite.c",
+      "path": "content/labs/native/score-series/course-expect.c",
       "kind": "example",
-      "sha256": "41057333fdacd3c2c7e85a9393a2c50293b286442970781e50f61c062ba6280b"
+      "sha256": "69361bbab6d944d09016f38bc56611e6a770a5d3e510db8e954b3fa9f8c14ded"
     },
     {
-      "id": "resource-3f8470a68c028de6bb2febec",
-      "title": "line-cells.h — Comparison support",
+      "id": "resource-f479a4ac9ba3fde6e13b05ca",
+      "title": "check-title-ending.c — Exercise LF, CRLF and an unterminated final line with the same title.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/line-cells.h",
+      "path": "content/labs/native/score-series/check-title-ending.c",
       "kind": "example",
-      "sha256": "25977c388d831f22e4501154f02241a23c03bcb463689f047dc7152ecbd6f80b"
+      "sha256": "1950153b4c105fe84876fdf8a7f9b48f1365c6a7a6dfeb2caf19ffd1fe5c975d"
     },
     {
-      "id": "resource-20e3d526bc6812d7030ce267",
-      "title": "line-cells.c — Comparison support",
+      "id": "resource-9c3da4a91d218a551c116e4f",
+      "title": "check-outline-regression.c — Keep separate names and expected outcomes for reader and column regressions.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/line-cells.c",
+      "path": "content/labs/native/score-series/check-outline-regression.c",
       "kind": "example",
-      "sha256": "45e4159292662ecab32fc193d5b8d2cd2ac67c3fdbfdfeb7520dc5a27d030b30"
+      "sha256": "f47fcfb6f6f470299e085101f510bfe51845678760517c07f82086bd9f30e0c1"
     },
     {
-      "id": "resource-6f74a83cd457b64d83d543c2",
-      "title": "line-review.h — Comparison support",
+      "id": "resource-3b08de207f3327a292e9e19b",
+      "title": "outline-column.c — Stop at the first differing byte or the common terminator.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/line-review.h",
+      "path": "content/labs/native/score-series/outline-column.c",
       "kind": "example",
-      "sha256": "cc6a337b589b1e465d5acce563edb5b5ab29b0b1951944e065d3cb8c798ac10a"
+      "sha256": "2ff51ee26c6dd505674d4844f0065242f4743ca0a58998553af17334334bae16"
     },
     {
-      "id": "resource-c584b7c03bcc7fdd15dc863c",
-      "title": "line-review.c — Comparison support",
+      "id": "resource-1542c2aebc799b88c299a72c",
+      "title": "outline-column.h — Describe a one-based byte column in two plain text lines.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/line-review.c",
+      "path": "content/labs/native/score-series/outline-column.h",
       "kind": "example",
-      "sha256": "c591537522500f935222ef94ddc25182c25ce4f45d0f73c165eb6cde515a9328"
+      "sha256": "be1d387f897cfd1adb6ded6499ce5a2bbbd6daf81527df1e0a3acf9470763b2f"
     },
     {
-      "id": "resource-244645ef85ce4a72254c28bd",
-      "title": "sample-lines.h — Comparison support",
+      "id": "resource-278b219df84f953b7dfadfff",
+      "title": "course-line.c — Grow a reusable buffer for plain text and keep end of input distinct from an empty line.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/sample-lines.h",
+      "path": "content/labs/native/score-series/course-line.c",
       "kind": "example",
-      "sha256": "5149619a80dfb140d9a8c4e7df492e3218de4dbeea76a87daf54f8ae54ef1223"
+      "sha256": "bfd2bf8bcfcfc0eb91b56303800ce2374e46144ef462f60ef30e3841831306fb"
     },
     {
-      "id": "resource-c89ab1a89b92eed023f5c532",
-      "title": "sample-lines.c — Comparison support",
+      "id": "resource-929a7ace6d2cbb6edb08c11d",
+      "title": "course-line.h — Store a complete text line and remember whether the file supplied an ending.",
       "topic": "computer-to-c-line-tests",
-      "path": "labs/native/picture-records/sample-lines.c",
+      "path": "content/labs/native/score-series/course-line.h",
       "kind": "example",
-      "sha256": "352870149ab13f3f262d320f079175fa07fb520435b3427b1725823792a9c9bd"
+      "sha256": "6aacce7a3e4a6699a433c1b319b78a2268ff5a736595cf986c562a8d9afcb3d5"
+    },
+    {
+      "id": "resource-629cb5913bc1c18ecd324a83",
+      "title": "course-duo.c — Advance both streams once and release their independent allocations together.",
+      "topic": "computer-to-c-line-tests",
+      "path": "content/labs/native/score-series/course-duo.c",
+      "kind": "example",
+      "sha256": "38d5125e2128a00ff01552e29468b7ccac4350423967a5c085ca1e99abd44f02"
+    },
+    {
+      "id": "resource-28bd59cd1f13330c3dd60771",
+      "title": "course-duo.h — Offer both complete strings to the caller until the next comparison step.",
+      "topic": "computer-to-c-line-tests",
+      "path": "content/labs/native/score-series/course-duo.h",
+      "kind": "example",
+      "sha256": "038db495a83baff6e8f5219f615002b89770f4cfc8bd7a0b11e6d4ea228069f3"
     }
   ]
 }

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/240-one-answer.md
 
 PURPOSE:
-Stage the office conversation “Which photograph will the library give us?”
+Show how to ask bsearch for one matching call with one-call.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Will bsearch always give me the first printf?
+
+**Episode 240** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Match the key to a record
+
+*Islam and Sammy look at `one-call.c` on the office monitor.*
+
+**Islam** “Sammy, I asked the library to look for printf and it came back with call three. Is that a mistake? The first one is right there at the top.”
+
+**Sammy** “Let's check what we asked for. Look at compare_name. We pass in the word from the command line. What do we compare it with?”
+
+## 0:25–1:15 · Identify the valid answers
+
+*Show [Identify the valid answers](../../../assets/illustrations/c-workshop/score-series/grow-44-trace.svg) on @image1. Mark both acceptable matches before revealing the example run.*
+
+**Islam** “Just the name in each entry. There's nothing in that comparison about the number. So both of those entries would give us zero.”
+
+**Sammy** “Exactly. The C library function bsearch can return either matching entry. If you got call one on another computer, both results would be valid. What were you hoping to do with the answer?”
+
+**Islam** “I wanted to check the text of the prompt. I'd have to know I've got the first printf before I could use that number.”
+
+## 1:15–2:20 · Read one possible run
+
+*Show [Read one possible run](../../../assets/illustrations/c-workshop/score-series/grow-44-result.svg) on @image1. Mention that another library may select call 1 instead.*
+
+**Sammy** “In that case we need a different search. For now, ask a simpler question. Does the list contain a call to scanf?”
+
+**Islam** “Yes. There's only one, so this time I can check the exact number. It should be two. What happens if I type puts instead?”
+
+**Sammy** “The function returns a null pointer. That's why we check match before trying to read its number. Try those three requests and decide which answers you can predict exactly.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/44-one-answer.md) · [Previous episode](239-caption-groups.md) · [Next episode](241-left-edge.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which photograph will the library give us?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which photograph will the library give us?
 
 **Episode 240** · Target 2:16 · Umicom office
@@ -88,3 +131,5 @@ Load [album-one-answer-result.png](../../../assets/illustrations/office-video/al
 **Sammy.** Right where you’ve put your pencil.
 
 [Work through the example](../../../start/computer-to-c/growing/44-one-answer.md) · [Previous episode](239-caption-groups.md) · [Next episode](241-left-edge.md) · [Opening series](index.md)
+
+-->

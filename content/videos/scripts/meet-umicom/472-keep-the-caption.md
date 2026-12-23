@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/472-keep-the-caption.md
 
 PURPOSE:
-Stage the office conversation “Is photo 44 on page 44?”
+Demonstrate the lesson with copy-topic.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did only one of the printed titles change?
+
+**Episode 472** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Trace the two assignments
+
+*Islam and Sammy look at `copy-topic.c` on the office monitor.*
+
+**Islam** “I've saved an entry in two ways. They both show the while loop at first. When I replace the first row, one still says while and the other says for.”
+
+**Sammy** “Start with a working copy of the outline. Draw one box for its first row and another for saved. Draw an arrow from view to the first box. Which box changes when the second row replaces the first?”
+
+## 0:25–1:15 · Follow the address
+
+*Show [Follow the address](../../../assets/illustrations/c-workshop/score-series/outline-key-12-trace.svg) on @image1. Keep the arrow fixed while changing the first box.*
+
+**Islam** “Only the first box changes. The other one holds its own characters. The arrow still points to the same position, even though a different lesson is there.”
+
+**Sammy** “Assigning a structure copies its members, including the character array inside it. The pointer still refers to the first position of the working list. Replacing the contents of that position affects what we read through the pointer.”
+
+**Islam** “The pointer is marked const. I thought that meant the title couldn't change.”
+
+## 1:15–2:20 · Compare the two titles
+
+*Show [Compare the two titles](../../../assets/illustrations/c-workshop/score-series/outline-key-12-result.svg) on @image1. Trace each label to the object it reads.*
+
+**Sammy** “Try reading the declaration from the point of view of the code using the pointer. Can it write through that pointer? Is there another way to reach the original row?”
+
+**Islam** “We can assign a row through the list itself. The pointer lets us read the new value without giving us permission to change it through that pointer.”
+
+**Sammy** “Use the entry at index two as the replacement. Predict both printed numbers. The saved copy should still say 41. Check that the pointer now leads to 43. Leave the original outline unchanged.”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/12-keep-the-caption.md) · [Previous episode](471-ask-for-a-print.md) · [Next episode](473-trace-the-print.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Is photo 44 on page 44?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Is photo 44 on page 44?
 
 **Episode 472** · Target 2:08 · Umicom office
@@ -88,3 +131,5 @@ Load [match-keep-the-caption-result.png](../../../assets/illustrations/office-vi
 **Sammy.** Good point. I’ll ask him which copy he has. The photo number stays with the print. The page depends on where we put it.
 
 [Work through the example](../../../start/computer-to-c/match-photos/12-keep-the-caption.md) · [Previous episode](471-ask-for-a-print.md) · [Next episode](473-trace-the-print.md) · [Opening series](index.md)
+
+-->

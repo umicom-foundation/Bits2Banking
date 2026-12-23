@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/421-latest-visit.md
 
 PURPOSE:
-Stage the office conversation “Which one was the last picture we took?”
+Demonstrate the lesson with latest-day.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Do I have to sort the whole file to find the latest date?
+
+**Episode 421** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Keep one position
+
+*Sara and Sammy look at `latest-day.c` on the office monitor.*
+
+**Sara** “I'm only interested in the most recent date. It isn't the last line in the file. Can I find it without changing the order?”
+
+**Sammy** “Start with the first row as the latest you've seen so far. Compare it with the second. Keep the later of the two, then compare that choice with the third row and finally the fourth.”
+
+## 0:25–1:15 · Track the best position so far
+
+*Show [Track the best position so far](../../../assets/illustrations/c-workshop/score-series/calendar-21-trace.svg) on @image1. Move the marker only when the comparison changes the choice.*
+
+**Sara** “July stays ahead of February in 2024. The third row is in 2026 so that takes over. The April date on the last row can't beat it.”
+
+**Sammy** “The reader rejects an empty file, so we can start at index zero after a successful load. The loop replaces latest only when a later date appears. That position tells us which record to print at the end.”
+
+**Sara** “We're storing two in the variable, but the result says row three. Did the index change just before printing?”
+
+## 1:15–2:20 · Read the selected file row
+
+*Show [Read the selected file row](../../../assets/illustrations/c-workshop/score-series/calendar-21-result.svg) on @image1. Compare row three with the later position in the file.*
+
+**Sammy** “The array still starts at zero. Look at the one we add in the print call. Are we using that extra one to read from the array as well?”
+
+**Sara** “No. It's just for the line number I can find in the text editor.”
+
+**Sammy** “Change the comparison from greater than zero to less than zero. Predict the earliest date and its file row. Check for 29 February 2024 on row two. Which position stays unchanged if the next date is later?”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/21-latest-visit.md) · [Previous episode](420-include-both-days.md) · [Next episode](422-date-order-copy.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which one was the last picture we took?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which one was the last picture we took?
 
 **Episode 421** · Target 2:08 · Umicom office
@@ -96,3 +139,5 @@ Load [date-latest-visit-result.png](../../../assets/illustrations/office-video/d
 **Adam.** I’ll leave a space for her answer at the top.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/21-latest-visit.md) · [Previous episode](420-include-both-days.md) · [Next episode](422-date-order-copy.md) · [Opening series](index.md)
+
+-->

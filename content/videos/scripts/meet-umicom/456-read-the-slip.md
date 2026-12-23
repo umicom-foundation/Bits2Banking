@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/456-read-the-slip.md
 
 PURPOSE:
-Stage the office conversation “How do I know there isn’t a second line?”
+Demonstrate the lesson with one-utc-check.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why read a second time when the report has one line?
+
+**Episode 456** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Decide what a complete match means
+
+*Sara and Sammy look at `one-utc-check.c` on the office monitor.*
+
+**Sara** “The first line matches exactly. We've compared the spaces and the sign. Why does the program try to read another line?”
+
+**Sammy** “Open utc-single.txt and find +0 22:50 UTC. Imagine adding a second copy of that line underneath. Would comparing only the first line tell you that the file had changed?”
+
+## 0:25–1:15 · Check two conditions
+
+*Show [Check two conditions](../../../assets/illustrations/c-workshop/score-series/time-file-04-trace.svg) on @image1. Point at the line ending after UTC.*
+
+**Sara** “No. I'd see the same first line even if there were another hundred underneath. The second check tells me whether that was all the data.”
+
+**Sammy** “The first read must produce the expected text. Once it matches, a second read must report the end of the stream. An empty line is still a line. A read error means we could not finish checking the file.”
+
+**Sara** “The first time I pressed Enter at the end of the text I thought I'd added a blank row. Have I?”
+
+## 1:15–2:20 · Read both answers
+
+*Show [Read both answers](../../../assets/illustrations/c-workshop/score-series/time-file-04-result.svg) on @image1. Keep the two results visible when discussing the extra line.*
+
+**Sammy** “Look at the first Enter as the end of the line you just typed. To give the reader a second empty line, what would you do next?”
+
+**Sara** “Press Enter once more. That gives the next line an ending of its own, so the reader has another row to check.”
+
+**Sammy** “Save a separate copy with a second line. Run the program with that filename. The first result should stay one and the second should become zero. Compare that with a single line ending after the original text.”
+
+[Follow the written steps](../../../start/computer-to-c/print-report/04-read-the-slip.md) · [Previous episode](455-single-proof.md) · [Next episode](457-hold-the-tray.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do I know there isn’t a second line?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do I know there isn’t a second line?
 
 **Episode 456** · Target 2:10 · Umicom office
@@ -90,3 +133,5 @@ Load [report-read-the-slip-result.png](../../../assets/illustrations/office-vide
 **Islam.** Good. I’d rather spend a few seconds checking the file than print the whole thing twice again.
 
 [Work through the example](../../../start/computer-to-c/print-report/04-read-the-slip.md) · [Previous episode](455-single-proof.md) · [Next episode](457-hold-the-tray.md) · [Opening series](index.md)
+
+-->

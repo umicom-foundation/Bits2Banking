@@ -29,11 +29,15 @@ The assignment reads the second score before writing to the first cell. No instr
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_array/step-5.svg)
 
+**Have the two numbers changed places yet?**
+
+Stop immediately after this assignment. Read both of the first two cells in the copy. One write has taken place. We still need the old first value to complete the exchange.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `*first = copy.value[1];` in `copy_array.c`.
-3. Predict the result of this experiment. Pause after the pointer assignment. Write the three values that would be visible in copy at that instant.
+3. Pause after the pointer assignment. Write the three values that would be visible in copy at that instant.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -137,4 +141,8 @@ In the second attempt, replace `trial.rows[1].copies = 2;` with `trial.rows[4].c
 
 [Previous](04-propose-count.md) · [Next](06-read-proposal.md) · [Course contents](index.md) · [Office conversation 705](../../videos/scripts/meet-umicom/705-audit-change.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Pause after the pointer assignment. Write the three values that would be visible in copy at that instant.
 -->

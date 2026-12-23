@@ -29,11 +29,15 @@ The constructor takes the active application pointer.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_score/step-3.svg)
 
+**How does the window know which application it belongs to?**
+
+Follow the first parameter of the activation function. The very same application pointer goes into the call that creates the window. We don’t need a second application.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `GtkWidget *win = gtk_application_window_new(app);` in `show_score.c`.
-3. Predict the result of this experiment. Match the app argument in both functions.
+3. Match the app argument in both functions.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -166,4 +170,8 @@ In the last entry replace its name with `"Alina Noor"`. Leave the ticket and qua
 
 [Previous](02-row-action.md) · [Next](04-query-change.md) · [Course contents](index.md) · [Office conversation 623](../../videos/scripts/meet-umicom/623-row-details.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Match the app argument in both functions.
 -->

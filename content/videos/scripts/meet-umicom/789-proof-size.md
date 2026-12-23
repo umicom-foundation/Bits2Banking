@@ -37,21 +37,25 @@ MIT
     size_t n = sizeof input / sizeof input[0];
 ~~~
 
-**Sammy** “The result must be in order and contain exactly the original values. Each property can fail separately.”
+**Islam** “Could I pass the ordering check with the wrong numbers?”
+
+**Sammy** “An output can be in order and still omit an input or repeat another one. Match each occurrence once, then check neighbouring values separately.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Cross out each input once against the candidate output.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, place the input above the proposed result. Mark neighbouring pairs for the order check and occurrences for the count check.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “All seven inputs have a match. The result is in increasing order.”
 
-**Sammy** “Here’s a question for the next step. Why start at the second element?”
+*Next question on @image1 · Why start at the second element?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/01-proof-size.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-verify-c/01-proof-size.md) on screen.*
+
+[Work through the example](../../../start/visitor-verify-c/01-proof-size.md) · [Previous episode](788-desk-cases.md) · [Next episode](790-proof-absent.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “How did the wrong file pass?”
 
 [Work through the example](../../../start/visitor-verify-c/01-proof-size.md) · [Previous episode](788-desk-cases.md) · [Next episode](790-proof-absent.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The result must be in order and contain exactly the original values. Each property can fail separately.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/01-proof-size.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why start at the second element?”
 -->

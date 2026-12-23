@@ -29,11 +29,15 @@ Index one designates the second character. A single-quoted constant supplies one
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_strings/step-6.svg)
 
+**Which character is at subscript one?**
+
+Start counting at zero under H. Move one step to the right. Replacing that character changes the contents of the second array while leaving its terminator where it was.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `b[1] = '!';` in `compare_strings.c`.
-3. Predict the result of this experiment. Predict both strings after the assignment.
+3. Predict both strings after the assignment.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -127,4 +131,8 @@ In a copy change `"%ld0"` to `"%ld"`. Now the conversion should fit and `Beyond 
 
 [Previous](05-field-empty.md) · [Next](07-field-retain.md) · [Course contents](index.md) · [Office conversation 818](../../videos/scripts/meet-umicom/818-field-range.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Predict both strings after the assignment.
 -->

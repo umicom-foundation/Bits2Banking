@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/235-refresh-slips.md
 
 PURPOSE:
-Stage the office conversation “Why is the index sending me to the wrong page?”
+Show how to rebuild the index after a source change with rebuild-calls.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Would the old call numbers still lead us to the right place?
+
+**Episode 235** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Recount the occurrences
+
+*Adam and Sammy look at `rebuild-calls.c` on the office monitor.*
+
+**Adam** “Sammy, the index says the first printf is call one. I've taken the prompt out of my copy of the average program. Where does that leave us?”
+
+**Sammy** “Let's put the old index to one side for a minute. Look at the shorter version. What's the first function we're calling now?”
+
+## 0:25–1:15 · Compare the two source lists
+
+*Show [Compare the two source lists](../../../assets/illustrations/c-workshop/score-series/grow-38-trace.svg) on @image1. Cross out the prompt on the source listing and renumber both remaining calls.*
+
+**Adam** “It's scanf. The program goes straight to reading the numbers. Then there's only one printf left, the one that displays the answer.”
+
+**Sammy** “Right. Number those two calls again, starting at one. If I followed the old entry for the prompt, which function would I land on?”
+
+**Adam** “I'd end up at scanf. And the old entry for the answer says call three, but there isn't a third call any more.”
+
+## 1:15–2:20 · Find the first output again
+
+*Show [Find the first output again](../../../assets/illustrations/c-workshop/score-series/grow-38-result.svg) on @image1. Point to the new number for the line displaying the average.*
+
+**Sammy** “That's the problem with keeping the index after we've changed the source. Look at the second call to index_calls. Which two arguments have changed?”
+
+**Adam** “We've given it the shorter list and a count of two. We're using the same space for the result. Could the third place still have something in it?”
+
+**Sammy** “It could. Only the first two entries belong to this index. Read the first one. It tells you where to find the output in this version. Go back to your shorter program and check it.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/38-refresh-slips.md) · [Previous episode](234-two-lifts.md) · [Next episode](236-desk-index.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why is the index sending me to the wrong page?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why is the index sending me to the wrong page?
 
 **Episode 235** · Target 2:15 · Umicom office
@@ -92,3 +135,5 @@ Load [album-refresh-slips-result.png](../../../assets/illustrations/office-video
 **Sammy.** Please do. I’d rather they heard about the fourth page from us than from a visitor.
 
 [Work through the example](../../../start/computer-to-c/growing/38-refresh-slips.md) · [Previous episode](234-two-lifts.md) · [Next episode](236-desk-index.md) · [Opening series](index.md)
+
+-->

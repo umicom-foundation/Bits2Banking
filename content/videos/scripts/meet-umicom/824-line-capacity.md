@@ -37,21 +37,25 @@ MIT
             printf("Line: %s\n", line);
 ~~~
 
-**Sammy** “Represent the newline by a small arrow and the string terminator by a zero. Place both in their own cells. Repeat with the second group of text.”
+**Islam** “Why does the output gain a blank line when I leave the newline in place?”
+
+**Sammy** “The string conversion writes the newline still in the text. Then the format supplies another one. Replacing the first with zero leaves the print statement in charge of line endings.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Comment out just the replacement in your copy and inspect the first output line.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the five buffer cells. Keep any separate lookahead byte outside those cells and mark where the string ends.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “A blank line appears after HI!. Restore the replacement.”
 
-**Sammy** “Here’s a question for the next step. Does a full buffer mean the line is too long?”
+*Next question on @image1 · Does a full buffer mean the line is too long?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-lines-c/04-line-capacity.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-lines-c/04-line-capacity.md) on screen.*
+
+[Work through the example](../../../start/visitor-lines-c/04-line-capacity.md) · [Previous episode](823-line-last.md) · [Next episode](825-line-resume.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Why won’t three digits fit in three bytes?”
 
 [Work through the example](../../../start/visitor-lines-c/04-line-capacity.md) · [Previous episode](823-line-last.md) · [Next episode](825-line-resume.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Represent the newline by a small arrow and the string terminator by a zero. Place both in their own cells. Repeat with the second group of text.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-lines-c/04-line-capacity.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does a full buffer mean the line is too long?”
 -->

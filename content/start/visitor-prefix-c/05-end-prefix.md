@@ -29,11 +29,15 @@ A value below the key cannot be the answer. All earlier entries are also smaller
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/lower_bound/step-5.svg)
 
+**What happens to a value strictly below the key?**
+
+Its position cannot be the answer. Since the array is ordered, the earlier values can’t qualify either. Advance the lower bound past the position just examined.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (a[mid] < key) lo = mid + 1;` in `lower_bound.c`.
-3. Predict the result of this experiment. Compare 33 with 72.
+3. Compare 33 with 72.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -133,4 +137,8 @@ Keep the same list and prefix. In a separate practice copy change `<= 0` to `< 0
 
 [Previous](04-first-prefix.md) · [Next](06-prefix-tickets.md) · [Course contents](index.md) · [Office conversation 649](../../videos/scripts/meet-umicom/649-end-prefix.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Compare 33 with 72.
 -->

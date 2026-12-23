@@ -29,11 +29,15 @@ Addition loses the order of its inputs. Comparing positions preserves it.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_arrays/step-1.svg)
 
+**Why do I need to compare each column if the sums agree?**
+
+The same three scores can appear in a different order. Adding them loses that information. Place the rows underneath one another and read down each column until a pair differs.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int b[] = {72, 33, 73};` in `compare_arrays.c`.
-3. Predict the result of this experiment. Add both rows on paper. Circle the first differing pair.
+3. Add both rows on paper. Circle the first differing pair.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -123,4 +127,8 @@ In the second file move the last group of three lines to the beginning. Keep the
 
 [Previous](00-practice.md) · [Next](02-paired-rows.md) · [Course contents](index.md) · [Office conversation 733](../../videos/scripts/meet-umicom/733-compare-top-slips.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Add both rows on paper. Circle the first differing pair.
 -->

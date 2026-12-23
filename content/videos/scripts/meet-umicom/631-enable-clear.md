@@ -37,21 +37,25 @@ MIT
     gtk_box_append(GTK_BOX(box), label);
 ~~~
 
-**Sammy** “Check that the clicked signal is connected to the button and receives the label.”
+**Sara** “Does the order of the declarations decide which comes first?”
+
+**Sammy** “Follow the two append calls. The box is vertical. The first widget appended occupies the top position, even if its variable was declared later in the source.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace which widget enters the box first.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the initial label before touching the button. Follow the connection into the callback and return to the same window for the result.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The button appears above the result.”
 
-**Sammy** “Here’s a question for the next step. Which event changes the display?”
+*Next question on @image1 · Which event changes the display?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/03-enable-clear.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-refresh-c/03-enable-clear.md) on screen.*
+
+[Work through the example](../../../start/visitor-refresh-c/03-enable-clear.md) · [Previous episode](630-clear-entry.md) · [Next episode](632-try-refresh.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Why is the Clear button grey?”
 
 [Work through the example](../../../start/visitor-refresh-c/03-enable-clear.md) · [Previous episode](630-clear-entry.md) · [Next episode](632-try-refresh.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Check that the clicked signal is connected to the button and receives the label.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/03-enable-clear.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which event changes the display?”
 -->

@@ -29,11 +29,15 @@ The constructor creates a drop-down with a model containing the strings. The wid
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/select_index/step-2.svg)
 
+**Why does the answer underneath look different from the item I chose?**
+
+The menu displays the string. The label reports its position. Read from the first item using zero and check the position of the item you chose.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `GtkWidget *menu = gtk_drop_down_new_from_strings(items);` in `select_index.c`.
-3. Predict the result of this experiment. Open the menu and choose 33. Check the label below it.
+3. Open the menu and choose 33. Check the label below it.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -159,4 +163,8 @@ Change just the message to `Position %d carries ticket %d.` Compile again. Confi
 
 [Previous](01-slip-window.md) · [Next](03-clear-slip.md) · [Course contents](index.md) · [Office conversation 710](../../videos/scripts/meet-umicom/710-selected-slip.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Open the menu and choose 33. Check the label below it.
 -->

@@ -29,11 +29,15 @@ The reader in this example knows the array length. The file itself carries only 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_array/step-2.svg)
 
+**Does the file begin with a count?**
+
+Look at the expression for the length. Both sizes come from the array in memory. The write loop starts straight away with its first value. The reader already knows how many it expects.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `size_t n = sizeof a / sizeof a[0];` in `save_array.c`.
-3. Predict the result of this experiment. Add 72 to the end of the array and try a fresh folder.
+3. Add 72 to the end of the array and try a fresh folder.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -120,4 +124,8 @@ Run the program again. If it refuses to create the file, check whether you alrea
 
 [Previous](01-book-plan.md) · [Next](03-book-heading.md) · [Course contents](index.md) · [Office conversation 854](../../videos/scripts/meet-umicom/854-book-save.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Add 72 to the end of the array and try a fresh folder.
 -->

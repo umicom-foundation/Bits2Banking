@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/494-a-good-refusal.md
 
 PURPOSE:
-Stage the office conversation “How can saying no be a pass?”
+Demonstrate the lesson with check-rejection.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can zero mean the check passed?
+
+**Episode 494** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read the questions separately
+
+*Sara and Sammy look at `check-rejection.c` on the office monitor.*
+
+**Sara** “Sammy, I get zero from the comparison, then I see Pass and another zero in the terminal. I'm not sure which of those results I should be reading.”
+
+**Sammy** “Set the missing count to one. Ask whether the two lists have the same content. Write down your answer. Now ask whether the program gave the answer you expected. Those are two separate questions.”
+
+## 0:25–1:15 · Separate the two decisions
+
+*Show [Separate the two decisions](../../../assets/illustrations/c-workshop/score-series/outline-test-02-trace.svg) on @image1. Point at the missing count before asking the first question.*
+
+**Sara** “The content differs. I expect the function to say no, which is zero. When it does, I know that part of the program behaved correctly.”
+
+**Sammy** “The comparison returns zero because an entry is missing. The test expects zero in this case. Since the values agree, the test prints Pass. The exit status is zero because the test found no disagreement.”
+
+**Sara** “If I only read the exit status, can I tell whether the two lists were identical?”
+
+## 1:15–2:20 · Identify each result
+
+*Show [Identify each result](../../../assets/illustrations/c-workshop/score-series/outline-test-02-result.svg) on @image1. Read the answer, message and terminal status in order.*
+
+**Sammy** “Compare this run with the previous exercise. Both tests give a successful exit status. Did they ask the comparison to give the same answer?”
+
+**Sara** “No. One expected agreement and the other expected a refusal. The status tells me whether the prediction held. I still need the labelled answer to know what we tested.”
+
+**Sammy** “Set the missing count back to zero and keep the same expected result for one run. Predict the comparison result, the message and the exit status. Restore the original case after checking all three.”
+
+[Follow the written steps](../../../start/computer-to-c/caption-tests/02-a-good-refusal.md) · [Previous episode](493-one-decision.md) · [Next episode](495-decision-cases.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How can saying no be a pass?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How can saying no be a pass?
 
 **Episode 494** · Target 2:08 · Umicom office
@@ -96,3 +139,5 @@ Load [test-a-good-refusal-result.png](../../../assets/illustrations/office-video
 **Sammy.** Keep that thought. We’re going to check the other two counts as well.
 
 [Work through the example](../../../start/computer-to-c/caption-tests/02-a-good-refusal.md) · [Previous episode](493-one-decision.md) · [Next episode](495-decision-cases.md) · [Opening series](index.md)
+
+-->

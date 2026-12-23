@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/bookmarks/26-viewer-files.md
 
 PURPOSE:
-Set up a practice viewer and trace its Back, Forward and open commands.
+Explain the difference between a requested line number, a history position and a movement.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,39 @@ LICENCE:
 MIT
 -->
 
+# Plan Back and Forward on paper
+
+When you read a function, you may want to look at the result and then return to the expression that produced it. A history records the places you visited. A cursor tells you which of those places you are looking at.
+
+## Trace three selections
+
+```text
+Source line      9         10          11
+Statement        sum       division    output
+Index            0          1           2
+Cursor                                  ^
+```
+
+1. Find those statements in [average-before.txt](../../../labs/native/score-series/average-before.txt). Draw the three boxes on paper.
+2. Put your finger on the output. Move one box left for Back. You should be on the division.
+3. Move right for Forward. Which line do you see now?
+4. Return to the division and choose line 7. Replace the entry to the right of your finger with 7. Move your finger to it.
+
+You can now go back to 10 and then 9. There is no entry after 7. You can still type 11 to visit the output again.
+
+## Compare the limits
+
+Open [review-order.txt](../../../labs/native/score-series/review-order.txt). There are five requests. Our exercise keeps four locations, including the current one. Draw the four most recent numbers. Start at the last one and count how many times you can move left. Check your answer in [Replay a list of selections](37-replay-the-walk.md).
+
+[Previous](25-save-the-return.md) · [Next](27-last-view.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up a practice viewer and trace its Back, Forward and open commands.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Make a viewer for the photographs in the guide
 
 When you press Back, do you expect to see the previous page of the book or the last picture you looked at? Try it on paper first. You will use the same ideas to build a small program that shows a photograph’s page and caption in your terminal.
@@ -175,3 +208,5 @@ const char *browse_message(enum BrowseResult result)
 Keep one history for each open guide. The numbers are meaningful within that guide. Start a fresh history if you choose another collection. [Reopen a saved bookmark](36-resume-the-strip.md) uses `window.txt` from [Save one bookmark](14-save-one-mark.md). [Replay a saved walk](37-replay-the-walk.md) uses the [route reader and files](13-saved-files.md). The [terminal viewer](38-photo-console.md) reads commands and displays text. It keeps the visits in memory while it runs.
 
 [Begin with Back](27-last-view.md) · [Previous](25-save-the-return.md) · [Course contents](index.md)
+
+-->

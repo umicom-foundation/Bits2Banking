@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/editing/09-undo.md
 
 PURPOSE:
-Build an inverse edit and check it before restoring the original.
+Keep an earlier score and consume one undo operation only once.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,97 @@ LICENCE:
 MIT
 -->
 
+# Undo one accepted change
+
+Write down 72. Change it to 33. You can only recover the first number if you kept it somewhere. Look at the order of the two assignments in `change`.
+
+## 1. Save the earlier value
+
+The structure holds a current score, a previous score and a flag. A flag records whether a condition holds. Here 1 means an earlier score is available. The initial 0 in `previous` has no meaning until the flag is set. Zero itself is a valid score.
+
+![Save before assigning. Undo                   72          72          0](../../../assets/illustrations/c-workshop/score-series/edit-09-trace.svg)
+
+## 2. Read `undo-score.c`
+
+Save [undo-score.c](../../../labs/native/score-series/undo-score.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+
+struct state {
+    int current;
+    int previous;
+    int can_undo;
+};
+
+static void change(struct state *s, int next)
+{
+    if (next < 0 || next > 100 || next == s->current)
+        return;
+    s->previous = s->current;
+    s->current = next;
+    s->can_undo = 1;
+}
+
+static int undo(struct state *s)
+{
+    if (!s->can_undo)
+        return 0;
+    s->current = s->previous;
+    s->can_undo = 0;
+    return 1;
+}
+
+int main(void)
+{
+    struct state s = {72, 0, 0};
+    change(&s, 33);
+    printf("After change: %d\n", s.current);
+    int first = undo(&s);
+    printf("After undo: %d\n", s.current);
+    int second = undo(&s);
+    printf("Second undo accepted: %d\n", second);
+    return !first || second || s.current != 72;
+}
+```
+
+The first call to `undo` restores the saved score and clears the flag. The second call sees a cleared flag and returns 0. It leaves the score in place. The same check prevents an undo before the first change.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `undo-score.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra undo-score.c -o undo-score.exe
+.\undo-score.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra undo-score.c -o undo-score
+./undo-score
+echo $?
+```
+
+![Check the second request. Second undo accepted: 0](../../../assets/illustrations/c-workshop/score-series/edit-09-result.svg)
+
+After the first call to `change`, insert `change(&s, 101);`. The invalid score should leave the earlier undo available. Then try `change(&s, 33);` in its place. Asking for the current value should also preserve the earlier score. A repeated 33 after undo suggests the old score was saved too late.
+
+[Set up your editor and compiler](00-files.md)
+
+[Previous](08-conflict.md) · [Episode 173](../../../videos/scripts/meet-umicom/173-undo.md) · [Next](10-history.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Build an inverse edit and check it before restoring the original.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Undo one accepted edit
 
 Cancel was easy while the new title was a suggestion. This time the editor has already put `Staff gate` on the picture. Islam wants `Staff door` back. How do we do that without losing a later correction?
@@ -88,3 +179,5 @@ Restored: Staff door
 Immediately before `if (apply_edit(&sheet, &back)`, insert `sheet.items[0].title[0] = 's';`. When you compile and run again, the lower-case s makes the current text different from the accepted version. Expect `Cannot undo this version`. This program remembers one change for one run.
 
 [Previous](08-conflict.md) · [Next](10-history.md) · [Course contents](index.md) · [Office conversation 173](../../../videos/scripts/meet-umicom/173-undo.md)
+
+-->

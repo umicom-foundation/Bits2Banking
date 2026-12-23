@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/167-shorter.md
 
 PURPOSE:
-Stage the office conversation “Where did those extra letters come from?”
+Show how to end a shorter string in the right place with shorten-score.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How did two digits turn into 720?
+
+**Episode 167** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Count the four bytes
+
+*Sara and Sammy look at `shorten-score.c` on the office monitor.*
+
+**Sara** “Sammy, I've got a score of seven hundred and twenty. I was only trying to put 72 on the screen. Where on earth did that last zero come from?”
+
+**Sammy** “Let's have a look at what was in the array before you started. You had a hundred. Can you point to the three characters that made up that number?”
+
+## 0:25–1:15 · Locate the old digit
+
+*Show [Locate the old digit](../../../assets/illustrations/c-workshop/score-series/edit-03-trace.svg) on @image1. Point at the old digit zero and then the terminator.*
+
+**Sara** “One, zero, zero. But there's another zero on the right, with a backslash. Do we print that one as well?”
+
+**Sammy** “No. That one's a marker. It tells the function where the string ends. Now put your seven in the first space and your two in the next. What's still sitting in the third space?”
+
+**Sara** “The last digit from a hundred. Oh, so I've written two characters and it's still reading three. Can I move the marker back one place?”
+
+## 1:15–2:20 · Read up to the first zero byte
+
+*Show [Read up to the first zero byte](../../../assets/illustrations/c-workshop/score-series/edit-03-result.svg) on @image1. Follow the first string up to index 3 and the second up to index 2.*
+
+**Sammy** “Exactly. Let's put it at index two. Remember, we started counting at zero. Now watch what the program prints before and after that one assignment.”
+
+**Sara** “There it is. First 720, then 72. But the last line says zero twice. Have I got two endings now?”
+
+**Sammy** “There are two zero bytes. The first one is enough. When the print function reaches that byte, it stops reading the string. Try putting the first marker immediately after the seven. What would you expect to see?”
+
+[Follow the written steps](../../../start/computer-to-c/editing/03-shorter.md) · [Previous episode](166-alias.md) · [Next episode](168-fit.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where did those extra letters come from?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where did those extra letters come from?
 
 **Episode 167** · Target 2:42 · Umicom office
@@ -100,3 +143,5 @@ Load [caption-shorter-result.png](../../../assets/illustrations/office-video/cap
 **Adam.** Whether it fits, including that last box.
 
 [Work through the example](../../../start/computer-to-c/editing/03-shorter.md) · [Previous episode](166-alias.md) · [Next episode](168-fit.md) · [Opening series](index.md)
+
+-->

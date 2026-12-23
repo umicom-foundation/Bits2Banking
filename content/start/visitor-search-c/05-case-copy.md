@@ -29,11 +29,15 @@ Both pointers refer to the same character array.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/substring/step-5.svg)
 
+**Should I count the first character as one?**
+
+Think of the subtraction as counting moves. At the first character you’ve made zero moves. The two pointers must refer into the same array for this calculation.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Index: %td\n", hit - text);` in `substring.c`.
-3. Predict the result of this experiment. Count the steps from h to the second o.
+3. Count the steps from h to the second o.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -131,4 +135,8 @@ Change `query` to `"ALI"`, then `"ISLAM"`. Check that the badge retains its two 
 
 [Previous](04-mark-name.md) · [Next](06-last-start.md) · [Course contents](index.md) · [Office conversation 601](../../videos/scripts/meet-umicom/601-case-copy.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Count the steps from h to the second o.
 -->

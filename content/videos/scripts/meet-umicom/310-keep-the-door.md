@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/310-keep-the-door.md
 
 PURPOSE:
-Stage the office conversation “What happens if I press Save twice?”
+Show how to check that a second save leaves the first file intact with save-once.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# If saving fails, is the original still there?
+
+**Episode 310** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Check what the file contains
+
+*Adam and Sammy look at `save-once.c` on the office monitor.*
+
+**Adam** “Sammy, I've saved the division once. If I try to save the next line using the same file name, how do I know my first bookmark's still there?”
+
+**Sammy** “Start in a folder where that name is unused. We'll save line ten first. Now look at line eleven. Why is that a useful choice for the second attempt?”
+
+## 0:25–1:15 · Check the two attempts
+
+*Show [Check the two attempts](../../../assets/illustrations/c-workshop/score-series/mark-41-trace.svg) on @image1. Underline the identical output filename on both requests.*
+
+**Adam** “It's a different statement. If the second save writes over the first I'll see printf instead of the division. But the name inside the file would still be the same.”
+
+**Sammy** “Exactly. We ask for a new file each time. Once the first save succeeds the name is taken. Look at the first reply. What does it tell us?”
+
+**Adam** “The second save was refused. That's what we wanted. But I still want to open the first file again and check what's in it.”
+
+## 1:15–2:20 · Verify the retained file
+
+*Show [Verify the retained file](../../../assets/illustrations/c-workshop/score-series/mark-41-result.svg) on @image1. Open the file after the check and point to the division.*
+
+**Sammy** “Follow the call that loads the mark. We read both fields back and compare them with the first mark we made. What do you expect each comparison to find?”
+
+**Adam** “Same file label and same division, including those spaces at the beginning. There's a one next to Original kept. Can I run it again?”
+
+**Sammy** “Use a fresh practice folder. If the file is already there at the start, even the first save should fail. Keep the first copy so you can compare it with your next result.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/41-keep-the-door.md) · [Previous episode](309-which-visit.md) · [Next episode](311-reopen-at-reception.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What happens if I press Save twice?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What happens if I press Save twice?
 
 **Episode 310** · Target 2:15 · Umicom office
@@ -86,3 +129,5 @@ Load [note-keep-the-door-result.png](../../../assets/illustrations/office-video/
 **Adam.** Twelve. The number I’ve just read from her file. She didn’t ask what I was looking at.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/41-keep-the-door.md) · [Previous episode](309-which-visit.md) · [Next episode](311-reopen-at-reception.md) · [Opening series](index.md)
+
+-->

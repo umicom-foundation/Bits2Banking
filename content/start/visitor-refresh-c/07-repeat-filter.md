@@ -29,11 +29,15 @@ The setter changes an existing widget.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/refresh_score/step-7.svg)
 
+**Would I notice a second click if the result stayed the same?**
+
+Each activation asks the same label to display the same text. Counting visible labels tells us about the widgets. It doesn’t tell us how many times the callback ran.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `gtk_label_set_text(GTK_LABEL(data), "Score: 72");` in `refresh_score.c`.
-3. Predict the result of this experiment. Click three times and count the displayed results.
+3. Click three times and count the displayed results.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -182,4 +186,8 @@ With `Nour` still in the field, put the original `Alina Noor` back on line 5. Sa
 
 [Previous](06-count-again.md) · [Next](08-reload-window.md) · [Course contents](index.md) · [Office conversation 635](../../videos/scripts/meet-umicom/635-repeat-filter.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Click three times and count the displayed results.
 -->

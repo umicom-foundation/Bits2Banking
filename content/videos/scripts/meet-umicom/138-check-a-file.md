@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/138-check-a-file.md
 
 PURPOSE:
-Stage the office conversation “How do we check a whole file before accepting it?”
+Show how to read a complete file before calculating the mean with mean-file.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# When is it safe to divide the total by three?
+
+**Episode 138** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check the rule for a complete set
+
+*Sara and Sammy look at `mean-file.c` on the office monitor.*
+
+**Sara** “Sammy, I’ve added the three numbers and I’ve got 178. Can I go ahead and divide by three now?”
+
+**Sammy** “Before we do that, have a look at the first column. Suppose the last line was another entry for position one. Would we still have three numbers?”
+
+## 0:25–1:15 · Trace the three accepted scores
+
+*Show [Trace the three accepted scores](../../../assets/illustrations/c-workshop/score-series/record-18-trace.svg) on @image1. Read the positions and total before doing any division.*
+
+**Sara** “Yes. I could work out an average, but I wouldn’t have anything for position three. I’d be using position one twice.”
+
+**Sammy** “Exactly. And if the first three lines were fine, how would you know somebody hadn’t put an extra line at the end?”
+
+**Sara** “I’d have to keep reading until I got to the end of the file. Is that why the calculation is in main after the call to load the scores?”
+
+## 1:15–2:20 · Calculate after validation
+
+*Show [Calculate after validation](../../../assets/illustrations/c-workshop/score-series/record-18-result.svg) on @image1. Contrast the successful run with the repeated position.*
+
+**Sammy** “It is. By then we’ve checked the positions, the values and the number of rows. The stream’s closed as well. Now let’s finish the calculation. Why have I put a decimal point in the divisor?”
+
+**Sara** “Because I want to keep the fraction. Dividing the two integers on their own would give me 59. Here I get 59.33 on the screen.”
+
+**Sammy** “Good. Try the file with the repeated position. Look for something that’s missing from the output this time. The program tells you there’s a problem and leaves the average out altogether.”
+
+[Follow the written steps](../../../start/computer-to-c/records/18-import.md) · [Previous episode](137-replace-the-sheet.md) · [Next episode](139-exactly-enough.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do we check a whole file before accepting it?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do we check a whole file before accepting it?
 
 **Episode 138** · Target 2:28 · Umicom office
@@ -94,3 +137,5 @@ Load [load-close.png](../../../assets/illustrations/office-video/load-close.png)
 **Sammy.** Yes. Tell me which picture you expect to see before you do.
 
 [Work through the example](../../../start/computer-to-c/records/18-import.md) · [Previous episode](137-replace-the-sheet.md) · [Next episode](139-exactly-enough.md) · [Opening series](index.md)
+
+-->

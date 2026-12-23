@@ -29,11 +29,15 @@ Subtracting a valid starting index from the count gives the available length.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/array_slice/step-5.svg)
 
+**Why do we subtract before deciding how much to print?**
+
+The start has already been checked. Subtract it from the length to find the available positions. Comparing that result with the width avoids adding two potentially large unsigned numbers.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `size_t count = n - start;` in `array_slice.c`.
-3. Predict the result of this experiment. Use start 5 and width 3.
+3. Use start 5 and width 3.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -130,4 +134,8 @@ Change the second total from 3 to 5. Expect the second line to say `Page 1 of 3,
 
 [Previous](04-previous-position.md) · [Next](06-page-ticket.md) · [Course contents](index.md) · [Office conversation 657](../../videos/scripts/meet-umicom/657-restart-page.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use start 5 and width 3.
 -->

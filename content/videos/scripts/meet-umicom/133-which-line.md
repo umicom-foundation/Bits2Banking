@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/133-which-line.md
 
 PURPOSE:
-Stage the office conversation “Which line should I correct?”
+Show how to report the line that needs attention with diagnose.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is line two missing or was it rejected?
+
+**Episode 133** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Count before checking
+
+*Islam and Sammy look at `diagnose.c` on the office monitor.*
+
+**Islam** “Sammy, I changed the middle score to 101. The program tells me to check line two. Didn’t we read a line that long a minute ago?”
+
+**Sammy** “We did. Let me ask you two questions. Can I fit that text into the space I’ve allowed? And can I use 101 as a score?”
+
+## 0:25–1:15 · Count every input line
+
+*Show [Count every input line](../../../assets/illustrations/c-workshop/score-series/record-13-trace.svg) on @image1. Tap the second row before comparing its score with 100.*
+
+**Islam** “Yes to the first one. No to the second. I can see the two checks now. Where did the number two in the message come from?”
+
+**Sammy** “Follow the counter for me. We’ve read the first line. We add one. Everything checks out. Now we’ve finished reading the next line. What do we do before we try the score?”
+
+**Islam** “Add one again. So even if we reject the line, we’ve counted it. Otherwise I might be looking at the wrong place in the file.”
+
+## 1:15–2:20 · Find the failing input
+
+*Show [Find the failing input](../../../assets/illustrations/c-workshop/score-series/record-13-result.svg) on @image1. Follow the reported number back to the file.*
+
+**Sammy** “Exactly. Put a mistake in the first line as well. Leave the last line alone. Which two numbers should we see?”
+
+**Islam** “One and two. Then it reads the third line. If that one’s fine, does the program finish with a zero?”
+
+**Sammy** “Look at the flag we set when we found the first problem. We never cleared it. Let’s check the status now. Correct both scores and try again. This time you should get zero.”
+
+[Follow the written steps](../../../start/computer-to-c/records/13-report.md) · [Previous episode](132-next-good-row.md) · [Next episode](134-hold-one-row.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which line should I correct?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which line should I correct?
 
 **Episode 133** · Target 2:27 · Umicom office
@@ -88,3 +131,5 @@ Load [inspect-terminal.png](../../../assets/illustrations/office-video/inspect-t
 **Sammy.** Good. Now try giving two pictures the same number. I’ve got a feeling we’ll need to remember a bit more about that list.
 
 [Work through the example](../../../start/computer-to-c/records/13-report.md) · [Previous episode](132-next-good-row.md) · [Next episode](134-hold-one-row.md) · [Opening series](index.md)
+
+-->

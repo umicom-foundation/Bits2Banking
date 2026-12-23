@@ -29,11 +29,15 @@ The variable is created before the loop.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/classify_character/step-6.svg)
 
+**Where should I look to see whether the total survives?**
+
+Find the declaration of marks. It runs once before the loop. The next punctuation character adds to the existing count because the declaration isn’t repeated on each pass.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `++marks;` in `classify_character.c`.
-3. Predict the result of this experiment. Use the string HI!! for a second run.
+3. Use the string HI!! for a second run.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -135,4 +139,8 @@ Create a separate file named `later.txt` containing `Adam` on line one and `1` o
 
 [Previous](05-ticket-number.md) · [Next](07-check-commands.md) · [Course contents](index.md) · [Office conversation 594](../../videos/scripts/meet-umicom/594-reload-list.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use the string HI!! for a second run.
 -->

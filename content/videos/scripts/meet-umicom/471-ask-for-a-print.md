@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/471-ask-for-a-print.md
 
 PURPOSE:
-Stage the office conversation “Can I look up another photo without starting again?”
+Demonstrate the lesson with ask-topic.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do I stop a long entry being mistaken for a shorter number?
+
+**Episode 471** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count the available bytes
+
+*Adam and Sammy look at `ask-topic.c` on the office monitor.*
+
+**Adam** “What if I type forty-two followed by two extra digits? The number at the beginning is in the outline. I don't want the program to look it up by mistake.”
+
+**Sammy** “Find the four-byte array. Three positions can hold the digits of 120. The last is for a terminating zero. Before running the program, decide whether 42, 120 and 1200 fit in that space.”
+
+## 0:25–1:15 · Check the input capacity
+
+*Show [Check the input capacity](../../../assets/illustrations/c-workshop/score-series/outline-key-11-trace.svg) on @image1. Show the three digit places before the terminator.*
+
+**Adam** “Forty-two and a hundred and twenty fit. Twelve hundred needs another digit. If I just kept the first three, I'd have a different number.”
+
+**Sammy** “The line reader consumes the whole input, even when it is too long. Only a complete line goes to the number converter. A valid number can then be passed to the search function. Each check has a separate purpose.”
+
+**Adam** “Why do we have to read the rest of the line if we already know it's too long?”
+
+## 1:15–2:20 · Read the keyboard response
+
+*Show [Read the keyboard response](../../../assets/illustrations/c-workshop/score-series/outline-key-11-result.svg) on @image1. Wait for the prompt before entering 42.*
+
+**Sammy** “Imagine calling this reader again. If we leave a digit waiting in the input, what might the next call take as the start of your next answer?”
+
+**Adam** “It might read the end of my previous answer. Finishing the line keeps one request separate from the next.”
+
+**Sammy** “Run the program once for each of those three entries. Expect a title for 42, a message about the extract for 120 and an invalid number for 1200. Compare the exit status after each run.”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/11-ask-for-a-print.md) · [Previous episode](470-number-request.md) · [Next episode](472-keep-the-caption.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I look up another photo without starting again?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I look up another photo without starting again?
 
 **Episode 471** · Target 2:09 · Umicom office
@@ -86,3 +129,5 @@ Load [match-ask-for-a-print-result.png](../../../assets/illustrations/office-vid
 **Sammy.** Press Enter once more with the line empty. See your usual prompt again? You’ve left the program.
 
 [Work through the example](../../../start/computer-to-c/match-photos/11-ask-for-a-print.md) · [Previous episode](470-number-request.md) · [Next episode](472-keep-the-caption.md) · [Opening series](index.md)
+
+-->

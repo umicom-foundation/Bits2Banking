@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/480-caption-the-report.md
 
 PURPOSE:
-Stage the office conversation “Which ten o’clock picture shows the entrance?”
+Demonstrate the lesson with arrange-topics.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I ask for the last lesson first?
+
+**Episode 480** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Plan the output order
+
+*Islam and Sammy look at `arrange-topics.c` on the office monitor.*
+
+**Islam** “The outline starts with the while loop. I'd like to read the switch statement first without rearranging the list I loaded. Can I do that?”
+
+**Sammy** “Write 50, 43, 42, 41 in a separate row. Point to the corresponding entry in the original outline for each number. Keep the original entries where they are. What do you need to remember for each position?”
+
+## 0:25–1:15 · Connect each request to a position
+
+*Show [Connect each request to a position](../../../assets/illustrations/c-workshop/score-series/outline-key-20-trace.svg) on @image1. Trace the request for 50 to the last element.*
+
+**Islam** “I could remember the address of each structure. Then I can follow the addresses in a different order without copying any of the titles.”
+
+**Sammy** “The first loop saves a pointer for each successful lookup. A missing number stops the program before any titles are printed. The second loop follows those pointers in request order. The original list stays in course order.”
+
+**Islam** “Couldn't we just print each title as soon as the search finds it?”
+
+## 1:15–2:20 · Read the requested sequence
+
+*Show [Read the requested sequence](../../../assets/illustrations/c-workshop/score-series/outline-key-20-result.svg) on @image1. Compare the final line with the first lesson in the original.*
+
+**Sammy** “Try a request with an unknown number in the third position. If you printed each success straight away, how many lines would be on screen before you noticed the problem?”
+
+**Islam** “Two. I wanted the complete list or a message telling me which number to correct. Checking everything first makes that possible.”
+
+**Sammy** “Replace 42 with 49 in the request. Expect Unknown 49 and status one. Check that the first two titles did not print. Restore 42 and put the numbers in the order you want to read them.”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/20-caption-the-report.md) · [Previous episode](479-check-the-set.md) · [Next episode](481-swapped-numbers.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which ten o’clock picture shows the entrance?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which ten o’clock picture shows the entrance?
 
 **Episode 480** · Target 2:09 · Umicom office
@@ -88,3 +131,5 @@ Load [match-caption-the-report-result.png](../../../assets/illustrations/office-
 **Sammy.** Good idea. I’ll read from the screen. You read from the print.
 
 [Work through the example](../../../start/computer-to-c/match-photos/20-caption-the-report.md) · [Previous episode](479-check-the-set.md) · [Next episode](481-swapped-numbers.md) · [Opening series](index.md)
+
+-->

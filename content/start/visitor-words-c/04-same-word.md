@@ -29,11 +29,15 @@ Skipping separators can take the pointer straight to the terminator.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/word_limits/step-4.svg)
 
+**Haven’t we already checked for the end of the string?**
+
+That first check came before the skip. If every remaining character is a separator, the skip takes us all the way to the terminator. Check again before measuring a word.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (!*s) break;` in `word_limits.c`.
-3. Predict the result of this experiment. Try an input containing only a comma and spaces.
+3. Try an input containing only a comma and spaces.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -133,4 +137,8 @@ Use `"Ali Hassan"` as the name. It should find Ali at offset zero even though an
 
 [Previous](03-each-word.md) · [Next](05-case-choice.md) · [Course contents](index.md) · [Office conversation 608](../../videos/scripts/meet-umicom/608-same-word.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Try an input containing only a comma and spaces.
 -->

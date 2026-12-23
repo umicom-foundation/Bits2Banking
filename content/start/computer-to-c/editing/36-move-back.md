@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/editing/36-move-back.md
 
 PURPOSE:
-Count the bytes in a run of complete picture records and move them safely across overlapping storage.
+Use memmove to shift overlapping records one place to the left.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,76 @@ LICENCE:
 MIT
 -->
 
+# Shift overlapping rows with memmove
+
+Undo the previous move. Start with positions `3, 1, 2`. Save the first record and shift the other two one place left. The two ranges share index 1.
+
+## 1. Mark the overlap
+
+The destination begins at index 0. The source begins at index 1. Each spans two records. The library function `memmove` handles overlapping ranges as if it copied the source through temporary storage. The overlap rules for `memcpy` do not allow this call.
+
+![Mark the shared index. Destination        1:72      2:73](../../../assets/illustrations/c-workshop/score-series/edit-36-trace.svg)
+
+## 2. Read `shift-left.c`
+
+Save these supporting files in the same folder. [results.h](../../../labs/native/score-series/results.h) and [results.c](../../../labs/native/score-series/results.c)
+
+Save [shift-left.c](../../../labs/native/score-series/shift-left.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "results.h"
+#include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+    struct table t = {3, {{3, 33}, {1, 72}, {2, 73}}};
+    struct result saved = t.rows[0];
+    memmove(&t.rows[0], &t.rows[1], 2 * sizeof saved);
+    t.rows[2] = saved;
+    for (int i = 0; i < t.count; ++i)
+        printf("%d: %d\n", t.rows[i].position, t.rows[i].score);
+    return 0;
+}
+```
+
+The third argument counts bytes. Multiply two records by `sizeof saved` to include both integer fields and any padding in each structure. Then restore the saved record in the final row.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `shift-left.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra shift-left.c results.c -o shift-left.exe
+.\shift-left.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra shift-left.c results.c -o shift-left
+./shift-left
+echo $?
+```
+
+![Read the restored order. 3: 33](../../../assets/illustrations/c-workshop/score-series/edit-36-result.svg)
+
+Print `sizeof saved` with `printf("%zu\n", sizeof saved);` just after the declaration. Double that number to find the byte count on your system. If only one record moves, check the multiplier.
+
+[Practice guide](../../../simple-steps/prepare-a-visitor-guide.md) · [File and compiler reference](../../../wiki/caption-editor.md)
+
+[Previous](35-move-cover.md) · [Episode 197](../../../videos/scripts/meet-umicom/197-move-back.md) · [Next](37-place-photo.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Count the bytes in a run of complete picture records and move them safely across overlapping storage.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Move the first picture to the back with memmove
 
 A separate guide for the staff entrance needs West door at the back. Begin with the original `walk.csv`. This is the opposite direction from the previous exercise. You’ll use a library function called `memmove` to move the middle group in one call.
@@ -92,3 +162,5 @@ Read the arguments as destination, source and byte count. `sizeof book.items[0]`
 Print the value of `bytes` with `printf("%zu bytes\n", bytes)` just before the call. Divide that number by the size of one record. You should get three even on computers that use a different size for a record.
 
 [Previous](35-move-cover.md) · [Next](37-place-photo.md) · [Course contents](index.md) · [Office conversation 197](../../../videos/scripts/meet-umicom/197-move-back.md)
+
+-->

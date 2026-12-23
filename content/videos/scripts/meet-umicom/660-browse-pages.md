@@ -37,13 +37,15 @@ MIT
         printf("%zu %d\n", start + i, a[start + i]);
 ~~~
 
-**Sammy** “The bracket covers the values 5, 100 and 1.”
+**Adam** “Why is the last group shorter?”
+
+**Sammy** “Check how many values are left when the third call begins. The function limits each request to the remaining elements, so nothing has to be added to fill the group.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Make three calls with starts 0, 3 and 6 and width 3.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the start under the complete array. Show the requested width and the available count separately before marking the printed positions.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “Check that the offset is added once when reading the array.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/08-browse-pages.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pages-c/08-browse-pages.md) on screen.*
+
+[Work through the example](../../../start/visitor-pages-c/08-browse-pages.md) · [Previous episode](659-check-pages.md) · [Next episode](661-button-pair.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,12 @@ Stage the office conversation “Can I turn the page myself?”
 
 [Next episode · How can one function tell which button I pressed?](661-button-pair.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The bracket covers the values 5, 100 and 1.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/08-browse-pages.md) on screen.*
 -->

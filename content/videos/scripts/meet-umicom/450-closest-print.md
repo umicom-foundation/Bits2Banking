@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/450-closest-print.md
 
 PURPOSE:
-Stage the office conversation “Which photograph is closest to ten o’clock?”
+Demonstrate the lesson with nearest-utc.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What if two readings are equally close?
+
+**Episode 450** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Put the readings on one line
+
+*Sara and Sammy look at `nearest-utc.c` on the office monitor.*
+
+**Sara** “I'm trying to find the nearest reading to twenty-two fifty in UTC. The program gave me two answers. I was expecting it to choose one.”
+
+**Sammy** “For this comparison use a common local day and whole minutes. Place 22:50 at minute 1370. Mark the converted readings at 1479, 1370 and 1370. How far is each mark from the reference?”
+
+## 0:25–1:15 · Measure from minute 1370
+
+*Show [Measure from minute 1370](../../../assets/illustrations/c-workshop/score-series/offsets-06-trace.svg) on @image1. Trace each subtraction from the same reference point.*
+
+**Sara** “The first is a hundred and nine minutes away. The other two land on the reference itself. They're written differently but both distances are zero.”
+
+**Sammy** “The absolute value function abs gives a distance without a sign. One loop records the distances. The next finds the smallest value. The final loop prints every original reading at that distance, including ties.”
+
+**Sara** “Why don't we print each answer as soon as we find a smaller distance?”
+
+## 1:15–2:20 · Keep both exact matches
+
+*Show [Keep both exact matches](../../../assets/illustrations/c-workshop/score-series/offsets-06-result.svg) on @image1. Read both original spellings of the matching minute.*
+
+**Sammy** “Start with the first row. That's the best result we've seen so far. If we print it immediately, what happens when we get to the next row?”
+
+**Sara** “We've already printed something that doesn't belong in the final answer. I see why you finish finding the minimum before you print anything.”
+
+**Sammy** “Change the target to minute 1479, which is 00:39 on the next day. The first reading should now be the only exact match. Check what happens if you use 39 and leave out the day.”
+
+[Follow the written steps](../../../start/computer-to-c/two-cameras/06-closest-print.md) · [Previous episode](449-whose-camera.md) · [Next episode](451-tray-order.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which photograph is closest to ten o’clock?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which photograph is closest to ten o’clock?
 
 **Episode 450** · Target 2:15 · Umicom office
@@ -92,3 +135,5 @@ Load [shoot-closest-print-result.png](../../../assets/illustrations/office-video
 **Sammy.** There’s a question our three times couldn’t possibly have answered.
 
 [Work through the example](../../../start/computer-to-c/two-cameras/06-closest-print.md) · [Previous episode](449-whose-camera.md) · [Next episode](451-tray-order.md) · [Opening series](index.md)
+
+-->

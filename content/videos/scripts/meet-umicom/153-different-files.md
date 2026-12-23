@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/153-different-files.md
 
 PURPOSE:
-Stage the office conversation “Can two different files describe the same photographs?”
+Show how to compare CSV records by position with by-position.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can the rows move and still describe the same values?
+
+**Episode 153** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Match each pair
+
+*Sara and Sammy look at `by-position.c` on the office monitor.*
+
+**Sara** “Sammy, I put these two files side by side. The first lines after the heading are different. How can the program tell me the records are the same?”
+
+**Sammy** “Look at the first line in the file on the left. What position have you got? Now find that position anywhere in the file on the right.”
+
+## 0:25–1:15 · Compare the values by key
+
+*Show [Compare the values by key](../../../assets/illustrations/c-workshop/score-series/record-37-trace.svg) on @image1. Draw a line between equal positions in different rows.*
+
+**Sara** “Position one. It’s moved down to the second row, but it’s still 72. Position two’s moved down as well. And there’s 33 right at the top.”
+
+**Sammy** “That’s what our program is doing. Each time it reads a position on the left, it asks where that position is on the right. Then it compares the two scores. What lets us do that safely?”
+
+**Sara** “We already checked that each position appears once in each file. Otherwise I might find two possible answers for the same position.”
+
+## 1:15–2:20 · Change only the second input
+
+*Show [Change only the second input](../../../assets/illustrations/c-workshop/score-series/record-37-result.svg) on @image1. Compare the result after replacing the second file.*
+
+**Sammy** “Exactly. Now let’s leave the first file alone and change just the second filename. I want to compare it with the file where we’ve got two scores of 72.”
+
+**Sara** “This time position three gives me 72 instead of 33. So even though the positions are in the same order, I expect a difference.”
+
+**Sammy** “Let’s check. There it is. Next I’d like you to keep these files open. We’re going to ask a different question about the order.”
+
+[Follow the written steps](../../../start/computer-to-c/records/37-csv-content.md) · [Previous episode](152-file-or-row.md) · [Next episode](154-cover-moved.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can two different files describe the same photographs?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can two different files describe the same photographs?
 
 **Episode 153** · Target 2:28 · Umicom office
@@ -92,3 +135,5 @@ Load [content-match.png](../../../assets/illustrations/office-video/content-matc
 **Sammy.** That’s our next check.
 
 [Work through the example](../../../start/computer-to-c/records/37-csv-content.md) · [Previous episode](152-file-or-row.md) · [Next episode](154-cover-moved.md) · [Opening series](index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/244-missing-position.md
 
 PURPOSE:
-Stage the office conversation “How can two empty answers be different?”
+Show how to find where a missing name belongs with missing-name.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can three unsuccessful searches give different answers?
+
+**Episode 244** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Write the names in order
+
+*Islam and Sammy look at `missing-name.c` on the office monitor.*
+
+**Islam** “Sammy, I searched for three names that aren't in the average program. One search gave me zero, another gave me two and the last one gave me three. What's it counting?”
+
+**Sammy** “Let's go back to those two brackets. Read the whole answer beside puts. What numbers have you got inside them?”
+
+## 0:25–1:15 · Mark the gaps
+
+*Show [Mark the gaps](../../../assets/illustrations/c-workshop/score-series/lookup-01-trace.svg) on @image1. Mark the space just before scanf without covering the word.*
+
+**Islam** “Two and two. Oh, the second two is where I stop. If I start at two and stop before two, I haven't read anything.”
+
+**Sammy** “Exactly. Now look at the names in order. You've got printf twice and then scanf. Where would you put the word puts if you were adding it to that list?”
+
+**Islam** “After both printf entries, just before scanf. That's where the two comes from. What happens when I look for fgets?”
+
+## 1:15–2:20 · Compare three empty ranges
+
+*Show [Compare three empty ranges](../../../assets/illustrations/c-workshop/score-series/lookup-01-result.svg) on @image1. Subtract the two endpoints on each line.*
+
+**Sammy** “Run your finger along the list from the beginning. Does anything in this list come before fgets? Where would that new entry go?”
+
+**Islam** “Right at the beginning. And strlen would go at the other end. So three is a position after the last name. There's nothing there for me to read.”
+
+**Sammy** “You've got it. Try searching for printf again and compare both ends of that answer. This time the difference between the two numbers tells you exactly how many names you can read.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/01-missing-position.md) · [Previous episode](243-check-captions.md) · [Next episode](245-empty-guide.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How can two empty answers be different?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How can two empty answers be different?
 
 **Episode 244** · Target 2:12 · Umicom office
@@ -92,3 +135,5 @@ Load [desk-missing-position-result.png](../../../assets/illustrations/office-vid
 **Sammy.** Still none. Let’s see whether our new check catches the mistake this time.
 
 [Work through the example](../../../start/computer-to-c/lookup/01-missing-position.md) · [Previous episode](243-check-captions.md) · [Next episode](245-empty-guide.md) · [Opening series](index.md)
+
+-->

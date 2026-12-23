@@ -37,21 +37,25 @@ MIT
         puts("No such match");
 ~~~
 
-**Sammy** “Mark the lowercase l in hello, world. Count the characters from zero, then number just the marked characters starting at one.”
+**Islam** “Could I subtract first and check the position afterwards?”
+
+**Sammy** “With an unsigned choice, subtracting one from zero wraps to a large value. Reject zero and any choice above the count before calculating the subscript.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Try zero and then four in separate runs. Watch whether either run prints a Selected line.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the characters from zero. Make a separate list of matching indices and number the choices from one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Both choices give No such match. The function returns before it reads the positions array.”
 
-**Sammy** “Here’s a question for the next step. What if the search finds nothing?”
+*Next question on @image1 · What if the search finds nothing?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/07-selection-cases.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-choice-c/07-selection-cases.md) on screen.*
+
+[Work through the example](../../../start/visitor-choice-c/07-selection-cases.md) · [Previous episode](698-same-details.md) · [Next episode](700-ask-ticket.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “How can I check what happens after a bad choice
 
 [Work through the example](../../../start/visitor-choice-c/07-selection-cases.md) · [Previous episode](698-same-details.md) · [Next episode](700-ask-ticket.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Mark the lowercase l in hello, world. Count the characters from zero, then number just the marked characters starting at one.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/07-selection-cases.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What if the search finds nothing?”
 -->

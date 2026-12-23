@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/align-lines/07-check-gap-positions.md
 
 PURPOSE:
-Test both ends, both directions and cases that a single gap cannot explain.
+Check first, middle, last, repeated, empty and impossible single insertions.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,97 @@ LICENCE:
 MIT
 -->
 
+# Test the first and last possible positions
+
+**What if the extra title is the very first line?**
+
+## 1. Walk through the boundary cases
+
+Use 41 and 43 as the shorter sequence. Place 42 before both, between them and after both. Write the expected positions 1, 2 and 3. Then compare a repeated 41, an empty shorter list and a reversed order.
+
+![Predict the interval. Repeat      41 41 43     1 to 2](../../../assets/illustrations/c-workshop/score-series/extra-row-07-trace.svg)
+
+## 2. Read `check-extra-line.c`
+
+Save these supporting files in the same folder. [outline-insert.h](../../../labs/native/score-series/outline-insert.h) and [outline-insert.c](../../../labs/native/score-series/outline-insert.c)
+
+Save [check-extra-line.c](../../../labs/native/score-series/check-extra-line.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "outline-insert.h"
+#include <stdio.h>
+
+int main(void)
+{
+    const char *a = "41. The while Loop", *b = "42. The for Loop", *c = "43. Nested loops";
+    const char *shorter[] = {a, c};
+    const struct {
+        const char *name;
+        size_t count;
+        const char *rows[3];
+        size_t first, last;
+    } tests[] = {
+        {"First", 2, {b, a, c}, 1, 1},
+        {"Middle", 2, {a, b, c}, 2, 2},
+        {"Last", 2, {a, c, b}, 3, 3},
+        {"Repeat", 2, {a, a, c}, 1, 2},
+        {"Empty", 0, {a}, 1, 1},
+        {"No match", 2, {c, b, a}, 0, 0}
+    };
+    int failures = 0;
+    for (size_t i = 0; i < sizeof tests / sizeof tests[0]; ++i) {
+        struct positions p = extra_line(shorter, tests[i].count, tests[i].rows,
+                                       tests[i].count + 1);
+        int ok = p.first == tests[i].first && p.last == tests[i].last;
+        printf("%s  %s\n", tests[i].name, ok ? "pass" : "FAIL");
+        failures += !ok;
+    }
+    printf("Failures %d\n", failures);
+    return failures != 0;
+}
+```
+
+The test checks both ends of the interval. A zero count makes the shorter input empty without reading any array element. If no single omission could restore the order, the expected result is two zeros. A correct refusal counts as a successful check.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `check-extra-line.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra check-extra-line.c outline-insert.c -o check-extra-line.exe
+.\check-extra-line.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra check-extra-line.c outline-insert.c -o check-extra-line
+./check-extra-line
+echo $?
+```
+
+**Expected result**
+
+![Check both limits. Failures 0](../../../assets/illustrations/c-workshop/score-series/extra-row-07-result.svg)
+
+Six cases check both positions. Passing the first, middle and last examples alone would leave the repeated and impossible cases unexamined.
+
+**Try it yourself.** For `Repeat`, change the expected pair from `1, 2` to `1, 1`. Build again. Check that the row named Repeat fails while the five other checks still agree. Restore both original limits.
+
+[Practice guide](../../../simple-steps/check-a-visitor-list.md) · [File and compiler reference](../../../wiki/align-lines.md)
+
+[Previous](06-load-the-walk.md) · [Episode 547](../../../videos/scripts/meet-umicom/547-check-gap-positions.md) · [Next](08-locate-gap.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Test both ends, both directions and cases that a single gap cannot explain.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Check the first gap, the last gap and a repeated line
 
 Cover the first line on a one-line sheet. The sheet is now empty. Does the same calculation that found the reception desk still give you the right position?
@@ -100,3 +191,5 @@ The braces hold a list of rows and a count. Each row contains an array of charac
 Add another call before `return`. Compare `before` with `after`. They have the same length and different contents. The expected kind is `NO_SINGLE_GAP` with positions 0 and 0.
 
 [Previous](06-load-the-walk.md) · [Next](08-locate-gap.md) · [Course contents](index.md) · [Office conversation 547](../../../videos/scripts/meet-umicom/547-check-gap-positions.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/bookmarks/25-save-the-return.md
 
 PURPOSE:
-Write a reverse route to a fresh file and compare every stop after reopening it.
+Write the calculation lines in reverse order and check every reopened entry.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,91 @@ LICENCE:
 MIT
 -->
 
+# Save and reopen a reversed sequence
+
+The request list reads 9, 10 and 11. Save it as 11, 10 and 9 in a new file. Make sure `reverse-new.txt` is unused before starting.
+
+## 1. Subtract before reading
+
+Start with `i` equal to three. The first index is `i - 1`, which gives two. Stop when `i` reaches zero. The expression is never evaluated for zero.
+
+![Trace the loop. Value             11   10    9](../../../assets/illustrations/c-workshop/score-series/mark-25-trace.svg)
+
+## 2. Read `reverse-requests.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [line-choice.h](../../../labs/native/score-series/line-choice.h) and [line-choice.c](../../../labs/native/score-series/line-choice.c)
+
+Input for this exercise · [calculation.txt](../../../labs/native/score-series/calculation.txt)
+
+Save [reverse-requests.c](../../../labs/native/score-series/reverse-requests.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "line-choice.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct choices plan, check;
+    size_t bad;
+    if (read_choices("calculation.txt", 13, &plan, &bad))
+        return 2;
+    FILE *out = fopen("reverse-new.txt", "wx");
+    if (!out)
+        return 2;
+    int ok = 1;
+    for (size_t i = plan.count; i > 0 && ok; --i)
+        ok = fprintf(out, "%zu\n", plan.line[i - 1]) >= 0;
+    if (fclose(out) || !ok)
+        return 2;
+    if (read_choices("reverse-new.txt", 13, &check, &bad) ||
+        check.count != plan.count)
+        return 1;
+    for (size_t i = 0; i < check.count; ++i) {
+        if (check.line[i] != plan.line[plan.count - 1 - i])
+            return 1;
+        printf("%zu\n", check.line[i]);
+    }
+    return 0;
+}
+```
+
+The program closes the file, reads it back and checks the length. For each new index, the corresponding original index is the count minus one minus the new index. The displayed numbers come from the reopened file.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `reverse-requests.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra reverse-requests.c bounded.c line-choice.c -o reverse-requests.exe
+.\reverse-requests.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra reverse-requests.c bounded.c line-choice.c -o reverse-requests
+./reverse-requests
+echo $?
+```
+
+![Read the saved order. 9](../../../assets/illustrations/c-workshop/score-series/mark-25-result.svg)
+
+Open `reverse-new.txt` in the editor and compare it with `calculation.txt`. If the command returns 2 with no numbers, check the input and whether the output already exists. Use a new folder for another run.
+
+[Practice guide](../../../simple-steps/read-a-photo-route.md) · [File and compiler reference](../../../wiki/photo-bookmarks.md)
+
+[Previous](24-print-the-itinerary.md) · [Episode 296](../../../videos/scripts/meet-umicom/296-save-the-return.md) · [Next](26-viewer-files.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Write a reverse route to a fresh file and compare every stop after reopening it.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Save the return walk and read it back
 
 Walking a route backwards can give you the same first and last picture as before. Check the numbers in the middle too. This last exercise combines reading a route, saving a different order and checking a fresh copy.
@@ -114,3 +199,5 @@ In a fresh practice folder change the writer’s index from `end - 1` to `walk->
 [Previous](24-print-the-itinerary.md) · [Next](../../../simple-steps/restore-a-photo.md) · [Course contents](index.md) · [Office conversation 296](../../../videos/scripts/meet-umicom/296-save-the-return.md)
 
 [Next project · Go back to an earlier picture](26-viewer-files.md)
+
+-->

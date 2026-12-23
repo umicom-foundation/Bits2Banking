@@ -29,11 +29,15 @@ This function promises to leave the last result alone on failure. The previous c
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_mean/step-6.svg)
 
+**Why is the previous value part of this check?**
+
+Look at the order of the calls. The one-element case leaves a known result in the output. The empty case should refuse the request without altering that result.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int empty = !mean(a, 0, &x) && x == 72;` in `check_mean.c`.
-3. Predict the result of this experiment. Restore the divisor. Trace x through the final two calls.
+3. Restore the divisor. Trace x through the final two calls.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -131,4 +135,8 @@ In a copy, temporarily set the second name to `"Sam Lee"`. Leave both amounts at
 
 [Previous](05-check-limits.md) · [Next](07-check-key.md) · [Course contents](index.md) · [Office conversation 778](../../videos/scripts/meet-umicom/778-check-spelling-first.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the divisor. Trace x through the final two calls.
 -->

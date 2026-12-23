@@ -29,11 +29,15 @@ One more read checks for trailing data. Only a clean end allows the three assign
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_lines/step-8.svg)
 
+**What if all three scores were correct before the extra line?**
+
+There’s one last read before the copy. A further byte means the input contains more than the agreed three lines. Even a blank fourth line supplies a byte and prevents the copy.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (fgetc(in) != EOF || ferror(in)) return 0;` in `check_lines.c`.
-3. Predict the result of this experiment. Append a fourth line containing 72 and a newline. Compare with the original input.
+3. Append a fourth line containing 72 and a newline. Compare with the original input.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -132,4 +136,8 @@ Write a possible filename on paper. Include a space between two words. Keep that
 
 [Can I choose a filename when I run the program?](../visitor-snapshot-c/01-desk-begin.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Append a fourth line containing 72 and a newline. Compare with the original input.
 -->

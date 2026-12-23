@@ -29,11 +29,15 @@ The position belongs to the current list. It can describe a different entry in a
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/select_index/step-8.svg)
 
+**Can I use the old position after moving an item?**
+
+The position describes the current order. When the strings move, the same position can identify different text. Check the visible item and its new index together.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `g_snprintf(line, sizeof line, "Index %u", pos);` in `select_index.c`.
-3. Predict the result of this experiment. Restore the original strings. Swap the first and last strings and reopen the window. Select 72.
+3. Restore the original strings. Swap the first and last strings and reopen the window. Select 72.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -271,4 +275,8 @@ Count from the top again. Ticket 5 now points to Dana. You still have both Sam L
 
 [Give a request a number it can keep](../visitor-reference-c/01-moving-slip.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the original strings. Swap the first and last strings and reopen the window. Select 72.
 -->

@@ -37,21 +37,25 @@ MIT
     for (size_t i = 0; i < n; ++i)
 ~~~
 
-**Sammy** “Check that you saved the row before changing its value.”
+**Sara** “Why doesn’t the number change as well?”
+
+**Sammy** “Read left to right. The subscript chooses the second record. The name after the dot narrows the assignment to its value member. Compare that with assigning an entire structure.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Identify the field left alone in that row.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the number and value columns. Keep the saved row separate and mark the assignment before updating any displayed value.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Number 2 remains unchanged.”
 
-**Sammy** “Here’s a question for the next step. Can two rows now show the same score?”
+*Next question on @image1 · Can two rows now show the same score?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/06-matching-names.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-rows-c/06-matching-names.md) on screen.*
+
+[Work through the example](../../../start/visitor-rows-c/06-matching-names.md) · [Previous episode](577-two-requests.md) · [Next episode](579-ticket-edit.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Which Alex asked for three copies?”
 
 [Work through the example](../../../start/visitor-rows-c/06-matching-names.md) · [Previous episode](577-two-requests.md) · [Next episode](579-ticket-edit.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Check that you saved the row before changing its value.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/06-matching-names.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can two rows now show the same score?”
 -->

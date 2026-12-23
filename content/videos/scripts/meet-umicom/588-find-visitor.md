@@ -37,13 +37,15 @@ MIT
     if (fclose(f) != 0) ok = 0;
 ~~~
 
-**Sammy** “The first length is three and the second is four.”
+**Adam** “If I get no lines, has the read failed?”
+
+**Sammy** “An empty file can reach its end immediately. Look at the stream’s error indicator and the earlier checks. With no error and no incomplete record, zero lines can be a valid result.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace an empty string in place of both lines.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the temporary stream above the text array. Mark the current stream position and the terminator in the array separately.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “A nonzero exit can mean a line failed the newline check.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/08-find-visitor.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-files-c/08-find-visitor.md) on screen.*
+
+[Work through the example](../../../start/visitor-files-c/08-find-visitor.md) · [Previous episode](587-keep-list.md) · [Next episode](589-ask-again.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,12 @@ Stage the office conversation “How many badges did Sara ask for?”
 
 [Next episode · Do I have to start the program again for every visitor?](589-ask-again.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first length is three and the second is four.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/08-find-visitor.md) on screen.*
 -->

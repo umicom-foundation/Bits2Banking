@@ -29,11 +29,15 @@ Exclusive creation requests a new file. The call fails if the name already exist
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_score/step-2.svg)
 
+**If I run it twice, will I see the reading step twice?**
+
+The second attempt stops at creation if the earlier file is still there. Keep that file for inspection. Run the program in a fresh directory when you want to repeat the full sequence.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `FILE *out = fopen(path, "wx");` in `save_score.c`.
-3. Predict the result of this experiment. Run again in the same folder and inspect the existing text.
+3. Run again in the same folder and inspect the existing text.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -121,4 +125,8 @@ On a copy of the source change the filename to an unused name and rebuild. The p
 
 [Previous](01-slip-create.md) · [Next](03-slip-bytes.md) · [Course contents](index.md) · [Office conversation 846](../../videos/scripts/meet-umicom/846-slip-open.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Run again in the same folder and inspect the existing text.
 -->

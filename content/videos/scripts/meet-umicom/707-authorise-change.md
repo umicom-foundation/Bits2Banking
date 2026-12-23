@@ -37,21 +37,25 @@ MIT
                i, original.value[i], copy.value[i]);
 ~~~
 
-**Sammy** “Write the three scores twice in two rows. Draw an arrow to the first cell of the copy. Follow the two assignments in order.”
+**Islam** “How can the sums agree if two entries changed?”
+
+**Sammy** “An exchange moves numbers between positions and keeps the total. If the position matters, compare the two values on each printed line before looking at either sum.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Add the original column and the copy column separately. Then compare corresponding rows.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the original and the copy side by side. Draw the pointer only to the selected member and pause after each write.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Each total is 178. Rows zero and one differ. Row two agrees.”
 
-**Sammy** “Here’s a question for the next step. How do I check that only two values changed?”
+*Next question on @image1 · How do I check that only two values changed?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/07-authorise-change.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-amend-c/07-authorise-change.md) on screen.*
+
+[Work through the example](../../../start/visitor-amend-c/07-authorise-change.md) · [Previous episode](706-read-proposal.md) · [Next episode](708-confirmed-ticket.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Can I cancel while the caller checks?”
 
 [Work through the example](../../../start/visitor-amend-c/07-authorise-change.md) · [Previous episode](706-read-proposal.md) · [Next episode](708-confirmed-ticket.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Write the three scores twice in two rows. Draw an arrow to the first cell of the copy. Follow the two assignments in order.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/07-authorise-change.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do I check that only two values changed?”
 -->

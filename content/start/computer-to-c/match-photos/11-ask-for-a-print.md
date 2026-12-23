@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/match-photos/11-ask-for-a-print.md
 
 PURPOSE:
-Read a succession of requests against one open album.
+Read one complete lesson number at the keyboard before a lookup.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,88 @@ LICENCE:
 MIT
 -->
 
+# Look up a lesson at the keyboard
+
+**How do I stop a long entry being mistaken for a shorter number?**
+
+## 1. Count the available bytes
+
+Find the four-byte array. Three positions can hold the digits of 120. The last is for a terminating zero. Before running the program, decide whether `42`, `120` and `1200` fit in that space.
+
+![Check the input capacity. 1200    too long](../../../assets/illustrations/c-workshop/score-series/outline-key-11-trace.svg)
+
+## 2. Read `ask-topic.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [topic-list.h](../../../labs/native/score-series/topic-list.h) and [topic-list.c](../../../labs/native/score-series/topic-list.c) · [topic-text.h](../../../labs/native/score-series/topic-text.h) and [topic-text.c](../../../labs/native/score-series/topic-text.c)
+
+Save [ask-topic.c](../../../labs/native/score-series/ask-topic.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "bounded.h"
+#include "topic-text.h"
+#include <stdio.h>
+
+int main(void)
+{
+    char text[4];
+    int number;
+    puts("Lesson number");
+    enum line_state state = read_line(stdin, text, sizeof text);
+    if (state == LINE_ERROR)
+        return 2;
+    if (state != LINE_OK || !topic_number(text, &number)) {
+        puts("Invalid number");
+        return 1;
+    }
+    const struct topic *t = by_number(&outline, number);
+    puts(t ? t->title : "Outside this extract");
+    return 0;
+}
+```
+
+The line reader consumes the whole input, even when it is too long. Only a complete line goes to the number converter. A valid number can then be passed to the search function. Each check has a separate purpose.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `ask-topic.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+When the program asks for a lesson number, type **42** and press Enter.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra ask-topic.c bounded.c topic-list.c topic-text.c -o ask-topic.exe
+.\ask-topic.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra ask-topic.c bounded.c topic-list.c topic-text.c -o ask-topic
+./ask-topic
+echo $?
+```
+
+**Expected result**
+
+![Read the keyboard response. The for Loop](../../../assets/illustrations/c-workshop/score-series/outline-key-11-result.svg)
+
+The title for 42 is `The for Loop`. Type the number only after the prompt appears.
+
+**Try it yourself.** Run the program once for each of those three entries. Expect a title for 42, a message about the extract for 120 and an invalid number for 1200. Compare the exit status after each run.
+
+[Practice guide](../../../simple-steps/match-the-sleeves.md) · [File and compiler reference](../../../wiki/match-photos.md)
+
+[Previous](10-number-request.md) · [Episode 471](../../../videos/scripts/meet-umicom/471-ask-for-a-print.md) · [Next](12-keep-the-caption.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Read a succession of requests against one open album.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Look up a number from the keyboard
 
 Islam has a list of prints to check. She wants to type a number, read the caption and type the next number. The guide stays in memory until she finishes.
@@ -112,3 +194,5 @@ The single values on separate lines are what you typed. `continue` returns to th
 Enter 8 twice. Next type a space and press Enter. A space is a character, so you should see `Check number`. Press Enter again without typing anything. The terminal prompt should return.
 
 [Previous](10-number-request.md) · [Next](12-keep-the-caption.md) · [Course contents](index.md) · [Office conversation 471](../../../videos/scripts/meet-umicom/471-ask-for-a-print.md)
+
+-->

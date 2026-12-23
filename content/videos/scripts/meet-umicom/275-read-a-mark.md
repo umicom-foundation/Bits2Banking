@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/275-read-a-mark.md
 
 PURPOSE:
-Stage the office conversation “Can I close the guide and still keep the bookmark?”
+Show how to copy the text before reading another file with copy-statement.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did the text under my pointer change?
+
+**Episode 275** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Keep a pointer and a copy
+
+*Sara and Sammy look at `copy-statement.c` on the office monitor.*
+
+**Sara** “Sammy, I've saved a pointer to the division. I haven't changed that pointer anywhere. How come it's pointing at the addition now?”
+
+**Sammy** “Let's see where it points. Look at the row marked nine in the array. Read what's in it before we put the second version of the program in memory.”
+
+## 0:25–1:15 · Follow each place in memory
+
+*Show [Follow each place in memory](../../../assets/illustrations/c-workshop/score-series/mark-03-trace.svg) on @image1. Trace the pointer to the same row before and after the assignment.*
+
+**Sara** “It says average equals d divided by three. You've got exactly the same thing on the row above. Have you got two pointers to the same place?”
+
+**Sammy** “Follow the copy in the code. We counted the characters, allowed one more for the zero that ends the string and copied them into a separate array. Where does the pointer go?”
+
+**Sara** “Still to row nine in the original array. So when we read another listing into that same space, we're changing the contents of the row.”
+
+## 1:15–2:20 · Read the copy and the current row
+
+*Show [Read the copy and the current row](../../../assets/illustrations/c-workshop/score-series/mark-03-result.svg) on @image1. Point to the independent copy and compare the two expressions.*
+
+**Sammy** “That's it. Let's run it. Put your finger over the second line of output. Can you tell me what it will say just by looking at the revised program?”
+
+**Sara** “The addition, because it's now on line ten. The separate copy should still have the division. What if we'd used another pointer instead of copying those characters?”
+
+**Sammy** “If both pointed at that same row, both would show the sum. We need the earlier text for our search, so we've given it storage of its own.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/03-read-a-mark.md) · [Previous episode](274-page-before-index.md) · [Next episode](276-find-the-print.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I close the guide and still keep the bookmark?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I close the guide and still keep the bookmark?
 
 **Episode 275** · Target 2:10 · Umicom office
@@ -90,3 +133,5 @@ Load [bookmark-read-a-mark-result.png](../../../assets/illustrations/office-vide
 **Islam.** I’ll take the booklet, then. You hang on to that envelope for me.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/03-read-a-mark.md) · [Previous episode](274-page-before-index.md) · [Next episode](276-find-the-print.md) · [Opening series](index.md)
+
+-->

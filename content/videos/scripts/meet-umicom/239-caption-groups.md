@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/239-caption-groups.md
 
 PURPOSE:
-Stage the office conversation “Do three photographs give us two repeats or three?”
+Show how to count each distinct name once with count-names.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can we report printf on just one line?
+
+**Episode 239** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Find the end of one group
+
+*Sara and Sammy look at `count-names.c` on the office monitor.*
+
+**Sara** “Sammy, I want to see how often each function appears. If I print the name every time I find it, I'm going to get two lines for printf.”
+
+**Sammy** “Let's see if we can print it just once. Put your finger on the first printf and keep it there. With your other hand point to the next name.”
+
+## 0:25–1:15 · Mark the group boundaries
+
+*Show [Mark the group boundaries](../../../assets/illustrations/c-workshop/score-series/grow-43-trace.svg) on @image1. Mark the left edge and the first different name.*
+
+**Sara** “It's another printf, so I'll move on. Now I'm pointing to scanf. Do I stop here or go back one?”
+
+**Sammy** “Stop there. The second finger marks where the next group begins. What are the two index numbers your fingers are pointing to?”
+
+**Sara** “Zero and two. If I subtract zero from two I get two calls. I haven't included scanf in that count. Is that why you've called the second position end?”
+
+## 1:15–2:20 · Read the summary
+
+*Show [Read the summary](../../../assets/illustrations/c-workshop/score-series/grow-43-result.svg) on @image1. Add the counts and compare with the original three calls.*
+
+**Sammy** “Yes. Look at the assignment after we print the count. We can start the next group exactly where the last one ended. Where do we start this time?”
+
+**Sara** “At two, with scanf. Then end moves to three. There isn't an entry at three, so how do I compare the next name?”
+
+**Sammy** “You don't have to. Read the left side of the condition first. When end reaches the count, that check fails and C skips the comparison. Three minus two gives the final count of one.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/43-caption-groups.md) · [Previous episode](238-neighbouring-slips.md) · [Next episode](240-one-answer.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Do three photographs give us two repeats or three?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Do three photographs give us two repeats or three?
 
 **Episode 239** · Target 2:14 · Umicom office
@@ -90,3 +133,5 @@ Load [album-caption-groups-result.png](../../../assets/illustrations/office-vide
 **Islam.** Two. And I want to see two page numbers under each.
 
 [Work through the example](../../../start/computer-to-c/growing/43-caption-groups.md) · [Previous episode](238-neighbouring-slips.md) · [Next episode](240-one-answer.md) · [Opening series](index.md)
+
+-->

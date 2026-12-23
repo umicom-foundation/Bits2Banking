@@ -37,21 +37,25 @@ MIT
     if (fclose(src) != 0) ok = 0;
 ~~~
 
-**Sammy** “Draw two empty rows. As you trace each successful read, add the same byte to the second row. Stop before writing anything for EOF.”
+**Islam** “Why go back to the beginning a second time?”
+
+**Sammy** “The first seek positions the original stream. After copying we need to read the destination from the beginning. That second read lets us see what actually arrived in the copy.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Replace HI! with BYE! in the source and trace both copy calls.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate source and destination columns. Mark the position of each stream before and after each copy.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The first call writes four bytes. The second sends those bytes to standard output.”
 
-**Sammy** “Here’s a question for the next step. Why check both closes?”
+*Next question on @image1 · Why check both closes?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/07-copy-of-draft.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-write-c/07-copy-of-draft.md) on screen.*
+
+[Work through the example](../../../start/visitor-write-c/07-copy-of-draft.md) · [Previous episode](762-copy-order.md) · [Next episode](764-checked-copy.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Which file has the five?”
 
 [Work through the example](../../../start/visitor-write-c/07-copy-of-draft.md) · [Previous episode](762-copy-order.md) · [Next episode](764-checked-copy.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Draw two empty rows. As you trace each successful read, add the same byte to the second row. Stop before writing anything for EOF.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/07-copy-of-draft.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why check both closes?”
 -->

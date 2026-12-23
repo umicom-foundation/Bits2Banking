@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/records/29-csv-header.md
 
 PURPOSE:
-Check the two column names and their order before reading a picture.
+Check the expected CSV column names and their order before reading values.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,72 @@ LICENCE:
 MIT
 -->
 
+# Check the CSV header
+
+CSV stands for comma-separated values. For this exercise the first line names the two columns. The data line `1,72` has a position first and a score second. A different heading would change how we interpret it.
+
+## 1. Read the column names in order
+
+Use the exact heading `position,score`. The words, comma and order all matter. The line ending has already been removed from the three strings in this program.
+
+![Two interpretations of one row. score,position       1,72      position 72](../../../assets/illustrations/c-workshop/score-series/record-29-trace.svg)
+
+## 2. Read `header-order.c`
+
+Save [header-order.c](../../../labs/native/score-series/header-order.c) in the [practice folder](index.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+    const char *lines[] = {"position,score", "score,position", "position, score"};
+    for (int i = 0; i < 3; ++i) {
+        int same = strcmp(lines[i], "position,score") == 0;
+        printf("[%s] %s\n", lines[i], same ? "Read rows" : "Check header");
+    }
+    return 0;
+}
+```
+
+The function `strcmp` returns zero when the two strings are equal. The comparison `== 0` turns that result into a true or false answer. A space after a comma belongs to the next field in this example.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `header-order.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra header-order.c -o header-order.exe
+.\header-order.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra header-order.c -o header-order
+./header-order
+echo $?
+```
+
+![Compare the whole header. \[score,position\] Check header](../../../assets/illustrations/c-workshop/score-series/record-29-result.svg)
+
+Expect one accepted heading. Try a capital S in the second name. This reader deliberately requires the agreed spelling. Other CSV files may follow different rules. Check the headings before using the data.
+
+[Practice guide](../../../simple-steps/check-csv-captions.md) · [File and compiler reference](../../../wiki/picture-records.md)
+
+[Previous](24-reconcile.md) · [Episode 145](../../../videos/scripts/meet-umicom/145-caption-columns.md) · [Next](30-csv-empty.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Check the two column names and their order before reading a picture.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Start with the column headings
 
 The exhibition editor has sent you a table. Save a table as **CSV**, short for comma-separated values, and you can open it in a plain text editor. A comma usually marks the boundary between two fields.
@@ -70,3 +136,5 @@ Try `"ID,title"`. Explain the result before changing it back. This exercise uses
 [Previous](24-reconcile.md) · [Next · Where did the empty caption go?](30-csv-empty.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 145](../../../videos/scripts/meet-umicom/145-caption-columns.md) · [Picture record reference](../../../wiki/picture-records.md)
+
+-->

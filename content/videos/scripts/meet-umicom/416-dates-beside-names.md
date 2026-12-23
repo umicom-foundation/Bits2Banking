@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/416-dates-beside-names.md
 
 PURPOSE:
-Stage the office conversation “Could you put the date beside East entry?”
+Demonstrate the lesson with look-up-ordinal.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do I find the entry for leap day?
+
+**Episode 416** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Choose the key
+
+*Adam and Sammy look at `look-up-ordinal.c` on the office monitor.*
+
+**Adam** “I want the number for the twenty-ninth of February. Do I have to remember where it was in the file before I can look it up?”
+
+**Sammy** “Write the year, month and day of 2024-02-29 in one structure. Look through the four rows in file order. Stop at the first one where all three fields agree. Which position did you reach?”
+
+## 0:25–1:15 · Match all three fields
+
+*Show [Match all three fields](../../../assets/illustrations/c-workshop/score-series/calendar-16-trace.svg) on @image1. Compare the year first, then month and day.*
+
+**Adam** “The second position. The first date is in the right year, but the month is July. The second matches all three fields.”
+
+**Sammy** “find_day compares the requested date with each stored date. A zero from day_order means the dates agree. The function returns an index for a match or the count if it reaches the end without finding one.”
+
+**Adam** “The function gives me one. Is that a yes or is it the position where it found the date?”
+
+## 1:15–2:20 · Read the matching record
+
+*Show [Read the matching record](../../../assets/illustrations/c-workshop/score-series/calendar-16-result.svg) on @image1. Trace index one back to the second row in the file.*
+
+**Sammy** “Read the name of the value next to the one on the screen. If we searched for the very first row, what number would we get back?”
+
+**Adam** “Zero for the first index. That would be a successful search as well. I need to compare the answer with the count.”
+
+**Sammy** “Change the key to 19 April 2024. The index should be three and the saved value should be 110. Check that the number is read from the matching row rather than from the first record.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/16-dates-beside-names.md) · [Previous episode](415-refuse-the-copy.md) · [Next episode](417-dates-missing.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Could you put the date beside East entry?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Could you put the date beside East entry?
 
 **Episode 416** · Target 2:10 · Umicom office
@@ -88,3 +131,5 @@ Load [date-dates-beside-names-result.png](../../../assets/illustrations/office-v
 **Islam.** No. I can see exactly why you left that space for a message.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/16-dates-beside-names.md) · [Previous episode](415-refuse-the-copy.md) · [Next episode](417-dates-missing.md) · [Opening series](index.md)
+
+-->

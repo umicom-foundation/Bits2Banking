@@ -63,6 +63,10 @@ Both variables are declared as `double`. Before C can store an answer in either 
 
 Would changing `3.0` to `3` in the original `average.c` have the same effect? No. In that program `d` is already a `float`, so the calculation still uses floating-point division. Always check both operands.
 
+**Where was the fraction lost in the first expression?**
+
+The integer expression `178 / 3` yields 59 with remainder 1. Storing 59 in a `double` cannot bring back the remainder. Using `3.0` makes the division itself a floating-point operation.
+
 [Previous](00-practice.md) · [Contents](index.md) · [Next](02-revise-draft.md) · [Video script 885](../../videos/scripts/meet-umicom/885-revise-orders.md)
 
 <!-- The original description is retained with the earlier lesson below.

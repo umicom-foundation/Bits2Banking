@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/editing/32-print-order.md
 
 PURPOSE:
-Prepare the final exhibition list and a page placement function for the visitor guide.
+Contrast exchanging two records with moving one record through the array.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,39 @@ LICENCE:
 MIT
 -->
 
+# Plan a move in a three-row array
+
+Write the following records on three lines. Keep each position beside its score.
+
+```text
+1: 72
+2: 73
+3: 33
+```
+
+## 1. Swap the ends
+
+Exchange the first and last records. Read the original positions from the top. You should have 3, 2, 1. Position 2 stayed in the middle.
+
+## 2. Move the last record to the front
+
+Start again in order 1, 2, 3. Save the third record, shift the others down and insert the saved record at the top. The order is now 3, 1, 2.
+
+![The shift keeps position 1 ahead of position 2](../../../assets/illustrations/c-workshop/score-series/edit-35-trace.svg)
+
+## 3. Keep a separate expected result
+
+Look at [moved.csv](../../../labs/native/score-series/moved.csv). Compare each pair with your second answer. Save this file alongside [scores.csv](../../../labs/native/score-series/scores.csv) for the last exercise. If the positions match but the scores differ, check that you moved both fields.
+
+[Previous · Save a combined file](31-final-proof.md) · [Next · Check the row number](33-page-number.md) · [Editing lessons](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Prepare the final exhibition list and a page placement function for the visitor guide.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # A second booklet for reception
 
 The exhibition catalogue opens at West door. Reception wants visitors to find the lift without turning a page. Make a separate guide from the same photographs. A row in our file describes one photograph. You won’t need image files or a printer.
@@ -104,3 +137,5 @@ Both examples start from `walk.csv`. In the first, the largest destination index
 Use [the placement example](37-place-photo.md) and [the sixteen checks](38-page-cases.md). For [the last program](39-visitor-proof.md), also bring over `edit`, `corrections` and `edition` with their headers. The output name must be unused. Keep the practice files separate from any real work.
 
 [Previous](31-final-proof.md) · [Next](33-page-number.md) · [Course contents](index.md)
+
+-->

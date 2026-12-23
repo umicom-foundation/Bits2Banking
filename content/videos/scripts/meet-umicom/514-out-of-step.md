@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/514-out-of-step.md
 
 PURPOSE:
-Stage the office conversation “Did somebody really change three captions?”
+Demonstrate the lesson with outline-shift.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Did three different pairs really need three edits?
+
+**Episode 514** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Align by line number
+
+*Sara and Sammy look at `outline-shift.c` on the office monitor.*
+
+**Sara** “I put in one empty line, Sammy. The report says three different pairs and there's still a line left at the bottom. Have I changed three lessons?”
+
+**Sammy** “Let's leave the files exactly as they are and write down just the lesson numbers. Compare the first two rows across the screen. Where do they begin to differ?”
+
+## 0:25–1:15 · Compare by position
+
+*Show [Compare by position](../../../assets/illustrations/c-workshop/score-series/text-rows-14-trace.svg) on @image1. Keep both columns fixed as you move down one row at a time.*
+
+**Sara** “The first pair is fine. Then I've got forty-two opposite an empty line. Next I have forty-three opposite forty-two. Then fifty opposite forty-three.”
+
+**Sammy** “Keep looking at that last pair. Have we lost lesson fifty from the second file? Follow the right column down just one more row.”
+
+**Sara** “There it is. So the program has compared each line with the line in the same position. It hasn't gone looking for the matching lesson number.”
+
+## 1:15–2:20 · Count the pairs that disagree
+
+*Show [Count the pairs that disagree](../../../assets/illustrations/c-workshop/score-series/text-rows-14-result.svg) on @image1. Trace the same lesson number diagonally across the gap.*
+
+**Sammy** “Exactly. We've asked a very specific question. How many of the pairs we could read had different text? The final line has no partner, so we print it separately. Does that tell us how many edits someone made?”
+
+**Sara** “No. If I draw a line between matching numbers, all the ones after the gap go down one row. The same change explains all three differences.”
+
+**Sammy** “That's a useful check to do before you start rewriting titles. Compare by position when position matters. Use the earlier lookup by lesson number when you're checking whether a title has changed.”
+
+[Follow the written steps](../../../start/computer-to-c/compare-lines/14-out-of-step.md) · [Previous episode](513-a-line-ends.md) · [Next episode](515-which-input.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did somebody really change three captions?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did somebody really change three captions?
 
 **Episode 514** · Target 2:10 · Umicom office
@@ -88,3 +131,5 @@ Load [line-out-of-step-result.png](../../../assets/illustrations/office-video/li
 **Adam.** Definitely. I just wouldn’t tell Sara she’d changed four different captions.
 
 [Work through the example](../../../start/computer-to-c/compare-lines/14-out-of-step.md) · [Previous episode](513-a-line-ends.md) · [Next episode](515-which-input.md) · [Opening series](index.md)
+
+-->

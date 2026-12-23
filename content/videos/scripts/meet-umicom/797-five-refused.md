@@ -37,21 +37,25 @@ static int contains(const int a[], size_t n, int key)
 {
 ~~~
 
-**Sammy** “Use the first element, the last element and one key outside the list. These cases take different paths.”
+**Islam** “Why choose these three keys instead of just one?”
+
+**Sammy** “Find the very first element, the very last one and a value nowhere in the array. Those cases tell us whether the search starts correctly, reaches the end and handles a missing key.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Mark 20, 50 and 33 in the array if present.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the legal indices above the array. Mark each visited position and hold on the final index before revealing the three flags.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “20 is first, 50 is last and 33 is absent.”
 
-**Sammy** “Here’s a question for the next step. Can a passing first case hide a bug?”
+*Next question on @image1 · Can a passing first case hide a bug?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/01-five-refused.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-repair-c/01-five-refused.md) on screen.*
+
+[Work through the example](../../../start/visitor-repair-c/01-five-refused.md) · [Previous episode](796-proof-mode.md) · [Next episode](798-five-neighbours.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “The program ran. Why does it say FAIL?”
 
 [Work through the example](../../../start/visitor-repair-c/01-five-refused.md) · [Previous episode](796-proof-mode.md) · [Next episode](798-five-neighbours.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Use the first element, the last element and one key outside the list. These cases take different paths.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/01-five-refused.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can a passing first case hide a bug?”
 -->

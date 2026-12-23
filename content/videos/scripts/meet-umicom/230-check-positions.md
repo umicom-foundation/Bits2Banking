@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/230-check-positions.md
 
 PURPOSE:
-Stage the office conversation “Can a wrong guide have the right page count?”
+Show how to check every removal position with remove-cases.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why are there seven checks for five records?
+
+**Episode 230** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Predict the surviving rows
+
+*Sara and Sammy look at `remove-cases.c` on the office monitor.*
+
+**Sara** “Sammy, you've written seven checks for a list with five records. I can see one for each record. Where did the other two come from?”
+
+**Sammy** “Let's begin with the one before the loop. Have a look at the list we're passing in. How many records does it contain?”
+
+## 0:25–1:15 · Count the cases
+
+*Show [Count the cases](../../../assets/illustrations/c-workshop/score-series/grow-32-trace.svg) on @image1. Count the six loop iterations and the separate empty case.*
+
+**Sara** “None. You're asking to take out the first element when the list is empty. That should fail before it tries to read anything.”
+
+**Sammy** “Exactly. Now follow the loop. It starts at zero and goes all the way up to five, including five. Which of those indexes can we actually use?”
+
+**Sara** “Zero through four. Five is just outside the list. That's the other one I hadn't counted. Are you taking them all out of the same list?”
+
+## 1:15–2:20 · Try a deliberately wrong count
+
+*Show [Try a deliberately wrong count](../../../assets/illustrations/c-workshop/score-series/grow-32-result.svg) on @image1. Point to the expectation you changed before rebuilding.*
+
+**Sammy** “No. We start again with five records every time. Otherwise the list would keep getting shorter and the next request would mean something different. Watch what we compare after each removal.”
+
+**Sara** “You've checked the one that came out and all the ones left behind. If I gave it the wrong expected count, would it catch that as well?”
+
+**Sammy** “Try changing the expected four to three. Leave the two refusals alone. You should see five failures. Then put the four back and run the checks again.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/32-check-positions.md) · [Previous episode](229-put-it-back.md) · [Next episode](231-compare-captions.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can a wrong guide have the right page count?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can a wrong guide have the right page count?
 
 **Episode 230** · Target 2:11 · Umicom office
@@ -92,3 +135,5 @@ Load [album-check-positions-result.png](../../../assets/illustrations/office-vid
 [Work through the example](../../../start/computer-to-c/growing/32-check-positions.md) · [Previous episode](229-put-it-back.md) · [Opening series](index.md)
 
 [Next episode · Why do both captions start with L?](231-compare-captions.md)
+
+-->

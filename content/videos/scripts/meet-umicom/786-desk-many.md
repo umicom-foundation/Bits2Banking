@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “If the shell interprets punctuation, copy the straight single quotes around the arguments.”
+**Sara** “How can I tell whether that space was kept?”
+
+**Sammy** “Look between the opening bracket and the first visible letter. The brackets come from the format. Any gap inside them is part of the argument and contributes to its byte count.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Pass ' HI!' with one leading space between the quotes.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the exact command before pressing Enter. Match each argument to one printed row and keep spaces inside the brackets visible.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The space appears immediately after the opening bracket. The length is four.”
 
-**Sammy** “Here’s a question for the next step. Is the final zero included?”
+*Next question on @image1 · Is the final zero included?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/06-desk-many.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-command-c/06-desk-many.md) on screen.*
+
+[Work through the example](../../../start/visitor-command-c/06-desk-many.md) · [Previous episode](785-desk-lines.md) · [Next episode](787-desk-predict.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Should we stop at the first bad file?”
 
 [Work through the example](../../../start/visitor-command-c/06-desk-many.md) · [Previous episode](785-desk-lines.md) · [Next episode](787-desk-predict.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the shell interprets punctuation, copy the straight single quotes around the arguments.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/06-desk-many.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Is the final zero included?”
 -->

@@ -29,11 +29,15 @@ The pointer advances by the length of a nonempty word.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/word_limits/step-8.svg)
 
+**Where does the pointer land after the first unsuccessful comparison?**
+
+Move the length of the first word. You’re on the comma. On the next pass the separator check moves you to the w. No characters in the input were changed.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `s += n;` in `word_limits.c`.
-3. Predict the result of this experiment. Search for hello and then world in separate runs.
+3. Search for hello and then world in separate runs.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -174,4 +178,8 @@ Write down the results for `p` and `ali`. In the program above, the number befor
 
 Change the question to `Noor`. There is only one row now, but Alina's ticket hasn't changed. If you ask for a number without saying which one, two people can give different answers and both have a good reason. [Try the two lookups in C](../visitor-results-c/01-row-ticket.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Search for hello and then world in separate runs.
 -->

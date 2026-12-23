@@ -37,21 +37,25 @@ MIT
     gtk_box_append(GTK_BOX(box), label);
 ~~~
 
-**Sammy** “The value and label move together through 72, 73 and 72.”
+**Adam** “If I change their order, will the control still update the label?”
+
+**Sammy** “The append calls determine placement in the vertical box. The signal connection still refers to the same two widgets, so changing their positions leaves that connection in place.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Reverse the two append calls. Close the original window and run the rebuilt example.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the number control and the result label visible together. Point to the signal connection before changing the control.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The label moves above the control. Changing the layout leaves the calculation unchanged.”
 
-**Sammy** “Here’s a question for the next step. How does the label know I clicked?”
+*Next question on @image1 · How does the label know I clicked?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/02-copy-delta.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-review-c/02-copy-delta.md) on screen.*
+
+[Work through the example](../../../start/visitor-review-c/02-copy-delta.md) · [Previous episode](685-copy-step.md) · [Next episode](687-limit-buttons.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “What if the button says One more?”
 
 [Work through the example](../../../start/visitor-review-c/02-copy-delta.md) · [Previous episode](685-copy-step.md) · [Next episode](687-limit-buttons.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The value and label move together through 72, 73 and 72.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/02-copy-delta.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How does the label know I clicked?”
 -->

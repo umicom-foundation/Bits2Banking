@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/449-whose-camera.md
 
 PURPOSE:
-Stage the office conversation “What if I don’t know which camera took it?”
+Demonstrate the lesson with read-offset.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Do plus zero and minus zero mean the same thing here?
+
+**Episode 449** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Read the text before converting it
+
+*Adam and Sammy look at `read-offset.c` on the office monitor.*
+
+**Adam** “I'm looking at two readings with four zeros at the end. One has a plus sign and one has a minus sign. Won't they both turn into zero?”
+
+**Sammy** “Use the short exercise form of hours and minutes followed by a signed offset in hours and minutes. The sign is at index five. In RFC 3339, -00:00 indicates that the local offset is unknown. We need a known offset for this exercise.”
+
+## 0:25–1:15 · Read two separate fields
+
+*Show [Read two separate fields](../../../assets/illustrations/c-workshop/score-series/offsets-05-trace.svg) on @image1. Cover the sign and ask what information has disappeared.*
+
+**Adam** “Yes, once I have the integer I can't see the sign any more. So I have to decide what to do while I still have the original text.”
+
+**Sammy** “The reader checks the length and sign, then uses the earlier minute reader twice. A minus sign with zero magnitude needs a separate check before we do the arithmetic. Otherwise the integer value would lose the distinction.”
+
+**Adam** “Does that mean the spelling with a minus is always an error?”
+
+## 1:15–2:20 · Compare four input strings
+
+*Show [Compare four input strings](../../../assets/illustrations/c-workshop/score-series/offsets-05-result.svg) on @image1. Read both zero offsets and then the invalid minute.*
+
+**Sammy** “It carries information in the standard. Our small program only accepts readings whose local offset is known. We're also leaving out dates and seconds here. What are we actually checking?”
+
+**Adam** “Whether this particular program has enough information to make the conversion. It's a much narrower question than whether a complete timestamp is valid.”
+
+**Sammy** “Change 18:50-04:60 to 18:50-04:00. It should now give 1370. Find the check for minute sixty in the supporting code. Which field was wrong in the original input?”
+
+[Follow the written steps](../../../start/computer-to-c/two-cameras/05-whose-camera.md) · [Previous episode](448-check-again.md) · [Next episode](450-closest-print.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if I don’t know which camera took it?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if I don’t know which camera took it?
 
 **Episode 449** · Target 2:16 · Umicom office
@@ -94,3 +137,5 @@ Load [shoot-whose-camera-result.png](../../../assets/illustrations/office-video/
 **Islam.** I’ll ask if she’s got a picture of the clock in reception.
 
 [Work through the example](../../../start/computer-to-c/two-cameras/05-whose-camera.md) · [Previous episode](448-check-again.md) · [Next episode](450-closest-print.md) · [Opening series](index.md)
+
+-->

@@ -37,21 +37,25 @@ MIT
     if (lo < n && a[lo] == key) puts("Present");
 ~~~
 
-**Sammy** “Returning immediately on equality can stop at the second copy.”
+**Sara** “Should I print Present just because the search returned a position?”
+
+**Sammy** “Check the value there if the position is inside the array. A search for the first value at least as large as the key may land on a larger one.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use 50 as the key.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep both equal entries visible. After each probe move one boundary and distinguish the final position from the test for equality.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The position is 1 but Present does not print.”
 
-**Sammy** “Here’s a question for the next step. What if every value is smaller?”
+*Next question on @image1 · What if every value is smaller?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/06-prefix-tickets.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-prefix-c/06-prefix-tickets.md) on screen.*
+
+[Work through the example](../../../start/visitor-prefix-c/06-prefix-tickets.md) · [Previous episode](649-end-prefix.md) · [Next episode](651-verify-prefix.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Why did ticket four come out first?”
 
 [Work through the example](../../../start/visitor-prefix-c/06-prefix-tickets.md) · [Previous episode](649-end-prefix.md) · [Next episode](651-verify-prefix.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Returning immediately on equality can stop at the second copy.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/06-prefix-tickets.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What if every value is smaller?”
 -->

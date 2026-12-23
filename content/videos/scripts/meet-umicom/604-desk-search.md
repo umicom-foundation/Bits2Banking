@@ -37,13 +37,15 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “The remaining text is orld. The two letters we searched for are or.”
+**Adam** “Why does the match look blank when the search succeeded?”
+
+**Sammy** “An empty key matches at the beginning. Its length is zero, so the precision allows zero bytes to be printed. Check the index and suffix as well as the match line.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change the key to the empty string.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the bytes in the original text. Put the key underneath and mark the first complete match, if one exists.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If you see the entire suffix, check the precision in the last format.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/08-desk-search.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-search-c/08-desk-search.md) on screen.*
+
+[Work through the example](../../../start/visitor-search-c/08-desk-search.md) · [Previous episode](603-search-checks.md) · [Next episode](605-name-edges-check.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,12 @@ Stage the office conversation “Which of these three visitors did you mean?”
 
 [Next episode · How do I find Ali without picking up Alina?](605-name-edges-check.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The remaining text is orld. The two letters we searched for are or.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/08-desk-search.md) on screen.*
 -->

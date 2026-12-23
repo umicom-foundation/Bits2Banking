@@ -29,11 +29,15 @@ The array initialiser stores one byte per ASCII character and adds a zero byte a
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_strings/step-1.svg)
 
+**Does the exclamation mark signal the end of the string?**
+
+It’s ordinary text. The following byte, with value zero, marks the end. Count the visible characters first and then include that extra byte when drawing the array.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `char a[] = "HI!";` in `compare_strings.c`.
-3. Predict the result of this experiment. Draw the four cells of a. Mark the final byte.
+3. Draw the four cells of a. Mark the final byte.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -120,4 +124,8 @@ Replace `"5"` with `"4"` in a copy and rebuild. Keep the second prediction at fi
 
 [Previous](00-practice.md) · [Next](02-field-prefix.md) · [Course contents](index.md) · [Office conversation 813](../../videos/scripts/meet-umicom/813-field-answer.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Draw the four cells of a. Mark the final byte.
 -->

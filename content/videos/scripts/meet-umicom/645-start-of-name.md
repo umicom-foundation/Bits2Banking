@@ -37,21 +37,25 @@ MIT
     const int key = 72;
 ~~~
 
-**Sammy** “Equal elements sit next to each other in a sorted sequence.”
+**Islam** “Do I need to scan the entire array to locate all the copies?”
+
+**Sammy** “Sorting puts equal values side by side. Find where the group starts, then continue only while values still match and you remain inside the array.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Mark the two positions holding 72.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep both equal entries visible. After each probe move one boundary and distinguish the final position from the test for equality.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “They occupy indices 1 and 2.”
 
-**Sammy** “Here’s a question for the next step. Is the first match we inspect the leftmost one?”
+*Next question on @image1 · Is the first match we inspect the leftmost one?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/01-start-of-name.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-prefix-c/01-start-of-name.md) on screen.*
+
+[Work through the example](../../../start/visitor-prefix-c/01-start-of-name.md) · [Previous episode](644-lookup-name.md) · [Next episode](646-prefix-width.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “I typed Ali. Why did Alina disappear?”
 
 [Work through the example](../../../start/visitor-prefix-c/01-start-of-name.md) · [Previous episode](644-lookup-name.md) · [Next episode](646-prefix-width.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Equal elements sit next to each other in a sorted sequence.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/01-start-of-name.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Is the first match we inspect the leftmost one?”
 -->

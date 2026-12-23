@@ -37,21 +37,25 @@ MIT
             puts("Whole word");
 ~~~
 
-**Sammy** “Mark the comma and space in hello, world. Count the letters between the start and the first mark. Start again after the second mark.”
+**Islam** “Why make a second comparison once the lengths agree?”
+
+**Sammy** “Both words have five letters. The length tells you how many bytes to compare. The first pair of letters already differs, so the comparison won’t return zero.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Compare hello with world.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the current pointer. Underline the next group of separators or letters and move the pointer only by the measured length.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The first letter differs. The search continues.”
 
-**Sammy** “Here’s a question for the next step. How does the next pass make progress?”
+*Next question on @image1 · How does the next pass make progress?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/07-one-word-prompt.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-words-c/07-one-word-prompt.md) on screen.*
+
+[Work through the example](../../../start/visitor-words-c/07-one-word-prompt.md) · [Previous episode](610-check-word.md) · [Next episode](612-which-search.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Are you sure Islam isn’t on the list?”
 
 [Work through the example](../../../start/visitor-words-c/07-one-word-prompt.md) · [Previous episode](610-check-word.md) · [Next episode](612-which-search.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Mark the comma and space in hello, world. Count the letters between the start and the first mark. Start again after the second mark.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/07-one-word-prompt.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How does the next pass make progress?”
 -->

@@ -37,21 +37,25 @@ MIT
     printf("Different: %d\n", strcmp(a, c) != 0);
 ~~~
 
-**Sammy** “Draw separate arrays for the two copies of HI!. Keep the terminator visible. Make the edit only in the row labelled b.”
+**Islam** “Why does the screen say one if the comparison returned zero?”
+
+**Sammy** “Read from the inside out. The function returns zero for equal strings. The expression then asks whether that result equals zero. The printed integer is the answer to that second question.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Read the comparison result and the printed flag separately.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw separate arrays including the zero bytes. Mark the first differing position before revealing the comparison result.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The function returns zero and the flag prints as 1.”
 
-**Sammy** “Here’s a question for the next step. Do I need to compare lengths first?”
+*Next question on @image1 · Do I need to compare lengths first?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/04-field-format.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-fields-c/04-field-format.md) on screen.*
+
+[Work through the example](../../../start/visitor-fields-c/04-field-format.md) · [Previous episode](815-field-space.md) · [Next episode](817-field-empty.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Are 05 and 5 the same order?”
 
 [Work through the example](../../../start/visitor-fields-c/04-field-format.md) · [Previous episode](815-field-space.md) · [Next episode](817-field-empty.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Draw separate arrays for the two copies of HI!. Keep the terminator visible. Make the edit only in the row labelled b.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/04-field-format.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Do I need to compare lengths first?”
 -->

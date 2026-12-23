@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/lookup/12-reception-search.md
 
 PURPOSE:
-Keep one checked index open while reading a sequence of complete caption requests.
+Compare exact, prefix and substring results for the same search term.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,78 @@ LICENCE:
 MIT
 -->
 
+# Compare three ways to look up a name
+
+Use `print` as the search term in all three modes. Write down what you expect before running the program. The list and the term stay the same.
+
+## 1. Read the three choices
+
+The values `EXACT`, `PREFIX` and `PART` are consecutive in the enumeration. The loop visits each one. The same key and function list go to `show_names` each time.
+
+![Compare the rules. Part       fprintf   printf   snprintf   sprintf](../../../assets/illustrations/c-workshop/score-series/lookup-12-trace.svg)
+
+## 2. Read `search-io.c`
+
+Save these supporting files in the same folder. [io-names.h](../../../labs/native/score-series/io-names.h) and [io-names.c](../../../labs/native/score-series/io-names.c)
+
+Save [search-io.c](../../../labs/native/score-series/search-io.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "io-names.h"
+#include <stdio.h>
+
+int main(int argc, char **argv)
+{
+    const char *labels[] = {"Exact", "Prefix", "Part"};
+    char key[NAME_SIZE];
+    if (argc != 2 || !fold_name(argv[1], key, sizeof key))
+        return 2;
+    for (enum mode how = EXACT; how <= PART; ++how) {
+        printf("%s\n", labels[how]);
+        size_t count = show_names(key, how);
+        printf("Count: %zu\n", count);
+    }
+    return 0;
+}
+```
+
+No listed name equals `print`. Only `printf` starts with it. Four names contain it. The program prints a heading, the matching names and a count for each mode.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `search-io.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra search-io.c io-names.c -o search-io.exe
+.\search-io.exe print
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra search-io.c io-names.c -o search-io
+./search-io print
+echo $?
+```
+
+![Read the counts in order. Part        Count: 4](../../../assets/illustrations/c-workshop/score-series/lookup-12-result.svg)
+
+Try `SCAN`. After conversion to lowercase, expect 0 exact matches, 1 prefix match and 3 substring matches. If a count differs, check which comparison runs in that branch of `matches`.
+
+[Practice guide](../../../simple-steps/take-two-calls.md) · [File and compiler reference](../../../wiki/caption-lookup.md)
+
+[Previous](11-try-another.md) · [Episode 255](../../../videos/scripts/meet-umicom/255-reception-search.md) · [Next](13-count-results.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Keep one checked index open while reading a sequence of complete caption requests.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Build a search desk for the visitor guide
 
 You have the printed guide beside the phone. One visitor asks for Lift. A second asks for East entry. A third asks for Arch. You want all the answers from the same edition.
@@ -126,3 +198,5 @@ Read each answer as page, picture ID and original caption. Only the key is tempo
 Ask for `East entry`, then `EAST ENTRY` and finally `East`. The first two requests should give the same two pages. The last is only part of the name, so the whole-title search should report no matching page.
 
 [Previous](11-try-another.md) · [Next](13-count-results.md) · [Course contents](index.md) · [Office conversation 255](../../../videos/scripts/meet-umicom/255-reception-search.md)
+
+-->

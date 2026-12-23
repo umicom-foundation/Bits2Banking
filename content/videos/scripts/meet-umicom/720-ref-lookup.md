@@ -37,21 +37,25 @@ MIT
     for (size_t i = 0; i < count; ++i)
 ~~~
 
-**Sammy** “Write 72 over 0, 73 over 1 and 33 over 2. Rearrange the columns in increasing order of the top number. Keep both numbers in each column together.”
+**Islam** “Why do we pass the size of the whole row?”
+
+**Sammy** “The sort moves objects of the size we specify. Each object includes the score and its original index. Giving just the size of an integer would describe the wrong unit of data.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Point to the argument that tells qsort how many bytes move together.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep each score beside its original index when moving the rows. Show the saved index and the current position in different columns.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “sizeof rows[0] covers both fields and any padding.”
 
-**Sammy** “Here’s a question for the next step. How can the comparison read a row?”
+*Next question on @image1 · How can the comparison read a row?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/04-ref-lookup.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-reference-c/04-ref-lookup.md) on screen.*
+
+[Work through the example](../../../start/visitor-reference-c/04-ref-lookup.md) · [Previous episode](719-reference-shape.md) · [Next episode](721-find-after-move.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Where do I find the order after I’ve checked 
 
 [Work through the example](../../../start/visitor-reference-c/04-ref-lookup.md) · [Previous episode](719-reference-shape.md) · [Next episode](721-find-after-move.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Write 72 over 0, 73 over 1 and 33 over 2. Rearrange the columns in increasing order of the top number. Keep both numbers in each column together.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/04-ref-lookup.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How can the comparison read a row?”
 -->

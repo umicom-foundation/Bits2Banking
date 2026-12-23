@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/465-both-entrances.md
 
 PURPOSE:
-Stage the office conversation “Why have I got two pictures of the same entrance?”
+Demonstrate the lesson with title-fragment.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does a search for Loop miss Nested loops?
+
+**Episode 465** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Compare the spelling
+
+*Sara and Sammy look at `title-fragment.c` on the office monitor.*
+
+**Sara** “There are three lessons about loops in this list. I searched for Loop and got two results. Did the program stop before it got to the third one?”
+
+**Sammy** “Read The while Loop, The for Loop and Nested loops. Underline the first letter of the word about loops in each title. Compare the capital L in the search term with the letter in the third title.”
+
+## 0:25–1:15 · Look at the first letter
+
+*Show [Look at the first letter](../../../assets/illustrations/c-workshop/score-series/outline-key-05-trace.svg) on @image1. Compare the capital and lowercase forms side by side.*
+
+**Sara** “The first two use a capital letter. The last one uses a small letter and has an s at the end. Does the extra s matter?”
+
+**Sammy** “The library function strstr looks for a particular sequence of characters. Uppercase and lowercase letters differ. Each successful search prints a line. There is no return inside the loop, so checking one title never prevents us from checking the next.”
+
+**Sara** “If I use the lowercase word without the s, will it still find the last title?”
+
+## 1:15–2:20 · Read all the matches
+
+*Show [Read all the matches](../../../assets/illustrations/c-workshop/score-series/outline-key-05-result.svg) on @image1. Point out the missing third line without changing the source.*
+
+**Sammy** “Start at the small l and count the next three characters. Do those four characters agree with the new search term? Does the function ask for the end of the word?”
+
+**Sara** “They agree. It only needs those four letters in sequence. So a search for part of a word is different from asking whether two complete titles agree.”
+
+**Sammy** “Change the search term to loop in lowercase. Predict which lines will print. Try The afterwards. Why does that search include the lesson about the switch statement?”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/05-both-entrances.md) · [Previous episode](464-find-one-print.md) · [Next episode](466-conflicting-cards.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why have I got two pictures of the same entrance?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why have I got two pictures of the same entrance?
 
 **Episode 465** · Target 2:16 · Umicom office
@@ -94,3 +137,5 @@ Load [match-both-entrances-result.png](../../../assets/illustrations/office-vide
 **Sara.** Once. Next time I ask for that picture I’m going to give you the number.
 
 [Work through the example](../../../start/computer-to-c/match-photos/05-both-entrances.md) · [Previous episode](464-find-one-print.md) · [Next episode](466-conflicting-cards.md) · [Opening series](index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/264-check-the-labels.md
 
 PURPOSE:
-Stage the office conversation “Will any unused number do?”
+Show how to check a correction against the reference list with missing-word.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we tell which word is missing just from the duplicate?
+
+**Episode 264** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Compare like with like
+
+*Sara and Sammy look at `missing-word.c` on the office monitor.*
+
+**Sara** “Sammy, I know we've got Alignof on lines two and six. Which one am I supposed to change? They both look exactly right when I look at the spelling.”
+
+**Sammy** “The duplicate tells us one word occurs twice. It doesn't tell us which line to change. What else have we got that we can compare this file with?”
+
+## 0:25–1:15 · Compare the same line
+
+*Show [Compare the same line](../../../assets/illustrations/c-workshop/score-series/lookup-24-trace.svg) on @image1. Follow both columns from line 5 to line 7.*
+
+**Sara** “We've got the seven names we printed when we compared the standards. I saved those in the same order. Can we put them beside this file?”
+
+**Sammy** “Let's do that. Start at the top. Follow each line across and tell me where they stop agreeing.”
+
+**Sara** “The first five are the same. On line six the other file has Static assert. The last line is the same in both. So it's the second copy I need to change.”
+
+## 1:15–2:20 · Read before editing
+
+*Show [Read before editing](../../../assets/illustrations/c-workshop/score-series/lookup-24-result.svg) on @image1. Show the saved correction before running the second command.*
+
+**Sammy** “Right. Save your correction under a different name. Now run the check with the corrected copy. Why do you think I've asked you to check the whole file again?”
+
+**Sara** “Because I've just typed a word with two underscores and a capital letter. I could quite easily have made another mistake. Now it says all seven are present.”
+
+**Sammy** “Exactly. Keep the original file for comparison. Next we'll turn the entire list around and see why comparing the same line numbers won't work in that case.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/24-check-the-labels.md) · [Previous episode](263-remember-a-line.md) · [Next episode](265-keep-id-and-page.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Will any unused number do?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Will any unused number do?
 
 **Episode 264** · Target 2:09 · Umicom office
@@ -84,3 +127,5 @@ Load [proof-check-the-labels-result.png](../../../assets/illustrations/office-vi
 **Sammy.** Good. That’s a nice little check. Change just the one letter and see which page it asks you to look at.
 
 [Work through the example](../../../start/computer-to-c/lookup/24-check-the-labels.md) · [Previous episode](263-remember-a-line.md) · [Next episode](265-keep-id-and-page.md) · [Opening series](index.md)
+
+-->

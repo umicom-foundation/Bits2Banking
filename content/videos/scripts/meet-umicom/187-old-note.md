@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/187-old-note.md
 
 PURPOSE:
-Stage the office conversation “Did I ask you to put the old title back?”
+Show how to find which version changed with keep-current.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do we know which value to keep?
+
+**Episode 187** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Compare each side with the original
+
+*Sara and Sammy look at `keep-current.c` on the office monitor.*
+
+**Sara** “Sammy, I've got 73 in one version and 72 in the other. How am I supposed to know which one to keep?”
+
+**Sammy** “With just those two numbers, I couldn't tell you either. Let's put the original alongside them. What did we have before either version was changed?”
+
+## 0:25–1:15 · Find the unchanged side
+
+*Show [Find the unchanged side](../../../assets/illustrations/c-workshop/score-series/edit-25-trace.svg) on @image1. Underline the later number that still equals the original.*
+
+**Sara** “Seventy-two. So the number on the right is exactly what we started with. The current score is the one that's changed.”
+
+**Sammy** “Right. In that case we'll keep the current score. Now look at the second line. Same starting number, but this time the current value is still 72. What's come in?”
+
+**Sara** “Thirty-three. So we take the 33. Wait a minute, that means the first time we kept the larger number and the second time we took the smaller one.”
+
+## 1:15–2:20 · Inspect both decisions
+
+*Show [Inspect both decisions](../../../assets/illustrations/c-workshop/score-series/edit-25-result.svg) on @image1. Read both checks and repeat the first with the smaller value.*
+
+**Sammy** “Yes, and the size of the number had absolutely nothing to do with it. Let's go back to the first line and change the current score from 73 to 33.”
+
+**Sara** “It's smaller than the original now. But the incoming value is still the same as the original. I'd still keep the current one.”
+
+**Sammy** “Exactly. Run it and check. If you've got the opposite decision, look at the order of the arguments. We always pass the original first, the current reading second and the incoming one last.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/25-old-note.md) · [Previous episode](186-agreement.md) · [Next episode](188-missing-id.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did I ask you to put the old title back?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did I ask you to put the old title back?
 
 **Episode 187** · Target 2:36 · Umicom office
@@ -96,3 +139,5 @@ Load [caption-old-note-result.png](../../../assets/illustrations/office-video/ca
 **Sammy.** Exactly. Otherwise I’m guessing what you meant. And I’ve got another one here where I can’t even find the picture.
 
 [Work through the example](../../../start/computer-to-c/editing/25-old-note.md) · [Previous episode](186-agreement.md) · [Next episode](188-missing-id.md) · [Opening series](index.md)
+
+-->

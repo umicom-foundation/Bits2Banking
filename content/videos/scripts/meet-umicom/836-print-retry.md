@@ -37,13 +37,15 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “One pass gives an index and value on each line. The next puts all the values on one line.”
+**Adam** “Why can changing the callback leave an extra blank line?”
+
+**Sammy** “The row callback already ends each result with a newline. The separate character write in main still runs after the second visit. Count that final newline as well.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the length and replace the second field argument with row. Count the line breaks.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, point from the last argument to the selected function. Trace each printed character, including separators and line breaks.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the second line of output starts with a comma, check how the callback handles index zero.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/08-print-retry.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-printer-c/08-print-retry.md) on screen.*
+
+[Work through the example](../../../start/visitor-printer-c/08-print-retry.md) · [Previous episode](835-print-snapshot.md) · [Next episode](837-reply-silence.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,12 @@ Stage the office conversation “Should I send both orders again?”
 
 [Next episode · Should I press Send again?](837-reply-silence.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “One pass gives an index and value on each line. The next puts all the values on one line.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/08-print-retry.md) on screen.*
 -->

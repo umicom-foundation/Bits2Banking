@@ -37,21 +37,25 @@ MIT
     FILE *out = fopen(path, "wx");
 ~~~
 
-**Sammy** “The file name is relative to the process working directory. Running from a different directory changes that location.”
+**Islam** “Which folder should I open in the editor?”
+
+**Sammy** “Look at the terminal’s working folder when you start the program. A relative name is resolved there. Check the singular filename carefully because a later exercise uses a different name.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Check the current directory before running. Locate score.txt there afterwards.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the saved text beside the conversion result. Mark which characters the read consumed and leave any unread characters visible.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The file appears in the directory where you launched the command.”
 
-**Sammy** “Here’s a question for the next step. Will a second run replace my file?”
+*Next question on @image1 · Will a second run replace my file?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-slip-c/01-slip-create.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-slip-c/01-slip-create.md) on screen.*
+
+[Work through the example](../../../start/visitor-slip-c/01-slip-create.md) · [Previous episode](844-reply-restart.md) · [Next episode](846-slip-open.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -126,4 +130,14 @@ Stage the office conversation “Sammy, can I close the program now?”
 
 [Work through the example](../../../start/visitor-slip-c/01-slip-create.md) · [Previous episode](844-reply-restart.md) · [Next episode](846-slip-open.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The file name is relative to the process working directory. Running from a different directory changes that location.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-slip-c/01-slip-create.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Will a second run replace my file?”
 -->

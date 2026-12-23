@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/long-lines/08-two-more-prints.md
 
 PURPOSE:
-Continue reading the longer file until both streams are finished.
+Count complete pairs and unpaired lines without reusing stale text.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,93 @@ LICENCE:
 MIT
 -->
 
+# Count lines left on either side
+
+**What happens when the shorter file has no next title?**
+
+## 1. Count the shared positions
+
+Open `wide-short.txt`. Its last entry is lesson 82. The reference continues with lesson 93. Mark the first three rows as pairs and leave the fourth space empty on the right.
+
+![Count the available inputs. 4        93       end](../../../assets/illustrations/c-workshop/score-series/wide-text-08-trace.svg)
+
+## 2. Read `title-tail.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [outline-pair.h](../../../labs/native/score-series/outline-pair.h) and [outline-pair.c](../../../labs/native/score-series/outline-pair.c) · [course-line.h](../../../labs/native/score-series/course-line.h) and [course-line.c](../../../labs/native/score-series/course-line.c) · [course-duo.h](../../../labs/native/score-series/course-duo.h) and [course-duo.c](../../../labs/native/score-series/course-duo.c)
+
+Input for this exercise · [wide-reference.txt](../../../labs/native/score-series/wide-reference.txt) · [wide-short.txt](../../../labs/native/score-series/wide-short.txt)
+
+Save [title-tail.c](../../../labs/native/score-series/title-tail.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "course-duo.h"
+#include "outline-pair.h"
+
+int main(void)
+{
+    struct streams files;
+    if (!open_pair(&files, "wide-reference.txt", "wide-short.txt"))
+        return 2;
+    struct course_duo pair = {0};
+    size_t paired = 0, left = 0, right = 0;
+    int state;
+    while ((state = read_duo(files.left, files.right, &pair)) > 0) {
+        if (pair.a == COURSE_END)
+            ++right;
+        else if (pair.b == COURSE_END)
+            ++left;
+        else
+            ++paired;
+    }
+    free_duo(&pair);
+    if (!close_pair(&files) || state < 0)
+        return 2;
+    printf("Pairs %zu\nLeft only %zu\nRight only %zu\n", paired, left, right);
+    return 0;
+}
+```
+
+One stream can report `COURSE_END` while the other supplies text. In that case increment the counter for the side with text. Do not inspect the buffer on the side that ended. The loop continues until both inputs end or the reader reports a problem.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `title-tail.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra title-tail.c bounded.c outline-pair.c course-line.c course-duo.c -o title-tail.exe
+.\title-tail.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra title-tail.c bounded.c outline-pair.c course-line.c course-duo.c -o title-tail
+./title-tail
+echo $?
+```
+
+**Expected result**
+
+![Read the three counts. Left only 1](../../../assets/illustrations/c-workshop/score-series/wide-text-08-result.svg)
+
+The program counts lines by position. Equal pair counts do not guarantee that the titles agree.
+
+**Try it yourself.** Swap the input filenames. Rebuild and predict the two individual counts. Then use the short file on both sides. Which counts become zero? No letter comparison is needed here.
+
+[Practice guide](../../../simple-steps/check-a-long-proof.md) · [File and compiler reference](../../../wiki/long-lines.md)
+
+[Previous](07-hold-the-short-side.md) · [Episode 524](../../../videos/scripts/meet-umicom/524-two-more-prints.md) · [Next](09-last-letter.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Continue reading the longer file until both streams are finished.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Report every extra line at the end
 
 The approved list ends at the ramp. The printer has added the garden terrace and the luggage room. We need both line numbers.
@@ -104,3 +191,5 @@ Five matching pairs followed by two extra lines make seven positions. An end on 
 In a practice copy insert an empty line after the garden terrace. Predict which three line numbers will now appear. Does the empty line count as an extra position?
 
 [Previous](07-hold-the-short-side.md) · [Next](09-last-letter.md) · [Course contents](index.md) · [Office conversation 524](../../../videos/scripts/meet-umicom/524-two-more-prints.md)
+
+-->

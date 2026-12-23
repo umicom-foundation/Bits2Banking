@@ -29,16 +29,28 @@ The prompt ends with a space. Flushing standard output sends any buffered questi
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-3.svg)
 
+**Why is the flush on the line before the read?**
+
+The prompt ends with a space. Output can wait in a buffer when there’s no newline. Flushing sends the pending text to the output stream before we ask for a reply.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (fflush(stdout) != 0) return 1;` in `read_scores.c`.
-3. Predict the result of this experiment. Locate the flush between the prompt and the input call.
+3. Locate the flush between the prompt and the input call.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
 
 The question can appear on the same line as the typed number.
+
+**Does flushing the output also clear anything I’ve typed?**
+
+Look at the argument. We passed `stdout`, the output stream. The next call reads a different stream, `stdin`. Only the prompt is being sent here.
+
+~~~text
+printf  →  fflush(stdout)  →  fgets(..., stdin)
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 559](../../videos/scripts/meet-umicom/559-badge-word.md)
 
@@ -121,4 +133,8 @@ Use two spaces between the names. The first word is the same. The line still sho
 
 [Previous](02-read-keys.md) · [Next](04-greeting-line.md) · [Course contents](index.md) · [Office conversation 559](../../videos/scripts/meet-umicom/559-badge-word.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Locate the flush between the prompt and the input call.
 -->

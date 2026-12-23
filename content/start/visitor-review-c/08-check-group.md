@@ -29,11 +29,15 @@ static void display(GtkSpinButton *spin, gpointer data)
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_range/step-8.svg)
 
+**How do I separate a limit from a failed update?**
+
+Start one step inside the range. Watch the control and the label change together on the first step. At the limit another step in the same direction should leave both unchanged.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `static void display(GtkSpinButton *spin, gpointer data)` in `score_range.c`.
-3. Predict the result of this experiment. Set 1, decrease twice, then set 99 and increase twice. Write down each displayed value.
+3. Set 1, decrease twice, then set 99 and increase twice. Write down each displayed value.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -227,4 +231,8 @@ If you always open the first Sam Lee, you'll have no way to change the second re
 
 [Follow both slips from the beginning](../visitor-choice-c/01-same-name.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Set 1, decrease twice, then set 99 and increase twice. Write down each displayed value.
 -->

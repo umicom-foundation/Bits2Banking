@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/338-problem-line.md
 
 PURPOSE:
-Stage the office conversation “Which line do you want me to correct?”
+Show how to report the row with the invalid number with binding-row.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does the message say row three when only two names were saved?
+
+**Episode 338** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count the physical lines
+
+*Adam and Sammy look at `binding-row.c` on the office monitor.*
+
+**Adam** “Sammy, it says there's a mistake on row three. I've only saved two names. Has it found another entry somewhere?”
+
+**Sammy** “Let's open the file in a text editor. Turn on the numbers down the left. What's the first thing you see alongside the number one?”
+
+## 0:25–1:15 · Count every row
+
+*Show [Count every row](../../../assets/illustrations/c-workshop/score-series/named-26-trace.svg) on @image1. Count from the header and underline the final x.*
+
+**Adam** “The name of the source file. So my first entry is on row two. That makes average the third row. There's an x after the ten.”
+
+**Sammy** “Exactly. If I told you the second entry was wrong, you'd have to remember to allow for that header. Giving you the physical row takes you straight to the text.”
+
+**Adam** “I can see the one next to status. That's the reader telling us it refused the file. Why is there a zero at the bottom of the terminal?”
+
+## 1:15–2:20 · Separate the two replies
+
+*Show [Separate the two replies](../../../assets/illustrations/c-workshop/score-series/named-26-result.svg) on @image1. Identify the reader status and then the exit code of the checking program.*
+
+**Sammy** “We've asked this little program to check two things. Did the reader refuse the bad file, and did it tell us the right row? What answer would you give to both questions?”
+
+**Adam** “Yes to both. So the program that checked the reader did what we wanted. What if I fix the row and run the same check?”
+
+**Sammy** “Try it in a copy. The reader should accept your correction. The check is still expecting the bad example, so look carefully at which of those two status values changes.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/26-problem-line.md) · [Previous episode](337-read-the-header.md) · [Next episode](339-keep-my-list.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which line do you want me to correct?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which line do you want me to correct?
 
 **Episode 338** · Target 2:10 · Umicom office
@@ -82,3 +125,5 @@ Load [names-problem-line-result.png](../../../assets/illustrations/office-video/
 **Adam.** Only if you want me to ring you straight back. Tell me which line and I’ll get on with it.
 
 [Work through the example](../../../start/computer-to-c/named-marks/26-problem-line.md) · [Previous episode](337-read-the-header.md) · [Next episode](339-keep-my-list.md) · [Opening series](index.md)
+
+-->

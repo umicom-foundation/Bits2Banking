@@ -29,11 +29,15 @@ One equal element proves membership. No later value can undo the match.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/last_item/step-5.svg)
 
+**Do I need to examine the remaining elements once I’ve found the key?**
+
+This function answers a yes or no question. One matching element proves yes. Counting all matches would be a different task and would require looking further.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (a[i] == key) return 1;` in `last_item.c`.
-3. Predict the result of this experiment. Search for 500 instead of 20 in the first call. Count comparisons.
+3. Search for 500 instead of 20 in the first call. Count comparisons.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -126,4 +130,8 @@ First make a copy of the test. In the copy replace the third quantity, 2, with 3
 
 [Previous](04-five-included.md) · [Next](06-limits-pairs.md) · [Course contents](index.md) · [Office conversation 801](../../videos/scripts/meet-umicom/801-limits-again.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Search for 500 instead of 20 in the first call. Count comparisons.
 -->

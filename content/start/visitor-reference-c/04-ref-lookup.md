@@ -29,11 +29,15 @@ The four arguments identify the array, its length, the size of each element and 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/rank_scores/step-4.svg)
 
+**Why do we pass the size of the whole row?**
+
+The sort moves objects of the size we specify. Each object includes the score and its original index. Giving just the size of an integer would describe the wrong unit of data.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `qsort(rows, count, sizeof rows[0], compare);` in `rank_scores.c`.
-3. Predict the result of this experiment. Point to the argument that tells qsort how many bytes move together.
+3. Point to the argument that tells qsort how many bytes move together.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -123,4 +127,8 @@ Change just the reference in the function call to `"R-0042"`. Expect row zero an
 
 [Previous](03-reference-shape.md) · [Next](05-find-after-move.md) · [Course contents](index.md) · [Office conversation 720](../../videos/scripts/meet-umicom/720-ref-lookup.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Point to the argument that tells qsort how many bytes move together.
 -->

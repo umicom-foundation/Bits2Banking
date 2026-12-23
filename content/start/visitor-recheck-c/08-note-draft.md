@@ -29,11 +29,15 @@ Swapping twice with the same pair restores the starting order. Both calls operat
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/swap_values/step-8.svg)
 
+**Does the second call need the original numbers as arguments?**
+
+The addresses haven’t changed. The second call reads the current contents from those same locations and exchanges them again. Trace the two values after each call.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("After pointers: %d %d\n", x, y);` in `swap_values.c`.
-3. Predict the result of this experiment. Insert a second call to swap with the same addresses before the last printf.
+3. Insert a second call to swap with the same addresses before the last printf.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -135,4 +139,8 @@ Write a question that includes the old number, the number on screen now and the 
 
 [Read the original order from a file](../visitor-confirm-c/01-morning-slip.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Insert a second call to swap with the same addresses before the last printf.
 -->

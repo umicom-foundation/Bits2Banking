@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/248-sort-the-keys.md
 
 PURPOSE:
-Stage the office conversation “Why did you sort the same list twice?”
+Show how to sort names using the comparison key with sort-keys.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did SCANF move below printf when I sorted the list?
+
+**Episode 248** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Make the keys before sorting
+
+*Adam and Sammy look at `sort-keys.c` on the office monitor.*
+
+**Adam** “Sammy, I've sorted these three names, and SCANF used to come before printf. Now it's underneath it. Have I sorted them the wrong way round?”
+
+**Sammy** “That depends on which column you asked the computer to sort. Let's cover the original spelling for a moment. What do you see on the right?”
+
+## 0:25–1:15 · Pair the two spellings
+
+*Show [Pair the two spellings](../../../assets/illustrations/c-workshop/score-series/lookup-05-trace.svg) on @image1. Keep each original next to its lowercase copy.*
+
+**Adam** “Everything's in lowercase. I've got fgets, printf and scanf. That looks right. When I uncover the first column, there's that capital S again.”
+
+**Sammy** “Now have a look at the comparison function. We're using the key. If we used the original spelling on this computer, the capital S would come before the small p.”
+
+**Adam** “I see why the order changes. But if we're only comparing the keys, how does it know to move the spelling I typed as well?”
+
+## 1:15–2:20 · Read both fields after sorting
+
+*Show [Read both fields after sorting](../../../assets/illustrations/c-workshop/score-series/lookup-05-result.svg) on @image1. Compare the last two rows with the order of their original bytes.*
+
+**Sammy** “Look at the size we pass to qsort. One element is the entire structure. What's inside each structure in this example?”
+
+**Adam** “The original text has a pointer here, and there's an array for the lowercase version. So moving an entry keeps those two pieces together.”
+
+**Sammy** “Exactly. Change just the comparison to use the original strings and try again. Watch where SCANF ends up. Then check that every original still has the right key beside it.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/05-sort-the-keys.md) · [Previous episode](247-same-key.md) · [Next episode](249-desk-matches.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did you sort the same list twice?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did you sort the same list twice?
 
 **Episode 248** · Target 2:21 · Umicom office
@@ -92,3 +135,5 @@ Load [desk-sort-the-keys-result.png](../../../assets/illustrations/office-video/
 **Sammy.** That’s the idea. The original has to stay readable.
 
 [Work through the example](../../../start/computer-to-c/lookup/05-sort-the-keys.md) · [Previous episode](247-same-key.md) · [Next episode](249-desk-matches.md) · [Opening series](index.md)
+
+-->

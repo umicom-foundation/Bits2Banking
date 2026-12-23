@@ -28,11 +28,15 @@ typedef int (*Predicate)(int, int);
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/stop_visit/step-1.svg)
 
+**Why give both functions the same two arguments?**
+
+The loop always supplies the current score and the key. A predicate answers a yes or no question about them. Changing the function lets the loop ask a different question with the same inputs.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `typedef int (*Predicate)(int, int);` in `stop_visit.c`.
-3. Predict the result of this experiment. List the two questions the functions ask of a value and a key.
+3. List the two questions the functions ask of a value and a key.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -115,4 +119,8 @@ Cover the job counts on the screen. Point to a waiting message and try to work o
 
 [Previous](00-practice.md) · [Next](02-reply-number.md) · [Course contents](index.md) · [Office conversation 837](../../videos/scripts/meet-umicom/837-reply-silence.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. List the two questions the functions ask of a value and a key.
 -->

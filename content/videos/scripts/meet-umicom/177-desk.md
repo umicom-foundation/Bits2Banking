@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/177-desk.md
 
 PURPOSE:
-Stage the office conversation “Can we edit the cover together?”
+Show how to review a typed edit before applying it with review-input.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where did my change go when I ran the program again?
+
+**Episode 177** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Find the two inputs
+
+*Islam and Sammy look at `review-input.c` on the office monitor.*
+
+**Islam** “Hey Sammy, I made the change to 33 and saw it on the screen. I've run the program again and it's showing me 72. Did I forget to save something?”
+
+**Sammy** “Let's go through it together. Here's the file we started with. Could you read the last line for me before we do anything else?”
+
+## 0:25–1:15 · Follow the values
+
+*Show [Follow the values](../../../assets/illustrations/c-workshop/score-series/edit-13-trace.svg) on @image1. Point out the original file value before accepting the change.*
+
+**Islam** “Three, comma, 72. I'll type the new score again. I can see the proposal now. Position three, 72 going to 33. I'll type Apply.”
+
+**Sammy** “And read the words just before the 33 on that last line. They're a clue to where the new score is at the moment.”
+
+**Islam** “In memory. Oh, so I've changed the copy the program loaded. I haven't actually written anything to the file. Can we check that?”
+
+## 1:15–2:20 · Check the preview
+
+*Show [Check the preview](../../../assets/illustrations/c-workshop/score-series/edit-13-result.svg) on @image1. Enter both lines, then restart and stop at the new preview.*
+
+**Sammy** “Certainly. Keep the text editor open beside the terminal. Open the file again from disk. You'll still see 72. Now start the program once more and see which number it reads.”
+
+**Islam** “Yes, it's reading the original. This time I'll type Cancel. The score in memory is 72 as well. Where would the save go?”
+
+**Sammy** “After we've checked what we want to keep. In a moment we'll write a separate file and open it again. For now, you can practise as many times as you like with the same input.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/13-desk.md) · [Previous episode](176-confirm.md) · [Next episode](178-plan.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we edit the cover together?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we edit the cover together?
 
 **Episode 177** · Target 2:40 · Umicom office
@@ -96,3 +139,5 @@ Load [caption-desk-result.png](../../../assets/illustrations/office-video/captio
 **Sammy.** Good idea. I’d like to see them both before we make a new file. Let’s keep this original somewhere we can refer to it.
 
 [Work through the example](../../../start/computer-to-c/editing/13-desk.md) · [Previous episode](176-confirm.md) · [Next episode](178-plan.md) · [Opening series](index.md)
+
+-->

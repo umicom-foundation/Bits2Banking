@@ -29,11 +29,15 @@ Changing the check state emits a signal. GTK calls the function connected to tha
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/toggle_mean/step-3.svg)
 
+**Does clearing the tick calculate the mean again?**
+
+Both changes can trigger the callback. Follow the test of the active state. Clearing the tick takes the early return before the addition loop.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `g_signal_connect(button, "toggled", G_CALLBACK(update), label);` in `toggle_mean.c`.
-3. Predict the result of this experiment. Check the option, clear it and check it again.
+3. Check the option, clear it and check it again.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -148,4 +152,8 @@ Change just `.wanted = 5` to `.wanted = 2`. Compile and open the window. Both th
 
 [Previous](02-review-click.md) · [Next](04-review-back.md) · [Course contents](index.md) · [Office conversation 767](../../videos/scripts/meet-umicom/767-review-counts.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Check the option, clear it and check it again.
 -->

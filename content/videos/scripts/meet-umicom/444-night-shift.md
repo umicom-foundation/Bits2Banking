@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/444-night-shift.md
 
 PURPOSE:
-Stage the office conversation “Can we check the whole night’s photographs before we print them?”
+Demonstrate the lesson with interval-file.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do I find the first incorrect time in a file?
+
+**Episode 444** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Number the lines
+
+*Islam and Sammy look at `interval-file.c` on the office monitor.*
+
+**Islam** “I can check one pair on the screen. Once I have several pairs in a file I'd like to know exactly which line to open if the program stops.”
+
+**Sammy** “Open minute-pairs.txt in the editor. Number the lines from one. Calculate the first interval on the same day and the second across midnight. Remember that each line describes a separate interval shorter than twenty-four hours.”
+
+## 0:25–1:15 · Check the source lines
+
+*Show [Check the source lines](../../../assets/illustrations/c-workshop/score-series/minute-dial-12-trace.svg) on @image1. Follow the first two lines and predict the result for the third.*
+
+**Islam** “I have forty-five minutes, then sixty. On the last line the times agree, so the answer is zero. It still needs a line of output.”
+
+**Sammy** “We read one complete line, increase the row number and check the pair. A valid row produces one line of output. A bad row prints its number and stops the loop. The program closes the file before returning its status.”
+
+**Islam** “If I see the first result and then a warning, can I assume the rest of the file was all right?”
+
+## 1:15–2:20 · Read the interval report
+
+*Show [Read the interval report](../../../assets/illustrations/c-workshop/score-series/minute-dial-12-result.svg) on @image1. Match each result to the corresponding editor line.*
+
+**Sammy** “Look for the break immediately after the warning. It leaves the loop at the first incorrect line. Which rows did the program actually reach if the warning mentions row two?”
+
+**Islam** “It read the first two. I know nothing yet about the third. I'll correct the second row in a copy and run the program again.”
+
+**Sammy** “Run the same command with minute-error.txt. The first interval still prints. Look for Check row 2 and status one. Compare the second lines in the two files. Which digit would you need to change to correct the minute?”
+
+[Follow the written steps](../../../start/computer-to-c/camera-clock/12-night-shift.md) · [Previous episode](443-confirmed-slip.md) · [Next episode](445-clock-check.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we check the whole night’s photographs before we print them?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we check the whole night’s photographs before we print them?
 
 **Episode 444** · Target 2:15 · Umicom office
@@ -94,3 +137,5 @@ Load [clock-night-shift-result.png](../../../assets/illustrations/office-video/c
 [Work through the example](../../../start/computer-to-c/camera-clock/12-night-shift.md) · [Previous episode](443-confirmed-slip.md) · [Opening series](index.md)
 
 [Next episode · Why have we got three different times in one photograph?](445-clock-check.md)
+
+-->

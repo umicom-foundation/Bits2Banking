@@ -29,16 +29,28 @@ The conversion reads decimal digits and returns a long. The end pointer tells us
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-9.svg)
 
+**Does the ten limit me to ten digits?**
+
+Ten specifies the base. Every place is worth ten times the one to its right. With that base specified, a leading zero doesn’t change the way the remaining digits are read.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `long value = strtol(line, &end, 10);` in `read_scores.c`.
-3. Predict the result of this experiment. Enter 072. Compare the argument 10 with the number of characters you typed.
+3. Enter 072. Compare the argument 10 with the number of characters you typed.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
 
 The base is ten. The value is 72 even with the leading zero.
+
+**How many digits did the conversion actually use?**
+
+Count from the beginning of `072` to the position the end pointer reaches. Three digits were read, even though we normally write the value with just two.
+
+~~~text
+Text = 072     value = 72     end points to the terminator
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 565](../../videos/scripts/meet-umicom/565-two-answers.md)
 
@@ -133,4 +145,8 @@ Run again. Use `West` as the name and `East` as the desk. Both are accepted. Thi
 
 [Previous](08-last-line.md) · [Next](10-copy-count.md) · [Course contents](index.md) · [Office conversation 565](../../videos/scripts/meet-umicom/565-two-answers.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Enter 072. Compare the argument 10 with the number of characters you typed.
 -->

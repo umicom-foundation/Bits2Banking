@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/records/30-csv-empty.md
 
 PURPOSE:
-Count empty fields in a plain row without losing their positions.
+Measure both unquoted fields without discarding empty fields.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,82 @@ LICENCE:
 MIT
 -->
 
+# Keep empty CSV fields visible
+
+Compare `1,0` with `1,`. The first contains a score of zero. The second ends immediately after the separator. We must recognise the missing value before converting the text.
+
+## 1. Count both sides
+
+In this first exercise both fields are unquoted. Check that the line has exactly one comma. The distance from the start to the comma is the left length. The string after the comma supplies the right length.
+
+![Count characters in each field. 1,          1          0](../../../assets/illustrations/c-workshop/score-series/record-30-trace.svg)
+
+## 2. Read `empty-field.c`
+
+Save [empty-field.c](../../../labs/native/score-series/empty-field.c) in the [practice folder](index.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+static void sizes(const char *text)
+{
+    const char *comma = strchr(text, ',');
+    if (!comma || strchr(comma + 1, ',')) {
+        puts("Expected two plain fields");
+        return;
+    }
+    printf("[%s] Left: %td  Right: %zu\n", text, comma - text,
+           strlen(comma + 1));
+}
+
+int main(void)
+{
+    sizes("1,72");
+    sizes("1,");
+    sizes(",72");
+    sizes(",");
+    return 0;
+}
+```
+
+A delimiter at the beginning leaves the first field empty. One at the end leaves the second field empty. With the comma alone there are two fields of length zero.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `empty-field.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra empty-field.c -o empty-field.exe
+.\empty-field.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra empty-field.c -o empty-field
+./empty-field
+echo $?
+```
+
+![Keep the empty field. \[1,\] Left: 1  Right: 0](../../../assets/illustrations/c-workshop/score-series/record-30-result.svg)
+
+Change `"1,"` to `"1,0"`. The right length becomes one. Add a second comma and observe the refusal. We need a different rule before we can handle a comma inside quotes.
+
+[Practice guide](../../../simple-steps/check-csv-captions.md) · [File and compiler reference](../../../wiki/picture-records.md)
+
+[Previous](29-csv-header.md) · [Episode 146](../../../videos/scripts/meet-umicom/146-empty-column.md) · [Next](31-csv-comma.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Count empty fields in a plain row without losing their positions.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Keep the place of an empty field
 
 The editor hasn’t entered a title for picture 5. If we drop every empty value, how will we tell the difference between a missing ID and a missing caption?
@@ -79,3 +155,5 @@ Try `show(",");` inside `main`. Expect two empty fields. This demonstration is f
 [Previous](29-csv-header.md) · [Next · Does this comma start another column?](31-csv-comma.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 146](../../../videos/scripts/meet-umicom/146-empty-column.md) · [Picture record reference](../../../wiki/picture-records.md)
+
+-->

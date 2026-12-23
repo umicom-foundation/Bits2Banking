@@ -29,11 +29,15 @@ The temporary stream remains available through its pointer until closed.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_fields/step-1.svg)
 
+**What filename should I look for afterwards?**
+
+The library opens a temporary file for reading and writing. We work through the stream returned by the call. Check it succeeded first. Closing this stream removes the temporary file.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `FILE *f = tmpfile();` in `text_fields.c`.
-3. Predict the result of this experiment. Identify the pointer used for each operation.
+3. Identify the pointer used for each operation.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -122,4 +126,8 @@ In the C listing only, change `visitors.txt` in both `fopen` and `perror` to a f
 
 [Previous](00-practice.md) · [Next](02-number-list.md) · [Course contents](index.md) · [Office conversation 581](../../videos/scripts/meet-umicom/581-open-list.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Identify the pointer used for each operation.
 -->

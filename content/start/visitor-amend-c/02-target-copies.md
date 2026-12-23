@@ -29,11 +29,15 @@ The outer braces initialise the structure. The inner braces supply the three val
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_array/step-2.svg)
 
+**Which brace belongs to the array?**
+
+The outside pair encloses the structure’s members. The inside pair supplies the elements of its array member. Read the last value by selecting that member and then element two.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const struct Scores original = {{72, 73, 33}};` in `copy_array.c`.
-3. Predict the result of this experiment. Point to the last number in the initialiser. Write the full expression that will read it later.
+3. Point to the last number in the initialiser. Write the full expression that will read it later.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -128,4 +132,8 @@ Change `"5"` to `"2"` in the function call. Keep the requested quantity at four.
 
 [Previous](01-copy-request.md) · [Next](03-equal-total.md) · [Course contents](index.md) · [Office conversation 702](../../videos/scripts/meet-umicom/702-target-copies.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Point to the last number in the initialiser. Write the full expression that will read it later.
 -->

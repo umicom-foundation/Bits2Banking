@@ -37,13 +37,15 @@ MIT
         if (a[mid] < key) lo = mid + 1;
 ~~~
 
-**Sammy** “The probes visit indices 3, 5 and 4.”
+**Adam** “Does the search begin at a different place for the largest number?”
+
+**Sammy** “The initial bounds are the same in both runs. Compare the first position printed, then trace how the first comparison sends the two searches in opposite directions.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Run with 1 and then 500.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use one row for the sorted array and another for the indices. Mark the excluded upper bound just beyond the remaining candidates.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “A different path may mean you used an inclusive upper bound.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/08-lookup-name.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-index-c/08-lookup-name.md) on screen.*
+
+[Work through the example](../../../start/visitor-index-c/08-lookup-name.md) · [Previous episode](643-check-directory.md) · [Next episode](645-start-of-name.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,12 @@ Stage the office conversation “Can I look up the next visitor without opening 
 
 [Next episode · I typed Ali. Why did Alina disappear?](645-start-of-name.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The probes visit indices 3, 5 and 4.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/08-lookup-name.md) on screen.*
 -->

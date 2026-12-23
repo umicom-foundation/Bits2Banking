@@ -29,11 +29,15 @@ The shell can group text into one argument. Quotes used for grouping are removed
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_arguments/step-5.svg)
 
+**Will the quotation marks appear inside the argument?**
+
+The shell uses those quotes to keep the space in a single argument. In this example the quotes themselves are removed. Check how many result lines you get.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const char *s = argv[i];` in `show_arguments.c`.
-3. Predict the result of this experiment. Use 'hello, world' as one quoted argument.
+3. Use 'hello, world' as one quoted argument.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -128,4 +132,8 @@ Try a name that isn't present in the folder. You should see the file name and th
 
 [Previous](04-desk-read.md) · [Next](06-desk-many.md) · [Course contents](index.md) · [Office conversation 785](../../videos/scripts/meet-umicom/785-desk-lines.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use 'hello, world' as one quoted argument.
 -->

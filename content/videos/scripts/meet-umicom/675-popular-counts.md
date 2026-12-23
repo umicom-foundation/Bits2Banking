@@ -37,21 +37,25 @@ MIT
         if (frequency[value] != 0)
 ~~~
 
-**Sammy** “Put one mark beside the score for each occurrence in the input. Read the marks back in increasing order of score.”
+**Islam** “Did the program sort the input when I wasn’t looking?”
+
+**Sammy** “Follow the variable in the printing loop. It visits possible scores in increasing order and looks up the count at each position. The original input stays in its original order.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Exchange the first and last distinct input values.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, put the input row above the counter array. Use separate pointers for the input position and the counter selected by that value.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The printed order stays 33, 72, 73.”
 
-**Sammy** “Here’s a question for the next step. Why are most counters invisible?”
+*Next question on @image1 · Why are most counters invisible?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/07-popular-counts.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-counts-c/07-popular-counts.md) on screen.*
+
+[Work through the example](../../../start/visitor-counts-c/07-popular-counts.md) · [Previous episode](674-mean-badges.md) · [Next episode](676-correct-quantity.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Who chose the most popular quantity?”
 
 [Work through the example](../../../start/visitor-counts-c/07-popular-counts.md) · [Previous episode](674-mean-badges.md) · [Next episode](676-correct-quantity.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Put one mark beside the score for each occurrence in the input. Read the marks back in increasing order of score.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/07-popular-counts.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why are most counters invisible?”
 -->

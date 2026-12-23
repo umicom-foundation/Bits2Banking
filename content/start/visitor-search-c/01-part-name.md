@@ -29,11 +29,15 @@ Spaces and punctuation occupy positions too.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/substring/step-1.svg)
 
+**Do I count the comma and space as well?**
+
+Give the comma position five and the space position six. The next character is w at seven. In this example every displayed character occupies one byte.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const char text[] = "hello, world";` in `substring.c`.
-3. Predict the result of this experiment. Number the characters from zero.
+3. Number the characters from zero.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -122,4 +126,8 @@ Change only `part` to `Islam Ali` and build again. Both answers should be yes. T
 
 [Previous](00-practice.md) · [Next](02-empty-search.md) · [Course contents](index.md) · [Office conversation 597](../../videos/scripts/meet-umicom/597-part-name.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Number the characters from zero.
 -->

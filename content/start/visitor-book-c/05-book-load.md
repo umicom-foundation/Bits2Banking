@@ -29,11 +29,15 @@ The conversion writes value only on success. Logical OR stops after a failed con
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_array/step-5.svg)
 
+**What stops us comparing a value that was never assigned?**
+
+The conversion result is checked first. When the expected assignment didn’t happen, the left side of the condition is true. C skips the comparison with the uninitialised variable.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `int value;` in `save_array.c`.
-3. Predict the result of this experiment. In the original program change the write loop bound to i + 1 \< n and run in a new folder.
+3. In the original program change the write loop bound to i + 1 \< n and run in a new folder.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -121,4 +125,8 @@ In a copy of the program use a filename you know is absent. Rebuild and run it. 
 
 [Previous](04-book-step.md) · [Next](06-book-check.md) · [Course contents](index.md) · [Office conversation 857](../../videos/scripts/meet-umicom/857-book-load.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. In the original program change the write loop bound to i + 1 \< n and run in a new folder.
 -->

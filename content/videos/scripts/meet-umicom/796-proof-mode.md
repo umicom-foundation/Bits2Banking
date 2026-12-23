@@ -37,13 +37,15 @@ MIT
 }
 ~~~
 
-**Sammy** “The two checks answer separate questions. An ordered result can still lose a value.”
+**Adam** “Do I count the order check in that total?”
+
+**Sammy** “Count just the element comparisons in the frequency function. Each key causes two full scans when everything matches. Multiply the number of keys by the combined length of those scans.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Count the element comparisons in frequency for the seven matching elements.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, place the input above the proposed result. Mark neighbouring pairs for the order check and occurrences for the count check.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If both flags change, put the original output array back before changing just one position.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/08-proof-mode.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-verify-c/08-proof-mode.md) on screen.*
+
+[Work through the example](../../../start/visitor-verify-c/08-proof-mode.md) · [Previous episode](795-proof-position.md) · [Next episode](797-five-refused.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,12 @@ Stage the office conversation “What does the extra word in the command change?
 
 [Next episode · The program ran. Why does it say FAIL?](797-five-refused.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The two checks answer separate questions. An ordered result can still lose a value.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/08-proof-mode.md) on screen.*
 -->

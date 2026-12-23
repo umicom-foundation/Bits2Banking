@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/555-prepare-gtk.md
 
 PURPOSE:
-Stage the office conversation “If GCC already works, why do we need another tool?”
+Demonstrate Prepare GTK 4 for a window with the same commands and screen details as the written steps.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,56 @@ LICENCE:
 MIT
 -->
 
+# How does GCC find GTK 4?
+
+**Episode 555** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · From terminal to window
+
+**Islam** “Sammy, we’ve already got a compiler. Why do we need to install something else just to put a message in a window?”
+
+**Sammy** “Think about what we’d like to put in that window. We need some text and a button. GTK provides both. We’re going to use the code it already supplies. First we need to tell GCC where to find it.”
+
+## 0:25–1:15 · Compare the two paths
+
+*Show [The two UCRT64 applications](../../../assets/illustrations/first-programs/tools-together.png) on @image1. Read the containing folders, then show the GTK version in PowerShell.*
+
+**Islam** “I’ve installed the packages in UCRT64. When I come back to PowerShell, which one do I look for?”
+
+**Sammy** “Look for gcc and a second program called pkg-config. I’ll cover up the filenames for a moment. What can you tell me about the rest of the two lines?”
+
+~~~powershell
+Get-Command gcc,pkg-config -CommandType Application | Format-List Source
+~~~
+
+## 1:15–2:20 · Check the libraries
+
+*Show [Check the programs before the package](../../../assets/illustrations/first-programs/gtk-which-tool.png) on @image1. Follow each check down the screen, then type the GLib version check in the same window.*
+
+**Islam** “They’re in the same bin folder under ucrt64. So if I can see those two names, I’m ready?”
+
+**Sammy** “One more check. Ask pkg-config which version of GTK it can find. You want a version beginning with four. Now ask about GLib. We’re going to use an option that became available in version two point seventy-four.”
+
+~~~powershell
+pkg-config --modversion gtk4
+pkg-config --modversion glib-2.0
+~~~
+
+**Islam** “Why does that second command end in two point zero if I need two point seventy-four?”
+
+**Sammy** “That’s part of the name you ask for. Read the answer underneath for the installed version. Once you’ve checked both, ask for the compiler options. You’ll see the folders GCC needs when it reads the first line of our program.”
+
+[Work through the example](../../../start/first-workspace/07-prepare-gtk.md) · [Previous episode](554-compiler-messages.md) · [Next episode](556-visitor-window.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “If GCC already works, why do we need another tool?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # If GCC already works, why do we need another tool?
 
 **Episode 555** · Target 2:08 · Umicom office
@@ -68,3 +118,5 @@ MIT
 **Sammy.** Yes. Draw me a quick sketch of where you’d like it and we’ll build that next.
 
 [Work through the example](../../../start/first-workspace/07-prepare-gtk.md) · [Previous episode](554-compiler-messages.md) · [Next episode](556-visitor-window.md) · [Opening series](index.md)
+
+-->

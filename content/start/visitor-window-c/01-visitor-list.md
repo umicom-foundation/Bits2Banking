@@ -29,11 +29,15 @@ The application coordinates startup and handles activation.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_score/step-1.svg)
 
+**Is app the window that I see?**
+
+Find the call in main. It creates the application first. We pass that application to another function which creates the visible window. The two objects have different jobs.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `GtkApplication *app = gtk_application_new(` in `show_score.c`.
-3. Predict the result of this experiment. Find its declaration in main.
+3. Find its declaration in main.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -136,4 +140,8 @@ Add `add_name(list, "Sara");` just before `add_reply`. Recompile. How many names
 
 [Previous](00-practice.md) · [Next](02-row-action.md) · [Course contents](index.md) · [Office conversation 621](../../videos/scripts/meet-umicom/621-visitor-list.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Find its declaration in main.
 -->

@@ -29,11 +29,15 @@ A final flush can fail even after the writes appeared successful.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/write_table/step-7.svg)
 
+**How can a write appear to succeed and the close fail?**
+
+Some text may be held in a buffer. Closing the stream can be the point where a problem sending that text is reported. A failed close must still change the result.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `if (fclose(f) != 0) ok = 0;` in `write_table.c`.
-3. Predict the result of this experiment. Find both places where ok can become zero.
+3. Find both places where ok can become zero.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -145,4 +149,8 @@ Run it again and type `SAVE` in capitals. Expect `No change saved.` Type `save` 
 
 [Previous](06-compare-slips.md) · [Next](08-verify-copy.md) · [Course contents](index.md) · [Office conversation 683](../../videos/scripts/meet-umicom/683-confirm-copy.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Find both places where ok can become zero.
 -->

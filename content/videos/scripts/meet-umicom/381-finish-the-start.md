@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/381-finish-the-start.md
 
 PURPOSE:
-Stage the office conversation “How much of the name can you finish for me?”
+Demonstrate the lesson with common-start.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can the program finish typing for me?
+
+**Episode 381** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Compare the matches together
+
+*Islam and Sammy look at `common-start.c` on the office monitor.*
+
+**Islam** “I've only entered p. I'd like the program to help me finish the name, but I don't want it choosing the wrong statement.”
+
+**Sammy** “Start with the names prompt and printf. Keep each letter that agrees in the same position in both names. When you reach the first difference, stop. How much can we fill in without choosing for you?”
+
+## 0:25–1:15 · Stop before the first difference
+
+*Show [Stop before the first difference](../../../assets/illustrations/c-workshop/score-series/fragment-29-trace.svg) on @image1. Underline only the letters that agree in position.*
+
+**Islam** “I typed the p myself. It can add an r for me. After that I'd have to decide between o and i.”
+
+**Sammy** “common begins with the length of the first match. Each later name can shorten that length. The inner loop counts the positions that still agree. The final precision is safe to convert to int because a label has at most eight letters.”
+
+**Islam** “Why start with the whole first name when we already know I'm only asking about one letter?”
+
+## 1:15–2:20 · Complete one extra letter
+
+*Show [Complete one extra letter](../../../assets/illustrations/c-workshop/score-series/fragment-29-result.svg) on @image1. Reveal the r and leave the third character undecided.*
+
+**Sammy** “At the start the first name is the longest possible answer. Another name can rule letters out. If a third name comes along, can it bring a letter back that the first two disagreed about?”
+
+**Islam** “No. Even if it agrees with one of them, the other name would still be different.”
+
+**Sammy** “Search for pro instead. With only one match the shared part is the whole name prompt. Then try av. With no matches the function returns zero and the program prints no completion.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/29-finish-the-start.md) · [Previous episode](380-one-more-letter.md) · [Next episode](382-sort-the-menu.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How much of the name can you finish for me?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How much of the name can you finish for me?
 
 **Episode 381** · Target 2:07 · Umicom office
@@ -88,3 +131,5 @@ Load [find-finish-the-start-result.png](../../../assets/illustrations/office-vid
 **Sammy.** That sounds like a better arrangement. Let’s keep the photograph where it is until you’ve made your choice.
 
 [Work through the example](../../../start/computer-to-c/partial-names/29-finish-the-start.md) · [Previous episode](380-one-more-letter.md) · [Next episode](382-sort-the-menu.md) · [Opening series](index.md)
+
+-->

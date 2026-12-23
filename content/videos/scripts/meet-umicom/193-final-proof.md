@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/193-final-proof.md
 
 PURPOSE:
-Stage the office conversation “Which four pictures are we sending to the printer?”
+Show how to write a combined file after checking every position with merge-to-file.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What stops an unresolved score reaching the output file?
+
+**Episode 193** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Locate the first possible write
+
+*Sara and Sammy look at `merge-to-file.c` on the office monitor.*
+
+**Sara** “Sammy, if there's a difference right at the end of the file that we can't settle, will the program already have written the first few rows?”
+
+**Sammy** “Let's find the line that creates the new file. Follow the loop all the way down. Is that call inside the loop or underneath it?”
+
+## 0:25–1:15 · Trace the first position
+
+*Show [Trace the first position](../../../assets/illustrations/c-workshop/score-series/edit-31-trace.svg) on @image1. Follow the first position from the current file to the decision.*
+
+**Sara** “Underneath. So we have to get through every position first. I can see one of the conditions takes us straight out of the program.”
+
+**Sammy** “That's the one we're going to try. First use the reordered file. There are no competing changes in that version. What do you see when the program finishes?”
+
+**Sara** “Checked combined.csv. I'll try the other version now and give it a different output name. It says Review position three. There's no new file in the folder.”
+
+## 1:15–2:20 · Compare the two runs
+
+*Show [Compare the two runs](../../../assets/illustrations/c-workshop/score-series/edit-31-result.svg) on @image1. Trace the early return and leave the second filename visible.*
+
+**Sammy** “Look at the readings for that position. The original says 72. We've got 73 in the current file and 33 coming in. Which line prevented us reaching the save?”
+
+**Sara** “The return just after the message. So if the same thing happened on the very last row, we'd still come out before opening the new file.”
+
+**Sammy** “Exactly. That's why we kept the draft in memory. And the first file you created is still there. Open it separately and check the order as well as that first score.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/31-final-proof.md) · [Previous episode](192-review-cases.md) · [Next episode](194-page-number.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which four pictures are we sending to the printer?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which four pictures are we sending to the printer?
 
 **Episode 193** · Target 2:34 · Umicom office
@@ -98,3 +141,5 @@ Load [caption-final-proof-result.png](../../../assets/illustrations/office-video
 [Work through the example](../../../start/computer-to-c/editing/31-final-proof.md) · [Previous episode](192-review-cases.md) · [Opening series](index.md)
 
 [Next episode · Which photograph is on page four?](194-page-number.md)
+
+-->

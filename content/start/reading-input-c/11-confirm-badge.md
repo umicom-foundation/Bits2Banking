@@ -29,16 +29,28 @@ An integer conversion stops at the first unrecognised character. The program che
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-11.svg)
 
+**Why refuse the number if the first two digits were valid?**
+
+The conversion can finish before the text ends. Read the character where it stopped. A decimal point or a trailing space fails this program’s requirement that the entire line be consumed.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (line == end || *end != '\0' || errno == ERANGE ||` in `read_scores.c`.
-3. Predict the result of this experiment. Enter 72.5 and then 72 followed by a space.
+3. Enter 72.5 and then 72 followed by a space.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
 
 Both answers leave text behind and are refused. Leading white space is accepted.
+
+**Can you show me exactly where it stopped?**
+
+Count two places from the start of `72.5`. That puts the end pointer on the full stop. With a space after `72`, the pointer lands on that space.
+
+~~~text
+Input = 72.5     converted part = 72     unread part = .5
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 567](../../videos/scripts/meet-umicom/567-confirm-badge.md)
 
@@ -127,4 +139,8 @@ Try `Y` followed by a space. Then try just `Y`. Which was accepted? Decide how y
 
 [Previous](10-copy-count.md) · [Next](12-revise-badge.md) · [Course contents](index.md) · [Office conversation 567](../../videos/scripts/meet-umicom/567-confirm-badge.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Enter 72.5 and then 72 followed by a space.
 -->

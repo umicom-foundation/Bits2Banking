@@ -29,11 +29,15 @@ The score is an integer before it becomes text.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_score/step-4.svg)
 
+**If I change this integer, do I have to edit the label too?**
+
+Trace the value forward. The formatting call reads the integer each time the window is created. Save, rebuild and start the new program to see the changed number.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `const int score = 72;` in `show_score.c`.
-3. Predict the result of this experiment. Change 72 to 73.
+3. Change 72 to 73.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -147,4 +151,8 @@ Paste `Ali Hassan` into the field. The whole name should appear between brackets
 
 [Previous](03-row-details.md) · [Next](05-live-results.md) · [Course contents](index.md) · [Office conversation 624](../../videos/scripts/meet-umicom/624-query-change.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change 72 to 73.
 -->

@@ -37,13 +37,15 @@ MIT
     }
 ~~~
 
-**Sammy** “HI! has three bytes and BYE! has four in ASCII.”
+**Adam** “Why are there two different number conversions on this line?”
+
+**Sammy** “The loop index is an int. The length function returns size_t. Match each conversion to its own argument even when both numbers on the screen look small.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Run with 'BYE!' first and 'HI!' second. Match each index to its length.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the exact command before pressing Enter. Match each argument to one printed row and keep spaces inside the brackets visible.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the shell interprets punctuation, copy the straight single quotes around the arguments.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/08-desk-cases.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-command-c/08-desk-cases.md) on screen.*
+
+[Work through the example](../../../start/visitor-command-c/08-desk-cases.md) · [Previous episode](787-desk-predict.md) · [Next episode](789-proof-size.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,12 @@ Stage the office conversation “What if I give the right files in the wrong ord
 
 [Next episode · How did the wrong file pass?](789-proof-size.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “HI! has three bytes and BYE! has four in ASCII.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/08-desk-cases.md) on screen.*
 -->

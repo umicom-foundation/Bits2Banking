@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/534-reverse-the-proof.md
 
 PURPOSE:
-Stage the office conversation “What changes if I swap the files?”
+Demonstrate the lesson with check-both-orders.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does the first difference move when the inputs change sides?
+
+**Episode 534** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Trace the shorter input first
+
+*Islam and Sammy look at `check-both-orders.c` on the office monitor.*
+
+**Islam** “When I reverse the inputs to a string comparison the sign can change. Does our column number change as well?”
+
+**Sammy** “Let's find out by looking at the text first. Cover everything after the word Nested. Up to that point the characters agree. Does exchanging the two lines change any of those pairs?”
+
+## 0:25–1:15 · Look at the first unequal byte
+
+*Show [Look at the first unequal byte](../../../assets/illustrations/c-workshop/score-series/reader-check-06-trace.svg) on @image1. Place a marker after the word Nested and keep it fixed.*
+
+**Islam** “No. If I uncover the next position I get a space on one side and the end on the other. When I reverse them they've just changed places.”
+
+**Sammy** “Exactly. The order can affect which string comes first when you sort them. Here we're asking where they first disagree. That position stays the same. Now take a look at the return statement. Why do you think there are two checks?”
+
+**Islam** “One compares the two answers. The other says the forward answer must be eleven. If the function gave me seven both times we'd still have a problem.”
+
+## 1:15–2:20 · Read the two positions
+
+*Show [Read the two positions](../../../assets/illustrations/c-workshop/score-series/reader-check-06-result.svg) on @image1. Exchange the two strings without moving the marker.*
+
+**Sammy** “Try a different pair. Keep the whole title this time and change the first letter of loops to a capital in the second string. Leave the expectation at eleven for the moment.”
+
+**Islam** “I'm going to get twelve in both directions. They'll match each other, but the result won't match my original answer.”
+
+**Sammy** “Run it and check the status. Then correct the expectation for the new pair. You've just seen why a known answer and a check in both directions complement each other.”
+
+[Follow the written steps](../../../start/computer-to-c/line-tests/06-reverse-the-proof.md) · [Previous episode](533-proof-expectations.md) · [Next episode](535-tab-at-the-desk.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What changes if I swap the files?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What changes if I swap the files?
 
 **Episode 534** · Target 2:13 · Umicom office
@@ -88,3 +131,5 @@ Load [checks-reverse-the-proof-result.png](../../../assets/illustrations/office-
 **Sammy.** Try giving both calls the first set of answers. You’ll know where to look.
 
 [Work through the example](../../../start/computer-to-c/line-tests/06-reverse-the-proof.md) · [Previous episode](533-proof-expectations.md) · [Next episode](535-tab-at-the-desk.md) · [Opening series](index.md)
+
+-->

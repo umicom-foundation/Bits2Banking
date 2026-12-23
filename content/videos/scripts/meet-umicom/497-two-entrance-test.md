@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/497-two-entrance-test.md
 
 PURPOSE:
-Stage the office conversation “Can I test two different photos with the same caption?”
+Demonstrate the lesson with check-key-edit.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can identical titles hide a change of key?
+
+**Episode 497** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Isolate the number
+
+*Sara and Sammy look at `check-key-edit.c` on the office monitor.*
+
+**Sara** “This time I've left the title exactly as it was and changed only the number. If the words are identical, will the program notice?”
+
+**Sammy** “Find lesson 50 in the extract. In a working copy give that entry the number 49 but keep the switch title. This is a deliberate error. In the full course lesson 49 is The break Statement. Which number has disappeared from our copy?”
+
+## 0:25–1:15 · Hold the words constant
+
+*Show [Hold the words constant](../../../assets/illustrations/c-workshop/score-series/outline-test-05-trace.svg) on @image1. Emphasise that the second pair is deliberately incorrect.*
+
+**Sara** “Fifty has gone. Forty-nine has appeared where it wasn't before. I can see two differences even though I only changed one number.”
+
+**Sammy** “The first search can no longer find 50. The reverse search finds 49 only in the changed list. A changed title is counted only when a number exists on both sides. This example changes a key, so that count stays zero.”
+
+**Sara** “Why doesn't the program say that the title of forty-nine is wrong? We know it should be the break statement.”
+
+## 1:15–2:20 · Check both directions
+
+*Show [Check both directions](../../../assets/illustrations/c-workshop/score-series/outline-test-05-result.svg) on @image1. Trace the missing number first and the extra number second.*
+
+**Sammy** “Which reference did we give it? Check the four entries in our extract. Is there a title for forty-nine anywhere in that list?”
+
+**Sara** “No. It knows forty-nine is extra in this comparison. I would have to include the full course reference to check what title belongs to it.”
+
+**Sammy** “Restore the original number and shorten the title instead. Predict the three counts using the previous exercise. The test for a changed number should fail now. Put the number change back to repeat the intended check.”
+
+[Follow the written steps](../../../start/computer-to-c/caption-tests/05-two-entrance-test.md) · [Previous episode](496-one-word-change.md) · [Next episode](498-turn-the-pair.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I test two different photos with the same caption?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I test two different photos with the same caption?
 
 **Episode 497** · Target 2:09 · Umicom office
@@ -92,3 +135,5 @@ Load [test-two-entrance-test-result.png](../../../assets/illustrations/office-vi
 **Sara.** Run this again. If it says the pictures agree, you’ve got the same problem back.
 
 [Work through the example](../../../start/computer-to-c/caption-tests/05-two-entrance-test.md) · [Previous episode](496-one-word-change.md) · [Next episode](498-turn-the-pair.md) · [Opening series](index.md)
+
+-->

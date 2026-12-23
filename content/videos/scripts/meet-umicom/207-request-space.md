@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/207-request-space.md
 
 PURPOSE:
-Stage the office conversation “What if we don’t know the size until the file arrives?”
+Show how to request space while the program runs with allocate-four.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do we know whether malloc gave us any memory?
+
+**Episode 207** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read the allocation expression
+
+*Islam and Sammy look at `allocate-four.c` on the office monitor.*
+
+**Islam** “Sammy, the last example worked. Why would I ask for memory while the program's running when I could just put four in the declaration?”
+
+**Sammy** “If you know you'll always need four, you can do exactly that. Suppose you only find out how many results there are when you read the file. Let's see how the request works with a number we already know.”
+
+## 0:25–1:15 · Follow the returned pointer
+
+*Show [Follow the returned pointer](../../../assets/illustrations/c-workshop/score-series/grow-07-trace.svg) on @image1. Pause on the check immediately after malloc.*
+
+**Islam** “I can see the four. And next to it you've got the size of one record. Is that because the function wants the number of bytes?”
+
+**Sammy** “Exactly. We multiply the two. Now look at the answer we get back. If the request succeeds, we have an address we can use. What do you think we're checking on the very next line?”
+
+**Islam** “Whether we actually got that memory. If we didn't, we shouldn't try to put the first score there.”
+
+## 1:15–2:20 · Inspect the last element
+
+*Show [Inspect the last element](../../../assets/illustrations/c-workshop/score-series/grow-07-result.svg) on @image1. Trace both paths to free before finishing the example.*
+
+**Sammy** “That's right. If it worked, we'll copy the three records and check the fourth. Follow the two ways out from there. Can you see what they have in common?”
+
+**Islam** “They both call free. Even the one where the last score turns out to be wrong. I might have missed that one.”
+
+**Sammy** “It's easy to miss. Once you've finished with the allocation, give it back. Let's put a valid score in again and check that last record before we finish.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/07-request-space.md) · [Previous episode](206-larger-proof.md) · [Next episode](208-measure-room.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if we don’t know the size until the file arrives?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if we don’t know the size until the file arrives?
 
 **Episode 207** · Target 2:25 · Umicom office
@@ -98,3 +141,5 @@ Load [album-request-space-result.png](../../../assets/illustrations/office-video
 **Islam.** Five again. I’ll try it.
 
 [Work through the example](../../../start/computer-to-c/growing/07-request-space.md) · [Previous episode](206-larger-proof.md) · [Next episode](208-measure-room.md) · [Opening series](index.md)
+
+-->

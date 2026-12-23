@@ -29,11 +29,15 @@ For three elements the final valid index is two. The count is the first position
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/validate_index/step-7.svg)
 
+**Why is the comparison greater than or equal to the count?**
+
+The count tells us how many elements exist. The last valid index is one less. Equality already puts us just outside the array.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `(unsigned long)pos >= sizeof scores / sizeof scores[0]) {` in `validate_index.c`.
-3. Predict the result of this experiment. Compare arguments 2 and 3.
+3. Compare arguments 2 and 3.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ Run again. Type `Yes`, then `yes` with a space after the s, then `yes` alone. On
 
 [Previous](06-read-conflict.md) · [Next](08-confirm-phone.md) · [Course contents](index.md) · [Office conversation 755](../../videos/scripts/meet-umicom/755-exact-yes.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Compare arguments 2 and 3.
 -->

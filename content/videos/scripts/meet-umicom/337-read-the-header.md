@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/337-read-the-header.md
 
 PURPOSE:
-Stage the office conversation “Which desk sent me this list?”
+Show how to read the source name before using a list with names-header.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do we know which version line 10 belongs to?
+
+**Episode 337** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Check the first line
+
+*Islam and Sammy look at `names-header.c` on the office monitor.*
+
+**Islam** “Sammy, have a look at these two files. They've both got sum on nine and average on ten. As far as I can see they're exactly the same.”
+
+**Sammy** “Cover up the two entries for a second. Read the very first line of each file. Which version of the program does the one on the right refer to?”
+
+## 0:25–1:15 · Compare the two headers
+
+*Show [Compare the two headers](../../../assets/illustrations/c-workshop/score-series/named-25-trace.svg) on @image1. Cover the matching entries and read the filenames at the top.*
+
+**Islam** “The one after the edit. That's where we put an empty line above the addition. Oh, ten would take me to the sum in that version.”
+
+**Sammy** “Exactly. This time we're keeping numbers for one particular listing. Let's agree to put the name of that listing at the top. What do you want the reader to check first?”
+
+**Islam** “I'd want it to check we're talking about the same file before it starts giving me line numbers. What does it do with the second list?”
+
+## 1:15–2:20 · Check the first physical row
+
+*Show [Check the first physical row](../../../assets/illustrations/c-workshop/score-series/named-25-result.svg) on @image1. Point to the count for the first file and the failed header for the second.*
+
+**Sammy** “Read the reply. Check row one. It's stopped at the header. We haven't even tried to use the sum or the average yet.”
+
+**Islam** “Suppose I edited the original and saved it under the same name. The words at the top would still agree. Would this check catch that?”
+
+**Sammy** “No. That's a limit of using a name. Keep the original unchanged. We'll come back to this and compare the actual statements when we open a shorter version.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/25-read-the-header.md) · [Previous episode](336-two-requests.md) · [Next episode](338-problem-line.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which desk sent me this list?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which desk sent me this list?
 
 **Episode 337** · Target 2:14 · Umicom office
@@ -84,3 +127,5 @@ Load [names-read-the-header-result.png](../../../assets/illustrations/office-vid
 **Islam.** Before we do, I’m going to put these two back in their own folders. I’d rather find the right picture the first time.
 
 [Work through the example](../../../start/computer-to-c/named-marks/25-read-the-header.md) · [Previous episode](336-two-requests.md) · [Next episode](338-problem-line.md) · [Opening series](index.md)
+
+-->

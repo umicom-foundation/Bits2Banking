@@ -37,21 +37,25 @@ MIT
     if (found == NULL) {
 ~~~
 
-**Sammy** “If the first search fails, stop before subtracting pointers.”
+**Sara** “Could I print the pointer as though it were the index?”
+
+**Sammy** “It identifies a location. To get a position relative to the beginning, subtract the pointer to the start of this array once you know the search succeeded.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Mark the character that found refers to. Read the text from that point to the end.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show a single row of characters with zero-based positions. Keep the first and last matches on that same row and leave absent matches unmarked.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The pointer starts at the o in hello. It still has access to the following comma and space.”
 
-**Sammy** “Here’s a question for the next step. What if the character is absent?”
+*Next question on @image1 · What if the character is absent?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-results-c/03-choose-row.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-results-c/03-choose-row.md) on screen.*
+
+[Work through the example](../../../start/visitor-results-c/03-choose-row.md) · [Previous episode](614-save-positions.md) · [Next episode](616-replace-results.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “What exactly do you want me to type?”
 
 [Work through the example](../../../start/visitor-results-c/03-choose-row.md) · [Previous episode](614-save-positions.md) · [Next episode](616-replace-results.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the first search fails, stop before subtracting pointers.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-results-c/03-choose-row.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What if the character is absent?”
 -->

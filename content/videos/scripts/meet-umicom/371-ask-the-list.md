@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/371-ask-the-list.md
 
 PURPOSE:
-Stage the office conversation “Can I type the next search myself?”
+Demonstrate the lesson with ask-fragment.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I change the search without recompiling?
+
+**Episode 371** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Prepare a keyboard request
+
+*Islam and Sammy look at `ask-fragment.c` on the office monitor.*
+
+**Islam** “Every time we change the word we're looking for, we save the program and compile it again. Can I just type the letters when it runs?”
+
+**Sammy** “Save the two names in the program as before. This time leave the request out of the source. When you see Search term?, type PUT and press Enter. Which names do you expect to see?”
+
+## 0:25–1:15 · Enter a term in the terminal
+
+*Show [Enter a term in the terminal](../../../assets/illustrations/c-workshop/score-series/fragment-19-trace.svg) on @image1. Type PUT without changing the saved file.*
+
+**Islam** “I'd expect input and output. I'm using capital letters this time to see whether our earlier conversion is actually being used.”
+
+**Sammy** “read_line reads into the text array. We check its result before using that text. Then search_key prepares a lowercase key. Only after both steps succeed do we ask for matching names and display their row numbers.”
+
+**Islam** “Where does the program put the uppercase letters? I can see two different arrays near the top.”
+
+## 1:15–2:20 · Compare the two names
+
+*Show [Compare the two names](../../../assets/illustrations/c-workshop/score-series/fragment-19-result.svg) on @image1. Point to the row numbers and the final total.*
+
+**Sammy** “One holds the line you typed. The other receives the checked key. Put a finger on the argument passed to the search. Which version does it receive?”
+
+**Islam** “It gets the lowercase one. Now I can try the same program with another word without opening my editor again.”
+
+**Sammy** “Run the same executable again and type out. Expect one result. Next enter in put. The program reports No usable term and returns one. A valid search with no match prints a count of zero instead.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/19-ask-the-list.md) · [Previous episode](370-two-labels-one-photo.md) · [Next episode](372-choose-a-line.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I type the next search myself?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I type the next search myself?
 
 **Episode 371** · Target 2:09 · Umicom office
@@ -88,3 +131,5 @@ Load [find-ask-the-list-result.png](../../../assets/illustrations/office-video/f
 **Sammy.** I’ll leave the chair here for you.
 
 [Work through the example](../../../start/computer-to-c/partial-names/19-ask-the-list.md) · [Previous episode](370-two-labels-one-photo.md) · [Next episode](372-choose-a-line.md) · [Opening series](index.md)
+
+-->

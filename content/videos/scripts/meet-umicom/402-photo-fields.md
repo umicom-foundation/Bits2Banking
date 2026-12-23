@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/402-photo-fields.md
 
 PURPOSE:
-Stage the office conversation “Can we keep the number and the date together?”
+Demonstrate the lesson with calendar-value.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I pass a complete date to a function?
+
+**Episode 402** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Group the related fields
+
+*Adam and Sammy look at `calendar-value.c` on the office monitor.*
+
+**Adam** “I have three variables for one date. Now I've got another date to show. Do I have to pass six separate numbers to the display function?”
+
+**Sammy** “Read the declaration of struct date from left to right. It lists the year, month and day in that order. Write the values for 4 July 2024 underneath those names. Make a separate row for 27 February 2026.”
+
+## 0:25–1:15 · Place each value under its member
+
+*Show [Place each value under its member](../../../assets/illustrations/c-workshop/score-series/calendar-02-trace.svg) on @image1. Read the declaration before filling the second row.*
+
+**Adam** “I've got two rows of three numbers. I can see the same member names apply to both. How does show know which row to use?”
+
+**Sammy** “The type describes one date. The variables first and second hold separate values of that type. Each call to show receives a copy of one value. Inside the function the dot lets us select a member.”
+
+**Adam** “I noticed the year comes first in the structure and last when we print it. Is that allowed?”
+
+## 1:15–2:20 · Read month before day
+
+*Show [Read month before day](../../../assets/illustrations/c-workshop/score-series/calendar-02-result.svg) on @image1. Read the arguments in show in their printed order.*
+
+**Sammy** “Look at the order of the arguments after the format string. We ask for the month first and the year last. What would happen if we called show with the second date first?”
+
+**Adam** “I'd see February first. I can choose a date and its display order separately.”
+
+**Sammy** “Change the print arguments to d.day, d.month, d.year. The first output becomes 4/7/2024. Check the initial values again. Which part of the program changed the order on the screen?”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/02-photo-fields.md) · [Previous episode](401-envelope-date.md) · [Next episode](403-date-width.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we keep the number and the date together?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we keep the number and the date together?
 
 **Episode 402** · Target 2:11 · Umicom office
@@ -92,3 +135,5 @@ Load [date-photo-fields-result.png](../../../assets/illustrations/office-video/d
 **Islam.** We numbered them as they arrived. You’ll have to read the dates.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/02-photo-fields.md) · [Previous episode](401-envelope-date.md) · [Next episode](403-date-width.md) · [Opening series](index.md)
+
+-->

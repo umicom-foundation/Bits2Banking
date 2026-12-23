@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/413-one-note-per-print.md
 
 PURPOSE:
-Stage the office conversation “Two dates for photo eight. Which one do we keep?”
+Demonstrate the lesson with read-ordinal.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can a number be in range and still be wrong?
+
+**Episode 413** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Check each field
+
+*Adam and Sammy look at `read-ordinal.c` on the office monitor.*
+
+**Adam** “I've written 110 beside the nineteenth of April. How much can we check before we've learnt to calculate the day number ourselves?”
+
+**Sammy** “Read 2024-04-19,110 from left to right. Check the date first. Now consider the second field. What is the smallest possible day number in any year? What's the largest one in 2024?”
+
+## 0:25–1:15 · Check a proposed record
+
+*Show [Check a proposed record](../../../assets/illustrations/c-workshop/score-series/calendar-13-trace.svg) on @image1. Mark the lower and upper boundaries around 110.*
+
+**Adam** “The first day is one and 2024 has three hundred and sixty-six days. A hundred and ten fits somewhere inside that range.”
+
+**Sammy** “parse_row checks the date and reads one to three decimal digits. The number must fall between one and the length of that year. We store it in a member called expected because we still need an independent calculation.”
+
+**Adam** “Would the same check accept the number for the day before? That's only one less than the answer.”
+
+## 1:15–2:20 · Display the two fields
+
+*Show [Display the two fields](../../../assets/illustrations/c-workshop/score-series/calendar-13-result.svg) on @image1. Point to the two spaces that separate the printed fields.*
+
+**Sammy** “It would. Imagine the function accepted every number between one and three hundred and sixty-six. Which question has it answered, and which one have we left for later?”
+
+**Adam** “It knows that number exists in the year. It doesn't know yet whether it belongs to the nineteenth of April.”
+
+**Sammy** “Change 110 to 109. The record still passes the range check. Then try 367. That value is outside the year and the program returns one. Restore the published example before continuing.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/13-one-note-per-print.md) · [Previous episode](412-separate-the-number.md) · [Next episode](414-read-the-insert.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Two dates for photo eight. Which one do we keep?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Two dates for photo eight. Which one do we keep?
 
 **Episode 413** · Target 2:09 · Umicom office
@@ -88,3 +131,5 @@ Load [date-one-note-per-print-result.png](../../../assets/illustrations/office-v
 **Sara.** Good. I’ll bring the file.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/13-one-note-per-print.md) · [Previous episode](412-separate-the-number.md) · [Next episode](414-read-the-insert.md) · [Opening series](index.md)
+
+-->

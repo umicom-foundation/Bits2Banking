@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/252-part-of-caption.md
 
 PURPOSE:
-Stage the office conversation “What if Lift is the last word?”
+Show how to find text anywhere in a function name with contains-name.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where does printf start inside snprintf?
+
+**Episode 252** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read the returned pointer
+
+*Sara and Sammy look at `contains-name.c` on the office monitor.*
+
+**Sara** “Sammy, if I know there's a printf somewhere in the name, do I have to guess how many letters come before it?”
+
+**Sammy** “No. Let's get the computer to tell us. We'll use a function called strstr. Put your finger under the s at the beginning of snprintf.”
+
+## 0:25–1:15 · Count the leading letters
+
+*Show [Count the leading letters](../../../assets/illustrations/c-workshop/score-series/lookup-09-trace.svg) on @image1. Put the cursor under the first p in snprintf.*
+
+**Sara** “All right. There's the s, then the n, then the p where printf starts. That's the third letter. How come the program says two?”
+
+**Sammy** “Keep one finger at the beginning. Move the other one along to that p and count the moves. How many did you make?”
+
+**Sara** “Two. So I'm measuring the distance from the beginning. If the word starts right at the beginning, the distance is zero.”
+
+## 1:15–2:20 · Check every offset
+
+*Show [Check every offset](../../../assets/illustrations/c-workshop/score-series/lookup-09-result.svg) on @image1. Compare offsets zero, one and two.*
+
+**Sammy** “Exactly. The function gives us a pointer to the start of the match. We can subtract the pointer to the beginning of that same string. What if the letters aren't there at all?”
+
+**Sara** “There's no position to subtract. Is that why you check the pointer before you print anything? A zero distance would already mean something else.”
+
+**Sammy** “That's right. A null pointer means we didn't find the text. An offset of zero means we did. Try scanf next and see which of the three results starts at zero.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/09-part-of-caption.md) · [Previous episode](251-desk-prefix.md) · [Next episode](253-read-caption.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if Lift is the last word?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if Lift is the last word?
 
 **Episode 252** · Target 2:19 · Umicom office
@@ -94,3 +137,5 @@ Load [desk-part-of-caption-result.png](../../../assets/illustrations/office-vide
 **Sammy.** Yes. That’s a good way to check your answer.
 
 [Work through the example](../../../start/computer-to-c/lookup/09-part-of-caption.md) · [Previous episode](251-desk-prefix.md) · [Next episode](253-read-caption.md) · [Opening series](index.md)
+
+-->

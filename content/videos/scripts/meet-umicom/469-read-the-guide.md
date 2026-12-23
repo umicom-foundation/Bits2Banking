@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/469-read-the-guide.md
 
 PURPOSE:
-Stage the office conversation “Can we use the list we’ve already typed?”
+Demonstrate the lesson with open-outline.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can I check that the program read the file I opened?
+
+**Episode 469** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Find the filename
+
+*Islam and Sammy look at `open-outline.c` on the office monitor.*
+
+**Islam** “I can see the same lesson titles in the source and in a text file. If I change the file, how can I tell which copy the program used?”
+
+**Sammy** “Open loop-outline.txt beside the program. Compare the first entry with the printed example. Find the call that names the file. Follow the variable called list to the two print statements.”
+
+## 0:25–1:15 · Read the saved extract
+
+*Show [Read the saved extract](../../../assets/illustrations/c-workshop/score-series/outline-key-09-trace.svg) on @image1. Highlight the first line and the filename.*
+
+**Islam** “The program prints the first entry of list. It doesn't use the first row of the built-in outline. I can check that by changing the order in a file.”
+
+**Sammy** “The loader opens the file and reads a complete line at a time. It checks each number and title and appends the pair to a temporary list. After a successful close, that list becomes the one the caller can use.”
+
+**Islam** “Can I give it an empty file to see what the first line looks like then?”
+
+## 1:15–2:20 · Check the first result
+
+*Show [Check the first result](../../../assets/illustrations/c-workshop/score-series/outline-key-09-result.svg) on @image1. Compare the first printed title with the editor.*
+
+**Sammy** “An empty file doesn't have a first line. Look at the count check just before the loader assigns the result. Which path would the main program take if the reader reported a failure?”
+
+**Islam** “It returns before the print statements. That protects us from trying to display the first element of an empty list.”
+
+**Sammy** “Exchange the first two lines in a separate copy. Change the filename in the call and compile again. The count should remain four but the first entry should now be lesson 42.”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/09-read-the-guide.md) · [Previous episode](468-album-caption.md) · [Next episode](470-number-request.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we use the list we’ve already typed?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we use the list we’ve already typed?
 
 **Episode 469** · Target 2:12 · Umicom office
@@ -90,3 +133,5 @@ Load [match-read-the-guide-result.png](../../../assets/illustrations/office-vide
 **Sara.** Forty four. I’d like to be able to ask for any number from the keyboard.
 
 [Work through the example](../../../start/computer-to-c/match-photos/09-read-the-guide.md) · [Previous episode](468-album-caption.md) · [Next episode](470-number-request.md) · [Opening series](index.md)
+
+-->

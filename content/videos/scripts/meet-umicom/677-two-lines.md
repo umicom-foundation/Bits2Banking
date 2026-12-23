@@ -37,21 +37,25 @@ MIT
     if (!f) { puts("Cannot create table.txt"); return 1; }
 ~~~
 
-**Sammy** “The relative name places the file in the current directory.”
+**Islam** “Is the file saved beside the source code?”
+
+**Sammy** “The name contains no folder. The program opens it relative to its working directory. Look at the terminal’s current folder before you run the program and check that same folder afterwards.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Check the working directory before starting.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the working folder and the terminal together. Keep the first file intact. Use a fresh folder whenever the exercise calls for a new file.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The new file is table.txt.”
 
-**Sammy** “Here’s a question for the next step. What protects an earlier result?”
+*Next question on @image1 · What protects an earlier result?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/01-two-lines.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-save-c/01-two-lines.md) on screen.*
+
+[Work through the example](../../../start/visitor-save-c/01-two-lines.md) · [Previous episode](676-correct-quantity.md) · [Next episode](678-new-slip.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -112,4 +116,14 @@ Stage the office conversation “How would the program read my note?”
 
 [Work through the example](../../../start/visitor-save-c/01-two-lines.md) · [Previous episode](676-correct-quantity.md) · [Next episode](678-new-slip.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The relative name places the file in the current directory.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/01-two-lines.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What protects an earlier result?”
 -->

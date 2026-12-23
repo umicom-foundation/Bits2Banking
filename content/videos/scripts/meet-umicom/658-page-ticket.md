@@ -37,21 +37,25 @@ MIT
     for (size_t i = 0; i < count; ++i)
 ~~~
 
-**Sammy** “Check that the offset is added once when reading the array.”
+**Sara** “What if there are more elements available than I asked for?”
+
+**Sammy** “Keep the smaller of the two counts. Availability keeps the read inside the array. The requested width tells us when the reader wants us to stop.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use start 1 and width 2.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the start under the complete array. Show the requested width and the available count separately before marking the printed positions.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The values are 500 and 10.”
 
-**Sammy** “Here’s a question for the next step. How do we convert a local index to an array position?”
+*Next question on @image1 · How do we convert a local index to an array position?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/06-page-ticket.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pages-c/06-page-ticket.md) on screen.*
+
+[Work through the example](../../../start/visitor-pages-c/06-page-ticket.md) · [Previous episode](657-restart-page.md) · [Next episode](659-check-pages.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “How did the first row become ticket six?”
 
 [Work through the example](../../../start/visitor-pages-c/06-page-ticket.md) · [Previous episode](657-restart-page.md) · [Next episode](659-check-pages.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Check that the offset is added once when reading the array.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/06-page-ticket.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do we convert a local index to an array position?”
 -->

@@ -29,11 +29,15 @@ An independent calculation gives us something to compare with the function’s o
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_mean/step-3.svg)
 
+**Why work it out by hand if the program already calculates it?**
+
+We need a result obtained independently. Write down the three terms, their total and the divisor. Compare your calculation with the expression used in the test.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `for (size_t i = 0; i < n; ++i) sum += a[i];` in `check_mean.c`.
-3. Predict the result of this experiment. Add the three integers by hand and divide their sum by three.
+3. Add the three integers by hand and divide their sum by three.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -150,4 +154,8 @@ Try this in a copy of the test. In `expected` only, exchange the quantities besi
 
 [Previous](02-check-failure.md) · [Next](04-check-untouched.md) · [Course contents](index.md) · [Office conversation 775](../../videos/scripts/meet-umicom/775-check-draft.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Add the three integers by hand and divide their sum by three.
 -->

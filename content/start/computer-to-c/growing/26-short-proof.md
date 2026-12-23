@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/growing/26-short-proof.md
 
 PURPOSE:
-Set up a four-photo proof and introduce the small helper for cutting one entry.
+Predict the surviving scores before removing an element in C.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,35 @@ LICENCE:
 MIT
 -->
 
+# Plan a removal before moving the records
+
+Write down the five results from [five.csv](../../../labs/native/score-series/five.csv). You are going to remove the score recorded at position 2. First find its current index.
+
+| Index | Original position | Score |
+| --- | --- | --- |
+| 0 | 3 | 33 |
+| 1 | 1 | 72 |
+| 2 | 2 | 73 |
+| 3 | 4 | 100 |
+| 4 | 5 | 0 |
+
+1. Cover the row with score 73. Two rows follow it.
+2. Move the pair 4 and 100 to index 2. Move 5 and 0 to index 3.
+3. Count the rows that now belong to the list. There are four. The last active index is 3.
+
+Try the same exercise for position 3. This time you should cover the very first row. Four pairs have to move. The position stored inside a record stays with the score when its index changes.
+
+Start with the simplest case in the next lesson. Remove the last element and decide whether any other element needs to move.
+
+[Previous](25-compare-space.md) · [Next](27-shorter-list.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up a four-photo proof and introduce the small helper for cutting one entry.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Make a shorter proof
 
 Can we leave one photograph out of a printed guide and still keep it in the original file? Lay the four pictures on your desk in the order shown below. A proof is a draft that you check before printing.
@@ -102,3 +131,5 @@ int set_aside(struct Sheet *book, int id, struct Cut *saved)
 If the search reaches the count, it returns zero before subtracting or moving anything. Read `saved` only after a return value of 1. An invalid pointer argument such as a null destination or an impossible count yields −1. The helper expects a sheet already checked by the reader and separate storage for the cut.
 
 [Compare the ways to add a record](25-compare-space.md) · [Start with the last picture](27-shorter-list.md) · [Course contents](index.md)
+
+-->

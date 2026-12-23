@@ -37,21 +37,25 @@ MIT
     while ((ch = fgetc(src)) != EOF) {
 ~~~
 
-**Sammy** “Draw two empty rows. As you trace each successful read, add the same byte to the second row. Stop before writing anything for EOF.”
+**Islam** “Do the parentheses around the assignment matter?”
+
+**Sammy** “They let us save the character-reading function’s full integer result before comparing it with the end marker. Otherwise the comparison could produce just a true or false value for the assignment.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Locate the assignment and comparison. Follow the parentheses in order.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate source and destination columns. Mark the position of each stream before and after each copy.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The program saves the return value first and compares it with EOF.”
 
-**Sammy** “Here’s a question for the next step. What happens after a successful read?”
+*Next question on @image1 · What happens after a successful read?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/04-copy-whole-list.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-write-c/04-copy-whole-list.md) on screen.*
+
+[Work through the example](../../../start/visitor-write-c/04-copy-whole-list.md) · [Previous episode](759-one-slip-copy.md) · [Next episode](761-open-written.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Why is the cursor on line ten?”
 
 [Work through the example](../../../start/visitor-write-c/04-copy-whole-list.md) · [Previous episode](759-one-slip-copy.md) · [Next episode](761-open-written.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Draw two empty rows. As you trace each successful read, add the same byte to the second row. Stop before writing anything for EOF.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/04-copy-whole-list.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What happens after a successful read?”
 -->

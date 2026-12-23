@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/two-words/index.md
 
 PURPOSE:
-Find two complete words on one bookmark even when the reader reverses them.
+Teach complete word searches using the two messages in the average program.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,64 @@ LICENCE:
 MIT
 -->
 
+# Find two words in a C print statement
+
+Open the [three-number average program](../lookup/28-printed-index.md) and find the words `Enter three numbers`. If you remember the words but forget their order, how could you find the right print statement?
+
+In [the previous chapter](../partial-names/index.md) you looked for part of a name. Here you will use two complete words and check that both occur in the same message.
+
+**Start here** · [Prepare the files for a two-word search](00-files.md) · [Compare a phrase with two separate words](01-word-order.md)
+
+## Lessons and practice
+
+### Compare the words in a message
+
+Read the original prompt. Try switching the words around and then look for the two words in different messages.
+
+| Lesson | Video script |
+| --- | --- |
+| [01. Compare a phrase with two separate words](01-word-order.md) | [Episode 393](../../../videos/scripts/meet-umicom/393-word-order.md) |
+| [02. Tell a whole word from a fragment](02-sign-or-design.md) | [Episode 394](../../../videos/scripts/meet-umicom/394-sign-or-design.md) |
+| [03. Keep both searches on one line](03-one-label.md) | [Episode 395](../../../videos/scripts/meet-umicom/395-one-label.md) |
+
+
+
+### Read and check the request
+
+Follow the spaces and letters in the input, then decide how much room each word needs.
+
+| Lesson | Video script |
+| --- | --- |
+| [04. Read two parts of a request without changing it](04-split-a-copy.md) | [Episode 396](../../../videos/scripts/meet-umicom/396-split-a-copy.md) |
+| [05. Accept exactly two different words](05-two-different-words.md) | [Episode 397](../../../videos/scripts/meet-umicom/397-two-different-words.md) |
+| [06. Leave space for the terminating zero](06-first-word-box.md) | [Episode 398](../../../videos/scripts/meet-umicom/398-first-word-box.md) |
+
+
+
+### Display the matching line
+
+Compare both messages and use the matching line number to read the original statement.
+
+| Lesson | Video script |
+| --- | --- |
+| [07. Test complete words in each message](07-same-photo-trap.md) | [Episode 399](../../../videos/scripts/meet-umicom/399-same-photo-trap.md) |
+| [08. Open a print statement using two words](08-find-the-sign.md) | [Episode 400](../../../videos/scripts/meet-umicom/400-find-the-sign.md) |
+
+[Find a print statement using two words](../../../simple-steps/search-the-envelope.md)
+
+## Check your understanding
+
+Why does `is average` find line 11 when `age is` gives no match? Use the [last program](08-find-the-sign.md) to check.
+
+[File and compiler reference](../../../wiki/two-words.md) · [Continue with calendar dates](../photo-dates/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Find two complete words on one bookmark even when the reader reverses them.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Finding two words on one bookmark in C
 
 Adam wrote `sign east` on an envelope. The bookmark says `east sign`. Does the order matter? Try the same question with two pieces of paper before you write any code.
@@ -59,3 +117,5 @@ Check two labels for one photo and open the page from the keyboard.
 ## Two photographs with the same caption
 
 [Find the earlier print by its date](../photo-dates/index.md).
+
+-->

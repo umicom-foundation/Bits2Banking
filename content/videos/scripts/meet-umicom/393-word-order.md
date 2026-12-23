@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/393-word-order.md
 
 PURPOSE:
-Stage the office conversation “Was it east sign or sign east?”
+Demonstrate the lesson with message-order.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does the order of the words matter?
+
+**Episode 393** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Read the prompt
+
+*Adam and Sammy look at `message-order.c` on the office monitor.*
+
+**Adam** “Sammy, I can remember the words numbers and three from the program we used to calculate the average. Why can't I find them in that order?”
+
+**Sammy** “Look at line six of the average program. Read just the words between the quotation marks. Now put your finger on three and read the next word. What happens if you start at numbers instead?”
+
+## 0:25–1:15 · Read the original prompt
+
+*Show [Read the original prompt](../../../assets/illustrations/c-workshop/score-series/prompt-words-01-trace.svg) on @image1. Underline the last two words of the prompt.*
+
+**Adam** “There's a colon after numbers. I can't go any further. I can see both words, but three comes first in the actual message.”
+
+**Sammy** “A phrase search looks for the characters together in the order you supply. Each call to strstr starts at the beginning of the message and can find its match at a different position. The logical AND operator requires both searches to succeed.”
+
+**Adam** “Why does the last line still give me one when I wrote the search for numbers first?”
+
+## 1:15–2:20 · Compare the three questions
+
+*Show [Compare the three questions](../../../assets/illustrations/c-workshop/score-series/prompt-words-01-result.svg) on @image1. Read the middle result before revealing the last one.*
+
+**Sammy** “Follow the last expression one call at a time. Each call starts at the beginning of the message. Finding numbers doesn't move the starting point for the other call.”
+
+**Adam** “So I've asked two different questions. Is that exact phrase there, and are both of those words somewhere in the message?”
+
+**Sammy** “Try Enter numbers as a phrase. Then look for those words separately. The word three between them matters to the phrase search. Does it prevent either individual search from succeeding?”
+
+[Follow the written steps](../../../start/computer-to-c/two-words/01-word-order.md) · [Previous episode](392-search-the-guide.md) · [Next episode](394-sign-or-design.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Was it east sign or sign east?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Was it east sign or sign east?
 
 **Episode 393** · Target 2:11 · Umicom office
@@ -94,3 +137,5 @@ Load [pair-word-order-result.png](../../../assets/illustrations/office-video/pai
 **Adam.** Oh, I see them. So how do we tell it I want a sign on its own?
 
 [Work through the example](../../../start/computer-to-c/two-words/01-word-order.md) · [Previous episode](392-search-the-guide.md) · [Next episode](394-sign-or-design.md) · [Opening series](index.md)
+
+-->

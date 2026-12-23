@@ -29,11 +29,15 @@ The text contains newline escapes. A decimal conversion skips leading white spac
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/scan_stream/step-2.svg)
 
+**Do the numbers have to be on separate lines?**
+
+The integer conversion skips leading whitespace. A space between the numbers works here just as a newline does. A program that needs one record per line must check line boundaries separately.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (fputs("72\n73\n33\n", in) >= 0 &&` in `scan_stream.c`.
-3. Predict the result of this experiment. Replace both internal newlines with spaces in the string. Keep the final newline.
+3. Replace both internal newlines with spaces in the string. Keep the final newline.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -139,4 +143,8 @@ When a number looks right but the program refuses it, look at the line just abov
 
 [Previous](01-read-slip.md) · [Next](03-end-between.md) · [Course contents](index.md) · [Office conversation 726](../../videos/scripts/meet-umicom/726-three-lines.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Replace both internal newlines with spaces in the string. Keep the final newline.
 -->

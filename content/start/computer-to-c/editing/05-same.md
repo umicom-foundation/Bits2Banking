@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/editing/05-same.md
 
 PURPOSE:
-Compare the picture number and the visible text separately.
+Compare the position and score separately before treating an edit as a change.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,84 @@ LICENCE:
 MIT
 -->
 
+# Compare both fields before an edit
+
+In the file with a repeated score, positions 1 and 3 both have 72. Suppose you compare the record on screen with the one you selected. Which fields must agree?
+
+## 1. Check one condition at a time
+
+Use `==` for an equality test. Join the two tests with `&&` to require both. The result is 1 when the position and score match and 0 otherwise. C does not define `==` between two whole structures.
+
+![Keep one difference per check. 3: 72        1: 72          no               yes](../../../assets/illustrations/c-workshop/score-series/edit-05-trace.svg)
+
+## 2. Read `compare-result.c`
+
+Save [compare-result.c](../../../labs/native/score-series/compare-result.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+
+struct result {
+    int position;
+    int score;
+};
+
+static int same(struct result a, struct result b)
+{
+    return a.position == b.position && a.score == b.score;
+}
+
+int main(void)
+{
+    struct result current = {3, 72};
+    struct result draft = current;
+    printf("Copy: %d\n", same(current, draft));
+    draft.position = 1;
+    printf("Other position: %d\n", same(current, draft));
+    draft = current;
+    draft.score = 33;
+    printf("Other score: %d\n", same(current, draft));
+    return 0;
+}
+```
+
+Start with a copy. Change only the position and compare again. Restore the draft from the original before changing the score. This reset lets you tell which field caused each mismatch. Comparing fields directly also avoids relying on unused padding bytes between fields.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `compare-result.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra compare-result.c -o compare-result.exe
+.\compare-result.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra compare-result.c -o compare-result
+./compare-result
+echo $?
+```
+
+![Read one answer per comparison. Other position: 0](../../../assets/illustrations/c-workshop/score-series/edit-05-result.svg)
+
+Try comparing only the score in `same`. The middle answer becomes 1 even though the positions differ. Put both comparisons back. If your program prints 0 for the copy, check that you used equality twice and passed the intended structures.
+
+[Set up your editor and compiler](00-files.md)
+
+[Previous](04-fit.md) · [Episode 169](../../../videos/scripts/meet-umicom/169-same.md) · [Next](06-decision.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Compare the picture number and the visible text separately.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Check whether anything changed
 
 The editor shows a dot beside the title whenever there is work to save. Islam corrects a letter and then puts it back. Should the dot still be there?
@@ -92,3 +170,5 @@ The expression `strcmp(...) == 0` turns the library’s zero into a true compari
 Change the other photograph’s number to 12. The final result becomes 1. Change the first D of that last title to a lower-case d. The result returns to 0. That is the difference between asking “did a key get pressed?” and “does the current record differ?”
 
 [Previous](04-fit.md) · [Next](06-decision.md) · [Course contents](index.md) · [Office conversation 169](../../../videos/scripts/meet-umicom/169-same.md)
+
+-->

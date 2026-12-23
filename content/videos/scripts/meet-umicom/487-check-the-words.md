@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/487-check-the-words.md
 
 PURPOSE:
-Stage the office conversation “The entrance is there, so what’s missing?”
+Demonstrate the lesson with missing-topic.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why is a shorter title counted differently from a missing lesson?
+
+**Episode 487** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Use the number as the key
+
+*Adam and Sammy look at `missing-topic.c` on the office monitor.*
+
+**Adam** “I shortened the title of forty-one and left forty-two out altogether. The program gives a different message for each one. How does it make that decision?”
+
+**Sammy** “Take lesson 41 from the reference file. Find that number in the second file before comparing any text. Now repeat the search for lesson 42. At which point do the two searches take different paths?”
+
+## 0:25–1:15 · Follow each number
+
+*Show [Follow each number](../../../assets/illustrations/c-workshop/score-series/outline-compare-03-trace.svg) on @image1. Follow the first search through to the text comparison.*
+
+**Adam** “I can still find forty-one. I can put the two titles next to each other. For forty-two there's no row on the right, so there's nothing to compare.”
+
+**Sammy** “A null pointer means we could not find the requested number, so there is no second title to compare. When the number exists, we compare the full title. The two branches prevent one entry from being counted in both categories.”
+
+**Adam** “Why haven't we heard anything about forty-nine? I can see it in the second file and I know it wasn't in the first.”
+
+## 1:15–2:20 · Read the two diagnoses
+
+*Show [Read the two diagnoses](../../../assets/illustrations/c-workshop/score-series/outline-compare-03-result.svg) on @image1. Stop after the failed lookup for 42.*
+
+**Sammy** “Read the heading of the loop. Which list supplies the number we ask for on each pass? Could it ever give us forty-nine?”
+
+**Adam** “No. We're starting with the reference every time. To find something that only appears in the second file we'll have to start from that file too.”
+
+**Sammy** “Open the revised file and look at lesson 43. It moved to a different position. Why doesn't the program print a message for it? Compare this result with the previous exercise that checked positions.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-approvals/03-check-the-words.md) · [Previous episode](486-compare-lists.md) · [Next episode](488-extra-prints.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “The entrance is there, so what’s missing?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # The entrance is there, so what’s missing?
 
 **Episode 487** · Target 2:08 · Umicom office
@@ -90,3 +133,5 @@ Load [approval-check-the-words-result.png](../../../assets/illustrations/office-
 **Sara.** I’ll have to ask about fifty five.
 
 [Work through the example](../../../start/computer-to-c/photo-approvals/03-check-the-words.md) · [Previous episode](486-compare-lists.md) · [Next episode](488-extra-prints.md) · [Opening series](index.md)
+
+-->

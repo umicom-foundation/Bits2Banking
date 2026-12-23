@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/441-midnight-print.md
 
 PURPOSE:
-Stage the office conversation “Is midnight earlier or later?”
+Demonstrate the lesson with cross-midnight.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can 00:30 be an hour later than 23:30?
+
+**Episode 441** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Agree what the interval means
+
+*Islam and Sammy look at `cross-midnight.c` on the office monitor.*
+
+**Islam** “If I take twenty-three thirty as my starting time and half past midnight as my finishing time, the subtraction gives me a very large negative number.”
+
+**Sammy** “Assume the end is at or after the start and less than one day has passed. Mark 23:30, midnight and 00:30 in that order. Count the minutes on each side of midnight before doing any subtraction.”
+
+## 0:25–1:15 · Separate the two days
+
+*Show [Separate the two days](../../../assets/illustrations/c-workshop/score-series/minute-dial-09-trace.svg) on @image1. Mark the start and finish on opposite sides of midnight.*
+
+**Islam** “Thirty minutes before and thirty minutes after. That's one hour. My subtraction only used the positions on the clock, so I missed the change of day.”
+
+**Sammy** “Subtracting the two positions gives thirty minus fourteen hundred and ten, or −1,380. Under our assumption a negative difference means we crossed midnight once. Adding 1,440 gives 60 minutes. Equal readings mean zero in this exercise.”
+
+**Islam** “What if I start at nine thirty and finish at nine thirty the following day? They're the same reading.”
+
+## 1:15–2:20 · Check the result in two ways
+
+*Show [Check the result in two ways](../../../assets/illustrations/c-workshop/score-series/minute-dial-09-result.svg) on @image1. Add the two thirties and compare with the last line.*
+
+**Sammy** “That's a full twenty-four hours. Our rule says the interval must be shorter than that. What extra information could you supply if we needed to handle that case?”
+
+**Islam** “I'd give both dates along with the times. We could then distinguish finishing immediately from finishing at the same time tomorrow.”
+
+**Sammy** “Use 09:30 and 10:15 instead. The signed difference and elapsed time should both be 45. Only add the two lines either side of midnight when the interval actually crosses that boundary.”
+
+[Follow the written steps](../../../start/computer-to-c/camera-clock/09-midnight-print.md) · [Previous episode](440-clock-window.md) · [Next episode](442-camera-slip.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Is midnight earlier or later?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Is midnight earlier or later?
 
 **Episode 441** · Target 2:14 · Umicom office
@@ -90,3 +133,5 @@ Load [clock-midnight-print-result.png](../../../assets/illustrations/office-vide
 **Sara.** Then all we’ve got is a picture on either side of the change.
 
 [Work through the example](../../../start/computer-to-c/camera-clock/09-midnight-print.md) · [Previous episode](440-clock-window.md) · [Next episode](442-camera-slip.md) · [Opening series](index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/growing/33-reception.md
 
 PURPOSE:
-Prepare a caption index that keeps each heading tied to its printed page.
+Use the prompt, input and answer in the three-number average program to introduce a function index.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,72 @@ LICENCE:
 MIT
 -->
 
+# Identify the three calls in the average program
+
+Open a blank text file and save it as `average.c` in your practice folder. This version of the average example from *Introduction to C Programming* checks how many numbers the input function reads.
+
+## 1. Type the program
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    float a, b, c, d, average;
+    printf("Enter three numbers: ");
+    if (scanf("%f %f %f", &a, &b, &c) != 3)
+        return 1;
+    d = a + b + c;
+    average = d / 3.0;
+    printf("The average is %f\n", average);
+    return 0;
+}
+```
+
+## 2. Compile and run
+
+Choose your terminal. After the program asks for three numbers, type `72 73 33` and press Enter. If compilation fails, correct the first error before running it.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra average.c -o average.exe
+.\average.exe
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra average.c -o average
+./average
+```
+
+```text
+Enter three numbers: 72 73 33
+The average is 59.333332
+```
+
+The last digits can vary with the floating-point representation. Check your answer by dividing 178 by three. Run it again with `72 x 33`. The second conversion fails and the program returns before printing an average. Use small numbers for this exercise. Checking the conversion count alone cannot validate arbitrary input.
+
+## 3. Number the calls in the source
+
+| Call | Function | Purpose |
+| --- | --- | --- |
+| 1 | `printf` | Display the prompt |
+| 2 | `scanf` | Read the three numbers |
+| 3 | `printf` | Display the mean |
+
+Circle the two calls that share a name. The next exercises use this table to look up each occurrence. The numbers refer to the order in the source, even on a run that returns early. We enter these three names by hand. The search programs do not parse your C file.
+
+[Previous](32-check-positions.md) · [Next](34-compare-captions.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Prepare a caption index that keeps each heading tied to its printed page.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Give reception a title index
 
 Open a guide at the back. Suppose you know the name of the place you need, but have no idea where it appears in the photographs. An index is a list of names and the pages where you can find them. You can put the index in alphabetical order and still keep the guide in walking order.
@@ -114,3 +180,5 @@ int make_index(const struct Picture *items, size_t count,
 For [the shorter guide](38-refresh-slips.md) also use [the two short proof files](26-short-proof.md). For [the five-picture guide](39-desk-index.md), use the album and file reader from the [original setup](00-files.md). These programs use the byte order of consistently capitalised ASCII captions. Capitalisation, accents and language-specific sorting need separate decisions in a multilingual index.
 
 [Previous exercise](32-check-positions.md) · [Compare two headings](34-compare-captions.md) · [Course contents](index.md)
+
+-->

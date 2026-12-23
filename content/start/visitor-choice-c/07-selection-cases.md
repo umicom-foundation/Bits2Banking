@@ -29,11 +29,15 @@ Subtracting one from an unsigned zero gives a very large value. The range check 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/occurrences/step-7.svg)
 
+**Could I subtract first and check the position afterwards?**
+
+With an unsigned choice, subtracting one from zero wraps to a large value. Reject zero and any choice above the count before calculating the subscript.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (choice == 0 || choice > count) {` in `occurrences.c`.
-3. Predict the result of this experiment. Try zero and then four in separate runs. Watch whether either run prints a Selected line.
+3. Try zero and then four in separate runs. Watch whether either run prints a Selected line.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -144,4 +148,8 @@ Change just the expected row for ticket 5 from 4 to 5. Compile and run. Look for
 
 [Previous](06-same-details.md) · [Next](08-ask-ticket.md) · [Course contents](index.md) · [Office conversation 699](../../videos/scripts/meet-umicom/699-selection-cases.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Try zero and then four in separate runs. Watch whether either run prints a Selected line.
 -->

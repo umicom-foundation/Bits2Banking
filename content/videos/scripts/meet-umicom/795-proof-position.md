@@ -37,21 +37,25 @@ MIT
     printf("Ordered %d, same values %d\n", sorted, same);
 ~~~
 
-**Sammy** “Put a tick beside each adjacent pair that is in order. Then match every occurrence in the original sequence with one in the result.”
+**Islam** “Can I tell whether the result has two different problems?”
+
+**Sammy** “The order check runs in its own statement after the count comparisons. Read the two printed answers separately. A failure in one doesn’t hide a failure in the other.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change the original output to start with 10, 5, 10. Keep the remaining four entries.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, place the input above the proposed result. Mark neighbouring pairs for the order check and occurrences for the count check.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The first pair decreases and 1 is missing. Both flags are zero.”
 
-**Sammy** “Here’s a question for the next step. How much work does this check do?”
+*Next question on @image1 · How much work does this check do?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/07-proof-position.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-verify-c/07-proof-position.md) on screen.*
+
+[Work through the example](../../../start/visitor-verify-c/07-proof-position.md) · [Previous episode](794-proof-first.md) · [Next episode](796-proof-mode.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Is a different order a mistake?”
 
 [Work through the example](../../../start/visitor-verify-c/07-proof-position.md) · [Previous episode](794-proof-first.md) · [Next episode](796-proof-mode.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Put a tick beside each adjacent pair that is in order. Then match every occurrence in the original sequence with one in the result.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/07-proof-position.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How much work does this check do?”
 -->

@@ -29,11 +29,15 @@ The guard runs before the subtraction.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/array_slice/step-3.svg)
 
+**Why reject a start equal to the length?**
+
+Count from zero. The final element comes one position before the length. Starting at the length would leave no first element to display.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (start >= n || width == 0) return;` in `array_slice.c`.
-3. Predict the result of this experiment. Use start 7 and width 3.
+3. Use start 7 and width 3.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -117,4 +121,8 @@ Try totals of 0, 1 and 6. Write down which starting positions you expect first. 
 
 [Previous](02-page-count.md) · [Next](04-previous-position.md) · [Course contents](index.md) · [Office conversation 655](../../videos/scripts/meet-umicom/655-next-position.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use start 7 and width 3.
 -->

@@ -37,21 +37,25 @@ MIT
     else if (m != n)
 ~~~
 
-**Sammy** “The first pair is equal. The next pair is 73 and 33.”
+**Adam** “If I exchange the arguments, will the first differing position change?”
+
+**Sammy** “Line up the two rows in either order. The first unequal pair is in the same column. The two values appear in the order of the argument pairs.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the call and swap the two argument pairs.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, line up the arrays by position. Mark the end of each row and stop at the first mismatch or exhausted input.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Index 1 stays the same. The values print as 33 and 73.”
 
-**Sammy** “Here’s a question for the next step. What if one array is shorter?”
+*Next question on @image1 · What if one array is shorter?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/05-only-before.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-compare-c/05-only-before.md) on screen.*
+
+[Work through the example](../../../start/visitor-compare-c/05-only-before.md) · [Previous episode](736-moved-slip-details.md) · [Next episode](738-only-after.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Can I say Dana cancelled?”
 
 [Work through the example](../../../start/visitor-compare-c/05-only-before.md) · [Previous episode](736-moved-slip-details.md) · [Next episode](738-only-after.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first pair is equal. The next pair is 73 and 33.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/05-only-before.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What if one array is shorter?”
 -->

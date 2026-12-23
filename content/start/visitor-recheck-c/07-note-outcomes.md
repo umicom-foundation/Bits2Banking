@@ -29,11 +29,15 @@ The right side reads y. The left side writes x. The last line writes the saved v
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/swap_values/step-7.svg)
 
+**Which side of the assignment do I read first when tracing it?**
+
+Work out the value we need from the right. Then locate the destination on the left. At this pause the two caller variables hold the same number. Check what’s still in the temporary.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `*a = *b;` in `swap_values.c`.
-3. Predict the result of this experiment. Pause after the first write and record x, y and tmp.
+3. Pause after the first write and record x, y and tmp.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -124,4 +128,8 @@ Change the requested total in the note to 4. Predict what happens at 4 and at 5.
 
 [Previous](06-note-lost.md) · [Next](08-note-draft.md) · [Course contents](index.md) · [Office conversation 747](../../videos/scripts/meet-umicom/747-note-outcomes.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Pause after the first write and record x, y and tmp.
 -->

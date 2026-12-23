@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/537-read-past-a-change.md
 
 PURPOSE:
-Stage the office conversation “If we have found the mistake, why keep reading?”
+Demonstrate the lesson with check-scan-continues.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can a test tell whether the loop read the next pair?
+
+**Episode 537** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Write two predictions
+
+*Islam and Sammy look at `check-scan-continues.c` on the office monitor.*
+
+**Islam** “Could the program find the first difference, stop there and still look as though everything worked?”
+
+**Sammy** “It could if we only checked the first answer. Let's put one more title in both files. This time I want the first two strings to differ and the next two to agree. Which numbers shall we put in the table?”
+
+## 0:25–1:15 · Plan two different results
+
+*Show [Plan two different results](../../../assets/illustrations/c-workshop/score-series/reader-check-09-trace.svg) on @image1. Point at the second expected value before running the program.*
+
+**Islam** “Twelve for the capital letter and zero for the matching title. I'd like to see both results printed so I know which pair the program reached.”
+
+**Sammy** “Follow the loop. Each time round we ask for a pair. It has to supply a line from each file before we compare the text. If one file ended early, would that count as a matching pair?”
+
+**Islam** “No. A matching pair means I actually read two lines and they agreed. Getting no line from either file would be something else.”
+
+## 1:15–2:20 · Read the second answer
+
+*Show [Read the second answer](../../../assets/illustrations/c-workshop/score-series/reader-check-09-result.svg) on @image1. Mark the second pair and the separate end check.*
+
+**Sammy** “Exactly. Look below the loop. There's a separate call to check for the end after those two results. Now change the s in switch in just the second file to a capital S.”
+
+**Islam** “I should still see twelve on the first line. The second one should now have a column number instead of zero. I think it's nine.”
+
+**Sammy** “Count the digits, the full stop and both spaces. Then compile it and compare your answer with the second line of output.”
+
+[Follow the written steps](../../../start/computer-to-c/line-tests/09-read-past-a-change.md) · [Previous episode](536-inside-the-string.md) · [Next episode](538-far-column.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “If we have found the mistake, why keep reading?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # If we have found the mistake, why keep reading?
 
 **Episode 537** · Target 2:10 · Umicom office
@@ -88,3 +131,5 @@ Load [checks-read-past-a-change-result.png](../../../assets/illustrations/office
 **Sammy.** Yes. We can finally read the whole line. Where did we leave that pencil?
 
 [Work through the example](../../../start/computer-to-c/line-tests/09-read-past-a-change.md) · [Previous episode](536-inside-the-string.md) · [Next episode](538-far-column.md) · [Opening series](index.md)
+
+-->

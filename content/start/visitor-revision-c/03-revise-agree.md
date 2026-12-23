@@ -70,6 +70,10 @@ When `count` reaches 3, the expression `3 < 3` is false. The program leaves the 
 
 Why does the first prompt say 1 when `count` is zero? `count + 1` gives the number we are about to read. The expression doesn’t change `count`.
 
+**How can I check the second pass before I reach the division?**
+
+After `72` and `73`, write `145` beside a count of `2`. The next prompt displays 3. That tells you which number to enter next, even though only two have been added.
+
 [Previous](02-revise-draft.md) · [Contents](index.md) · [Next](04-revise-limits.md) · [Video script 887](../../videos/scripts/meet-umicom/887-revise-agree.md)
 
 <!-- The original description is retained with the earlier lesson below.

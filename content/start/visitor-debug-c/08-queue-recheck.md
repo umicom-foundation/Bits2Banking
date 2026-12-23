@@ -29,12 +29,16 @@ Continue resumes execution until another stop or normal termination. The caller 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/trace_sum/step-8.svg)
 
+**What’s the difference between continuing and quitting?**
+
+Continuing lets the program finish its own work, including printing the total. Quitting leaves the debugger and may interrupt a program that’s still running. Wait for the message that the program exited.
+
 ## Try it
 
 1. Start from the debugger position shown in the previous step. For the first step, start GDB with the compiled program.
 2. Find `printf("Total: %d\n", total(scores, 3));` in `trace_sum.c`.
-3. Predict the result of this experiment. At the return line enter continue. Read the output before entering quit.
-4. Keep GDB open between steps.
+3. At the return line enter continue. Read the output before entering quit.
+4. Wait for the exit message before you leave GDB.
 
 ## Check your reasoning
 
@@ -151,4 +155,10 @@ Now uncover the x. At our desk both the first and second entries are valid decim
 
 [Check the original field and the saved value](../visitor-fields-c/01-field-answer.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. At the return line enter continue. Read the output before entering quit.
+
+4. Keep GDB open between steps.
 -->

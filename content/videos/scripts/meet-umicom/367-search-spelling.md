@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/367-search-spelling.md
 
 PURPOSE:
-Stage the office conversation “What will the computer actually look for?”
+Demonstrate the lesson with prepare-query.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# When is a search term ready to use?
+
+**Episode 367** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Trace one request through the checks
+
+*Sara and Sammy look at `prepare-query.c` on the office monitor.*
+
+**Sara** “I'm checking the letters and removing extra spaces. Which should I do first? If I check the letters first I'll reject the spaces at the ends.”
+
+**Sammy** “Follow  AvE  through the function. Find the first and last letters, measure the part we want to keep and make the lowercase copy. Now check that every character belongs to the alphabet used for stored names.”
+
+## 0:25–1:15 · Check a proposed key
+
+*Show [Check a proposed key](../../../assets/illustrations/c-workshop/score-series/fragment-15-trace.svg) on @image1. Walk through the three spellings in order.*
+
+**Sara** “I can see why a space in the middle fails. What if the only thing left after trimming is an empty string?”
+
+**Sammy** “search_key accepts one to eight letters after trimming. The ninth byte holds the terminator. The function prepares a temporary copy and only writes to the caller's array when all checks pass. The caller must check the return value.”
+
+**Sara** “The next-to-last example says averages is valid. I don't remember saving a name with an s on the end.”
+
+## 1:15–2:20 · Compare five requests
+
+*Show [Compare five requests](../../../assets/illustrations/c-workshop/score-series/fragment-15-result.svg) on @image1. Compare the last two lengths before discussing lookup.*
+
+**Sammy** “We've only checked whether we can use it for a search. We haven't looked at a single saved record yet. What does the last example tell you about the length check?”
+
+**Sara** “Adding that x makes nine letters. There's no room for all nine and an ending zero in this array.”
+
+**Sammy** “Try AVERAGE and AV ERAGE. One becomes average and the other fails. If a failed request repeats the previous key, check the return value before printing the contents of the array.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/15-search-spelling.md) · [Previous episode](366-space-pending.md) · [Next episode](368-saved-starts.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What will the computer actually look for?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What will the computer actually look for?
 
 **Episode 367** · Target 2:06 · Umicom office
@@ -90,3 +133,5 @@ Load [find-search-spelling-result.png](../../../assets/illustrations/office-vide
 **Adam.** And if you can’t find it this time, I know it’s the list I need to check. I’ve already seen the spelling.
 
 [Work through the example](../../../start/computer-to-c/partial-names/15-search-spelling.md) · [Previous episode](366-space-pending.md) · [Next episode](368-saved-starts.md) · [Opening series](index.md)
+
+-->

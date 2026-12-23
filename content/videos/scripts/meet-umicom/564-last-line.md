@@ -32,26 +32,44 @@ MIT
 *Zoom in on the [highlighted source](../../../assets/illustrations/c-workshop/read_scores/step-8.svg) on @image1. Trace the expression as Sammy reads it. Allow time to locate it in the full program.*
 
 ~~~c
-        }
-        char *newline = strchr(line, '\n');
         if (!newline) {
+            puts("Long or unfinished line");
+            return 1;
+        }
+        *newline = '\0';
+        char *end;
+        errno = 0;
 ~~~
 
-**Sammy** “The sum is 178. The mean is about 59.33.”
+**Adam** “Does that put the digit zero after the two?”
+
+**Sammy** “The digit zero would change the number. Here we write the byte that ends a string. Follow the pointer to the old newline. The digits stay exactly where they were.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Redraw the first four cells for 72 after this assignment.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the input buffer. Show each digit, the newline and the terminating zero in separate cells. Pause before changing any byte.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The first two cells still contain digits. The third now ends the string.”
 
-**Sammy** “Here’s a question for the next step. How does text become an integer?”
+**Adam** “Why are there two zero bytes next to each other now?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/08-last-line.md) on screen.*
+**Sammy** “The reader already wrote a zero after the newline. We have just written a second zero one place earlier. Reading the string stops at that earlier one.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+Before     '7'  '2'  '\n'  '\0'      After     '7'  '2'  '\0'  '\0'
+~~~
+
+*Next question on @image1 · How does text become an integer?*
+
+*Leave the [written exercise](../../../start/reading-input-c/08-last-line.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/08-last-line.md) · [Previous episode](563-fresh-answer.md) · [Next episode](565-two-answers.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +142,20 @@ Stage the office conversation “Does an empty line mean there’s nothing left 
 
 [Work through the example](../../../start/reading-input-c/08-last-line.md) · [Previous episode](563-fresh-answer.md) · [Next episode](565-two-answers.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The sum is 178. The mean is about 59.33.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/08-last-line.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How does text become an integer?”
+
+~~~c
+        }
+        char *newline = strchr(line, '\n');
+        if (!newline) {
+~~~
 -->

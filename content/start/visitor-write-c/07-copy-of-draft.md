@@ -29,11 +29,15 @@ The second call takes its input from the destination. The read position is reset
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_bytes/step-7.svg)
 
+**Why go back to the beginning a second time?**
+
+The first seek positions the original stream. After copying we need to read the destination from the beginning. That second read lets us see what actually arrived in the copy.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (ok) ok = copy(dst, stdout);` in `copy_bytes.c`.
-3. Predict the result of this experiment. Replace HI! with BYE! in the source and trace both copy calls.
+3. Replace HI! with BYE! in the source and trace both copy calls.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -136,4 +140,8 @@ Run the unchanged program again. This time creation should fail. Check the origi
 
 [Previous](06-copy-order.md) · [Next](08-checked-copy.md) · [Course contents](index.md) · [Office conversation 763](../../videos/scripts/meet-umicom/763-copy-of-draft.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Replace HI! with BYE! in the source and trace both copy calls.
 -->

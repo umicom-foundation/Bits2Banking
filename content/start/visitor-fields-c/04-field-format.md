@@ -29,11 +29,15 @@ strcmp returns zero when both strings have the same contents. The equality expre
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_strings/step-4.svg)
 
+**Why does the screen say one if the comparison returned zero?**
+
+Read from the inside out. The function returns zero for equal strings. The expression then asks whether that result equals zero. The printed integer is the answer to that second question.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Equal: %d\n", strcmp(a, b) == 0);` in `compare_strings.c`.
-3. Predict the result of this experiment. Read the comparison result and the printed flag separately.
+3. Read the comparison result and the printed flag separately.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -120,4 +124,8 @@ Put `"0005"` in place of `"05"`. Predict both answers. Then change `"00"` to `"0
 
 [Previous](03-field-space.md) · [Next](05-field-empty.md) · [Course contents](index.md) · [Office conversation 816](../../videos/scripts/meet-umicom/816-field-format.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Read the comparison result and the printed flag separately.
 -->

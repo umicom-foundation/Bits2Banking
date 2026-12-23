@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/540-proof-suite.md
 
 PURPOSE:
-Stage the office conversation “Which checks should I keep for the next change?”
+Demonstrate the lesson with check-outline-regression.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How will I know which check failed after a change?
+
+**Episode 540** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read the names first
+
+*Islam and Sammy look at `check-outline-regression.c` on the office monitor.*
+
+**Islam** “Sammy, if I change the reader tomorrow, which of these examples am I supposed to remember to run?”
+
+**Sammy** “Let's keep a small group of checks together. Look at the first four names. They're about comparing strings. The next three use temporary files. When you change something you can run these again and see if a result you relied on has changed.”
+
+## 0:25–1:15 · Group the seven checks
+
+*Show [Group the seven checks](../../../assets/illustrations/c-workshop/score-series/reader-check-12-trace.svg) on @image1. Point to the two groups before running the program.*
+
+**Islam** “That's what you meant by a regression check. Why print all the names if we already have a total at the bottom?”
+
+**Sammy** “Suppose the total says one. Which function are you going to open? Let's try it. Find the check called Case. Change the expected column from twelve to eleven. Keep the text exactly as it is.”
+
+**Islam** “Now it says Case, FAIL. The others still say pass. I know where to look and I can see the later checks ran as well.”
+
+## 1:15–2:20 · Inspect the named results
+
+*Show [Inspect the named results](../../../assets/illustrations/c-workshop/score-series/reader-check-12-result.svg) on @image1. Change one expected position and find the corresponding name.*
+
+**Sammy** “Good. Compare the two letters on paper. Which column is correct? We changed the expectation deliberately. In a real investigation you'd compare the input, the expected answer and the actual answer before deciding what to correct.”
+
+**Islam** “I'll put twelve back. I'd also like to keep the check for a space after the last word. That's very easy to overlook.”
+
+**Sammy** “Add it beside the other column checks. Give it a name that will make sense to you when it appears in the report.”
+
+[Follow the written steps](../../../start/computer-to-c/line-tests/12-proof-suite.md) · [Previous episode](539-endings-table.md) · [Next episode](541-one-extra-stop.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which checks should I keep for the next change?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which checks should I keep for the next change?
 
 **Episode 540** · Target 2:12 · Umicom office
@@ -92,3 +135,5 @@ Load [checks-proof-suite-result.png](../../../assets/illustrations/office-video/
 [Work through the example](../../../start/computer-to-c/line-tests/12-proof-suite.md) · [Previous episode](539-endings-table.md) · [Opening series](index.md)
 
 [Next episode · Why are three lines marked when I added only one?](541-one-extra-stop.md)
+
+-->

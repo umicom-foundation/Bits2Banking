@@ -29,16 +29,22 @@ The conversion takes at most two characters after leading white space. This exer
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_score/step-6.svg)
 
+**If the file contains three digits, can the check still say we read seventy-two?**
+
+The field width lets this conversion consume at most two characters of the number. The third digit stays unread. This example checks the converted value without checking the rest of the file.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `int read_count = fscanf(in, "%2d", &score);` in `save_score.c`.
-3. Predict the result of this experiment. In a fresh folder change the written number to 725. Leave the comparison as it is.
+3. In a fresh folder change the written number to 725. Leave the comparison as it is.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
 
 Only 72 is read. The extra digit shows why a width alone cannot validate a line.
+
+**Check the whole file.** The text still contains `725`. Only the first two characters were used for this conversion. The later [array example](../visitor-book-c/07-book-add.md) checks for extra input after the expected fields.
 
 [Original output for comparison](../../assets/illustrations/c-workshop/save_score/output.svg) · [Video script 850](../../videos/scripts/meet-umicom/850-slip-digits.md)
 
@@ -115,4 +121,8 @@ Add `"41 "` to the list. Predict the result before you compile. That last space 
 
 [Previous](05-slip-fields.md) · [Next](07-slip-rebuild.md) · [Course contents](index.md) · [Office conversation 850](../../videos/scripts/meet-umicom/850-slip-digits.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. In a fresh folder change the written number to 725. Leave the comparison as it is.
 -->

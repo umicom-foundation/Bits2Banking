@@ -29,11 +29,15 @@ A single matching character is both the first and last occurrence. The two point
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_positions/step-8.svg)
 
+**Can both pointers refer to the very same byte?**
+
+Yes. Look for a character that occurs once. The first and last searches must agree on its position. Subtracting those two valid pointers gives zero.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Distance: %td\n", last - found);` in `text_positions.c`.
-3. Predict the result of this experiment. Use w in both searches. Compare the two printed indices and the distance.
+3. Use w in both searches. Compare the two printed indices and the distance.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -188,4 +192,8 @@ Search for `Ali` and open row 2. Write down the name, ticket and quantity. Repea
 
 Both answers belong to Alina Noor. Imagine clicking her name instead of typing the number. The window can tell us where you clicked, but we still need the same link between a result and its original request. [Put the three names in a window](../visitor-window-c/01-visitor-list.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use w in both searches. Compare the two printed indices and the distance.
 -->

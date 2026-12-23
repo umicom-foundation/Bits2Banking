@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/274-page-before-index.md
 
 PURPOSE:
-Stage the office conversation “If the first position is zero, why can’t I ask for page zero?”
+Show how to convert a line number to an array index with line-subscript.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why do we subtract one before reading a line?
+
+**Episode 274** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Check the number before subtracting
+
+*Adam and Sammy look at `line-subscript.c` on the office monitor.*
+
+**Adam** “Sammy, I put a nine inside the square brackets to get the ninth line and I'm getting the average. Wasn't the ninth line the sum?”
+
+**Sammy** “It was. Cover up everything except the first box. That's the first line in your editor. If I give you the address of that box, how many boxes do you need to move to reach it?”
+
+## 0:25–1:15 · Number the boxes
+
+*Show [Number the boxes](../../../assets/illustrations/c-workshop/score-series/mark-02-trace.svg) on @image1. Align the first line with index zero and the last with twelve.*
+
+**Adam** “None. I'm already there. So that's why there's a zero underneath the one. The second box is one away from the beginning.”
+
+**Sammy** “Follow those two rows along to ten. The number above the box is what you type. The index below tells C which element to use. What would you put inside the brackets for the sum?”
+
+**Adam** “Eight. But if I type zero and we take one away, haven't we got a problem before we even look at the array?”
+
+## 1:15–2:20 · Check the limits
+
+*Show [Check the limits](../../../assets/illustrations/c-workshop/score-series/mark-02-result.svg) on @image1. Point out both refusals and the accepted last line.*
+
+**Sammy** “Yes. So the first question in the function is whether we've been given a line we can use. Look at the two ends of the output. Which numbers did we refuse?”
+
+**Adam** “Zero and fourteen. Thirteen went through. I nearly stopped at twelve because that's the last index.”
+
+**Sammy** “Keep thirteen as the last line people can request. Do the subtraction once, after that check. Now your ninth line and my ninth line both show the addition.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/02-page-before-index.md) · [Previous episode](273-wrong-bookmark.md) · [Next episode](275-read-a-mark.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “If the first position is zero, why can’t I ask for page zero?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # If the first position is zero, why can’t I ask for page zero?
 
 **Episode 274** · Target 2:09 · Umicom office
@@ -88,3 +131,5 @@ Load [bookmark-page-before-index-result.png](../../../assets/illustrations/offic
 **Adam.** Zero. I’ll put that one in the program as well.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/02-page-before-index.md) · [Previous episode](273-wrong-bookmark.md) · [Next episode](275-read-a-mark.md) · [Opening series](index.md)
+
+-->

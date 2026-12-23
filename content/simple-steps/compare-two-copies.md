@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/simple-steps/compare-two-copies.md
 
 PURPOSE:
-Compare two copies of a print list.
+Practise the checks taught in outline-compare-text.c with the same input and terminal commands.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,70 @@ LICENCE:
 MIT
 -->
 
+# Locate the first difference between two copies
+
+## 1. Read the second line in each file
+
+[Set up the practice folder](../start/computer-to-c/compare-lines/00-files.md). Save all the files below in that folder. The program opens both inputs for reading. Keep your examples unchanged so you can repeat each comparison.
+
+Main program · [outline-compare-text.c](../labs/native/score-series/outline-compare-text.c)
+
+Save these supporting files in the same folder. [bounded.h](../labs/native/score-series/bounded.h) and [bounded.c](../labs/native/score-series/bounded.c) · [outline-pair.h](../labs/native/score-series/outline-pair.h) and [outline-pair.c](../labs/native/score-series/outline-pair.c) · [outline-column.h](../labs/native/score-series/outline-column.h) and [outline-column.c](../labs/native/score-series/outline-column.c)
+
+Input for this exercise · [loop-outline.txt](../labs/native/score-series/loop-outline.txt) · [loop-short-title.txt](../labs/native/score-series/loop-short-title.txt) · [loop-swapped.txt](../labs/native/score-series/loop-swapped.txt) · [loop-gap.txt](../labs/native/score-series/loop-gap.txt) · [loop-cut.txt](../labs/native/score-series/loop-cut.txt)
+
+Open `loop-outline.txt` and `loop-short-title.txt` in the editor. On line 2 both begin with `42. The for`. Count the two digits, the full stop, the two spaces and the six letters. What is at the next position in each string?
+
+## 2. Build once
+
+Choose one terminal. Run the compiler command first. If you see an error, open the [file and compiler reference](../wiki/compare-lines.md) and check the names. After a successful compile, type the run command. Read the exit status immediately afterwards.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra outline-compare-text.c bounded.c outline-pair.c outline-column.c -o outline-compare-text.exe
+.\outline-compare-text.exe loop-outline.txt loop-short-title.txt
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra outline-compare-text.c bounded.c outline-pair.c outline-column.c -o outline-compare-text
+./outline-compare-text loop-outline.txt loop-short-title.txt
+echo $?
+```
+
+![Read the line, column and status](../assets/illustrations/c-workshop/score-series/text-rows-16-result.svg)
+
+The program stops at line 2, column 12. The left string continues with a space. The right string ends here. The terminal reports 1 because the text differs.
+
+## 3. Use the same program for each comparison
+
+Keep `loop-outline.txt` as your first input. In the run command, replace the second filename with each name below. Leave the compiler command alone. Check the last command in step 2 after each run.
+
+| Second filename | First result | Status |
+| --- | --- | --- |
+| `loop-outline.txt` | Same text in 4 lines | 0 |
+| `loop-swapped.txt` | Line 1, column 9 | 1 |
+| `loop-gap.txt` | Line 2, column 1 | 1 |
+| `loop-cut.txt` | The second file ends before line 4. | 1 |
+
+Leave the second filename out once. Expect `Supply two filenames` and status 2. If a valid pair gives 2, look at the diagnostic before changing the text. Check that the input names and extensions are correct. A line longer than 63 text bytes or containing an embedded zero also prevents this comparison.
+
+## 4. Decide what the result tells you
+
+An equal result concerns the text on each line. The reader accepts LF and CRLF line endings and accepts a final line without a newline. A byte comparison could still find a difference in those endings. Columns here count bytes within one line. For plain ASCII titles without tabs you can count them in the editor.
+
+[Worked lesson](../start/computer-to-c/compare-lines/16-compare-lines.md) · [Episode 516](../videos/scripts/meet-umicom/516-compare-lines.md) · [Chapter contents](../start/computer-to-c/compare-lines/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Compare two copies of a print list.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Compare two copies of a print list
 
 Islam wants to know whether she can use the printer’s new list. Keep the approved copy on the left and change only the second filename for each check.
@@ -75,3 +139,5 @@ A missing filename means you couldn’t finish the comparison. Check the exact s
 Read the [rules for comparing short lines](../wiki/compare-lines.md) or [return to the lessons](../start/computer-to-c/compare-lines/index.md).
 
 [What if a caption is longer than sixteen characters?](../start/computer-to-c/long-lines/index.md).
+
+-->

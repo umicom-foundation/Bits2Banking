@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/461-number-on-the-back.md
 
 PURPOSE:
-Stage the office conversation “Which ten o’clock picture shows the entrance?”
+Demonstrate the lesson with topic-key.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What does 41 identify in the course?
+
+**Episode 461** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Locate the original entry
+
+*Adam and Sammy look at `topic-key.c` on the office monitor.*
+
+**Adam** “Sammy, I opened the C outline and found the while loop. There's a forty-one beside it. Is that the number I'd use to find it in a shorter list?”
+
+**Sammy** “Find lesson 41 in the C outline. Read the number and title separately. The number identifies the lesson. If we copy just that one line onto a new page, what number should stay beside the title?”
+
+## 0:25–1:15 · Read the course entries
+
+*Show [Read the course entries](../../../assets/illustrations/c-workshop/score-series/outline-key-01-trace.svg) on @image1. Point to the number before reading the title.*
+
+**Adam** “I'd keep forty-one. If I changed it to one, somebody looking in the full course would open the first lesson instead.”
+
+**Sammy** “The program stores the lesson number in an integer. The first call prints that value using the decimal conversion. The next call prints the title. The program has two separate pieces of information that belong together.”
+
+**Adam** “Can I tell from the integer that this is a lesson about a loop?”
+
+## 1:15–2:20 · Read the first entry in two parts
+
+*Show [Read the first entry in two parts](../../../assets/illustrations/c-workshop/score-series/outline-key-01-result.svg) on @image1. Compare the two lines with the single outline entry.*
+
+**Sammy** “What do you see if I cover the title? The integer is useful because the course gives it a meaning. Which part would you have to look up if I only gave you the number?”
+
+**Adam** “I'd need the title. If the two values are always used together, I'd like to keep them in the same place.”
+
+**Sammy** “Change the number to 42 and run the program again. Compare the output with lesson 42 in the outline. Correct the title to The for Loop as well. Why didn't the compiler warn you about the earlier mismatch?”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/01-number-on-the-back.md) · [Previous episode](460-verified-report.md) · [Next episode](462-caption-card.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which ten o’clock picture shows the entrance?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which ten o’clock picture shows the entrance?
 
 **Episode 461** · Target 2:17 · Umicom office
@@ -92,3 +135,5 @@ Load [match-number-on-the-back-result.png](../../../assets/illustrations/office-
 **Sara.** Because you typed those in yourself. You haven’t actually asked the computer to look anything up yet.
 
 [Work through the example](../../../start/computer-to-c/match-photos/01-number-on-the-back.md) · [Previous episode](460-verified-report.md) · [Next episode](462-caption-card.md) · [Opening series](index.md)
+
+-->

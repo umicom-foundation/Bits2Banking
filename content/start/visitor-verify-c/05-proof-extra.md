@@ -29,11 +29,15 @@ Checking the lengths first rules out extra elements that do not occur in the inp
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/verify_order/step-5.svg)
 
+**Why check the lengths before checking individual values?**
+
+If one array contains an extra element it cannot be a rearrangement of the other. The length comparison catches that case before any frequency scan is needed.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int same = n == m;` in `verify_order.c`.
-3. Predict the result of this experiment. Restore the output and append another 500 to it.
+3. Restore the output and append another 500 to it.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -133,4 +137,8 @@ Create `extra.txt` by saving a copy of the complete morning file and adding the 
 
 [Previous](04-proof-totals.md) · [Next](06-proof-first.md) · [Course contents](index.md) · [Office conversation 793](../../videos/scripts/meet-umicom/793-proof-extra.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the output and append another 500 to it.
 -->

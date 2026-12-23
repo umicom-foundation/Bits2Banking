@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/490-last-good-list.md
 
 PURPOSE:
-Stage the office conversation “If a new file is rejected, what’s still on my screen?”
+Demonstrate the lesson with keep-reference.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is an unchanged count enough to prove the old entries survived?
+
+**Episode 490** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Save an independent copy
+
+*Adam and Sammy look at `keep-reference.c` on the office monitor.*
+
+**Adam** “The replacement file was rejected. I printed the number of entries before and after and got four both times. How can I tell if one of the titles changed?”
+
+**Sammy** “Load loop-outline.txt first. Make a copy of the complete structure before trying loop-repeat.txt. Find the repeated number in the second file. Which values should you compare after the failed call?”
+
+## 0:25–1:15 · Keep a separate copy
+
+*Show [Keep a separate copy](../../../assets/illustrations/c-workshop/score-series/outline-compare-06-trace.svg) on @image1. Point out the copy made before the second call.*
+
+**Adam** “I'd compare each number and every character of the title. I'd also check their positions because an exchange could leave all the titles present.”
+
+**Sammy** “The saved structure has its own array and title storage. The sequence check compares the count and then every number and title at the same position. The program also checks the reason for the refusal and the row where it occurred.”
+
+**Adam** “Could we just keep a pointer to the original list instead of copying it?”
+
+## 1:15–2:20 · Inspect the refusal and the saved list
+
+*Show [Inspect the refusal and the saved list](../../../assets/illustrations/c-workshop/score-series/outline-compare-06-result.svg) on @image1. Read the row number separately from the result of the check.*
+
+**Sammy** “Point both hands at the same list. Now change the first entry. If you follow either pointer after that change, which version of the first entry would you read?”
+
+**Adam** “Both pointers would show the changed entry. I'd have nothing independent to compare it with. The copy has to exist before I attempt the replacement.”
+
+**Sammy** “In a practice copy, change the first title after the failed call but before the comparison. Keep the count unchanged. You should now see Unchanged 0 and an exit status of one. Undo that change after the check.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-approvals/06-last-good-list.md) · [Previous episode](489-approved-set.md) · [Next episode](491-export-captions.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “If a new file is rejected, what’s still on my screen?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # If a new file is rejected, what’s still on my screen?
 
 **Episode 490** · Target 2:08 · Umicom office
@@ -90,3 +133,5 @@ Load [approval-last-good-list-result.png](../../../assets/illustrations/office-v
 **Adam.** The numbers and the captions. All I know so far is I can read it.
 
 [Work through the example](../../../start/computer-to-c/photo-approvals/06-last-good-list.md) · [Previous episode](489-approved-set.md) · [Next episode](491-export-captions.md) · [Opening series](index.md)
+
+-->

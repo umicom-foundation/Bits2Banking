@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/350-combine-two-lists.md
 
 PURPOSE:
-Stage the office conversation “Can two more names fit in one space?”
+Show how to combine two lists with a shared entry with combine-labels.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why do two lists of two names give three entries?
+
+**Episode 350** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count only additions
+
+*Adam and Sammy look at `combine-labels.c` on the office monitor.*
+
+**Adam** “Sammy, I started with two names in each file. I've put them together and now I've got three. Where's the fourth one?”
+
+**Sammy** “Let's see whether we can account for every entry. Start with the first two. Read the names and the numbers and I'll write them down.”
+
+## 0:25–1:15 · Read the two lists
+
+*Show [Read the two lists](../../../assets/illustrations/c-workshop/score-series/named-38-trace.svg) on @image1. Underline the matching pair in each list.*
+
+**Adam** “Sum on nine and average on ten. The second file starts with average on ten. Ah, you've already written that one down.”
+
+**Sammy** “Exactly. There's no new information in that pair. Now read the last entry in the second file. Can you see that name anywhere on the first list?”
+
+**Adam** “Output on eleven. No, we need to keep that one. So we should get sum, average and output in that order. What happens if there isn't room?”
+
+## 1:15–2:20 · Check the combined order
+
+*Show [Check the combined order](../../../assets/illustrations/c-workshop/score-series/named-38-result.svg) on @image1. Count the three lines before showing the separate capacity example.*
+
+**Sammy** “Let's try the other file. This time we're giving the program three more names, all different from the first two. We've only got four places altogether. Watch the second reply.”
+
+**Adam** “No room. It hasn't printed the first four and left me thinking I'd got the whole list. What if the table's full and the next name is a repeat?”
+
+**Sammy** “Good question. Look at which check comes first. If the name and number already agree, we don't need another place. Try following that branch with your finger before you change the input.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/38-combine-two-lists.md) · [Previous episode](349-compare-a-pair.md) · [Next episode](351-stop-at-a-clash.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can two more names fit in one space?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can two more names fit in one space?
 
 **Episode 350** · Target 2:09 · Umicom office
@@ -88,3 +131,5 @@ Load [names-combine-two-lists-result.png](../../../assets/illustrations/office-v
 **Adam.** There it is. We’ve got the same four names. I can leave the bigger sheet where it is.
 
 [Work through the example](../../../start/computer-to-c/named-marks/38-combine-two-lists.md) · [Previous episode](349-compare-a-pair.md) · [Next episode](351-stop-at-a-clash.md) · [Opening series](index.md)
+
+-->

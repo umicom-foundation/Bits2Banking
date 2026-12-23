@@ -29,16 +29,28 @@ The search finds the newline if it is in the stored text. This program requires 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-7.svg)
 
+**What if the buffer contains digits but no newline?**
+
+The search returns a null pointer. We can’t tell from those digits alone whether we have the full answer. This program stops before converting a possible fragment.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `char *newline = strchr(line, '\n');` in `read_scores.c`.
-3. Predict the result of this experiment. Enter a line of 64 digits. Read the message and start the program again.
-4. Compare your prediction with the relevant value or message.
+3. Enter a line of 64 digits. Read the message and start the program again.
+4. Compare the number of characters that fit in a single read with the position of the newline you typed.
 
 ## Check your reasoning
 
 The first read cannot include that newline. The program stops before converting a partial line.
+
+**Can the program tell me how many digits are still waiting?**
+
+The absence of a newline tells us that this read didn’t deliver the required ending. It doesn’t tell us how much input remains. A short last line without Enter also fails this check.
+
+~~~text
+63 digits in line, then a zero byte     Long or unfinished line
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 563](../../videos/scripts/meet-umicom/563-fresh-answer.md)
 
@@ -140,4 +152,10 @@ Use `Marissa` again. You should get the label straight away. Then try two long a
 
 [Previous](06-short-field.md) · [Next](08-last-line.md) · [Course contents](index.md) · [Office conversation 563](../../videos/scripts/meet-umicom/563-fresh-answer.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Enter a line of 64 digits. Read the message and start the program again.
+
+4. Compare your prediction with the relevant value or message.
 -->

@@ -29,11 +29,15 @@ The write stops before the terminating zero. Only the visible characters enter t
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_bytes/step-2.svg)
 
+**Where does the writer stop in the string?**
+
+The zero byte tells the string-writing function when to stop. It isn’t part of the text written. A later byte-by-byte copy can read only what made it into the stream.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int ok = fputs("HI!", src) >= 0 &&` in `copy_bytes.c`.
-3. Predict the result of this experiment. Count the bytes in the original file on an ASCII system.
+3. Count the bytes in the original file on an ASCII system.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -116,4 +120,8 @@ Try a name made of three spaces. Then try `Sam Lee` with a quantity of 6. Both s
 
 [Previous](01-slip-lines.md) · [Next](03-one-slip-copy.md) · [Course contents](index.md) · [Office conversation 758](../../videos/scripts/meet-umicom/758-slip-boundary.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Count the bytes in the original file on an ASCII system.
 -->

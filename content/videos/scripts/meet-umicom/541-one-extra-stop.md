@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/541-one-extra-stop.md
 
 PURPOSE:
-Stage the office conversation “Why are three lines marked when I added only one?”
+Demonstrate the lesson with extra-loop-number.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is the last unpaired lesson necessarily the extra one?
+
+**Episode 541** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Compare by position
+
+*Sara and Sammy look at `extra-loop-number.c` on the office monitor.*
+
+**Sara** “If the program tells me fifty is left over, does that mean fifty is the extra lesson?”
+
+**Sammy** “Before you decide, Sara, show me where fifty is in the first list. Now find it in the second one. Do we have it in both?”
+
+## 0:25–1:15 · Match the lesson numbers
+
+*Show [Match the lesson numbers](../../../assets/illustrations/c-workshop/score-series/extra-row-01-trace.svg) on @image1. Trace lesson 50 diagonally between the two arrays.*
+
+**Sara** “Yes. It's on row three in the short list and row four in the long one. The number I can only find on one side is forty-three.”
+
+**Sammy** “Exactly. Read what the loop actually does. It compares row one with row one. Then row two with row two. On the third row we have fifty opposite forty-three. What's left when the short list ends?”
+
+**Sara** “Fifty in the long list. That's why it prints Unpaired fifty. I was treating that as the answer to a different question.”
+
+## 1:15–2:20 · Read the positional comparison
+
+*Show [Read the positional comparison](../../../assets/illustrations/c-workshop/score-series/extra-row-01-result.svg) on @image1. Compare the last message with the actual extra number.*
+
+**Sammy** “Now put a finger over forty-three on the right. Read the other numbers down the page. Can you get the original list back without moving any of them?”
+
+**Sara** “I can. Forty-one, forty-two and fifty, in exactly the same order. If I put forty-three at the top I'd still have fifty left at the bottom when I compared the rows.”
+
+**Sammy** “Try that in the program. It shows why we need to look at the matching entries at the beginning and the end before we name the extra line.”
+
+[Follow the written steps](../../../start/computer-to-c/align-lines/01-one-extra-stop.md) · [Previous episode](540-proof-suite.md) · [Next episode](542-front-agreement.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why are three lines marked when I added only one?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why are three lines marked when I added only one?
 
 **Episode 541** · Target 2:11 · Umicom office
@@ -94,3 +137,5 @@ Load [walk-one-extra-stop-result.png](../../../assets/illustrations/office-video
 **Islam.** No. It told me which lines were different. I should have asked whether one new sign explained the lot.
 
 [Work through the example](../../../start/computer-to-c/align-lines/01-one-extra-stop.md) · [Previous episode](540-proof-suite.md) · [Next episode](542-front-agreement.md) · [Opening series](index.md)
+
+-->

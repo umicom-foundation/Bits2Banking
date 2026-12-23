@@ -37,21 +37,25 @@ MIT
             else if (c == '\n') printf("Line: %s\n", line);
 ~~~
 
-**Sammy** “If you see two blank lines, check which function is adding each newline.”
+**Sara** “Will a shorter final read be thrown away?”
+
+**Sammy** “A successful read may give us the last few characters without a newline. This program accepts them when the extra read confirms a clean end. That’s a choice made by this reader.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use just HI! with no newline as the entire input.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the five buffer cells. Keep any separate lookahead byte outside those cells and mark where the string ends.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The program prints Final followed by HI!.”
 
-**Sammy** “Here’s a question for the next step. What is the first length that cannot fit?”
+*Next question on @image1 · What is the first length that cannot fit?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-lines-c/06-line-zero.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-lines-c/06-line-zero.md) on screen.*
+
+[Work through the example](../../../start/visitor-lines-c/06-line-zero.md) · [Previous episode](825-line-resume.md) · [Next episode](827-line-priority.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Which zero did the reader find?”
 
 [Work through the example](../../../start/visitor-lines-c/06-line-zero.md) · [Previous episode](825-line-resume.md) · [Next episode](827-line-priority.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If you see two blank lines, check which function is adding each newline.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-lines-c/06-line-zero.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What is the first length that cannot fit?”
 -->

@@ -57,6 +57,8 @@ MIT
 
 ![PowerShell shows .\mean_file.exe short.txt and the output Check line 3 or the input stream.](../../../assets/illustrations/c-arguments/mean-file-second.png)
 
+*Align the first two lines of each file. Leave the missing third line visible as an empty space outside the shorter file.*
+
 **Sara.** Let me try the shorter file. It says check line three or the input stream. There’s no line three.
 
 **Sammy.** Exactly. We expected a third score and couldn’t read one. Now think about what would happen if the third score were zero.
@@ -65,7 +67,7 @@ MIT
 
 **Islam.** And if the line was blank?
 
-**Sammy.** There’d be no number to convert. A blank line, a missing line and a line containing zero are different inputs. Try those in separate copies of the file. Keep the original so you can always go back and check the first result.
+**Sammy.** A blank line has no number to convert. Compare that with a zero on the third line. Zero gives us a score to include in the total, while a blank line still leaves us one score short.
 
 [Work through the example](../../../start/visitor-snapshot-c/08-desk-query.md) · [Previous episode](875-desk-changes.md) · [Next episode](877-recover-set.md) · [Opening series](index.md)
 
@@ -145,4 +147,8 @@ Stage the office conversation “Can we do that with one program?”
 <!-- The two C chapters now use one calculation from input to file handling. Previous links are retained for comparison.
 [Next episode · Please don’t save over that file](877-recover-set.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** There’d be no number to convert. A blank line, a missing line and a line containing zero are different inputs. Try those in separate copies of the file. Keep the original so you can always go back and check the first result.
 -->

@@ -37,13 +37,15 @@ MIT
     for (size_t i = 0; i < 3; ++i) out[i] = next[i];
 ~~~
 
-**Sammy** “With complete input the three values move together. With an incomplete line the receiving row remains unchanged.”
+**Adam** “What if all three scores were correct before the extra line?”
+
+**Sammy** “There’s one last read before the copy. A further byte means the input contains more than the agreed three lines. Even a blank fourth line supplies a byte and prevents the copy.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Append a fourth line containing 72 and a newline. Compare with the original input.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate rows for the temporary and destination arrays. Leave the destination alone until the final check succeeds.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If even the last pair of digits is refused, check for the required final newline.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/08-restore-again.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-restore-c/08-restore-again.md) on screen.*
+
+[Work through the example](../../../start/visitor-restore-c/08-restore-again.md) · [Previous episode](867-restore-end.md) · [Next episode](869-desk-begin.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -130,4 +134,12 @@ Stage the office conversation “Why run the broken file again?”
 -->
 <!-- Teach argument handling with the same three numbers used in the average program. The earlier exercise remains in source for comparison.
 [Next episode · Do I have to compile it every morning?](869-desk-begin.md)
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “With complete input the three values move together. With an incomplete line the receiving row remains unchanged.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/08-restore-again.md) on screen.*
 -->

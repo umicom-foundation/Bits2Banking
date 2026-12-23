@@ -49,6 +49,10 @@ This is a short exercise with ordinary numbers that fit in a `float`. Checking t
 
 What does the 3 after `!=` stand for? It’s the number of assignments we need. Later we divide by `3.0` because we’re averaging three numbers. The two lines use three for different purposes.
 
+**Does a third conversion that fails leave the value zero in `c`?**
+
+This declaration gives `c` no initial value. If only the first two conversions succeed, use the return count to leave the program before reading `c`. Entering a valid zero would count as a third assignment.
+
 [Previous](05-recover-count.md) · [Contents](index.md) · [Next](07-recover-copy.md) · [Video script 882](../../videos/scripts/meet-umicom/882-recover-pick.md)
 
 <!-- The original description is retained with the earlier lesson below.

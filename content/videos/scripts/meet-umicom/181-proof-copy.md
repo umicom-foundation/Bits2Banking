@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/181-proof-copy.md
 
 PURPOSE:
-Stage the office conversation “Will a comma split my caption in two?”
+Show how to read back a temporary CSV stream with rehearse-output.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why are there four lines for three scores?
+
+**Episode 181** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Return to the beginning
+
+*Sara and Sammy look at `rehearse-output.c` on the office monitor.*
+
+**Sara** “Hey Sammy, I thought there were only three scores in the file. I've counted them here, and your program's telling me there are four lines.”
+
+**Sammy** “Let's read those four lines together. Start right at the top. What's the first number on the first line?”
+
+## 0:25–1:15 · Count the header once
+
+*Show [Count the header once](../../../assets/illustrations/c-workshop/score-series/edit-17-trace.svg) on @image1. Read down the four lines and take the cursor back to the start.*
+
+**Sara** “There isn't one. It says position, comma, score. Ah, I'm counting the names of the columns as well. So the first score is actually on line two.”
+
+**Sammy** “Exactly. Now have a look at where we are in the file just after we've written the last score. If I start reading from there, how many lines are left?”
+
+**Sara** “None. We'd have to go back to the beginning. Is that what the line with SEEK SET is doing?”
+
+## 1:15–2:20 · Check the count
+
+*Show [Check the count](../../../assets/illustrations/c-workshop/score-series/edit-17-result.svg) on @image1. Repeat with one different score to show the limit of counting.*
+
+**Sammy** “Yes. We're asking to go back to the start, with an offset of zero. Once that's worked, we read a complete line, count it and carry on until there are no more.”
+
+**Sara** “So now I've got four. Can I say the file's correct? We've got the heading and the right number of scores.”
+
+**Sammy** “Let's change one of those scores and count again. Still four. That count's useful, but it can't tell us whether we wrote 72 or 73. We'll check the individual values when we open the saved copy.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/17-proof-copy.md) · [Previous episode](180-difference.md) · [Next episode](182-new-copy.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Will a comma split my caption in two?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Will a comma split my caption in two?
 
 **Episode 181** · Target 2:35 · Umicom office
@@ -96,3 +139,5 @@ Load [caption-proof-copy-result.png](../../../assets/illustrations/office-video/
 **Sammy.** This one’s gone. We only asked for a temporary proof. Now we can choose a name for the copy you want to keep.
 
 [Work through the example](../../../start/computer-to-c/editing/17-proof-copy.md) · [Previous episode](180-difference.md) · [Next episode](182-new-copy.md) · [Opening series](index.md)
+
+-->

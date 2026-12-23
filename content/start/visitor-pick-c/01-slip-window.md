@@ -29,11 +29,15 @@ Each string supplies a label. The final null pointer marks the end of the list.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/select_index/step-1.svg)
 
+**Is the last entry in the array another choice?**
+
+The last entry is a null pointer. It marks the end of the list supplied to GTK. The earlier entries are pointers to the text that appears in the menu.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `const char *items[] = {"72", "73", "33", NULL};` in `select_index.c`.
-3. Predict the result of this experiment. Count the labels before NULL. Open the list and compare the order.
+3. Count the labels before NULL. Open the list and compare the order.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -133,4 +137,8 @@ Select ticket 2 and then ticket 5. Count the highlighted rows. Close the window 
 
 [Previous](00-practice.md) · [Next](02-selected-slip.md) · [Course contents](index.md) · [Office conversation 709](../../videos/scripts/meet-umicom/709-slip-window.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Count the labels before NULL. Open the list and compare the order.
 -->

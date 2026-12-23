@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/records/19-boundaries.md
 
 PURPOSE:
-Check a table of valid and invalid records and the destination after rejection.
+Check the expected result and the stored value on both sides of each limit.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,90 @@ LICENCE:
 MIT
 -->
 
+# Check both sides of each limit
+
+Write the expected answers before looking at the validation code. A test case has an input and a prediction. A failure means we need to check where the two disagree.
+
+## 1. Group the examples
+
+Try 0 and 100, then a negative spelling and 101. Try an empty field and four zeroes. A value can be in range after conversion and still have too many digits. Finally try the first and last positions and the two outside them.
+
+![Choose the boundary cases. Score       -1   0       100   101](../../../assets/illustrations/c-workshop/score-series/record-19-trace.svg)
+
+## 2. Read `limits.c`
+
+Save these supporting files in the same folder. [results.h](../../../labs/native/score-series/results.h) and [results.c](../../../labs/native/score-series/results.c)
+
+Save [limits.c](../../../labs/native/score-series/limits.c) in the [practice folder](index.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+#include "results.h"
+
+int main(void)
+{
+    struct test { const char *text; int wanted; };
+    const struct test cases[] = {
+        {"1: 0", 0}, {"1: 100", 100}, {"1: 101", -1},
+        {"1: -1", -1}, {"1: ", -1}, {"1: 0000", -1},
+        {"0: 72", -1}, {"3: 33", 33}, {"4: 33", -1}
+    };
+    int failures = 0;
+    for (size_t i = 0; i < sizeof cases / sizeof cases[0]; ++i) {
+        struct result row = {2, 73};
+        int ok = accept(cases[i].text, &row);
+        int expected = cases[i].wanted;
+        int pass = expected < 0
+            ? (!ok && row.position == 2 && row.score == 73)
+            : (ok && row.score == expected &&
+               row.position == cases[i].text[0] - '0');
+        if (!pass) {
+            printf("Check [%s]\n", cases[i].text);
+            ++failures;
+        }
+    }
+    printf("Failures: %d\n", failures);
+    return failures != 0;
+}
+```
+
+The test uses −1 as a marker for refusal. Each refusal must also leave the original pair `2: 73` unchanged. A successful call must supply both expected fields. We count disagreements and report their inputs.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `limits.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra limits.c results.c -o limits.exe
+.\limits.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra limits.c results.c -o limits
+./limits
+echo $?
+```
+
+![Change one expectation. Check \[1: 100\]](../../../assets/illustrations/c-workshop/score-series/record-19-result.svg)
+
+In a practice copy change the expected score for `1: 100` to −1. Rebuild and expect one failure. Check the rule before changing the implementation. Restore the expected value to 100 and check again.
+
+[Practice guide](../../../simple-steps/check-record-limits.md) · [File and compiler reference](../../../wiki/picture-records.md)
+
+[Previous](18-import.md) · [Episode 139](../../../videos/scripts/meet-umicom/139-exactly-enough.md) · [Next](20-stream-cases.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Check a table of valid and invalid records and the destination after rejection.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Check both sides of a limit
 
 An editor accepts `North entry` and refuses `North entry!`. How would you catch a later change that accidentally rejects both?
@@ -98,3 +182,5 @@ In a practice copy, change **only** the expected ID in case 11 from 5 to 12. Reb
 [Previous](18-import.md) · [Next · Can we check a broken file without damaging our own?](20-stream-cases.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 139](../../../videos/scripts/meet-umicom/139-exactly-enough.md) · [Compare the duplicate ID in five languages](27-compare-duplicates.md)
+
+-->

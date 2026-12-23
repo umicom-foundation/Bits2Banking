@@ -37,21 +37,25 @@ MIT
     const char key[] = "or";
 ~~~
 
-**Sammy** “Spaces and punctuation occupy positions too.”
+**Islam** “Do I count the comma and space as well?”
+
+**Sammy** “Give the comma position five and the space position six. The next character is w at seven. In this example every displayed character occupies one byte.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Number the characters from zero.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the bytes in the original text. Put the key underneath and mark the first complete match, if one exists.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The w has index 7.”
 
-**Sammy** “Here’s a question for the next step. What makes a substring?”
+*Next question on @image1 · What makes a substring?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/01-part-name.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-search-c/01-part-name.md) on screen.*
+
+[Work through the example](../../../start/visitor-search-c/01-part-name.md) · [Previous episode](596-visitor-menu.md) · [Next episode](598-empty-search.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “I can see Ali on the list. Why can’t the comp
 
 [Work through the example](../../../start/visitor-search-c/01-part-name.md) · [Previous episode](596-visitor-menu.md) · [Next episode](598-empty-search.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Spaces and punctuation occupy positions too.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/01-part-name.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What makes a substring?”
 -->

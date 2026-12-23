@@ -55,6 +55,8 @@ MIT
 
 ![PowerShell displays 178, then 59.00 and 59.33.](../../../assets/illustrations/c-average/scores-division-after.png)
 
+*Cover the result column. Reveal the two quotients only after comparing the operands.*
+
 **Sara.** After the division. Oh, we’ve already lost the fraction.
 
 **Sammy.** Exactly. Look at the second calculation. What did I change?
@@ -71,7 +73,7 @@ MIT
 
 **Sara.** No. This time the sum is already a float.
 
-**Sammy.** That’s the part I wanted you to see. Check the types on both sides of the division sign.
+**Sammy.** Yes. Find the type of the sum before you look at the answer. In the first program the sum was already floating point. In this one, both operands in that first division are integers.
 
 [Work through the example](../../../start/visitor-revision-c/01-revise-orders.md) · [Previous episode](884-recover-close.md) · [Next episode](886-revise-draft.md) · [Series](index.md)
 
@@ -156,4 +158,8 @@ Stage the office conversation “Adam has got two receipts”
 
 [Work through the example](../../../start/visitor-revision-c/01-revise-orders.md) · [Previous episode](884-recover-close.md) · [Next episode](886-revise-draft.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** That’s the part I wanted you to see. Check the types on both sides of the division sign.
 -->

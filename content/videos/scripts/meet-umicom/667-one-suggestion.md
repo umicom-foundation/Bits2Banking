@@ -37,21 +37,25 @@ MIT
     gtk_label_set_text(GTK_LABEL(state->label), line);
 ~~~
 
-**Sammy** “Start with 72 on screen. Press Next three times and record each value as it appears.”
+**Islam** “Which instruction decides whether I see the old or the new number?”
+
+**Sammy** “Find the assignment to the index and the formatting call below it. The formatting call reads the updated position. Reversing those operations would display the previous selection.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Predict the third click from startup.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the index beside the visible label. Advance one click at a time and pause on the last index before the wrap to zero.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “It displays the first score, 72.”
 
-**Sammy** “Here’s a question for the next step. Can repeated clicks create extra labels?”
+*Next question on @image1 · Can repeated clicks create extra labels?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/07-one-suggestion.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-controls-c/07-one-suggestion.md) on screen.*
+
+[Work through the example](../../../start/visitor-controls-c/07-one-suggestion.md) · [Previous episode](666-page-search.md) · [Next episode](668-paged-file.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “If there’s one name on screen, can I just pre
 
 [Work through the example](../../../start/visitor-controls-c/07-one-suggestion.md) · [Previous episode](666-page-search.md) · [Next episode](668-paged-file.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Start with 72 on screen. Press Next three times and record each value as it appears.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/07-one-suggestion.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can repeated clicks create extra labels?”
 -->

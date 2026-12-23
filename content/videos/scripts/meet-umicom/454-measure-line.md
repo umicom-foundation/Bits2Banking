@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/454-measure-line.md
 
 PURPOSE:
-Stage the office conversation “Why is the sleeve number missing?”
+Demonstrate the lesson with utc-width.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does a twelve-character line need thirteen bytes?
+
+**Episode 454** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Count every character
+
+*Islam and Sammy look at `utc-width.c` on the office monitor.*
+
+**Islam** “I counted the characters in the report twice. I get twelve, including the spaces. Why have you set aside thirteen places for that line?”
+
+**Sammy** “Copy +1 00:39 UTC onto paper. Count the sign, the day digit, both spaces, the colon, the four clock digits and the three letters at the end. Now add the byte that marks the end of a C string.”
+
+## 0:25–1:15 · Count the bytes
+
+*Show [Count the bytes](../../../assets/illustrations/c-workshop/score-series/time-file-02-trace.svg) on @image1. Point out both spaces as you count.*
+
+**Islam** “That gives me thirteen. I wouldn't see the final zero in the editor even if I opened the saved report, would I?”
+
+**Sammy** “With a size of zero, snprintf can measure the text without storing it. A negative return signals an error. Otherwise the count excludes the terminating zero. For the complete string to fit, the count must be strictly less than the capacity.”
+
+**Islam** “Do we have to write that extra byte to the file as well?”
+
+## 1:15–2:20 · Compare length and capacity
+
+*Show [Compare length and capacity](../../../assets/illustrations/c-workshop/score-series/time-file-02-result.svg) on @image1. Show that the zero on line two is the result of a comparison.*
+
+**Sammy** “Look at what the next exercise writes. It asks for the characters of the string followed by a line ending. The zero helps us locate the end in memory. Where would you expect the next line to begin?”
+
+**Islam** “After the line ending. The extra space in the array is for the string in our program.”
+
+**Sammy** “Change the array length from thirteen to twelve and compile again. The size check should stop the program before it prints a shortened line. Restore thirteen. Why would testing for equality alone miss an even smaller buffer?”
+
+[Follow the written steps](../../../start/computer-to-c/print-report/02-measure-line.md) · [Previous episode](453-proof-line.md) · [Next episode](455-single-proof.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why is the sleeve number missing?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why is the sleeve number missing?
 
 **Episode 454** · Target 2:14 · Umicom office
@@ -92,3 +135,5 @@ Load [report-measure-line-result.png](../../../assets/illustrations/office-video
 **Sammy.** Good. Nobody looking at that short line tomorrow would know what was missing.
 
 [Work through the example](../../../start/computer-to-c/print-report/02-measure-line.md) · [Previous episode](453-proof-line.md) · [Next episode](455-single-proof.md) · [Opening series](index.md)
+
+-->

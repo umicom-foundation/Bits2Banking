@@ -29,11 +29,15 @@ A trace just before the comparison shows which indices are actually read.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/last_item/step-4.svg)
 
+**Should I print the index before or after checking for a match?**
+
+Print it first. A successful comparison returns immediately. Printing afterwards would leave the successful visit out of your trace and make it look as though the search skipped it.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (a[i] == key) return 1;` in `last_item.c`.
-3. Predict the result of this experiment. With the shortened loop insert printf("%zu ", i) before the comparison. Look for index 6.
+3. With the shortened loop insert printf("%zu ", i) before the comparison. Look for index 6.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -132,4 +136,8 @@ With both executables in the folder, run `five-refused` and then `five-included`
 
 [Previous](03-trace-five.md) · [Next](05-limits-again.md) · [Course contents](index.md) · [Office conversation 800](../../videos/scripts/meet-umicom/800-five-included.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. With the shortened loop insert printf("%zu ", i) before the comparison. Look for index 6.
 -->

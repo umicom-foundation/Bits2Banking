@@ -37,21 +37,25 @@ MIT
     struct Scores copy = original;
 ~~~
 
-**Sammy** “The copy changes from 72, 73, 33 to 73, 72, 33. The original stays in order.”
+**Adam** “Which brace belongs to the array?”
+
+**Sammy** “The outside pair encloses the structure’s members. The inside pair supplies the elements of its array member. Read the last value by selecting that member and then element two.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Point to the last number in the initialiser. Write the full expression that will read it later.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the original and the copy side by side. Draw the pointer only to the selected member and pause after each write.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The expression original.value[2] reads 33. The index is two because the first cell is zero.”
 
-**Sammy** “Here’s a question for the next step. Does assignment copy the scores?”
+*Next question on @image1 · Does assignment copy the scores?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/02-target-copies.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-amend-c/02-target-copies.md) on screen.*
+
+[Work through the example](../../../start/visitor-amend-c/02-target-copies.md) · [Previous episode](701-copy-request.md) · [Next episode](703-equal-total.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Do I have to change the code for every ticket?�
 
 [Work through the example](../../../start/visitor-amend-c/02-target-copies.md) · [Previous episode](701-copy-request.md) · [Next episode](703-equal-total.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The copy changes from 72, 73, 33 to 73, 72, 33. The original stays in order.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/02-target-copies.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does assignment copy the scores?”
 -->

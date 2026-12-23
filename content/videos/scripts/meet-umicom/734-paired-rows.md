@@ -37,21 +37,25 @@ static void compare(const int *a, size_t m, const int *b, size_t n)
 {
 ~~~
 
-**Sammy** “The first pair is equal. The next pair is 73 and 33.”
+**Adam** “Can the function work out each length from its pointer?”
+
+**Sammy** “Each pointer locates the first integer. It carries no count of the elements available. The caller measures each array where it was declared and passes each count with its pointer.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Match a, m, b and n with their arguments at the call.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, line up the arrays by position. Mark the end of each row and stop at the first mismatch or exhausted input.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Each pointer has its own element count.”
 
-**Sammy** “Here’s a question for the next step. What does the counter measure?”
+*Next question on @image1 · What does the counter measure?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/02-paired-rows.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-compare-c/02-paired-rows.md) on screen.*
+
+[Work through the example](../../../start/visitor-compare-c/02-paired-rows.md) · [Previous episode](733-compare-top-slips.md) · [Next episode](735-order-fields.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Why do we need two row numbers?”
 
 [Work through the example](../../../start/visitor-compare-c/02-paired-rows.md) · [Previous episode](733-compare-top-slips.md) · [Next episode](735-order-fields.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first pair is equal. The next pair is 73 and 33.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/02-paired-rows.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does the counter measure?”
 -->

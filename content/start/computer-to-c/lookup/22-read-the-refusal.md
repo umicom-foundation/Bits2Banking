@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/lookup/22-read-the-refusal.md
 
 PURPOSE:
-Read the result of a file check and give the editor a useful line number.
+Report the first line that does not contain a new C11 keyword.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,81 @@ LICENCE:
 MIT
 -->
 
+# Report the first incorrect line
+
+One line of `old-word.txt` contains `_Bool`. It is a valid C11 keyword. The file is supposed to contain only the words added since C99.
+
+## 1. Check both memberships
+
+Locate the word in the newer list. Then check whether it already occurs in the earlier list. Either an absent C11 spelling or a word already in C99 is wrong for this file.
+
+![Check the third line. Line 3       \_Bool       already present in C99](../../../assets/illustrations/c-workshop/score-series/lookup-22-trace.svg)
+
+## 2. Read `word-error.c`
+
+Save these supporting files in the same folder. [c-words.h](../../../labs/native/score-series/c-words.h) and [c-words.c](../../../labs/native/score-series/c-words.c) · [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [additions.h](../../../labs/native/score-series/additions.h) and [additions.c](../../../labs/native/score-series/additions.c)
+
+Input for this exercise · [old-word.txt](../../../labs/native/score-series/old-word.txt) · [added.txt](../../../labs/native/score-series/added.txt)
+
+Save [word-error.c](../../../labs/native/score-series/word-error.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "additions.h"
+#include <stdio.h>
+
+int main(int argc, char **argv)
+{
+    if (argc != 2)
+        return 2;
+    struct selection words = {0};
+    struct report r = load_words(argv[1], &words);
+    if (r.problem == BAD_WORD)
+        printf("Check line %zu\n", r.line);
+    else if (r.problem == READY)
+        printf("Accepted: %zu\n", words.count);
+    else
+        puts("Check the file and its contents");
+    return r.problem != READY;
+}
+```
+
+The loader counts physical lines starting at one. `BAD_WORD` also covers a malformed or overlong line. The diagnostic tells you where to begin looking. Compare the spelling with both tables before deciding why it failed.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `word-error.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra word-error.c c-words.c bounded.c additions.c -o word-error.exe
+.\word-error.exe old-word.txt
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra word-error.c c-words.c bounded.c additions.c -o word-error
+./word-error old-word.txt
+echo $?
+```
+
+![Compare the two inputs. Check line 3](../../../assets/illustrations/c-workshop/score-series/lookup-22-result.svg)
+
+Try `added.txt` instead. Expect seven accepted entries. If the program reports a file problem, check the working directory. In a practice copy add a space after the first word. The exact comparison should now reject line 1.
+
+[Practice guide](../../../simple-steps/answer-a-print-query.md) · [File and compiler reference](../../../wiki/caption-lookup.md)
+
+[Previous](21-print-check.md) · [Episode 262](../../../videos/scripts/meet-umicom/262-read-the-refusal.md) · [Next](23-remember-a-line.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Read the result of a file check and give the editor a useful line number.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Read the reason and line number
 
 Islam has a proof with three photographs. The program reports a problem on line four. Before looking at the code, open `repeat-id.csv` in a text editor.
@@ -80,3 +155,5 @@ Line 4
 Use `revised.csv` instead. The reply should end with Loaded, with no line number. Now try a made-up filename that does not exist. Expect Check file access, again with no line number.
 
 [Previous](21-print-check.md) · [Next](23-remember-a-line.md) · [Course contents](index.md) · [Office conversation 262](../../../videos/scripts/meet-umicom/262-read-the-refusal.md)
+
+-->

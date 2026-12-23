@@ -29,11 +29,15 @@ The program name occupies the first slot. We need exactly one more slot for the 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/validate_index/step-1.svg)
 
+**Where did the extra argument come from?**
+
+In this invocation the first entry describes the program. The index you typed follows it. Count the entries before reading that second one because the user might have omitted it.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (argc != 2) { puts("Supply one index"); return 1; }` in `validate_index.c`.
-3. Predict the result of this experiment. Run once without the number and once with two numbers.
+3. Run once without the number and once with two numbers.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -124,4 +128,8 @@ In the C file change `R-0137` to `R-0042`. Compile and run again. The same name 
 
 [Previous](00-practice.md) · [Next](02-key-reply.md) · [Course contents](index.md) · [Office conversation 749](../../videos/scripts/meet-umicom/749-morning-slip.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Run once without the number and once with two numbers.
 -->

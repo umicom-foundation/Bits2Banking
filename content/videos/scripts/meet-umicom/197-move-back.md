@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/197-move-back.md
 
 PURPOSE:
-Stage the office conversation “Can we move three pictures together?”
+Show how to shift overlapping rows with memmove with shift-left.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we move both rows with one library call?
+
+**Episode 197** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Mark the overlap
+
+*Adam and Sammy look at `shift-left.c` on the office monitor.*
+
+**Adam** “Sammy, if I want to put everything back in its original order, can I move those two rows together instead of writing another loop?”
+
+**Sammy** “Yes. Let's mark them on the screen first. Here's the record we're going to save. Now show me the two records you want to move.”
+
+## 0:25–1:15 · Mark the shared index
+
+*Show [Mark the shared index](../../../assets/illustrations/c-workshop/score-series/edit-36-trace.svg) on @image1. Highlight index 1 in both ranges.*
+
+**Adam** “The ones at indexes one and two. I want them at zero and one. Wait a minute. Index one appears on both sides.”
+
+**Sammy** “That's the important part. The two ranges overlap. The C library gives us a function called memmove that handles that situation. Watch the order of its arguments.”
+
+**Adam** “You've put the place we're going to first, then the place we're reading from. And that last number, is that how many rows we're moving?”
+
+## 1:15–2:20 · Read the restored order
+
+*Show [Read the restored order](../../../assets/illustrations/c-workshop/score-series/edit-36-result.svg) on @image1. Show the last assignment after the shift.*
+
+**Sammy** “It's how many bytes we're moving. We have two records. We multiply two by the size of one complete record. That includes the position and the score.”
+
+**Adam** “And now we can put the saved record at the end. There we are. One, two, three. Would the number of bytes always be the same on every computer?”
+
+**Sammy** “We don't have to assume that. Ask your compiler for the size of that record. Print the answer on your computer, then double it. That's the amount this call needs to move.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/36-move-back.md) · [Previous episode](196-move-cover.md) · [Next episode](198-place-photo.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we move three pictures together?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we move three pictures together?
 
 **Episode 197** · Target 2:36 · Umicom office
@@ -98,3 +141,5 @@ Load [caption-move-back-result.png](../../../assets/illustrations/office-video/c
 **Sammy.** You can. Let’s put a number on your request and I’ll show you how.
 
 [Work through the example](../../../start/computer-to-c/editing/36-move-back.md) · [Previous episode](196-move-cover.md) · [Next episode](198-place-photo.md) · [Opening series](index.md)
+
+-->

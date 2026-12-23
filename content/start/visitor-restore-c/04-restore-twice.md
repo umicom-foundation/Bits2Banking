@@ -29,11 +29,15 @@ A failed read provides no new complete line to process. The return value is chec
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_lines/step-4.svg)
 
+**Could I look at the first character to see whether the read succeeded?**
+
+Use the function’s return value first. After a failed read you have no new string to inspect. This branch leaves the function before checking either digit.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (!fgets(line, sizeof line, in)) return 0;` in `check_lines.c`.
-3. Predict the result of this experiment. Set the input to the empty string. Trace the first read.
+3. Set the input to the empty string. Trace the first read.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -114,4 +118,8 @@ On paper give Sam Lee number 42. The entries now have different identities. To t
 
 [Previous](03-restore-cut.md) · [Next](05-restore-name.md) · [Course contents](index.md) · [Office conversation 864](../../videos/scripts/meet-umicom/864-restore-twice.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Set the input to the empty string. Trace the first read.
 -->

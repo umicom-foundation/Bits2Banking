@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/518-one-byte-forward.md
 
 PURPOSE:
-Stage the office conversation “How can I read a line that won’t fit?”
+Demonstrate the lesson with title-bytes.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I measure a title before I allocate space for it?
+
+**Episode 518** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Follow one character at a time
+
+*Islam and Sammy look at `title-bytes.c` on the office monitor.*
+
+**Islam** “If we need the length before we choose the array size, how can we read the line to find that length?”
+
+**Sammy** “We can do it one byte at a time. Look at the first two digits. That's lesson ten. Each time we read one of those digits the count goes up by one. Do we need to remember which digit we read last?”
+
+## 0:25–1:15 · Trace the first three bytes
+
+*Show [Trace the first three bytes](../../../assets/illustrations/c-workshop/score-series/wide-text-02-trace.svg) on @image1. Trace the digits separately before pointing to the full stop.*
+
+**Islam** “No, I only want the count. I can use the same variable to hold the next character. Why is that variable an integer?”
+
+**Sammy** “The function can give us a byte or a special result indicating the end of input or a read problem. Keep the result as an integer while you check it. Now follow the loop to the line ending. We stop counting there.”
+
+**Islam** “For the first line I've got sixty-one. The second has seventy-nine. That explains why the original sixty-four bytes weren't enough.”
+
+## 1:15–2:20 · Read the lengths
+
+*Show [Read the lengths](../../../assets/illustrations/c-workshop/score-series/wide-text-02-result.svg) on @image1. Write the extra byte for the terminator beside the longer length.*
+
+**Sammy** “Yes. If we wanted to keep all seventy-nine bytes as a string, we'd need one more for the zero. Where are those seventy-nine bytes now?”
+
+**Islam** “We didn't keep them. The file is still there but we've moved past the second line. We'd have to go back to read it again.”
+
+**Sammy** “Exactly. Next we'll keep the part we've already read and ask for more room while we still have it.”
+
+[Follow the written steps](../../../start/computer-to-c/long-lines/02-one-byte-forward.md) · [Previous episode](517-beyond-sixteen.md) · [Next episode](519-count-the-caption.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How can I read a line that won’t fit?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How can I read a line that won’t fit?
 
 **Episode 518** · Target 2:11 · Umicom office
@@ -92,3 +135,5 @@ Load [proofs-one-byte-forward-result.png](../../../assets/illustrations/office-v
 **Adam.** Oh. I’m already on the comma. I’ll need to keep that eight.
 
 [Work through the example](../../../start/computer-to-c/long-lines/02-one-byte-forward.md) · [Previous episode](517-beyond-sixteen.md) · [Next episode](519-count-the-caption.md) · [Opening series](index.md)
+
+-->

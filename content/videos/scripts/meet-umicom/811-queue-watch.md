@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “Write three empty cells for the running total. Pause at each addition. Before you step over it, say what you expect the total to become.”
+**Islam** “Why stop at the return statement instead of just after it?”
+
+**Sammy** “The local sum is still in scope while this function is active. Inspect it now. After the return you’ll be back in the caller, which receives the value but has different local variables.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use next until GDB shows return sum. Enter print sum.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the debugger prompt and the current source line together. Enter one command at a time and distinguish the next instruction from the last completed one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The final value is 178. The partial sums were 72, 145 and 178.”
 
-**Sammy** “Here’s a question for the next step. How do I finish the run?”
+*Next question on @image1 · How do I finish the run?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/07-queue-watch.md) on screen.*
+*Keep the current debugger session for the next command. Leave the [written exercise](../../../start/visitor-debug-c/07-queue-watch.md) on screen.*
+
+[Work through the example](../../../start/visitor-debug-c/07-queue-watch.md) · [Previous episode](810-queue-condition.md) · [Next episode](812-queue-recheck.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Can GDB tell me when a number changes?”
 
 [Work through the example](../../../start/visitor-debug-c/07-queue-watch.md) · [Previous episode](810-queue-condition.md) · [Next episode](812-queue-recheck.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Write three empty cells for the running total. Pause at each addition. Before you step over it, say what you expect the total to become.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/07-queue-watch.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do I finish the run?”
 -->

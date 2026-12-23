@@ -29,11 +29,15 @@ A highlighted source line normally shows the next statement to execute. The init
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/trace_sum/step-3.svg)
 
+**If I can see the initialisation line, can I read the sum already?**
+
+A debugger often shows the next statement to execute. Step past the initialisation before trusting the variable. Use the displayed source line to decide when to inspect it.
+
 ## Try it
 
 1. Start from the debugger position shown in the previous step. For the first step, start GDB with the compiled program.
 2. Find `int sum = 0;` in `trace_sum.c`.
-3. Predict the result of this experiment. Use next until the loop header appears, then print sum.
+3. Use next until the loop header appears, then print sum.
 4. Keep GDB open between steps.
 
 ## Check your reasoning
@@ -132,4 +136,8 @@ Put the addition of one before the addition of three in a copy. Predict all thre
 
 [Previous](02-queue-arguments.md) · [Next](04-queue-step.md) · [Course contents](index.md) · [Office conversation 807](../../videos/scripts/meet-umicom/807-queue-next.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use next until the loop header appears, then print sum.
 -->

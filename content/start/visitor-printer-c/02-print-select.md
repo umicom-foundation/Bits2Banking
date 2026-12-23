@@ -28,11 +28,15 @@ typedef void (*Printer)(size_t, int);
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/visit_scores/step-2.svg)
 
+**How do I read those parentheses around the star and the name?**
+
+The name stands for a pointer to a function. Read the parameter list on the right, then the return type on the left. Both printing functions must fit that description.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `typedef void (*Printer)(size_t, int);` in `visit_scores.c`.
-3. Predict the result of this experiment. Check both function definitions against that description.
+3. Check both function definitions against that description.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -120,4 +124,8 @@ In a practice copy, start with `count_only` and then assign `full`. Predict the 
 
 [Previous](01-print-preview.md) · [Next](03-print-count.md) · [Course contents](index.md) · [Office conversation 830](../../videos/scripts/meet-umicom/830-print-select.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Check both function definitions against that description.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/named-marks/33-open-by-prefix.md
 
 PURPOSE:
-Use a prefix to distinguish a bookmark request from a navigation command.
+Reserve a prefix for Back so that b can still be a saved name.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,81 @@ LICENCE:
 MIT
 -->
 
+# Tell a command from a saved name
+
+Find `b` in the line that reads the three numbers. Use the single letter as a bookmark for that line. We will put a colon before a command such as `:b`.
+
+## 1. Check the complete argument
+
+The first comparison recognises exactly `:b`. A plain `b` goes to the name lookup. A colon is outside the alphabet allowed for a saved name.
+
+![Read the prefix. :b       command to go back](../../../assets/illustrations/c-workshop/score-series/named-33-trace.svg)
+
+## 2. Read `label-command.c`
+
+Save these supporting files in the same folder. [line-names.h](../../../labs/native/score-series/line-names.h) and [line-names.c](../../../labs/native/score-series/line-names.c)
+
+Save [label-command.c](../../../labs/native/score-series/label-command.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "line-names.h"
+#include <stdio.h>
+#include <string.h>
+
+int main(int argc, char **argv)
+{
+    struct table t = {0};
+    if (argc != 2 || !append_name(&t, "b", 7, 13))
+        return 2;
+    if (!strcmp(argv[1], ":b")) {
+        puts("Command: Back");
+        return 0;
+    }
+    size_t i = locate(&t, argv[1]);
+    if (i == t.count)
+        return 1;
+    printf("Name: %s -> %zu\n", t.rows[i].name, t.rows[i].line);
+    return 0;
+}
+```
+
+The example identifies a command and prints its meaning. It has no history to move through yet. The interactive version in lesson 35 performs the movement.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `label-command.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra label-command.c line-names.c -o label-command.exe
+.\label-command.exe b
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra label-command.c line-names.c -o label-command
+./label-command b
+echo $?
+```
+
+![Compare two arguments. Command: Back](../../../assets/illustrations/c-workshop/score-series/named-33-result.svg)
+
+Compare `b`, `:b` and `:back`. Only the first two have a meaning here. With `:back` expect status 1 and no selection. In PowerShell you can quote each argument, for example `':b'`.
+
+[Practice guide](../../../simple-steps/share-a-list.md) · [File and compiler reference](../../../wiki/named-marks.md)
+
+[Previous](32-check-the-edition.md) · [Episode 345](../../../videos/scripts/meet-umicom/345-open-by-prefix.md) · [Next](34-name-on-screen.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Use a prefix to distinguish a bookmark request from a navigation command.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Separate a name from a command
 
 The viewer already understands `b` for Back and `f` for Forward. Both letters are also legal bookmark names. Reserve `@` at the beginning of a request to mean ‘open this name’.
@@ -96,3 +171,5 @@ f  North lift
 Change the name to `12` and the three requests to `@12`, `12` and `b`. The first opens photo 17 by name. The second asks for photo 12 by number. What will Back show?
 
 [Previous](32-check-the-edition.md) · [Next](34-name-on-screen.md) · [Course contents](index.md) · [Office conversation 345](../../../videos/scripts/meet-umicom/345-open-by-prefix.md)
+
+-->

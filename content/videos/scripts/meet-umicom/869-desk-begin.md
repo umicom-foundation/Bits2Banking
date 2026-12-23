@@ -43,6 +43,8 @@ MIT
 
 ![PowerShell shows .\arguments.exe 72 73 33 and the output argc = 4, [0] .\arguments.exe, [1] 72, [2] 73, [3] 33.](../../../assets/illustrations/c-arguments/arguments-first.png)
 
+*Cover the line that gives the argument count. Point to the bracketed positions in order.*
+
 **Adam.** Four? Where did the other one come from?
 
 **Sammy.** Look at the first entry. Read what’s beside the zero.
@@ -71,7 +73,7 @@ MIT
 
 **Islam.** So if I want the first number, I should check we’ve got at least two entries first.
 
-**Sammy.** Yes. Let’s try that with a filename.
+**Sammy.** Yes. Compare the two runs. We took away the three scores, so the count dropped by three. We can check a filename the same way.
 
 [Work through the example](../../../start/visitor-snapshot-c/01-desk-begin.md) · [Previous episode](868-restore-again.md) · [Next episode](870-desk-show.md) · [Opening series](index.md)
 
@@ -142,4 +144,8 @@ Stage the office conversation “Do I have to compile it every morning?”
 
 [Work through the example](../../../start/visitor-snapshot-c/01-desk-begin.md) · [Previous episode](868-restore-again.md) · [Next episode](870-desk-show.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** Yes. Let’s try that with a filename.
 -->

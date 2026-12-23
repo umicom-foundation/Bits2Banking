@@ -29,11 +29,15 @@ The replacement zero excludes the newline from the string length.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_fields/step-7.svg)
 
+**Does the length include the square brackets on screen?**
+
+Those brackets come from the format string. Measure the text between them. The newline has already been replaced with a zero, and the length calculation stops before that zero.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("[%s] %zu\n", text, strlen(text));` in `text_fields.c`.
-3. Predict the result of this experiment. Count the printable bytes inside each pair of brackets.
+3. Count the printable bytes inside each pair of brackets.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -119,4 +123,8 @@ In the call to `load_desk`, change the filename to `visitors.txt` and recompile.
 
 [Previous](06-choose-list.md) · [Next](08-find-visitor.md) · [Course contents](index.md) · [Office conversation 587](../../videos/scripts/meet-umicom/587-keep-list.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Count the printable bytes inside each pair of brackets.
 -->

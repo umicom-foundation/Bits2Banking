@@ -29,11 +29,15 @@ The compiler adds a zero byte after the last visible character.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/classify_character/step-1.svg)
 
+**Where is the last byte in the source code?**
+
+The compiler supplies it when it creates the array from this literal. Put a zero byte after the exclamation mark. The string length counts only the three characters before that byte.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const char text[] = "HI!";` in `classify_character.c`.
-3. Predict the result of this experiment. Write down the four array cells.
+3. Write down the four array cells.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -139,4 +143,8 @@ Look up `Sara`, then `Sammy`. You should see `No match.` after the second questi
 
 [Previous](00-practice.md) · [Next](02-one-key.md) · [Course contents](index.md) · [Office conversation 589](../../videos/scripts/meet-umicom/589-ask-again.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Write down the four array cells.
 -->

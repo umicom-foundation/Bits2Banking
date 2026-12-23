@@ -37,21 +37,25 @@ MIT
         next[i] = 10 * (line[0] - '0') + (line[1] - '0');
 ~~~
 
-**Sammy** “If even the last pair of digits is refused, check for the required final newline.”
+**Sara** “Didn’t an earlier example accept the last number without a newline?”
+
+**Sammy** “That reader allowed a final fragment. This format requires the same three input characters on every line, including the last. Compare the check at position two with that earlier rule.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the scores and remove only the last newline.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate rows for the temporary and destination arrays. Leave the destination alone until the final check succeeds.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The terminating zero follows 33. The newline check rejects the incomplete record.”
 
-**Sammy** “Here’s a question for the next step. How do two characters become an integer?”
+*Next question on @image1 · How do two characters become an integer?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/06-restore-lines.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-restore-c/06-restore-lines.md) on screen.*
+
+[Work through the example](../../../start/visitor-restore-c/06-restore-lines.md) · [Previous episode](865-restore-name.md) · [Next episode](867-restore-end.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “They look identical in my editor”
 
 [Work through the example](../../../start/visitor-restore-c/06-restore-lines.md) · [Previous episode](865-restore-name.md) · [Next episode](867-restore-end.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If even the last pair of digits is refused, check for the required final newline.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/06-restore-lines.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do two characters become an integer?”
 -->

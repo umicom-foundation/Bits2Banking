@@ -37,21 +37,35 @@ MIT
             puts("Enter a whole number from 0 to 100");
 ~~~
 
-**Sammy** “Enter 72 on the first line. Keep 73 and 33 ready for the next two prompts. Give each value its own line so we can follow it from the keyboard into memory.”
+**Islam** “Where does the condition reject a hundred?”
+
+**Sammy** “Read each comparison aloud. A hundred is neither less than zero nor greater than a hundred. The branch rejects values outside the interval. Equality at either end is allowed.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Try -1, 0, 101 and 100 in that order.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, put the proposed value beside the prompt. Advance the counter only on the path that stores the score.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Only zero and one hundred use positions. The program still needs one more score.”
 
-**Sammy** “Here’s a question for the next step. Why does the question repeat?”
+**Islam** “How many actual scores have we entered after those four attempts?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/13-answer-checks.md) on screen.*
+**Sammy** “Keep the two accepted values in their original order. After the four attempts the program still needs a third score, so it prompts you again.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+Input     -1    0    101    100       Accepted     0    100
+~~~
+
+*Next question on @image1 · Why does the question repeat?*
+
+*Leave the [written exercise](../../../start/reading-input-c/13-answer-checks.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/13-answer-checks.md) · [Previous episode](568-revise-badge.md) · [Next episode](570-copies-left.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +134,14 @@ Stage the office conversation “Can we check the next visitor without typing ev
 
 [Work through the example](../../../start/reading-input-c/13-answer-checks.md) · [Previous episode](568-revise-badge.md) · [Next episode](570-copies-left.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Enter 72 on the first line. Keep 73 and 33 ready for the next two prompts. Give each value its own line so we can follow it from the keyboard into memory.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/13-answer-checks.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why does the question repeat?”
 -->

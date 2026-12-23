@@ -29,11 +29,15 @@ The byte comparison checks the contents after the lengths agree.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/word_limits/step-7.svg)
 
+**Why make a second comparison once the lengths agree?**
+
+Both words have five letters. The length tells you how many bytes to compare. The first pair of letters already differs, so the comparison won’t return zero.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (n == strlen(key) && strncmp(s, key, n) == 0) {` in `word_limits.c`.
-3. Predict the result of this experiment. Compare hello with world.
+3. Compare hello with world.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -133,4 +137,8 @@ Try `Sara`, a space on its own and then an empty line in separate runs. Can you 
 
 [Previous](06-check-word.md) · [Next](08-which-search.md) · [Course contents](index.md) · [Office conversation 611](../../videos/scripts/meet-umicom/611-one-word-prompt.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Compare hello with world.
 -->

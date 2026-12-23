@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/178-plan.md
 
 PURPOSE:
-Stage the office conversation “Why has the photographer sent a second list?”
+Show how to read a list of changes into a separate table with read-changes.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Should we keep the first row if the second one is wrong?
+
+**Episode 178** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check the second row
+
+*Sara and Sammy look at `read-changes.c` on the office monitor.*
+
+**Sara** “Sammy, I've got two lines of changes here. The first one's fine. Why am I getting zero accepted rows when you can see the first one is correct?”
+
+**Sammy** “Let's start with the other file beside it. Read the number before the colon on each line. Which positions are we asking the program to look at?”
+
+## 0:25–1:15 · Check the two inputs
+
+*Show [Check the two inputs](../../../assets/illustrations/c-workshop/score-series/edit-14-trace.svg) on @image1. Underline the first digit of each row in both files.*
+
+**Sara** “One and three. In the file that didn't work, I've got three on the first line and three again on the second. But the scores are different.”
+
+**Sammy** “That's the difficulty. For position three, should we use the first score or the second? We agreed we'd accept one request per position. The program can't make that choice for us.”
+
+**Sara** “I understand why it's refusing the second one. I'm still wondering what happened to the first one. It had already read it.”
+
+## 1:15–2:20 · Read both requests
+
+*Show [Read both requests](../../../assets/illustrations/c-workshop/score-series/edit-14-result.svg) on @image1. Change only the filename and compare the two counts.*
+
+**Sammy** “It had. Follow the first entry into the temporary table. Now look right down at the bottom of the function. That's where we pass the finished table back. Did we get that far?”
+
+**Sara** “No, we came out when we found the problem. So the count I'm looking at belongs to the table I started with.”
+
+**Sammy** “That's it. Let's run both files with the same program. Two accepted rows for the first file. None for the second. Check the return value as well.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/14-plan.md) · [Previous episode](177-desk.md) · [Next episode](179-staging.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why has the photographer sent a second list?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why has the photographer sent a second list?
 
 **Episode 178** · Target 2:35 · Umicom office
@@ -106,3 +149,5 @@ Load [caption-plan-result.png](../../../assets/illustrations/office-video/captio
 **Sammy.** That’s worth trying. Let’s see if we can stop the first change going through on its own.
 
 [Work through the example](../../../start/computer-to-c/editing/14-plan.md) · [Previous episode](177-desk.md) · [Next episode](179-staging.md) · [Opening series](index.md)
+
+-->

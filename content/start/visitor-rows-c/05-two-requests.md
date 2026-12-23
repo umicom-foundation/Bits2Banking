@@ -29,11 +29,15 @@ Assignment copies the field values into another object.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_rows/step-5.svg)
 
+**Is saved another name for the second element?**
+
+An assignment between these structures copies both member values. Follow the next line. It writes into the array. There’s no write to saved, so you can still read the previous value there.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `struct score saved = a[1];` in `score_rows.c`.
-3. Predict the result of this experiment. Follow the copy before the edit.
+3. Follow the copy before the edit.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -139,4 +143,8 @@ Try `9` for Sara's quantity. Expect one accepted request and one row. If you see
 
 [Previous](04-replace-request.md) · [Next](06-matching-names.md) · [Course contents](index.md) · [Office conversation 577](../../videos/scripts/meet-umicom/577-two-requests.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Follow the copy before the edit.
 -->

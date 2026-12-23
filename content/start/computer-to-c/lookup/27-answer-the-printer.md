@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/lookup/27-answer-the-printer.md
 
 PURPOSE:
-Use a quoted caption to compare two guide files and explain the result to a caller.
+Find the line occupied by one selected word in a named input file.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,83 @@ LICENCE:
 MIT
 -->
 
+# Choose a file and keyword when running the program
+
+Give the command two arguments. First supply a file of seven C11 additions. Then supply the exact spelling you want to find.
+
+## 1. Follow the argument numbers
+
+The program name occupies `argv[0]`. The file is `argv[1]` and the keyword is `argv[2]`. Check `argc` before reading either string. A missing argument gives status 2.
+
+![Separate the arguments. Search word    \_Alignas](../../../assets/illustrations/c-workshop/score-series/lookup-27-trace.svg)
+
+## 2. Read `query-word.c`
+
+Save these supporting files in the same folder. [c-words.h](../../../labs/native/score-series/c-words.h) and [c-words.c](../../../labs/native/score-series/c-words.c) · [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [additions.h](../../../labs/native/score-series/additions.h) and [additions.c](../../../labs/native/score-series/additions.c)
+
+Input for this exercise · [added.txt](../../../labs/native/score-series/added.txt) · [reverse-words.txt](../../../labs/native/score-series/reverse-words.txt)
+
+Save [query-word.c](../../../labs/native/score-series/query-word.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "additions.h"
+#include <stdio.h>
+#include <string.h>
+
+int main(int argc, char **argv)
+{
+    if (argc != 3)
+        return 2;
+    struct selection words = {0};
+    if (load_words(argv[1], &words).problem != READY)
+        return 2;
+    for (size_t i = 0; i < words.count; ++i)
+        if (!strcmp(c11[words.index[i]], argv[2])) {
+            printf("Line %zu\n", i + 1);
+            return 0;
+        }
+    puts("Absent");
+    return 1;
+}
+```
+
+The lookup compares the spelling in the C11 table with the requested text. It prints a one-based line number on success. A valid file with no matching entry gives status 1. A file that fails validation gives status 2.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `query-word.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra query-word.c c-words.c bounded.c additions.c -o query-word.exe
+.\query-word.exe added.txt _Alignas
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra query-word.c c-words.c bounded.c additions.c -o query-word
+./query-word added.txt _Alignas
+echo $?
+```
+
+![Read the line numbers. Line 7](../../../assets/illustrations/c-workshop/score-series/lookup-27-result.svg)
+
+Try `added.txt _Alignas` and `reverse-words.txt _Alignas`. Expect 1 then 7. Try `added.txt int` and expect `Absent`. The keyword exists in both standards and therefore has no entry in this file.
+
+[Practice guide](../../../simple-steps/answer-a-print-query.md) · [File and compiler reference](../../../wiki/caption-lookup.md)
+
+[Previous](26-pair-the-pages.md) · [Episode 267](../../../videos/scripts/meet-umicom/267-answer-the-printer.md) · [Next](28-printed-index.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Use a quoted caption to compare two guide files and explain the result to a caller.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Compare a heading from the command line
 
 The printer has checked the lifts. The next request is for East entry. The caption can change on each call. You can pass it to the program when you start it.
@@ -117,3 +194,5 @@ Repeat just the run command with `"Lift"`. Look for four outcomes in ID order. P
 [Previous](26-pair-the-pages.md) · [Next](../../../simple-steps/answer-a-print-query.md) · [Course contents](index.md) · [Office conversation 267](../../../videos/scripts/meet-umicom/267-answer-the-printer.md)
 
 [Next project · Prepare the back page](28-printed-index.md)
+
+-->

@@ -29,11 +29,15 @@ The end pointer stays at the start if no digit was used. A zero return alone can
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/validate_index/step-3.svg)
 
+**Which part tells me that the digit zero really was read?**
+
+Compare the starting address with the position returned through the end pointer. A valid zero consumes a digit. When no digits are converted the two positions coincide.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (end == argv[1] || *end != '\0') {` in `validate_index.c`.
-3. Predict the result of this experiment. Compare the arguments 0 and x.
+3. Compare the arguments 0 and x.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ Try 0, 6, `+3` and `03` in that order. The first two are outside the allowed ran
 
 [Previous](02-key-reply.md) · [Next](04-phone-note.md) · [Course contents](index.md) · [Office conversation 751](../../videos/scripts/meet-umicom/751-count-reply.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Compare the arguments 0 and x.
 -->

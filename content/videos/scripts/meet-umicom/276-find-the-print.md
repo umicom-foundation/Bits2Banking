@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/276-find-the-print.md
 
 PURPOSE:
-Stage the office conversation “The caption has changed. Is this still my photograph?”
+Show how to find the saved statement in a revised program with find-statement.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we find the division without knowing how far it moved?
+
+**Episode 276** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Trace the search
+
+*Islam and Sammy look at `find-statement.c` on the office monitor.*
+
+**Islam** “Sammy, what happens if I put two blank lines in instead of one? Do I have to tell your search how many lines I've added?”
+
+**Sammy** “Let's try it without telling it anything about the edit. Read the text at the top. That's the division we kept before we opened the second version. Where shall we start looking?”
+
+## 0:25–1:15 · Compare the complete text
+
+*Show [Compare the complete text](../../../assets/illustrations/c-workshop/score-series/mark-04-trace.svg) on @image1. Pause on the match and continue through the remaining lines.*
+
+**Islam** “At the beginning. I suppose you could have moved it further up as well. Do we compare a line at a time?”
+
+**Sammy** “Yes. We use strcmp. When it returns zero, both strings have the same characters in the same order. Look at line ten. It has a d in it. Would it pass?”
+
+**Islam** “No. The first word is different. Eleven looks right. Why are you still going down the screen when you've just found it?”
+
+## 1:15–2:20 · Read the unique location
+
+*Show [Read the unique location](../../../assets/illustrations/c-workshop/score-series/mark-04-result.svg) on @image1. Add the second blank line in a copy and predict the result.*
+
+**Sammy** “Suppose the next line also had the division. Which of the two would you want me to pick? We finish reading the listing so we can answer that question.”
+
+**Islam** “I see. This time we've got one match. If I add another blank line above the division, I'd expect the answer to be twelve.”
+
+**Sammy** “Make that change in a practice copy. Leave the spaces before the word average alone. We're comparing the whole line, so changing those spaces would give us a different experiment.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/04-find-the-print.md) · [Previous episode](275-read-a-mark.md) · [Next episode](277-return-a-page.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “The caption has changed. Is this still my photograph?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # The caption has changed. Is this still my photograph?
 
 **Episode 276** · Target 2:12 · Umicom office
@@ -86,3 +129,5 @@ Load [bookmark-find-the-print-result.png](../../../assets/illustrations/office-v
 **Sara.** I’ll count the photographs. I nearly included the heading again.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/04-find-the-print.md) · [Previous episode](275-read-a-mark.md) · [Next episode](277-return-a-page.md) · [Opening series](index.md)
+
+-->

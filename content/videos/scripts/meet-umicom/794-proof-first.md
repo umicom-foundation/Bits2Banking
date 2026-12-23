@@ -37,21 +37,25 @@ MIT
         same = frequency(input, n, input[i]) ==
 ~~~
 
-**Sammy** “If both flags change, put the original output array back before changing just one position.”
+**Sara** “Do I need to keep looking once I’ve found a wrong count?”
+
+**Sammy** “One mismatch already disproves the claim. Look at the loop condition again. A false result prevents another pair of full scans on the next iteration.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the output and replace 20 with 10 in it. Trace the first input key.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, place the input above the proposed result. Mark neighbouring pairs for the order check and occurrences for the count check.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The first key is 20. Its frequency falls from one to zero.”
 
-**Sammy** “Here’s a question for the next step. Do both checks run after a mismatch?”
+*Next question on @image1 · Do both checks run after a mismatch?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/06-proof-first.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-verify-c/06-proof-first.md) on screen.*
+
+[Work through the example](../../../start/visitor-verify-c/06-proof-first.md) · [Previous episode](793-proof-extra.md) · [Next episode](795-proof-position.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Why is the first problem on line eight?”
 
 [Work through the example](../../../start/visitor-verify-c/06-proof-first.md) · [Previous episode](793-proof-extra.md) · [Next episode](795-proof-position.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If both flags change, put the original output array back before changing just one position.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/06-proof-first.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Do both checks run after a mismatch?”
 -->

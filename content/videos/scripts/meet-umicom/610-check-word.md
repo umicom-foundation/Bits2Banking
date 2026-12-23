@@ -37,21 +37,25 @@ MIT
             puts("Whole word");
 ~~~
 
-**Sammy** “Check which characters belong to the separator set before comparing the words.”
+**Sara** “Wouldn’t the first three characters still match?”
+
+**Sammy** “They would. That’s why the length check comes first. The three letters of the shortened key cannot fill the five positions in the word. The second comparison is skipped.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Search for wor instead.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the current pointer. Underline the next group of separators or letters and move the pointer only by the measured length.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “No whole word appears.”
 
-**Sammy** “Here’s a question for the next step. Can equal lengths hide different words?”
+*Next question on @image1 · Can equal lengths hide different words?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/06-check-word.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-words-c/06-check-word.md) on screen.*
+
+[Work through the example](../../../start/visitor-words-c/06-check-word.md) · [Previous episode](609-case-choice.md) · [Next episode](611-one-word-prompt.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Would you split a name at a hyphen?”
 
 [Work through the example](../../../start/visitor-words-c/06-check-word.md) · [Previous episode](609-case-choice.md) · [Next episode](611-one-word-prompt.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Check which characters belong to the separator set before comparing the words.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/06-check-word.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can equal lengths hide different words?”
 -->

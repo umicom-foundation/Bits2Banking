@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/351-stop-at-a-clash.md
 
 PURPOSE:
-Stage the office conversation “What happened to the first card?”
+Show how to keep all three tables after a late conflict with last-conflict.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can a conflict on the last row change the first result?
+
+**Episode 351** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Trace the temporary table
+
+*Sara and Sammy look at `last-conflict.c` on the office monitor.*
+
+**Sara** “Sammy, I've found the mistake. It's right at the end of the second list. Has the program already started changing things by the time it gets there?”
+
+**Sammy** “Let's follow it one entry at a time. What have we got in the first table? And what's the first thing we'd like to add?”
+
+## 0:25–1:15 · Stop at the last entry
+
+*Show [Stop at the last entry](../../../assets/illustrations/c-workshop/score-series/named-39-trace.svg) on @image1. Allow output into the working copy before comparing the two values for average.*
+
+**Sara** “Sum and average are there already. We want to add output on eleven. That fits. The next one says average on nine, but we had average on ten.”
+
+**Sammy** “Exactly. Now look at the place where we put output. Was it in the first table, the second table or the one where you wanted the answer?”
+
+**Sara** “It's in a working copy. So when we discover the conflict we can stop there. But what was in the place I'd set aside for the answer?”
+
+## 1:15–2:20 · Check all the original entries
+
+*Show [Check all the original entries](../../../assets/illustrations/c-workshop/score-series/named-39-result.svg) on @image1. Check the destination as well as both inputs.*
+
+**Sammy** “We put prompt and input there before we started. If the function had started writing the answer too early, which names might we lose?”
+
+**Sara** “Those two. So I want to see that both original lists are still there and that prompt and input are still there as well.”
+
+**Sammy** “Read the last line. We compared each table with its own earlier copy. That's how we can tell that even a problem on the final entry left all three tables alone.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/39-stop-at-a-clash.md) · [Previous episode](350-combine-two-lists.md) · [Next episode](352-third-copy.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What happened to the first card?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What happened to the first card?
 
 **Episode 351** · Target 2:10 · Umicom office
@@ -86,3 +129,5 @@ Load [names-stop-at-a-clash-result.png](../../../assets/illustrations/office-vid
 **Sammy.** Try it anyway. We should still have east on the evening sheet when you’ve finished.
 
 [Work through the example](../../../start/computer-to-c/named-marks/39-stop-at-a-clash.md) · [Previous episode](350-combine-two-lists.md) · [Next episode](352-third-copy.md) · [Opening series](index.md)
+
+-->

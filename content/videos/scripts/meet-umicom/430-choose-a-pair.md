@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/430-choose-a-pair.md
 
 PURPOSE:
-Stage the office conversation “What if we’ve got three prints of the lift?”
+Demonstrate the lesson with choose-two-dates.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I try another pair without editing the program?
+
+**Episode 430** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Separate the arguments
+
+*Sara and Sammy look at `choose-two-dates.c` on the office monitor.*
+
+**Sara** “Every time we change the dates in the source we have to compile it again. Can I put both dates after the program name instead?”
+
+**Sammy** “Type the executable name followed by a space, 2024-07-04, another space and 2026-02-27. Before pressing Enter, count the parts of the command. Which part does C put in argv[0] here?”
+
+## 0:25–1:15 · Read the argument positions
+
+*Show [Read the argument positions](../../../assets/illustrations/c-workshop/score-series/calendar-30-trace.svg) on @image1. Mark the two spaces between the three parts.*
+
+**Sara** “The program name is at position zero. That means there are three parts even though I only want to supply two dates.”
+
+**Sammy** “The first argument identifies the program in this example. The two dates are in argv[1] and argv[2]. We check argc before reading either one. Both calls to parse_day must succeed before we calculate the interval.”
+
+**Sara** “If I forget the second date, won't the parser still try to read it when it reaches the condition?”
+
+## 1:15–2:20 · Check the signed result
+
+*Show [Check the signed result](../../../assets/illustrations/c-workshop/score-series/calendar-30-result.svg) on @image1. Swap the two dates without changing the executable.*
+
+**Sammy** “Look at the first part of the condition. The argument count is wrong, so the condition is already true. With a logical OR, does C have to evaluate the rest?”
+
+**Sara** “No. It goes straight to the message. Once I supply both dates it can check their spelling and the calendar.”
+
+**Sammy** “Run the same executable again with the two dates reversed. Expect minus 603. Now leave out the last date. The program should ask for two valid dates and return one without using a missing argument.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/30-choose-a-pair.md) · [Previous episode](429-check-the-gap.md) · [Next episode](431-proof-the-pair.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if we’ve got three prints of the lift?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if we’ve got three prints of the lift?
 
 **Episode 430** · Target 2:08 · Umicom office
@@ -88,3 +131,5 @@ Load [date-choose-a-pair-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Good. Put the older one on the left for me, please.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/30-choose-a-pair.md) · [Previous episode](429-check-the-gap.md) · [Next episode](431-proof-the-pair.md) · [Opening series](index.md)
+
+-->

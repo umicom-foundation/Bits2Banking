@@ -29,11 +29,15 @@ GTK copies the string into the label. The local buffer can go out of scope when 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/toggle_mean/step-8.svg)
 
+**Can I still see the answer once the local array is gone?**
+
+The label takes a copy of the text. Repainting the window uses the label’s contents. Clearing the tick then replaces them with a different message.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `gtk_label_set_text(label, line);` in `toggle_mean.c`.
-3. Predict the result of this experiment. Keep the result visible. Move the window and then clear the option.
+3. Keep the result visible. Move the window and then clear the option.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -246,4 +250,8 @@ Write down those two cases. Cover the button labels and read the cases again. Wh
 
 [Write a small program to check one answer](../visitor-tests-c/01-check-ready.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Keep the result visible. Move the window and then clear the option.
 -->

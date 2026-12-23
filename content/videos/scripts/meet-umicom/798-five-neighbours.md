@@ -37,21 +37,25 @@ MIT
     int absent = contains(a, n, 33);
 ~~~
 
-**Sammy** “The first and absent cases cannot reveal that particular skipped match. The last case can.”
+**Adam** “How can the command still find the first number if I’ve broken the loop?”
+
+**Sammy** “The shorter loop still visits the start. Only a value that needs the omitted position exposes this mistake. Read all three results before deciding which condition needs repair.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change the loop condition to i + 1 \< n. Run all three checks.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the legal indices above the array. Mark each visited position and hold on the final index before revealing the three flags.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The last element is missed. The printed flags are 1, 0, 0.”
 
-**Sammy** “Here’s a question for the next step. Which iteration is missing?”
+*Next question on @image1 · Which iteration is missing?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/02-five-neighbours.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-repair-c/02-five-neighbours.md) on screen.*
+
+[Work through the example](../../../start/visitor-repair-c/02-five-neighbours.md) · [Previous episode](797-five-refused.md) · [Next episode](799-trace-five.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “How can six badges pass the test?”
 
 [Work through the example](../../../start/visitor-repair-c/02-five-neighbours.md) · [Previous episode](797-five-refused.md) · [Next episode](799-trace-five.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first and absent cases cannot reveal that particular skipped match. The last case can.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/02-five-neighbours.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which iteration is missing?”
 -->

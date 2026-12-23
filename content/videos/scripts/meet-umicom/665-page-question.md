@@ -37,21 +37,25 @@ MIT
     const int a[] = {72, 73, 33};
 ~~~
 
-**Sammy** “The display cycles through 73 and 33 and returns to 72.”
+**Adam** “How do two separate calls pick up the same position?”
+
+**Sammy** “Both receive a pointer to the same structure. A local pointer lasts only for this call. The index it refers to remains in the structure for the next call.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Click twice and record the values.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the index beside the visible label. Advance one click at a time and pause on the last index before the wrap to zero.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The displayed scores change to 73 and then 33.”
 
-**Sammy** “Here’s a question for the next step. How do we return to the start?”
+*Next question on @image1 · How do we return to the start?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/05-page-question.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-controls-c/05-page-question.md) on screen.*
+
+[Work through the example](../../../start/visitor-controls-c/05-page-question.md) · [Previous episode](664-row-on-page.md) · [Next episode](666-page-search.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Why did one letter take me back to page one?”
 
 [Work through the example](../../../start/visitor-controls-c/05-page-question.md) · [Previous episode](664-row-on-page.md) · [Next episode](666-page-search.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The display cycles through 73 and 33 and returns to 72.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/05-page-question.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do we return to the start?”
 -->

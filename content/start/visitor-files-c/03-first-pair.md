@@ -29,11 +29,15 @@ Position zero is the beginning of the temporary stream.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_fields/step-3.svg)
 
+**Why go back to the beginning if the file is already open?**
+
+Writing left the position at the end of the data. A successful seek moves it back and lets us change from writing to reading on the same stream. Now the next read starts at H.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `fseek(f, 0L, SEEK_SET) == 0;` in `text_fields.c`.
-3. Predict the result of this experiment. Trace the first character after the seek.
+3. Trace the first character after the seek.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -140,4 +144,8 @@ Use a second file containing only the first two lines and change the filename in
 
 [Previous](02-number-list.md) · [Next](04-file-queue.md) · [Course contents](index.md) · [Office conversation 583](../../videos/scripts/meet-umicom/583-first-pair.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the first character after the seek.
 -->

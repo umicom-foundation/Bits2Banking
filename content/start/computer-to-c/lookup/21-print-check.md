@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/lookup/21-print-check.md
 
 PURPOSE:
-Set up the print proof, sorted page labels and a two-list comparison.
+Explain the membership, uniqueness and completeness checks for the C11 additions.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,39 @@ LICENCE:
 MIT
 -->
 
+# Check the seven additions before using a file
+
+Use the [output of the table comparison](18-compare-piles.md) as your reference. Open [added.txt](../../../labs/native/score-series/added.txt) and compare each line. Keep the two underscores in `_Static_assert`.
+
+```text
+_Alignas
+_Alignof
+_Atomic
+_Generic
+_Noreturn
+_Static_assert
+_Thread_local
+```
+
+## What should the reader accept?
+
+1. A spelling must appear in C11 and be absent from C99.
+2. Each spelling may appear once.
+3. The file must contain all seven additions. The loader accepts any order.
+
+Try those rules by hand on [old-word.txt](../../../labs/native/score-series/old-word.txt), [twice.txt](../../../labs/native/score-series/twice.txt) and [short-words.txt](../../../labs/native/score-series/short-words.txt). In the first file inspect line 3. In the second compare lines 2 and 6. In the last, count the entries only after the end of the file.
+
+Use the spelling to compare two lists in different orders. Use a line number to return to a particular place in one file.
+
+[Previous](20-keep-working-guide.md) · [Next](22-read-the-refusal.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up the print proof, sorted page labels and a two-list comparison.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Check a print proof
 
 A proof is a copy you check before a guide goes to print. The printer has sent one with a repeated photograph number. Start with the short file so you can follow the program one line at a time.
@@ -178,3 +211,5 @@ Start with 17 on the old list and 30 on the new one. Since 17 is smaller, it can
 At the end of a list, the pointer on that side is `NULL`. When both pointers are empty the function returns before reading either. When only one is empty, the order of the checks matters. For example, if `!b` is true, C skips the right side of `||`. The first branch can take the old label without reading a missing new one.
 
 [Start with the message](22-read-the-refusal.md) · [Previous](20-keep-working-guide.md) · [Course contents](index.md)
+
+-->

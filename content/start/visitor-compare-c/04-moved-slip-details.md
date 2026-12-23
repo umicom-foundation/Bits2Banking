@@ -29,11 +29,15 @@ C evaluates logical AND from left to right. A false bound check prevents the lat
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_arrays/step-4.svg)
 
+**Which comparison keeps an empty second array safe?**
+
+Read the conditions from left to right. When the second length is zero, the second comparison fails immediately. C skips the last comparison, so neither element is read.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `while (i < m && i < n && a[i] == b[i]) ++i;` in `compare_arrays.c`.
-3. Predict the result of this experiment. Trace the call compare(a, m, b, 0) without changing either array.
+3. Trace the call compare(a, m, b, 0) without changing either array.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -124,4 +128,8 @@ Put 4 back on line 3 in `later.txt` and save. Run once more. The row numbers sho
 
 [Previous](03-order-fields.md) · [Next](05-only-before.md) · [Course contents](index.md) · [Office conversation 736](../../videos/scripts/meet-umicom/736-moved-slip-details.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the call compare(a, m, b, 0) without changing either array.
 -->

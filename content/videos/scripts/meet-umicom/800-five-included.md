@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “Place a mark above index 6. The last element is 50. Consider what happens if the loop stops just before it reaches that mark.”
+**Islam** “Should I print the index before or after checking for a match?”
+
+**Sammy** “Print it first. A successful comparison returns immediately. Printing afterwards would leave the successful visit out of your trace and make it look as though the search skipped it.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “With the shortened loop insert printf("%zu ", i) before the comparison. Look for index 6.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the legal indices above the array. Mark each visited position and hold on the final index before revealing the three flags.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The trace stops no later than index 5. Restore the original loop and remove the trace from your copy.”
 
-**Sammy** “Here’s a question for the next step. What makes an early exit correct?”
+*Next question on @image1 · What makes an early exit correct?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/04-five-included.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-repair-c/04-five-included.md) on screen.*
+
+[Work through the example](../../../start/visitor-repair-c/04-five-included.md) · [Previous episode](799-trace-five.md) · [Next episode](801-limits-again.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “What should stay the same when I fix the test?�
 
 [Work through the example](../../../start/visitor-repair-c/04-five-included.md) · [Previous episode](799-trace-five.md) · [Next episode](801-limits-again.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Place a mark above index 6. The last element is 50. Consider what happens if the loop stops just before it reaches that mark.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/04-five-included.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What makes an early exit correct?”
 -->

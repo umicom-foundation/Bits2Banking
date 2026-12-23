@@ -37,21 +37,25 @@ MIT
     gtk_window_present(GTK_WINDOW(win));
 ~~~
 
-**Sammy** “If the initial position is missing, check the direct call after connecting the signal.”
+**Sara** “Shouldn’t the first selection send a signal automatically?”
+
+**Sammy** “The menu can already have a selection when we connect. Calling the same function once fills in the label from the current state without waiting for a later change.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Comment out only the direct call to changed. Inspect the label before and after choosing 73.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, open the list and point to each label in order. Compare the selected text with the zero-based position below it.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The label starts empty and appears after a change. Restore the initial call.”
 
-**Sammy** “Here’s a question for the next step. What makes the callback run later?”
+*Next question on @image1 · What makes the callback run later?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/03-clear-slip.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pick-c/03-clear-slip.md) on screen.*
+
+[Work through the example](../../../start/visitor-pick-c/03-clear-slip.md) · [Previous episode](710-selected-slip.md) · [Next episode](712-file-shortlist.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “What should Clear actually clear?”
 
 [Work through the example](../../../start/visitor-pick-c/03-clear-slip.md) · [Previous episode](710-selected-slip.md) · [Next episode](712-file-shortlist.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the initial position is missing, check the direct call after connecting the signal.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/03-clear-slip.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What makes the callback run later?”
 -->

@@ -37,21 +37,25 @@ MIT
     const char target = 'l';
 ~~~
 
-**Sammy** “Look at the first four letters of hello. The first letter has index zero. That puts the first l at index two and the next one at three.”
+**Islam** “Do I count every letter or just the ones I’m looking for?”
+
+**Sammy** “Number every character, including the space and punctuation. Then mark the positions of the matching letters. Those positions are different from the number of matches.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Write the index under each character, including the comma and space. Find the last l without running the program.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the characters from zero. Make a separate list of matching indices and number the choices from one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The last l is at index 10. An answer of 9 usually means you skipped the space.”
 
-**Sammy** “Here’s a question for the next step. Can a letter occur more than once?”
+*Next question on @image1 · Can a letter occur more than once?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/01-same-name.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-choice-c/01-same-name.md) on screen.*
+
+[Work through the example](../../../start/visitor-choice-c/01-same-name.md) · [Previous episode](692-check-group.md) · [Next episode](694-list-every-sam.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Which Sam Lee made the request?”
 
 [Work through the example](../../../start/visitor-choice-c/01-same-name.md) · [Previous episode](692-check-group.md) · [Next episode](694-list-every-sam.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Look at the first four letters of hello. The first letter has index zero. That puts the first l at index two and the next one at three.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/01-same-name.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can a letter occur more than once?”
 -->

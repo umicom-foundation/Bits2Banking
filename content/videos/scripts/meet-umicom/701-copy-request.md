@@ -37,21 +37,25 @@ struct Scores {
     int value[3];
 ~~~
 
-**Sammy** “The structure gives the three integers a single type and a single name. The array inside it still has three individual positions.”
+**Islam** “Is the array stored separately from the structure?”
+
+**Sammy** “Here the three integers are members of an array inside the object. Draw them inside the outline of the structure. That detail matters when we copy the object.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Draw a box marked original. Inside it, label the three cells value[0], value[1] and value[2]. Fill in the scores.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the original and the copy side by side. Draw the pointer only to the selected member and pause after each write.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The dot selects the array member. The brackets select one integer in that array.”
 
-**Sammy** “Here’s a question for the next step. Why use two pairs of braces?”
+*Next question on @image1 · Why use two pairs of braces?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/01-copy-request.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-amend-c/01-copy-request.md) on screen.*
+
+[Work through the example](../../../start/visitor-amend-c/01-copy-request.md) · [Previous episode](700-ask-ticket.md) · [Next episode](702-target-copies.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “If I change the copy, what happens to the origi
 
 [Work through the example](../../../start/visitor-amend-c/01-copy-request.md) · [Previous episode](700-ask-ticket.md) · [Next episode](702-target-copies.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The structure gives the three integers a single type and a single name. The array inside it still has three individual positions.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/01-copy-request.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why use two pairs of braces?”
 -->

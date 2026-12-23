@@ -37,21 +37,25 @@ MIT
     int closed = fclose(out);
 ~~~
 
-**Sammy** “If the program refuses to create the file, keep it and use a fresh folder.”
+**Sara** “Will the editor show the bytes of an integer?”
+
+**Sammy** “The conversion writes the number as decimal text. You can read the two digits directly in a text editor. The format also writes a newline after them.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “In a fresh directory, run the program and open the text file in an editor.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the saved text beside the conversion result. Mark which characters the read consumed and leave any unread characters visible.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “You see 72 on one line. The file contains its decimal representation.”
 
-**Sammy** “Here’s a question for the next step. Why close before reopening?”
+*Next question on @image1 · Why close before reopening?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-slip-c/03-slip-bytes.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-slip-c/03-slip-bytes.md) on screen.*
+
+[Work through the example](../../../start/visitor-slip-c/03-slip-bytes.md) · [Previous episode](846-slip-open.md) · [Next episode](848-slip-exact.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -126,4 +130,14 @@ Stage the office conversation “How can seven characters take ten bytes?”
 
 [Work through the example](../../../start/visitor-slip-c/03-slip-bytes.md) · [Previous episode](846-slip-open.md) · [Next episode](848-slip-exact.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the program refuses to create the file, keep it and use a fresh folder.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-slip-c/03-slip-bytes.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why close before reopening?”
 -->

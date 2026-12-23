@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/202-last-place.md
 
 PURPOSE:
-Stage the office conversation “Why did you write three when this is page four?”
+Show how to write the last available element with last-element.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why do we add one after writing the score?
+
+**Episode 202** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Locate the unused element
+
+*Adam and Sammy look at `last-element.c` on the office monitor.*
+
+**Adam** “Sammy, I've made that change. I've put four inside the brackets. But you've still got three next to count. Have you missed that line?”
+
+**Sammy** “Leave it at three for a minute. Read the pairs on the right with me. There's the 33, the 72 and the 73. Have we entered a fourth score yet?”
+
+## 0:25–1:15 · Find the next index
+
+*Show [Find the next index](../../../assets/illustrations/c-workshop/score-series/grow-02-trace.svg) on @image1. Pause over the unused fourth element.*
+
+**Adam** “No. I've just told the compiler how much space I want. The next score's a hundred and I've given it position four.”
+
+**Sammy** “Good. Now point to the first element we haven't used. If you start counting the indexes from zero, which number do you land on?”
+
+**Adam** “Three. Oh, that's exactly what's in count. I was going to add one first. That would've taken me to four.”
+
+## 1:15–2:20 · Check the order of operations
+
+*Show [Check the order of operations](../../../assets/illustrations/c-workshop/score-series/grow-02-result.svg) on @image1. Read the index first and the new count second.*
+
+**Sammy** “And four would have taken us outside the array again. Let's check there's room, put the whole record in at index three and print what we've just done. Now we can increase the count.”
+
+**Adam** “It says we wrote index three and the count's four. If I change the declaration back to three, will the program tell me before I go too far?”
+
+**Sammy** “Try it. Look at that comparison just above the assignment. When those two values are equal, we return before we write anything. Check the status underneath your command.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/02-last-place.md) · [Previous episode](201-four-places.md) · [Next episode](203-same-number.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did you write three when this is page four?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did you write three when this is page four?
 
 **Episode 202** · Target 2:18 · Umicom office
@@ -100,3 +143,5 @@ Load [album-last-place-result.png](../../../assets/illustrations/office-video/al
 **Sammy.** Let’s try that. I’ll give you another copy of the same picture.
 
 [Work through the example](../../../start/computer-to-c/growing/02-last-place.md) · [Previous episode](201-four-places.md) · [Next episode](203-same-number.md) · [Opening series](index.md)
+
+-->

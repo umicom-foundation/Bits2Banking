@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/468-album-caption.md
 
 PURPOSE:
-Stage the office conversation “Do I need to write another search for the full guide?”
+Demonstrate the lesson with single-topic.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do I keep the entire title after the number?
+
+**Episode 468** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Locate the first full stop
+
+*Sara and Sammy look at `single-topic.c` on the office monitor.*
+
+**Sara** “I'm reading fifty, full stop, The switch Statement. If I split the whole line at spaces, I get three separate words. I'd like to keep the title together.”
+
+**Sammy** “Write 50. The switch Statement. Mark the first full stop and the space that follows it. The characters before the mark give the number. Starting two places after the mark, read everything to the end of the line.”
+
+## 0:25–1:15 · Mark the separator
+
+*Show [Mark the separator](../../../assets/illustrations/c-workshop/score-series/outline-key-08-trace.svg) on @image1. Start at the full stop and move two positions.*
+
+**Sara** “The title starts at the capital T and runs to the end. I only have to find the one separator after the number.”
+
+**Sammy** “The parser copies the digits to a short string and validates the number. It checks that the title is present and fits in the array. The final copy includes the terminating zero. Spaces inside the title are preserved.”
+
+**Sara** “What if a title has another full stop later on? Would that cut off the last part?”
+
+## 1:15–2:20 · Inspect the parsed members
+
+*Show [Inspect the parsed members](../../../assets/illustrations/c-workshop/score-series/outline-key-08-result.svg) on @image1. Read the complete title including its spaces.*
+
+**Sammy** “Look at which occurrence the search function returns. After we find the first full stop, do we ask it to find another one or do we measure the remaining string?”
+
+**Sara** “We measure everything that's left. The other punctuation would belong to the title. I don't need to take the words apart and put them back together.”
+
+**Sammy** “Try 43. Nested loops. Check both fields. Now omit the space after the full stop. The program should return one without printing an entry. Which condition rejects the new spelling?”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/08-album-caption.md) · [Previous episode](467-borrow-a-card.md) · [Next episode](469-read-the-guide.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Do I need to write another search for the full guide?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Do I need to write another search for the full guide?
 
 **Episode 468** · Target 2:11 · Umicom office
@@ -88,3 +131,5 @@ Load [match-album-caption-result.png](../../../assets/illustrations/office-video
 **Islam.** Good. Next time could we use the list I’ve already typed up? There are more than two photographs in there.
 
 [Work through the example](../../../start/computer-to-c/match-photos/08-album-caption.md) · [Previous episode](467-borrow-a-card.md) · [Next episode](469-read-the-guide.md) · [Opening series](index.md)
+
+-->

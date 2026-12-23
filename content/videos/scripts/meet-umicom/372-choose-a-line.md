@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/372-choose-a-line.md
 
 PURPOSE:
-Stage the office conversation “Can I put two and a question mark?”
+Demonstrate the lesson with result-number.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why check zero before subtracting one?
+
+**Episode 372** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Test both ends of the menu
+
+*Adam and Sammy look at `result-number.c` on the office monitor.*
+
+**Adam** “If the second answer is stored at index one, I can just take one away from whatever the user types. What's wrong with doing that first?”
+
+**Sammy** “Write down a menu with exactly two entries. Put a zero above the first row and a three below the last. Go through all four numbers. Which ones are safe to turn into indexes?”
+
+## 0:25–1:15 · Check the boundaries
+
+*Show [Check the boundaries](../../../assets/illustrations/c-workshop/score-series/fragment-20-trace.svg) on @image1. Mark the two usable positions and cross out the others.*
+
+**Adam** “One and two. I thought zero minus one would just give me minus one, which would be easy to spot.”
+
+**Sammy** “The parameter row has type size_t, an unsigned type. Subtracting one from zero would wrap to a large value. The choice function checks the lower and upper limits before forming an address in the array.”
+
+**Adam** “So when a row is outside the menu, what can the function return instead of an address?”
+
+## 1:15–2:20 · Try all four numbers
+
+*Show [Try all four numbers](../../../assets/illustrations/c-workshop/score-series/fragment-20-result.svg) on @image1. Trace the first and last replies back to the guard.*
+
+**Sammy** “It returns a null pointer. Look at the conditional expression in the print call. Only one of the two alternatives is evaluated. What happens when there's no selection?”
+
+**Adam** “It prints invalid and leaves the name alone. It doesn't try to read an entry that isn't there.”
+
+**Sammy** “Search for out instead of put. The menu now has just one row. Expect zero and two to be refused. Check that the program never reads a name through a null pointer.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/20-choose-a-line.md) · [Previous episode](371-ask-the-list.md) · [Next episode](373-read-my-choice.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I put two and a question mark?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I put two and a question mark?
 
 **Episode 372** · Target 2:09 · Umicom office
@@ -86,3 +129,5 @@ Load [find-choose-a-line-result.png](../../../assets/illustrations/office-video/
 **Sammy.** That’s a good point. We can show a short message there until we’ve actually found a name.
 
 [Work through the example](../../../start/computer-to-c/partial-names/20-choose-a-line.md) · [Previous episode](371-ask-the-list.md) · [Next episode](373-read-my-choice.md) · [Opening series](index.md)
+
+-->

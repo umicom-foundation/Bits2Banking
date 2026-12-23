@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/440-clock-window.md
 
 PURPOSE:
-Stage the office conversation “Do you want the picture taken at ten as well?”
+Demonstrate the lesson with shift-dial.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What should the clock show an hour after 23:30?
+
+**Episode 440** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Find the next midnight
+
+*Sara and Sammy look at `shift-dial.c` on the office monitor.*
+
+**Sara** “I've added one to twenty-three and printed twenty-four thirty. I know what time I meant. How can I make the clock show it properly?”
+
+**Sammy** “Convert 23:30 to minutes from midnight. Write down the number of minutes in a full day. Add sixty minutes to the first number and mark the point where you cross into the following day.”
+
+## 0:25–1:15 · Cross the day boundary
+
+*Show [Cross the day boundary](../../../assets/illustrations/c-workshop/score-series/minute-dial-08-trace.svg) on @image1. Place the midnight mark between the start and finish.*
+
+**Sara** “The first thirty minutes bring me to midnight. There are another thirty to add, so I'd expect half past twelve in the morning.”
+
+**Sammy** “There are 1,440 minutes in this model of a day. For a nonnegative total, dividing by the number of minutes in a day counts complete days. Taking the remainder gives the position on the new day. We use that remainder to print the hour and minute.”
+
+**Sara** “Why do we keep the number of days? The last line already shows the time I was expecting.”
+
+## 1:15–2:20 · Read the day and the clock
+
+*Show [Read the day and the clock](../../../assets/illustrations/c-workshop/score-series/minute-dial-08-result.svg) on @image1. Keep the day count visible when the clock returns to zero hours.*
+
+**Sammy** “Suppose I show you just half past midnight. Can you tell from the clock alone whether I started at midnight today or at half past eleven the night before?”
+
+**Sara** “No, the reading doesn't carry a date. The extra line tells me that adding the hour took me into a different day.”
+
+**Sammy** “Change the starting time to 00:30 and add the same hour. Check for zero days advanced and 01:30. Compare the total with the earlier result. Which number controls whether a new day has started?”
+
+[Follow the written steps](../../../start/computer-to-c/camera-clock/08-clock-window.md) · [Previous episode](439-signed-gap.md) · [Next episode](441-midnight-print.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Do you want the picture taken at ten as well?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Do you want the picture taken at ten as well?
 
 **Episode 440** · Target 2:12 · Umicom office
@@ -96,3 +139,5 @@ Load [clock-clock-window-result.png](../../../assets/illustrations/office-video/
 **Sara.** One’s too early and one belongs to the next group. I’ll put them to one side with their labels.
 
 [Work through the example](../../../start/computer-to-c/camera-clock/08-clock-window.md) · [Previous episode](439-signed-gap.md) · [Next episode](441-midnight-print.md) · [Opening series](index.md)
+
+-->

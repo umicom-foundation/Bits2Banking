@@ -29,11 +29,15 @@ Each temporary file has its own contents and position. Reading one does not adva
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_bytes/step-1.svg)
 
+**Could I use one file for both sides of this copy?**
+
+The exercise needs an independent source and destination. Each stream has its own current position. Read from one and write to the other so advancing one doesn’t reposition the other.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `FILE *src = tmpfile();` in `copy_bytes.c`.
-3. Predict the result of this experiment. Label two columns source and destination. Mark the position of each just after opening.
+3. Label two columns source and destination. Mark the position of each just after opening.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -116,4 +120,8 @@ In a practice copy add the word `Copies` before `%d`. Compile and look at the re
 
 [Previous](00-practice.md) · [Next](02-slip-boundary.md) · [Course contents](index.md) · [Office conversation 757](../../videos/scripts/meet-umicom/757-slip-lines.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Label two columns source and destination. Mark the position of each just after opening.
 -->

@@ -29,11 +29,15 @@ An empty search string matches at the beginning.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/substring/step-8.svg)
 
+**Why does the match look blank when the search succeeded?**
+
+An empty key matches at the beginning. Its length is zero, so the precision allows zero bytes to be printed. Check the index and suffix as well as the match line.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Match: %.*s\n", (int)strlen(key), hit);` in `substring.c`.
-3. Predict the result of this experiment. Change the key to the empty string.
+3. Change the key to the empty string.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -154,4 +158,8 @@ Keep the four requests from this exercise. Run the program three times, using a 
 
 If we want both tickets 1 and 4, neither of those extra spaces solves the problem. A word can sit against the beginning or end of the name. [Inspect the letters on either side](../visitor-words-c/01-name-edges-check.md) and try the same question again.
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change the key to the empty string.
 -->

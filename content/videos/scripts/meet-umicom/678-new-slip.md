@@ -37,21 +37,25 @@ MIT
     if (!f) { puts("Cannot create table.txt"); return 1; }
 ~~~
 
-**Sammy** “The last line contains 2 followed by 33.”
+**Adam** “What difference does the x make in the mode string?”
+
+**Sammy** “It requests exclusive creation. If a file by that name already exists, opening it this way fails. Use an empty practice folder for another successful run and keep your first result.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Try a second run in the same folder.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the working folder and the terminal together. Keep the first file intact. Use a fresh folder whenever the exercise calls for a new file.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The earlier file remains intact and creation fails.”
 
-**Sammy** “Here’s a question for the next step. How is open failure detected?”
+*Next question on @image1 · How is open failure detected?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/02-new-slip.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-save-c/02-new-slip.md) on screen.*
+
+[Work through the example](../../../start/visitor-save-c/02-new-slip.md) · [Previous episode](677-two-lines.md) · [Next episode](679-reopen-slip.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Why did the same program refuse the second save
 
 [Work through the example](../../../start/visitor-save-c/02-new-slip.md) · [Previous episode](677-two-lines.md) · [Next episode](679-reopen-slip.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The last line contains 2 followed by 33.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/02-new-slip.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How is open failure detected?”
 -->

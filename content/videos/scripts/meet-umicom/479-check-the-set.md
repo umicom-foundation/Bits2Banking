@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/479-check-the-set.md
 
 PURPOSE:
-Stage the office conversation “What happens if just one photo has no caption?”
+Demonstrate the lesson with requested-topics.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Should the search stop after the first missing number?
+
+**Episode 479** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check each request
+
+*Sara and Sammy look at `requested-topics.c` on the office monitor.*
+
+**Sara** “I asked for fifty, forty-nine, forty-two and a hundred and twenty. The first number is in the list and the second one isn't. I'd like to know about the other two as well.”
+
+**Sammy** “Write the four requested numbers in one column. Beside each one, put a tick only if you can find it in the extract. Compare your last two decisions with your first two.”
+
+## 0:25–1:15 · Mark the requests
+
+*Show [Mark the requests](../../../assets/illustrations/c-workshop/score-series/outline-key-19-trace.svg) on @image1. Pause at the first missing number and then continue down the list.*
+
+**Sara** “I found forty-two but I couldn't find a hundred and twenty. If I'd stopped at forty-nine I'd have to start another search to learn that.”
+
+**Sammy** “The search function can stop when it finds a particular number. The outer loop still has a separate job. It makes one call per request, prints the missing numbers and increases the count only for those requests.”
+
+**Sara** “How does the program know it's reached the end of the requests when a hundred and twenty is also a valid course number?”
+
+## 1:15–2:20 · Check the complete list of misses
+
+*Show [Check the complete list of misses](../../../assets/illustrations/c-workshop/score-series/outline-key-19-result.svg) on @image1. Count the two lines before the total.*
+
+**Sammy** “Look at the loop limit. We divide the size of the array by the size of one element. Does that calculation need to read any of the numbers stored in it?”
+
+**Sara** “No. It counts the positions in the array. We don't have to reserve a lesson number to signal the end.”
+
+**Sammy** “Add 43 at the end of the array and run the program again. The number of requests increases by one. The number of missing entries should stay at two. Why does the loop include the new element automatically?”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/19-check-the-set.md) · [Previous episode](478-compare-the-label.md) · [Next episode](480-caption-the-report.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What happens if just one photo has no caption?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What happens if just one photo has no caption?
 
 **Episode 479** · Target 2:08 · Umicom office
@@ -84,3 +127,5 @@ Load [match-check-the-set-result.png](../../../assets/illustrations/office-video
 **Sammy.** Good. Once you’ve checked, change the request and see whether all four are there.
 
 [Work through the example](../../../start/computer-to-c/match-photos/19-check-the-set.md) · [Previous episode](478-compare-the-label.md) · [Next episode](480-caption-the-report.md) · [Opening series](index.md)
+
+-->

@@ -37,21 +37,25 @@ MIT
         if (n == strlen(key) && strncmp(s, key, n) == 0) {
 ~~~
 
-**Sammy** “Both words have five letters. Only the second equals world.”
+**Adam** “Do we need a space after the last word to measure it?”
+
+**Sammy** “The count stops at a separator or at the end of the string. Start at w and count every character up to the zero. No extra separator is needed.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Work out both lengths.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the current pointer. Underline the next group of separators or letters and move the pointer only by the measured length.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Both words have length 5.”
 
-**Sammy** “Here’s a question for the next step. Is a prefix a complete word?”
+*Next question on @image1 · Is a prefix a complete word?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/05-case-choice.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-words-c/05-case-choice.md) on screen.*
+
+[Work through the example](../../../start/visitor-words-c/05-case-choice.md) · [Previous episode](608-same-word.md) · [Next episode](610-check-word.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Should I have to use the Shift key to look up a
 
 [Work through the example](../../../start/visitor-words-c/05-case-choice.md) · [Previous episode](608-same-word.md) · [Next episode](610-check-word.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Both words have five letters. Only the second equals world.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/05-case-choice.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Is a prefix a complete word?”
 -->

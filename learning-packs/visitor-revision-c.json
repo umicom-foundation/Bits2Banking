@@ -5,7 +5,7 @@
   "title": "Calculations, loops, arrays and files in C",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 4,
+  "revision": 7,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "visitor-revision-c",
       "path": "content/start/visitor-revision-c/index.md",
       "kind": "guide",
-      "sha256": "498b15d3861beb8d8dba13721f77276c2b9083bde6d407895ab9034b4ed74afd"
+      "sha256": "0a74898b6c580c16bb9d7590cc61c7fd0f88d918b23787e536c9b3f255b2d497"
     },
     {
       "id": "resource-cb389302d0cee43b4f0b16c8",
@@ -41,7 +41,7 @@
       "topic": "visitor-revision-c",
       "path": "content/start/visitor-revision-c/01-revise-orders.md",
       "kind": "lesson",
-      "sha256": "a6fe26c95029cb6ee5431e21d964e6f6b53f3dc6075e2873d5adfa32a2921635"
+      "sha256": "17e6887760893bdcff6e296a30af5eb79c129db414625b75a38129dff63bd5a1"
     },
     {
       "id": "resource-bc27051fb4e4d7e19c3ba7be",
@@ -49,7 +49,7 @@
       "topic": "visitor-revision-c",
       "path": "content/start/visitor-revision-c/02-revise-draft.md",
       "kind": "lesson",
-      "sha256": "8db61480c3821221f074e593610c327a1885a8223c36f0cc3534f7a1e8a9dbb7"
+      "sha256": "2ec1bb5aa2d5d9008ba90b165de18e16bcb09ca395d1ac74faf87f0292e1dc6c"
     },
     {
       "id": "resource-f317203ca83684e42f0523b6",
@@ -57,7 +57,7 @@
       "topic": "visitor-revision-c",
       "path": "content/start/visitor-revision-c/03-revise-agree.md",
       "kind": "lesson",
-      "sha256": "a93670e92a2965c31454091c872edde42b30b4b0e885769f590825957d354aab"
+      "sha256": "9005be80042073ce289dbd8d452541f30aceb60c15f93f039709a56311474a31"
     },
     {
       "id": "resource-95dae0642172717f5f9c1cd9",
@@ -65,7 +65,7 @@
       "topic": "visitor-revision-c",
       "path": "content/start/visitor-revision-c/04-revise-limits.md",
       "kind": "lesson",
-      "sha256": "6373ad5d45a5c0b2c90fb1242f97080919c7a5339d016ea2e8b2b42b4bf51d9f"
+      "sha256": "b5f5a4638a92c9eaf9eb092d01a00960071cb668d581e79231cc393f3b34ebfa"
     },
     {
       "id": "resource-0233065c0c0d41daef5cec4f",
@@ -73,7 +73,7 @@
       "topic": "visitor-revision-c",
       "path": "content/start/visitor-revision-c/05-revise-show.md",
       "kind": "lesson",
-      "sha256": "5c703d74425f70c290e3ee1339548cd65fdeb21f6b352dc31f43873d1b51b2de"
+      "sha256": "fdceccec1d6b27e1f17bf117dcef1bc4db7ae3149cf58fd07f9a3510c0645157"
     },
     {
       "id": "resource-68a589e1c02166f1ebf10cc0",
@@ -81,7 +81,7 @@
       "topic": "visitor-revision-c",
       "path": "content/start/visitor-revision-c/06-revise-save.md",
       "kind": "lesson",
-      "sha256": "9a08d8f61ca99c661e146086786c13fad97258d3f44bc7df08261ecccc2f63bb"
+      "sha256": "702d05071d8289f069254d96efb907c4e97da4e4e37953951138b5a8eae2b54a"
     },
     {
       "id": "resource-d47ed41c3fca4aff3f83fdc2",
@@ -89,7 +89,7 @@
       "topic": "visitor-revision-c",
       "path": "content/start/visitor-revision-c/07-revise-reopen.md",
       "kind": "lesson",
-      "sha256": "e9489e0f064014e7104d0a8d28d6bb826e1df4604e31fc924266ef1660911517"
+      "sha256": "40c7433e6bb12952053f678cbccaa1575a6e5de96394cfb65d42971a41637a64"
     },
     {
       "id": "resource-88a94d43d20c3ac329c724d4",
@@ -97,7 +97,135 @@
       "topic": "visitor-revision-c",
       "path": "content/start/visitor-revision-c/08-revise-repeat.md",
       "kind": "lesson",
-      "sha256": "5e7c509fc101e35e599d692a356b89726455f640b69c93a51a57c02273199793"
+      "sha256": "c711387acd808495a09615d9bee1d8613d5cb7c087f68afd76fec1ed342096d1"
+    },
+    {
+      "id": "resource-bfd31f5be39544447e133c55",
+      "title": "What does main need to know about mean?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/09-mean-header.md",
+      "kind": "lesson",
+      "sha256": "821ba0aacc2dbf6b3c91c536b74ac5147ae9b054a362d0980523ca5df86c4c2d"
+    },
+    {
+      "id": "resource-a5cb904184b339da9974396a",
+      "title": "What does gcc -c produce?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/10-mean-objects.md",
+      "kind": "lesson",
+      "sha256": "bcf5f83b85fbd422c4d9436473a65adb427af970891db8e01e732b17f0a6623c"
+    },
+    {
+      "id": "resource-df8bdc3e9a5a6b64d47d5aeb",
+      "title": "Why does the linker still need mean?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/11-mean-link.md",
+      "kind": "lesson",
+      "sha256": "01355cf0b28e6a448a27c546da6a3b5bb9eec157f49a45ed3755164eb6e02139"
+    },
+    {
+      "id": "resource-84d567c23f5ce9a103c05257",
+      "title": "Can the file reader use the same calculation?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/12-mean-reader.md",
+      "kind": "lesson",
+      "sha256": "23a8ae6af7c53213faae785f5958b3a9201f5c404fb6260c56f68d4b413cc70a"
+    },
+    {
+      "id": "resource-fab41060509771030846400f",
+      "title": "How does Make build two programs?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/13-mean-make.md",
+      "kind": "lesson",
+      "sha256": "b99325b38b2de7573e4f5d532f3b6b56cd319a6d847e6f0e604cba6c14b0b9f7"
+    },
+    {
+      "id": "resource-7313da3966bee578fed12847",
+      "title": "Which files need to be rebuilt?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/14-mean-rebuild.md",
+      "kind": "lesson",
+      "sha256": "3b54dbe5f862cfd9227d5f1c8791224989d3ebfb7d32a162186310168f29ba70"
+    },
+    {
+      "id": "resource-9d861df6cdd82755862511ab",
+      "title": "How does CMake describe a library?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/15-mean-cmake.md",
+      "kind": "lesson",
+      "sha256": "8962e086b152482751d33385d2a727f52defad2d071ac66942622e2132afce38"
+    },
+    {
+      "id": "resource-fd6ef73f10a5208dc69d90db",
+      "title": "When does a program need its shared library?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/16-mean-shared.md",
+      "kind": "lesson",
+      "sha256": "38ec88b524e7449763f98c1e03ed153dc4dc99fb34b00de2c18c5ce371278303"
+    },
+    {
+      "id": "resource-5f0c73efe4a441299df2e194",
+      "title": "Where does the type name size_t come from?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/17-score-types.md",
+      "kind": "lesson",
+      "sha256": "fcd041e065d0c284e82492a51c4e0fd0c22c5d65553dc91b3050f3c04388faa0"
+    },
+    {
+      "id": "resource-a7841498c387caf26cd9521f",
+      "title": "What does typedef give us?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/18-score-alias.md",
+      "kind": "lesson",
+      "sha256": "33b4ac64808596c3835a4d1b342771d1c4d4acbcc6cdd566da59494ed6eaae6f"
+    },
+    {
+      "id": "resource-39922f80a9eb374b7162e371",
+      "title": "How does an enum name an array position?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/19-score-index.md",
+      "kind": "lesson",
+      "sha256": "18770a1cde8facb325349c81fa2db124b7858345c816ecf5c6e3e08728cbc217"
+    },
+    {
+      "id": "resource-f9a61ab397cd757359aece29",
+      "title": "What should happen when the count is zero?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/20-mean-status.md",
+      "kind": "lesson",
+      "sha256": "f048818b6e596caa9e2f19a1fc61e88b0b441ef08bf376b9bc3098e1deb1e142"
+    },
+    {
+      "id": "resource-e1e48685232d92a838ff8932",
+      "title": "How can we keep the fraction 178/3?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/21-fraction.md",
+      "kind": "lesson",
+      "sha256": "f6d922d9955a21b2189bf8609e66c9d749a6e522f8a9c04ab65447a8caa361ac"
+    },
+    {
+      "id": "resource-714d79ba6e63d12e4c579104",
+      "title": "How do we set structure members by name?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/22-initialise-members.md",
+      "kind": "lesson",
+      "sha256": "34b074639b7ecc155bb69a30def447d22079e57670da50d9bad2a53a96606279"
+    },
+    {
+      "id": "resource-72a1077011bd822855beee6e",
+      "title": "Does changing a copy change the original?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/23-copy-fraction.md",
+      "kind": "lesson",
+      "sha256": "d7db47f04891bc6e6d813727410721a801d47f03c9984674dbaecc171248736e"
+    },
+    {
+      "id": "resource-8a7bb39d927e9879f27f489f",
+      "title": "Can a function return a status and a mean?",
+      "topic": "visitor-revision-c",
+      "path": "content/start/visitor-revision-c/24-return-mean.md",
+      "kind": "lesson",
+      "sha256": "b2c36ac45340869389f1a3173170c6ce248bafedf8a34df44ec1ea4ed79e34a4"
     },
     {
       "id": "resource-3ea5573f5a1a4dee14fd9976",
@@ -105,7 +233,7 @@
       "topic": "visitor-revision-c",
       "path": "content/start/visitor-revision-c/check-changes.md",
       "kind": "guide",
-      "sha256": "400ac2c0fa6e948595cc407237e4d60139ef7802fc86686e3015cb20527a5374"
+      "sha256": "0d441627b58a3b6e45d6b9a49549e9d9d6b24713a4f5af929739817013217d6f"
     },
     {
       "id": "resource-fda50b62bdd427d33cb59ab7",
@@ -113,7 +241,7 @@
       "topic": "visitor-revision-c",
       "path": "content/videos/scripts/meet-umicom/885-revise-orders.md",
       "kind": "guide",
-      "sha256": "ed021b734543b14af356239685a6d6fc0a6b1394bbcaa51a6dd7b9476f1472ba"
+      "sha256": "d12186ee8c6b0ef5f5f6e009a239544b2c6ef52f81fd649757338dbc281d8b08"
     },
     {
       "id": "resource-fe9f64af19992d7ea0efaeca",
@@ -121,7 +249,7 @@
       "topic": "visitor-revision-c",
       "path": "content/videos/scripts/meet-umicom/886-revise-draft.md",
       "kind": "guide",
-      "sha256": "eaa27ccfa7daf2a7bd7f19a3feec1f7b057f7ea25fa9474408af954ee06be57b"
+      "sha256": "c99113af55f1a6482271af144e1286c25cfa1d6e981d9465446d53de746b4cf4"
     },
     {
       "id": "resource-4eb2cbd7668699d313d953b6",
@@ -129,7 +257,7 @@
       "topic": "visitor-revision-c",
       "path": "content/videos/scripts/meet-umicom/887-revise-agree.md",
       "kind": "guide",
-      "sha256": "7b74eddd7618e33d09cc946c904fd58a5478ddd2af10454902282914b0086602"
+      "sha256": "485a9b04a0a52f372c39d8401606d375de51bfd6b52077ef0eb3066623d167e5"
     },
     {
       "id": "resource-d6a94967ca7bb2172887df54",
@@ -137,7 +265,7 @@
       "topic": "visitor-revision-c",
       "path": "content/videos/scripts/meet-umicom/888-revise-limits.md",
       "kind": "guide",
-      "sha256": "f529b45389842378be38a7f07c5186efb58a5c0a8502f04235b37a2382988b6a"
+      "sha256": "ae9cf035ff377cf7277077cc1b607cb5be1cb897e830a8ef59b6bea7194db361"
     },
     {
       "id": "resource-aee59c50e7fddec75008f776",
@@ -145,7 +273,7 @@
       "topic": "visitor-revision-c",
       "path": "content/videos/scripts/meet-umicom/889-revise-show.md",
       "kind": "guide",
-      "sha256": "b77987cb2876f01fd7d9a7c74b5f7272f1bafeaf0285af337d48e6f53e71b65f"
+      "sha256": "c44d81bfcacec308c0aaf9fe027cf1fb963d13c54d51012de5eb053db11a8ef8"
     },
     {
       "id": "resource-37f6e0829292e8570060e99b",
@@ -153,7 +281,7 @@
       "topic": "visitor-revision-c",
       "path": "content/videos/scripts/meet-umicom/890-revise-save.md",
       "kind": "guide",
-      "sha256": "5adaea8d47f9ba806e58cdd2f6edee3e3b0e89aeaa16e59406a27ce6cdc6016e"
+      "sha256": "c94f28c72b4ed59982ced2f5baf0bdd0b955bb6406af25d616de6681af0c8909"
     },
     {
       "id": "resource-1731518d4ea47b449c5721ea",
@@ -161,7 +289,7 @@
       "topic": "visitor-revision-c",
       "path": "content/videos/scripts/meet-umicom/891-revise-reopen.md",
       "kind": "guide",
-      "sha256": "83dafe95aa841666a535baee7662eb89bedd289516b0b6233763fa1b2dbf6068"
+      "sha256": "1b1793d209f11d3c2e5b10fcd281de3b867386c24f78d350bbe2671f617978aa"
     },
     {
       "id": "resource-e781632128121988c2e05d9c",
@@ -169,7 +297,7 @@
       "topic": "visitor-revision-c",
       "path": "content/videos/scripts/meet-umicom/892-revise-repeat.md",
       "kind": "guide",
-      "sha256": "6386d4a49465c4b3b621fc8eb4eac58a62c491a7fd2b061ec8ff80256ba8b7a9"
+      "sha256": "70973375ccd4273c091113ea731ee085d185768b83cef027358d7d88d6732570"
     },
     {
       "id": "resource-f61d785e7d60c007618e3b20",
@@ -370,6 +498,518 @@
       "path": "content/labs/native/average/read.c",
       "kind": "example",
       "sha256": "3cef18e6d62de141977a7ab19cb6039995a7dfb52de5a0398f2d9408671a75eb"
+    },
+    {
+      "id": "resource-513703e1d876fba9e1b5817d",
+      "title": "What can GCC check before we write the function?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/893-mean-header.md",
+      "kind": "guide",
+      "sha256": "49620f36dc966ea3041ba864b6ba9800b8922642f32933b4d74946e11e478132"
+    },
+    {
+      "id": "resource-539ae6b4b9b12e227c9439da",
+      "title": "Where did the compiler put the calculation?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/894-mean-objects.md",
+      "kind": "guide",
+      "sha256": "643d9a7966b4affd0d8208216dc91fbd212890535e7f42b6cc973c4598d68a82"
+    },
+    {
+      "id": "resource-8482b888cd04633054d1b1a7",
+      "title": "Why did the link fail after both files compiled?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/895-mean-link.md",
+      "kind": "guide",
+      "sha256": "0f106dac10ff120913a5c61be36ecd1ea0817d776202065a57a7b57e93f28ca3"
+    },
+    {
+      "id": "resource-b7d5d513b7ce7a113c5c737e",
+      "title": "How do we know we read exactly three scores?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/896-mean-reader.md",
+      "kind": "guide",
+      "sha256": "a50354ea89515fde2980861a6b79f6f09cd1d95dc3e7e9789d3b535a9df64d88"
+    },
+    {
+      "id": "resource-df66f3d896f8ac2bd2329da7",
+      "title": "How does Make know what to build?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/897-mean-make.md",
+      "kind": "guide",
+      "sha256": "b928cf623e74a7019399ea09d23a4e3fbc6bdd5e0362c2154ec8facd0ccbc981"
+    },
+    {
+      "id": "resource-db3efc8d343537ae218605ee",
+      "title": "Will changing one line rebuild both programs?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/898-mean-rebuild.md",
+      "kind": "guide",
+      "sha256": "352ba6998e91065e19c062a77ab6375e8a12c89e6426389d8b3a5ea6ae426580"
+    },
+    {
+      "id": "resource-6a4843031fea147212845c79",
+      "title": "What does CMake do before the compiler starts?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/899-mean-cmake.md",
+      "kind": "guide",
+      "sha256": "5710d0e5674456800370ae69be14d222c29a1c8b7a7b74d1d63d9661f3017db0"
+    },
+    {
+      "id": "resource-01b3d861e1606f47b8eb9b38",
+      "title": "How can we tell which program needs the library?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/900-mean-shared.md",
+      "kind": "guide",
+      "sha256": "bedce34c962db8b6b9ec97f3e65b2273bdcc32d126c9d86662dae8b724f1cb4a"
+    },
+    {
+      "id": "resource-55e099694e75c5e1611aa5ac",
+      "title": "Reading a function declaration",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-header-step.svg",
+      "kind": "image",
+      "sha256": "4256a1fe0abac5b3d72a95daeeda987665b5b1e808fe017e6fe31c412aff6470"
+    },
+    {
+      "id": "resource-e2894b652abbdb38f1425dd7",
+      "title": "Checking the caller",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-header-result.svg",
+      "kind": "image",
+      "sha256": "d5af4b7aa5bfad34425d10512f0adaff8b2aa0149cc51a17e7ff27fbdf8d425c"
+    },
+    {
+      "id": "resource-986c21762fdeab5ac9e1c5e7",
+      "title": "Where the calculation lives",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-objects-step.svg",
+      "kind": "image",
+      "sha256": "d3d8730135693b7bb21d240a17c67859c8c15e56d6ee086819325912e7d07706"
+    },
+    {
+      "id": "resource-4a2dc0e90c765ff69a580c95",
+      "title": "Two sources, two object files",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-objects-result.svg",
+      "kind": "image",
+      "sha256": "f8fe1227a269c1158c566e69eaab000a74bfeb2a0902cfe98d4d9ebd461e7dce"
+    },
+    {
+      "id": "resource-a4b2d5b6d8b3e20a55a88292",
+      "title": "The missing definition",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-link-step.svg",
+      "kind": "image",
+      "sha256": "43e02254a68d7708ed74c230b836ac8444d18278c4199a35fd6fe9e523909674"
+    },
+    {
+      "id": "resource-1c4ad1c9db5a56090285f227",
+      "title": "Both object files are present",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-link-result.svg",
+      "kind": "image",
+      "sha256": "f8e514a8515f8310c401fcaa0d0d676173b4127f9c87e4c49093b4ab61387b5a"
+    },
+    {
+      "id": "resource-a25a1f7b687095038e5236cf",
+      "title": "Where the next integer goes",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-reader-step.svg",
+      "kind": "image",
+      "sha256": "6a5ae130db7f496e4bb3fa89fbd7995fd89efb29f0bd990101097874f6c27246"
+    },
+    {
+      "id": "resource-6fb36b16fd650a8af490940b",
+      "title": "A different caller, the same object",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-reader-result.svg",
+      "kind": "image",
+      "sha256": "c49a9812fd9c23848026c9299c10ff2a39d8d26c2a221db6c9f85f820665e142"
+    },
+    {
+      "id": "resource-806fd97ce82e6faa3ae133be",
+      "title": "How to read one Make rule",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-make-step.svg",
+      "kind": "image",
+      "sha256": "580a2c2106001ab6aa55d43b6da9134fbf1967de32e99491032d5d4ec2235a8d"
+    },
+    {
+      "id": "resource-cbea26077c82e96051d6e767",
+      "title": "The first Make build",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-make-result.svg",
+      "kind": "image",
+      "sha256": "dfe6ed897b786547f5b1bf8aa86d428b815567f15043ad6ee18519e705d0ef95"
+    },
+    {
+      "id": "resource-60e93457aa7a8c370eab9d51",
+      "title": "Which program uses which file?",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-rebuild-step.svg",
+      "kind": "image",
+      "sha256": "5e003f2b29cb6efed5ce79e9885a99ed8660bdeb580152b981ff988a8d523445"
+    },
+    {
+      "id": "resource-ddbb0413e03de019476d74bd",
+      "title": "Preview after editing main.c",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-rebuild-result.svg",
+      "kind": "image",
+      "sha256": "33b9db6fce45f5b7e28a8994ef2590cf6ecfa4fb7c1b2914a4909b6dd39dac3e"
+    },
+    {
+      "id": "resource-90034e8b652e004ec1fc0906",
+      "title": "One library target and two callers",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-cmake-step.svg",
+      "kind": "image",
+      "sha256": "beba88620acd0ada517d80a43687bec2bfcdaaa58f6d1fd50d87a2d40f1912e3"
+    },
+    {
+      "id": "resource-54331d0245a1b27c267b8d05",
+      "title": "Running the static build",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-cmake-result.svg",
+      "kind": "image",
+      "sha256": "1e0d86f75dc972829738aece06716ab6bff6d38fb0cfe256575381f8400361e0"
+    },
+    {
+      "id": "resource-ea681926aa398bf5ec941364",
+      "title": "Two builds side by side",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-shared-step.svg",
+      "kind": "image",
+      "sha256": "9eae8d2da1c611bd8910d02d1e36fceee4abb91f97066202fa0f8232122c178d"
+    },
+    {
+      "id": "resource-ab7eb4450aa9b7c836c2c06b",
+      "title": "Which executable requests libmean?",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-separate-build/mean-shared-result.svg",
+      "kind": "image",
+      "sha256": "c8425c7866f1ff72ba6c049f84fadcd1c232c0d5e7a92e23b716f52a764c8a3d"
+    },
+    {
+      "id": "resource-6378ac242570a8b5ef94e53a",
+      "title": "mean.h",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/mean-project/mean.h",
+      "kind": "example",
+      "sha256": "bb567aba0bf0f5eb2ae4346c41bdc854d25451b8abecc5abafb700f29a2bb200"
+    },
+    {
+      "id": "resource-7de1f19e97f38e8ca6685af3",
+      "title": "main.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/mean-project/main.c",
+      "kind": "example",
+      "sha256": "c1442f224692db39dfac20711818f6eef33cd6b14fd20d6827e7a91df5807882"
+    },
+    {
+      "id": "resource-3e545bd8a48ec6144e5a0c4b",
+      "title": "mean.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/mean-project/mean.c",
+      "kind": "example",
+      "sha256": "e50251a9be925f623e7a0f70445c8f3e56105ce16a1d033404cc860e08fe5252"
+    },
+    {
+      "id": "resource-b54527ed0358910dd8cbf5eb",
+      "title": "from_file.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/mean-project/from_file.c",
+      "kind": "example",
+      "sha256": "8299d878fd39a82825e9e4492cbe5e949a682367851e083fde7c049457481267"
+    },
+    {
+      "id": "resource-a620c0c104db0d9c3cc0c423",
+      "title": "Makefile",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/mean-project/Makefile",
+      "kind": "example",
+      "sha256": "88e7271ae50856cf106f111b20df8688f7de78dcf6460e9cbcf09239469c90fd"
+    },
+    {
+      "id": "resource-0d24178412320099477406e6",
+      "title": "CMakeLists.txt",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/mean-project/CMakeLists.txt",
+      "kind": "example",
+      "sha256": "7955a9c8569337b244b5607cc274882ec62294ceda44b777029da4c4051fa948"
+    },
+    {
+      "id": "resource-33cd9601c962f95f1db23211",
+      "title": "Where did the name size_t come from?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/901-score-types.md",
+      "kind": "guide",
+      "sha256": "a085504d2e64c017910b04229c4cc53cbdd37ba523317c03b39553addac11dfa"
+    },
+    {
+      "id": "resource-711c65764c4b547fe580b581",
+      "title": "Did typedef create a variable?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/902-score-alias.md",
+      "kind": "guide",
+      "sha256": "390bc582f160cb750d097b948b37038f6b10c7d0c1106b0c6e07b0781812f662"
+    },
+    {
+      "id": "resource-7f107570893831b4d90ac3d9",
+      "title": "Why does SECOND mean one?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/903-score-index.md",
+      "kind": "guide",
+      "sha256": "517069e52e137b111204909dcaf0cff3349cdf4564c6a0b7bb3c1e37e553e6c2"
+    },
+    {
+      "id": "resource-29f00f2e0586f939167ed0d5",
+      "title": "Is an empty set the same as a mean of zero?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/904-mean-status.md",
+      "kind": "guide",
+      "sha256": "485c9100cdb477e0ebe52af162a6b6932184dff2da1879e957aa40b0857e95f5"
+    },
+    {
+      "id": "resource-a7a7bf6e6f3722866976c02b",
+      "title": "Can we keep the exact answer?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/905-fraction.md",
+      "kind": "guide",
+      "sha256": "41018a212d0906c3e039e5898efd54fae2305485199a13e93a68b12eef0cf2ca"
+    },
+    {
+      "id": "resource-96ddaa6c75b5b6043955a420",
+      "title": "What if I write the denominator first?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/906-initialise-members.md",
+      "kind": "guide",
+      "sha256": "28e79960e3f49bc6747bcca4f75df9ea593c50f378e5f68c9c32310beeb05ec2"
+    },
+    {
+      "id": "resource-ab57aa6e76b481ca7974cc3e",
+      "title": "Will the first fraction change as well?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/907-copy-fraction.md",
+      "kind": "guide",
+      "sha256": "d567c6b97d977593eae135c9a4998c4680ffa6808e3a36b13e079df7c8ee62d0"
+    },
+    {
+      "id": "resource-2f2ad392baf953aa73c4476a",
+      "title": "How can a function give me two pieces of information?",
+      "topic": "visitor-revision-c",
+      "path": "content/videos/scripts/meet-umicom/908-return-mean.md",
+      "kind": "guide",
+      "sha256": "56761cb4c7bc01cd96b6e0b8766eab76cc9ac12a822c999b012225848a5e1360"
+    },
+    {
+      "id": "resource-31359630561dae11540f4339",
+      "title": "Where does the type name come from?",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/score-types-step.svg",
+      "kind": "image",
+      "sha256": "50847efd4f9016aa6bd702a4d3a84e650eee8fc7031ae15e47634b3728d67c3a"
+    },
+    {
+      "id": "resource-3a4ce71d85ebe2f9ab80c465",
+      "title": "Count the elements, then calculate the mean",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/score-types-result.svg",
+      "kind": "image",
+      "sha256": "3cbb7e196fbd29a5702ed8c875ef16bee11b4d61c4bbaa8e6c23818da00c29a0"
+    },
+    {
+      "id": "resource-816851f429ea4de2dbc7d495",
+      "title": "A name for a type and a name for a value",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/score-alias-step.svg",
+      "kind": "image",
+      "sha256": "ecd1432004ae1dab50ed658f97c1eb3fa85d98f839ce8110e8d5cd27885159de"
+    },
+    {
+      "id": "resource-273d6829f47f50c805f655e2",
+      "title": "The same integer under either name",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/score-alias-result.svg",
+      "kind": "image",
+      "sha256": "8e4a1c0b7fcb6186d3765cc8ece6c95417d32552c30343aaa626b3ce7063b2b7"
+    },
+    {
+      "id": "resource-89660c9a48eff811989cb40b",
+      "title": "Which score is SECOND?",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/score-index-step.svg",
+      "kind": "image",
+      "sha256": "e1546a5ad8a98de2663e0be5a6805e0c53c3eff62f942f2451c601b542ae1545"
+    },
+    {
+      "id": "resource-98594a3b24a11760dd09677c",
+      "title": "A position and a count answer different questions",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/score-index-result.svg",
+      "kind": "image",
+      "sha256": "d235a1cbfda1f8b401c520ae772885ded6599fee0641040d944368641b1daf24"
+    },
+    {
+      "id": "resource-b9854d0c152b333cefcf3cc4",
+      "title": "When is division allowed?",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/mean-status-step.svg",
+      "kind": "image",
+      "sha256": "6cfdb2b09a5e8b75fe24585deb775ddef6d2a6056144bdc1fd8b50f944041386"
+    },
+    {
+      "id": "resource-93b70aecc801dee50ae84235",
+      "title": "Two calls, two paths",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/mean-status-result.svg",
+      "kind": "image",
+      "sha256": "b1d4b04bd1ae86981b6dc1e2c376363bad90e3289a545d170cbcf7bf13cab175"
+    },
+    {
+      "id": "resource-af9677bc476e798b28a9de8c",
+      "title": "How can one variable hold a fraction?",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/fraction-step.svg",
+      "kind": "image",
+      "sha256": "f310ed838685cd17fc25ac51a68b6b6a751df242a3373040ca63cde831466240"
+    },
+    {
+      "id": "resource-7418ea1f6e185ba0e3a709a0",
+      "title": "Two ways to display the same result",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/fraction-result.svg",
+      "kind": "image",
+      "sha256": "a9aa0b302f775d808f2a95ebdccb1e14cad7e058aa1208cb6a0f7cf1cd26078c"
+    },
+    {
+      "id": "resource-4c792d4140fd3f6ee09383b6",
+      "title": "Which value goes into which member?",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/initialise-members-step.svg",
+      "kind": "image",
+      "sha256": "eb09dff5009c201503bf173927bd51c33e461da94ed32ba4e2b49996146431ac"
+    },
+    {
+      "id": "resource-6fa1d041c18cd83eef730e25",
+      "title": "An omitted integer member",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/initialise-members-result.svg",
+      "kind": "image",
+      "sha256": "2f4be03317f63417215266cae400a6bd7d93968b5eb2299b81e4531be007b85f"
+    },
+    {
+      "id": "resource-79ef10b71598c6af7b330d7a",
+      "title": "Which variable receives the third score?",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/copy-fraction-step.svg",
+      "kind": "image",
+      "sha256": "c2acd8322e84543f161408128d3e454fa7b2ca08505761411967f3db20a88695"
+    },
+    {
+      "id": "resource-5b5983ea9da78661e430a9ff",
+      "title": "The original and its updated copy",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/copy-fraction-result.svg",
+      "kind": "image",
+      "sha256": "f4141c74550db4d7a19a86252fac272973e454260423d19f840e65aa1226bbed"
+    },
+    {
+      "id": "resource-fe3480422e8abdeae7ea302e",
+      "title": "What comes back from calculate_mean?",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/return-mean-step.svg",
+      "kind": "image",
+      "sha256": "3a6aaa4e5d95f0d5557a35a937e6a1d34d84bc1e7221a056e4a5cb62dd7e0707"
+    },
+    {
+      "id": "resource-13844fecf0be35a61e0246c4",
+      "title": "One call for each case",
+      "topic": "visitor-revision-c",
+      "path": "content/assets/illustrations/c-defined-types/return-mean-result.svg",
+      "kind": "image",
+      "sha256": "d41a180fb37da9c86dc738cb759cf1369575c843af07e5b0c42a98bb8f3a0f62"
+    },
+    {
+      "id": "resource-28360eccbcdcff73d7ad9b1c",
+      "title": "score_types.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/score-types/score_types.c",
+      "kind": "example",
+      "sha256": "a392faa2cc4471869a7708aaf8d2bb2c1ceb60ae3ca26b6c56481fd761e80b76"
+    },
+    {
+      "id": "resource-192fa90014eecdef8962bc3a",
+      "title": "score_alias.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/score-types/score_alias.c",
+      "kind": "example",
+      "sha256": "61adc939e2b03916192adb2e80df107804eb86da550c007e04f4d7c815207696"
+    },
+    {
+      "id": "resource-9efbffed56e57386c75138ba",
+      "title": "score_index.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/score-types/score_index.c",
+      "kind": "example",
+      "sha256": "f979f26a5fe58bd304b4be76efecacfb2c54fe9a468d2012cc968ec6afd933d3"
+    },
+    {
+      "id": "resource-fb3dde3369ec54f343f7d20a",
+      "title": "mean_status.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/score-types/mean_status.c",
+      "kind": "example",
+      "sha256": "99db7fdca349c93623f39cd42d7436b6f90fee28340e6ecdc7c9726e63f67289"
+    },
+    {
+      "id": "resource-afec7ed0ed7f221532eccbea",
+      "title": "fraction.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/score-types/fraction.c",
+      "kind": "example",
+      "sha256": "c4796b12f9e538f17641984dd5b2f244228eeb252d947f545a2827a7dd0ff090"
+    },
+    {
+      "id": "resource-ecffff54d5eb1d75a318b3f5",
+      "title": "initialise.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/score-types/initialise.c",
+      "kind": "example",
+      "sha256": "e1b2efa3d14f06e277fc1b40f0bddde661ab8b6c89227c2b3dad19ab49b68260"
+    },
+    {
+      "id": "resource-84a18cf3489130d65968b088",
+      "title": "copy_fraction.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/score-types/copy_fraction.c",
+      "kind": "example",
+      "sha256": "32e419acaceb066c7b509b5895fd10b2496b5a18dac4ed50ffda396c347944bd"
+    },
+    {
+      "id": "resource-d0923c14a69b9a57f0dc2a8f",
+      "title": "score_mean.h",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/score-types/score_mean.h",
+      "kind": "example",
+      "sha256": "975db39b1ee1e9846986fff3acc714fab72b0cc8a81a100520f0ed9ba2523b63"
+    },
+    {
+      "id": "resource-9836e0cf9136d2b195c54fae",
+      "title": "score_mean.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/score-types/score_mean.c",
+      "kind": "example",
+      "sha256": "bcd5ab9649df412c63113bd6693f7cc333e4c1f8ba5d22fbde02c1bb0fb7bf3e"
+    },
+    {
+      "id": "resource-e14b24d05a77dce7520e0421",
+      "title": "report.c",
+      "topic": "visitor-revision-c",
+      "path": "content/labs/native/score-types/report.c",
+      "kind": "example",
+      "sha256": "1002f1dcd594de1f404a00ef52750e10ce3a1a8eddd8010c55be0add50cba323"
     }
   ]
 }

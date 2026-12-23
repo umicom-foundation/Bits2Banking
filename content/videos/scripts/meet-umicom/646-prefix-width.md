@@ -37,21 +37,25 @@ MIT
     size_t n = sizeof a / sizeof a[0];
 ~~~
 
-**Sammy** “The first occurrence is at position 1 even though we inspect position 2 first.”
+**Adam** “Can we return as soon as we see seventy-two?”
+
+**Sammy** “If we only needed any occurrence, yes. We want the first one. Look immediately to the left of the first position examined. That’s why the search has more work to do.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Calculate the first probe for four elements.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep both equal entries visible. After each probe move one boundary and distinguish the final position from the test for equality.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Index 2 is a match but has an equal predecessor.”
 
-**Sammy** “Here’s a question for the next step. Why continue after seeing an equal value?”
+*Next question on @image1 · Why continue after seeing an equal value?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/02-prefix-width.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-prefix-c/02-prefix-width.md) on screen.*
+
+[Work through the example](../../../start/visitor-prefix-c/02-prefix-width.md) · [Previous episode](645-start-of-name.md) · [Next episode](647-scan-prefix.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “How did three letters take up four bytes?”
 
 [Work through the example](../../../start/visitor-prefix-c/02-prefix-width.md) · [Previous episode](645-start-of-name.md) · [Next episode](647-scan-prefix.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first occurrence is at position 1 even though we inspect position 2 first.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/02-prefix-width.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why continue after seeing an equal value?”
 -->

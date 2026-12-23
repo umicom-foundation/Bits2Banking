@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/127-first-line-back.md
 
 PURPOSE:
-Stage the office conversation “Why is there a blank line after every picture?”
+Show how to read and display one line at a time with show-lines.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why is there a blank line after every score?
+
+**Episode 127** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Trace the first newline
+
+*Islam and Sammy look at `show-lines.c` on the office monitor.*
+
+**Islam** “Sammy, have a look at this. I’ve opened the same file in the editor and in the terminal. Why have I got a space between every two scores down here?”
+
+**Sammy** “I’ll tell you what, let’s leave the file alone for a minute. Put the cursor just after 72 in the editor. How did you get from there to the beginning of the next line?”
+
+## 0:25–1:15 · One line in memory
+
+*Show [One line in memory](../../../assets/illustrations/c-workshop/score-series/record-07-trace.svg) on @image1. Trace the last two bytes with the pointer.*
+
+**Islam** “I pressed Enter. So there’s a character there even though I can’t see it on the screen?”
+
+**Sammy** “There is. Let’s follow the first call to fgets. We’ve got plenty of room, so it brings that newline into the array along with the score. Now look at the function I’ve used to print it. What does puts do after it writes a string?”
+
+**Islam** “It starts a new line. Ah, we’ve already moved down once. That’s where the gap comes from.”
+
+## 1:15–2:20 · Compare the same input
+
+*Show [Compare the same input](../../../assets/illustrations/c-workshop/score-series/record-07-result.svg) on @image1. Move across the blank row and compare the two columns.*
+
+**Sammy** “Exactly. Let’s keep the newline we read. Change puts to fputs and tell it where to write. We’ll use the normal terminal output, stdout.”
+
+**Islam** “I’ve saved it and built it again. There they are, three lines together. And I haven’t changed the file.”
+
+**Sammy** “Good. Try it once more with a genuine blank line in a copy. That one should still be there. We want to see exactly what we read.”
+
+[Follow the written steps](../../../start/computer-to-c/records/07-fgets.md) · [Previous episode](126-half-a-record.md) · [Next episode](128-extra-picture.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why is there a blank line after every picture?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why is there a blank line after every picture?
 
 **Episode 127** · Target 2:25 · Umicom office
@@ -90,3 +133,5 @@ Load [row-single.png](../../../assets/illustrations/office-video/row-single.png)
 **Sammy.** Let’s see what the next read gives us before we print anything else.
 
 [Work through the example](../../../start/computer-to-c/records/07-fgets.md) · [Previous episode](126-half-a-record.md) · [Next episode](128-extra-picture.md) · [Opening series](index.md)
+
+-->

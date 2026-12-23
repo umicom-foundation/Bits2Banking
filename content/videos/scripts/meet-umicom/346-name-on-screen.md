@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/346-name-on-screen.md
 
 PURPOSE:
-Stage the office conversation “Can I save the picture I’m looking at?”
+Show how to show the names beside the selected statement with show-labels.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I see every name for the division while I read it?
+
+**Episode 346** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read one line and scan the table
+
+*Islam and Sammy look at `show-labels.c` on the office monitor.*
+
+**Islam** “Sammy, I've got the division on the screen. How do I find out whether I've already given it a name? I don't want to go through the list by hand every time.”
+
+**Sammy** “Let's display the statement first. What's the number beside it? That's the value we'll use to check each of your saved entries.”
+
+## 0:25–1:15 · Connect each matching name
+
+*Show [Connect each matching name](../../../assets/illustrations/c-workshop/score-series/named-34-trace.svg) on @image1. Return to the first label and check the intervening row.*
+
+**Islam** “Ten. The first one is average on ten. The second is sum on nine. There's another one underneath called division. That's on ten as well.”
+
+**Sammy** “As we go down the list, which part of each entry are we comparing and which part do you want me to display?”
+
+**Islam** “Compare the number and show me the name. If it doesn't have the same number, just carry on to the next one.”
+
+## 1:15–2:20 · Read the statement and its labels
+
+*Show [Read the statement and its labels](../../../assets/illustrations/c-workshop/score-series/named-34-result.svg) on @image1. Keep the statement visible above both names.*
+
+**Sammy** “There we are. Have a look underneath the statement on the terminal. Why do we get two lines of names when we've only opened one line of C?”
+
+**Islam** “We gave it two names. If we'd stopped after finding average we wouldn't have seen division. Could we try a statement that hasn't got any names?”
+
+**Sammy** “Choose eleven in your practice copy. That line displays the result. The viewer should show you the actual statement. If there are no names underneath, check the three numbers in the table before deciding anything's missing.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/34-name-on-screen.md) · [Previous episode](345-open-by-prefix.md) · [Next episode](347-desk-requests.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I save the picture I’m looking at?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I save the picture I’m looking at?
 
 **Episode 346** · Target 2:10 · Umicom office
@@ -86,3 +129,5 @@ Load [names-name-on-screen-result.png](../../../assets/illustrations/office-vide
 **Sammy.** Good. Ask for the list when you’re finished. You should see two different numbers beside the names.
 
 [Work through the example](../../../start/computer-to-c/named-marks/34-name-on-screen.md) · [Previous episode](345-open-by-prefix.md) · [Next episode](347-desk-requests.md) · [Opening series](index.md)
+
+-->

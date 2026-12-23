@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/long-lines/index.md
 
 PURPOSE:
-Measure longer captions and give the printer one report for both files.
+Teach longer title exercises in C with worked examples and annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,66 @@ LICENCE:
 MIT
 -->
 
+# Read and compare longer titles in C
+
+Lesson 82 in the C outline fits the [previous reader](../compare-lines/index.md) exactly. Lesson 11 needs more space. How can you read both titles without guessing how long the next one will be?
+
+**Start here** · [Prepare the longer title exercises](00-files.md) · [Find the limit of a fixed array](01-beyond-sixteen.md)
+
+## Lessons and practice
+
+### Measure and store a longer title
+
+Measure the actual entries in the C course, extend an allocation and reuse the space.
+
+| Lesson | Video script |
+| --- | --- |
+| [01. Find the limit of a fixed array](01-beyond-sixteen.md) | [Episode 517](../../../videos/scripts/meet-umicom/517-beyond-sixteen.md) |
+| [02. Count bytes without keeping the line](02-one-byte-forward.md) | [Episode 518](../../../videos/scripts/meet-umicom/518-one-byte-forward.md) |
+| [03. Keep a prefix while growing a string](03-count-the-caption.md) | [Episode 519](../../../videos/scripts/meet-umicom/519-count-the-caption.md) |
+| [04. Reuse memory for several titles](04-widest-print.md) | [Episode 520](../../../videos/scripts/meet-umicom/520-widest-print.md) |
+
+
+
+### Locate a change in a pair of titles
+
+Find a changed letter, an omitted suffix and an unpaired line.
+
+| Lesson | Video script |
+| --- | --- |
+| [05. Inspect one byte by column](05-column-on-demand.md) | [Episode 521](../../../videos/scripts/meet-umicom/521-column-on-demand.md) |
+| [06. Find a change beyond the old limit](06-two-long-captions.md) | [Episode 522](../../../videos/scripts/meet-umicom/522-two-long-captions.md) |
+| [07. Locate the missing end of a title](07-hold-the-short-side.md) | [Episode 523](../../../videos/scripts/meet-umicom/523-hold-the-short-side.md) |
+| [08. Count lines left on either side](08-two-more-prints.md) | [Episode 524](../../../videos/scripts/meet-umicom/524-two-more-prints.md) |
+
+
+
+### Read to the end and check the report
+
+Handle a missing newline, count the affected lines and check the exit status.
+
+| Lesson | Video script |
+| --- | --- |
+| [09. Keep the last byte before EOF](09-last-letter.md) | [Episode 525](../../../videos/scripts/meet-umicom/525-last-letter.md) |
+| [10. Choose whether line endings matter](10-ending-policy.md) | [Episode 526](../../../videos/scripts/meet-umicom/526-ending-policy.md) |
+| [11. Count changed lines once](11-all-corrections.md) | [Episode 527](../../../videos/scripts/meet-umicom/527-all-corrections.md) |
+| [12. Report every changed line from the terminal](12-review-lines.md) | [Episode 528](../../../videos/scripts/meet-umicom/528-review-lines.md) |
+
+[Read a comparison report for longer titles](../../../simple-steps/check-a-long-proof.md)
+
+## Check your understanding
+
+When can the last line contain text even though the reader has reached the end of the file?
+
+[File and compiler reference](../../../wiki/long-lines.md) · [Continue with testing a file comparison](../line-tests/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Measure longer captions and give the printer one report for both files.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Comparing long lines in C
 
 Yesterday’s approved caption was East entry. Today the photographer has asked for East entrance lobby. That small change takes the line over the limit of the [short caption reader](../compare-lines/16-compare-lines.md).
@@ -65,3 +125,5 @@ Decide how to handle a missing newline. Give the printer one list of all the pos
 ## How do we know the comparison works?
 
 [Testing a file comparison in C](../line-tests/index.md).
+
+-->

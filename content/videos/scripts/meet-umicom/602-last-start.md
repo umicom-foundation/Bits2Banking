@@ -37,21 +37,25 @@ MIT
     printf("Match: %.*s\n", (int)strlen(key), hit);
 ~~~
 
-**Sammy** “If you see the entire suffix, check the precision in the last format.”
+**Sara** “Where does the print function stop reading?”
+
+**Sammy** “The pointer tells it where to start. It keeps reading until the terminating zero in the original text. Searching for two letters didn’t insert a terminator after them.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Read from the second o to the end.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the bytes in the original text. Put the key underneath and mark the first complete match, if one exists.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The suffix is orld.”
 
-**Sammy** “Here’s a question for the next step. How do we print only the match?”
+*Next question on @image1 · How do we print only the match?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/06-last-start.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-search-c/06-last-start.md) on screen.*
+
+[Work through the example](../../../start/visitor-search-c/06-last-start.md) · [Previous episode](601-case-copy.md) · [Next episode](603-search-checks.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “How did we miss a name right at the end?”
 
 [Work through the example](../../../start/visitor-search-c/06-last-start.md) · [Previous episode](601-case-copy.md) · [Next episode](603-search-checks.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If you see the entire suffix, check the precision in the last format.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/06-last-start.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do we print only the match?”
 -->

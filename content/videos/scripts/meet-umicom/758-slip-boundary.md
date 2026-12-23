@@ -37,21 +37,25 @@ MIT
              fseek(src, 0L, SEEK_SET) == 0 &&
 ~~~
 
-**Sammy** “The three visible characters are H, I and ! in both rows.”
+**Adam** “Where does the writer stop in the string?”
+
+**Sammy** “The zero byte tells the string-writing function when to stop. It isn’t part of the text written. A later byte-by-byte copy can read only what made it into the stream.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Count the bytes in the original file on an ASCII system.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate source and destination columns. Mark the position of each stream before and after each copy.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “It contains three bytes. The last one is an exclamation mark.”
 
-**Sammy** “Here’s a question for the next step. Why position the source before copying?”
+*Next question on @image1 · Why position the source before copying?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/02-slip-boundary.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-write-c/02-slip-boundary.md) on screen.*
+
+[Work through the example](../../../start/visitor-write-c/02-slip-boundary.md) · [Previous episode](757-slip-lines.md) · [Next episode](759-one-slip-copy.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “How did Lee become a quantity?”
 
 [Work through the example](../../../start/visitor-write-c/02-slip-boundary.md) · [Previous episode](757-slip-lines.md) · [Next episode](759-one-slip-copy.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The three visible characters are H, I and ! in both rows.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/02-slip-boundary.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why position the source before copying?”
 -->

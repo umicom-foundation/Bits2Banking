@@ -29,11 +29,15 @@ The first selection may already exist when we connect the signal. Calling the fu
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/select_index/step-3.svg)
 
+**Shouldn’t the first selection send a signal automatically?**
+
+The menu can already have a selection when we connect. Calling the same function once fills in the label from the current state without waiting for a later change.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `changed(G_OBJECT(menu), NULL, label);` in `select_index.c`.
-3. Predict the result of this experiment. Comment out only the direct call to changed. Inspect the label before and after choosing 73.
+3. Comment out only the direct call to changed. Inspect the label before and after choosing 73.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -174,4 +178,8 @@ Choose ticket 2, clear it and choose ticket 2 again. The same number should appe
 
 [Previous](02-selected-slip.md) · [Next](04-file-shortlist.md) · [Course contents](index.md) · [Office conversation 711](../../videos/scripts/meet-umicom/711-clear-slip.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Comment out only the direct call to changed. Inspect the label before and after choosing 73.
 -->

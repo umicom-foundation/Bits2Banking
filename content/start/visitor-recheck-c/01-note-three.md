@@ -29,11 +29,15 @@ The names x and y belong to the caller. A separate pair of parameters receives c
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/swap_values/step-1.svg)
 
+**Are these the two variables I should watch all the way through?**
+
+Yes. Keep their values visible beside each call. Later we’ll compare the values printed inside the first function with the values main still holds after it returns.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int x = 1, y = 2;` in `swap_values.c`.
-3. Predict the result of this experiment. Draw a box for each of x and y. Fill them from the initialisers.
+3. Draw a box for each of x and y. Fill them from the initialisers.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -116,4 +120,8 @@ Change `requested` to 1, save the file, compile and run again. Predict the last 
 
 [Previous](00-practice.md) · [Next](02-note-now.md) · [Course contents](index.md) · [Office conversation 741](../../videos/scripts/meet-umicom/741-note-three.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Draw a box for each of x and y. Fill them from the initialisers.
 -->

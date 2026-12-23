@@ -29,11 +29,15 @@ A width of zero requests no elements.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/array_slice/step-4.svg)
 
+**Do we still print the starting value when the width is zero?**
+
+Width counts how many items we’re requesting. A width of zero asks for none. Follow the early return and see which statements it skips.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (start >= n || width == 0) return;` in `array_slice.c`.
-3. Predict the result of this experiment. Use start 0 and width 0.
+3. Use start 0 and width 0.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ Try a starting position of 6 with width 3. Expect moves to 3 and 0. Keep the sta
 
 [Previous](03-next-position.md) · [Next](05-restart-page.md) · [Course contents](index.md) · [Office conversation 656](../../videos/scripts/meet-umicom/656-previous-position.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use start 0 and width 0.
 -->

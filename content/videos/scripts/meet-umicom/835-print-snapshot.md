@@ -37,21 +37,25 @@ MIT
     putchar('\n');
 ~~~
 
-**Sammy** “Read the first score, 72, twice. Follow the first call to row and the second to field. Mark where each one places a separator.”
+**Islam** “Will the first value of the second pass have a comma?”
+
+**Sammy** “Each call starts a new loop with its own local index. On the first iteration the index is zero again, regardless of how many elements the earlier call printed.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the first length. Call visit with field and a length of one.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, point from the last argument to the selected function. Trace each printed character, including separators and line breaks.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Only 72 appears on the final line, without a comma.”
 
-**Sammy** “Here’s a question for the next step. Who finishes the line of fields?”
+*Next question on @image1 · Who finishes the line of fields?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/07-print-snapshot.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-printer-c/07-print-snapshot.md) on screen.*
+
+[Work through the example](../../../start/visitor-printer-c/07-print-snapshot.md) · [Previous episode](834-print-decline.md) · [Next episode](836-print-retry.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -114,4 +118,14 @@ Stage the office conversation “Can typing a new name change an earlier badge?�
 
 [Work through the example](../../../start/visitor-printer-c/07-print-snapshot.md) · [Previous episode](834-print-decline.md) · [Next episode](836-print-retry.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Read the first score, 72, twice. Follow the first call to row and the second to field. Mark where each one places a separator.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/07-print-snapshot.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Who finishes the line of fields?”
 -->

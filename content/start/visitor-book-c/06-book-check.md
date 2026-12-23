@@ -29,11 +29,15 @@ The reader compares each value with the one expected at its own position. Revers
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_array/step-6.svg)
 
+**Would the reader accept the same three numbers written backwards?**
+
+Start with the first value the reversed writer produces. Compare it with the first element the reader expects. An order mismatch can end the loop before it reads the other two numbers.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `if (fscanf(in, "%2d", &value) != 1 || value != a[i]) {` in `save_array.c`.
-3. Predict the result of this experiment. Restore the loop bound and change only the written expression to a[n - 1 - i].
+3. Restore the loop bound and change only the written expression to a[n - 1 - i].
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ In a copy of the check swap only the two expected quantities. Both comparisons s
 
 [Previous](05-book-load.md) · [Next](07-book-add.md) · [Course contents](index.md) · [Office conversation 858](../../videos/scripts/meet-umicom/858-book-check.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the loop bound and change only the written expression to a[n - 1 - i].
 -->

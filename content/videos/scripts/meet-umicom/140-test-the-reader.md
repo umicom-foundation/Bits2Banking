@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/140-test-the-reader.md
 
 PURPOSE:
-Stage the office conversation “Can we check a broken file without damaging our own?”
+Show how to test the reader using a temporary file with scratch.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can we test a zero byte without editing the score file?
+
+**Episode 140** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Write the exact bytes
+
+*Adam and Sammy look at `scratch.c` on the office monitor.*
+
+**Adam** “Sammy, I can make the score too long in the editor. How am I going to put a zero byte in the middle of a file without changing our original?”
+
+**Sammy** “We can give this check its own temporary file. Look at the first string. We’ve put the zero byte after the seven. Can you tell me what would happen if I used the string length to decide how much to write?”
+
+## 0:25–1:15 · Two rows in the temporary stream
+
+*Show [Two rows in the temporary stream](../../../assets/illustrations/c-workshop/score-series/record-20-trace.svg) on @image1. Trace the embedded zero separately from the final zero.*
+
+**Adam** “We’d stop at the zero. We wouldn’t even get the two into the file, never mind the next line.”
+
+**Sammy** “Exactly. This time we know the size of the whole array. There’s just one byte at the very end that we don’t want. Now we’ve written the rest, where are we in the file?”
+
+**Adam** “At the end. So we have to go back to the beginning before we try to read it. That’s what the seek is doing.”
+
+## 1:15–2:20 · Check the next successful read
+
+*Show [Check the next successful read](../../../assets/illustrations/c-workshop/score-series/record-20-result.svg) on @image1. Point to the two independent checks on the same stream.*
+
+**Sammy** “Right. I’m going to run the same reader we used earlier. What do you want to find out from the first call?”
+
+**Adam** “It should reject the damaged line. Then I want the second call to give me two and 73, exactly as I wrote them.”
+
+**Sammy** “There you are. Both checks came back with one. Our program closes the temporary file and the original score file hasn’t been opened.”
+
+[Follow the written steps](../../../start/computer-to-c/records/20-stream-cases.md) · [Previous episode](139-exactly-enough.md) · [Next episode](141-row-moved.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we check a broken file without damaging our own?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we check a broken file without damaging our own?
 
 **Episode 140** · Target 2:28 · Umicom office
@@ -88,3 +131,5 @@ Load [test-read.png](../../../assets/illustrations/office-video/test-read.png) a
 **Sammy.** Yes. And you can do it without putting a single extra byte into your picture list.
 
 [Work through the example](../../../start/computer-to-c/records/20-stream-cases.md) · [Previous episode](139-exactly-enough.md) · [Next episode](141-row-moved.md) · [Opening series](index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/228-space-for-ramp.md
 
 PURPOSE:
-Stage the office conversation “Why has the ramp gone at the back?”
+Show how to reuse space after a removal with reuse-element.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Do we need another allocation to replace one record?
+
+**Episode 228** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Compare the two counts
+
+*Islam and Sammy look at `reuse-element.c` on the office monitor.*
+
+**Islam** “Sammy, I've taken one score out of the list and I'd like to put a different one in. Are we going to ask for a bigger array again?”
+
+**Sammy** “Let's see whether we need one. At the beginning we had four elements and we were using all four. How many have we got in use after the removal?”
+
+## 0:25–1:15 · Reuse the last free element
+
+*Show [Reuse the last free element](../../../assets/illustrations/c-workshop/score-series/grow-30-trace.svg) on @image1. Point to the gap closing and the newly available final slot.*
+
+**Islam** “Three. The rows have moved across and there's a space at the end. I could put the new score there.”
+
+**Sammy** “Exactly. We still go through the function that checks the capacity. Have a look at the first return after it checks the limit. What happens when we ask for four places and we already have four?”
+
+**Islam** “It says we've got enough and comes straight back. It never gets to the call that changes the allocation. So the capacity should still be four.”
+
+## 1:15–2:20 · Read both measurements
+
+*Show [Read both measurements](../../../assets/illustrations/c-workshop/score-series/grow-30-result.svg) on @image1. Follow the capacity check back to the early return.*
+
+**Sammy** “Let's run it and check. There's the count and there's the capacity. Both four. Now, would you expect the new result to be in the same row as the one we took out?”
+
+**Islam** “No. I asked to add it at the end. If I wanted it in the second row, I'd have to give it index one.”
+
+**Sammy** “Try that version as well. Print the positions before we release the list. The order will tell you which request you made, even when both counts look identical.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/30-space-for-ramp.md) · [Previous episode](227-select-picture.md) · [Next episode](229-put-it-back.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why has the ramp gone at the back?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why has the ramp gone at the back?
 
 **Episode 228** · Target 2:16 · Umicom office
@@ -100,3 +143,5 @@ Load [album-space-for-ramp-result.png](../../../assets/illustrations/office-vide
 **Sammy.** Run the program again. We changed a copy in memory. If reception changes their mind, we can still give them yesterday’s guide.
 
 [Work through the example](../../../start/computer-to-c/growing/30-space-for-ramp.md) · [Previous episode](227-select-picture.md) · [Next episode](229-put-it-back.md) · [Opening series](index.md)
+
+-->

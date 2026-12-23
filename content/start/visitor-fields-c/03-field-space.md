@@ -29,11 +29,15 @@ strlen counts the bytes before zero. sizeof here measures the complete array.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_strings/step-3.svg)
 
+**Will giving the array more room make the string longer?**
+
+The initial text still has its first zero after the same characters. The size of the array measures the space reserved. The length function stops when it reaches that first zero.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Length %zu, storage %zu\n", strlen(a), sizeof a);` in `compare_strings.c`.
-3. Predict the result of this experiment. Give a an explicit capacity of 10 and leave the initialiser unchanged.
+3. Give a an explicit capacity of 10 and leave the initialiser unchanged.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -122,4 +126,8 @@ Move the space to the front of the second string. Check that the gap moves to th
 
 [Previous](02-field-prefix.md) · [Next](04-field-format.md) · [Course contents](index.md) · [Office conversation 815](../../videos/scripts/meet-umicom/815-field-space.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Give a an explicit capacity of 10 and leave the initialiser unchanged.
 -->

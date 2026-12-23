@@ -29,11 +29,15 @@ The interval includes lo and excludes hi.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/search_interval/step-2.svg)
 
+**Isn’t the last index six?**
+
+It is. The upper bound marks the first position outside the search. Subtract the lower bound from it and you get exactly how many positions remain.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `size_t lo = 0, hi = sizeof a / sizeof a[0];` in `search_interval.c`.
-3. Predict the result of this experiment. Write down the initial legal indices.
+3. Write down the initial legal indices.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ In the second list move Mona after the first Sara. Predict the first message for
 
 [Previous](01-count-lookups.md) · [Next](03-halve-list.md) · [Course contents](index.md) · [Office conversation 638](../../videos/scripts/meet-umicom/638-check-order.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Write down the initial legal indices.
 -->

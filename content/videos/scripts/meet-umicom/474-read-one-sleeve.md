@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/474-read-one-sleeve.md
 
 PURPOSE:
-Stage the office conversation “Where did the number 44 come from?”
+Demonstrate the lesson with separate-topic.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where did the two characters between the fields go?
+
+**Episode 474** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count the separator
+
+*Adam and Sammy look at `separate-topic.c` on the office monitor.*
+
+**Adam** “The line has sixteen characters. I counted two digits in the number and twelve characters in the title. That only makes fourteen. What happened to the other two?”
+
+**Sammy** “Write 43. Nested loops with a mark under each character. Count from the first digit to the full stop. Now point to the first letter of the title. What lies between the last digit and that letter?”
+
+## 0:25–1:15 · Account for every character
+
+*Show [Account for every character](../../../assets/illustrations/c-workshop/score-series/outline-key-14-trace.svg) on @image1. Count the space after the full stop separately.*
+
+**Adam** “It's the full stop and the space after it. I counted the space in Nested loops but I missed the one before the capital N.”
+
+**Sammy** “The full stop and the following space separate the fields. Pointer subtraction gives the width of the number. The string length function counts the bytes in the title up to its ending zero. Here every displayed character takes one byte.”
+
+**Adam** “Do I need to count the zero at the end when I call the length function?”
+
+## 1:15–2:20 · Check the original row
+
+*Show [Check the original row](../../../assets/illustrations/c-workshop/score-series/outline-key-14-result.svg) on @image1. Compare the original line with the two lengths.*
+
+**Sammy** “Think about the last report we saved. When did we need that extra byte? Was it part of the text you saw on screen, or was it space you had to reserve?”
+
+**Adam** “It was space for storage. For the title alone I need thirteen bytes in memory, even though the length is twelve.”
+
+**Sammy** “Use 42. The for Loop instead. Count the two spaces inside that title. Predict its length before compiling. Check why the width of the number stays at two even though you changed the digits.”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/14-read-one-sleeve.md) · [Previous episode](473-trace-the-print.md) · [Next episode](475-correct-a-sleeve.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where did the number 44 come from?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where did the number 44 come from?
 
 **Episode 474** · Target 2:10 · Umicom office
@@ -88,3 +131,5 @@ Load [match-read-one-sleeve-result.png](../../../assets/illustrations/office-vid
 **Sammy.** Leave it as you found it. We know where the number starts. It can be one digit long.
 
 [Work through the example](../../../start/computer-to-c/match-photos/14-read-one-sleeve.md) · [Previous episode](473-trace-the-print.md) · [Next episode](475-correct-a-sleeve.md) · [Opening series](index.md)
+
+-->

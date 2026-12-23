@@ -29,11 +29,15 @@ The exclamation mark reverses the check. Clearing the option sets the hidden tex
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/toggle_mean/step-5.svg)
 
+**Would the hidden message stay there if we left out the return?**
+
+Continue down the function on paper. The calculation would still run and the last call would replace the hidden message with the mean. The return keeps those outcomes separate.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `if (!gtk_check_button_get_active(button)) {` in `toggle_mean.c`.
-3. Predict the result of this experiment. Find the first line that the unchecked path skips after returning.
+3. Find the first line that the unchecked path skips after returning.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -158,4 +162,8 @@ Close the window. Change line 3 to 2, save the file, then start the same program
 
 [Previous](04-review-back.md) · [Next](06-review-reread.md) · [Course contents](index.md) · [Office conversation 769](../../videos/scripts/meet-umicom/769-review-open.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Find the first line that the unchecked path skips after returning.
 -->

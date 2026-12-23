@@ -29,11 +29,15 @@ Subtracting pointers into the same array gives the distance in elements. Here ea
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_positions/step-5.svg)
 
+**What does the t in the format mean?**
+
+Subtracting pointers into one array gives a signed difference of type ptrdiff_t. The t tells printf the type of the argument. Each step here corresponds to one char element.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("First index: %td\n", found - text);` in `text_positions.c`.
-3. Predict the result of this experiment. Draw arrows to text and found. Count how many steps separate them.
+3. Draw arrows to text and found. Count how many steps separate them.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -141,4 +145,8 @@ If you still see four copies, save the source and check the compiler messages. W
 
 [Previous](04-replace-results.md) · [Next](06-order-results.md) · [Course contents](index.md) · [Office conversation 617](../../videos/scripts/meet-umicom/617-same-spelling.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Draw arrows to text and found. Count how many steps separate them.
 -->

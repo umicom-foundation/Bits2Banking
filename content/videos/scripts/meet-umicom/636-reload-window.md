@@ -37,13 +37,15 @@ MIT
 }
 ~~~
 
-**Sammy** “The message changes from Ready to Score followed by 72.”
+**Adam** “Where is the previous score saved when I close the program?”
+
+**Sammy** “This example only changes a widget in memory. Start a fresh run and follow the constructor again. It creates a new label using the initial text.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Close and reopen the program.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the initial label before touching the button. Follow the connection into the callback and return to the same window for the result.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “Check that the clicked signal is connected to the button and receives the label.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/08-reload-window.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-refresh-c/08-reload-window.md) on screen.*
+
+[Work through the example](../../../start/visitor-refresh-c/08-reload-window.md) · [Previous episode](635-repeat-filter.md) · [Next episode](637-count-lookups.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,12 @@ Stage the office conversation “Can I correct a bad quantity with the window st
 
 [Next episode · Why does Sara take longer to find than Adam?](637-count-lookups.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The message changes from Ready to Score followed by 72.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/08-reload-window.md) on screen.*
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/360-where-it-starts.md
 
 PURPOSE:
-Stage the office conversation “Why does the screen say six when I count seven?”
+Demonstrate the lesson with match-offset.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does put start at three or four?
+
+**Episode 360** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count the bytes before the match
+
+*Adam and Sammy look at `match-offset.c` on the office monitor.*
+
+**Adam** “I counted the letters in output. The p is the fourth letter, but my program says three. Which number am I supposed to use?”
+
+**Sammy** “Put a mark just before the o in output. Move that mark one place at a time until it's just before the p. Count the moves. Then count the letters up to and including the p.”
+
+## 0:25–1:15 · Count bytes from zero
+
+*Show [Count bytes from zero](../../../assets/illustrations/c-workshop/score-series/fragment-08-trace.svg) on @image1. Move the mark three times, keeping it before p.*
+
+**Adam** “Three moves, four letters. The offset tells me how far to move. The column tells me where the letter appears on this line.”
+
+**Sammy** “An offset measures the distance from the start. Both pointers refer to the same character array when the search succeeds. Subtracting them gives a difference of type ptrdiff_t. The format %td prints that difference.”
+
+**Adam** “What happens if I change the search and there's no p to point to?”
+
+## 1:15–2:20 · Read the same position twice
+
+*Show [Read the same position twice](../../../assets/illustrations/c-workshop/score-series/fragment-08-result.svg) on @image1. Compare both numbers with the p in the first screen.*
+
+**Sammy** “That's why the program checks for a null pointer first. We can only measure this distance after we've found the text. Which position would you show to a reader?”
+
+**Adam** “I'd say column four for this example. In the program I'd use three to reach the p from the start of the array.”
+
+**Sammy** “Search for out. Expect offset zero and column one. Now try sum. You should get the message No match. Follow the early return to see why no subtraction takes place in that case.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/08-where-it-starts.md) · [Previous episode](359-lift-anywhere.md) · [Next episode](361-print-the-hit.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why does the screen say six when I count seven?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why does the screen say six when I count seven?
 
 **Episode 360** · Target 2:08 · Umicom office
@@ -88,3 +131,5 @@ Load [find-where-it-starts-result.png](../../../assets/illustrations/office-vide
 **Sara.** Otherwise if you wrote zero, I’d think you were telling me it was the very first letter.
 
 [Work through the example](../../../start/computer-to-c/partial-names/08-where-it-starts.md) · [Previous episode](359-lift-anywhere.md) · [Next episode](361-print-the-hit.md) · [Opening series](index.md)
+
+-->

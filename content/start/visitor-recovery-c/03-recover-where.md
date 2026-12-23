@@ -51,6 +51,10 @@ The semicolon ends a declaration or a statement such as `return 0;`. The `#inclu
 
 If you change the words inside `/* ... */`, will the prompt change when you rebuild? No. To find the words displayed on the screen, look inside the first call to `printf`.
 
+**Does the early `return` leave just the inner pair of braces?**
+
+It leaves `main`. The braces control when the return is reached. If the read fails, execution never reaches the assignment to `d`.
+
 [Previous](02-recover-list.md) · [Contents](index.md) · [Next](04-recover-paper.md) · [Video script 879](../../videos/scripts/meet-umicom/879-recover-where.md)
 
 <!-- The original description is retained with the earlier lesson below.

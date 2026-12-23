@@ -2,10 +2,10 @@
   "schema": "umicom.learning.pack",
   "version": 1,
   "id": "bits2banking.computer-to-c-match-photos",
-  "title": "Matching photo numbers to captions in C",
+  "title": "Find a lesson by number in the C outline",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 2,
+  "revision": 3,
   "compatibility": {
     "minimum": [
       0,
@@ -21,11 +21,11 @@
   "resources": [
     {
       "id": "resource-9695b0d16f6a1e336b5c219d",
-      "title": "Matching photo numbers to captions in C",
+      "title": "Find a lesson by number in the C outline",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/index.md",
       "kind": "guide",
-      "sha256": "8ec7080580614f934efa0eb73731f7a028ad53446cb0aec4b52a6eacc0753f69"
+      "sha256": "1e7b7d219eacf5de786db0ffb2812ea7b6c2d507f86da8bb484be0171f79ebbe"
     },
     {
       "id": "resource-62016e1f58c0e4a04252be24",
@@ -53,1243 +53,1083 @@
     },
     {
       "id": "resource-e02e3dfa956d1feea1d89dfd",
-      "title": "Set up the photo guide",
+      "title": "Prepare the lookup exercises",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/00-files.md",
       "kind": "lesson",
-      "sha256": "de14b7c3ac6c30dfd8a18633f46988e87e6a703a0e3a8efca606de7e75392811"
+      "sha256": "6835166a11a92e09129e9303c1fe02664651676617ef820effddc044fcb2ab00"
     },
     {
       "id": "resource-3b16deb7d7900d6fa3441795",
-      "title": "Read the number on the back of a photograph",
+      "title": "Read a lesson number from the C outline",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/01-number-on-the-back.md",
       "kind": "lesson",
-      "sha256": "cc056b9af14a3645a62606700429c5c5e45ec0c4cb4b0233074bcde8056bf9d7"
+      "sha256": "5f55c40f6f44c73a02130416068a0594af96a496eab54b5a1730e65ca5f26403"
     },
     {
       "id": "resource-b27ea9a09ae8ff1f0b4f465c",
-      "title": "Keep a number and its caption in one structure",
+      "title": "Put the number and title in a structure",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/02-caption-card.md",
       "kind": "lesson",
-      "sha256": "a17b9ca30dbf89fa404f794f51c09f5db0e06921e3f50f73adf34a43fc3409bf"
+      "sha256": "7cc22425412c1de7629d8f237d544d2c8430e0828649ca20b0a91797aba80a43"
     },
     {
       "id": "resource-aecd229ccd2969cedac01675",
-      "title": "Tell an array position from a photo number",
+      "title": "Distinguish a lesson number from an array index",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/03-four-caption-cards.md",
       "kind": "lesson",
-      "sha256": "5479eda5e90956e9402a928a2e3cc3942720f6ebdb961981bb20745c49ae127d"
+      "sha256": "22c7d2d0b7edaffa2504a73a54ae0c269717f778cbc9a551a169b383d6ccbf65"
     },
     {
       "id": "resource-c0be393462c2a6132ad18a67",
-      "title": "Search the cards one at a time",
+      "title": "Follow a linear search",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/04-find-one-print.md",
       "kind": "lesson",
-      "sha256": "348c501b5993399702e08cb9d4610a00a45a1c4ac47f62091a0059ebd334c6a1"
+      "sha256": "54a458bdda5021d640b170b5976ebfa7f9bc3def392b1f53a175fe74b4484120"
     },
     {
       "id": "resource-2805ed4491c0f1d6972726bc",
-      "title": "Find every card with the same caption",
+      "title": "Find every title containing the same text",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/05-both-entrances.md",
       "kind": "lesson",
-      "sha256": "43a22d6bf91329ecd3c7285c48d512e37d76d84b1a8efde86c1596ed98eaa7c3"
+      "sha256": "17c4c3c049ddce008dd5e8f8c9c5a7234f04b886ec046e4e4def617b5ae54c6b"
     },
     {
       "id": "resource-dc4bed58490b7f75fa33775a",
-      "title": "Check that a photo number identifies one card",
+      "title": "Refuse a repeated lesson number",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/06-conflicting-cards.md",
       "kind": "lesson",
-      "sha256": "8f38d3015c13b4247891f69e4d79ebf3bd83fe4927ad204022766b73ed9a5747"
+      "sha256": "eeaf74ef8ebf37039aa1e9b24c8d51b2f72a131d0806b57e78c0e2b6367596e4"
     },
     {
       "id": "resource-2e4578e962a0a2e8316d770d",
-      "title": "Return a pointer to the matching card",
+      "title": "Use a pointer returned by a search",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/07-borrow-a-card.md",
       "kind": "lesson",
-      "sha256": "e01d3bf30891af3d98fad31272ec73c4af18fb2f12f719c3f99c05d1c41b826e"
+      "sha256": "6e05d30c275b7f540b3da4da3f792a99f9d4661f545a8d7bc66f312b58687de9"
     },
     {
       "id": "resource-d48b265d83ef89d98bb16e23",
-      "title": "Find the caption in the existing photo album",
+      "title": "Read a numbered title with spaces",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/08-album-caption.md",
       "kind": "lesson",
-      "sha256": "2d1128260b542d14700adeeefdc5173a1df2448509df1f2fcb30585794fc95e7"
+      "sha256": "932f3508839a9c4cd7d73a7c858627d00594f68bb2f742f7243a51fdffe0af2f"
     },
     {
       "id": "resource-4a3f7805a627b5dba8adc6d6",
-      "title": "Open the caption guide from a file",
+      "title": "Load four entries from the outline file",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/09-read-the-guide.md",
       "kind": "lesson",
-      "sha256": "874afd4529ec604ee8698ab1b53e510bb061c006d4e796e820cace4faae85548"
+      "sha256": "48049785daf51b257eeb2ce90f0423840a7ca6eb98d952c8901176a1b3e4c80a"
     },
     {
       "id": "resource-fd801cb2f5e6a5654ff167c4",
-      "title": "Check a photo number before looking it up",
+      "title": "Validate a number before looking it up",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/10-number-request.md",
       "kind": "lesson",
-      "sha256": "f266e5084bc33c505f2fa258213d04813e88ffec748a8694405ec8de99056a6e"
+      "sha256": "9cf863897ec8b3373b52cfcf4e470cdecf8df7de005805ef015ee11bb531ce6a"
     },
     {
       "id": "resource-998d5a8f579f094610bc66e1",
-      "title": "Look up a number from the keyboard",
+      "title": "Look up a lesson at the keyboard",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/11-ask-for-a-print.md",
       "kind": "lesson",
-      "sha256": "6b8e9036edee0122d315eda85ff3eb11f27b8d4c73028a82a47368919d6b0934"
+      "sha256": "e65c482f901c67d4cc6c5ed830c9fa132d84d8f19eb6d2b075d69cc5e20a945e"
     },
     {
       "id": "resource-d11e141df127246477fd61a1",
-      "title": "Keep the page and caption together",
+      "title": "Compare a copy with a pointer to a row",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/12-keep-the-caption.md",
       "kind": "lesson",
-      "sha256": "4e51e19fcb9275b3ede0b2589978b671fd18cb6e9044d9baa1f1adde7c83a59b"
+      "sha256": "2f01508450b48be10682e6c1b6ad0c37920bf993e87ab46b48db9e55201b086b"
     },
     {
       "id": "resource-b0ea491580860320ae70af45",
-      "title": "Trace a print back to the original list",
+      "title": "Trace a match back to its file row",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/13-trace-the-print.md",
       "kind": "lesson",
-      "sha256": "856db9db30e79a4f64ed04a5b474462070451887a04f0892a01ed2edc3262086"
+      "sha256": "21242dd59ba3f16cc220a2bb492bf31173123a5c28bfc3bedd952bb4b0e8d9f2"
     },
     {
       "id": "resource-f000694f0710d9c81a7a86d4",
-      "title": "Read a camera label and a photo number",
+      "title": "Measure the number and title fields",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/14-read-one-sleeve.md",
       "kind": "lesson",
-      "sha256": "ca3f7c20a3e9ee171ee133b2104434ee0c5bb9dce71e906aba062388a3060c1e"
+      "sha256": "a76ee5a8e37656d3dbae28520e727009072b24e73e4de29d4a212c16c0290c4b"
     },
     {
       "id": "resource-e9c283105047c7a3fc31c257",
-      "title": "Keep the last complete reading",
+      "title": "Keep the last complete entry",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/15-correct-a-sleeve.md",
       "kind": "lesson",
-      "sha256": "82c947be233d995e98136169d729beacd586b083f267308e9ebf669a7ff7c545"
+      "sha256": "a3f8fdce2bd0c6607cfcc7e02a36b580d4ba4cd0d2a88fa4be8cfbb5a46dd17b"
     },
     {
       "id": "resource-49deb1f61faf7e39f05dbdb2",
-      "title": "Detect a label that cannot identify one print",
+      "title": "Locate a duplicate number in a file",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/16-two-sleeves.md",
       "kind": "lesson",
-      "sha256": "d9aa6f569728ce114a7c9b60572f08d8abf3f7407dcb1e32aea5d26c54db97fa"
+      "sha256": "631c0724b496a0dd49e0e6b55e24e84d4327784548084db7773d4710b999f374"
     },
     {
       "id": "resource-7371d571d1eb53e951d50d00",
-      "title": "Read the numbered sheet in its original order",
+      "title": "Keep the order of the input file",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/17-original-sheet.md",
       "kind": "lesson",
-      "sha256": "e7b20971ce4a437a2c0349e175fdc69210dccfd5af8788c5a968c21866197ccc"
+      "sha256": "47ede618022131b80e622d9a415629e6ce024b5e64c6435e8493e45f04d51af5"
     },
     {
       "id": "resource-f97e3626182a2c511937cb3a",
-      "title": "Check each original label before taking its number",
+      "title": "Check a title against its lesson number",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/18-compare-the-label.md",
       "kind": "lesson",
-      "sha256": "a6504d70886a3f4f94ed98bb1fe7767f652807984104abaafd487bd8786dceb9"
+      "sha256": "46d6af0cd1a58513cfbbbb11027a1c0f6c5175ac6001c277254b9379d388b5b7"
     },
     {
       "id": "resource-16ad6e9fb04bb634099f5e61",
-      "title": "Check that every requested print has a caption",
+      "title": "Find every requested lesson that is missing",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/19-check-the-set.md",
       "kind": "lesson",
-      "sha256": "072a581cfc3961039e5d889c662c89b0090ae72af29f1d6801bdc873ee6bbc3d"
+      "sha256": "4baf22c40303c76571e5d4ff7bc55068a3fd0706a89a68e48786503728c5ef8b"
     },
     {
       "id": "resource-468f59d2f6397d63f4ddff92",
-      "title": "Put the captions in meeting order",
+      "title": "Display titles in the requested order",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/20-caption-the-report.md",
       "kind": "lesson",
-      "sha256": "c6d96b81e1e56cbacacee4ef93802e126593951d472fc1eb3432db5811cb121b"
+      "sha256": "54cdc7e6833927ca8c09136e38fdddff139e5f43d9c4bd4763702d9adf437989"
     },
     {
       "id": "resource-5c3552b43826760c9412be62",
-      "title": "Spot a mistake that passes every lookup",
+      "title": "Find two titles attached to the wrong numbers",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/21-swapped-numbers.md",
       "kind": "lesson",
-      "sha256": "926448284ed0b1a89136925cd33d43e87f0fc14f9859a6b6c09b93a75f5d8939"
+      "sha256": "327802a7d0575dc0eeaec252c55b2003757b037cd06ea6d4ca9a9012ee748dc0"
     },
     {
       "id": "resource-937226c945ec5b02532a4aaa",
-      "title": "Compare the numbers with a separate note",
+      "title": "Locate the first difference in order",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/22-check-the-backs.md",
       "kind": "lesson",
-      "sha256": "ebb32f11f6b991b02befd671e1263f5b1c6e1999a0be9d73a19f3d6e89df85e4"
+      "sha256": "034b6ebc1d997e98582c33339d5f969791e5fb2b4d0a900924596fead0e42aae"
     },
     {
       "id": "resource-1b7f88d5f7b7a031b20247ce",
-      "title": "Compare the complete caption with approved wording",
+      "title": "Check a complete title instead of its beginning",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/23-approved-wording.md",
       "kind": "lesson",
-      "sha256": "2f321144d5add3b312d1fae5bb4538ce5ba7aa6ba1d1940fc641b7f602a02eeb"
+      "sha256": "8653d9addb743eb4ee3e8d34597115c60233f0a774d8bffe8f51ce1e1556aad1"
     },
     {
       "id": "resource-9ebca8fa6433d2f02a4d7f0c",
-      "title": "Check the complete set against the signed sheet",
+      "title": "Verify the complete course extract",
       "topic": "computer-to-c-match-photos",
       "path": "content/start/computer-to-c/match-photos/24-meeting-labels.md",
       "kind": "lesson",
-      "sha256": "2ed0f7d57e6f4ae0f9688461bf8c0776573837aad492ed7f3a635e03acb5f91d"
+      "sha256": "7dd720d7f8df0ea4622299eaf83ac4c8ba7ce3f4b748a5413073703e546f9dce"
     },
     {
       "id": "resource-10924c8a1de927ebbee58a79",
-      "title": "Check the four labels before the meeting",
+      "title": "Check the numbers and titles in a C course extract",
       "topic": "computer-to-c-match-photos",
       "path": "content/simple-steps/match-the-sleeves.md",
       "kind": "guide",
-      "sha256": "42c7cb05ee15631067bb4cb7af3aacaf32cbef4a2aa9e78f5d00d22c58e32f59"
+      "sha256": "d3303deb4ae1772ff0b72f056589cc869c3ab66537487a5daa1c7195f38fb093"
     },
     {
       "id": "resource-e04b411ded3a5e51c64348b0",
-      "title": "Which number should I use?",
+      "title": "Which files do I need for the lookup programs?",
       "topic": "computer-to-c-match-photos",
       "path": "content/wiki/match-photos.md",
       "kind": "guide",
-      "sha256": "c38913e21e7b8c1414ab8de298dddf019f689b988a375f9bf3eff08bbcecaccb"
+      "sha256": "dee1bfc6f1002ea340050ea8b7c8e3cfcabab1958f575015e9a5754b7b7ad855"
     },
     {
       "id": "resource-14c80b68669dd34fb3c78257",
-      "title": "Office conversation 461 — Which ten o’clock picture shows the entrance?",
+      "title": "What does 41 identify in the course?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/461-number-on-the-back.md",
       "kind": "guide",
-      "sha256": "131ab0f76f0a74d7c0b55ecd58f2011ae7c6c81667846d55c2859a13820ad4c5"
+      "sha256": "7741042b7874933595ee91a0ab0681577af75609fa2274ab017d34ebbec702a2"
     },
     {
       "id": "resource-8bc08002d5316227ca14f3f0",
-      "title": "Office conversation 462 — How do I keep the number and the words together?",
+      "title": "How can I pass the number and the title together?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/462-caption-card.md",
       "kind": "guide",
-      "sha256": "9a40c6e7633cb0e10efdf6ab16e7c3ec84c73c8316b4e790d05db1002e61c4a5"
+      "sha256": "0b76a3415aee7b514dd2dd923d29c07f3af2a4204ca14ed88827327666eb1479"
     },
     {
       "id": "resource-ca643316e416e472eb9c77d9",
-      "title": "Office conversation 463 — Where is photo forty four in a tray of four prints?",
+      "title": "Why is lesson 50 at index 3?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/463-four-caption-cards.md",
       "kind": "guide",
-      "sha256": "f9c27862a61c3fe7d33e5202911710972217a46cea83c45600ec6ef554c2cf01"
+      "sha256": "3ae0052f08c6a8e8e60b41bdddc5b7263d18c3743d5746c92d2b5301b78e0cd7"
     },
     {
       "id": "resource-902e55e58156c80bb4c47bea",
-      "title": "Office conversation 464 — How do I get the computer to look for me?",
+      "title": "When can the search stop?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/464-find-one-print.md",
       "kind": "guide",
-      "sha256": "82f5043be371d35134c7f9f7257dd688ca8a7179fe9fe80786511049ce77fb40"
+      "sha256": "a38fc233f1505bbc5f87bcbdc8d8bf8fd2dba3e34414fe1fd191ced1986f7185"
     },
     {
       "id": "resource-dcf8c077c7e460d6cd876494",
-      "title": "Office conversation 465 — Why have I got two pictures of the same entrance?",
+      "title": "Why does a search for Loop miss Nested loops?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/465-both-entrances.md",
       "kind": "guide",
-      "sha256": "0e7eb46e04fbc7f8519c1395702af8642e42c462f8109961ff580168d5942c5b"
+      "sha256": "35333db453412fdaab441bd9d5469d8fb845e1bb66a4898fc7506daa0782c0b9"
     },
     {
       "id": "resource-4cd18e388da44c1822d123f3",
-      "title": "Office conversation 466 — What if two different pictures both say forty four?",
+      "title": "How do we keep one entry per number?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/466-conflicting-cards.md",
       "kind": "guide",
-      "sha256": "58c20d5c8ae2936786376ee8f5d5a3303526e10c3f6dffce487c7dba374d7a93"
+      "sha256": "8069b9e056da31f4fd1d88185864413031720d77bf2308d99f097a9b8e95d1c9"
     },
     {
       "id": "resource-c87bcb73a717aaf5a55a9b6b",
-      "title": "Office conversation 467 — Can I see the card you found?",
+      "title": "How do we tell whether the pointer refers to a lesson?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/467-borrow-a-card.md",
       "kind": "guide",
-      "sha256": "8059d771c2582dc693a48f7c693ba81192fdc94d23d36f9a2cae01f2e4c2cf38"
+      "sha256": "cccbd55aa5b2a0c8391357b984ef73daa4ec737ea097a44cd25e204556a522ac"
     },
     {
       "id": "resource-3a38f73eadc6a03246debc9e",
-      "title": "Office conversation 468 — Do I need to write another search for the full guide?",
+      "title": "How do I keep the entire title after the number?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/468-album-caption.md",
       "kind": "guide",
-      "sha256": "d0e90bbaa552cb3ce34bcdcb26c0d9366ee7c77fc8697ec0cc54365160127e7f"
+      "sha256": "ac643c0163261ac65aa2b1f8d52df3ddb06db8807e250dd6b2881cc76dc071c4"
     },
     {
       "id": "resource-0c270426311f10c3d47076f7",
-      "title": "Office conversation 469 — Can we use the list we’ve already typed?",
+      "title": "How can I check that the program read the file I opened?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/469-read-the-guide.md",
       "kind": "guide",
-      "sha256": "f8664f21a9cb7988dc9f45444771b5571e0fa7fcce6caff1caac8e55a4243732"
+      "sha256": "a13119b44ea8c7e5dc9e7debef980384b463a4fe553a5444c13b4b953f835365"
     },
     {
       "id": "resource-d1b94772029e1e3a0b60018d",
-      "title": "Office conversation 470 — What’s wrong with typing 44A?",
+      "title": "Is 49 invalid or just absent from the list?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/470-number-request.md",
       "kind": "guide",
-      "sha256": "04836d1b5392711c017c7f33d0f91690756f4a4841413a1d0a1063ef441c26d0"
+      "sha256": "66396012c4ac06d23e085d18c84b0023c17a58ea0a880861b1d1681cbc849db5"
     },
     {
       "id": "resource-c05410195969b2efebea52cb",
-      "title": "Office conversation 471 — Can I look up another photo without starting again?",
+      "title": "How do I stop a long entry being mistaken for a shorter number?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/471-ask-for-a-print.md",
       "kind": "guide",
-      "sha256": "7aa33d8a9f0b74f7aadf77b6aab11ec7af0c2e34bbc5b31df7d1361be734c6e1"
+      "sha256": "8d6ac73ab21c442ea13c116860d8b9a076af6dba2e3a7a37e18b00f1b4b8cf16"
     },
     {
       "id": "resource-89b8f861f0f9f628d3845967",
-      "title": "Office conversation 472 — Is photo 44 on page 44?",
+      "title": "Why did only one of the printed titles change?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/472-keep-the-caption.md",
       "kind": "guide",
-      "sha256": "0b05d531a4d03ca190ba8638ee83df1898c3abab5868c97d9cf64c1c5e691755"
+      "sha256": "cf0dd41ad6f9a9e7f157d77ae7de19bef9265d45cbbb8d761819658b0babcdd5"
     },
     {
       "id": "resource-f67343c6e8366bff10640801",
-      "title": "Office conversation 473 — Which print was third when we started?",
+      "title": "How do I find the line to open in my editor?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/473-trace-the-print.md",
       "kind": "guide",
-      "sha256": "41ebc634164211537a7a4e066797bd0d0d8d4d0ca3f007ee960083240d415c29"
+      "sha256": "6c241ed11ca9409bac222774ec77920c7191e3f30fcba111526ed754990685f9"
     },
     {
       "id": "resource-7248ca1f1be7eee1275ed852",
-      "title": "Office conversation 474 — Where did the number 44 come from?",
+      "title": "Where did the two characters between the fields go?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/474-read-one-sleeve.md",
       "kind": "guide",
-      "sha256": "0566e652861a25dd53e39eff85269fddc12f798adac44a1248b029da4d1e82cd"
+      "sha256": "f2d06040e2e7f54887fcf35b9857a8ece27fd00aad07b398d06b455c74a9b6c8"
     },
     {
       "id": "resource-f7971f908a1c5a46b57ca660",
-      "title": "Office conversation 475 — What if I copy only half the label?",
+      "title": "What if the number is present but the title is empty?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/475-correct-a-sleeve.md",
       "kind": "guide",
-      "sha256": "ad89ce93061e6cce4199fe7242a202ed1fd2eda7cebf97f992bc6fba26809373"
+      "sha256": "31c2b6d7e1955f1cb9e7bc5e3302ef3f2c04d2909594a5705f5236537db59f9a"
     },
     {
       "id": "resource-c5941092762419dd9ee5535d",
-      "title": "Office conversation 476 — Can the same camera take two photos in a minute?",
+      "title": "Why does the reader report line three when line one has the same number?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/476-two-sleeves.md",
       "kind": "guide",
-      "sha256": "070974d213f8d72762ab419d0a5277c303a93545838743da04a72e890c6104ea"
+      "sha256": "2970858d4b5aafe81679f63f04199eb665d4b1894558f98c4bc75b4c4d0b02d7"
     },
     {
       "id": "resource-6544f319c7cd79db9a80b6b9",
-      "title": "Office conversation 477 — How do I know I have the whole list?",
+      "title": "Should the program sort the lessons as it reads them?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/477-original-sheet.md",
       "kind": "guide",
-      "sha256": "7cd1866263ae49faba9597b568867d3d05a322e356692652e80067e3e5650f64"
+      "sha256": "f032b0009c2ad32779853cee215ebb9c7147aa5a7fcade22c6bba0a5e1d2a001"
     },
     {
       "id": "resource-ac0bd23044fa9926cdabc190",
-      "title": "Office conversation 478 — What if the two lists have the same length but a different order?",
+      "title": "Can a valid number have the wrong title?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/478-compare-the-label.md",
       "kind": "guide",
-      "sha256": "9aa35516f87047ac3a9ae7a46aee3af06e30edeb451216852649d9bbaac11c54"
+      "sha256": "5ac8fbeab762f027914d337e9d6dcd6f6333ec70e640e9cfb4d38424386d3646"
     },
     {
       "id": "resource-6220e85136819b78d8ced2be",
-      "title": "Office conversation 479 — What happens if just one photo has no caption?",
+      "title": "Should the search stop after the first missing number?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/479-check-the-set.md",
       "kind": "guide",
-      "sha256": "926bd419dfa794c833f9017d6a4d6aab7edce6f1942f7ad5dc5b2f221704085a"
+      "sha256": "fc06b46a9621e4b683b7ba023536f80930d773687af5fcc313b2f17c09623c45"
     },
     {
       "id": "resource-f1e5cb3825e230a1f81200cd",
-      "title": "Office conversation 480 — Which ten o’clock picture shows the entrance?",
+      "title": "Can I ask for the last lesson first?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/480-caption-the-report.md",
       "kind": "guide",
-      "sha256": "1d37ab597c57e2652db27f4068bfcd549fe32236bde9f59ea27ef269dd6a027c"
+      "sha256": "9d114da033bc3217a8204a9b5124edf4eff8de1e920511741d30b2f44068b32f"
     },
     {
       "id": "resource-2c1dca4f25e2dce5b82e6520",
-      "title": "Office conversation 481 — Can both lookups succeed and both captions be wrong?",
+      "title": "How can four lookups succeed when two rows are wrong?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/481-swapped-numbers.md",
       "kind": "guide",
-      "sha256": "c17ea57794ee58cb38b5e1ea4c98f5bc025b1d9566d08ae82ef11d44c0dbb709"
+      "sha256": "cb96bf246bf8d98812f1cf3e2b954a29d44fafec144f9d93614528606a2bfc5b"
     },
     {
       "id": "resource-eb5a801e2923727b9daaf0e0",
-      "title": "Office conversation 482 — How do we find both mistakes in one pass?",
+      "title": "Which line should I compare when two entries change places?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/482-check-the-backs.md",
       "kind": "guide",
-      "sha256": "6c1dc27986db39b3bf99e7a2a1480a58344ae4a2b7eeb58781d69ffc34437e18"
+      "sha256": "4f8c73ce51cd2e2024e4ec0b19e6fb9490f454e2b365c98c16651da7d0426841"
     },
     {
       "id": "resource-e624709f46100df9b22f2b7a",
-      "title": "Office conversation 483 — Is Lift short for Lift lobby?",
+      "title": "Does The while count as the full lesson title?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/483-approved-wording.md",
       "kind": "guide",
-      "sha256": "f0959707c64d11767f933252d6d0b8c722c5b04919ee6f88429b727352d1688c"
+      "sha256": "61226ca37f52cf45249efb3b20f5ba2bdcaeba73820b86aeb0642d1cc400046a"
     },
     {
       "id": "resource-a6486fffc19158479ece9d4e",
-      "title": "Office conversation 484 — Are these the four labels we agreed to print?",
+      "title": "What has to agree before we accept all four entries?",
       "topic": "computer-to-c-match-photos",
       "path": "content/videos/scripts/meet-umicom/484-meeting-labels.md",
       "kind": "guide",
-      "sha256": "47a38ce417dde80519bba190e3e3669b474dca3dee3d1f455e15bef55fda6a26"
+      "sha256": "233462b60a5dfad30f50b670b47eccd0d6b0c6e25b7e07b289bb845bfea24eef"
     },
     {
-      "id": "resource-c6aef9b614c654032bde5977",
-      "title": "Two entries at ten",
+      "id": "resource-cc6ef280a301eea6e5822022",
+      "title": "Read the course entries",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-number-on-the-back-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-01-trace.svg",
       "kind": "image",
-      "sha256": "e7d9720a62c680325093cd9d6364b9ce05f7291d6a963dabd1acf17311519e60"
+      "sha256": "bece0c6c73f39cdb6302769fbe84bebc51267ea2faafcb4d32a6a876d4ed4465"
     },
     {
-      "id": "resource-3e08e158f3e4e39af1551c91",
-      "title": "Turn the photographs over",
+      "id": "resource-416183d0751062edb9be3c3a",
+      "title": "Read the first entry in two parts",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-number-on-the-back-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-01-result.svg",
       "kind": "image",
-      "sha256": "ecee5cbdaa5ce2abcbfd6e3bdb0569c3ed508d04dba5464a21c38ed5516cb986"
+      "sha256": "b06f33e16c8b9326aa49afd624c555225f16a59fadd085112fe3f1d93b753075"
     },
     {
-      "id": "resource-08f2f307b9ac4f53415fa68f",
-      "title": "Describe one card",
+      "id": "resource-815e492801b132c527520ed5",
+      "title": "Identify the members",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-caption-card-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-02-trace.svg",
       "kind": "image",
-      "sha256": "8c7b6299d3aecee4415ab20dcc22318a22a51f3ec9e5a083509a254fafd6f50e"
+      "sha256": "9f8418d3ffe454bd8f2e7028aad871cd5400ffec1d2e763bff155c8e5ce2adda"
     },
     {
-      "id": "resource-ce0138937e8c0c7e571795a8",
-      "title": "Choose a complete card",
+      "id": "resource-e394eff151c9d7f21bb03d78",
+      "title": "Compare with the outline",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-caption-card-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-02-result.svg",
       "kind": "image",
-      "sha256": "612a03ebaa5900a451697b9b35aa8cef092306b985351be41a909964debc5f42"
+      "sha256": "b70cf3079bc95698e0b63911f487b791824a5d3348cb3fd6e7683d51df208dd0"
     },
     {
-      "id": "resource-367a52573b80575cc062fbf2",
-      "title": "Four places on the desk",
+      "id": "resource-912472a991b447694741206d",
+      "title": "Count from zero",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-four-caption-cards-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-03-trace.svg",
       "kind": "image",
-      "sha256": "f757f70208d03461dffe12b0b05a7421b312aa60eba969db778ff43ad0b1b616"
+      "sha256": "4a804328ffb3fd04aef5c4d684263960c6393d4fb849410872a24c21151f61ee"
     },
     {
-      "id": "resource-6c6b49ac29f5a5ca777d23a8",
-      "title": "Two numbers on the same row",
+      "id": "resource-a2841609a4960e2b8595419c",
+      "title": "Read the two columns",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-four-caption-cards-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-03-result.svg",
       "kind": "image",
-      "sha256": "c24f9563101fcd07259cb6d74ef0bc3dc25e26db842b554cd234583e38cc0a82"
+      "sha256": "9619591d0bf9b2d527cf0321901e7e12477abe58849ed3fb36d4939dc752c5fc"
     },
     {
-      "id": "resource-a641477478b30d6e17cdb5c9",
-      "title": "Keep the request still",
+      "id": "resource-5cb2949d32ebe35005c78854",
+      "title": "Look for 43",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-find-one-print-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-04-trace.svg",
       "kind": "image",
-      "sha256": "3d98ac0349c2763b58506e1ed759cd070f3d23453ab7364ab25fb6bbd850de0f"
+      "sha256": "eb0b0a4fbca49603823ca2efab530d8d7c66566bf24e79459855a351d05c2db7"
     },
     {
-      "id": "resource-0cafae7e55fa77e782014b18",
-      "title": "Where the search stops",
+      "id": "resource-040c8aab5a56ab3e2195aad5",
+      "title": "Read the trace",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-find-one-print-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-04-result.svg",
       "kind": "image",
-      "sha256": "b0928c9736f127255fe3e63bc4e3db93432b582191290b472d43eca1d2d64c8a"
+      "sha256": "5f31e15501039726aa13ee4574f47a47b6b925c6ee58b2725ccab7febe6aa7ba"
     },
     {
-      "id": "resource-bcd2624ad4674db657b6a9bb",
-      "title": "Look above the door",
+      "id": "resource-64cd7c17530cf3dfd8491376",
+      "title": "Look at the first letter",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-both-entrances-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-05-trace.svg",
       "kind": "image",
-      "sha256": "411235993403f23b1a77b4f09b3f593258c8381d32d73c0a7d1a4679dab6e64e"
+      "sha256": "ca32bde079b6e9febac6fe20ea7634183549418fc7c212a090290c173e8d258d"
     },
     {
-      "id": "resource-5cbd649b81ecfa64d0d0896e",
-      "title": "Find the two visits",
+      "id": "resource-99c131bd9f0030002189c282",
+      "title": "Read all the matches",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-both-entrances-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-05-result.svg",
       "kind": "image",
-      "sha256": "5f872f4375934138f02eab982081ede3cbb588183bd61cd86aefa2b6f38c4094"
+      "sha256": "94b3d65f4f7cea2a222bf6fc140c2f37672d2a2cc6e736349a7df139ede6e035"
     },
     {
-      "id": "resource-638f55f6797d358f19c37f00",
-      "title": "A suspect pair",
+      "id": "resource-66d778b8ff46d0a386694fc5",
+      "title": "Check before storing",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-conflicting-cards-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-06-trace.svg",
       "kind": "image",
-      "sha256": "1d191d4afaa01bbd5334de94a36ec24e83d05800be5a2cd2fbff791e1a7327f4"
+      "sha256": "843e092b2f13e4d323af1be7b7cd768d2402817c50c5cfe2e0a10ca2e83f5203"
     },
     {
-      "id": "resource-71f133c4ed362638fd0bb7a7",
-      "title": "Three kinds of reply",
+      "id": "resource-75ad62bb720572e3bab3003b",
+      "title": "Compare return values and size",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-conflicting-cards-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-06-result.svg",
       "kind": "image",
-      "sha256": "baaa6f74e28b2f8d482118e9a2c567d095a9425e8983f018786ab878a1eb5456"
+      "sha256": "c2ca034bfb48af7e72a33dd8e1ec2d642952807d31c147c43c8bcf15c47778a4"
     },
     {
-      "id": "resource-13edbea555cedaa5700c692b",
-      "title": "Where the cards live",
+      "id": "resource-e6aaa30f83eee4f56e703415",
+      "title": "Read the pointer result",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-borrow-a-card-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-07-trace.svg",
       "kind": "image",
-      "sha256": "7d136e4e0a6b47dd60e95cd048570b9307fd3df854242244d0d4cfc4016be6f5"
+      "sha256": "d870cd4606e2752b5ee03fe7b3ec1ca30e7c7648177b4349155ea71de35a26b8"
     },
     {
-      "id": "resource-b623e3b4a773f6baac3b062f",
-      "title": "Check the returned pointer",
+      "id": "resource-d9f5a52da3fdc8adeb5f148a",
+      "title": "Use the two branches",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-borrow-a-card-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-07-result.svg",
       "kind": "image",
-      "sha256": "fbda3e550a463f1095d0d7ffa7cbec076c3aa17126e8acf62cd552e451bd7a87"
+      "sha256": "79378325d69ab493b7cd7cb3675eec310ab24fd3b9f7529f9c5406bc70e64db6"
     },
     {
-      "id": "resource-6ef39b61b40ec5d8e67cf069",
-      "title": "Match the field names",
+      "id": "resource-2855cf12d47b975551de257c",
+      "title": "Mark the separator",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-album-caption-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-08-trace.svg",
       "kind": "image",
-      "sha256": "b21a976fe4dad45ce5cb0fa48cd528c06e9b08a264ac60a77811e39f57f2308c"
+      "sha256": "0d52ac4908c700f3b7ae1863b79c20351fe3153838a6073336c35d7cd2fa96cc"
     },
     {
-      "id": "resource-59d8090e4054cb5d06d1606f",
-      "title": "One number per picture",
+      "id": "resource-6829cf14859de534cf2245a2",
+      "title": "Inspect the parsed members",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-album-caption-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-08-result.svg",
       "kind": "image",
-      "sha256": "0f600b6b56d752dc097646e977317cc3bfdf79691bf7cc73b9eba178ccf39f59"
+      "sha256": "d12733722374a15796bba558a45c39feb7be9cd9f387ee0618d7859b1ca3cd0c"
     },
     {
-      "id": "resource-98f2db0cde785afa9dac0531",
-      "title": "Count pictures below the heading",
+      "id": "resource-cd1af526a17a689a38616d25",
+      "title": "Read the saved extract",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-read-the-guide-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-09-trace.svg",
       "kind": "image",
-      "sha256": "009ac59893e2a9ad80fc26695b0ed8f56e243a023552fc9e951e4a838cbaa38b"
+      "sha256": "f45d84362ad2c396f1c4e7e6bc4c92ae4a74ddc9bb4809948b0a0692d3421356"
     },
     {
-      "id": "resource-770da10e6bae194ae13712f8",
-      "title": "A separate practice file",
+      "id": "resource-a6f829109b036758e878ae47",
+      "title": "Check the first result",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-read-the-guide-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-09-result.svg",
       "kind": "image",
-      "sha256": "79ec61cf1396f00e5e0c1252a7f730bf56c7894ebb73ba84bb5ee3d787ed423f"
+      "sha256": "e636dec073fa3a7c66cfb988df4bb988fd4cf7236335508cfa581d50b1a787b7"
     },
     {
-      "id": "resource-82f86dd0378789ec2b3116d5",
-      "title": "Read the complete request",
+      "id": "resource-1c7eb78642152cb52a25e12e",
+      "title": "Separate validity from membership",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-number-request-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-10-trace.svg",
       "kind": "image",
-      "sha256": "827eaedbef484c89c06e5853205180f8a850679be64857e3f40ff8b5b0c82d79"
+      "sha256": "125fb68dc786df146524ee8cdf1bd8d4f18d747fea19c49f8c9c9990a8db6dd2"
     },
     {
-      "id": "resource-18253f5bbf3628ad3f38ac74",
-      "title": "Make a trailing space visible",
+      "id": "resource-855ff20d236d6442f48c14ea",
+      "title": "Read the seven classifications",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-number-request-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-10-result.svg",
       "kind": "image",
-      "sha256": "d1b8ac4653edb5244fa440886b1bf268f946ee4babcebaeea59f1f568bb1cb87"
+      "sha256": "e188cc1951882de431b065bf01c2c750cfb47a6b26a3454dbaf651e5f329acae"
     },
     {
-      "id": "resource-4e027f4774130ecb67c8e3e7",
-      "title": "One guide, several requests",
+      "id": "resource-15867fec1ada3f3d127d9ec9",
+      "title": "Check the input capacity",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-ask-for-a-print-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-11-trace.svg",
       "kind": "image",
-      "sha256": "aa7508d90e7ac168f5aa9985a0e86ab2216e792efaf3463dc363a15a01db067e"
+      "sha256": "119f5f9ca4f79d460bbcabc8dfa5da9d5d0229d6e601d333ac90f25367a48e36"
     },
     {
-      "id": "resource-97c995feb0c9266f0034afc3",
-      "title": "Four requests in one session",
+      "id": "resource-a9b4382e3b698cffb69ecbeb",
+      "title": "Read the keyboard response",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-ask-for-a-print-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-11-result.svg",
       "kind": "image",
-      "sha256": "61c20348bfb7b8f3022ca0efd5d7cf8e675777ae987ed86f1e3319d9ef256a48"
+      "sha256": "82a53f2147ab4682e3e234307c9039a13ea8a360bc08277af94926294f6c0388"
     },
     {
-      "id": "resource-7e36b4f68cc35d7569be3450",
-      "title": "Count from the first picture",
+      "id": "resource-70580c40de085d975c3ce9a6",
+      "title": "Follow the address",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-keep-the-caption-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-12-trace.svg",
       "kind": "image",
-      "sha256": "3eccab5be60ecaf389cbd1e89423bc796e8027390fa61fb5adf3d8698ffcee27"
+      "sha256": "62e4598e746ad41a68f601d05510f6532b38ea4bdcab6061ac7f714e168b4d33"
     },
     {
-      "id": "resource-85e6a9e90324bf1031397fbd",
-      "title": "What goes on the note?",
+      "id": "resource-0d9fbdab942fa83cbc072d2c",
+      "title": "Compare the two titles",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-keep-the-caption-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-12-result.svg",
       "kind": "image",
-      "sha256": "7f2b8bd0a3e8a5b5c718d733b0224178f096df92cd09a7212d53b42b28255d58"
+      "sha256": "311aeed4b859adeb5eca3f8363faa5c7def86abc8136b7aa494599920b58963d"
     },
     {
-      "id": "resource-ec87ce78dd730e3fe0de3dbf",
-      "title": "Find the same camera reading",
+      "id": "resource-1aba9590732926e9636322c1",
+      "title": "Map positions to editor lines",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-trace-the-print-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-13-trace.svg",
       "kind": "image",
-      "sha256": "0660748944f9ee0945068cd0469d041585911c93d099c74328a36906053bfccc"
+      "sha256": "97a6cdb7d969b91fc99ee5a6893699fd772ec6face28a5a860f33d845676a8eb"
     },
     {
-      "id": "resource-29e5eceaee5c3a1cefe57767",
-      "title": "Keep the original line with the print",
+      "id": "resource-ae95fc66b00f27f29dfee155",
+      "title": "Read all three numbers",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-trace-the-print-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-13-result.svg",
       "kind": "image",
-      "sha256": "175593677b33cbabb2e41d3c287b8cdc08afb8f9f4c7feb66df78027cb2b6ea3"
+      "sha256": "8eec3d1833ec72bcdd6dc3aec0b233daedf7e5a162dd1be61300421876f971c8"
     },
     {
-      "id": "resource-1c49fbdfbb516b3b9256230e",
-      "title": "Read the label on the sleeve",
+      "id": "resource-3a8379e39403e142f17e128f",
+      "title": "Account for every character",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-read-one-sleeve-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-14-trace.svg",
       "kind": "image",
-      "sha256": "94733816a3388dfabaa77945bb0718b17da58b34290d1fa4eb18a29369cb6691"
+      "sha256": "2da682ddf27438220598ece5baee2bfb446c6ceb9625929299f6c195374ba0cb"
     },
     {
-      "id": "resource-fa3723f3729ad727a0acb4fa",
-      "title": "One line goes to two readers",
+      "id": "resource-d16e6400a6c5fe67b6a87233",
+      "title": "Check the original row",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-read-one-sleeve-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-14-result.svg",
       "kind": "image",
-      "sha256": "401e29a450a80c3aefe017115d44314ec02875125cdfaf68e301c450dfe49968"
+      "sha256": "feb375c50dfe25b76eb8c49a07e5974dd650a376c98ccb14a5af2ef5d2507eb3"
     },
     {
-      "id": "resource-9f478ed38faae2d75b04d32b",
-      "title": "Keep the last complete label",
+      "id": "resource-93d1e89120cf082994e13de4",
+      "title": "Check a partial replacement",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-correct-a-sleeve-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-15-trace.svg",
       "kind": "image",
-      "sha256": "29aa339266bec7ada6aef5c97a8fef02d9710264e3c9973cbe1e88a9ee609222"
+      "sha256": "4add0a4ee65f61f17e9da2bf89e8124053b0b080a09b86b871175735433184a7"
     },
     {
-      "id": "resource-b860f41ffa2aed89eaa6cd2f",
-      "title": "Read the message before the number",
+      "id": "resource-3d065cbd9f709098b444bfb7",
+      "title": "Inspect the saved entry",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-correct-a-sleeve-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-15-result.svg",
       "kind": "image",
-      "sha256": "b720195f04b857c069fbb8027fb972f8fd1f8b5b9084fea45ee4f35e7a58c02e"
+      "sha256": "f28f0e45ed0b2f892bb233b2a19a03eb60103f70774484890e61cf0befccb1ba"
     },
     {
-      "id": "resource-e2d7bf5717049e78df5a8ec0",
-      "title": "What has been repeated?",
+      "id": "resource-891e7bbd02ac5dafe25da2cd",
+      "title": "Check the next number",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-two-sleeves-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-16-trace.svg",
       "kind": "image",
-      "sha256": "68187920d266d2ce019e585bb0cb52fd4847ecdeb382451b0e83db6f20b922f1"
+      "sha256": "099244b4a47de87699596a42cfe619b3501e1d590a671a422fccc38a9b593ff0"
     },
     {
-      "id": "resource-cf252f334529cf3a51cf91a7",
-      "title": "Watch the total",
+      "id": "resource-edfc576408405f1655a9f215",
+      "title": "Separate reader status from program status",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-two-sleeves-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-16-result.svg",
       "kind": "image",
-      "sha256": "b352b519256b6d9d1b0511587bcf5d183b365f9836226e7e46f168e10b1230f1"
+      "sha256": "3f3ffc7a209f58217daf803e057fc679b209a983d8539f3be24bbd2612ec3f56"
     },
     {
-      "id": "resource-6dd215a48fa651c4dd1cffe6",
-      "title": "One line for each sleeve",
+      "id": "resource-a258586eed2dba920971d832",
+      "title": "Read the input as supplied",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-original-sheet-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-17-trace.svg",
       "kind": "image",
-      "sha256": "09259630aa099529a0694c722380720ca23a7201dc289c8d6395cd6a74ad0b18"
+      "sha256": "6c0fcd769df7c982f8ae7d312957186c5d8c06ec35211e847a2eaa23460b2d0f"
     },
     {
-      "id": "resource-34775f91907bd22cd01e0de6",
-      "title": "Two different endings",
+      "id": "resource-0b272e007d65808a7af9027a",
+      "title": "Compare row and lesson",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-original-sheet-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-17-result.svg",
       "kind": "image",
-      "sha256": "bc395381650ea1f7ca6d8605785c608b5168d236045033f9c02f64bfea9117e9"
+      "sha256": "c8237b592423f4de9259c340ef6abbad1087a3d6b14ff2e60a7a42cf8ff28b6f"
     },
     {
-      "id": "resource-8721c9c21d1455edad487f24",
-      "title": "Check line three on both sheets",
+      "id": "resource-78b7b5b97279a65b883e4aca",
+      "title": "Compare with one reference",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-compare-the-label-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-18-trace.svg",
       "kind": "image",
-      "sha256": "d7af0d171bbcaed16f99dedb7d5a648926f6ebf00bb2ef1e19376ca110b13d33"
+      "sha256": "794d2d19f5519d7e2526a00907063e4dcadb443a4c5b2b239684791073999299"
     },
     {
-      "id": "resource-53b9d533c48b4aab50472dc7",
-      "title": "Use the sheet in original order",
+      "id": "resource-dfec597c546e84dce35bfedc",
+      "title": "Compare both candidates",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-compare-the-label-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-18-result.svg",
       "kind": "image",
-      "sha256": "5e49f478b5c166c9884b630f4e158093aa11a473f986d4b1a776bd58f5e25d5a"
+      "sha256": "c7741851c449de1f31a1425e9449cf342b70c77761f1fceee1d1c26d96fd2866"
     },
     {
-      "id": "resource-b9907c77e849478c82147902",
-      "title": "Four requests for the guide",
+      "id": "resource-8d9eebf26a8b1e94158786be",
+      "title": "Mark the requests",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-check-the-set-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-19-trace.svg",
       "kind": "image",
-      "sha256": "3854596a45af29920df4686357724c00891d7127dbc8901440feeb78e91b058c"
+      "sha256": "0e19769a785928d61da3189ff8df4660bd46d69e35027aa5a730393f3e8ed5f9"
     },
     {
-      "id": "resource-6060a2b78e43e5729afeacc8",
-      "title": "Report every missing number",
+      "id": "resource-6498000dff0f395841923fd3",
+      "title": "Check the complete list of misses",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-check-the-set-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-19-result.svg",
       "kind": "image",
-      "sha256": "ba46a7c737dd750129e1d5d8da3244c21968f9bcfb95047632470723978fb99d"
+      "sha256": "7feab000dc705327bbe6ddc92a572269fe3a6894b81943062e9af0859d26ac2f"
     },
     {
-      "id": "resource-061516f4a56ac27b1abe5e64",
-      "title": "Trace the second print",
+      "id": "resource-b14b0be7eb2b2e14690f12b3",
+      "title": "Connect each request to a position",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-caption-the-report-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-20-trace.svg",
       "kind": "image",
-      "sha256": "c728f69da2f874e91baf20dc9e41461a658e1ea9a2736ddc4840368dc198ccb7"
+      "sha256": "9f4be076e835c833c3ba0393af8feacc5fc19fa9c36e2dcf7ced9282b0ba6a8b"
     },
     {
-      "id": "resource-50b3a76cd0f89eaa5279753d",
-      "title": "Which photograph shows the entrance?",
+      "id": "resource-3fb7ff22ad11952b22f04ce2",
+      "title": "Read the requested sequence",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-caption-the-report-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-20-result.svg",
       "kind": "image",
-      "sha256": "7f79b47de2565a075226623a95c473cea9acdb799fc36952360d0705611a2082"
+      "sha256": "9647608ebe0d01da9b603dcc7a59830d7fad5b75af19ca6b81c0c889454cde59"
     },
     {
-      "id": "resource-89440321db76540fb4a8b0c4",
-      "title": "Check the subjects first",
+      "id": "resource-be8760d85bb8900cf45f6401",
+      "title": "Keep the numbers fixed",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-swapped-numbers-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-21-trace.svg",
       "kind": "image",
-      "sha256": "d76abaceb9935d51321ba830428ba38202d504d15f7a4620837ca744b9405174"
+      "sha256": "8c641a154b8ccdb5291c6a9f9fe184919fe92ee1ee60dfe8646cafc37c7e5335"
     },
     {
-      "id": "resource-7dcdcafab205b80cfd250228",
-      "title": "Two successful searches, two wrong labels",
+      "id": "resource-b377abd747c5c1fc7c6dee06",
+      "title": "Read the two counters",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-swapped-numbers-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-21-result.svg",
       "kind": "image",
-      "sha256": "5243c11e885dc4e6de51efb56cde89f086cde1fec25a47cb1042b1ca409ce9a7"
+      "sha256": "11a8f6d01646516f5ddcf291d322d7f13806b4a4ab8f0b3088eb4a25db61934a"
     },
     {
-      "id": "resource-0e7c25aba3abd60a2f1b38af",
-      "title": "Read the backs in original order",
+      "id": "resource-b1574dee4ae33337417734db",
+      "title": "Compare by position",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-check-the-backs-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-22-trace.svg",
       "kind": "image",
-      "sha256": "1ede3586edfff2a9094b27b7f54837267e69bdc6984b5adca3f94d70836238d9"
+      "sha256": "5c29eb7c9f7e297ecf598857b5e272e1b765496d007e1cdd423066ffc4d74666"
     },
     {
-      "id": "resource-f0981a7acba23ac38dea904e",
-      "title": "Show only the differences",
+      "id": "resource-1b3bd8203ac0bc5f603d9ede",
+      "title": "Open the first differing line",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-check-the-backs-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-22-result.svg",
       "kind": "image",
-      "sha256": "54600bc8b9e6d7d437caad47fd50a8b080754453e387c00afacc218082468fe0"
+      "sha256": "4b4e7b07322ee5d3cf0d3600f4f048166e8d91d25d1fb6c5c9691deb7889a6ab"
     },
     {
-      "id": "resource-fe0f4f11e0982a7e19a78b6f",
-      "title": "Read beyond the first four letters",
+      "id": "resource-8c9aa8ad39250b2bb653e827",
+      "title": "Mark the end of the prefix",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-approved-wording-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-23-trace.svg",
       "kind": "image",
-      "sha256": "a34cd0ca9b45e9d898e45175b4c4840c2250df4d10c1cfc3c43e140ca817c4a2"
+      "sha256": "48c194c3ea7593388adf7f33499d137d6d6685a48a6483282323ab47fe219101"
     },
     {
-      "id": "resource-b05094990a5d26ddb4a815b6",
-      "title": "Compare only after a match",
+      "id": "resource-1864032ea8dc0a73c557a296",
+      "title": "Compare two questions",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-approved-wording-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-23-result.svg",
       "kind": "image",
-      "sha256": "feaa9d1fdf7294e81f75a39a0f308e04d5be63a54ed846d4af0e6cab9ff53657"
+      "sha256": "14267e37fa8372ef500530027aa2dcc4c15041abe6ac911aa912f552e24e6a89"
     },
     {
-      "id": "resource-198d902fe3c359cc74354c11",
-      "title": "Check the second label",
+      "id": "resource-55de6435c95e18c8b4c0d665",
+      "title": "Check every field in order",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-meeting-labels-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-24-trace.svg",
       "kind": "image",
-      "sha256": "76a175732d71366b7044bac90717a7ea0325958809cb958cbc06a1b6b1534fb2"
+      "sha256": "3fa474be0975551c19cb15aa5a1647232af0075910a6680739c589e0ed1e155d"
     },
     {
-      "id": "resource-1071efe4116f9d6023e6f22f",
-      "title": "Hold the labels until the numbers agree",
+      "id": "resource-7463448686487aa388c89678",
+      "title": "Check the complete extract",
       "topic": "computer-to-c-match-photos",
-      "path": "content/assets/illustrations/office-video/match-meeting-labels-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/outline-key-24-result.svg",
       "kind": "image",
-      "sha256": "2b9e106cbdd078fc3649828ca5b8ea3876316333db57e99a72bc1610f692ef6b"
+      "sha256": "fbdb36baea917add7fed91ff9d4ee06ea3baadb0b9967b2c88f1d22aee7b7711"
     },
     {
-      "id": "resource-8cce290cece79cc4ca47a486",
-      "title": "sleeve-map.h — Keep a checked correspondence between camera labels and numbered prints.",
+      "id": "resource-9139c722b54149cca6795301",
+      "title": "topic-key.c — Display a lesson number independently of its position in the course.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/sleeve-map.h",
+      "path": "content/labs/native/score-series/topic-key.c",
       "kind": "example",
-      "sha256": "458cf69651a596acdae022578dd33618850d167c458c4b5f6d9ee062747a3d99"
+      "sha256": "d1ea79fe91c80da3ec407825873aa7ead52e27553bafb9a76d3daed2f43c4a68"
     },
     {
-      "id": "resource-8bdf60c23428d050f5a8a001",
-      "title": "sleeve-map.c — Check the camera, original time and unique photo number before labelling a print.",
+      "id": "resource-92e114be6c24bf21b324ce94",
+      "title": "topic-pair.c — Store a lesson number and title in the same structure.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/sleeve-map.c",
+      "path": "content/labs/native/score-series/topic-pair.c",
       "kind": "example",
-      "sha256": "38152edad662f1666219d27adcc315f61e048aaf5cdb45b479dd2d8f01f54ba0"
+      "sha256": "f78c5857c2e114b5779c5f0e93f0dce900ff5b8aae842cfbc6af08121e1826af"
     },
     {
-      "id": "resource-ff75fade83b39dc02a580650",
-      "title": "repeated-photo.csv — The heading counts as line one. The second 44 is on line four.",
+      "id": "resource-5cc14a6141f374b956788624",
+      "title": "topic-index.c — Compare array positions with the actual numbers in a course extract.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/repeated-photo.csv",
+      "path": "content/labs/native/score-series/topic-index.c",
       "kind": "example",
-      "sha256": "76637f96ec3efaad4ffee7f9615e8bc8c14ea509c3528a37579e4cf1b9e7e9d5"
+      "sha256": "a30d0a3226476f65936f3f5f3928d4a9c0c9b9daab9e119ef24e67374d81d035"
     },
     {
-      "id": "resource-6290392cfb1b3c64e6901777",
-      "title": "sleeve-map.txt — The four prints were checked by hand in the original camera list order.",
+      "id": "resource-4972f2cebec585360b3f3463",
+      "title": "topic-list.h — Keep lesson numbers and titles together in a bounded course extract.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/sleeve-map.txt",
+      "path": "content/labs/native/score-series/topic-list.h",
       "kind": "example",
-      "sha256": "fbd43b4279541ce881403546022d26edffaf7d7b464721e1c7364f542cf510af"
+      "sha256": "664febded72b0dc4abdc1dec3439d9ba717cef88ab31c0ee8fb18cdcbaf338c4"
     },
     {
-      "id": "resource-4b014274c35e6b3d06078b5f",
-      "title": "swapped-sleeves.txt — The middle two sleeves are in meeting order. The original camera list is unchanged.",
+      "id": "resource-2d409ae09108e4492a0eacfe",
+      "title": "topic-list.c — Look up course entries by lesson number and reject repeated numbers.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/swapped-sleeves.txt",
+      "path": "content/labs/native/score-series/topic-list.c",
       "kind": "example",
-      "sha256": "cb34c339b85ad1e366a32aae1ac5036cbfed50ba426a73526025e227801931ec"
+      "sha256": "7b65b92b1c3d024a8c9343b6b5fe0ce4143d12071a040690f70196e2cbdd8cc2"
     },
     {
-      "id": "resource-677df4ef449a61b303081e98",
-      "title": "unlisted-print.txt — Photo 99 has a valid number but is missing from this guide.",
+      "id": "resource-313ba5c3302dde4bb53843ff",
+      "title": "trace-topic.c — Trace a linear search and stop on the first matching number.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/unlisted-print.txt",
+      "path": "content/labs/native/score-series/trace-topic.c",
       "kind": "example",
-      "sha256": "13fbf1817336b24e1c795490f5d6313010e2b94db0981f4ac5e773e1c3e71852"
+      "sha256": "fb4c433c8cf22d8875130c2d767a377f2e4f395cd5420cb6f299976609f1626f"
     },
     {
-      "id": "resource-864f4032d50642a328126d0e",
-      "title": "swapped-numbers.txt — The camera labels remain in their original order. The numbers 8 and 44 have traded places.",
+      "id": "resource-46f67e850b0d5c4311d4c385",
+      "title": "title-fragment.c — List every course title containing a given sequence of characters.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/swapped-numbers.txt",
+      "path": "content/labs/native/score-series/title-fragment.c",
       "kind": "example",
-      "sha256": "229c8ee59f6154cb414d12080d241717b2a383bb75f26cce2e02c4cf409fdfb0"
+      "sha256": "e79c724e1fe8497bf3a0edca8618a87bd68b15387c83a95984d9341b0b936f0b"
     },
     {
-      "id": "resource-be1582c9d2d01c215fb1f7d0",
-      "title": "number-on-the-back.c — Follow a report line to its original sleeve and read the photo number.",
+      "id": "resource-40e67123f27b26d13d6d1c6d",
+      "title": "repeat-topic.c — Refuse a second entry with the same lesson number.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/number-on-the-back.c",
+      "path": "content/labs/native/score-series/repeat-topic.c",
       "kind": "example",
-      "sha256": "63459aacc9326f21f94e46d781d1d31f3d44da1c2d11b8192190c0750967ac54"
+      "sha256": "797368d943f2bf8b71443efb60fd94b368cc9b48c1f7878b8af2090d3312bc61"
     },
     {
-      "id": "resource-4a5ac92c97607743cc598025",
-      "title": "caption-card.c — Read two members of a C structure and copy the complete card.",
+      "id": "resource-8bd7c29811e191ed3027e551",
+      "title": "borrow-topic.c — Check a lookup result before reading the title through a pointer.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/caption-card.c",
+      "path": "content/labs/native/score-series/borrow-topic.c",
       "kind": "example",
-      "sha256": "b6fa66b4600b555e3e708e034785e144d70de98d7188f4368f94392ad5cf8c41"
+      "sha256": "e50b6cf812592fc880335eb3d1da04c362b010558aa81593536bc67700b2c35e"
     },
     {
-      "id": "resource-6f792e60e064097e7d58bd9c",
-      "title": "four-caption-cards.c — Display each card with both its position and its photo number.",
+      "id": "resource-ea844ec21665e4ea1072cc55",
+      "title": "topic-text.h — Read a lesson number or a complete number and title pair.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/four-caption-cards.c",
+      "path": "content/labs/native/score-series/topic-text.h",
       "kind": "example",
-      "sha256": "9b69fcad4bc3a2887fba975407c36c16e4253fac110b4481bdedafc27dd32688"
+      "sha256": "7e5fbedda3c0cc72d38454366b3df627a8b9e0eb472db636c8ad6abddac32143"
     },
     {
-      "id": "resource-cd1f973e3aab2dc8a7f95ae9",
-      "title": "find-one-print.c — Trace a linear search until the first matching number is found.",
+      "id": "resource-89d7b848bda633c6a3daa76e",
+      "title": "topic-text.c — Check the decimal key and title before publishing the parsed record.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/find-one-print.c",
+      "path": "content/labs/native/score-series/topic-text.c",
       "kind": "example",
-      "sha256": "33e411f95ca9f5afd7789bc8cb95328a1321d821f81f2bc9ab61bdbd913c198b"
+      "sha256": "d4ec2a7d9f067664311995ac078245efd3548e4a1418e25efd0c320406dc4be1"
     },
     {
-      "id": "resource-ee3a59a4f39ee896f3325b88",
-      "title": "both-entrances.c — Compare the words in a caption and retain every matching photo number.",
+      "id": "resource-4041e56d1e3d13ac838a9399",
+      "title": "single-topic.c — Read one line from the C outline without splitting its title at spaces.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/both-entrances.c",
+      "path": "content/labs/native/score-series/single-topic.c",
       "kind": "example",
-      "sha256": "9e556624ba39638229c70703e4320c514444e84e8bcfd19e913d920adcd89a3a"
+      "sha256": "7d04024ab6052650861103c00a459aaa0b6ac24404451c1f938a3c087de18d2f"
     },
     {
-      "id": "resource-4513eef68c329c701d2a862f",
-      "title": "conflicting-cards.c — Count matches before deciding whether to supply a caption.",
+      "id": "resource-885935713b1da56a7d4512b0",
+      "title": "topic-file.h — Load a complete nonempty course extract into a bounded list.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/conflicting-cards.c",
+      "path": "content/labs/native/score-series/topic-file.h",
       "kind": "example",
-      "sha256": "ce3086c7a1d82acbdceb0812355163f25cf15535f79addfc870babf1f3f292a4"
+      "sha256": "8fe62be0e31f7f16d6b8f6cccecee98ab703326f034bc402760abfb4d4f9eddb"
     },
     {
-      "id": "resource-ef97943b8e817216fd367060",
-      "title": "borrow-a-card.c — Return the address of an existing card and check for a missing result.",
+      "id": "resource-384d88bb17cdabb46891e2b3",
+      "title": "topic-file.c — Reject invalid or duplicate rows before replacing the current course extract.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/borrow-a-card.c",
+      "path": "content/labs/native/score-series/topic-file.c",
       "kind": "example",
-      "sha256": "e014b447b02fede1f392bc152e1facafef2955ce7f886b306754e10e84076666"
+      "sha256": "8736ccaf748bebe1475a62a52661d077bfc4017f3e8b8a39a1286687563eaabc"
     },
     {
-      "id": "resource-c2cebf0fd9349a4d4f3da249",
-      "title": "album-caption.c — Use the course album functions to add two pictures and look one up.",
+      "id": "resource-7b8928ebb4b73debf6ca2c3f",
+      "title": "open-outline.c — Read the course extract as a file and print its first complete entry.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/album-caption.c",
+      "path": "content/labs/native/score-series/open-outline.c",
       "kind": "example",
-      "sha256": "c8f162f32c1e0361d0c41f1473af79d95a3cdab520b08567bb5e85b02cc5ba94"
+      "sha256": "94d46d5a62ab9e113c72a38b8105f92cc3dd5e4459ad7700559f23bdc160d1a6"
     },
     {
-      "id": "resource-0547579676e22125d1522592",
-      "title": "read-the-guide.c — Read a checked CSV file and find one photograph in the completed album.",
+      "id": "resource-abd145171b72dfe2bc4f5866",
+      "title": "check-topic-key.c — Separate a valid course number from a match in the selected extract.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/read-the-guide.c",
+      "path": "content/labs/native/score-series/check-topic-key.c",
       "kind": "example",
-      "sha256": "af6ee510c28bf45e6266449bb7a382983901bdd470e44b6a484347e66ba1e6f7"
+      "sha256": "bd236de50dca2996198b55e65c5acd8888e543d754c69dcba5658e5804bd7637"
     },
     {
-      "id": "resource-808934f897ce327156e5960d",
-      "title": "number-request.c — Distinguish a missing photograph from a request the guide cannot read.",
+      "id": "resource-ae7963de32a102c0cc4aa0b4",
+      "title": "ask-topic.c — Read one complete lesson number at the keyboard before a lookup.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/number-request.c",
+      "path": "content/labs/native/score-series/ask-topic.c",
       "kind": "example",
-      "sha256": "9dcfbc2e2489da7754ba91572874905741c1afab948d4c8102b1a7a80b5df38f"
+      "sha256": "a52f6f0937f0be51e7707db80884540f51fef54f30e83d57edfc94aef9f0de6a"
     },
     {
-      "id": "resource-70b484bb6cb076c18d842a2c",
-      "title": "ask-for-a-print.c — Read a succession of requests against one open album.",
+      "id": "resource-a5a8f89a7fa97ace3eedc8a5",
+      "title": "copy-topic.c — Compare a saved structure with a pointer to a row after the list changes.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/ask-for-a-print.c",
+      "path": "content/labs/native/score-series/copy-topic.c",
       "kind": "example",
-      "sha256": "7fc994914b58989ec5eb4141618d98acebeb8c6259c1dfb6728ae5401739f933"
+      "sha256": "54b2df66b8287e3d5cc365cb57191c99dfb645a85c9116c7eab8c3fc18dada12"
     },
     {
-      "id": "resource-04b6fe1dc888f5d8e621ddb9",
-      "title": "keep-the-caption.c — Copy the result before releasing the album.",
+      "id": "resource-5d244a8fb909a9ebb5d5c743",
+      "title": "topic-position.c — Recover the source row of a successful lookup in the same array.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/keep-the-caption.c",
+      "path": "content/labs/native/score-series/topic-position.c",
       "kind": "example",
-      "sha256": "645758305927035ecc069141f9f0ee2d76efdc24dccdda5709e4971c8b86704b"
+      "sha256": "2e15a6be77b13118133509b24f1138ed65f7cac08b8b40b49de75ffec3fec93a"
     },
     {
-      "id": "resource-4f746325b1f92a6825b4abb4",
-      "title": "trace-the-print.c — Follow a source line through a change of order.",
+      "id": "resource-34346a4d459bb6fb9da050c4",
+      "title": "separate-topic.c — Measure the two fields of a numbered title using the separator.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/trace-the-print.c",
+      "path": "content/labs/native/score-series/separate-topic.c",
       "kind": "example",
-      "sha256": "4460b5938171bfa5986e6254831f8c2c1ea1b41927c3efb6be4984a2ddb6867c"
+      "sha256": "b96ea4a46b0b1ebd229f065cbf68ce946cdd1d5191e66d7381e1561356b7fbb7"
     },
     {
-      "id": "resource-040ee3e496ffaaeb66c60a69",
-      "title": "read-one-sleeve.c — Split a sleeve entry at its second space and validate both parts.",
+      "id": "resource-8a3ef7537db7b3706b7b874c",
+      "title": "retain-topic.c — Reject an incomplete course row without changing the saved record.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/read-one-sleeve.c",
+      "path": "content/labs/native/score-series/retain-topic.c",
       "kind": "example",
-      "sha256": "897356929f73b645c8e702973b7cb0954cc3d32fbcdf1656b9a78df8e8757d3e"
+      "sha256": "6eaa77692f1a7396f216742044f320c52c1807e2c11b638f7b2cf82cbb6f1c19"
     },
     {
-      "id": "resource-8384faa9eb9588d9e1555786",
-      "title": "correct-a-sleeve.c — Use a temporary structure to protect a previous result.",
+      "id": "resource-5030d072ae3d937c22e9bbdf",
+      "title": "duplicate-topic.c — Identify the first repeated number and keep the original extract.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/correct-a-sleeve.c",
+      "path": "content/labs/native/score-series/duplicate-topic.c",
       "kind": "example",
-      "sha256": "e6a8c45f650986a0ab4a6f87d68e8a47b9f7a9a23519525cdbae62a5ea83bc4d"
+      "sha256": "a7877b6970549bf8e657576266fd3a157b217292c1faa93369da787d5973cde0"
     },
     {
-      "id": "resource-d929c15392b83e9466d6c53d",
-      "title": "two-sleeves.c — Reject repeated photo numbers and ambiguous labels separately.",
+      "id": "resource-9cceeec13f3121a9ddc6e16f",
+      "title": "list-outline.c — Keep numbered course entries in the order they appear in the file.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/two-sleeves.c",
+      "path": "content/labs/native/score-series/list-outline.c",
       "kind": "example",
-      "sha256": "4d71e6f3a2607779055015fe1c5906c29182444ab1492619f9d1b2900e3a81f1"
+      "sha256": "90e5a852f7e3f48be72280b8673e929ba3bcd6b26693e6b0d800c02637db6c0f"
     },
     {
-      "id": "resource-7c09ef62a6134ddf901cb9cd",
-      "title": "original-sheet.c — Read all the sleeve labels before making the list available.",
+      "id": "resource-b5a9b697107f20cfb599a312",
+      "title": "check-outline-row.c — Compare one parsed row with the course title for that number.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/original-sheet.c",
+      "path": "content/labs/native/score-series/check-outline-row.c",
       "kind": "example",
-      "sha256": "c2308dd420ebb9fefef2b108e1d9ceae103d20da9a21c9eb0556df576c085ea4"
+      "sha256": "00436bd5c9649a55e24d52ffa6feaeab3177335bafef728e9ad602bf3cf0a48c"
     },
     {
-      "id": "resource-1668f6ebea00622e844a803b",
-      "title": "compare-the-label.c — Verify the source position and both parts of the camera label.",
+      "id": "resource-54ade341bae6be6377351c25",
+      "title": "requested-topics.c — Check the entire request and report every number outside the subset.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/compare-the-label.c",
+      "path": "content/labs/native/score-series/requested-topics.c",
       "kind": "example",
-      "sha256": "91ad9b46edffcc691772a5007ce6b7b66da37ef62bbef64cdde3b22ce610c2a9"
+      "sha256": "6b5978c14d3dbcfa9ad3b2f61dc0a0c95c0541e1c5c6c0c5edf68fa9a5640150"
     },
     {
-      "id": "resource-f349a5dd185bf4a0d632f228",
-      "title": "check-the-set.c — Collect missing photo numbers before deciding whether to print.",
+      "id": "resource-6d1f24b515d1a3cc76545450",
+      "title": "arrange-topics.c — Resolve every requested number before printing any title.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/check-the-set.c",
+      "path": "content/labs/native/score-series/arrange-topics.c",
       "kind": "example",
-      "sha256": "11ae3979532379274040c205d3dc27349eadd2cd88a38c8ec868075e3d8a05f7"
+      "sha256": "954b7fa0589e69a48a23044c71b353efc9fe6395f168057e71c3f6b0a47cb65d"
     },
     {
-      "id": "resource-283fd78adf45be5c702a75e3",
-      "title": "caption-the-report.c — Combine a checked report, a numbered sheet and an album without printing a partial set.",
+      "id": "resource-9f693349e690bf3d544fddf3",
+      "title": "swapped-topics.c — Distinguish a known lesson number from a correct number and title pair.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/caption-the-report.c",
+      "path": "content/labs/native/score-series/swapped-topics.c",
       "kind": "example",
-      "sha256": "cb38b7843f1a4ffcd9f9df9c45ba9e57a3db337a92c95e37db87b07e1e79ec63"
+      "sha256": "30c7ecfe3c5a67f3fbb7938a13721e8d79c3f9d777c2158e2c5f8feb5232b95b"
     },
     {
-      "id": "resource-ebc95c61e4285e9cb910c1a3",
-      "title": "swapped-numbers.c — Compare two real captions with the subject of each photograph.",
+      "id": "resource-a146753265f1e6a05d24720b",
+      "title": "outline-order.c — Find the first positional difference between two sequences of lesson numbers.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/swapped-numbers.c",
+      "path": "content/labs/native/score-series/outline-order.c",
       "kind": "example",
-      "sha256": "64ee87804e613f800962b84c861b8fe7c03353c2d349ee5d917bffba54efc1d7"
+      "sha256": "d8fd759e950163cd5785e1c25d783d320308ae6aa8ad3275601b6d9601bd853b"
     },
     {
-      "id": "resource-0e5bea465bf4b19744cbeb16",
-      "title": "check-the-backs.c — Use independent observations in the same order as the sleeve list.",
+      "id": "resource-b66f734219427c6b9ea01f5b",
+      "title": "exact-topic.c — Compare a common beginning with a complete course title.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/check-the-backs.c",
+      "path": "content/labs/native/score-series/exact-topic.c",
       "kind": "example",
-      "sha256": "2b79fa7347575946a5dfba21c882a1f3328541952dd274dac48d9330a9f51197"
+      "sha256": "283ec59b86adcfc899e7c24c19b47303b056f799bb5840d0e1f187ea28d80c57"
     },
     {
-      "id": "resource-4c5008fd8e69482a07abac5f",
-      "title": "approved-wording.c — Distinguish an absent photo from an exact wording difference.",
+      "id": "resource-8bf7b2b0ac99e896162ba386",
+      "title": "verify-outline.c — Require the original order, lesson numbers and titles in a course extract.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/approved-wording.c",
+      "path": "content/labs/native/score-series/verify-outline.c",
       "kind": "example",
-      "sha256": "104456221b46a947e130c5a479e4a83a2cbf4652ebcd4544c023a6b03a78d580"
+      "sha256": "524a924fb282ac8092afb65f1906f84a244580c7b2b1abb5b2995097bf8c48ca"
     },
     {
-      "id": "resource-4729870b35d5c5d81f518fba",
-      "title": "meeting-labels.c — Use independent numbers and wording to review a captioned list before displaying it.",
+      "id": "resource-64b85f6a5ec95d1c1f1aab30",
+      "title": "loop-outline.txt — four entries from the C outline",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/meeting-labels.c",
+      "path": "content/labs/native/score-series/loop-outline.txt",
       "kind": "example",
-      "sha256": "0aaecc2c7aa87a75fa413cbc5053de50e40c5b5517e588844051f992fc6ab824"
+      "sha256": "2aa95e41f979fdd7e395410e66cf6eb16093046dd3113c1769e32c1b4ee69f0a"
     },
     {
-      "id": "resource-b1c63cf69276be7d0a81b8f3",
-      "title": "revised.csv — Photo catalogue",
+      "id": "resource-c1da46b1a393ad7d7b5b1a7d",
+      "title": "loop-repeat.txt — lesson 41 repeated",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/revised.csv",
+      "path": "content/labs/native/score-series/loop-repeat.txt",
       "kind": "example",
-      "sha256": "6aa34d02566ad672586272003bbf0ca01334cd3c12d4c68557754ba89f668a7a"
+      "sha256": "8dff4fd93ce4313123628cc6f38da36a18eed5e5c6ab0f050c4565c3e2c727e0"
     },
     {
-      "id": "resource-385906d816698e18ee3af782",
-      "title": "morning-shoot.txt — Morning labels and report",
+      "id": "resource-99f0e20bb429ae4941b2f95c",
+      "title": "loop-order.txt — the first two entries exchanged",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/morning-shoot.txt",
+      "path": "content/labs/native/score-series/loop-order.txt",
       "kind": "example",
-      "sha256": "88880d18503e3e792cc8780c29940866804361c5c3d86cf06adaabdfee670b4f"
+      "sha256": "a7c85eca01b37e0d2b5ea3b0b6b36809484252df56ff8dfb2a8e39b93c8031a6"
     },
     {
-      "id": "resource-c1b6ca20c2335776854e2787",
-      "title": "desk-reference.txt — Morning labels and report",
+      "id": "resource-87b7a0b5102a0a1047c8faed",
+      "title": "loop-swapped.txt — two titles assigned to the wrong numbers",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/desk-reference.txt",
+      "path": "content/labs/native/score-series/loop-swapped.txt",
       "kind": "example",
-      "sha256": "be30ec38249f2275a77ad48bd7b3bd87bd4f1d3c724b6cb83255977588d000d4"
+      "sha256": "2c7ba035692c1ef52945688bcf9397bf31dc87d49f5460984486fdcd390ea770"
     },
     {
-      "id": "resource-65fddf3613a8450dc52e00b7",
-      "title": "album.h — Photo guide support",
+      "id": "resource-4aa8e00a81202771a792050a",
+      "title": "bounded.c — Consume a complete LF or CRLF line before returning a rejection to the caller.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/album.h",
+      "path": "content/labs/native/score-series/bounded.c",
       "kind": "example",
-      "sha256": "57ea8f163756e5939413173720fa0a1037d9bb7e68ce268de7c8fcd7367a9709"
+      "sha256": "083f376fb165882cbb449e22075792fc714291dc5ffb02bdda71d5fb908abe42"
     },
     {
-      "id": "resource-6a55b6a7b16aa23f79962880",
-      "title": "album.c — Photo guide support",
+      "id": "resource-72d143526daffc0034ab4d6c",
+      "title": "bounded.h — Describe a complete line, a rejected line, end of input and a read error.",
       "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/album.c",
+      "path": "content/labs/native/score-series/bounded.h",
       "kind": "example",
-      "sha256": "19331554d8e514d61b1eeb0d84d4b9b81b714378f7a0f68f0bffc0caeb6c334c"
-    },
-    {
-      "id": "resource-5ea785f97bf844b8a6750ec2",
-      "title": "album-file.h — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/album-file.h",
-      "kind": "example",
-      "sha256": "bcf01c48b0cd572d96167ee7b0a42461f968047d1a4c290fd6508738a1668aab"
-    },
-    {
-      "id": "resource-48798e4cd44988f1a61ebb57",
-      "title": "album-file.c — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/album-file.c",
-      "kind": "example",
-      "sha256": "bcf7980c9664c4a39dc3daec95e913e6e638dbd8b3d10f0aa8e4c08e2b17fd44"
-    },
-    {
-      "id": "resource-dd810d8527b1c1edfa51bc0c",
-      "title": "mark-number.h — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/mark-number.h",
-      "kind": "example",
-      "sha256": "4e7b2c602b2dedbb9d5ec47640270887b1f8fb863b1af9d1a1e1f34154a88429"
-    },
-    {
-      "id": "resource-f6f309a60fee55b3f8622a44",
-      "title": "mark-number.c — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/mark-number.c",
-      "kind": "example",
-      "sha256": "0266d80ba8a4b2ca81f76d5673c7c06e02ef5f07f41f6055c41fea056fe867ec"
-    },
-    {
-      "id": "resource-da50e153aac459d411d84628",
-      "title": "record.h — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/record.h",
-      "kind": "example",
-      "sha256": "58ae72c8847130d38b59ef21a677dd69131884c46243fdf32cd6b1df3f96a8fb"
-    },
-    {
-      "id": "resource-7212ac9e589f1829ef4b3785",
-      "title": "record.c — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/record.c",
-      "kind": "example",
-      "sha256": "4cad8baeba3618c24614b2ca466939333f7afdf7d0a3c867941e4a098b4daa4f"
-    },
-    {
-      "id": "resource-eb4df3a42b9b3bcd47c570a1",
-      "title": "photo-mark.h — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/photo-mark.h",
-      "kind": "example",
-      "sha256": "07abe0d92127c7b373832c15f6b649cd033153d8d0c5439cb8008838217da086"
-    },
-    {
-      "id": "resource-ec830f151551471431169dc9",
-      "title": "photo-mark.c — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/photo-mark.c",
-      "kind": "example",
-      "sha256": "28f1dd78052b2231706cec9b024fbfd4203c7e140a30ee0dc343926eed8d9bf4"
-    },
-    {
-      "id": "resource-9735461105580c9e7c1b53ad",
-      "title": "row.h — Line reader",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/row.h",
-      "kind": "example",
-      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
-    },
-    {
-      "id": "resource-36235d0a672f6d9d019d0f7a",
-      "title": "row.c — Line reader",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/row.c",
-      "kind": "example",
-      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
-    },
-    {
-      "id": "resource-6eb73527e5b4df9cf49da6da",
-      "title": "csv-picture.h — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/csv-picture.h",
-      "kind": "example",
-      "sha256": "18ab0fa0fd7bcc5db19d05d2c8eef5ed8eba3c8577afdeabb901e82638446d4e"
-    },
-    {
-      "id": "resource-495cc51087c8af0e25877243",
-      "title": "csv-picture.c — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/csv-picture.c",
-      "kind": "example",
-      "sha256": "a53f1989c57b69f1d60f1d38fbfaa80b0edc450e809952f04e7f8ac4518e16a4"
-    },
-    {
-      "id": "resource-89d7ee6014dfadc6b05ea07a",
-      "title": "shoot.h — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/shoot.h",
-      "kind": "example",
-      "sha256": "6e9395c01765795a030e2ef44d4af7a3426925fd44f3be6582451ab119429be5"
-    },
-    {
-      "id": "resource-1e5b43150529388f0f38e869",
-      "title": "shoot.c — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/shoot.c",
-      "kind": "example",
-      "sha256": "fb12686b6b3d6a1ea5af70307681926af6e0514516f60d72556d91608dd53d30"
-    },
-    {
-      "id": "resource-c5538eeae3f9b7f6130d9a72",
-      "title": "camera-time.h — Clock reader",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/camera-time.h",
-      "kind": "example",
-      "sha256": "f8976eeebbf7aee09bc4a101b97991652f8a495212b7fc2f04ee4c682faf5e33"
-    },
-    {
-      "id": "resource-4bee4e2dee8f9fe54f53cf53",
-      "title": "camera-time.c — Clock reader",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/camera-time.c",
-      "kind": "example",
-      "sha256": "b329aa4632dbf57cbeda70f504e4c94e64c5ae5c355a83ed384e5531acca5f0c"
-    },
-    {
-      "id": "resource-6c2e13906ea0eeb16487e343",
-      "title": "print-order.h — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/print-order.h",
-      "kind": "example",
-      "sha256": "4866c0e316f275f711a6ff9f20bc9f81a4a33cef70e5563c5b1942ff5ee83f44"
-    },
-    {
-      "id": "resource-06a9b7fd8f7f1ec57b1427eb",
-      "title": "print-order.c — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/print-order.c",
-      "kind": "example",
-      "sha256": "383ae2f1f1272096aacacc096bf2d6515da24623206428175ae3458dbe0b2e51"
-    },
-    {
-      "id": "resource-c1c7e00eb4de04d6086b387a",
-      "title": "proof-sheet.h — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/proof-sheet.h",
-      "kind": "example",
-      "sha256": "55e67d4b96b2b0bec07edf4cd150ff7c4bd680587caad47d705e81227b3ecc9a"
-    },
-    {
-      "id": "resource-7b294183618c9b405d477324",
-      "title": "proof-sheet.c — Photo guide support",
-      "topic": "computer-to-c-match-photos",
-      "path": "labs/native/picture-records/proof-sheet.c",
-      "kind": "example",
-      "sha256": "25baf446f522f8f42aa0f313d9a575c1ec4481b8f61a1c2e3eda7b2a7ddb55dc"
+      "sha256": "c5858d650abfad31f21d41896ccdeed3086dbf6320165e3bcfbd28a5ea50b416"
     }
   ]
 }

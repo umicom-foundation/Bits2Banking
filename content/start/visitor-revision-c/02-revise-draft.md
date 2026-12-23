@@ -69,6 +69,10 @@ If you press Enter after `73`, why might the prompt stay on the screen? A newlin
 
 Use small, ordinary decimal inputs. These examples check how many assignments succeeded. They do not check for out-of-range values or trailing text after three numbers.
 
+**What would one more press of Enter do after the first two numbers?**
+
+The next conversion can keep waiting through whitespace. In the second run it sees the letter `c` instead. That prevents the third assignment and gives the program a count of two.
+
 [Previous](01-revise-orders.md) · [Contents](index.md) · [Next](03-revise-agree.md) · [Video script 886](../../videos/scripts/meet-umicom/886-revise-draft.md)
 
 <!-- The original description is retained with the earlier lesson below.

@@ -29,11 +29,15 @@ The library passes addresses. The typed pointers let us read fields through them
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/rank_scores/step-5.svg)
 
+**How do we know what kind of pointer to use here?**
+
+Go back to the array passed to the sort. Each argument points to one element of that array. Our local pointer type lets us read the members of that element without changing them.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const struct entry *a = x, *b = y;` in `rank_scores.c`.
-3. Predict the result of this experiment. Read a-\>score aloud as the score in the row pointed to by a. Compare 33 with 72.
+3. Read a-\>score aloud as the score in the row pointed to by a. Compare 33 with 72.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -127,4 +131,8 @@ Look up `R-0780` instead. Both positions should be one because Dana stayed in th
 
 [Previous](04-ref-lookup.md) · [Next](06-repeated-ref.md) · [Course contents](index.md) · [Office conversation 721](../../videos/scripts/meet-umicom/721-find-after-move.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Read a-\>score aloud as the score in the row pointed to by a. Compare 33 with 72.
 -->

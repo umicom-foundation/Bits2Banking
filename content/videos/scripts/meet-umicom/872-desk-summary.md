@@ -57,13 +57,15 @@ MIT
 
 ![PowerShell shows .\decimal.exe 72x and the output Unread text: x.](../../../assets/illustrations/c-arguments/decimal-second.png)
 
+*Stop at the end of the numeric part. Leave the first unconsumed character visible.*
+
 **Islam.** It says unread text, x. So getting seventy-two back from the function wouldn’t prove I’d entered a complete number.
 
 **Sammy.** Exactly. If the function hasn’t read any digits, the end position is still at the beginning. If the number is too large or too small for a long integer, the function can report a range error. We check that as well.
 
 **Islam.** And the last check looks for the null character at the end?
 
-**Sammy.** Yes. That tells us there’s no extra text after the number. Try the letter x on its own and compare the two messages. Which check stopped the program this time?
+**Sammy.** Yes. Now compare that with typing just the letter x. Did we leave something after a number, or did we fail to read a number at all?
 
 [Work through the example](../../../start/visitor-snapshot-c/04-desk-summary.md) · [Previous episode](871-desk-number.md) · [Next episode](873-desk-backup.md) · [Opening series](index.md)
 
@@ -138,4 +140,8 @@ Stage the office conversation “How many more will fit?”
 
 [Work through the example](../../../start/visitor-snapshot-c/04-desk-summary.md) · [Previous episode](871-desk-number.md) · [Next episode](873-desk-backup.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** Yes. That tells us there’s no extra text after the number. Try the letter x on its own and compare the two messages. Which check stopped the program this time?
 -->

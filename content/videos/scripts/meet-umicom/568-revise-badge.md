@@ -37,21 +37,35 @@ MIT
             value < 0 || value > 100) {
 ~~~
 
-**Sammy** “If the prompt repeats, check for unwanted characters after the number.”
+**Sara** “Why clear the error indicator before this call?”
+
+**Sammy** “An earlier operation could have left a value there. Start with zero and check for a range error after conversion. A number may be too large for the type even though its text fits in the buffer.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use 40 nines on a system with a 64-bit long.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the entered text visible. Mark the first unconverted character and follow the checks in the order written.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The line fits, but the number is too large to represent. The same prompt returns.”
 
-**Sammy** “Here’s a question for the next step. Are both ends of the interval allowed?”
+**Sara** “Would the line itself be too long in that case?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/12-revise-badge.md) on screen.*
+**Sammy** “Forty digits, a newline and a zero need 42 cells. That fits in 64. On a system with a 64-bit long, this number is too large for the conversion even though the read was complete.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+Text fits     42 of 64 bytes      Conversion reports ERANGE
+~~~
+
+*Next question on @image1 · Are both ends of the interval allowed?*
+
+*Leave the [written exercise](../../../start/reading-input-c/12-revise-badge.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/12-revise-badge.md) · [Previous episode](567-confirm-badge.md) · [Next episode](569-answer-checks.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +134,14 @@ Stage the office conversation “If I make a mistake, will I lose the old number
 
 [Work through the example](../../../start/reading-input-c/12-revise-badge.md) · [Previous episode](567-confirm-badge.md) · [Next episode](569-answer-checks.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the prompt repeats, check for unwanted characters after the number.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/12-revise-badge.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Are both ends of the interval allowed?”
 -->

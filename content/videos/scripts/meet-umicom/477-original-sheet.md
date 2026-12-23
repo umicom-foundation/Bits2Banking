@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/477-original-sheet.md
 
 PURPOSE:
-Stage the office conversation “How do I know I have the whole list?”
+Demonstrate the lesson with list-outline.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Should the program sort the lessons as it reads them?
+
+**Episode 477** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read the first two lines
+
+*Islam and Sammy look at `list-outline.c` on the office monitor.*
+
+**Islam** “I opened the second file and lesson forty-two comes before forty-one. I expected the program to put them back into numerical order. Should it?”
+
+**Sammy** “Open loop-order.txt. Write the line numbers from your editor on the left. On the right write the lesson number from each line. Keep the two columns separate when you compare them with the program output.”
+
+## 0:25–1:15 · Read the input as supplied
+
+*Show [Read the input as supplied](../../../assets/illustrations/c-workshop/score-series/outline-key-17-trace.svg) on @image1. Underline the first two numbers in the editor.*
+
+**Islam** “The left column runs from one to four. The next column starts with forty-two, exactly as I typed it. So this is the file order.”
+
+**Sammy** “Each successful read adds a structure at the next free position. The display loop visits those positions in order. It prints the row number first, followed by the number and title stored together in that row.”
+
+**Islam** “If I need to check the file against the original outline, wouldn't sorting it first make the comparison easier?”
+
+## 1:15–2:20 · Compare row and lesson
+
+*Show [Compare row and lesson](../../../assets/illustrations/c-workshop/score-series/outline-key-17-result.svg) on @image1. Compare the left column with the editor line numbers.*
+
+**Sammy** “It depends on which mistake you want to find. Imagine we sorted both files before checking the first two lines. What evidence would we lose?”
+
+**Islam** “We'd lose the change of order. I'd keep the file as I read it and sort a separate copy if I needed a different view.”
+
+**Sammy** “In a separate file move the last entry to the top. Change the input name and compile again. The first line should now show row one and lesson 50. Did the title travel with the number?”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/17-original-sheet.md) · [Previous episode](476-two-sleeves.md) · [Next episode](478-compare-the-label.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do I know I have the whole list?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do I know I have the whole list?
 
 **Episode 477** · Target 2:08 · Umicom office
@@ -86,3 +129,5 @@ Load [match-original-sheet-result.png](../../../assets/illustrations/office-vide
 **Adam.** We’d still have four. Give me a moment. I’ll put the lists side by side.
 
 [Work through the example](../../../start/computer-to-c/match-photos/17-original-sheet.md) · [Previous episode](476-two-sleeves.md) · [Next episode](478-compare-the-label.md) · [Opening series](index.md)
+
+-->

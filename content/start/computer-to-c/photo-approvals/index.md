@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/photo-approvals/index.md
 
 PURPOSE:
-Compare the printer’s reply with the photographer’s approved list.
+Teach file comparison exercises in C with worked examples and annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,53 @@ LICENCE:
 MIT
 -->
 
+# Compare two files of lesson titles
+
+Start with [the four entries from the outline](../match-photos/index.md). If a second file also has four rows, how do you tell whether it contains the same lessons? Compare by position, then by number.
+
+**Start here** · [Prepare the file comparison exercises](00-files.md) · [Read a reference and a second file](01-read-the-note.md)
+
+## Lessons and practice
+
+### Find the differences
+
+Check positions, then identify missing, changed and additional entries.
+
+| Lesson | Video script |
+| --- | --- |
+| [01. Read a reference and a second file](01-read-the-note.md) | [Episode 485](../../../videos/scripts/meet-umicom/485-read-the-note.md) |
+| [02. Count the positions that differ](02-compare-lists.md) | [Episode 486](../../../videos/scripts/meet-umicom/486-compare-lists.md) |
+| [03. Separate a missing lesson from a changed title](03-check-the-words.md) | [Episode 487](../../../videos/scripts/meet-umicom/487-check-the-words.md) |
+| [04. Look for entries found only in the second file](04-extra-prints.md) | [Episode 488](../../../videos/scripts/meet-umicom/488-extra-prints.md) |
+
+
+
+### Verify a saved sequence
+
+Count the changes, protect a previous list and reopen the saved order.
+
+| Lesson | Video script |
+| --- | --- |
+| [05. Return three counts from one comparison](05-approved-set.md) | [Episode 489](../../../videos/scripts/meet-umicom/489-approved-set.md) |
+| [06. Check the current list after a failed reload](06-last-good-list.md) | [Episode 490](../../../videos/scripts/meet-umicom/490-last-good-list.md) |
+| [07. Save a different order with the same titles](07-export-captions.md) | [Episode 491](../../../videos/scripts/meet-umicom/491-export-captions.md) |
+| [08. Reopen the saved list and check the requested order](08-verify-export.md) | [Episode 492](../../../videos/scripts/meet-umicom/492-verify-export.md) |
+
+[Keep a new order while checking the original titles](../../../simple-steps/review-the-printer-copy.md)
+
+## Check your understanding
+
+Which reference tells you whether a new file contains the requested order?
+
+[File and compiler reference](../../../wiki/photo-approvals.md) · [Continue with Test the course comparison functions](../caption-tests/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Compare the printer’s reply with the photographer’s approved list.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Checking a print order in C
 
 The photographer approved four pictures. The printer sent four back. One of them shows the right entrance on the wrong day. How can you tell?
@@ -59,3 +106,5 @@ Refuse an invalid replacement. Save the reply separately and check the order aft
 ## Check the comparison after a change
 
 [Write a test for a C function](../caption-tests/index.md).
+
+-->

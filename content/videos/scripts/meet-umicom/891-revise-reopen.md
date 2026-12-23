@@ -57,6 +57,8 @@ MIT
 
 ![PowerShell lists the saved values 72, 73 and 33, one per line.](../../../assets/illustrations/c-average/scores-save-after.png)
 
+*Compare the message in the terminal with the three lines in the saved file. Keep the original file for the next lesson.*
+
 **Sara.** The program says it saved the file. And the next command shows me what’s inside it.
 
 **Sammy.** Yes. Notice where we print that success message. After we’ve checked the writes and closed the file.
@@ -71,7 +73,7 @@ MIT
 
 **Sara.** What if I run it a second time?
 
-**Sammy.** We’ve asked for a new file. If one already exists, opening it this way should fail. Keep the first file. We’ll use it in the next program.
+**Sammy.** The x in the opening mode means we asked for a new file. A second run in this folder should stop at the open. Keep the first file with the three scores. We’ll use it next.
 
 [Work through the example](../../../start/visitor-revision-c/07-revise-reopen.md) · [Previous episode](890-revise-save.md) · [Next episode](892-revise-repeat.md) · [Series](index.md)
 
@@ -146,4 +148,8 @@ Stage the office conversation “If I close everything, can you check my work?�
 
 [Work through the example](../../../start/visitor-revision-c/07-revise-reopen.md) · [Previous episode](890-revise-save.md) · [Next episode](892-revise-repeat.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** We’ve asked for a new file. If one already exists, opening it this way should fail. Keep the first file. We’ll use it in the next program.
 -->

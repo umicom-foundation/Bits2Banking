@@ -29,11 +29,15 @@ Dividing by zero is invalid here. The function refuses the request before readin
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_mean/step-2.svg)
 
+**Does an empty input have a mean of zero?**
+
+There are no values to average. The function reports failure before division. That leaves the output untouched, which is different from successfully computing a numerical zero.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (n == 0) return 0;` in `check_mean.c`.
-3. Predict the result of this experiment. Follow the branch when n equals zero. Identify the first statement skipped.
+3. Follow the branch when n equals zero. Identify the first statement skipped.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -143,4 +147,8 @@ Now try setting the current total to four in another practice copy. Four agrees 
 
 [Previous](01-check-ready.md) · [Next](03-check-draft.md) · [Course contents](index.md) · [Office conversation 774](../../videos/scripts/meet-umicom/774-check-failure.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Follow the branch when n equals zero. Identify the first statement skipped.
 -->

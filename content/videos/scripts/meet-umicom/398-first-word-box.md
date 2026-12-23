@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/398-first-word-box.md
 
 PURPOSE:
-Stage the office conversation “Why has the yellow box moved?”
+Demonstrate the lesson with word-capacity.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why do seven letters need eight bytes?
+
+**Episode 398** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Count the occupied bytes
+
+*Islam and Sammy look at `word-capacity.c` on the office monitor.*
+
+**Islam** “Average has seven letters. I set aside seven places for it and the program rejects it. What have I overlooked?”
+
+**Sammy** “Write one letter of average in each box, starting at index zero. After the last e, mark the position where C needs the terminating zero. Count the boxes again, including that position.”
+
+## 0:25–1:15 · Count the eight bytes
+
+*Show [Count the eight bytes](../../../assets/illustrations/c-workshop/score-series/prompt-words-06-trace.svg) on @image1. Count the seven letters before revealing the last box.*
+
+**Islam** “I need an eighth box even though the word I see on the screen only has seven letters.”
+
+**Sammy** “strlen counts the bytes before the terminator. Here sizeof q.first gives the capacity of an actual array. The scanner rejects a word that would leave no room for its ending zero. It checks a temporary record before changing the result.”
+
+**Islam** “What if we simply take the first seven letters of averages and ignore the final s?”
+
+## 1:15–2:20 · Keep the last valid request
+
+*Show [Keep the last valid request](../../../assets/illustrations/c-workshop/score-series/prompt-words-06-result.svg) on @image1. Compare the rejected request with the retained first word.*
+
+**Sammy** “Read both words back. Dropping that letter would turn an invalid request into the name of a real variable in the average program. Would the reader know that happened?”
+
+**Islam** “No. I'd prefer the program to refuse it and keep the last valid request until I correct the spelling.”
+
+**Sammy** “Replace averages is with numbers three. The first word now fits. Expect a successful read and numbers in the last line. If you see the earlier word, check which call returned zero.”
+
+[Follow the written steps](../../../start/computer-to-c/two-words/06-first-word-box.md) · [Previous episode](397-two-different-words.md) · [Next episode](399-same-photo-trap.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why has the yellow box moved?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why has the yellow box moved?
 
 **Episode 398** · Target 2:10 · Umicom office
@@ -90,3 +133,5 @@ Load [pair-first-word-box-result.png](../../../assets/illustrations/office-video
 **Adam.** Good. I was beginning to run out of envelopes.
 
 [Work through the example](../../../start/computer-to-c/two-words/06-first-word-box.md) · [Previous episode](397-two-different-words.md) · [Next episode](399-same-photo-trap.md) · [Opening series](index.md)
+
+-->

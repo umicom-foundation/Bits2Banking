@@ -37,21 +37,25 @@ MIT
     gtk_window_present(GTK_WINDOW(win));
 ~~~
 
-**Sammy** “Open the window with the value at 72. Click the plus control once, then the minus control once. Look below the control after each click.”
+**Islam** “Why would the number be visible but the label underneath be empty?”
+
+**Sammy** “The label starts empty. If you connect after setting the initial value, the earlier change has already happened. The next change gives the callback its first chance to fill the label.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Move the initial value assignment just before the connection. Inspect the window before touching the control.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the number control and the result label visible together. Point to the signal connection before changing the control.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The button shows 72 but the initially empty label has missed the change. Restore the original order.”
 
-**Sammy** “Here’s a question for the next step. Why read from the control again?”
+*Next question on @image1 · Why read from the control again?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/04-quantity-note.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-review-c/04-quantity-note.md) on screen.*
+
+[Work through the example](../../../start/visitor-review-c/04-quantity-note.md) · [Previous episode](687-limit-buttons.md) · [Next episode](689-group-total.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -112,4 +116,14 @@ Stage the office conversation “Who tells the window that the number changed?�
 
 [Work through the example](../../../start/visitor-review-c/04-quantity-note.md) · [Previous episode](687-limit-buttons.md) · [Next episode](689-group-total.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Open the window with the value at 72. Click the plus control once, then the minus control once. Look below the control after each click.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/04-quantity-note.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why read from the control again?”
 -->

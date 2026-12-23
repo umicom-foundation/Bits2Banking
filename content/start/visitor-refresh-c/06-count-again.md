@@ -29,11 +29,15 @@ The last connection argument becomes callback data.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/refresh_score/step-6.svg)
 
+**What does data point to when this function runs?**
+
+Go back to the last argument in the connection. We passed the label there. Inside the callback we use the GTK label cast to access that same object.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `gtk_label_set_text(GTK_LABEL(data), "Score: 72");` in `refresh_score.c`.
-3. Predict the result of this experiment. Match label in the connection to data in show.
+3. Match label in the connection to data in show.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -153,4 +157,8 @@ Change Mona's quantity to `0` and save. Click Reload. Expect a warning, even tho
 
 [Previous](05-check-name-lines.md) · [Next](07-repeat-filter.md) · [Course contents](index.md) · [Office conversation 634](../../videos/scripts/meet-umicom/634-count-again.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Match label in the connection to data in show.
 -->

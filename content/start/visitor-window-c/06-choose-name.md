@@ -29,11 +29,15 @@ A label displays the string passed to its constructor.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_score/step-6.svg)
 
+**Will the label lose its text when the function returns?**
+
+The character array belongs to this function. GTK takes a copy of the label text. Once the function returns the label can still display that copy.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `GtkWidget *label = gtk_label_new(text);` in `show_score.c`.
-3. Predict the result of this experiment. Change Score to Value in the format.
+3. Change Score to Value in the format.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -131,4 +135,8 @@ Search for `Noor` and open the one result. Then replace it with `Sara`. Both que
 
 [Previous](05-live-results.md) · [Next](07-check-display.md) · [Course contents](index.md) · [Office conversation 626](../../videos/scripts/meet-umicom/626-choose-name.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change Score to Value in the format.
 -->

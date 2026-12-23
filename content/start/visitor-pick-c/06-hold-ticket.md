@@ -29,11 +29,15 @@ GTK reserves a special value for the absence of a selection. Check for it before
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/select_index/step-6.svg)
 
+**Is zero the code for no selection?**
+
+Zero is the position of the first item. GTK reserves a separate value for an invalid position. Handle that value before trying to display an index.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `if (pos == GTK_INVALID_LIST_POSITION) {` in `select_index.c`.
-3. Predict the result of this experiment. Use a list containing only the final NULL in a separate build.
+3. Use a list containing only the final NULL in a separate build.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -211,4 +215,8 @@ Choose the first ticket and review it. Cancel, then select the second ticket. Ch
 
 [Previous](05-reverse-slips.md) · [Next](07-try-extra.md) · [Course contents](index.md) · [Office conversation 714](../../videos/scripts/meet-umicom/714-hold-ticket.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use a list containing only the final NULL in a separate build.
 -->

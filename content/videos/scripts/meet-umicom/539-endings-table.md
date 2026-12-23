@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/539-endings-table.md
 
 PURPOSE:
-Stage the office conversation “Can I keep the rule for line endings in one place?”
+Demonstrate the lesson with check-title-ending.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What should stay the same when the line ending changes?
+
+**Episode 539** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Compare the three rows
+
+*Adam and Sammy look at `check-title-ending.c` on the office monitor.*
+
+**Adam** “I see three zeros on the screen. I thought the first two were supposed to be ones because they have a line ending.”
+
+**Sammy** “You're reading the test results. Let's go back to the table. The last number in each row is what we expect the reader to tell us about the ending. Read those numbers first.”
+
+## 0:25–1:15 · Separate text from its ending
+
+*Show [Separate text from its ending](../../../assets/illustrations/c-workshop/score-series/reader-check-11-trace.svg) on @image1. Keep the shared title in view while changing only the ending.*
+
+**Adam** “One for a newline, one for a carriage return and newline together, then zero for the title on its own.”
+
+**Sammy** “Exactly. For each of those we're asking whether we got the right text and the right answer about the ending. We also try one more read. Why would we do that?”
+
+**Adam** “To make sure there's nothing else in the file. If I added another newline I'd have a blank line after the title.”
+
+## 1:15–2:20 · Run all three cases
+
+*Show [Run all three cases](../../../assets/illustrations/c-workshop/score-series/reader-check-11-result.svg) on @image1. Distinguish the ending flag from the status of each test.*
+
+**Sammy** “Right. The first line could still have the correct length and spelling. We need that extra read to notice the blank line. Now change the last flag from zero to one. Leave the text alone.”
+
+**Adam** “The first two should still agree. The last row expects an ending we didn't put in the file. Now I should see a one beside No ending.”
+
+**Sammy** “Run it and look at the status for the whole program as well. A later successful check mustn't hide an earlier failure.”
+
+[Follow the written steps](../../../start/computer-to-c/line-tests/11-endings-table.md) · [Previous episode](538-far-column.md) · [Next episode](540-proof-suite.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I keep the rule for line endings in one place?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I keep the rule for line endings in one place?
 
 **Episode 539** · Target 2:10 · Umicom office
@@ -92,3 +135,5 @@ Load [checks-endings-table-result.png](../../../assets/illustrations/office-vide
 **Islam.** Nice try. I’ll fix that third one before I go.
 
 [Work through the example](../../../start/computer-to-c/line-tests/11-endings-table.md) · [Previous episode](538-far-column.md) · [Next episode](540-proof-suite.md) · [Opening series](index.md)
+
+-->

@@ -37,21 +37,25 @@ MIT
         puts("Missing");
 ~~~
 
-**Sammy** “Find the letters o and r together in hello, world. Read from that o to the end and then read only the matched letters.”
+**Islam** “Why check the pointer before doing the subtraction?”
+
+**Sammy** “If the search fails there’s no position in the array to subtract from. The branch handles that case before any calculation. Uppercase and lowercase letters compare differently here.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Try OR in uppercase.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the bytes in the original text. Put the key underneath and mark the first complete match, if one exists.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Missing appears before any subtraction.”
 
-**Sammy** “Here’s a question for the next step. How is the position calculated?”
+*Next question on @image1 · How is the position calculated?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/04-mark-name.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-search-c/04-mark-name.md) on screen.*
+
+[Work through the example](../../../start/visitor-search-c/04-mark-name.md) · [Previous episode](599-name-offset.md) · [Next episode](601-case-copy.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “I only asked for three letters. Why did it prin
 
 [Work through the example](../../../start/visitor-search-c/04-mark-name.md) · [Previous episode](599-name-offset.md) · [Next episode](601-case-copy.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Find the letters o and r together in hello, world. Read from that o to the end and then read only the matched letters.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/04-mark-name.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How is the position calculated?”
 -->

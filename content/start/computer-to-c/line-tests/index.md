@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/line-tests/index.md
 
 PURPOSE:
-Check comparison results against predictions made before running a program.
+Teach comparison test exercises in C with worked examples and annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,66 @@ LICENCE:
 MIT
 -->
 
+# Test a file comparison in C
+
+Take a result you can check on paper and turn it into a C test. Start with one change to the title of lesson 43. Then check the [line reader](../long-lines/index.md) with blank lines, long titles and three ways a file can end.
+
+**Start here** · [Prepare the comparison test exercises](00-files.md) · [Test a difference you expect](01-expected-change.md)
+
+## Lessons and practice
+
+### Predict before testing
+
+Check a changed letter, an exact column and the first few reads of a file.
+
+| Lesson | Video script |
+| --- | --- |
+| [01. Test a difference you expect](01-expected-change.md) | [Episode 529](../../../videos/scripts/meet-umicom/529-expected-change.md) |
+| [02. Check the exact byte column](02-check-the-column.md) | [Episode 530](../../../videos/scripts/meet-umicom/530-check-the-column.md) |
+| [03. Test empty input and a blank line](03-blank-against-empty.md) | [Episode 531](../../../videos/scripts/meet-umicom/531-blank-against-empty.md) |
+| [04. Read the title after a blank line](04-after-the-gap.md) | [Episode 532](../../../videos/scripts/meet-umicom/532-after-the-gap.md) |
+
+
+
+### Check one condition at a time
+
+Change the order of the strings and test spaces, tabs and an embedded zero.
+
+| Lesson | Video script |
+| --- | --- |
+| [05. Put expected results in a table](05-proof-expectations.md) | [Episode 533](../../../videos/scripts/meet-umicom/533-proof-expectations.md) |
+| [06. Reverse the order of the strings](06-reverse-the-proof.md) | [Episode 534](../../../videos/scripts/meet-umicom/534-reverse-the-proof.md) |
+| [07. Compare a tab with a space](07-tab-at-the-desk.md) | [Episode 535](../../../videos/scripts/meet-umicom/535-tab-at-the-desk.md) |
+| [08. Put a zero byte inside the input](08-inside-the-string.md) | [Episode 536](../../../videos/scripts/meet-umicom/536-inside-the-string.md) |
+
+
+
+### Keep the cases you need
+
+Check a later match, a long title and the ending before bringing named checks together.
+
+| Lesson | Video script |
+| --- | --- |
+| [09. Keep checking after a difference](09-read-past-a-change.md) | [Episode 537](../../../videos/scripts/meet-umicom/537-read-past-a-change.md) |
+| [10. Check a change at column 74](10-far-column.md) | [Episode 538](../../../videos/scripts/meet-umicom/538-far-column.md) |
+| [11. Test three ways a line can end](11-endings-table.md) | [Episode 539](../../../videos/scripts/meet-umicom/539-endings-table.md) |
+| [12. Run seven named regression checks](12-proof-suite.md) | [Episode 540](../../../videos/scripts/meet-umicom/540-proof-suite.md) |
+
+[Add a regression check for a trailing space](../../../simple-steps/add-a-proof-check.md)
+
+## Check your understanding
+
+If both orders give the same answer, what else do you need to check before accepting it?
+
+[File and compiler reference](../../../wiki/line-tests.md) · [Continue with Find an extra line in a C course outline](../align-lines/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Check comparison results against predictions made before running a program.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Testing a file comparison in C
 
 Adam points to the word Left on the sign for the lift. It has a tick beside it. The sign is wrong. So what earned the tick?
@@ -65,3 +125,5 @@ Decide what to report when two problems occur together. Prepare a long line, che
 ## Can one added caption explain three differences?
 
 [Finding an extra line in C](../align-lines/index.md).
+
+-->

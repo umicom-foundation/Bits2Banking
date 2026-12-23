@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/242-both-edges.md
 
 PURPOSE:
-Stage the office conversation “Where does the lift section finish?”
+Show how to return the whole range of matches with matching-calls.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does the loop stop before index two?
+
+**Episode 242** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Change one decision on equality
+
+*Sara and Sammy look at `matching-calls.c` on the office monitor.*
+
+**Sara** “Sammy, that bracket on the right looks different from the one on the left. When you write zero to two, do you mean two entries or three?”
+
+**Sammy** “Let's read the result together. The square bracket means start at zero. The round bracket tells us to stop before two. Which indexes do we use?”
+
+## 0:25–1:15 · Mark the two boundaries
+
+*Show [Mark the two boundaries](../../../assets/illustrations/c-workshop/score-series/grow-46-trace.svg) on @image1. Stop at the left edge of the first different name.*
+
+**Sara** “Zero and one. That gives me both printf calls. How did you know where to put the second bracket?”
+
+**Sammy** “Have a look at what happens when we find an equal name. The first search looks for the earliest place it could appear. For the other end, we move past every equal name.”
+
+**Sara** “So the second search lands at the first name that comes after printf. That's scanf at index two. And the loop says less than end.”
+
+## 1:15–2:20 · Read every call number
+
+*Show [Read every call number](../../../assets/illustrations/c-workshop/score-series/grow-46-result.svg) on @image1. Read the two original numbers and calculate the count.*
+
+**Sammy** “Exactly. What would happen if I put less than or equal to end in that loop? Try tracing it on the screen without changing the program.”
+
+**Sara** “We'd include scanf as well. If I asked for scanf on its own, the end would be three. We'd try to read something outside the array.”
+
+**Sammy** “That's right. Keep the strict comparison. Now ask for puts. Both searches should give you the same position. Look at the loop and work out why it prints no call numbers.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/46-both-edges.md) · [Previous episode](241-left-edge.md) · [Next episode](243-check-captions.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where does the lift section finish?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where does the lift section finish?
 
 **Episode 242** · Target 2:12 · Umicom office
@@ -88,3 +131,5 @@ Load [album-both-edges-result.png](../../../assets/illustrations/office-video/al
 **Islam.** So I get zero matches. I’d better check which edition the visitor has before I send him anywhere.
 
 [Work through the example](../../../start/computer-to-c/growing/46-both-edges.md) · [Previous episode](241-left-edge.md) · [Next episode](243-check-captions.md) · [Opening series](index.md)
+
+-->

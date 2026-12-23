@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/390-verify-highlights.md
 
 PURPOSE:
-Stage the office conversation “Are the brackets around the right word?”
+Demonstrate the lesson with check-offsets.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can the count be right and the highlight wrong?
+
+**Episode 390** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Predict a position for each name
+
+*Adam and Sammy look at `check-offsets.c` on the office monitor.*
+
+**Adam** “The search found both names, but I think the brackets start one letter too soon on output. Our last check said the count was right.”
+
+**Sammy** “Write input, output and prompt on separate lines. Look for put and count the bytes before the p in each successful match. Use minus one in this test table when there's no match.”
+
+## 0:25–1:15 · Mark the start of put
+
+*Show [Mark the start of put](../../../assets/illustrations/c-workshop/score-series/fragment-38-trace.svg) on @image1. Align the p in each name with its offset.*
+
+**Adam** “Two bytes before the p in input. Three before it in output. Prompt has a p but doesn't have all three letters in order.”
+
+**Sammy** “A successful strstr gives a pointer into the same string. Only then do we subtract the start address. The small offsets in this fixed example fit in an int. The other branch supplies the special value minus one.”
+
+**Adam** “Why use minus one here? Wouldn't zero be easier to remember when there's no match?”
+
+## 1:15–2:20 · Check the offsets
+
+*Show [Check the offsets](../../../assets/illustrations/c-workshop/score-series/fragment-38-result.svg) on @image1. Read minus one as no match, never as an array index.*
+
+**Sammy** “Imagine the search starts at the very first letter of a name. How many bytes are there before that letter? We need to keep that answer available for a successful search.”
+
+**Adam** “Zero. Minus one is a separate result for this test. I mustn't use that value to read a character from the array.”
+
+**Sammy** “Change the expected position for output from three to two. The printed positions should stay the same but the program should return one. Restore three and check the status again. A count alone wouldn't catch that error.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/38-verify-highlights.md) · [Previous episode](389-count-the-replies.md) · [Next episode](391-two-readers.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Are the brackets around the right word?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Are the brackets around the right word?
 
 **Episode 390** · Target 2:08 · Umicom office
@@ -88,3 +131,5 @@ Load [find-verify-highlights-result.png](../../../assets/illustrations/office-vi
 **Sammy.** I think you’ve just saved me a few more printouts.
 
 [Work through the example](../../../start/computer-to-c/partial-names/38-verify-highlights.md) · [Previous episode](389-count-the-replies.md) · [Next episode](391-two-readers.md) · [Opening series](index.md)
+
+-->

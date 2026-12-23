@@ -29,11 +29,15 @@ static int total(const int values[], size_t length)
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/trace_sum/step-1.svg)
 
+**Why type break before I type run?**
+
+The first command tells the debugger where you want it to pause. The second starts the program. Look for the source line in the function and wait for the debugger prompt before typing again.
+
 ## Try it
 
 1. Start from the debugger position shown in the previous step. For the first step, start GDB with the compiled program.
 2. Find `static int total(const int values[], size_t length)` in `trace_sum.c`.
-3. Predict the result of this experiment. At the GDB prompt enter break total and then run, on separate lines.
+3. At the GDB prompt enter break total and then run, on separate lines.
 4. Keep GDB open between steps.
 
 ## Check your reasoning
@@ -124,4 +128,8 @@ Change only `ready` from 2 to 1 in a practice copy. For this experiment the corr
 
 [Previous](00-practice.md) · [Next](02-queue-arguments.md) · [Course contents](index.md) · [Office conversation 805](../../videos/scripts/meet-umicom/805-queue-count.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. At the GDB prompt enter break total and then run, on separate lines.
 -->

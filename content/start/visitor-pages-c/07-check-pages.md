@@ -29,11 +29,15 @@ The local counter starts at zero. Adding the offset places it in the original ar
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/array_slice/step-7.svg)
 
+**Where does the one in the second iteration come from?**
+
+The loop counter starts at zero for each slice. To find the position in the original array, add that local counter to the starting index once.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("%zu %d\n", start + i, a[start + i]);` in `array_slice.c`.
-3. Predict the result of this experiment. Trace the second iteration from start 3.
+3. Trace the second iteration from start 3.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -158,4 +162,8 @@ Take the case of seven names and width three. Write the forward starts, then the
 
 [Previous](06-page-ticket.md) · [Next](08-browse-pages.md) · [Course contents](index.md) · [Office conversation 659](../../videos/scripts/meet-umicom/659-check-pages.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the second iteration from start 3.
 -->

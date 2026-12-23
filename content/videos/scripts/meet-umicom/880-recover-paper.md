@@ -55,6 +55,8 @@ MIT
 
 ![The input function stores a, b and c. The program calculates d and average.](../../../assets/illustrations/c-average/average-variables-after.png)
 
+*Leave the declaration visible. Mark a name only when it receives its first value.*
+
 **Adam.** I can see where the first three come from. What am I going to put in D?
 
 **Sammy.** Have a look just below the input check. What’s on the right of the equals sign?
@@ -73,7 +75,7 @@ MIT
 
 **Adam.** The sum. We haven’t worked out the average yet.
 
-**Sammy.** Exactly. Declaring a variable and giving it a value are two different steps.
+**Sammy.** Find the line that first writes each value. The declaration gives us all five names, but it takes three separate stages to supply their numbers.
 
 [Work through the example](../../../start/visitor-recovery-c/04-recover-paper.md) · [Previous episode](879-recover-where.md) · [Next episode](881-recover-count.md) · [Series](index.md)
 
@@ -146,4 +148,8 @@ Stage the office conversation “Who isn’t on this list?”
 
 [Work through the example](../../../start/visitor-recovery-c/04-recover-paper.md) · [Previous episode](879-recover-where.md) · [Next episode](881-recover-count.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** Exactly. Declaring a variable and giving it a value are two different steps.
 -->

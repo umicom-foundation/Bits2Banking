@@ -61,6 +61,8 @@ MIT
 
 ![Each successful input increases the count by one. The totals are 72, 145 and 178.](../../../assets/illustrations/c-average/scores-repeat-after.png)
 
+*Mark each successful read before updating either the running total or the count.*
+
 **Sammy.** Right. We go back and check the condition again. Type seventy-three this time.
 
 **Adam.** Total is a hundred and forty-five. Count is two.
@@ -81,7 +83,7 @@ MIT
 
 **Adam.** No. We’d leave before we got there.
 
-**Sammy.** That’s right. We only count a number after we’ve read it.
+**Sammy.** Right. Go back to the second pass. The total is a hundred and forty-five. We ask for number three, but the count stays at two until we read it successfully.
 
 [Work through the example](../../../start/visitor-revision-c/03-revise-agree.md) · [Previous episode](886-revise-draft.md) · [Next episode](888-revise-limits.md) · [Series](index.md)
 
@@ -156,4 +158,8 @@ Stage the office conversation “Who wrote three on this note?”
 
 [Work through the example](../../../start/visitor-revision-c/03-revise-agree.md) · [Previous episode](886-revise-draft.md) · [Next episode](888-revise-limits.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** That’s right. We only count a number after we’ve read it.
 -->

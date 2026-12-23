@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/282-ask-for-photo.md
 
 PURPOSE:
-Stage the office conversation “Can I try the number again without starting over?”
+Show how to choose a source line at the keyboard with read-line-number.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What happens between pressing Enter and seeing the statement?
+
+**Episode 282** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read, check and display
+
+*Islam and Sammy look at `read-line-number.c` on the office monitor.*
+
+**Islam** “Sammy, can I type the number myself now? I'd like to see what the program actually receives when I press Enter.”
+
+**Sammy** “Go ahead. Type one and then zero. Before you press Enter, look at those two keys. The reader will give us two characters. Which part turns them into a number?”
+
+## 0:25–1:15 · Follow the input
+
+*Show [Follow the input](../../../assets/illustrations/c-workshop/score-series/mark-10-trace.svg) on @image1. Point to the input characters and then the converted number.*
+
+**Islam** “The function we just used to check the digits. So the text is ten, the number is ten, and we need the row with index nine.”
+
+**Sammy** “Right. Press Enter. There you are. Compare that division with the one in the original file. Now run the command again and put an x after the zero.”
+
+**Islam** “This time I get Invalid line. It hasn't displayed the addition or the division. What if I want a line that's actually empty?”
+
+## 1:15–2:20 · Check the two runs
+
+*Show [Check the two runs](../../../assets/illustrations/c-workshop/score-series/mark-10-result.svg) on @image1. Read the two prompts and compare the replies.*
+
+**Sammy** “Let's try line two. It's the blank line just after the include. Look carefully at what appears on the left before you decide whether we've found anything.”
+
+**Islam** “There's a two and a colon. There's nothing after it. If I just press Enter without typing two, would I get the same thing?”
+
+**Sammy** “No. Two asks for a real row that happens to contain no text. Pressing Enter on its own gives us no number at all. Try both while you've got the two results side by side.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/10-ask-for-photo.md) · [Previous episode](281-whole-number.md) · [Next episode](283-saved-order.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I try the number again without starting over?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I try the number again without starting over?
 
 **Episode 282** · Target 2:08 · Umicom office
@@ -90,3 +133,5 @@ Load [bookmark-ask-for-photo-result.png](../../../assets/illustrations/office-vi
 **Islam.** That’s useful. I’ve got another caller waiting with the smaller guide.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/10-ask-for-photo.md) · [Previous episode](281-whole-number.md) · [Next episode](283-saved-order.md) · [Opening series](index.md)
+
+-->

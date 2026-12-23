@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/478-compare-the-label.md
 
 PURPOSE:
-Stage the office conversation “What if the two lists have the same length but a different order?”
+Demonstrate the lesson with check-outline-row.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can a valid number have the wrong title?
+
+**Episode 478** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Check the pair together
+
+*Adam and Sammy look at `check-outline-row.c` on the office monitor.*
+
+**Adam** “I've got two lines beginning with forty-one. Each has a real title from the course. If I can read both lines, how do I tell which one is right?”
+
+**Sammy** “Read 41. The while Loop and 41. The for Loop as separate candidates. Look up 41 in the outline. Keep the reference title in front of you while you compare each candidate with it.”
+
+## 0:25–1:15 · Compare with one reference
+
+*Show [Compare with one reference](../../../assets/illustrations/c-workshop/score-series/outline-key-18-trace.svg) on @image1. Keep the reference title visible while changing the candidate.*
+
+**Adam** “The first candidate matches. The second title belongs to forty-two. Both lines have sensible punctuation and the same number of fields.”
+
+**Sammy** “The parser checks whether a line can be read. The lookup finds the expected entry by number. Only when that entry exists does the program compare the two complete titles. A zero from strcmp means the strings agree.”
+
+**Adam** “The string comparison gives zero when the words match. Why does the first line of our program print one?”
+
+## 1:15–2:20 · Compare both candidates
+
+*Show [Compare both candidates](../../../assets/illustrations/c-workshop/score-series/outline-key-18-result.svg) on @image1. Read the matching number and differing word aloud.*
+
+**Sammy** “Look at the exclamation mark before the comparison. What does logical negation do to a zero result? Now check what we asked the variable called same to mean.”
+
+**Adam** “It turns zero into one. We're printing the answer to whether the titles agree, instead of printing the comparison result directly.”
+
+**Sammy** “Change the number on the second candidate to 42. The title now belongs to that number. Check for two ones in the output. Then try 49 and find the condition that prevents the program reading a missing title.”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/18-compare-the-label.md) · [Previous episode](477-original-sheet.md) · [Next episode](479-check-the-set.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if the two lists have the same length but a different order?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if the two lists have the same length but a different order?
 
 **Episode 478** · Target 2:11 · Umicom office
@@ -90,3 +133,5 @@ Load [match-compare-the-label-result.png](../../../assets/illustrations/office-v
 **Sammy.** Of course. Just let me finish matching the photographs first.
 
 [Work through the example](../../../start/computer-to-c/match-photos/18-compare-the-label.md) · [Previous episode](477-original-sheet.md) · [Next episode](479-check-the-set.md) · [Opening series](index.md)
+
+-->

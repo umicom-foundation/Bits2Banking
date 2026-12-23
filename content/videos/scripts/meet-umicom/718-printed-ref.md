@@ -37,21 +37,25 @@ MIT
     size_t count = sizeof rows / sizeof rows[0];
 ~~~
 
-**Sammy** “Read the bottom row from left to right. It should be 2, 0, 1.”
+**Adam** “Will a row that moves to the end get a new index field?”
+
+**Sammy** “Follow the braces around that row. Both integers move together. The loop’s position changes as it prints the sorted array, while the saved index inside each row stays the same.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Read the initialisers from left to right. Locate index 1 after sorting.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep each score beside its original index when moving the rows. Show the saved index and the current position in different columns.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “It travels with 73 to the last row.”
 
-**Sammy** “Here’s a question for the next step. How many objects does qsort see?”
+*Next question on @image1 · How many objects does qsort see?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/02-printed-ref.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-reference-c/02-printed-ref.md) on screen.*
+
+[Work through the example](../../../start/visitor-reference-c/02-printed-ref.md) · [Previous episode](717-moving-slip.md) · [Next episode](719-reference-shape.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “What should move with the visitor’s name?”
 
 [Work through the example](../../../start/visitor-reference-c/02-printed-ref.md) · [Previous episode](717-moving-slip.md) · [Next episode](719-reference-shape.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Read the bottom row from left to right. It should be 2, 0, 1.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/02-printed-ref.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How many objects does qsort see?”
 -->

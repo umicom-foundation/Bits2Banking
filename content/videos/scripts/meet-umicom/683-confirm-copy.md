@@ -37,21 +37,25 @@ MIT
     puts(ok ? "Saved table.txt" : "Write failed");
 ~~~
 
-**Sammy** “Launch the program from an empty practice folder. Open the saved file in a plain text editor. Match the first number on each line to a position in the array.”
+**Islam** “How can a write appear to succeed and the close fail?”
+
+**Sammy** “Some text may be held in a buffer. Closing the stream can be the point where a problem sending that text is reported. A failed close must still change the result.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Find both places where ok can become zero.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the working folder and the terminal together. Keep the first file intact. Use a fresh folder whenever the exercise calls for a new file.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Either a write failure or a close failure prevents a success message.”
 
-**Sammy** “Here’s a question for the next step. Does the exit status agree with the message?”
+*Next question on @image1 · Does the exit status agree with the message?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/07-confirm-copy.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-save-c/07-confirm-copy.md) on screen.*
+
+[Work through the example](../../../start/visitor-save-c/07-confirm-copy.md) · [Previous episode](682-compare-slips.md) · [Next episode](684-verify-copy.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “What should happen if I press Enter by mistake?
 
 [Work through the example](../../../start/visitor-save-c/07-confirm-copy.md) · [Previous episode](682-compare-slips.md) · [Next episode](684-verify-copy.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Launch the program from an empty practice folder. Open the saved file in a plain text editor. Match the first number on each line to a position in the array.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/07-confirm-copy.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does the exit status agree with the message?”
 -->

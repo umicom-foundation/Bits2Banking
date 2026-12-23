@@ -37,21 +37,25 @@ MIT
     while (lo < hi) {
 ~~~
 
-**Sammy** “The probes visit indices 3, 5 and 4.”
+**Adam** “Isn’t the last index six?”
+
+**Sammy** “It is. The upper bound marks the first position outside the search. Subtract the lower bound from it and you get exactly how many positions remain.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Write down the initial legal indices.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use one row for the sorted array and another for the indices. Mark the excluded upper bound just beyond the remaining candidates.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “They run from zero to six.”
 
-**Sammy** “Here’s a question for the next step. Which value is checked first?”
+*Next question on @image1 · Which value is checked first?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/02-check-order.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-index-c/02-check-order.md) on screen.*
+
+[Work through the example](../../../start/visitor-index-c/02-check-order.md) · [Previous episode](637-count-lookups.md) · [Next episode](639-halve-list.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Can I skip half a list without missing somebody
 
 [Work through the example](../../../start/visitor-index-c/02-check-order.md) · [Previous episode](637-count-lookups.md) · [Next episode](639-halve-list.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The probes visit indices 3, 5 and 4.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/02-check-order.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which value is checked first?”
 -->

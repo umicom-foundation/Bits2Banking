@@ -29,16 +29,28 @@ The counter starts at zero. Adding one for display gives the question a number w
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-2.svg)
 
+**Will adding one move me to the next space?**
+
+Read the expression again. It supplies a value to printf. There’s no assignment to count here. After the call, count is still zero and the next free position is still zero.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Score %zu: ", count + 1);` in `read_scores.c`.
-3. Predict the result of this experiment. Compare the first prompt with the initial count.
+3. Compare the first prompt with the initial count.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
 
 The screen says Score 1 while the count is zero.
+
+**And when I see Score 2, which space should I be looking at?**
+
+One answer has been accepted. The next free position is `scores[1]`. Only the displayed question adds one to that count.
+
+~~~text
+count = 1      prompt = Score 2      next = scores[1]
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 558](../../videos/scripts/meet-umicom/558-read-keys.md)
 
@@ -124,4 +136,8 @@ Run again and type `BC` before pressing Enter. The second reply changes to `Read
 
 [Previous](01-name-preview.md) · [Next](03-badge-word.md) · [Course contents](index.md) · [Office conversation 558](../../videos/scripts/meet-umicom/558-read-keys.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Compare the first prompt with the initial count.
 -->

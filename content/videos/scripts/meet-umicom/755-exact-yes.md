@@ -37,21 +37,25 @@ MIT
         puts("Index out of range");
 ~~~
 
-**Sammy** “Run the program with 1. Draw three boxes with indices 0, 1 and 2. Mark the box selected by the converted number.”
+**Islam** “Why is the comparison greater than or equal to the count?”
+
+**Sammy** “The count tells us how many elements exist. The last valid index is one less. Equality already puts us just outside the array.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Compare arguments 2 and 3.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the exact command line visible. Trace the argument through conversion and bounds checks before highlighting any array element.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “2 selects 33. 3 reports Index out of range.”
 
-**Sammy** “Here’s a question for the next step. When do we read an element?”
+*Next question on @image1 · When do we read an element?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/07-exact-yes.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-confirm-c/07-exact-yes.md) on screen.*
+
+[Work through the example](../../../start/visitor-confirm-c/07-exact-yes.md) · [Previous episode](754-read-conflict.md) · [Next episode](756-confirm-phone.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “What if I say yes, but wait?”
 
 [Work through the example](../../../start/visitor-confirm-c/07-exact-yes.md) · [Previous episode](754-read-conflict.md) · [Next episode](756-confirm-phone.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Run the program with 1. Draw three boxes with indices 0, 1 and 2. Mark the box selected by the converted number.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/07-exact-yes.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. When do we read an element?”
 -->

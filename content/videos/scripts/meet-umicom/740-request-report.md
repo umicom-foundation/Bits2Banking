@@ -37,13 +37,15 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “The first pair is equal. The next pair is 73 and 33.”
+**Adam** “How can I tell a difference at the end from a shorter row?”
+
+**Sammy** “At a difference there are still two elements to read. At the end of a shared prefix one length has been reached. Look at both bounds before inspecting the final pair.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Set b to 72, 73, 73 and restore the original call.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, line up the arrays by position. Mark the end of each row and stop at the first mismatch or exhausted input.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the program reports equality, check whether it compares every position or just the totals.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/08-request-report.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-compare-c/08-request-report.md) on screen.*
+
+[Work through the example](../../../start/visitor-compare-c/08-request-report.md) · [Previous episode](739-account-for-all.md) · [Next episode](741-note-three.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,12 @@ Stage the office conversation “What would you leave for the next person at the
 
 [Next episode · Five altogether or five more?](741-note-three.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first pair is equal. The next pair is 73 and 33.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/08-request-report.md) on screen.*
 -->

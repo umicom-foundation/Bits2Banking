@@ -29,11 +29,15 @@ The call that checks order is independent of the count loop. Both results are av
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/verify_order/step-7.svg)
 
+**Can I tell whether the result has two different problems?**
+
+The order check runs in its own statement after the count comparisons. Read the two printed answers separately. A failure in one doesn’t hide a failure in the other.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int sorted = ordered(output, m);` in `verify_order.c`.
-3. Predict the result of this experiment. Change the original output to start with 10, 5, 10. Keep the remaining four entries.
+3. Change the original output to start with 10, 5, 10. Keep the remaining four entries.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -142,4 +146,8 @@ Try `swapped.txt`. The references are in the original order. Why does the progra
 
 [Previous](06-proof-first.md) · [Next](08-proof-mode.md) · [Course contents](index.md) · [Office conversation 795](../../videos/scripts/meet-umicom/795-proof-position.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change the original output to start with 10, 5, 10. Keep the remaining four entries.
 -->

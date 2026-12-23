@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/bookmarks/00-files.md
 
 PURPOSE:
-Prepare the practice folder, source listings and sample guides for finding bookmarked prints.
+Show how to set up a working folder and reproduce each listing, bookmark and sequence of line requests.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,289 @@ LICENCE:
 MIT
 -->
 
+# Set up a folder for the source bookmark exercises
+
+The first program shows the same two lines of C before and after a blank line is inserted. All you need for that exercise is a text editor, a terminal and a C compiler. Later we will open two complete listings of [the program that calculates an average](../growing/33-reception.md).
+
+## 1. Find your compiler
+
+On Windows press the Windows key, type PowerShell and open PowerShell. On Linux open a terminal running Bash.
+
+![Find PowerShell using Windows Search](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg)
+
+Type `gcc --version` and press Enter. Look for a version number in the first line. If Windows cannot find the command, follow [Find GCC in PowerShell](../../first-workspace/02-find-gcc.md). It shows the error and how to check the location of the compiler. If you use Linux, check that the GCC package is installed. Continue in the terminal where the version command worked.
+
+## 2. Make a separate folder
+
+Start in a directory where you can save files. Use the commands for your terminal. If the folder exists, choose another name and use it in both commands.
+
+**PowerShell on Windows**
+
+```powershell
+New-Item -ItemType Directory -Name c-bookmarks
+Set-Location -LiteralPath c-bookmarks
+```
+
+**Bash on Linux**
+
+```bash
+mkdir c-bookmarks
+cd c-bookmarks
+```
+
+## 3. Save the first program
+
+Main program · [shifted-statement.c](../../../labs/native/score-series/shifted-statement.c)
+
+1. Open a blank document in a plain text editor. The screenshots below show the editor used for the average example.
+2. Open the [first lesson](01-wrong-bookmark.md) and copy the C listing, starting with the include line. Leave out the line numbers and the terminal commands.
+3. Choose **Save As**. Choose the folder you made above. If you use Notepad, choose **All files** and enter `shifted-statement.c`.
+
+![A blank document ready for the first lines of C](../../../assets/screenshots/c-average-empty-editor.png)
+
+Use the editor’s Open command to check the file. For this lesson open `shifted-statement.c`.
+
+![The Open command in the text editor](../../../assets/screenshots/c-average-open-command.png)
+
+**PowerShell on Windows**
+
+```powershell
+Get-ChildItem -Name
+```
+
+**Bash on Linux**
+
+```bash
+ls
+```
+
+Check that the name ends in `.c`. If you see `.c.txt`, correct the name before compiling. Return to [the first lesson](01-wrong-bookmark.md) for the two commands that build and run it.
+
+## 4. Read the commands on a lesson page
+
+The command starting with `gcc` builds your program. Wait for the prompt to return. If the compiler prints an error, check the first file and line it names. Each example has one main program. List only the supporting C files shown in that command. Keep their headers in the same folder.
+
+The next command starts the program. A number or filename after its name is an argument. Type it on the same line. When a running program asks for a line number, type the number at that prompt instead. In the interactive viewer, use `q` to finish.
+
+Read `$LASTEXITCODE` in PowerShell or `echo $?` in Bash straight after the program finishes. Zero usually means the program did what it was asked to do. In a check such as [Handle two identical statements](06-read-the-changes.md), that includes correctly refusing a choice.
+
+## 5. Save the inputs when you need them
+
+From lesson 3 onwards, each program lists the supporting files it needs. Keep the headers and C files together. When typing the samples below, use plain text without a byte order mark. Keep the blank lines, quotation marks, backslashes and indentation. The two versions of the C program are read as text. Do not add printed line numbers to them.
+
+### average-before.txt
+
+[average-before.txt](../../../labs/native/score-series/average-before.txt) · original thirteen lines
+
+```text
+#include <stdio.h>
+
+int main(void)
+{
+    float a, b, c, d, average;
+    printf("Enter three numbers: ");
+    if (scanf("%f %f %f", &a, &b, &c) != 3)
+        return 1;
+    d = a + b + c;
+    average = d / 3.0;
+    printf("The average is %f\n", average);
+    return 0;
+}
+```
+
+### average-after.txt
+
+[average-after.txt](../../../labs/native/score-series/average-after.txt) · one blank line inserted before the addition
+
+```text
+#include <stdio.h>
+
+int main(void)
+{
+    float a, b, c, d, average;
+    printf("Enter three numbers: ");
+    if (scanf("%f %f %f", &a, &b, &c) != 3)
+        return 1;
+
+    d = a + b + c;
+    average = d / 3.0;
+    printf("The average is %f\n", average);
+    return 0;
+}
+```
+
+### two-sums.txt
+
+[two-sums.txt](../../../labs/native/score-series/two-sums.txt) · two identical additions
+
+```text
+#include <stdio.h>
+
+int main(void)
+{
+    float a, b, c, d, average;
+    printf("Enter three numbers: ");
+    if (scanf("%f %f %f", &a, &b, &c) != 3)
+        return 1;
+    d = a + b + c;
+    d = a + b + c;
+    average = d / 3.0;
+    printf("The average is %f\n", average);
+    return 0;
+}
+```
+
+### without-prompt.txt
+
+[without-prompt.txt](../../../labs/native/score-series/without-prompt.txt) · listing without the prompt
+
+```text
+#include <stdio.h>
+
+int main(void)
+{
+    float a, b, c, d, average;
+    if (scanf("%f %f %f", &a, &b, &c) != 3)
+        return 1;
+    d = a + b + c;
+    average = d / 3.0;
+    printf("The average is %f\n", average);
+    return 0;
+}
+```
+
+### division-mark.txt
+
+[division-mark.txt](../../../labs/native/score-series/division-mark.txt) · the division and its source name
+
+```text
+average.c
+    average = d / 3.0;
+```
+
+### extra-mark.txt
+
+[extra-mark.txt](../../../labs/native/score-series/extra-mark.txt) · one unexpected line
+
+```text
+average.c
+    average = d / 3.0;
+    printf("The average is %f\n", average);
+```
+
+### prompt-mark.txt
+
+[prompt-mark.txt](../../../labs/native/score-series/prompt-mark.txt) · the original input prompt
+
+```text
+average.c
+    printf("Enter three numbers: ");
+```
+
+### wrong-source.txt
+
+[wrong-source.txt](../../../labs/native/score-series/wrong-source.txt) · a different source label
+
+```text
+count.c
+    average = d / 3.0;
+```
+
+### calculation.txt
+
+[calculation.txt](../../../labs/native/score-series/calculation.txt) · three calculation lines
+
+```text
+9
+10
+11
+```
+
+### invalid-jump.txt
+
+[invalid-jump.txt](../../../labs/native/score-series/invalid-jump.txt) · an invalid number on the second row
+
+```text
+9
+10x
+11
+```
+
+### return-path.txt
+
+[return-path.txt](../../../labs/native/score-series/return-path.txt) · input check and two exits
+
+```text
+7
+8
+12
+```
+
+### review-order.txt
+
+[review-order.txt](../../../labs/native/score-series/review-order.txt) · five statements in execution order for valid input
+
+```text
+6
+7
+9
+10
+11
+```
+
+### repeat-lines.txt
+
+[repeat-lines.txt](../../../labs/native/score-series/repeat-lines.txt) · one immediate repeat
+
+```text
+9
+10
+10
+11
+```
+
+### eight-lines.txt
+
+[eight-lines.txt](../../../labs/native/score-series/eight-lines.txt) · eight requests
+
+```text
+3
+5
+6
+7
+9
+10
+11
+12
+```
+
+### nine-lines.txt
+
+[nine-lines.txt](../../../labs/native/score-series/nine-lines.txt) · one request beyond capacity
+
+```text
+3
+5
+6
+7
+9
+10
+11
+12
+13
+```
+
+[File and compiler reference](../../../wiki/photo-bookmarks.md)
+
+[Previous](index.md) · [Next](01-wrong-bookmark.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Prepare the practice folder, source listings and sample guides for finding bookmarked prints.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Set up the photograph guides
 
 ## 1. Open a terminal
@@ -693,3 +976,5 @@ enum RowResult read_row(FILE *in, struct Row *out)
 ```
 
 [First exercise](01-wrong-bookmark.md) · [Return to the lesson list](index.md)
+
+-->

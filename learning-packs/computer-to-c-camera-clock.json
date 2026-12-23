@@ -2,10 +2,10 @@
   "schema": "umicom.learning.pack",
   "version": 1,
   "id": "bits2banking.computer-to-c-camera-clock",
-  "title": "Reading the camera clock in C",
+  "title": "Read a clock and measure elapsed minutes in C",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 2,
+  "revision": 3,
   "compatibility": {
     "minimum": [
       0,
@@ -21,11 +21,11 @@
   "resources": [
     {
       "id": "resource-14c36132c63d1084a26b8b8b",
-      "title": "Reading the camera clock in C",
+      "title": "Read a clock and measure elapsed minutes in C",
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/index.md",
       "kind": "guide",
-      "sha256": "26b305004ca37fcc350a9be9190a75e7bba7afcf260ff5b9f42d11bda4ec8914"
+      "sha256": "f011447513bc13553eb3fe04b922db1b41930609614b10f46e6bf000cf6f2275"
     },
     {
       "id": "resource-62016e1f58c0e4a04252be24",
@@ -53,19 +53,19 @@
     },
     {
       "id": "resource-99a924d89f0e24a3a77ad0b6",
-      "title": "Set up the camera clock examples",
+      "title": "Prepare the C clock exercises",
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/00-files.md",
       "kind": "lesson",
-      "sha256": "3096ab622152784fa727c12fee40c59b40aed9ca2fc4d06edd0a2f396b595e41"
+      "sha256": "77e254e31cfef70b41c0962ff829f289633f4cfb5e623c57f8b1e1c083baaa34"
     },
     {
       "id": "resource-df6ebce8cdac923d29f3125c",
-      "title": "Read a 24-hour clock",
+      "title": "Print hours and minutes in two columns",
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/01-camera-label.md",
       "kind": "lesson",
-      "sha256": "e3ca8df556f48308905cf91837be80749bb491284c8ac5983fc8655d50817724"
+      "sha256": "f575bbcc8c43d08360ded5c8f4ede120fd0e901c3b6fb69ad35055c9ee4a0d05"
     },
     {
       "id": "resource-cc82554297637321a82e08a0",
@@ -73,559 +73,551 @@
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/02-minute-scale.md",
       "kind": "lesson",
-      "sha256": "2a12856c5af190fce9a89ba9c29499af3c05fd0343e1aa42534ae837af175758"
+      "sha256": "402f376ee92edb3399636463c964f536506aa433a6f59881fcffb96d90287db3"
     },
     {
       "id": "resource-b6883394110d89ba27144f14",
-      "title": "Recover hours and minutes with division and remainder",
+      "title": "Recover a clock reading from a minute count",
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/03-clock-face.md",
       "kind": "lesson",
-      "sha256": "c8db3f69d765b2c0acfed7aafe2108dcb7d9bf571fa9008b1e29c33c841b3fee"
+      "sha256": "1cd76d324ebf96fe7f371d76139c8bf41b21ff16e310ff4d832a288133892079"
     },
     {
       "id": "resource-cbf649413172221a133e957a",
-      "title": "Check the writing before you read a time",
+      "title": "Check the shape and range of a time",
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/04-clock-writing.md",
       "kind": "lesson",
-      "sha256": "54f2dab9184dd7b7cf0c4a61174782487cab39a5e722b2df8a0f374fbe9d7014"
+      "sha256": "8cad789cb5f0bdcff5101703d426bcc674ad364283c1a9e1536e8918b35f9d31"
     },
     {
       "id": "resource-c841609f3d13445535f88578",
-      "title": "Correct a time at the keyboard",
+      "title": "Read a replacement time from the keyboard",
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/05-clock-desk.md",
       "kind": "lesson",
-      "sha256": "b0031f9ae3e759aa2c83373e665a1d193f743af650186eaf9d70197cd70d5e0b"
+      "sha256": "3f0a7d28f35a1e211e67370d2739df8ff306e87bacc2616d0b0a682ec506d2a4"
     },
     {
       "id": "resource-d1f643900d42ef70f0d3c965",
-      "title": "Compare readings that have no seconds",
+      "title": "Compare two readings on the same day",
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/06-same-minute.md",
       "kind": "lesson",
-      "sha256": "7e68b442dd818f8bd6bfdff1bcf83beecaa4eaa38f7ddfae7ed9be98d908229f"
+      "sha256": "3146659499f920bac0684d80fbacc2e9dff41f7a67ea539b442e9bfc05f98d06"
     },
     {
       "id": "resource-bf4476d416e04a1860884c9e",
-      "title": "Use the sign of a time difference",
+      "title": "Give a time difference a direction",
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/07-signed-gap.md",
       "kind": "lesson",
-      "sha256": "cc1004f8c7f43223598724841157b0c9fba2a1cdd43eca8d45b587508c36f85f"
+      "sha256": "64f64e5506f12039132da92b138398945d3c786c715c54c0c567ca41caa70633"
     },
     {
       "id": "resource-41e03505b0e07c6a6a5f9488",
-      "title": "Find every photograph in a time window",
+      "title": "Advance a 24-hour clock by one hour",
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/08-clock-window.md",
       "kind": "lesson",
-      "sha256": "194a08c020d7fa39a1bc458d9cedfbe2e19cf1da3e50f15d42064c969bee1b55"
+      "sha256": "4d5380810904e7bec16e59fd5312e4332ec50724c5f448daac6b402ec4ae3af1"
     },
     {
       "id": "resource-c3f26255a7aae51215cf518c",
-      "title": "Read the dates on both sides of midnight",
+      "title": "Measure a forward interval across midnight",
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/09-midnight-print.md",
       "kind": "lesson",
-      "sha256": "8ce0d35eb5c18d52c93a7b56f0edea6de5f5b2d364ee57d07d506d7b3a842023"
+      "sha256": "9a4b039afdbb5b558963ac1cac6cb1265e7619f2a58ea48acbbfc002e77dc137"
     },
     {
       "id": "resource-fc5508e7d7969af0cd1603f9",
-      "title": "Separate a written date from its time",
+      "title": "Read a start and end time from one line",
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/10-camera-slip.md",
       "kind": "lesson",
-      "sha256": "37d38a902aa574ecfc4b37f55d3994a055f0fa85d68ea9982d99e02dc6ead6c1"
+      "sha256": "f17385b8f0e7b1a8c7f8f4a6c03ef5f0b6fe7726879a6969155d92a7661c1cb8"
     },
     {
       "id": "resource-1bc81db12ce024dc6c3dd5a6",
-      "title": "Accept both parts of a label together",
+      "title": "Keep the previous pair after an input error",
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/11-confirmed-slip.md",
       "kind": "lesson",
-      "sha256": "665a440ae03fd873e5958a1a63fa017b2711df92c79bc6b738e9b7d6b254624b"
+      "sha256": "d5233e1729d896452c481d38e6df0a24d93cc30347af1c4cacb85b3507370ced"
     },
     {
       "id": "resource-58fbb9b9cf3e96f6439f0b0c",
-      "title": "Check a file of camera readings in order",
+      "title": "Read a file of intervals and report an invalid row",
       "topic": "computer-to-c-camera-clock",
       "path": "content/start/computer-to-c/camera-clock/12-night-shift.md",
       "kind": "lesson",
-      "sha256": "6a33d8a2b0f3df3713f280e4db93a123dbd75cbeed20ed910af15603447f36e0"
+      "sha256": "d0a222f1af3ddf1aa2c5a2a6a303ef04be9e851eef6742e8587a9318193233d4"
     },
     {
       "id": "resource-9520ab104e4719b2a2cca325",
-      "title": "Check the night shift before printing",
+      "title": "Check intervals that cross midnight",
       "topic": "computer-to-c-camera-clock",
       "path": "content/simple-steps/check-a-night.md",
       "kind": "guide",
-      "sha256": "003e4658b9d62598285b2547eca59eba8116c4d58a715948c0871c1d12f17d01"
+      "sha256": "79a178b2ea3aeec486a5976f006dcac62b70baa6b2af3daa13c2d3c927c88d77"
     },
     {
       "id": "resource-70b811bfcb1688e372989fde",
-      "title": "Camera labels at a glance",
+      "title": "Which files do I need for the clock programs?",
       "topic": "computer-to-c-camera-clock",
       "path": "content/wiki/camera-clock.md",
       "kind": "guide",
-      "sha256": "13192ab04c0a4db62cd2af4b0eaf89caee86ccc4da73cd13a157ddf0ca9eb27a"
+      "sha256": "999c6dd15fb93c5f2facf679f28be4f30c4b1d8e296c46a7ab86ceab48dc8878"
     },
     {
       "id": "resource-a96be4507721e9e8add82d83",
-      "title": "Office conversation 433 — Which photograph did you take first?",
+      "title": "Why did the clock print 9:5 instead of 09:05?",
       "topic": "computer-to-c-camera-clock",
       "path": "content/videos/scripts/meet-umicom/433-camera-label.md",
       "kind": "guide",
-      "sha256": "b4594afb165bfef9a1f92746e94a62171147a2e485d1cb8ace3f33826fe354cb"
+      "sha256": "576e630594f00497af81728fd31fe0e2982e122d3452970409e7c26baa87289e"
     },
     {
       "id": "resource-1fad8dd3bcd058555b51acab",
-      "title": "Office conversation 434 — Why can’t I just take 958 away from 1003?",
+      "title": "Why is 09:05 minute 545?",
       "topic": "computer-to-c-camera-clock",
       "path": "content/videos/scripts/meet-umicom/434-minute-scale.md",
       "kind": "guide",
-      "sha256": "bf15344bda49ed63a1ecf8e54ab5cefd2568368f12a5c9270774a470de47845b"
+      "sha256": "ec947bbdc52278507563c4f824cad39dfeab9bb11fd4f9dd2b54255518b140fa"
     },
     {
       "id": "resource-dbe778b81da2ca51022a53f2",
-      "title": "Office conversation 435 — What time is minute 598?",
+      "title": "How can I get 09:05 back from 545?",
       "topic": "computer-to-c-camera-clock",
       "path": "content/videos/scripts/meet-umicom/435-clock-face.md",
       "kind": "guide",
-      "sha256": "8761fff2934f239d46a6218c9130a77b2326aaf389d25d0a796ce7b207aa0c4a"
+      "sha256": "a8bec62ed8e0323b337c51fc868a65e7937304f7477ade2fc88b078db1fe80ea"
     },
     {
       "id": "resource-816cb2cc132ffc1cd169a668",
-      "title": "Office conversation 436 — Can the camera really say 09:75?",
+      "title": "Is a colon in the right place enough to make a valid time?",
       "topic": "computer-to-c-camera-clock",
       "path": "content/videos/scripts/meet-umicom/436-clock-writing.md",
       "kind": "guide",
-      "sha256": "930ed364e2ab25fdbb3d971ee728330471cdd7b082aad0d4761b80e46aab5a70"
+      "sha256": "17aa05d5ccf0eed30925dbae4931257b992bc15bc867eb278cd226f205088a4f"
     },
     {
       "id": "resource-636c2138c3ca462c6a34614f",
-      "title": "Office conversation 437 — Where did my last good time go?",
+      "title": "What happens to the saved time if I mistype the new one?",
       "topic": "computer-to-c-camera-clock",
       "path": "content/videos/scripts/meet-umicom/437-clock-desk.md",
       "kind": "guide",
-      "sha256": "d0c3a6ae919c6695b96830fed2a1448f3b7a7446bed9d7d8094461fa3313f520"
+      "sha256": "a6f94e950ab9d5ec42ec64dd19e4e6bb689ff2e63e54fe214cff5063c9172c5e"
     },
     {
       "id": "resource-69ed237e0ef71e72dd086011",
-      "title": "Office conversation 438 — Did we take both pictures at exactly the same time?",
+      "title": "How do I tell which reading comes first?",
       "topic": "computer-to-c-camera-clock",
       "path": "content/videos/scripts/meet-umicom/438-same-minute.md",
       "kind": "guide",
-      "sha256": "7307e870a798cfcb19035502ea619f648121a5d8f846c1efe712c34452467292"
+      "sha256": "6076b21c068bd5819489d213e56ac792509c26783b233e08d96f10000573ec6d"
     },
     {
       "id": "resource-51452e6c7329fc06dc3792ff",
-      "title": "Office conversation 439 — Why does my answer have a minus sign?",
+      "title": "Why do the same two readings give both 45 and minus 45?",
       "topic": "computer-to-c-camera-clock",
       "path": "content/videos/scripts/meet-umicom/439-signed-gap.md",
       "kind": "guide",
-      "sha256": "ac86feb886fe257270dcefadaf24d88ab8c592de7dcd5458c5b47014c873eabc"
+      "sha256": "dafe7cfaa12a6098e1a754967c37d82ee10e2fe1bda8ca78e38b57d8e26ebd7b"
     },
     {
       "id": "resource-4d6c7c826596c3c851f21b4b",
-      "title": "Office conversation 440 — Do you want the picture taken at ten as well?",
+      "title": "What should the clock show an hour after 23:30?",
       "topic": "computer-to-c-camera-clock",
       "path": "content/videos/scripts/meet-umicom/440-clock-window.md",
       "kind": "guide",
-      "sha256": "a7a3eac58276b6da4916fe20544abb2f6a04eb1834e58b08b76f75e1e79decf5"
+      "sha256": "c2fed2a39ad0bce738c7b2fc8c907a0582a8c8979fc44f01579f52881ea6c073"
     },
     {
       "id": "resource-56077a1f5e3fa98ac463eef4",
-      "title": "Office conversation 441 — Is midnight earlier or later?",
+      "title": "How can 00:30 be an hour later than 23:30?",
       "topic": "computer-to-c-camera-clock",
       "path": "content/videos/scripts/meet-umicom/441-midnight-print.md",
       "kind": "guide",
-      "sha256": "38d58bfe3877d58031bf613c0ced26b6c336fa97b2ee837ea27b278431a588eb"
+      "sha256": "e97d486419fe5a060079cbfa81a644f4fe428f6d810a206fe1691710e44a9b8a"
     },
     {
       "id": "resource-7b8d3ab6fc988c62170dfb62",
-      "title": "Office conversation 442 — Will a date and a time fit on one line?",
+      "title": "Where does the second reading start?",
       "topic": "computer-to-c-camera-clock",
       "path": "content/videos/scripts/meet-umicom/442-camera-slip.md",
       "kind": "guide",
-      "sha256": "8bee67ac325e8c42009c705636bfa9fd7013b3264faaff97c6af777c8bac823a"
+      "sha256": "9b8ba886fb214323d30ac4e3d6b872a6a2bbc9b61fd0ff8788d6920ce9a20927"
     },
     {
       "id": "resource-1ab169ec93ca91ffc2f9b3a3",
-      "title": "Office conversation 443 — Why did Thursday end up with Wednesday’s time?",
+      "title": "Can a bad end time change a valid start?",
       "topic": "computer-to-c-camera-clock",
       "path": "content/videos/scripts/meet-umicom/443-confirmed-slip.md",
       "kind": "guide",
-      "sha256": "2479798477bb025ea94fecc670a42d59b212ea4b856da893534e262ccc356a2f"
+      "sha256": "57a14299cb950c46229a3d0228a526ebe995b7342b107dbdb261a1f01e657a21"
     },
     {
       "id": "resource-24b5091b34a3fb6e0c043bd2",
-      "title": "Office conversation 444 — Can we check the whole night’s photographs before we print them?",
+      "title": "How do I find the first incorrect time in a file?",
       "topic": "computer-to-c-camera-clock",
       "path": "content/videos/scripts/meet-umicom/444-night-shift.md",
       "kind": "guide",
-      "sha256": "b183041c8382841c231e696ebbacc9a5f0933100d148095398e6b45af9c38c5f"
+      "sha256": "2d46bcbc3d8a6e866bc8f538d6a560c6016f44aee71d29e3c76af03ae0fd882c"
     },
     {
-      "id": "resource-b97cbf0d03a993de3196a770",
-      "title": "Turn over the two photographs",
+      "id": "resource-50bbc4f78ef4be0deb00ba86",
+      "title": "Read the digits in pairs",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-camera-label-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-01-trace.svg",
       "kind": "image",
-      "sha256": "939ee6fd79e4971b99fb9d545c528c75b9d15ca7d4ff193784cde620e7977b3c"
+      "sha256": "1722ea6fa9aa61ac142e6349f47681c6297460792bb9d107b4a4b36c0d80c0eb"
     },
     {
-      "id": "resource-535ef43e22c523b21f1d75d8",
-      "title": "Read the hour first",
+      "id": "resource-a9e34d75838df781f73bf67c",
+      "title": "Read the same values twice",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-camera-label-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-01-result.svg",
       "kind": "image",
-      "sha256": "487318231627c611d3be8c1c904523e8e288be9fca0c896f5ff05a107090cc9c"
+      "sha256": "0de3a2173b66b5220fefa1b1e85e770affc243ef36a5ae9815aa040668563b5c"
     },
     {
-      "id": "resource-aa51fb19bcc8ab059fc39fae",
-      "title": "Follow the minute hand",
+      "id": "resource-b5c3ccc8f13b6d19b612fd90",
+      "title": "Count the complete hours",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-minute-scale-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-02-trace.svg",
       "kind": "image",
-      "sha256": "532e0219197e54cf900105bfd2806df5949a3fb12624c3063080532a97599e20"
+      "sha256": "c5462970f2b01ce5d7ed7b5b3dde22fe874b976761ee96f2fafdc6c59f429e70"
     },
     {
-      "id": "resource-847dc1d15d8b44d9ae437b00",
-      "title": "Count from midnight",
+      "id": "resource-ecd7ad74a1423bbd90d4f74a",
+      "title": "Compare the two counts",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-minute-scale-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-02-result.svg",
       "kind": "image",
-      "sha256": "cd7f546d20717ff7fe67e6c34fa5d6b4b5c5d22901d171c85b42d64bbb5163c6"
+      "sha256": "6d0ae25151483e5d15e74d88f1ecf928935d4e15015a1748f233a8fb55ffd3b7"
     },
     {
-      "id": "resource-c79280c8768d721c1e11a950",
-      "title": "Recover the first label",
+      "id": "resource-03fc2910b480d45e8714c8c1",
+      "title": "Divide one count two ways",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-clock-face-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-03-trace.svg",
       "kind": "image",
-      "sha256": "1c705ba54201bfa3acdbbf01053565ec293acd7c959c9911a79f818460a466cb"
+      "sha256": "6bb4e67bec8fb0c21d9a698b43783732f6e101269f96a9ef3aa93a6625f5dd1d"
     },
     {
-      "id": "resource-e49d129fe480f8499bb2d8bf",
-      "title": "Two calculations for a label",
+      "id": "resource-b7c0634e878819ec5095a3ea",
+      "title": "Read the clock again",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-clock-face-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-03-result.svg",
       "kind": "image",
-      "sha256": "7ab098fdc8a5d4336ee13f96ba27db16dc5bc589c91f8265d3ed828dd7d4f140"
+      "sha256": "d8b9f8756acd2aa94490978a441b5936533dd536c18fc5d2f549d9411539cb49"
     },
     {
-      "id": "resource-750a6e0e95bd720a4bf254a3",
-      "title": "Which part needs attention?",
+      "id": "resource-ce6256d51f6fcc0024c86f33",
+      "title": "Check the two limits",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-clock-writing-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-04-trace.svg",
       "kind": "image",
-      "sha256": "9d2150a70df2312b59f42b9d7450bf396bb547c55531bc861624047abdae672a"
+      "sha256": "af1f516e98ab1a9f9e2968224737ca17855c57e92ef12a7abaf746193d63c6f5"
     },
     {
-      "id": "resource-5e1b5d61371cc485469b6b57",
-      "title": "Check each value",
+      "id": "resource-7badb266ea4d2e48c366afcf",
+      "title": "Read all six decisions",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-clock-writing-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-04-result.svg",
       "kind": "image",
-      "sha256": "f4a494ee75de1a94c58afb7fb9cb27f5e4303aecb8076ac19fac1fad5931a8ad"
+      "sha256": "1dc473c1ff968bc22de7ed4c19b7a49d0ac2294afd64ae9413c0b5194b17f75d"
     },
     {
-      "id": "resource-bbaa978f3f8ea211f80b5051",
-      "title": "Hold on to the confirmed time",
+      "id": "resource-0fa3b3185d17ad5d43cffb81",
+      "title": "Follow the two separate values",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-clock-desk-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-05-trace.svg",
       "kind": "image",
-      "sha256": "6ef431902b7a649dc2e0171ce22ea574566cecb4cd8dcfe7ca7f7e1836550dfb"
+      "sha256": "a4eec5061a33a2ae81158a62b7f086cd743096b7e4901f8f6d5ad1a70cb2a98e"
     },
     {
-      "id": "resource-26d742186e3c6745f568cf18",
-      "title": "The most recent good reading",
+      "id": "resource-7b2ad7244dde59c133fc0279",
+      "title": "Read the replacement",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-clock-desk-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-05-result.svg",
       "kind": "image",
-      "sha256": "a8e17152f147b88775f887f579a9b047b72e449dbfa2366fb8cd875680d062bc"
+      "sha256": "a0643f8dd0a683f0838ab8b63a1282e9632cf0ba09438b4972f2f73c75124756"
     },
     {
-      "id": "resource-02e46411c3af46a2edcdb520",
-      "title": "Two labels without seconds",
+      "id": "resource-a3fc0a2bb4f084d36f3bd989",
+      "title": "Use the same starting point",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-same-minute-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-06-trace.svg",
       "kind": "image",
-      "sha256": "4f862cc00f0513429c693f90c51dc84b82a70cbe65e99b17cd9de9e82b99f1e8"
+      "sha256": "dc2d925c601fd37c0d355a0b5f3b5969aa8ed33e2c132a619fe253b8e8d9e5ff"
     },
     {
-      "id": "resource-f93f5370389dedd5496d8198",
-      "title": "Turn the pair round",
+      "id": "resource-4bc2e77fb67758f6b51e760a",
+      "title": "Compare the two integers",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-same-minute-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-06-result.svg",
       "kind": "image",
-      "sha256": "65cafb0dafb5a7990e5db72b8089dae1a86e1e31fac24328df43c695404ad1b2"
+      "sha256": "9320e4421943a837ceec599a1332f6cf3d65e82cfce859bc0e505872e4dadab1"
     },
     {
-      "id": "resource-96452824cb8b21491af6360a",
-      "title": "Read the proof from left to right",
+      "id": "resource-0b69339f9612a98bb3f6769b",
+      "title": "Mark the direction",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-signed-gap-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-07-trace.svg",
       "kind": "image",
-      "sha256": "860b75a21768aca1277fc0c9b5d59093890b68f233e1605ad71942ccf5de77cf"
+      "sha256": "7571599cd507fc5c0c5649f11fa335fa16669814f19d588e64aa208c4d3fd46e"
     },
     {
-      "id": "resource-a2359070be8b8b01b80ae93a",
-      "title": "Keep the sign",
+      "id": "resource-7f3d8d97d66078d2045635fd",
+      "title": "Compare the signs",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-signed-gap-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-07-result.svg",
       "kind": "image",
-      "sha256": "36616b190b6da956ef351198074656e0517ce187de8a2e382a7e1f6f79aaef20"
+      "sha256": "481aab3fe347b92882cce2c6ae5367b12b875d912643d1db6accf288543e51a6"
     },
     {
-      "id": "resource-a6e9b76222c1aa8ccb897462",
-      "title": "Agree on the dividing minute",
+      "id": "resource-10a407329053d1be53731a35",
+      "title": "Cross the day boundary",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-clock-window-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-08-trace.svg",
       "kind": "image",
-      "sha256": "2e43511bf59791516e3f52cce50f8c2287ce034e03d819c478f069ce0cf6e9f9"
+      "sha256": "2de79b48781b2cf42a7b5357b2c3054d1383ed1c5a28660d7dab97635807139f"
     },
     {
-      "id": "resource-605fee8ca0b2d0acf01a88b0",
-      "title": "Try the edges",
+      "id": "resource-a1ab3b56e845a2f3a362c8e2",
+      "title": "Read the day and the clock",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-clock-window-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-08-result.svg",
       "kind": "image",
-      "sha256": "e8e314f472dcfb1a0829ce1e63ec56580af3aebd4cf8dbba6416281c8ec7de46"
+      "sha256": "972cbf064296aabae3af7c046e1cd5a6c42294cc14fd5eca829c4e0fd24c489d"
     },
     {
-      "id": "resource-3af3c2f5a0aebeec346061e9",
-      "title": "Uncover the dates",
+      "id": "resource-74a11c524bd1ec72157445c6",
+      "title": "Separate the two days",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-midnight-print-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-09-trace.svg",
       "kind": "image",
-      "sha256": "bc58b241de1ad01112ef83fd643648503189a706ba9289a8f90d697bd895fd45"
+      "sha256": "a35e157d2927d24f5b348e8d1f55cc7dac1c1a8983173f4fccf8e0c73d25d70f"
     },
     {
-      "id": "resource-f78b7884e4344b1b44c4ccc3",
-      "title": "Split at midnight",
+      "id": "resource-d03b2ec28a40e72e63e7f911",
+      "title": "Check the result in two ways",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-midnight-print-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-09-result.svg",
       "kind": "image",
-      "sha256": "f9b5faa7bfa28b5b01233f5b939a64d070bad8d792464398d38ee17bc1c352f3"
+      "sha256": "2cfe0e418a6737df4da0580a3f01b05094ba9582e508c26378764d5d7f3c5f17"
     },
     {
-      "id": "resource-957cd03e93b9c97c3fa5b45d",
-      "title": "One line with a space",
+      "id": "resource-f5ac426738c14e483956896e",
+      "title": "Locate the separator",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-camera-slip-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-10-trace.svg",
       "kind": "image",
-      "sha256": "b21171e77e4392874a14b2ddc45bacd34bbf0623d9494adc4444760154fe518e"
+      "sha256": "1dcaddb4e6238858803e520f975423b7aafce237e7fff0712d257c8eaf7146a4"
     },
     {
-      "id": "resource-1f9e3d0d48aeb33fc3ab7c9d",
-      "title": "After replacing the space",
+      "id": "resource-84afe6b0fe35ff26e20fc85b",
+      "title": "Read the original and the two counts",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-camera-slip-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-10-result.svg",
       "kind": "image",
-      "sha256": "dae53e0b82247c7fde9c9d11702d866c4e0ec3f4c2bcb278722d7c60432ac72b"
+      "sha256": "db2f51ecc02ce4e8ce2f84112c05fc1d2ecd5a08909f81ef92750b255f263a6e"
     },
     {
-      "id": "resource-b830525a0fa13325d521298a",
-      "title": "Keep both versions",
+      "id": "resource-f94e3e8cde6c03c17d249a1d",
+      "title": "Trace the temporary pair",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-confirmed-slip-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-11-trace.svg",
       "kind": "image",
-      "sha256": "0fce61296998f26cb8df99489a776b56944c106de445ca9db1e8f828d24f7fad"
+      "sha256": "218ce275e412d51a2ad4296560149d4d827f2c302d578b56acee3d9889992ba1"
     },
     {
-      "id": "resource-fa89f48aa41ef7317a7d088a",
-      "title": "Replace both fields together",
+      "id": "resource-bb3e58455d34431a1269db1e",
+      "title": "Check both saved values",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-confirmed-slip-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-11-result.svg",
       "kind": "image",
-      "sha256": "0d892788ce18ac7349e1b38eab94b27f29040f4bf3e0cfcb876f2efe922505c6"
+      "sha256": "5c07e04fc611c9db7186e99dc679bfaf0d8597ad764c07fdbeb4d03191734020"
     },
     {
-      "id": "resource-5e547f41069b27f014c77530",
-      "title": "Move down one line at a time",
+      "id": "resource-7fb51d1d61f1cc1cc19798c3",
+      "title": "Check the source lines",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-night-shift-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-12-trace.svg",
       "kind": "image",
-      "sha256": "203adda4fa6e31265f3e3a33237beceb4e1db9ad4bae0b3a593f21fcf19532c1"
+      "sha256": "b8a72d172cee85d010e89f13b84d89e1605588ea40fbdecf1f13fc0f4fad927d"
     },
     {
-      "id": "resource-8e6a573b0ef85cbb8f217156",
-      "title": "Check the last three lines",
+      "id": "resource-3afda0a29292668cdea6faf7",
+      "title": "Read the interval report",
       "topic": "computer-to-c-camera-clock",
-      "path": "content/assets/illustrations/office-video/clock-night-shift-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/minute-dial-12-result.svg",
       "kind": "image",
-      "sha256": "9b69c24d69dcc0ff6b279962606dfe54383038616b60338834f2c8d77620258a"
+      "sha256": "4b62327bd7395541938a5dc0a58ea7b017b57f90a57d366b476a721d0425f628"
     },
     {
-      "id": "resource-c5538eeae3f9b7f6130d9a72",
-      "title": "camera-time.h — Share the clock limits and replies across the photograph exercises.",
+      "id": "resource-8fc69095fd2ff3043ee38451",
+      "title": "show-reading.c — Print the two fields of a 24-hour time with leading zeros.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/camera-time.h",
+      "path": "content/labs/native/score-series/show-reading.c",
       "kind": "example",
-      "sha256": "f8976eeebbf7aee09bc4a101b97991652f8a495212b7fc2f04ee4c682faf5e33"
+      "sha256": "e5b9b24f47d2f9313d28edf3008cbc370e29433955e9431a5926177ceeb28996"
     },
     {
-      "id": "resource-4bee4e2dee8f9fe54f53cf53",
-      "title": "camera-time.c — Read a five-character camera time without guessing a correction.",
+      "id": "resource-fda99f3913801fc16723bf41",
+      "title": "minute-index.c — Convert a clock reading to the number of minutes since midnight.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/camera-time.c",
+      "path": "content/labs/native/score-series/minute-index.c",
       "kind": "example",
-      "sha256": "b329aa4632dbf57cbeda70f504e4c94e64c5ae5c355a83ed384e5531acca5f0c"
+      "sha256": "8e50de96d0cbf4db5ff97913b003a4c00bd7a1dbe080df17bb75119e1aafa62a"
     },
     {
-      "id": "resource-c0645757c1ccc888050f28c5",
-      "title": "photo-moment.h — Keep a calendar day and its minute reading together when checking a camera label.",
+      "id": "resource-53305a5f7fe923f4b33a7d8b",
+      "title": "recover-reading.c — Recover hours and minutes from one nonnegative minute count.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/photo-moment.h",
+      "path": "content/labs/native/score-series/recover-reading.c",
       "kind": "example",
-      "sha256": "00649c48792fb6530404f2f25dc03d21dc881feab14db6302be5b682a8baf9f8"
+      "sha256": "83f6988f0c1752eff825fe5d084f10a572135a9998f49646faf4a2c365b799ce"
     },
     {
-      "id": "resource-5640cbae4c6036126abe73a2",
-      "title": "photo-moment.c — Check both parts of a label and keep the caller’s text intact.",
+      "id": "resource-43b450027208444187c0f0fb",
+      "title": "check-dial.c — Distinguish a valid 24-hour reading from malformed or out-of-range text.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/photo-moment.c",
+      "path": "content/labs/native/score-series/check-dial.c",
       "kind": "example",
-      "sha256": "a7fb156983bd51dc4e77883682e630ec988280fca786bf51d5b4bfd43f8867b2"
+      "sha256": "237b56987378759625d4e95a7edd163be49f97437fd2600f1b0c1c29c6dbf176"
     },
     {
-      "id": "resource-8713e7e623615d9f7602d44e",
-      "title": "night-shift.txt — Six practice readings for the night shift. Keep the repeated minute and the last line in this order.",
+      "id": "resource-d0dd2cc9e6dd7b6bc84962dd",
+      "title": "minute-dial.h — Share one checked representation for a minute within a day.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/night-shift.txt",
+      "path": "content/labs/native/score-series/minute-dial.h",
       "kind": "example",
-      "sha256": "24e403322c3016c0dcf6af7c23644ae2b237638ef647f84c8e7b825ef4bc0583"
+      "sha256": "bd4c0448a8d3f33a895d40c6f488fc8dc4a78f1eb5ad5e5f395276c41e26acdd"
     },
     {
-      "id": "resource-c0123a02eb4610e8340e7dac",
-      "title": "camera-label.c — Print an hour and a minute beside the correct photo number.",
+      "id": "resource-3153e9cfcde84affd99a5951",
+      "title": "minute-dial.c — Convert exactly five time characters before replacing a stored minute.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/camera-label.c",
+      "path": "content/labs/native/score-series/minute-dial.c",
       "kind": "example",
-      "sha256": "70ace96ad690b80aa077e8e8f1ec6c1bca41290b719c19c10434a518acddb89c"
+      "sha256": "4691d6895d90b6699106379127bffc7ffa19ba0a35f18e8797cbeadff68076fd"
     },
     {
-      "id": "resource-f120442c21a0fce4eb7826b0",
-      "title": "minute-scale.c — Express both readings in minutes from the same starting point.",
+      "id": "resource-4c09e16e63b66f785eb9e2f1",
+      "title": "enter-reading.c — Read one time and preserve the previous minute if the new entry fails.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/minute-scale.c",
+      "path": "content/labs/native/score-series/enter-reading.c",
       "kind": "example",
-      "sha256": "8679b6972da99f2007d6242bd1b81536898743b37a444f5c5fbccb05288c0070"
+      "sha256": "cef4c149f5f89be26f968fb3dd1dcb6e8e3f88a8f9ef23415a4b7b076ccc4775"
     },
     {
-      "id": "resource-8635e69cb34c92ea3adab36d",
-      "title": "clock-face.c — Recover the two fields on the camera label from a count of minutes.",
+      "id": "resource-6cd9ecad442bc0d358c32aab",
+      "title": "compare-dials.c — Compare two validated readings on one day, including equality.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/clock-face.c",
+      "path": "content/labs/native/score-series/compare-dials.c",
       "kind": "example",
-      "sha256": "b7b250148e5ab301e7ddb054ce0a8fa822b172a6f50cf8a8c2283c0da7ae238e"
+      "sha256": "f8a4d6fb92e54a7d5dd3abe1f1d56ce67617580199be23ccd70baf23b6b58993"
     },
     {
-      "id": "resource-eeaacad684428f95e80bc3ce",
-      "title": "clock-writing.c — Tell a typing mistake from an hour or minute outside its range.",
+      "id": "resource-5062ff4f5145ff1761168a16",
+      "title": "minute-delta.c — Use signed minute differences to identify the order of two readings.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/clock-writing.c",
+      "path": "content/labs/native/score-series/minute-delta.c",
       "kind": "example",
-      "sha256": "43479125194f2aabfd1a43f531b54302c5034a43ea6d23822145552bd9c13eb5"
+      "sha256": "1aaa97799e01732e21c2d0b38f665772a54b5491d4dcfffd55eb67a95f858063"
     },
     {
-      "id": "resource-976cf46f10dded4f2d691b29",
-      "title": "clock-desk.c — Keep a confirmed time when the next line cannot be read.",
+      "id": "resource-1713fb0eed77e1beade92458",
+      "title": "shift-dial.c — Add an hour and wrap the displayed time at midnight.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/clock-desk.c",
+      "path": "content/labs/native/score-series/shift-dial.c",
       "kind": "example",
-      "sha256": "0ef37431865fff469a38e730b110513a854a49f1656d0e09b0d85850f769e8cf"
+      "sha256": "35c466ed7957ee1332a3c5f0f1ea246f2dd71a0abc00b8421826fb953965d82a"
     },
     {
-      "id": "resource-66856a60d5222e1861afc0b1",
-      "title": "same-minute.c — Distinguish a shared minute label from proof that two events were simultaneous.",
+      "id": "resource-91791216156d89e4e44f2f55",
+      "title": "minute-span.h — Declare forward intervals shorter than a day and checked time pairs.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/same-minute.c",
+      "path": "content/labs/native/score-series/minute-span.h",
       "kind": "example",
-      "sha256": "db2f7b0157678e452ca5231a103792844a3c24c7cfdbe99cbb43af69f3ff1cfe"
+      "sha256": "3229696ced74f463fe58516003660d2be26c85a228ff36e64f680e9de8e46f8b"
     },
     {
-      "id": "resource-c8a6e6aadae2bc38f3b18afd",
-      "title": "signed-gap.c — Check the order of a proposed pair without discarding a negative result.",
+      "id": "resource-deb7bb377c0922e86d262676",
+      "title": "minute-span.c — Read two 24-hour times as a unit and allow one midnight crossing.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/signed-gap.c",
+      "path": "content/labs/native/score-series/minute-span.c",
       "kind": "example",
-      "sha256": "3120649858a849942e17e4a392c14a40fc97a2237a8d06b797d0eb695bee229f"
+      "sha256": "3493eacaf9c4da89f8d1cea2160c6e6125819fda69719dc5cd86ae22fa019f26"
     },
     {
-      "id": "resource-668776d48f6d5710c6aabfe8",
-      "title": "clock-window.c — Include the first minute and leave the end minute for the next folder.",
+      "id": "resource-e6eaf09055072bdb87602687",
+      "title": "cross-midnight.c — Compare a same-day subtraction with a forward interval under one day.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/clock-window.c",
+      "path": "content/labs/native/score-series/cross-midnight.c",
       "kind": "example",
-      "sha256": "f010800f974df6a23ed1b0b6c1eb30fdf87674b584c91e0bafc33292d429ec6d"
+      "sha256": "eeb779d52bb35ab0bf52e2af4332047b97f277d4e6b32410bf4edf420db7409a"
     },
     {
-      "id": "resource-882dd4bfd6f771f401ee39c6",
-      "title": "midnight-print.c — Use the calendar date to decide how to compare two clock readings.",
+      "id": "resource-364aa51c35aede2311b286dd",
+      "title": "read-time-pair.c — Split one line at a known separator and convert both times.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/midnight-print.c",
+      "path": "content/labs/native/score-series/read-time-pair.c",
       "kind": "example",
-      "sha256": "14f674a900842def12001ec6684ba4fefe790af7989abc59db5e4b6bc2e7e634"
+      "sha256": "3f3f539cb74085a3997afd2b7bac3ba4ed4754510f1fb1aa3b863f34f1a5201d"
     },
     {
-      "id": "resource-73670e009731bf26eadee57b",
-      "title": "camera-slip.c — Split a checked sixteen-character line into two terminated strings.",
+      "id": "resource-54fceae9624849b2f7ade54e",
+      "title": "retain-time-pair.c — Confirm that a bad end time leaves both stored values unchanged.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/camera-slip.c",
+      "path": "content/labs/native/score-series/retain-time-pair.c",
       "kind": "example",
-      "sha256": "4ef95565f438e41df27347fbd70bd0b7555b55d59f4cbfbcd4ddbb0cfd24f52b"
+      "sha256": "ac3736764391d6a3e4f7e10482aa2c9cfc800f484636780c1e93a745071a1355"
     },
     {
-      "id": "resource-5c1c617ad4695aa1ce7ebd43",
-      "title": "confirmed-slip.c — Protect a saved photograph from a partly accepted correction.",
+      "id": "resource-287a7b39c383725e16fb00f1",
+      "title": "interval-file.c — Display a duration for each valid pair and report the first invalid line.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/confirmed-slip.c",
+      "path": "content/labs/native/score-series/interval-file.c",
       "kind": "example",
-      "sha256": "1c89dc476029189b667781af7fe6f2805e0888f02330aaf98ba68a68f062ad08"
+      "sha256": "280099e41df2d3274ad220591b5822e601542cd7553132c28011ee1578845c4e"
     },
     {
-      "id": "resource-850b71bfb894f72510bfb222",
-      "title": "night-shift.c — Compare neighbouring readings and flag the exact line that needs attention.",
+      "id": "resource-1746d3d4ef70d927075727e2",
+      "title": "minute-pairs.txt — three intervals",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/night-shift.c",
+      "path": "content/labs/native/score-series/minute-pairs.txt",
       "kind": "example",
-      "sha256": "2b9b84a6b198d6ba52a68ba8e5922432fa25e0228af9a22f6dbc4cb921612cc3"
+      "sha256": "654b350a3a3f5de1aee5a6f6858f03270ae585ffa91070e1e4d5876b73a0a713"
     },
     {
-      "id": "resource-9735461105580c9e7c1b53ad",
-      "title": "row.h — Line reader",
+      "id": "resource-4b1db391bc40d6756fc1957e",
+      "title": "minute-error.txt — one invalid minute",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/row.h",
+      "path": "content/labs/native/score-series/minute-error.txt",
       "kind": "example",
-      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
+      "sha256": "bfa79df45141aab1ba938a09d5ae79ad1accbad73777efb8adcfd5d4a046cc65"
     },
     {
-      "id": "resource-36235d0a672f6d9d019d0f7a",
-      "title": "row.c — Line reader",
+      "id": "resource-72d143526daffc0034ab4d6c",
+      "title": "bounded.h — Describe a complete line, a rejected line, end of input and a read error.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/row.c",
+      "path": "content/labs/native/score-series/bounded.h",
       "kind": "example",
-      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
+      "sha256": "c5858d650abfad31f21d41896ccdeed3086dbf6320165e3bcfbd28a5ea50b416"
     },
     {
-      "id": "resource-d166addd4d956d6a31e892ba",
-      "title": "photo-date.h — Calendar reader",
+      "id": "resource-4aa8e00a81202771a792050a",
+      "title": "bounded.c — Consume a complete LF or CRLF line before returning a rejection to the caller.",
       "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/photo-date.h",
+      "path": "content/labs/native/score-series/bounded.c",
       "kind": "example",
-      "sha256": "5b48b1bfa67d145dbeec081f5fa284b580326cac9f8a614ed1888058c69739e1"
-    },
-    {
-      "id": "resource-8425320dc642919bcb217865",
-      "title": "photo-date.c — Calendar reader",
-      "topic": "computer-to-c-camera-clock",
-      "path": "labs/native/picture-records/photo-date.c",
-      "kind": "example",
-      "sha256": "c07a973c0cbcd3d092e5556815a58988dc7efa32fdc84d670ce34dd90f37304d"
+      "sha256": "083f376fb165882cbb449e22075792fc714291dc5ffb02bdda71d5fb908abe42"
     }
   ]
 }

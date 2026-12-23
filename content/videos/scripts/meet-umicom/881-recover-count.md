@@ -53,6 +53,8 @@ MIT
 
 ![printf combines the text, the number supplied by average and a newline.](../../../assets/illustrations/c-average/average-printf-after.png)
 
+*Point to the format and the supplied argument separately. Match the newline to the next terminal line.*
+
 **Sara.** In the second call you’ve got a percentage sign and a little f. Then you’ve written average again after the quotation mark.
 
 **Sammy.** That’s the part I wanted you to see. The first time you see the word average, it’s part of the message. The second time it’s the name of the variable. The percentage sign and the f tell printf how to display its value.
@@ -63,7 +65,7 @@ MIT
 
 *Sammy moves the pointer down to the next line.*
 
-**Sammy.** That takes us to a new line. When the program finishes, the terminal prompt will appear underneath our answer. Have a look for it when you run your copy.
+**Sammy.** Watch where the terminal prompt comes back. The newline after the number moves the cursor down before the shell displays the next prompt.
 
 [Work through the example](../../../start/visitor-recovery-c/05-recover-count.md) · [Previous episode](880-recover-paper.md) · [Next episode](882-recover-pick.md) · [Series](index.md)
 
@@ -136,4 +138,8 @@ Stage the office conversation “Did you just change my file?”
 
 [Work through the example](../../../start/visitor-recovery-c/05-recover-count.md) · [Previous episode](880-recover-paper.md) · [Next episode](882-recover-pick.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** That takes us to a new line. When the program finishes, the terminal prompt will appear underneath our answer. Have a look for it when you run your copy.
 -->

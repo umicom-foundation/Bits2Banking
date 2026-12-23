@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/501-which-line.md
 
 PURPOSE:
-Stage the office conversation “Which line do you want me to change?”
+Demonstrate the lesson with outline-literal.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# If the lesson numbers match, what else could be different?
+
+**Episode 501** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read past the lesson number
+
+*Islam and Sammy look at `outline-literal.c` on the office monitor.*
+
+**Islam** “Sammy, in the last program we looked up a lesson by its number. These two both say forty-one. Why would a comparison say they're different?”
+
+**Sammy** “Let me cover the start of each line for a moment. Read what's left. The first file says while loop. What have we got in the other one?”
+
+## 0:25–1:15 · Read the first eight bytes
+
+*Show [Read the first eight bytes](../../../assets/illustrations/c-workshop/score-series/text-rows-01-trace.svg) on @image1. Cover the numbers and uncover the first different letters.*
+
+**Islam** “For loop. That's the title for forty-two. So even though I can find forty-one in both copies, one of the titles is wrong.”
+
+**Sammy** “Exactly. For this exercise keep the number, full stop, spaces and title together. There's a C library function called string compare. We write it as s t r c m p. It looks at the two strings in order. When all the characters agree, it returns zero.”
+
+**Islam** “Hang on. The screen says Equal, zero. Didn't you just say zero means they agree?”
+
+## 1:15–2:20 · Compare the whole string
+
+*Show [Compare the whole string](../../../assets/illustrations/c-workshop/score-series/text-rows-01-result.svg) on @image1. Trace the comparison with zero before reading the result.*
+
+**Sammy** “I did. Follow the rest of the expression. I'm asking whether the answer from that function is equal to zero. The words differ, so the function gives a nonzero answer. Is that answer equal to zero?”
+
+**Islam** “No. Now I see why the last line says zero. If I change for back to while, the function returns zero and the question becomes true.”
+
+**Sammy** “Try that one change. Save the file, compile it again and watch the last line. It should now read Equal, one. Next we'll read the same two lines from files.”
+
+[Follow the written steps](../../../start/computer-to-c/compare-lines/01-which-line.md) · [Previous episode](500-caption-checks.md) · [Next episode](502-open-the-pair.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which line do you want me to change?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which line do you want me to change?
 
 **Episode 501** · Target 2:11 · Umicom office
@@ -88,3 +131,5 @@ Load [line-which-line-result.png](../../../assets/illustrations/office-video/lin
 **Sammy.** We could. Or we could get the computer to do what you just did with that envelope.
 
 [Work through the example](../../../start/computer-to-c/compare-lines/01-which-line.md) · [Previous episode](500-caption-checks.md) · [Next episode](502-open-the-pair.md) · [Opening series](index.md)
+
+-->

@@ -59,6 +59,8 @@ MIT
 
 ![Using 3.0 three times gives a total of 9.0 and an average of 3.0.](../../../assets/illustrations/c-average/average-calculation-after.png)
 
+*Keep the original sum visible while pointing to the answer on the second line.*
+
 **Sammy.** Let’s check our original calculation. Use that three point zero from the listing as each of the three inputs. What goes into D?
 
 **Adam.** Nine.
@@ -73,7 +75,7 @@ MIT
 
 *Adam writes the names of the variables across a blank sheet.*
 
-**Sammy.** Now choose three numbers of your own. Keep the two stages separate on paper. In the next lesson we’ll compare your answer with the computer’s.
+**Sammy.** Keep that nine on the screen. When we divide it by three we get three back. In the next lesson we’ll use those very same inputs to check the program.
 
 [Work through the example](../../../start/visitor-recovery-c/07-recover-copy.md) · [Previous episode](882-recover-pick.md) · [Next episode](884-recover-close.md) · [Series](index.md)
 
@@ -146,4 +148,8 @@ Stage the office conversation “Where are you going to put the recovered book?�
 
 [Work through the example](../../../start/visitor-recovery-c/07-recover-copy.md) · [Previous episode](882-recover-pick.md) · [Next episode](884-recover-close.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** Now choose three numbers of your own. Keep the two stages separate on paper. In the next lesson we’ll compare your answer with the computer’s.
 -->

@@ -2039,6043 +2039,2617 @@ Load the table into @image1. @image3 covers the answer columns. @image5 predicts
 
 **1:15–2:20** [Load Check both outcomes](../../../assets/illustrations/c-workshop/score-series/record-06-result.svg) as @image1. Read both fields after each call, then show the final status.
 
-## Episode 127 · [Why is there a blank line after every picture?](127-first-line-back.md)
+## Episode 127 · [Why is there a blank line after every score?](127-first-line-back.md)
 
-**0:26–1:10 · Office display**
+**0:25–1:15** [Load One line in memory](../../../assets/illustrations/c-workshop/score-series/record-07-trace.svg) as @image1. Trace the last two bytes with the pointer.
 
-[Load row-double.png](../../../assets/illustrations/office-video/row-double.png) as @image1.
+**1:15–2:20** [Load Compare the same input](../../../assets/illustrations/c-workshop/score-series/record-07-result.svg) as @image1. Move across the blank row and compare the two columns.
 
-Load @image1. @image2 points to the backslash and n.
+## Episode 128 · [Did the program read two records or one?](128-extra-picture.md)
 
-**1:10–1:55 · Full-screen insert**
+**0:25–1:15** [Load Five places in the array](../../../assets/illustrations/c-workshop/score-series/record-08-trace.svg) as @image1. Point to the last available byte before moving to the second call.
 
-[Load row-single.png](../../../assets/illustrations/office-video/row-single.png) as @image1.
+**1:15–2:20** [Load Two reads of one record](../../../assets/illustrations/c-workshop/score-series/record-08-result.svg) as @image1. Cover the second line, predict it and reveal the last digit.
 
-Switch @image1 to the compact list. @image4 traces the three rows.
+## Episode 129 · [Can a file end just after the last digit?](129-no-final-enter.md)
 
-## Episode 128 · [How did one long line become two pictures?](128-extra-picture.md)
+**0:25–1:15** [Load Read the last three bytes](../../../assets/illustrations/c-workshop/score-series/record-09-trace.svg) as @image1. Follow the last digit before looking for a line feed.
 
-**0:27–1:13 · Office display**
+**1:15–2:20** [Load Add the pending line](../../../assets/illustrations/c-workshop/score-series/record-09-result.svg) as @image1. Point to the two different additions that both give three.
 
-[Load row-frags.png](../../../assets/illustrations/office-video/row-frags.png) as @image1.
+## Episode 130 · [Why did the string stop before the last digit?](130-hidden-zero.md)
 
-Zoom to @image1. @image2 draws six squares below the first line.
+**0:25–1:15** [Load Seven bytes in storage](../../../assets/illustrations/c-workshop/score-series/record-10-trace.svg) as @image1. Place the cursor on the zero byte and pause before the digit 2.
 
-**1:13–1:56 · Full-screen insert**
+**1:15–2:20** [Load Measure two different lengths](../../../assets/illustrations/c-workshop/score-series/record-10-result.svg) as @image1. Point to the two lengths, then count the elements aloud.
 
-[Load row-chunks.png](../../../assets/illustrations/office-video/row-chunks.png) as @image1.
+## Episode 131 · [Why does the same score sometimes use an extra byte?](131-two-line-endings.md)
 
-Change @image1 to the two fragments. @image5 follows the second line.
+**0:25–1:15** [Load Keep the five data bytes](../../../assets/illustrations/c-workshop/score-series/record-11-trace.svg) as @image1. Read the ending from right to left.
 
-## Episode 129 · [Have we lost the last picture?](129-no-final-enter.md)
+**1:15–2:20** [Load Measure each suffix](../../../assets/illustrations/c-workshop/score-series/record-11-result.svg) as @image1. Compare the last row with the row for CR followed by LF.
 
-**0:27–1:11 · Office display**
+## Episode 132 · [Can we still read the next score after a long line?](132-next-good-row.md)
 
-[Load row-tail.png](../../../assets/illustrations/office-video/row-tail.png) as @image1.
+**0:25–1:15** [Load Stop storing and keep reading](../../../assets/illustrations/c-workshop/score-series/record-12-trace.svg) as @image1. Mark the spare byte reserved for zero.
 
-Display @image1. @image2 points just beyond the r in the second file.
+**1:15–2:20** [Load Recover the third row](../../../assets/illustrations/c-workshop/score-series/record-12-result.svg) as @image1. Point to the third row and explain how the loop reached it.
 
-**1:11–1:56 · Full-screen insert**
+## Episode 133 · [Is line two missing or was it rejected?](133-which-line.md)
 
-[Load row-empty.png](../../../assets/illustrations/office-video/row-empty.png) as @image1.
+**0:25–1:15** [Load Count every input line](../../../assets/illustrations/c-workshop/score-series/record-13-trace.svg) as @image1. Tap the second row before comparing its score with 100.
 
-Swap @image1 to the table. @image3 holds up a finger when text is waiting.
+**1:15–2:20** [Load Find the failing input](../../../assets/illustrations/c-workshop/score-series/record-13-result.svg) as @image1. Follow the reported number back to the file.
 
-## Episode 130 · [Why did the caption stop halfway across the screen?](130-hidden-zero.md)
+## Episode 134 · [Why did the first line seem to change?](134-hold-one-row.md)
 
-**0:27–1:11 · Office display**
+**0:25–1:15** [Load One buffer and two records](../../../assets/illustrations/c-workshop/score-series/record-14-trace.svg) as @image1. Draw the arrow once and leave it in place.
 
-[Load row-hidden.png](../../../assets/illustrations/office-video/row-hidden.png) as @image1.
+**1:15–2:20** [Load Follow the pointer twice](../../../assets/illustrations/c-workshop/score-series/record-14-result.svg) as @image1. Compare the pointer output with the stored first record.
 
-Show @image1. @image2 points to column seven and @image5 reads the remaining columns.
+## Episode 135 · [Can two records use the same position?](135-number-twice.md)
 
-**1:11–1:55 · Full-screen insert**
+**0:25–1:15** [Load Which field has to be unique?](../../../assets/illustrations/c-workshop/score-series/record-15-trace.svg) as @image1. Cover the scores and compare only the positions.
 
-[Load row-counted.png](../../../assets/illustrations/office-video/row-counted.png) as @image1.
+**1:15–2:20** [Load A match at index zero](../../../assets/illustrations/c-workshop/score-series/record-15-result.svg) as @image1. Convert the earlier index into the displayed line number.
 
-Change @image1 to the terminal results. @image2 indicates the first two counts.
+## Episode 136 · [Does a rejected row use a place in the array?](136-last-empty-slot.md)
 
-## Episode 131 · [Why is there an extra byte at the end of this line?](131-two-line-endings.md)
+**0:25–1:15** [Load Trace the second attempt](../../../assets/illustrations/c-workshop/score-series/record-16-trace.svg) as @image1. Keep the marker on the next free slot through the refusal.
 
-**0:27–1:12 · Office display**
+**1:15–2:20** [Load Count successful writes](../../../assets/illustrations/c-workshop/score-series/record-16-result.svg) as @image1. Compare the two rows where the count does not move.
 
-[Load row-breaks.png](../../../assets/illustrations/office-video/row-breaks.png) as @image1.
+## Episode 137 · [What if only the last score fails?](137-replace-the-sheet.md)
 
-Bring up @image1. @image2 follows the row with ten file bytes.
+**0:25–1:15** [Load Stop before the assignment](../../../assets/illustrations/c-workshop/score-series/record-17-trace.svg) as @image1. Follow both tables until the last score is read.
 
-**1:12–1:56 · Full-screen insert**
+**1:15–2:20** [Load Check the first score afterwards](../../../assets/illustrations/c-workshop/score-series/record-17-result.svg) as @image1. Ask for the first score before showing each result.
 
-[Load row-bare.png](../../../assets/illustrations/office-video/row-bare.png) as @image1.
+## Episode 138 · [When is it safe to divide the total by three?](138-check-a-file.md)
 
-Change @image1 to the escaped text. @image4 points inside the word Bay.
+**0:25–1:15** [Load Trace the three accepted scores](../../../assets/illustrations/c-workshop/score-series/record-18-trace.svg) as @image1. Read the positions and total before doing any division.
 
-## Episode 132 · [Can we recover after a line is too long?](132-next-good-row.md)
+**1:15–2:20** [Load Calculate after validation](../../../assets/illustrations/c-workshop/score-series/record-18-result.svg) as @image1. Contrast the successful run with the repeated position.
 
-**0:28–1:13 · Office display**
+## Episode 139 · [How can we tell if a boundary check is wrong?](139-exactly-enough.md)
 
-[Load row-limit.png](../../../assets/illustrations/office-video/row-limit.png) as @image1.
+**0:25–1:15** [Load Choose the boundary cases](../../../assets/illustrations/c-workshop/score-series/record-19-trace.svg) as @image1. Point to the two endpoints before looking outside them.
 
-Display @image1. @image4 follows each step from left to right.
+**1:15–2:20** [Load Change one expectation](../../../assets/illustrations/c-workshop/score-series/record-19-result.svg) as @image1. Show the altered prediction before revealing the failure.
 
-**1:13–1:57 · Full-screen insert**
+## Episode 140 · [How can we test a zero byte without editing the score file?](140-test-the-reader.md)
 
-[Load row-recover.png](../../../assets/illustrations/office-video/row-recover.png) as @image1.
+**0:25–1:15** [Load Two rows in the temporary stream](../../../assets/illustrations/c-workshop/score-series/record-20-trace.svg) as @image1. Trace the embedded zero separately from the final zero.
 
-Switch @image1 to the file and terminal. @image2 points to the good row after the error.
+**1:15–2:20** [Load Check the next successful read](../../../assets/illustrations/c-workshop/score-series/record-20-result.svg) as @image1. Point to the two independent checks on the same stream.
 
-## Episode 133 · [Which line should I correct?](133-which-line.md)
+## Episode 141 · [Is the first row still position one?](141-row-moved.md)
 
-**0:27–1:12 · Office display**
+**0:25–1:15** [Load Find position one](../../../assets/illustrations/c-workshop/score-series/record-21-trace.svg) as @image1. Point to the middle position before reading its score.
 
-[Load inspect-marks.png](../../../assets/illustrations/office-video/inspect-marks.png) as @image1.
+**1:15–2:20** [Load Read the matching element](../../../assets/illustrations/c-workshop/score-series/record-21-result.svg) as @image1. Read the two answers and identify the question each answers.
 
-Zoom to the editor on @image1. @image3 points to the margin.
+## Episode 142 · [Did a score change or just move?](142-caption-changed.md)
 
-**1:12–1:57 · Full-screen insert**
+**0:25–1:15** [Load Pair records by position](../../../assets/illustrations/c-workshop/score-series/record-22-trace.svg) as @image1. Trace position one across the rows, then compare the scores.
 
-[Load inspect-terminal.png](../../../assets/illustrations/office-video/inspect-terminal.png) as @image1.
+**1:15–2:20** [Load Report the changed value](../../../assets/illustrations/c-workshop/score-series/record-22-result.svg) as @image1. Ask why the two other positions did not appear.
 
-Replace @image1 with the inspection report. @image2 follows the lines from top to bottom.
+## Episode 143 · [Can both lists have two rows and still have different entries?](143-missing-and-new.md)
 
-## Episode 134 · [Why did all the pictures get the last caption?](134-hold-one-row.md)
+**0:25–1:15** [Load Reverse the search](../../../assets/illustrations/c-workshop/score-series/record-23-trace.svg) as @image1. Underline the shared two and mark the remaining entries.
 
-**0:27–1:13 · Office display**
+**1:15–2:20** [Load Check both directions](../../../assets/illustrations/c-workshop/score-series/record-23-result.svg) as @image1. Follow each count back to the argument order.
 
-[Load store-reuse.png](../../../assets/illustrations/office-video/store-reuse.png) as @image1.
+## Episode 144 · [Can one row move and change at the same time?](144-review-two-files.md)
 
-Show @image1. @image2 writes on a small whiteboard and hands @image5 three notes.
+**0:25–1:15** [Load Follow each position](../../../assets/illustrations/c-workshop/score-series/record-24-trace.svg) as @image1. Mark the row where both columns changed.
 
-**1:13–1:55 · Full-screen insert**
+**1:15–2:20** [Load Count moves independently](../../../assets/illustrations/c-workshop/score-series/record-24-result.svg) as @image1. Read both counts before showing the identical-file check.
 
-[Load store-copy.png](../../../assets/illustrations/office-video/store-copy.png) as @image1.
+## Episode 145 · [If both columns contain numbers, which one is the score?](145-caption-columns.md)
 
-Swap @image1 to the copies. @image5 lays her notes out in order.
+**0:25–1:15** [Load Two interpretations of one row](../../../assets/illustrations/c-workshop/score-series/record-29-trace.svg) as @image1. Cover the heading and ask what 72 describes.
 
-## Episode 135 · [What if two pictures have the same ID?](135-number-twice.md)
+**1:15–2:20** [Load Compare the whole header](../../../assets/illustrations/c-workshop/score-series/record-29-result.svg) as @image1. Mark the space that changes the third result.
 
-**0:28–1:12 · Office display**
+## Episode 146 · [Does a comma at the end mean the score is zero?](146-empty-column.md)
 
-[Load identity-two.png](../../../assets/illustrations/office-video/identity-two.png) as @image1.
+**0:25–1:15** [Load Count characters in each field](../../../assets/illustrations/c-workshop/score-series/record-30-trace.svg) as @image1. Point to the digit zero and then to the empty space after the comma.
 
-Display @image1. @image2 covers the ID column and then reveals it.
+**1:15–2:20** [Load Keep the empty field](../../../assets/illustrations/c-workshop/score-series/record-30-result.svg) as @image1. Compare the lengths of the two incomplete rows.
 
-**1:12–1:57 · Full-screen insert**
+## Episode 147 · [Why are there two commas but only two fields?](147-title-comma.md)
 
-[Load identity-report.png](../../../assets/illustrations/office-video/identity-report.png) as @image1.
+**0:25–1:15** [Load Trace the two commas](../../../assets/illustrations/c-workshop/score-series/record-31-trace.svg) as @image1. Follow the first quote before pointing at the second comma.
 
-Switch @image1 to the report. @image4 points to the two line numbers.
+**1:15–2:20** [Load Read the two decisions](../../../assets/illustrations/c-workshop/score-series/record-31-result.svg) as @image1. Match the two indices with the text on the first screen.
 
-## Episode 136 · [Does a rejected picture take up a place?](136-last-empty-slot.md)
+## Episode 148 · [Why are the quotation marks doubled?](148-two-quote-marks.md)
 
-**0:26–1:12 · Office display**
+**0:25–1:15** [Load Read the stored CSV characters](../../../assets/illustrations/c-workshop/score-series/record-32-trace.svg) as @image1. Cover the outer quotes and mark the two pairs inside.
 
-[Load shelf-free.png](../../../assets/illustrations/office-video/shelf-free.png) as @image1.
+**1:15–2:20** [Load Print the decoded field](../../../assets/illustrations/c-workshop/score-series/record-32-result.svg) as @image1. Count the displayed quotes around the greeting.
 
-Bring up @image1. @image2 moves the pictures onto the stands as @image4 reads.
+## Episode 149 · [If a field is quoted, does that make it a valid score?](149-read-export.md)
 
-**1:12–1:57 · Full-screen insert**
+**0:25–1:15** [Load Two separate checks](../../../assets/illustrations/c-workshop/score-series/record-33-trace.svg) as @image1. Underline the comma that remains inside the last field.
 
-[Load shelf-limit.png](../../../assets/illustrations/office-video/shelf-limit.png) as @image1.
+**1:15–2:20** [Load Only valid records are displayed](../../../assets/illustrations/c-workshop/score-series/record-33-result.svg) as @image1. Point to the two different reasons for refusal.
 
-Replace @image1 with the array and output. @image2 points to the two numbered positions.
+## Episode 150 · [Can the spelling change while the number stays the same?](150-caption-round-trip.md)
 
-## Episode 137 · [Should we replace the old sheet when one row fails?](137-replace-the-sheet.md)
+**0:25–1:15** [Load Follow the two integer values](../../../assets/illustrations/c-workshop/score-series/record-34-trace.svg) as @image1. Point out the leading zero before formatting.
 
-**0:26–1:11 · Office display**
+**1:15–2:20** [Load Check the round trip](../../../assets/illustrations/c-workshop/score-series/record-34-result.svg) as @image1. Compare the two strings before revealing the field comparison.
 
-[Load stage-candidate.png](../../../assets/illustrations/office-video/stage-candidate.png) as @image1.
+## Episode 151 · [Could a reader reject every row and still pass our test?](151-damaged-caption.md)
 
-Show @image1. @image2 points to the proposed pair while @image3 holds the original proof.
+**0:25–1:15** [Load Test rejection and acceptance](../../../assets/illustrations/c-workshop/score-series/record-35-trace.svg) as @image1. Pause at the one row that must be accepted.
 
-**1:11–1:56 · Full-screen insert**
+**1:15–2:20** [Load Check the test itself](../../../assets/illustrations/c-workshop/score-series/record-35-result.svg) as @image1. Ask which prediction disagrees with the changed example.
 
-[Load stage-retain.png](../../../assets/illustrations/office-video/stage-retain.png) as @image1.
+## Episode 152 · [Why did three valid rows fail as a group?](152-file-or-row.md)
 
-Replace @image1 with the results table. @image3 hands @image2 the missing title.
+**0:25–1:15** [Load Compare the position columns](../../../assets/illustrations/c-workshop/score-series/record-36-trace.svg) as @image1. Hide the score column and read the positions.
 
-## Episode 138 · [How do we check a whole file before accepting it?](138-check-a-file.md)
+**1:15–2:20** [Load Read the complete result](../../../assets/illustrations/c-workshop/score-series/record-36-result.svg) as @image1. Identify the one change needed to accept the second table.
 
-**0:27–1:14 · Office display**
+## Episode 153 · [Can the rows move and still describe the same values?](153-different-files.md)
 
-[Load load-decision.png](../../../assets/illustrations/office-video/load-decision.png) as @image1.
+**0:25–1:15** [Load Compare the values by key](../../../assets/illustrations/c-workshop/score-series/record-37-trace.svg) as @image1. Draw a line between equal positions in different rows.
 
-Show @image1. @image2 follows the three boxes with the mouse.
+**1:15–2:20** [Load Change only the second input](../../../assets/illustrations/c-workshop/score-series/record-37-result.svg) as @image1. Compare the result after replacing the second file.
 
-**1:14–1:58 · Full-screen insert**
+## Episode 154 · [Which row moved first?](154-cover-moved.md)
 
-[Load load-close.png](../../../assets/illustrations/office-video/load-close.png) as @image1.
+**0:25–1:15** [Load Compare row one with row one](../../../assets/illustrations/c-workshop/score-series/record-38-trace.svg) as @image1. Read the top data row in each file without searching.
 
-Replace @image1 with the two runs. @image5 covers the right side first.
+**1:15–2:20** [Load Report the first mismatch](../../../assets/illustrations/c-workshop/score-series/record-38-result.svg) as @image1. Show how changing a score can leave the position order intact.
 
-## Episode 139 · [How do we check both sides of a limit?](139-exactly-enough.md)
+## Episode 155 · [What if the reader and writer make the same mistake?](155-check-the-writer.md)
 
-**0:26–1:11 · Office display**
+**0:25–1:15** [Load Count the line endings](../../../assets/illustrations/c-workshop/score-series/record-39-trace.svg) as @image1. Count two ending bytes for every line, including the last.
 
-[Load test-near.png](../../../assets/illustrations/office-video/test-near.png) as @image1.
+**1:15–2:20** [Load Keep the length and change a digit](../../../assets/illustrations/c-workshop/score-series/record-39-result.svg) as @image1. Keep the byte count in view as the match result changes.
 
-Show @image1. @image4 covers the last column. @image2 points to the exclamation mark.
+## Episode 156 · [How do we know the new CSV file can be read back?](156-proof-before-printing.md)
 
-**1:11–1:56 · Full-screen insert**
+**0:25–1:15** [Load Read the new file after closing](../../../assets/illustrations/c-workshop/score-series/record-40-trace.svg) as @image1. Follow the last score across both formats.
 
-[Load test-keep.png](../../../assets/illustrations/office-video/test-keep.png) as @image1.
+**1:15–2:20** [Load Verify before reporting success](../../../assets/illustrations/c-workshop/score-series/record-40-result.svg) as @image1. Point to the second argument before discussing a repeat run.
 
-Replace @image1 with case eleven. @image2 points to the expected ID.
+## Episode 157 · [Why did the terminal give my program three arguments?](157-two-words.md)
 
-## Episode 140 · [Can we check a broken file without damaging our own?](140-test-the-reader.md)
+**0:25–1:15** [Load Group the words](../../../assets/illustrations/c-workshop/score-series/record-41-trace.svg) as @image1. Move across the two words between the quotes.
 
-**0:28–1:13 · Office display**
+**1:15–2:20** [Load Remove the quotation marks](../../../assets/illustrations/c-workshop/score-series/record-41-result.svg) as @image1. Show where the position moved after the quotes came off.
 
-[Load test-octets.png](../../../assets/illustrations/office-video/test-octets.png) as @image1.
+## Episode 158 · [Should the program accept 2x as position two?](158-typed-number.md)
 
-Load @image1. @image2 points to the third line and follows it to the right.
+**0:25–1:15** [Load Check the whole argument](../../../assets/illustrations/c-workshop/score-series/record-42-trace.svg) as @image1. Pause on the second byte of each string.
 
-**1:13–1:59 · Full-screen insert**
+**1:15–2:20** [Load Try the same first digit](../../../assets/illustrations/c-workshop/score-series/record-42-result.svg) as @image1. Ask which condition refuses the extra letter.
 
-[Load test-read.png](../../../assets/illustrations/office-video/test-read.png) as @image1.
+## Episode 159 · [Which scores contain the digit 7?](159-title-fragment.md)
 
-Switch @image1 to the sequence of reads. @image3 counts from the fifth read onwards.
+**0:25–1:15** [Load Find a sequence inside a string](../../../assets/illustrations/c-workshop/score-series/record-43-trace.svg) as @image1. Trace the character 7 in each of the first two strings.
 
-## Episode 141 · [Did the picture change or did it move?](141-row-moved.md)
+**1:15–2:20** [Load Count records once](../../../assets/illustrations/c-workshop/score-series/record-43-result.svg) as @image1. Underline both threes and count the output lines.
 
-**0:27–1:12 · Office display**
+## Episode 160 · [Should Score and score find the same column?](160-capital-door.md)
 
-[Load compare-index.png](../../../assets/illustrations/office-video/compare-index.png) as @image1.
+**0:25–1:15** [Load Compare letters and length](../../../assets/illustrations/c-workshop/score-series/record-44-trace.svg) as @image1. Cover the final letter until the common prefix has been read.
 
-Display @image1. @image5 points to the two highlighted rows.
+**1:15–2:20** [Load Compare two rules](../../../assets/illustrations/c-workshop/score-series/record-44-result.svg) as @image1. Compare the two answers for Score and then for scores.
 
-**1:12–1:55 · Full-screen insert**
+## Episode 161 · [Where is position one after the file is sorted?](161-search-the-file.md)
 
-[Load compare-id.png](../../../assets/illustrations/office-video/compare-id.png) as @image1.
+**0:25–1:15** [Load Search by the saved position](../../../assets/illustrations/c-workshop/score-series/record-45-trace.svg) as @image1. Point at the middle column before moving across the row.
 
-Switch @image1 to the matched rows. @image2 moves the pointer up the right list.
+**1:15–2:20** [Load Read all three numbers](../../../assets/illustrations/c-workshop/score-series/record-45-result.svg) as @image1. Read the two results without counting the header.
 
-## Episode 142 · [Which title actually changed?](142-caption-changed.md)
+## Episode 162 · [Did the program look at all three scores?](162-nothing-found.md)
 
-**0:27–1:11 · Office display**
+**0:25–1:15** [Load Choose the right answer](../../../assets/illustrations/c-workshop/score-series/record-46-trace.svg) as @image1. Pause at the decision to enter the search loop.
 
-[Load compare-title.png](../../../assets/illustrations/office-video/compare-title.png) as @image1.
+**1:15–2:20** [Load Read the message and the status](../../../assets/illustrations/c-workshop/score-series/record-46-result.svg) as @image1. Read each message with its corresponding status.
 
-Zoom to @image1. @image2 covers the last digit of each caption.
+## Episode 163 · [Which 72 did we find?](163-two-matches.md)
 
-**1:11–1:57 · Full-screen insert**
+**0:25–1:15** [Load Keep both matching positions](../../../assets/illustrations/c-workshop/score-series/record-47-trace.svg) as @image1. Stop after the first result and ask whether the search is finished.
 
-[Load compare-diff.png](../../../assets/illustrations/office-video/compare-diff.png) as @image1.
+**1:15–2:20** [Load Finish the entire search](../../../assets/illustrations/c-workshop/score-series/record-47-result.svg) as @image1. Point to the two distinct positions with the same score.
 
-Replace @image1 with the comparison table. @image3 points to picture eight.
+## Episode 164 · [How can we find the same 72 after the rows move?](164-remember-my-picture.md)
 
-## Episode 143 · [How many pictures arrived and how many went missing?](143-missing-and-new.md)
+**0:25–1:15** [Load Track position three](../../../assets/illustrations/c-workshop/score-series/record-48-trace.svg) as @image1. Point to the two occurrences of 72 before choosing position three.
 
-**0:27–1:13 · Office display**
+**1:15–2:20** [Load Find the saved position again](../../../assets/illustrations/c-workshop/score-series/record-48-result.svg) as @image1. Compare the changing row number with the saved position.
 
-[Load compare-two.png](../../../assets/illustrations/office-video/compare-two.png) as @image1.
+## Episode 165 · [Can I see the change before I accept it?](165-preview.md)
 
-Show @image1. @image2 traces the left column and @image4 checks the right.
+**0:25–1:15** [Load Copy both fields](../../../assets/illustrations/c-workshop/score-series/edit-01-trace.svg) as @image1. Underline the field after the dot. Pause before showing the second screen.
 
-**1:13–1:57 · Full-screen insert**
+**1:15–2:20** [Load Read the two structures](../../../assets/illustrations/c-workshop/score-series/edit-01-result.svg) as @image1. Read both positions aloud, then compare the scores.
 
-[Load compare-both.png](../../../assets/illustrations/office-video/compare-both.png) as @image1.
+## Episode 166 · [Why did the original change as well?](166-alias.md)
 
-Swap @image1 to the report. @image4 now leads the search.
+**0:25–1:15** [Load Follow the address](../../../assets/illustrations/c-workshop/score-series/edit-02-trace.svg) as @image1. Trace the arrow from the pointer to the current record.
 
-## Episode 144 · [Can we trust the differences between these two sheets?](144-review-two-files.md)
+**1:15–2:20** [Load Read through both names](../../../assets/illustrations/c-workshop/score-series/edit-02-result.svg) as @image1. Compare the last two lines with the copy.
 
-**0:28–1:13 · Office display**
+## Episode 167 · [How did two digits turn into 720?](167-shorter.md)
 
-[Load compare-gate.png](../../../assets/illustrations/office-video/compare-gate.png) as @image1.
+**0:25–1:15** [Load Locate the old digit](../../../assets/illustrations/c-workshop/score-series/edit-03-trace.svg) as @image1. Point at the old digit zero and then the terminator.
 
-Display @image1. @image5 points to the x in the revised list.
+**1:15–2:20** [Load Read up to the first zero byte](../../../assets/illustrations/c-workshop/score-series/edit-03-result.svg) as @image1. Follow the first string up to index 3 and the second up to index 2.
 
-**1:13–1:58 · Full-screen insert**
+## Episode 168 · [Could the text say 10 when the score is 100?](168-fit.md)
 
-[Load compare-report.png](../../../assets/illustrations/office-video/compare-report.png) as @image1.
+**0:25–1:15** [Load Three digits need four bytes](../../../assets/illustrations/c-workshop/score-series/edit-04-trace.svg) as @image1. Count the digits and mark the extra byte for the end.
 
-Replace @image1 with the complete comparison. @image2 lets each person read one result.
+**1:15–2:20** [Load Reject the shortened output](../../../assets/illustrations/c-workshop/score-series/edit-04-result.svg) as @image1. Compare the first diagnostic with the complete value.
 
-## Episode 145 · [Why did the editor swap my columns?](145-caption-columns.md)
+## Episode 169 · [Do two scores of 72 mean the records match?](169-same.md)
 
-**0:27–1:13 · Office display**
+**0:25–1:15** [Load Keep one difference per check](../../../assets/illustrations/c-workshop/score-series/edit-05-trace.svg) as @image1. Cover the score column and identify the change in position.
 
-[Load csv-order.png](../../../assets/illustrations/office-video/csv-order.png) as @image1.
+**1:15–2:20** [Load Read one answer per comparison](../../../assets/illustrations/c-workshop/score-series/edit-05-result.svg) as @image1. Reveal the final comparison after the draft has been reset.
 
-Display @image1. @image2 traces the first column of each list.
+## Episode 170 · [What does Cancel actually have to do?](170-decision.md)
 
-**1:13–1:57 · Full-screen insert**
+**0:25–1:15** [Load Find the only write](../../../assets/illustrations/c-workshop/score-series/edit-06-trace.svg) as @image1. Trace the two early returns before the assignment.
 
-[Load csv-heading.png](../../../assets/illustrations/office-video/csv-heading.png) as @image1.
+**1:15–2:20** [Load Separate a decision from program status](../../../assets/illustrations/c-workshop/score-series/edit-06-result.svg) as @image1. Point to the unchanged score twice and then the accepted edit.
 
-Change @image1 to the terminal. @image3 points to the space in the third heading.
+## Episode 171 · [Which 72 will this assignment change?](171-moved-edit.md)
 
-## Episode 146 · [Where did the empty caption go?](146-empty-column.md)
+**0:25–1:15** [Load Locate the original position](../../../assets/illustrations/c-workshop/score-series/edit-07-trace.svg) as @image1. Highlight the first row and follow its position to the condition.
 
-**0:28–1:13 · Office display**
+**1:15–2:20** [Load Compare both rows that held 72](../../../assets/illustrations/c-workshop/score-series/edit-07-result.svg) as @image1. Read both original positions before naming the changed score.
 
-[Load csv-empty.png](../../../assets/illustrations/office-video/csv-empty.png) as @image1.
+## Episode 172 · [What if the score changed during the review?](172-conflict.md)
 
-Show @image1. @image2 draws two boxes on paper for @image4.
+**0:25–1:15** [Load Compare what was reviewed](../../../assets/illustrations/c-workshop/score-series/edit-08-trace.svg) as @image1. Compare the original and current values before showing the proposal.
 
-**1:13–1:57 · Full-screen insert**
+**1:15–2:20** [Load Keep the latest value](../../../assets/illustrations/c-workshop/score-series/edit-08-result.svg) as @image1. Distinguish a declined edit from a failed program check.
 
-[Load csv-count.png](../../../assets/illustrations/office-video/csv-count.png) as @image1.
+## Episode 173 · [Can we undo a change twice?](173-undo.md)
 
-Change @image1 to the bracketed output. @image4 counts pairs on the last line.
+**0:25–1:15** [Load Save before assigning](../../../assets/illustrations/c-workshop/score-series/edit-09-trace.svg) as @image1. Trace the old current value into the previous field.
 
-## Episode 147 · [Does this comma start another column?](147-title-comma.md)
+**1:15–2:20** [Load Check the second request](../../../assets/illustrations/c-workshop/score-series/edit-09-result.svg) as @image1. Keep the flag visible as the second request is declined.
 
-**0:27–1:12 · Office display**
+## Episode 174 · [Why does a new edit change what I can redo?](174-history.md)
 
-[Load csv-quoted.png](../../../assets/illustrations/office-video/csv-quoted.png) as @image1.
+**0:25–1:15** [Load Follow the available direction](../../../assets/illustrations/c-workshop/score-series/edit-10-trace.svg) as @image1. Point to the two values as they exchange places.
 
-Show @image1. @image2 points to the marks before East and after door.
+**1:15–2:20** [Load Try Redo after another edit](../../../assets/illustrations/c-workshop/score-series/edit-10-result.svg) as @image1. Hold the final line while comparing the two possible next actions.
 
-**1:12–1:57 · Full-screen insert**
+## Episode 175 · [Why did the input stop at the space?](175-typing.md)
 
-[Load csv-scan.png](../../../assets/illustrations/office-video/csv-scan.png) as @image1.
+**0:25–1:15** [Load Locate the separator](../../../assets/illustrations/c-workshop/score-series/edit-11-trace.svg) as @image1. Put the cursor between the colon and the first score digit.
 
-Change @image1 to the trace. @image5 follows the two labels under each row.
+**1:15–2:20** [Load Check a complete row](../../../assets/illustrations/c-workshop/score-series/edit-11-result.svg) as @image1. Type the row once, pause at the space and press Enter after 33.
 
-## Episode 148 · [Why are there three quotation marks after the A?](148-two-quote-marks.md)
+## Episode 176 · [Would the letter A be enough to accept the change?](176-confirm.md)
 
-**0:27–1:12 · Office display**
+**0:25–1:15** [Load Look beyond the first letter](../../../assets/illustrations/c-workshop/score-series/edit-12-trace.svg) as @image1. Highlight the end marker after the single A.
 
-[Load csv-door.png](../../../assets/illustrations/office-video/csv-door.png) as @image1.
+**1:15–2:20** [Load Try the shorter answer](../../../assets/illustrations/c-workshop/score-series/edit-12-result.svg) as @image1. Try A first, then enter the full word on a new run.
 
-Show @image1. @image2 covers the first and last marks with two fingers.
+## Episode 177 · [Where did my change go when I ran the program again?](177-desk.md)
 
-**1:12–1:57 · Full-screen insert**
+**0:25–1:15** [Load Follow the values](../../../assets/illustrations/c-workshop/score-series/edit-13-trace.svg) as @image1. Point out the original file value before accepting the change.
 
-[Load csv-close.png](../../../assets/illustrations/office-video/csv-close.png) as @image1.
+**1:15–2:20** [Load Check the preview](../../../assets/illustrations/c-workshop/score-series/edit-13-result.svg) as @image1. Enter both lines, then restart and stop at the new preview.
 
-Change @image1 to the three endings. @image5 points to the unfinished example.
+## Episode 178 · [Should we keep the first row if the second one is wrong?](178-plan.md)
 
-## Episode 149 · [Can we read the editor’s picture list?](149-read-export.md)
+**0:25–1:15** [Load Check the two inputs](../../../assets/illustrations/c-workshop/score-series/edit-14-trace.svg) as @image1. Underline the first digit of each row in both files.
 
-**0:27–1:13 · Office display**
+**1:15–2:20** [Load Read both requests](../../../assets/illustrations/c-workshop/score-series/edit-14-result.svg) as @image1. Change only the filename and compare the two counts.
 
-[Load csv-field.png](../../../assets/illustrations/office-video/csv-field.png) as @image1.
+## Episode 179 · [How can the first score stay at 72 after an assignment?](179-staging.md)
 
-Show @image1. @image2 traces the change from the file to the middle box.
+**0:25–1:15** [Load Follow the first score](../../../assets/illustrations/c-workshop/score-series/edit-15-trace.svg) as @image1. Keep the current table on screen as the draft changes.
 
-**1:13–1:58 · Full-screen insert**
+**1:15–2:20** [Load Check the caller’s table](../../../assets/illustrations/c-workshop/score-series/edit-15-result.svg) as @image1. Read the first score after the failed second lookup.
 
-[Load csv-checked.png](../../../assets/illustrations/office-video/csv-checked.png) as @image1.
+## Episode 180 · [Why did two requests produce just one line?](180-difference.md)
 
-Replace @image1 with the two terminal runs. @image3 points to the line numbers.
+**0:25–1:15** [Load Compare the scores](../../../assets/illustrations/c-workshop/score-series/edit-16-trace.svg) as @image1. Compare the first and last requests with their earlier scores.
 
-## Episode 150 · [Did the caption survive the trip back?](150-caption-round-trip.md)
+**1:15–2:20** [Load Check the difference report](../../../assets/illustrations/c-workshop/score-series/edit-16-result.svg) as @image1. Pause after the single report line and show the status.
 
-**0:28–1:13 · Office display**
+## Episode 181 · [Why are there four lines for three scores?](181-proof-copy.md)
 
-[Load csv-out.png](../../../assets/illustrations/office-video/csv-out.png) as @image1.
+**0:25–1:15** [Load Count the header once](../../../assets/illustrations/c-workshop/score-series/edit-17-trace.svg) as @image1. Read down the four lines and take the cursor back to the start.
 
-Show @image1. @image5 follows the title from left to right.
+**1:15–2:20** [Load Check the count](../../../assets/illustrations/c-workshop/score-series/edit-17-result.svg) as @image1. Repeat with one different score to show the limit of counting.
 
-**1:13–1:59 · Full-screen insert**
+## Episode 182 · [What happens if I run the writer twice?](182-new-copy.md)
 
-[Load csv-back.png](../../../assets/illustrations/office-video/csv-back.png) as @image1.
+**0:25–1:15** [Load Check before opening](../../../assets/illustrations/c-workshop/score-series/edit-18-trace.svg) as @image1. Point to the x at the end of the mode.
 
-Switch @image1 to the four results. @image4 points to 999.
+**1:15–2:20** [Load Compare both attempts](../../../assets/illustrations/c-workshop/score-series/edit-18-result.svg) as @image1. Keep the earlier file in place while repeating the command.
 
-## Episode 151 · [Would our reader notice a damaged caption?](151-damaged-caption.md)
+## Episode 183 · [Can two valid files contain different answers?](183-read-back.md)
 
-**0:26–1:12 · Office display**
+**0:25–1:15** [Load Check one index at a time](../../../assets/illustrations/c-workshop/score-series/edit-19-trace.svg) as @image1. Compare only index zero first.
 
-[Load reject-fields.png](../../../assets/illustrations/office-video/reject-fields.png) as @image1.
+**1:15–2:20** [Load Distinguish a mismatch from a read error](../../../assets/illustrations/c-workshop/score-series/edit-19-result.svg) as @image1. Read the two answers and then the second process status.
 
-Show @image1. @image2 points to the two versions of the title.
+## Episode 184 · [When is it safe to say the new file matches?](184-editor.md)
 
-**1:12–1:57 · Full-screen insert**
+**0:25–1:15** [Load Trace the three files](../../../assets/illustrations/c-workshop/score-series/edit-20-trace.svg) as @image1. Highlight the one field that changes.
 
-[Load reject-proof.png](../../../assets/illustrations/office-video/reject-proof.png) as @image1.
+**1:15–2:20** [Load Check the last row](../../../assets/illustrations/c-workshop/score-series/edit-20-result.svg) as @image1. Read the last row from the newly opened file.
 
-Replace @image1 with the expected results. @image5 reads across case two.
+## Episode 185 · [Which row should I read in each file?](185-three-copies.md)
 
-## Episode 152 · [Why did every line pass but the whole list fail?](152-file-or-row.md)
+**0:25–1:15** [Load Separate row and position](../../../assets/illustrations/c-workshop/score-series/edit-23-trace.svg) as @image1. Find the same position in all three tables.
 
-**0:28–1:12 · Office display**
+**1:15–2:20** [Load Compare one record across files](../../../assets/illustrations/c-workshop/score-series/edit-23-result.svg) as @image1. Read the scores without the row numbers, then the row numbers alone.
 
-[Load csv-repeat.png](../../../assets/illustrations/office-video/csv-repeat.png) as @image1.
+## Episode 186 · [Do we need to apply the same change twice?](186-agreement.md)
 
-Show @image1. @image3 points at each number in turn.
+**0:25–1:15** [Load Compare the two later readings](../../../assets/illustrations/c-workshop/score-series/edit-24-trace.svg) as @image1. Cover the original score and compare the other two.
 
-**1:12–1:57 · Full-screen insert**
+**1:15–2:20** [Load Check the returned choice](../../../assets/illustrations/c-workshop/score-series/edit-24-result.svg) as @image1. Show that both changed and unchanged values can agree.
 
-[Load csv-import.png](../../../assets/illustrations/office-video/csv-import.png) as @image1.
+## Episode 187 · [How do we know which value to keep?](187-old-note.md)
 
-Switch @image1 to the two results. @image2 indicates the duplicate warning.
+**0:25–1:15** [Load Find the unchanged side](../../../assets/illustrations/c-workshop/score-series/edit-25-trace.svg) as @image1. Underline the later number that still equals the original.
 
-## Episode 153 · [Can two different files describe the same photographs?](153-different-files.md)
+**1:15–2:20** [Load Inspect both decisions](../../../assets/illustrations/c-workshop/score-series/edit-25-result.svg) as @image1. Read both checks and repeat the first with the smaller value.
 
-**0:27–1:12 · Office display**
+## Episode 188 · [Does a missing score mean zero?](188-missing-id.md)
 
-[Load content-files.png](../../../assets/illustrations/office-video/content-files.png) as @image1.
+**0:25–1:15** [Load Compare presence before values](../../../assets/illustrations/c-workshop/score-series/edit-26-trace.svg) as @image1. Contrast the missing index with the saved zero.
 
-Display @image1. @image2 points to picture twelve on both sides.
+**1:15–2:20** [Load Read the presence report](../../../assets/illustrations/c-workshop/score-series/edit-26-result.svg) as @image1. Read each message with the corresponding column.
 
-**1:12–1:57 · Full-screen insert**
+## Episode 189 · [Which two changes need a review?](189-verdict.md)
 
-[Load content-match.png](../../../assets/illustrations/office-video/content-match.png) as @image1.
+**0:25–1:15** [Load Read the three values in order](../../../assets/illustrations/c-workshop/score-series/edit-27-trace.svg) as @image1. Pause before revealing the final choice.
 
-Replace @image1 with the table of decoded fields. @image4 points to the comma.
+**1:15–2:20** [Load Display the decision](../../../assets/illustrations/c-workshop/score-series/edit-27-result.svg) as @image1. Replace one value and point to the changed message.
 
-## Episode 154 · [Why is the wrong picture on the cover?](154-cover-moved.md)
+## Episode 190 · [Can we keep both edits and the current order?](190-combine.md)
 
-**0:27–1:12 · Office display**
+**0:25–1:15** [Load Match by position](../../../assets/illustrations/c-workshop/score-series/edit-28-trace.svg) as @image1. Highlight the source of each changed value.
 
-[Load cover-files.png](../../../assets/illustrations/office-video/cover-files.png) as @image1.
+**1:15–2:20** [Load Check the order and scores](../../../assets/illustrations/c-workshop/score-series/edit-28-result.svg) as @image1. Read the left column first and the right column second.
 
-Load @image1. @image2 points first to the left, then to the right.
+## Episode 191 · [Does reviewing one score settle the other one?](191-resolution.md)
 
-**1:12–1:57 · Full-screen insert**
+**0:25–1:15** [Load Count each position once](../../../assets/illustrations/c-workshop/score-series/edit-29-trace.svg) as @image1. Point to the flag that stays set after the first review.
 
-[Load cover-compare.png](../../../assets/illustrations/office-video/cover-compare.png) as @image1.
+**1:15–2:20** [Load Check after the first decision](../../../assets/illustrations/c-workshop/score-series/edit-29-result.svg) as @image1. Distinguish Ready from the process status.
 
-Swap @image1 to the comparison results. @image3 reads the last line.
+## Episode 192 · [Why do four decisions need five test cases?](192-review-cases.md)
 
-## Episode 155 · [How can we check the writer without trusting the reader?](155-check-the-writer.md)
+**0:25–1:15** [Load Separate two ways to agree](../../../assets/illustrations/c-workshop/score-series/edit-30-trace.svg) as @image1. Compare only the first two rows, then count the other patterns.
 
-**0:28–1:14 · Office display**
+**1:15–2:20** [Load Read a deliberate failure](../../../assets/illustrations/c-workshop/score-series/edit-30-result.svg) as @image1. Show which expected value changed and restore it afterwards.
 
-[Load golden-line.png](../../../assets/illustrations/office-video/golden-line.png) as @image1.
+## Episode 193 · [What stops an unresolved score reaching the output file?](193-final-proof.md)
 
-Reveal @image1. @image5 counts on the paper while @image2 points to each part.
+**0:25–1:15** [Load Trace the first position](../../../assets/illustrations/c-workshop/score-series/edit-31-trace.svg) as @image1. Follow the first position from the current file to the decision.
 
-**1:14–1:58 · Full-screen insert**
+**1:15–2:20** [Load Compare the two runs](../../../assets/illustrations/c-workshop/score-series/edit-31-result.svg) as @image1. Trace the early return and leave the second filename visible.
 
-[Load golden-count.png](../../../assets/illustrations/office-video/golden-count.png) as @image1.
+## Episode 194 · [How can row one hold position three?](194-page-number.md)
 
-Replace @image1 with the final positions. @image2 points at position eighteen.
+**0:25–1:15** [Load Distinguish three numbers](../../../assets/illustrations/c-workshop/score-series/edit-33-trace.svg) as @image1. Point at the three different numbers for the first score.
 
-## Episode 156 · [Is the whole picture list ready to print?](156-proof-before-printing.md)
+**1:15–2:20** [Load Check the first and last rows](../../../assets/illustrations/c-workshop/score-series/edit-33-result.svg) as @image1. Request the row just beyond the table.
 
-**0:28–1:14 · Office display**
+## Episode 195 · [Will swapping the first and last rows move the last one to the front?](195-swap-pages.md)
 
-[Load proof-path.png](../../../assets/illustrations/office-video/proof-path.png) as @image1.
+**0:25–1:15** [Load Keep the first record available](../../../assets/illustrations/c-workshop/score-series/edit-34-trace.svg) as @image1. Point to the saved value while the first and last rows look alike.
 
-Show @image1. @image2 follows the boxes while @image4 checks the original list.
+**1:15–2:20** [Load Inspect the middle row](../../../assets/illustrations/c-workshop/score-series/edit-34-result.svg) as @image1. Compare the middle position before and after the swap.
 
-**1:14–1:59 · Full-screen insert**
+## Episode 196 · [Which row do I copy first?](196-move-cover.md)
 
-[Load proof-sheet.png](../../../assets/illustrations/office-video/proof-sheet.png) as @image1.
+**0:25–1:15** [Load Trace the shift by original position](../../../assets/illustrations/c-workshop/score-series/edit-35-trace.svg) as @image1. Point to the source of each assignment before the destination.
 
-Change @image1 to the two outcomes. @image5 points to the lower result.
+**1:15–2:20** [Load Check the two shifted positions](../../../assets/illustrations/c-workshop/score-series/edit-35-result.svg) as @image1. Read positions 1 and 2 in their retained order.
 
-## Episode 157 · [Why did my title arrive in two pieces?](157-two-words.md)
+## Episode 197 · [Can we move both rows with one library call?](197-move-back.md)
 
-**0:26–1:12 · Office display**
+**0:25–1:15** [Load Mark the shared index](../../../assets/illustrations/c-workshop/score-series/edit-36-trace.svg) as @image1. Highlight index 1 in both ranges.
 
-[Load args-split.png](../../../assets/illustrations/office-video/args-split.png) as @image1.
+**1:15–2:20** [Load Read the restored order](../../../assets/illustrations/c-workshop/score-series/edit-36-result.svg) as @image1. Show the last assignment after the shift.
 
-Show @image1. @image2 points to the two pairs of brackets.
+## Episode 198 · [What stays in place if I move row three to row two?](198-place-photo.md)
 
-**1:12–1:56 · Full-screen insert**
+**0:25–1:15** [Load Mark the rows involved](../../../assets/illustrations/c-workshop/score-series/edit-37-trace.svg) as @image1. Keep the first row outside the highlighted interval.
 
-[Load args-one.png](../../../assets/illustrations/office-video/args-one.png) as @image1.
+**1:15–2:20** [Load Check the unchanged row](../../../assets/illustrations/c-workshop/score-series/edit-37-result.svg) as @image1. Compare the first row with the original input.
 
-Replace @image1 with the two terminal examples. @image3 types the quoted title.
+## Episode 199 · [Would moving a row back prove the first move worked?](199-page-cases.md)
 
-## Episode 158 · [Did the reader ask for picture 8 or picture 8x?](158-typed-number.md)
+**0:25–1:15** [Load Predict the order independently](../../../assets/illustrations/c-workshop/score-series/edit-38-trace.svg) as @image1. Read the top right cell as a move from row 1 to row 3.
 
-**0:28–1:13 · Office display**
+**1:15–2:20** [Load Check the failure report](../../../assets/illustrations/c-workshop/score-series/edit-38-result.svg) as @image1. Show the single wrong expectation and restore it.
 
-[Load typed-input.png](../../../assets/illustrations/office-video/typed-input.png) as @image1.
+## Episode 200 · [How do we know we saved the order we asked for?](200-visitor-proof.md)
 
-Show @image1. @image4 points to each of the four entries.
+**0:25–1:15** [Load Follow both comparisons](../../../assets/illustrations/c-workshop/score-series/edit-39-trace.svg) as @image1. Point to the expected table before showing the output name.
 
-**1:13–1:57 · Full-screen insert**
+**1:15–2:20** [Load Read the new file](../../../assets/illustrations/c-workshop/score-series/edit-39-result.svg) as @image1. Read the first and last data rows from the new file.
 
-[Load typed-test.png](../../../assets/illustrations/office-video/typed-test.png) as @image1.
+## Episode 201 · [Can I put the next score at index three?](201-four-places.md)
 
-Change @image1 to the calculation. @image2 writes 125 on a pad.
+**0:25–1:15** [Load Count the elements](../../../assets/illustrations/c-workshop/score-series/grow-01-trace.svg) as @image1. Point to each index and read the score underneath it.
 
-## Episode 159 · [What if I only remember one word of the title?](159-title-fragment.md)
+**1:15–2:20** [Load Read the last valid index](../../../assets/illustrations/c-workshop/score-series/grow-01-result.svg) as @image1. Stop at index 2 and point to the count on the first line.
 
-**0:27–1:13 · Office display**
+## Episode 202 · [Why do we add one after writing the score?](202-last-place.md)
 
-[Load title-whole.png](../../../assets/illustrations/office-video/title-whole.png) as @image1.
+**0:25–1:15** [Load Find the next index](../../../assets/illustrations/c-workshop/score-series/grow-02-trace.svg) as @image1. Pause over the unused fourth element.
 
-Show @image1. @image2 moves along the title as @image5 counts.
+**1:15–2:20** [Load Check the order of operations](../../../assets/illustrations/c-workshop/score-series/grow-02-result.svg) as @image1. Read the index first and the new count second.
 
-**1:13–1:57 · Full-screen insert**
+## Episode 203 · [Can an array be full and already contain my record?](203-same-number.md)
 
-[Load title-part.png](../../../assets/illustrations/office-video/title-part.png) as @image1.
+**0:25–1:15** [Load Follow the two requests](../../../assets/illustrations/c-workshop/score-series/grow-03-trace.svg) as @image1. Point to the stored position and its array index.
 
-Replace @image1 with the comparison table. @image5 points at the first row.
+**1:15–2:20** [Load Check both answers](../../../assets/illustrations/c-workshop/score-series/grow-03-result.svg) as @image1. Compare the two answers for the same array.
 
-## Episode 160 · [Does a capital D make a difference?](160-capital-door.md)
+## Episode 204 · [What happens when the score is missing?](204-accept-photo.md)
 
-**0:28–1:13 · Office display**
+**0:25–1:15** [Load Trace a missing field](../../../assets/illustrations/c-workshop/score-series/grow-04-trace.svg) as @image1. Pause at the comma and ask which field is still missing.
 
-[Load search-case.png](../../../assets/illustrations/office-video/search-case.png) as @image1.
+**1:15–2:20** [Load Compare the stored record](../../../assets/illustrations/c-workshop/score-series/grow-04-result.svg) as @image1. Point to both fields retained after rejection.
 
-Bring up @image1. @image2 points to the letters in both titles.
+## Episode 205 · [Should the new score count towards the total yet?](205-loose-print.md)
 
-**1:13–1:58 · Full-screen insert**
+**0:25–1:15** [Load Separate the two objects](../../../assets/illustrations/c-workshop/score-series/grow-05-trace.svg) as @image1. Draw a line between the array and the proposed result.
 
-[Load search-walk.png](../../../assets/illustrations/office-video/search-walk.png) as @image1.
+**1:15–2:20** [Load Check the two outputs](../../../assets/illustrations/c-workshop/score-series/grow-05-result.svg) as @image1. Change the pending score and leave the total in view.
 
-Replace @image1 with the four pairs. @image5 covers the left column.
+## Episode 206 · [Why did the average change when I added a score?](206-larger-proof.md)
 
-## Episode 161 · [Can I search the picture list from my terminal?](161-search-the-file.md)
+**0:25–1:15** [Load Compare the loop bounds](../../../assets/illustrations/c-workshop/score-series/grow-06-trace.svg) as @image1. Underline the three copied scores and the one new score.
 
-**0:27–1:12 · Office display**
+**1:15–2:20** [Load Check the fraction](../../../assets/illustrations/c-workshop/score-series/grow-06-result.svg) as @image1. Compare the displayed fraction with integer division.
 
-[Load query-help.png](../../../assets/illustrations/office-video/query-help.png) as @image1.
+## Episode 207 · [How do we know whether malloc gave us any memory?](207-request-space.md)
 
-Show @image1. @image2 indicates the file, mode and value on each line.
+**0:25–1:15** [Load Follow the returned pointer](../../../assets/illustrations/c-workshop/score-series/grow-07-trace.svg) as @image1. Pause on the check immediately after malloc.
 
-**1:12–1:58 · Full-screen insert**
+**1:15–2:20** [Load Inspect the last element](../../../assets/illustrations/c-workshop/score-series/grow-07-result.svg) as @image1. Trace both paths to free before finishing the example.
 
-[Load query-result.png](../../../assets/illustrations/office-video/query-result.png) as @image1.
+## Episode 208 · [Does sizeof tell me how many records I asked for?](208-measure-room.md)
 
-Change @image1 to the checked sheet. @image3 points at both matching photographs.
+**0:25–1:15** [Load Calculate a safe count](../../../assets/illustrations/c-workshop/score-series/grow-08-trace.svg) as @image1. Underline the division before showing the multiplication.
 
-## Episode 162 · [Did the search fail or did it find nothing?](162-nothing-found.md)
+**1:15–2:20** [Load Read one possible result](../../../assets/illustrations/c-workshop/score-series/grow-08-result.svg) as @image1. Compare the two sizes and identify the request that was refused.
 
-**0:27–1:13 · Office display**
+## Episode 209 · [Why do we need a second pointer for realloc?](209-resize-copy.md)
 
-[Load query-states.png](../../../assets/illustrations/office-video/query-states.png) as @image1.
+**0:25–1:15** [Load Trace a positive size request](../../../assets/illustrations/c-workshop/score-series/grow-09-trace.svg) as @image1. Follow the two outcomes without reading an old pointer after success.
 
-Display @image1. @image2 covers the final column while @image4 predicts each result.
+**1:15–2:20** [Load Check the retained values](../../../assets/illustrations/c-workshop/score-series/grow-09-result.svg) as @image1. Compare the first three records with the original input.
 
-**1:13–1:59 · Full-screen insert**
+## Episode 210 · [Why reserve eight places for five scores?](210-plan-space.md)
 
-[Load query-exit.png](../../../assets/illustrations/office-video/query-exit.png) as @image1.
+**0:25–1:15** [Load Plan without allocating](../../../assets/illustrations/c-workshop/score-series/grow-10-trace.svg) as @image1. Trace one doubling and the final capped request.
 
-Change @image1 to the PowerShell example. @image2 points to each result.
+**1:15–2:20** [Load Read the four decisions](../../../assets/illustrations/c-workshop/score-series/grow-10-result.svg) as @image1. Compare the existing capacity of eight with a request for six.
 
-## Episode 163 · [What if two pictures have the same title?](163-two-matches.md)
+## Episode 211 · [If I have eight places, where are the eight scores?](211-reserve-only.md)
 
-**0:28–1:14 · Office display**
+**0:25–1:15** [Load Track the list fields](../../../assets/illustrations/c-workshop/score-series/grow-11-trace.svg) as @image1. Follow the count column without looking at the capacity.
 
-[Load pick-pair.png](../../../assets/illustrations/office-video/pick-pair.png) as @image1.
+**1:15–2:20** [Load Check before and after release](../../../assets/illustrations/c-workshop/score-series/grow-11-result.svg) as @image1. Read the two zeros after release.
 
-Display @image1. @image2 points to the first and last captions.
+## Episode 212 · [How can a score of zero increase the count?](212-add-fifth.md)
 
-**1:14–1:59 · Full-screen insert**
+**0:25–1:15** [Load Trace the fifth result](../../../assets/illustrations/c-workshop/score-series/grow-12-trace.svg) as @image1. Pause on the zero score and name the original position.
 
-[Load pick-title.png](../../../assets/illustrations/office-video/pick-title.png) as @image1.
+**1:15–2:20** [Load Look at both numbers](../../../assets/illustrations/c-workshop/score-series/grow-12-result.svg) as @image1. Point to the count that increased by one.
 
-Swap @image1 to the two searches. @image4 reads both matching IDs aloud.
+## Episode 213 · [How can I write into a place that is already occupied?](213-insert-before.md)
 
-## Episode 164 · [How do I keep the right picture selected?](164-remember-my-picture.md)
+**0:25–1:15** [Load Trace by original position](../../../assets/illustrations/c-workshop/score-series/grow-13-trace.svg) as @image1. Follow the three records to their new indexes.
 
-**0:28–1:13 · Office display**
+**1:15–2:20** [Load Check both neighbours](../../../assets/illustrations/c-workshop/score-series/grow-13-result.svg) as @image1. Compare the entries above and below the new result.
 
-[Load pick-shift.png](../../../assets/illustrations/office-video/pick-shift.png) as @image1.
+## Episode 214 · [Can I keep a pointer to the score I selected?](214-borrow-again.md)
 
-Display @image1. @image5 points to the third row in each column.
+**0:25–1:15** [Load Keep the key and repeat the lookup](../../../assets/illustrations/c-workshop/score-series/grow-14-trace.svg) as @image1. Point to the position field and then the changing index.
 
-**1:13–1:59 · Full-screen insert**
+**1:15–2:20** [Load Check the selected score](../../../assets/illustrations/c-workshop/score-series/grow-14-result.svg) as @image1. Read the selected score after the new search.
 
-[Load pick-gone.png](../../../assets/illustrations/office-video/pick-gone.png) as @image1.
+## Episode 215 · [Can we check a refusal without exhausting memory?](215-refuse-space.md)
 
-Switch @image1 to the three results. @image2 points to the middle message.
+**0:25–1:15** [Load Trace the limit](../../../assets/illustrations/c-workshop/score-series/grow-15-trace.svg) as @image1. Stop before the allocation call and underline the limit.
 
-## Episode 165 · [Can I see the change before you make it?](165-preview.md)
+**1:15–2:20** [Load Read the expected refusal](../../../assets/illustrations/c-workshop/score-series/grow-15-result.svg) as @image1. Compare the request result with the overall status.
 
-**0:35–1:35 · Office display**
+## Episode 216 · [If the count is right, what else could be wrong?](216-unchanged-book.md)
 
-[Load caption-preview-desk.png](../../../assets/illustrations/office-video/caption-preview-desk.png) as @image1.
+**0:25–1:15** [Load Check more than the count](../../../assets/illustrations/c-workshop/score-series/grow-16-trace.svg) as @image1. Trace the first record in both arrays.
 
-Show @image1 on the office monitor. Trace the eight positions with Sara, including the space.
+**1:15–2:20** [Load Try one wrong expectation](../../../assets/illustrations/c-workshop/score-series/grow-16-result.svg) as @image1. Point to the changed expectation and explain why the check fails.
 
-**1:35–2:14 · Full-screen insert**
+## Episode 217 · [What should I type to add the fifth score?](217-ask-photo.md)
 
-[Load caption-preview-result.png](../../../assets/illustrations/office-video/caption-preview-result.png) as @image1.
+**0:25–1:15** [Load Check each part of the request](../../../assets/illustrations/c-workshop/score-series/grow-17-trace.svg) as @image1. Point to the step that distinguishes a repeated position.
 
-Cut to @image1 full screen. Keep both lines visible as Sammy covers the preview.
+**1:15–2:20** [Load Type a complete row](../../../assets/illustrations/c-workshop/score-series/grow-17-result.svg) as @image1. Type the comma and zero separately before pressing Enter.
 
-## Episode 166 · [Why did both captions change?](166-alias.md)
+## Episode 218 · [Why are there six lines but only five results?](218-read-five.md)
 
-**0:37–1:26 · Office display**
+**0:25–1:15** [Load Separate the header](../../../assets/illustrations/c-workshop/score-series/grow-18-trace.svg) as @image1. Count the data lines starting below the header.
 
-[Load caption-alias-desk.png](../../../assets/illustrations/office-video/caption-alias-desk.png) as @image1.
+**1:15–2:20** [Load Read the last record](../../../assets/illustrations/c-workshop/score-series/grow-18-result.svg) as @image1. Check the last stored position and its zero score.
 
-Show @image1 on the office monitor. Draw a single arrow from view to cover. Leave proof apart.
+## Episode 219 · [Which results survive a bad last line?](219-keep-open.md)
 
-**1:26–2:23 · Full-screen insert**
+**0:25–1:15** [Load Follow the two lists](../../../assets/illustrations/c-workshop/score-series/grow-19-trace.svg) as @image1. Show the different final lines before following the error branch.
 
-[Load caption-alias-result.png](../../../assets/illustrations/office-video/caption-alias-result.png) as @image1.
+**1:15–2:20** [Load Read both status values](../../../assets/illustrations/c-workshop/score-series/grow-19-result.svg) as @image1. Point out which operation gave each status.
 
-Cut to @image1 full screen. Reveal the proof line last.
+## Episode 220 · [Can we save six scores and keep the original five?](220-save-six.md)
 
-## Episode 167 · [Where did those extra letters come from?](167-shorter.md)
+**0:25–1:15** [Load Check the two positions](../../../assets/illustrations/c-workshop/score-series/grow-20-trace.svg) as @image1. Underline the two original position numbers.
 
-**0:33–1:39 · Office display**
+**1:15–2:20** [Load Inspect the saved file](../../../assets/illustrations/c-workshop/score-series/grow-20-result.svg) as @image1. Open the new file and check the last two data rows.
 
-[Load caption-shorter-desk.png](../../../assets/illustrations/office-video/caption-shorter-desk.png) as @image1.
+## Episode 221 · [How could six rows still be the wrong answer?](221-proof-values.md)
 
-Show @image1 on the office monitor. Hold the right pane while Adam reads beyond the k.
+**0:25–1:15** [Load Find a single changed field](../../../assets/illustrations/c-workshop/score-series/grow-21-trace.svg) as @image1. Cover the last score and compare everything else first.
 
-**1:39–2:16 · Full-screen insert**
+**1:15–2:20** [Load Check the mismatch](../../../assets/illustrations/c-workshop/score-series/grow-21-result.svg) as @image1. Run again using the same input twice.
 
-[Load caption-shorter-result.png](../../../assets/illustrations/office-video/caption-shorter-result.png) as @image1.
+## Episode 222 · [Why did copying the structure stop working?](222-independent-draft.md)
 
-Cut to @image1 full screen. Point at position 4, then at the closing bracket.
+**0:25–1:15** [Load Compare the two allocations](../../../assets/illustrations/c-workshop/score-series/grow-22-trace.svg) as @image1. Trace the pointer in each structure to its own array.
 
-## Episode 168 · [Can a title look right and still be wrong?](168-fit.md)
+**1:15–2:20** [Load Read each first element](../../../assets/illustrations/c-workshop/score-series/grow-22-result.svg) as @image1. Point to the unchanged original and the edited draft.
 
-**0:31–1:33 · Office display**
+## Episode 223 · [Can the first addition get through when the second fails?](223-two-arrivals.md)
 
-[Load caption-fit-desk.png](../../../assets/illustrations/office-video/caption-fit-desk.png) as @image1.
+**0:25–1:15** [Load Follow the pair](../../../assets/illustrations/c-workshop/score-series/grow-23-trace.svg) as @image1. Pause after the first temporary addition.
 
-Show @image1 on the office monitor. Count the space as Sara points to the last box.
+**1:15–2:20** [Load Compare the two counts](../../../assets/illustrations/c-workshop/score-series/grow-23-result.svg) as @image1. Show the count before trying the valid pair.
 
-**1:33–2:14 · Full-screen insert**
+## Episode 224 · [Why can’t I divide by three any more?](224-handover-guide.md)
 
-[Load caption-fit-result.png](../../../assets/illustrations/office-video/caption-fit-result.png) as @image1.
+**0:25–1:15** [Load Trace the seven scores](../../../assets/illustrations/c-workshop/score-series/grow-24-trace.svg) as @image1. Keep the zero visible when counting the seven scores.
 
-Cut to @image1 full screen. Read across one line at a time. Pause after Dock.
+**1:15–2:20** [Load Check the calculation](../../../assets/illustrations/c-workshop/score-series/grow-24-result.svg) as @image1. Compare the printed mean with the calculation on paper.
 
-## Episode 169 · [Why is the editor asking me to save again?](169-same.md)
+## Episode 225 · [Does a shorter list immediately use less storage?](225-shorter-list.md)
 
-**0:36–1:36 · Office display**
+**0:25–1:15** [Load Read the active range](../../../assets/illustrations/c-workshop/score-series/grow-27-trace.svg) as @image1. Point to the new end of the active range.
 
-[Load caption-same-desk.png](../../../assets/illustrations/office-video/caption-same-desk.png) as @image1.
+**1:15–2:20** [Load Check the shorter list](../../../assets/illustrations/c-workshop/score-series/grow-27-result.svg) as @image1. Check that the last output position is 4.
 
-Show @image1 on the office monitor. Trace the middle row after the capital D returns.
+## Episode 226 · [Which records have to move when I take out the middle one?](226-close-gap.md)
 
-**1:36–2:14 · Full-screen insert**
+**0:25–1:15** [Load Count the rows to move](../../../assets/illustrations/c-workshop/score-series/grow-28-trace.svg) as @image1. Trace positions 4 and 5 into the gap.
 
-[Load caption-same-result.png](../../../assets/illustrations/office-video/caption-same-result.png) as @image1.
+**1:15–2:20** [Load Inspect the saved row](../../../assets/illustrations/c-workshop/score-series/grow-28-result.svg) as @image1. Compare both saved fields with the earlier record.
 
-Cut to @image1 full screen. Point to the last ID before revealing the last zero.
+## Episode 227 · [Is position one always the first element?](227-select-picture.md)
 
-## Episode 170 · [If I press Cancel, what has to go back?](170-decision.md)
+**0:25–1:15** [Load Find the position field](../../../assets/illustrations/c-workshop/score-series/grow-29-trace.svg) as @image1. Follow position 3 to index zero before returning to position 1.
 
-**0:33–1:19 · Office display**
+**1:15–2:20** [Load Check the count after removal](../../../assets/illustrations/c-workshop/score-series/grow-29-result.svg) as @image1. Try the absent request and point to the unchanged count.
 
-[Load caption-decision-desk.png](../../../assets/illustrations/office-video/caption-decision-desk.png) as @image1.
+## Episode 228 · [Do we need another allocation to replace one record?](228-space-for-ramp.md)
 
-Show @image1 on the office monitor. Keep the left hand proof on the desk.
+**0:25–1:15** [Load Reuse the last free element](../../../assets/illustrations/c-workshop/score-series/grow-30-trace.svg) as @image1. Point to the gap closing and the newly available final slot.
 
-**1:19–2:14 · Full-screen insert**
+**1:15–2:20** [Load Read both measurements](../../../assets/illustrations/c-workshop/score-series/grow-30-result.svg) as @image1. Follow the capacity check back to the early return.
 
-[Load caption-decision-result.png](../../../assets/illustrations/office-video/caption-decision-result.png) as @image1.
+## Episode 229 · [Is putting the score back enough to undo the change?](229-put-it-back.md)
 
-Cut to @image1 full screen. Cover the final lines at first. Ask which one changes.
+**0:25–1:15** [Load Compare two ways to put it back](../../../assets/illustrations/c-workshop/score-series/grow-31-trace.svg) as @image1. Highlight the saved value and its earlier index separately.
 
-## Episode 171 · [Did I just rename the wrong photograph?](171-moved-edit.md)
+**1:15–2:20** [Load Check the original order](../../../assets/illustrations/c-workshop/score-series/grow-31-result.svg) as @image1. Compare the result when the saved row is appended.
 
-**0:30–1:17 · Office display**
+## Episode 230 · [Why are there seven checks for five records?](230-check-positions.md)
 
-[Load caption-moved-edit-desk.png](../../../assets/illustrations/office-video/caption-moved-edit-desk.png) as @image1.
+**0:25–1:15** [Load Count the cases](../../../assets/illustrations/c-workshop/score-series/grow-32-trace.svg) as @image1. Count the six loop iterations and the separate empty case.
 
-Show @image1 on the office monitor. Slide a marker from the bottom left to the top right.
+**1:15–2:20** [Load Try a deliberately wrong count](../../../assets/illustrations/c-workshop/score-series/grow-32-result.svg) as @image1. Point to the expectation you changed before rebuilding.
 
-**1:17–2:13 · Full-screen insert**
+## Episode 231 · [Which comes first in an index, printf or scanf?](231-compare-captions.md)
 
-[Load caption-moved-edit-result.png](../../../assets/illustrations/office-video/caption-moved-edit-result.png) as @image1.
+**0:25–1:15** [Load Find the deciding characters](../../../assets/illustrations/c-workshop/score-series/grow-34-trace.svg) as @image1. Point at the first character in each name.
 
-Cut to @image1 full screen. Ask Adam to check picture 5 as well as the cover.
+**1:15–2:20** [Load Check order and equality](../../../assets/illustrations/c-workshop/score-series/grow-34-result.svg) as @image1. Exchange the first two arguments and keep the equality test unchanged.
 
-## Episode 172 · [Whose caption are we about to replace?](172-conflict.md)
+## Episode 232 · [Why is printf listed twice in the same program?](232-page-slips.md)
 
-**0:30–1:11 · Office display**
+**0:25–1:15** [Load Read the original sequence](../../../assets/illustrations/c-workshop/score-series/grow-35-trace.svg) as @image1. Point to the two uses of printf in the average example.
 
-[Load caption-conflict-desk.png](../../../assets/illustrations/office-video/caption-conflict-desk.png) as @image1.
+**1:15–2:20** [Load Keep both occurrences](../../../assets/illustrations/c-workshop/score-series/grow-35-result.svg) as @image1. Compare call numbers 1 and 3.
 
-Show @image1 on the office monitor. Cover the proposed line and compare the other two.
+## Episode 233 · [Where should the second printf go?](233-file-the-slips.md)
 
-**1:11–2:14 · Full-screen insert**
+**0:25–1:15** [Load Insert call 3](../../../assets/illustrations/c-workshop/score-series/grow-36-trace.svg) as @image1. Show the free element before shifting the input call.
 
-[Load caption-conflict-result.png](../../../assets/illustrations/office-video/caption-conflict-result.png) as @image1.
+**1:15–2:20** [Load Read the sorted index](../../../assets/illustrations/c-workshop/score-series/grow-36-result.svg) as @image1. Compare the two equal names using their call numbers.
 
-Cut to @image1 full screen. Pause on Staff door before asking what to do next.
+## Episode 234 · [Can I rely on qsort to put call one before call three?](234-two-lifts.md)
 
-## Episode 173 · [Can we take that change back?](173-undo.md)
+**0:25–1:15** [Load Compare names, then numbers](../../../assets/illustrations/c-workshop/score-series/grow-37-trace.svg) as @image1. Pause when the function names compare equal.
 
-**0:31–1:17 · Office display**
+**1:15–2:20** [Load Inspect the first two numbers](../../../assets/illustrations/c-workshop/score-series/grow-37-result.svg) as @image1. Read the call numbers before checking the status.
 
-[Load caption-undo-desk.png](../../../assets/illustrations/office-video/caption-undo-desk.png) as @image1.
+## Episode 235 · [Would the old call numbers still lead us to the right place?](235-refresh-slips.md)
 
-Show @image1 on the office monitor. Use a finger to join the two Staff gate labels.
+**0:25–1:15** [Load Compare the two source lists](../../../assets/illustrations/c-workshop/score-series/grow-38-trace.svg) as @image1. Cross out the prompt on the source listing and renumber both remaining calls.
 
-**1:17–2:14 · Full-screen insert**
+**1:15–2:20** [Load Find the first output again](../../../assets/illustrations/c-workshop/score-series/grow-38-result.svg) as @image1. Point to the new number for the line displaying the average.
 
-[Load caption-undo-result.png](../../../assets/illustrations/office-video/caption-undo-result.png) as @image1.
+## Episode 236 · [Did sorting the names change the program?](236-desk-index.md)
 
-Cut to @image1 full screen. Zoom in on the two spellings of Staff.
+**0:25–1:15** [Load Trace the second printf](../../../assets/illustrations/c-workshop/score-series/grow-39-trace.svg) as @image1. Trace the number across columns without moving the original line.
 
-## Episode 174 · [Why did Redo disappear?](174-history.md)
+**1:15–2:20** [Load Compare both columns](../../../assets/illustrations/c-workshop/score-series/grow-39-result.svg) as @image1. Read each column vertically before comparing across the middle row.
 
-**0:28–1:11 · Office display**
+## Episode 237 · [Why did the search miss the line that prints the average?](237-every-lift.md)
 
-[Load caption-history-desk.png](../../../assets/illustrations/office-video/caption-history-desk.png) as @image1.
+**0:25–1:15** [Load Trace the direct search](../../../assets/illustrations/c-workshop/score-series/grow-41-trace.svg) as @image1. Pause after the first match and follow the loop into the third row.
 
-Show @image1 on the office monitor. Hold on the middle line with Redo available.
+**1:15–2:20** [Load Check both matches](../../../assets/illustrations/c-workshop/score-series/grow-41-result.svg) as @image1. Read the two call numbers and their total.
 
-**1:11–2:08 · Full-screen insert**
+## Episode 238 · [Why start the comparison at index one?](238-neighbouring-slips.md)
 
-[Load caption-history-result.png](../../../assets/illustrations/office-video/caption-history-result.png) as @image1.
+**0:25–1:15** [Load Compare two pairs](../../../assets/illustrations/c-workshop/score-series/grow-42-trace.svg) as @image1. Show the predecessor of index 1 and then the predecessor of index 2.
 
-Cut to @image1 full screen. Slide the new slip over the previous one.
+**1:15–2:20** [Load Read the two original call numbers](../../../assets/illustrations/c-workshop/score-series/grow-42-result.svg) as @image1. Point out that the numbers are source occurrences.
 
-## Episode 175 · [Why did it take only the first word?](175-typing.md)
+## Episode 239 · [How can we report printf on just one line?](239-caption-groups.md)
 
-**0:31–1:23 · Office display**
+**0:25–1:15** [Load Mark the group boundaries](../../../assets/illustrations/c-workshop/score-series/grow-43-trace.svg) as @image1. Mark the left edge and the first different name.
 
-[Load caption-typing-desk.png](../../../assets/illustrations/office-video/caption-typing-desk.png) as @image1.
+**1:15–2:20** [Load Read the summary](../../../assets/illustrations/c-workshop/score-series/grow-43-result.svg) as @image1. Add the counts and compare with the original three calls.
 
-Show @image1 on the office monitor. Follow the space with the cursor. Let Islam finish typing.
+## Episode 240 · [Will bsearch always give me the first printf?](240-one-answer.md)
 
-**1:23–2:15 · Full-screen insert**
+**0:25–1:15** [Load Identify the valid answers](../../../assets/illustrations/c-workshop/score-series/grow-44-trace.svg) as @image1. Mark both acceptable matches before revealing the example run.
 
-[Load caption-typing-result.png](../../../assets/illustrations/office-video/caption-typing-result.png) as @image1.
+**1:15–2:20** [Load Read one possible run](../../../assets/illustrations/c-workshop/score-series/grow-44-result.svg) as @image1. Mention that another library may select call 1 instead.
 
-Cut to @image1 full screen. Point at each outcome as Sara reads the corresponding input.
+## Episode 241 · [What makes this search stop at the first printf?](241-left-edge.md)
 
-## Episode 176 · [Does a word beginning with a mean Apply?](176-confirm.md)
+**0:25–1:15** [Load Follow the left boundary](../../../assets/illustrations/c-workshop/score-series/grow-45-trace.svg) as @image1. Point to the equal middle element and continue to the left.
 
-**0:35–1:22 · Office display**
+**1:15–2:20** [Load Check the first occurrence](../../../assets/illustrations/c-workshop/score-series/grow-45-result.svg) as @image1. Compare an actual match with a possible insertion point.
 
-[Load caption-confirm-desk.png](../../../assets/illustrations/office-video/caption-confirm-desk.png) as @image1.
+## Episode 242 · [Why does the loop stop before index two?](242-both-edges.md)
 
-Show @image1 on the office monitor. Hold on the letter a while Sammy waits.
+**0:25–1:15** [Load Mark the two boundaries](../../../assets/illustrations/c-workshop/score-series/grow-46-trace.svg) as @image1. Stop at the left edge of the first different name.
 
-**1:22–2:12 · Full-screen insert**
+**1:15–2:20** [Load Read every call number](../../../assets/illustrations/c-workshop/score-series/grow-46-result.svg) as @image1. Read the two original numbers and calculate the count.
 
-[Load caption-confirm-result.png](../../../assets/illustrations/office-video/caption-confirm-result.png) as @image1.
+## Episode 243 · [How do we know we found the right two calls?](243-check-captions.md)
 
-Cut to @image1 full screen. Point to the word later before moving to the final title.
+**0:25–1:15** [Load Compare every result](../../../assets/illustrations/c-workshop/score-series/grow-47-trace.svg) as @image1. Compare the second number in each answer.
 
-## Episode 177 · [Can we edit the cover together?](177-desk.md)
+**1:15–2:20** [Load Check the five requests](../../../assets/illustrations/c-workshop/score-series/grow-47-result.svg) as @image1. Repeat with the deliberately repeated call number and restore it.
 
-**0:32–1:34 · Office display**
+## Episode 244 · [How can three unsuccessful searches give different answers?](244-missing-position.md)
 
-[Load caption-desk-desk.png](../../../assets/illustrations/office-video/caption-desk-desk.png) as @image1.
+**0:25–1:15** [Load Mark the gaps](../../../assets/illustrations/c-workshop/score-series/lookup-01-trace.svg) as @image1. Mark the space just before scanf without covering the word.
 
-Show @image1 on the office monitor. Let Adam type the command first and wait for the question.
+**1:15–2:20** [Load Compare three empty ranges](../../../assets/illustrations/c-workshop/score-series/lookup-01-result.svg) as @image1. Subtract the two endpoints on each line.
 
-**1:34–2:16 · Full-screen insert**
+## Episode 245 · [What does the search do when the length is zero?](245-empty-guide.md)
 
-[Load caption-desk-result.png](../../../assets/illustrations/office-video/caption-desk-result.png) as @image1.
+**0:25–1:15** [Load Read only the stated length](../../../assets/illustrations/c-workshop/score-series/lookup-02-trace.svg) as @image1. Cover every entry before tracing the first check.
 
-Cut to @image1 full screen. Show the two program runs side by side.
+**1:15–2:20** [Load Follow the upper boundary](../../../assets/illustrations/c-workshop/score-series/lookup-02-result.svg) as @image1. Uncover scanf and ask what the fourth result would be.
 
-## Episode 178 · [Why has the photographer sent a second list?](178-plan.md)
+## Episode 246 · [Will C recognise Printf if I use a capital P?](246-capital-letter.md)
 
-**0:36–1:34 · Office display**
+**0:25–1:15** [Load Compare the first character](../../../assets/illustrations/c-workshop/score-series/lookup-03-trace.svg) as @image1. Point to the quoted word, then to the function that prints it.
 
-[Load caption-plan-desk.png](../../../assets/illustrations/office-video/caption-plan-desk.png) as @image1.
+**1:15–2:20** [Load Read the three comparisons](../../../assets/illustrations/c-workshop/score-series/lookup-03-result.svg) as @image1. Keep the spelling on screen beside the result of the equality test.
 
-Show @image1 on the office monitor. Draw a line from the first correction to the final picture.
+## Episode 247 · [Can a search accept PrInTf and still show me what I typed?](247-same-key.md)
 
-**1:34–2:15 · Full-screen insert**
+**0:25–1:15** [Load Keep the input](../../../assets/illustrations/c-workshop/score-series/lookup-04-trace.svg) as @image1. Count the last byte even though it has no visible letter.
 
-[Load caption-plan-result.png](../../../assets/illustrations/office-video/caption-plan-result.png) as @image1.
+**1:15–2:20** [Load Check both spellings](../../../assets/illustrations/c-workshop/score-series/lookup-04-result.svg) as @image1. Compare the two strings before trying the six-byte array.
 
-Cut to @image1 full screen. Ask Sara to find the third photograph in the right pane.
+## Episode 248 · [Why did SCANF move below printf when I sorted the list?](248-sort-the-keys.md)
 
-## Episode 179 · [What if the second picture is missing?](179-staging.md)
+**0:25–1:15** [Load Pair the two spellings](../../../assets/illustrations/c-workshop/score-series/lookup-05-trace.svg) as @image1. Keep each original next to its lowercase copy.
 
-**0:33–1:13 · Office display**
+**1:15–2:20** [Load Read both fields after sorting](../../../assets/illustrations/c-workshop/score-series/lookup-05-result.svg) as @image1. Compare the last two rows with the order of their original bytes.
 
-[Load caption-staging-desk.png](../../../assets/illustrations/office-video/caption-staging-desk.png) as @image1.
+## Episode 249 · [If I ask for printf, should fprintf be in the answer?](249-desk-matches.md)
 
-Show @image1 on the office monitor. Keep both copies on screen until the next request arrives.
+**0:25–1:15** [Load Compare the whole name](../../../assets/illustrations/c-workshop/score-series/lookup-06-trace.svg) as @image1. Highlight the first letter that prevents an exact match.
 
-**1:13–2:12 · Full-screen insert**
+**1:15–2:20** [Load Read an exact result](../../../assets/illustrations/c-workshop/score-series/lookup-06-result.svg) as @image1. Read the output for the shorter word and check the exit status.
 
-[Load caption-staging-result.png](../../../assets/illustrations/office-video/caption-staging-result.png) as @image1.
+## Episode 250 · [How can two functions account for three calls?](250-desk-repeats.md)
 
-Cut to @image1 full screen. Reveal the original caption at the bottom of the right pane.
+**0:25–1:15** [Load Count one name at a time](../../../assets/illustrations/c-workshop/score-series/lookup-07-trace.svg) as @image1. Follow the printf row across all three calls.
 
-## Episode 180 · [Do we really need three new labels?](180-difference.md)
+**1:15–2:20** [Load Check both totals](../../../assets/illustrations/c-workshop/score-series/lookup-07-result.svg) as @image1. Add the first two counts and compare that sum with the last line.
 
-**0:30–1:10 · Office display**
+## Episode 251 · [How much of a name do I have to type to find snprintf?](251-desk-prefix.md)
 
-[Load caption-difference-desk.png](../../../assets/illustrations/office-video/caption-difference-desk.png) as @image1.
+**0:25–1:15** [Load Narrow the prefix](../../../assets/illustrations/c-workshop/score-series/lookup-08-trace.svg) as @image1. Cover everything after the first two letters of each candidate.
 
-Show @image1 on the office monitor. Ask Islam to cross through the identical request on the paper copy.
+**1:15–2:20** [Load Check two letters](../../../assets/illustrations/c-workshop/score-series/lookup-08-result.svg) as @image1. Explain why these two commands use different keys.
 
-**1:10–2:09 · Full-screen insert**
+## Episode 252 · [Where does printf start inside snprintf?](252-part-of-caption.md)
 
-[Load caption-difference-result.png](../../../assets/illustrations/office-video/caption-difference-result.png) as @image1.
+**0:25–1:15** [Load Count the leading letters](../../../assets/illustrations/c-workshop/score-series/lookup-09-trace.svg) as @image1. Put the cursor under the first p in snprintf.
 
-Cut to @image1 full screen. Count the printed changes independently of the requests.
+**1:15–2:20** [Load Check every offset](../../../assets/illustrations/c-workshop/score-series/lookup-09-result.svg) as @image1. Compare offsets zero, one and two.
 
-## Episode 181 · [Will a comma split my caption in two?](181-proof-copy.md)
+## Episode 253 · [Is pressing Enter the same as reaching the end of input?](253-read-caption.md)
 
-**0:27–1:10 · Office display**
+**0:25–1:15** [Load Read the keyboard states](../../../assets/illustrations/c-workshop/score-series/lookup-10-trace.svg) as @image1. Identify which case supplies a line with no characters.
 
-[Load caption-proof-copy-desk.png](../../../assets/illustrations/office-video/caption-proof-copy-desk.png) as @image1.
+**1:15–2:20** [Load Try two runs](../../../assets/illustrations/c-workshop/score-series/lookup-10-result.svg) as @image1. Show the second run with only the Enter key pressed.
 
-Show @image1 on the office monitor. Follow the quotation marks on either side of East, door.
+## Episode 254 · [Can I correct the spelling without restarting the program?](254-try-another.md)
 
-**1:10–2:14 · Full-screen insert**
+**0:25–1:15** [Load Decide whether to ask again](../../../assets/illustrations/c-workshop/score-series/lookup-11-trace.svg) as @image1. Trace the no-match branch back to the prompt.
 
-[Load caption-proof-copy-result.png](../../../assets/illustrations/office-video/caption-proof-copy-result.png) as @image1.
+**1:15–2:20** [Load Correct the search](../../../assets/illustrations/c-workshop/score-series/lookup-11-result.svg) as @image1. Distinguish the typed word from the matching name printed below.
 
-Cut to @image1 full screen. Trace the return to the heading before revealing the comparison.
+## Episode 255 · [Why does print give us zero, one and four matches?](255-reception-search.md)
 
-## Episode 182 · [What happens if that file already exists?](182-new-copy.md)
+**0:25–1:15** [Load Compare the rules](../../../assets/illustrations/c-workshop/score-series/lookup-12-trace.svg) as @image1. Underline print at different offsets in the four names.
 
-**0:33–1:15 · Office display**
+**1:15–2:20** [Load Read the counts in order](../../../assets/illustrations/c-workshop/score-series/lookup-12-result.svg) as @image1. Show the full terminal output before displaying the count summary.
 
-[Load caption-new-copy-desk.png](../../../assets/illustrations/office-video/caption-new-copy-desk.png) as @image1.
+## Episode 256 · [Did C11 add seven keywords or just seven more lines?](256-count-editions.md)
 
-Show @image1 on the office monitor. Point to the two names before showing the first changed row.
+**0:25–1:15** [Load Read a declaration](../../../assets/illustrations/c-workshop/score-series/lookup-15-trace.svg) as @image1. Identify the two keywords in the declaration.
 
-**1:15–2:15 · Full-screen insert**
+**1:15–2:20** [Load Compare table lengths](../../../assets/illustrations/c-workshop/score-series/lookup-15-result.svg) as @image1. Explain why the difference in length still leaves a question.
 
-[Load caption-new-copy-result.png](../../../assets/illustrations/office-video/caption-new-copy-result.png) as @image1.
+## Episode 257 · [Does int have the same index in both tables?](257-follow-the-id.md)
 
-Cut to @image1 full screen. Keep yesterday’s proof beside the second message.
+**0:25–1:15** [Load Read the local order](../../../assets/illustrations/c-workshop/score-series/lookup-16-trace.svg) as @image1. Match the spellings across the two arrays.
 
-## Episode 183 · [What if all the names are right but the cover is wrong?](183-read-back.md)
+**1:15–2:20** [Load Follow the word](../../../assets/illustrations/c-workshop/score-series/lookup-16-result.svg) as @image1. Check both subscripts before reading the elements.
 
-**0:33–1:13 · Office display**
+## Episode 258 · [Why is equal a problem in a sorted list?](258-order-the-ids.md)
 
-[Load caption-read-back-desk.png](../../../assets/illustrations/office-video/caption-read-back-desk.png) as @image1.
+**0:25–1:15** [Load Read the sign](../../../assets/illustrations/c-workshop/score-series/lookup-17-trace.svg) as @image1. Show the two reasons a neighbouring pair can fail.
 
-Show @image1 on the office monitor. Place a paper cover over the lower two lines in each column.
+**1:15–2:20** [Load Check both tables](../../../assets/illustrations/c-workshop/score-series/lookup-17-result.svg) as @image1. Point to the short input responsible for the last line.
 
-**1:13–2:13 · Full-screen insert**
+## Episode 259 · [How can we find the new words without searching from the top every time?](259-compare-piles.md)
 
-[Load caption-read-back-result.png](../../../assets/illustrations/office-video/caption-read-back-result.png) as @image1.
+**0:25–1:15** [Load Keep the first C99 word in place](../../../assets/illustrations/c-workshop/score-series/lookup-18-trace.svg) as @image1. Leave the left index fixed until the first equal pair.
 
-Cut to @image1 full screen. Use the picture numbers as well as the names when reading the report.
+**1:15–2:20** [Load Read the seven additions](../../../assets/illustrations/c-workshop/score-series/lookup-18-result.svg) as @image1. Count the seven names, preserving capital letters and underscores.
 
-## Episode 184 · [Can we go from the correction slip to the finished file?](184-editor.md)
+## Episode 260 · [What will the two lists say about printf?](260-change-edition.md)
 
-**0:28–1:11 · Office display**
+**0:25–1:15** [Load Separate the three questions](../../../assets/illustrations/c-workshop/score-series/lookup-19-trace.svg) as @image1. Read the two headings before looking up each name.
 
-[Load caption-editor-desk.png](../../../assets/illustrations/office-video/caption-editor-desk.png) as @image1.
+**1:15–2:20** [Load Try a library name](../../../assets/illustrations/c-workshop/score-series/lookup-19-result.svg) as @image1. Change just the argument between the two runs.
 
-Show @image1 on the office monitor. Have Sara compare the middle line before deciding.
+## Episode 261 · [What happens to our seven words if the next file ends after six?](261-keep-working-guide.md)
 
-**1:11–2:11 · Full-screen insert**
+**0:25–1:15** [Load Check before replacing](../../../assets/illustrations/c-workshop/score-series/lookup-20-trace.svg) as @image1. Cover the seventh line of the complete file.
 
-[Load caption-editor-result.png](../../../assets/illustrations/office-video/caption-editor-result.png) as @image1.
+**1:15–2:20** [Load Check the retained count](../../../assets/illustrations/c-workshop/score-series/lookup-20-result.svg) as @image1. Explain the difference between the incomplete flag and program status.
 
-Cut to @image1 full screen. Hold the final file name and the count for five seconds.
+## Episode 262 · [Why was a correctly spelt keyword refused?](262-read-the-refusal.md)
 
-## Episode 185 · [Who changed the name of the door?](185-three-copies.md)
+**0:25–1:15** [Load Check the third line](../../../assets/illustrations/c-workshop/score-series/lookup-22-trace.svg) as @image1. Show the C99 entry alongside line 3 of the input.
 
-**0:36–1:18 · Office display**
+**1:15–2:20** [Load Compare the two inputs](../../../assets/illustrations/c-workshop/score-series/lookup-22-result.svg) as @image1. Read the line number before switching to the complete file.
 
-[Load caption-three-copies-desk.png](../../../assets/illustrations/office-video/caption-three-copies-desk.png) as @image1.
+## Episode 263 · [Which line did the second _Alignof repeat?](263-remember-a-line.md)
 
-Show @image1 on the office monitor. Hide the earlier title and let the team compare the two new labels.
+**0:25–1:15** [Load Trace the repeated spelling](../../../assets/illustrations/c-workshop/score-series/lookup-23-trace.svg) as @image1. Keep the second line visible while moving to the sixth.
 
-**1:18–2:15 · Full-screen insert**
+**1:15–2:20** [Load Read the pair](../../../assets/illustrations/c-workshop/score-series/lookup-23-result.svg) as @image1. Identify which number came from the stored index.
 
-[Load caption-three-copies-result.png](../../../assets/illustrations/office-video/caption-three-copies-result.png) as @image1.
+## Episode 264 · [Can we tell which word is missing just from the duplicate?](264-check-the-labels.md)
 
-Cut to @image1 full screen. Reveal one starting word at a time. Keep the later names on the desk.
+**0:25–1:15** [Load Compare the same line](../../../assets/illustrations/c-workshop/score-series/lookup-24-trace.svg) as @image1. Follow both columns from line 5 to line 7.
 
-## Episode 186 · [What if we both made the same correction?](186-agreement.md)
+**1:15–2:20** [Load Read before editing](../../../assets/illustrations/c-workshop/score-series/lookup-24-result.svg) as @image1. Show the saved correction before running the second command.
 
-**0:32–1:14 · Office display**
+## Episode 265 · [If I sort the words, how do I get back to the file?](265-keep-id-and-page.md)
 
-[Load caption-agreement-desk.png](../../../assets/illustrations/office-video/caption-agreement-desk.png) as @image1.
+**0:25–1:15** [Load Keep two numbers](../../../assets/illustrations/c-workshop/score-series/lookup-25-trace.svg) as @image1. Trace the last input line to table index zero.
 
-Show @image1 on the office monitor. Hold the original names in view before pointing at the pair of new ones.
+**1:15–2:20** [Load Read the file references](../../../assets/illustrations/c-workshop/score-series/lookup-25-result.svg) as @image1. Follow the first printed entry back to line 7.
 
-**1:14–2:08 · Full-screen insert**
+## Episode 266 · [Which word stays on the same line after reversing seven entries?](266-pair-the-pages.md)
 
-[Load caption-agreement-result.png](../../../assets/illustrations/office-video/caption-agreement-result.png) as @image1.
+**0:25–1:15** [Load Trace the middle word](../../../assets/illustrations/c-workshop/score-series/lookup-26-trace.svg) as @image1. Show which number belongs to each file.
 
-Cut to @image1 full screen. Move the cursor under the d in each version.
+**1:15–2:20** [Load Compare the two orders](../../../assets/illustrations/c-workshop/score-series/lookup-26-result.svg) as @image1. Point to the only unchanged pair.
 
-## Episode 187 · [Did I ask you to put the old title back?](187-old-note.md)
+## Episode 267 · [Can I change both the file and the search term without recompiling?](267-answer-the-printer.md)
 
-**0:36–1:38 · Office display**
+**0:25–1:15** [Load Separate the arguments](../../../assets/illustrations/c-workshop/score-series/lookup-27-trace.svg) as @image1. Match the two arguments with their positions in argv.
 
-[Load caption-old-note-desk.png](../../../assets/illustrations/office-video/caption-old-note-desk.png) as @image1.
+**1:15–2:20** [Load Read the line numbers](../../../assets/illustrations/c-workshop/score-series/lookup-27-result.svg) as @image1. Keep the keyword fixed while changing just the filename.
 
-Show @image1 on the office monitor. Keep the two morning names together as Adam reads his note.
+## Episode 268 · [Why are there two entries for line three?](268-choose-a-heading.md)
 
-**1:38–2:13 · Full-screen insert**
+**0:25–1:15** [Load Read the declaration](../../../assets/illustrations/c-workshop/score-series/lookup-29-trace.svg) as @image1. Point to the two words on either side of main.
 
-[Load caption-old-note-result.png](../../../assets/illustrations/office-video/caption-old-note-result.png) as @image1.
+**1:15–2:20** [Load Follow the occurrence list](../../../assets/illustrations/c-workshop/score-series/lookup-29-result.svg) as @image1. Check the two entries for line 3 before counting the returns.
 
-Cut to @image1 full screen. Move the note away from the current title and back to the morning proof.
+## Episode 269 · [How do I put a comma between the numbers without leaving one at the end?](269-print-the-gaps.md)
 
-## Episode 188 · [Why can’t you find my photograph?](188-missing-id.md)
+**0:25–1:15** [Load Build the fourth row](../../../assets/illustrations/c-workshop/score-series/lookup-30-trace.svg) as @image1. Read the comma as the beginning of the second number.
 
-**0:33–1:24 · Office display**
+**1:15–2:20** [Load Check the punctuation](../../../assets/illustrations/c-workshop/score-series/lookup-30-result.svg) as @image1. Check the first and last rows for extra punctuation.
 
-[Load caption-missing-id-desk.png](../../../assets/illustrations/office-video/caption-missing-id-desk.png) as @image1.
+## Episode 270 · [Why can we write seven to eight but not seven to twelve?](270-consecutive-pages.md)
 
-Show @image1 on the office monitor. Move a ruler across the two lists to show where 12 has gone.
+**0:25–1:15** [Load Trace the source lines](../../../assets/illustrations/c-workshop/score-series/lookup-31-trace.svg) as @image1. Mark the gap between 8 and 12 on the listing.
 
-**1:24–2:13 · Full-screen insert**
+**1:15–2:20** [Load Read the final range](../../../assets/illustrations/c-workshop/score-series/lookup-31-result.svg) as @image1. Show which call produces the final 12.
 
-[Load caption-missing-id-result.png](../../../assets/illustrations/office-video/caption-missing-id-result.png) as @image1.
+## Episode 271 · [Can we save the same lines we just displayed?](271-save-an-index.md)
 
-Cut to @image1 full screen. Keep both messages in view when Sammy phones the office.
+**0:25–1:15** [Load Follow the output stream](../../../assets/illustrations/c-workshop/score-series/lookup-32-trace.svg) as @image1. Point to the argument that selects the destination.
 
-## Episode 189 · [Can I see which changes need my attention?](189-verdict.md)
+**1:15–2:20** [Load Keep the first file](../../../assets/illustrations/c-workshop/score-series/lookup-32-result.svg) as @image1. Show the same name on both runs and open the retained file.
 
-**0:37–1:20 · Office display**
+## Episode 272 · [How can both files have five lines and still disagree?](272-check-an-index.md)
 
-[Load caption-verdict-desk.png](../../../assets/illustrations/office-video/caption-verdict-desk.png) as @image1.
+**0:25–1:15** [Load Compare row four](../../../assets/illustrations/c-workshop/score-series/lookup-33-trace.svg) as @image1. Trace the last number on each row to the numbered source.
 
-Show @image1 on the office monitor. Keep a finger on number 17 while reading down the notes.
+**1:15–2:20** [Load Read the first disagreement](../../../assets/illustrations/c-workshop/score-series/lookup-33-result.svg) as @image1. Distinguish line 4 of the index from line 12 of the program.
 
-**1:20–2:15 · Full-screen insert**
+## Episode 273 · [Why does line 10 show the sum instead of the average?](273-wrong-bookmark.md)
 
-[Load caption-verdict-result.png](../../../assets/illustrations/office-video/caption-verdict-result.png) as @image1.
+**0:25–1:15** [Load Follow the division](../../../assets/illustrations/c-workshop/score-series/mark-01-trace.svg) as @image1. Point to the division in each version and read its line number.
 
-Cut to @image1 full screen. Trace each request across the report. Leave the question count on screen.
+**1:15–2:20** [Load Compare the same line number](../../../assets/illustrations/c-workshop/score-series/mark-01-result.svg) as @image1. Compare the two lines labelled 10 before revealing line 11.
 
-## Episode 190 · [Where did the picture of the lift go?](190-combine.md)
+## Episode 274 · [Why do we subtract one before reading a line?](274-page-before-index.md)
 
-**0:34–1:18 · Office display**
+**0:25–1:15** [Load Number the boxes](../../../assets/illustrations/c-workshop/score-series/mark-02-trace.svg) as @image1. Align the first line with index zero and the last with twelve.
 
-[Load caption-combine-desk.png](../../../assets/illustrations/office-video/caption-combine-desk.png) as @image1.
+**1:15–2:20** [Load Check the limits](../../../assets/illustrations/c-workshop/score-series/mark-02-result.svg) as @image1. Point out both refusals and the accepted last line.
 
-Show @image1 on the office monitor. Let Sara look for 17 on the left before showing the right.
+## Episode 275 · [Why did the text under my pointer change?](275-read-a-mark.md)
 
-**1:18–2:13 · Full-screen insert**
+**0:25–1:15** [Load Follow each place in memory](../../../assets/illustrations/c-workshop/score-series/mark-03-trace.svg) as @image1. Trace the pointer to the same row before and after the assignment.
 
-[Load caption-combine-result.png](../../../assets/illustrations/office-video/caption-combine-result.png) as @image1.
+**1:15–2:20** [Load Read the copy and the current row](../../../assets/illustrations/c-workshop/score-series/mark-03-result.svg) as @image1. Point to the independent copy and compare the two expressions.
 
-Cut to @image1 full screen. Hold the top and bottom rows in view and point to East entry.
+## Episode 276 · [Can we find the division without knowing how far it moved?](276-find-the-print.md)
 
-## Episode 191 · [Who gets to choose the final wording?](191-resolution.md)
+**0:25–1:15** [Load Compare the complete text](../../../assets/illustrations/c-workshop/score-series/mark-04-trace.svg) as @image1. Pause on the match and continue through the remaining lines.
 
-**0:35–1:30 · Office display**
+**1:15–2:20** [Load Read the unique location](../../../assets/illustrations/c-workshop/score-series/mark-04-result.svg) as @image1. Add the second blank line in a copy and predict the result.
 
-[Load caption-resolution-desk.png](../../../assets/illustrations/office-video/caption-resolution-desk.png) as @image1.
+## Episode 277 · [How can I check that line 12 really prints the result?](277-return-a-page.md)
 
-Show @image1 on the office monitor. Point to each name as the photographer gives a decision.
+**0:25–1:15** [Load Distinguish the output calls](../../../assets/illustrations/c-workshop/score-series/mark-05-trace.svg) as @image1. Point out the different arguments to the same function.
 
-**1:30–2:17 · Full-screen insert**
+**1:15–2:20** [Load Check the destination text](../../../assets/illustrations/c-workshop/score-series/mark-05-result.svg) as @image1. Trace the displayed text back to the revised listing.
 
-[Load caption-resolution-result.png](../../../assets/illustrations/office-video/caption-resolution-result.png) as @image1.
+## Episode 278 · [What if both lines match exactly?](278-read-the-changes.md)
 
-Cut to @image1 full screen. Place the decision on a separate slip and return the remaining two.
+**0:25–1:15** [Load Read both matches](../../../assets/illustrations/c-workshop/score-series/mark-06-trace.svg) as @image1. Stop after the first sum and ask what the next line might contain.
 
-## Episode 192 · [How do we know we haven’t missed a case?](192-review-cases.md)
+**1:15–2:20** [Load Check the unchanged number](../../../assets/illustrations/c-workshop/score-series/mark-06-result.svg) as @image1. Show the flag and number separately before revealing the exit status.
 
-**0:29–1:22 · Office display**
+## Episode 279 · [Does no result mean the program searched the file?](279-missing-print.md)
 
-[Load caption-review-cases-desk.png](../../../assets/illustrations/office-video/caption-review-cases-desk.png) as @image1.
+**0:25–1:15** [Load Decide which question to ask](../../../assets/illustrations/c-workshop/score-series/mark-07-trace.svg) as @image1. Follow the branch where no search can take place.
 
-Show @image1 on the office monitor. Keep the fourth and fifth lines together and underline the file choice.
+**1:15–2:20** [Load Compare the outcomes](../../../assets/illustrations/c-workshop/score-series/mark-07-result.svg) as @image1. Compare status 1 with status 2, then use the original file as input.
 
-**1:22–2:13 · Full-screen insert**
+## Episode 280 · [Is the right text enough if I opened a different file?](280-which-guide.md)
 
-[Load caption-review-cases-result.png](../../../assets/illustrations/office-video/caption-review-cases-result.png) as @image1.
+**0:25–1:15** [Load Check both fields](../../../assets/illustrations/c-workshop/score-series/mark-08-trace.svg) as @image1. Keep the listing fixed while changing only the source label.
 
-Cut to @image1 full screen. Highlight the third row before showing the total.
+**1:15–2:20** [Load Use the correct source](../../../assets/illustrations/c-workshop/score-series/mark-08-result.svg) as @image1. Point to the first result and explain why it has no line number.
 
-## Episode 193 · [Which four pictures are we sending to the printer?](193-final-proof.md)
+## Episode 281 · [Why does the program refuse 10x when it starts with 10?](281-whole-number.md)
 
-**0:40–1:20 · Office display**
+**0:25–1:15** [Load Trace a rejected request](../../../assets/illustrations/c-workshop/score-series/mark-09-trace.svg) as @image1. Stop at ten, then uncover the final character.
 
-[Load caption-final-proof-desk.png](../../../assets/illustrations/office-video/caption-final-proof-desk.png) as @image1.
+**1:15–2:20** [Load Compare valid and invalid requests](../../../assets/illustrations/c-workshop/score-series/mark-09-result.svg) as @image1. Compare the two limits and explain what the printed ones mean.
 
-Show @image1 on the office monitor. Hold the complete list while the team read the rows aloud.
+## Episode 282 · [What happens between pressing Enter and seeing the statement?](282-ask-for-photo.md)
 
-**1:20–2:10 · Full-screen insert**
+**0:25–1:15** [Load Follow the input](../../../assets/illustrations/c-workshop/score-series/mark-10-trace.svg) as @image1. Point to the input characters and then the converted number.
 
-[Load caption-final-proof-result.png](../../../assets/illustrations/office-video/caption-final-proof-result.png) as @image1.
+**1:15–2:20** [Load Check the two runs](../../../assets/illustrations/c-workshop/score-series/mark-10-result.svg) as @image1. Read the two prompts and compare the replies.
 
-Cut to @image1 full screen. Show the file name moving from the first output to the next input.
+## Episode 283 · [Can I put the calculation on screen without the rest of the program?](283-saved-order.md)
 
-## Episode 194 · [Which photograph is on page four?](194-page-number.md)
+**0:25–1:15** [Load Follow the first request](../../../assets/illustrations/c-workshop/score-series/mark-11-trace.svg) as @image1. Point to the two arrays and follow the first request into the source.
 
-**0:39–1:25 · Office display**
+**1:15–2:20** [Load Read the three statements](../../../assets/illustrations/c-workshop/score-series/mark-11-result.svg) as @image1. Reverse the request order in a copy and compare the display.
 
-[Load caption-page-number-desk.png](../../../assets/illustrations/office-video/caption-page-number-desk.png) as @image1.
+## Episode 284 · [Why can't I just add one to every saved number?](284-move-a-bookmark.md)
 
-Show @image1 on the office monitor. Point to page four and then to number 17.
+**0:25–1:15** [Load Trace the effect of one edit](../../../assets/illustrations/c-workshop/score-series/mark-12-trace.svg) as @image1. Leave the first two line numbers fixed while inserting the blank line.
 
-**1:25–2:08 · Full-screen insert**
+**1:15–2:20** [Load Compare both sides of the edit](../../../assets/illustrations/c-workshop/score-series/mark-12-result.svg) as @image1. Compare the first two results before trying the empty source line.
 
-[Load caption-page-number-result.png](../../../assets/illustrations/office-video/caption-page-number-result.png) as @image1.
+## Episode 285 · [What do we have to keep when the program closes?](285-save-one-mark.md)
 
-Cut to @image1 full screen. Trace the index column down from zero.
+**0:25–1:15** [Load Read the file format](../../../assets/illustrations/c-workshop/score-series/mark-14-trace.svg) as @image1. Trace the two arrays in the structure to the two lines on disk.
 
-## Episode 195 · [Is swapping two pictures the same as moving a page?](195-swap-pages.md)
+**1:15–2:20** [Load Check the new file](../../../assets/illustrations/c-workshop/score-series/mark-14-result.svg) as @image1. Open the file after the first run and compare the indentation.
 
-**0:31–1:22 · Office display**
+## Episode 286 · [Can we tell whether the spaces at the beginning were saved?](286-read-one-mark.md)
 
-[Load caption-swap-pages-desk.png](../../../assets/illustrations/office-video/caption-swap-pages-desk.png) as @image1.
+**0:25–1:15** [Load Count from the opening bracket](../../../assets/illustrations/c-workshop/score-series/mark-15-trace.svg) as @image1. Place the cursor after the opening bracket and count the spaces.
 
-Show @image1 on the office monitor. Compare the two highlighted titles.
+**1:15–2:20** [Load Check the two fields](../../../assets/illustrations/c-workshop/score-series/mark-15-result.svg) as @image1. Compare the sample with the file written in the previous lesson.
 
-**1:22–2:16 · Full-screen insert**
+## Episode 287 · [Why does a two-line file need a third read?](287-one-more-read.md)
 
-[Load caption-swap-pages-result.png](../../../assets/illustrations/office-video/caption-swap-pages-result.png) as @image1.
+**0:25–1:15** [Load Compare the third read](../../../assets/illustrations/c-workshop/score-series/mark-16-trace.svg) as @image1. Cover the third row until the first two agree.
 
-Cut to @image1 full screen. Follow the held door to the bottom row.
+**1:15–2:20** [Load Check both file statuses](../../../assets/illustrations/c-workshop/score-series/mark-16-result.svg) as @image1. Explain why the check itself succeeds when the longer file is refused.
 
-## Episode 196 · [Which picture do we move first?](196-move-cover.md)
+## Episode 288 · [How do we know the rejected file didn't replace the prompt?](288-validate-the-note.md)
 
-**0:30–1:25 · Office display**
+**0:25–1:15** [Load Compare both fields](../../../assets/illustrations/c-workshop/score-series/mark-17-trace.svg) as @image1. Keep the repeated label visible and point to the changed second field.
 
-[Load caption-move-cover-desk.png](../../../assets/illustrations/office-video/caption-move-cover-desk.png) as @image1.
+**1:15–2:20** [Load Check the original mark](../../../assets/illustrations/c-workshop/score-series/mark-17-result.svg) as @image1. Read the two checks independently before changing the input.
 
-Show @image1 on the office monitor. Trace the copies from right to left.
+## Episode 289 · [Can I use the same bookmark after adding a blank line?](289-reopen-photo.md)
 
-**1:25–2:14 · Full-screen insert**
+**0:25–1:15** [Load Keep the mark fixed](../../../assets/illustrations/c-workshop/score-series/mark-18-trace.svg) as @image1. Hold the statement still and change the listing underneath it.
 
-[Load caption-move-cover-result.png](../../../assets/illustrations/office-video/caption-move-cover-result.png) as @image1.
+**1:15–2:20** [Load Open the same mark twice](../../../assets/illustrations/c-workshop/score-series/mark-18-result.svg) as @image1. Underline the first argument of each command.
 
-Cut to @image1 full screen. Pause before revealing the first row on the right.
+## Episode 290 · [Can a failed search leave a valid number on screen?](290-check-replies.md)
 
-## Episode 197 · [Can we move three pictures together?](197-move-back.md)
+**0:25–1:15** [Load Keep two measurements](../../../assets/illustrations/c-workshop/score-series/mark-19-trace.svg) as @image1. Read the column titles before discussing either number.
 
-**0:37–1:32 · Office display**
+**1:15–2:20** [Load Check both replies](../../../assets/illustrations/c-workshop/score-series/mark-19-result.svg) as @image1. Point to the unchanged seven and then the successful eleven.
 
-[Load caption-move-back-desk.png](../../../assets/illustrations/office-video/caption-move-back-desk.png) as @image1.
+## Episode 291 · [Does the program return twice when it runs?](291-read-the-walk.md)
 
-Show @image1 on the office monitor. Slide a strip spanning all three photographs one place to the left.
+**0:25–1:15** [Load Trace the decision](../../../assets/illustrations/c-workshop/score-series/mark-20-trace.svg) as @image1. Trace one input at a time and stop at its return statement.
 
-**1:32–2:19 · Full-screen insert**
+**1:15–2:20** [Load Inspect the statements](../../../assets/illustrations/c-workshop/score-series/mark-20-result.svg) as @image1. Distinguish the three printed statements from the path of a single run.
 
-[Load caption-move-back-result.png](../../../assets/illustrations/office-video/caption-move-back-result.png) as @image1.
+## Episode 292 · [Does row two mean line two in the C program?](292-locate-a-bad-stop.md)
 
-Cut to @image1 full screen. Point to the byte count before reading the last line.
+**0:25–1:15** [Load Locate the error](../../../assets/illustrations/c-workshop/score-series/mark-21-trace.svg) as @image1. Point to the x in the second row of the request file.
 
-## Episode 198 · [Can you put the lift on page two?](198-place-photo.md)
+**1:15–2:20** [Load Compare two requests](../../../assets/illustrations/c-workshop/score-series/mark-21-result.svg) as @image1. Replace only the filename and read the accepted count.
 
-**0:35–1:26 · Office display**
+## Episode 293 · [Can the eighth request refer to line twelve?](293-eight-stops.md)
 
-[Load caption-place-photo-desk.png](../../../assets/illustrations/office-video/caption-place-photo-desk.png) as @image1.
+**0:25–1:15** [Load Check capacity and value](../../../assets/illustrations/c-workshop/score-series/mark-22-trace.svg) as @image1. Cover the last column and confirm the eighth entry fits.
 
-Show @image1 on the office monitor. Keep the cover visible and follow number 17.
+**1:15–2:20** [Load Read the boundary results](../../../assets/illustrations/c-workshop/score-series/mark-22-result.svg) as @image1. Explain why the ninth row fails even with a valid source number.
 
-**1:26–2:15 · Full-screen insert**
+## Episode 294 · [Did the first valid line get through before the error?](294-keep-the-walk.md)
 
-[Load caption-place-photo-result.png](../../../assets/illustrations/office-video/caption-place-photo-result.png) as @image1.
+**0:25–1:15** [Load Trace the first row](../../../assets/illustrations/c-workshop/score-series/mark-23-trace.svg) as @image1. Trace the first nine into the temporary list only.
 
-Cut to @image1 full screen. Underline 17 and 2 before pointing to the highlighted page.
+**1:15–2:20** [Load Check all three numbers](../../../assets/illustrations/c-workshop/score-series/mark-23-result.svg) as @image1. Repeat with the deliberately altered expectation in a copy.
 
-## Episode 199 · [Would moving it back prove we got it right?](199-page-cases.md)
+## Episode 295 · [Which line numbers should change after the blank line goes in?](295-print-the-itinerary.md)
 
-**0:37–1:32 · Office display**
+**0:25–1:15** [Load Mark both sides of the edit](../../../assets/illustrations/c-workshop/score-series/mark-24-trace.svg) as @image1. Point to the gap before the addition.
 
-[Load caption-page-cases-desk.png](../../../assets/illustrations/office-video/caption-page-cases-desk.png) as @image1.
+**1:15–2:20** [Load Compare the five destinations](../../../assets/illustrations/c-workshop/score-series/mark-24-result.svg) as @image1. Read the first pair whose numbers differ and name the statement.
 
-Show @image1 on the office monitor. Pause on the empty frames so the viewer can fill them.
+## Episode 296 · [Why start the loop at the count if that index is outside the array?](296-save-the-return.md)
 
-**1:32–2:14 · Full-screen insert**
+**0:25–1:15** [Load Trace the loop](../../../assets/illustrations/c-workshop/score-series/mark-25-trace.svg) as @image1. Stop before calculating an index for zero.
 
-[Load caption-page-cases-result.png](../../../assets/illustrations/office-video/caption-page-cases-result.png) as @image1.
+**1:15–2:20** [Load Read the saved order](../../../assets/illustrations/c-workshop/score-series/mark-25-result.svg) as @image1. Open the new file and compare the first and last numbers with the original.
 
-Cut to @image1 full screen. Follow the diagonal and then the row for 17.
+## Episode 297 · [When I go back, do I have to search the file again?](297-last-view.md)
 
-## Episode 200 · [Which copy did the printer open?](200-visitor-proof.md)
+**0:25–1:15** [Load Read the cursor](../../../assets/illustrations/c-workshop/score-series/mark-27-trace.svg) as @image1. Keep both stored numbers visible and move only the cursor.
 
-**0:36–1:22 · Office display**
+**1:15–2:20** [Load Move back one entry](../../../assets/illustrations/c-workshop/score-series/mark-27-result.svg) as @image1. Change the earlier destination to 7 and ask where Back should go.
 
-[Load caption-visitor-proof-desk.png](../../../assets/illustrations/office-video/caption-visitor-proof-desk.png) as @image1.
+## Episode 298 · [Is the first line already selected when I open the program?](298-empty-view.md)
 
-Show @image1 on the office monitor. Keep both names and both covers in the same shot.
+**0:25–1:15** [Load Compare empty and first](../../../assets/illustrations/c-workshop/score-series/mark-28-trace.svg) as @image1. Point out the identical cursor values in the two states.
 
-**1:22–2:06 · Full-screen insert**
+**1:15–2:20** [Load Try Back before a jump](../../../assets/illustrations/c-workshop/score-series/mark-28-result.svg) as @image1. Compare the first and last results.
 
-[Load caption-visitor-proof-result.png](../../../assets/illustrations/office-video/caption-visitor-proof-result.png) as @image1.
+## Episode 299 · [Why does Forward become available when I go back?](299-edge-buttons.md)
 
-Cut to @image1 full screen. Hold on the first two data rows during the telephone call.
+**0:25–1:15** [Load Mark the neighbours](../../../assets/illustrations/c-workshop/score-series/mark-29-trace.svg) as @image1. Move the cursor from right to left one entry at a time.
 
-## Episode 201 · [Where do I put the fifth photograph?](201-four-places.md)
+**1:15–2:20** [Load Read each pair of flags](../../../assets/illustrations/c-workshop/score-series/mark-29-result.svg) as @image1. Read both flags at the middle line before moving again.
 
-**0:33–1:13 · Office display**
+## Episode 300 · [If I ask for line 10 twice, do I have to press Back twice?](300-same-again.md)
 
-[Load album-four-places-desk.png](../../../assets/illustrations/office-video/album-four-places-desk.png) as @image1.
+**0:25–1:15** [Load Follow the current line](../../../assets/illustrations/c-workshop/score-series/mark-30-trace.svg) as @image1. Pause with the third request and point to the earlier 10.
 
-Show @image1 on the office monitor. Count from the door to the lift. Keep the ramp separate.
+**1:15–2:20** [Load Compare the two visits to 10](../../../assets/illustrations/c-workshop/score-series/mark-30-result.svg) as @image1. Compare the count at the immediate repeat with the final count.
 
-**1:13–1:57 · Full-screen insert**
+## Episode 301 · [What happens to line 11 if I go back and choose line 7?](301-new-direction.md)
 
-[Load album-four-places-result.png](../../../assets/illustrations/office-video/album-four-places-result.png) as @image1.
+**0:25–1:15** [Load Choose another destination](../../../assets/illustrations/c-workshop/score-series/mark-31-trace.svg) as @image1. Point to the forward entry before making a new selection.
 
-Cut to @image1 full screen. Point to the last index before circling the count.
+**1:15–2:20** [Load Check Forward availability](../../../assets/illustrations/c-workshop/score-series/mark-31-result.svg) as @image1. Show the source listing beside the changed history.
 
-## Episode 202 · [Why did you write three when this is page four?](202-last-place.md)
+## Episode 302 · [Which line drops out when I make a fifth selection?](302-recent-four.md)
 
-**0:28–1:21 · Office display**
+**0:25–1:15** [Load Make room for line 11](../../../assets/illustrations/c-workshop/score-series/mark-32-trace.svg) as @image1. Follow the three overlapping entries one place to the left.
 
-[Load album-last-place-desk.png](../../../assets/illustrations/office-video/album-last-place-desk.png) as @image1.
+**1:15–2:20** [Load Read the retained entries](../../../assets/illustrations/c-workshop/score-series/mark-32-result.svg) as @image1. Check the new first entry and the position of line 11.
 
-Show @image1 on the office monitor. Show the free fourth box first. Reveal the filled box after Adam chooses three.
+## Episode 303 · [Will Back in one window move the other one as well?](303-second-desk.md)
 
-**1:21–2:04 · Full-screen insert**
+**0:25–1:15** [Load Read two independent cursors](../../../assets/illustrations/c-workshop/score-series/mark-33-trace.svg) as @image1. Point to the address passed to the Back operation.
 
-[Load album-last-place-result.png](../../../assets/illustrations/office-video/album-last-place-result.png) as @image1.
+**1:15–2:20** [Load Check both selections](../../../assets/illustrations/c-workshop/score-series/mark-33-result.svg) as @image1. Keep the second line visible while the first one changes.
 
-Cut to @image1 full screen. Hold on the assignment before revealing the increment.
+## Episode 304 · [Can a typing mistake move me away from the input check?](304-open-a-visit.md)
 
-## Episode 203 · [Why does it say the sheet is full when I’ve sent the same picture twice?](203-same-number.md)
+**0:25–1:15** [Load Follow a typed number](../../../assets/illustrations/c-workshop/score-series/mark-34-trace.svg) as @image1. Show the three checks and stop at the first one that fails for 14.
 
-**0:40–1:25 · Office display**
+**1:15–2:20** [Load Read the selected statement](../../../assets/illustrations/c-workshop/score-series/mark-34-result.svg) as @image1. Repeat the prompt with 14 and compare the selected lines.
 
-[Load album-same-number-desk.png](../../../assets/illustrations/office-video/album-same-number-desk.png) as @image1.
+## Episode 305 · [Does a bad request lose the line I just came from?](305-protect-forward.md)
 
-Show @image1 on the office monitor. Point to the matching number and the two different captions.
+**0:25–1:15** [Load Protect the forward entry](../../../assets/illustrations/c-workshop/score-series/mark-35-trace.svg) as @image1. Cover line 11 and ask whether it will still be available.
 
-**1:25–2:05 · Full-screen insert**
+**1:15–2:20** [Load Check the movement](../../../assets/illustrations/c-workshop/score-series/mark-35-result.svg) as @image1. Check that Forward reaches 11 after the refusal.
 
-[Load album-same-number-result.png](../../../assets/illustrations/office-video/album-same-number-result.png) as @image1.
+## Episode 306 · [Why can't I go back after opening a bookmark?](306-resume-the-strip.md)
 
-Cut to @image1 full screen. Read across one row at a time.
+**0:25–1:15** [Load Compare saved and temporary data](../../../assets/illustrations/c-workshop/score-series/mark-36-trace.svg) as @image1. Read both fields and identify the information that was not saved.
 
-## Episode 204 · [What happens when I leave the title blank?](204-accept-photo.md)
+**1:15–2:20** [Load Check the first selection](../../../assets/illustrations/c-workshop/score-series/mark-36-result.svg) as @image1. Compare the current line with the number of earlier selections.
 
-**0:29–1:15 · Office display**
+## Episode 307 · [Why can I go back only three times after five requests?](307-replay-the-walk.md)
 
-[Load album-accept-photo-desk.png](../../../assets/illustrations/office-video/album-accept-photo-desk.png) as @image1.
+**0:25–1:15** [Load Count the transitions](../../../assets/illustrations/c-workshop/score-series/mark-37-trace.svg) as @image1. Follow the three arrows without counting the starting point.
 
-Show @image1 on the office monitor. Hold on the empty title before showing the count.
+**1:15–2:20** [Load Read the reverse order](../../../assets/illustrations/c-workshop/score-series/mark-37-result.svg) as @image1. Check that the final request to go back adds no output line.
 
-**1:15–1:59 · Full-screen insert**
+## Episode 308 · [Can I go back and forward without restarting the program?](308-photo-console.md)
 
-[Load album-accept-photo-result.png](../../../assets/illustrations/office-video/album-accept-photo-result.png) as @image1.
+**0:25–1:15** [Load Try the commands](../../../assets/illustrations/c-workshop/score-series/mark-38-trace.svg) as @image1. Show one command at a time in the terminal.
 
-Cut to @image1 full screen. Underline the two words in memory.
+**1:15–2:20** [Load Read the viewer output](../../../assets/illustrations/c-workshop/score-series/mark-38-result.svg) as @image1. Pause after Back and ask which statement Forward will show.
 
-## Episode 205 · [Can we keep the photograph without changing the sheet?](205-loose-print.md)
+## Episode 309 · [Which statement will I save if I just went back?](309-which-visit.md)
 
-**0:32–1:19 · Office display**
+**0:25–1:15** [Load Choose the right slot](../../../assets/illustrations/c-workshop/score-series/mark-40-trace.svg) as @image1. Compare the last entry with the selected one.
 
-[Load album-loose-print-desk.png](../../../assets/illustrations/office-video/album-loose-print-desk.png) as @image1.
+**1:15–2:20** [Load Read the saved expression](../../../assets/illustrations/c-workshop/score-series/mark-40-result.svg) as @image1. Read the captured expression and check the original line.
 
-Show @image1 on the office monitor. Keep the outline of the approved list in view.
+## Episode 310 · [If saving fails, is the original still there?](310-keep-the-door.md)
 
-**1:19–2:01 · Full-screen insert**
+**0:25–1:15** [Load Check the two attempts](../../../assets/illustrations/c-workshop/score-series/mark-41-trace.svg) as @image1. Underline the identical output filename on both requests.
 
-[Load album-loose-print-result.png](../../../assets/illustrations/office-video/album-loose-print-result.png) as @image1.
+**1:15–2:20** [Load Verify the retained file](../../../assets/illustrations/c-workshop/score-series/mark-41-result.svg) as @image1. Open the file after the check and point to the division.
 
-Cut to @image1 full screen. Read the number of the returned photograph.
+## Episode 311 · [Can a file be valid even when I can't open its bookmark?](311-reopen-at-reception.md)
 
-## Episode 206 · [If we need five places, why don’t we make five?](206-larger-proof.md)
+**0:25–1:15** [Load Compare the sixth line](../../../assets/illustrations/c-workshop/score-series/mark-42-trace.svg) as @image1. Compare the two statements that occupied the same numbered line.
 
-**0:32–1:13 · Office display**
+**1:15–2:20** [Load Check the current selection](../../../assets/illustrations/c-workshop/score-series/mark-42-result.svg) as @image1. Show the reply and the selection together before changing the source.
 
-[Load album-larger-proof-desk.png](../../../assets/illustrations/office-video/album-larger-proof-desk.png) as @image1.
+## Episode 312 · [How does a new run know where I stopped?](312-bookmark-viewer.md)
 
-Show @image1 on the office monitor. Point to the last occupied place in each array.
+**0:25–1:15** [Load Follow the file between runs](../../../assets/illustrations/c-workshop/score-series/mark-43-trace.svg) as @image1. Close the first program and display the two saved fields.
 
-**1:13–1:57 · Full-screen insert**
+**1:15–2:20** [Load Open the saved statement](../../../assets/illustrations/c-workshop/score-series/mark-43-result.svg) as @image1. Read the restored text before comparing the two line numbers.
 
-[Load album-larger-proof-result.png](../../../assets/illustrations/office-video/album-larger-proof-result.png) as @image1.
+## Episode 313 · [How can I find the sum and the average without remembering both numbers?](313-two-names.md)
 
-Cut to @image1 full screen. Pause with the two lists side by side.
+**0:25–1:15** [Load Read the original source](../../../assets/illustrations/c-workshop/score-series/named-01-trace.svg) as @image1. Point to the two expressions, then match each name to its line.
 
-## Episode 207 · [What if we don’t know the size until the file arrives?](207-request-space.md)
+**1:15–2:20** [Load Check both records](../../../assets/illustrations/c-workshop/score-series/named-01-result.svg) as @image1. Read the two results. Underline the number that stays fixed when the label changes.
 
-**0:32–1:16 · Office display**
+## Episode 314 · [If there are four places, why do I see three lines?](314-read-the-list.md)
 
-[Load album-request-space-desk.png](../../../assets/illustrations/office-video/album-request-space-desk.png) as @image1.
+**0:25–1:15** [Load Trace the loop](../../../assets/illustrations/c-workshop/score-series/named-02-trace.svg) as @image1. Follow the first three indexes. Stop before the unused place.
 
-Show @image1 on the office monitor. Use both files to explain why the request is made at run time.
+**1:15–2:20** [Load Read the three occupied entries](../../../assets/illustrations/c-workshop/score-series/named-02-result.svg) as @image1. Compare the last printed index with the number of printed rows.
 
-**1:16–2:00 · Full-screen insert**
+## Episode 315 · [Does print match printf?](315-match-a-name.md)
 
-[Load album-request-space-result.png](../../../assets/illustrations/office-video/album-request-space-result.png) as @image1.
+**0:25–1:15** [Load Find the first difference](../../../assets/illustrations/c-workshop/score-series/named-03-trace.svg) as @image1. Cover the final f and point to the end of each string.
 
-Cut to @image1 full screen. Point out the refusal before following the successful path.
+**1:15–2:20** [Load Read the equality check](../../../assets/illustrations/c-workshop/score-series/named-03-result.svg) as @image1. Explain why the equal strings produce a printed one.
 
-## Episode 208 · [Does sizeof know how many pictures I asked for?](208-measure-room.md)
+## Episode 316 · [What should a search return when the name is missing?](316-missing-name.md)
 
-**0:32–1:19 · Office display**
+**0:25–1:15** [Load Follow two requests](../../../assets/illustrations/c-workshop/score-series/named-04-trace.svg) as @image1. Ask which real entry would be returned if a miss gave zero.
 
-[Load album-measure-room-desk.png](../../../assets/illustrations/office-video/album-measure-room-desk.png) as @image1.
+**1:15–2:20** [Load Check the first entry and a miss](../../../assets/illustrations/c-workshop/score-series/named-04-result.svg) as @image1. Show where the caller checks the count before using an index.
 
-Show @image1 on the office monitor. Read across from each expression to its meaning.
+## Episode 317 · [Why did the first name change when I typed another one?](317-keep-a-copy.md)
 
-**1:19–1:54 · Full-screen insert**
+**0:25–1:15** [Load Follow the two storage locations](../../../assets/illustrations/c-workshop/score-series/named-05-trace.svg) as @image1. Trace the pointer back to the same array after the second write.
 
-[Load album-measure-room-result.png](../../../assets/illustrations/office-video/album-measure-room-result.png) as @image1.
+**1:15–2:20** [Load Compare the two strings](../../../assets/illustrations/c-workshop/score-series/named-05-result.svg) as @image1. Read the two strings and identify which one has independent storage.
 
-Cut to @image1 full screen. Keep the paper example separate from the program results.
+## Episode 318 · [Can nine letters fit in a nine-byte name?](318-name-space.md)
 
-## Episode 209 · [Can we keep the four pictures we’ve already copied?](209-resize-copy.md)
+**0:25–1:15** [Load Fill a nine-byte array](../../../assets/illustrations/c-workshop/score-series/named-06-trace.svg) as @image1. Count the eight letters and point to the final byte.
 
-**0:29–1:16 · Office display**
+**1:15–2:20** [Load Check the three lengths](../../../assets/illustrations/c-workshop/score-series/named-06-result.svg) as @image1. Compare a word that fits exactly with one that needs another byte.
 
-[Load album-resize-copy-desk.png](../../../assets/illustrations/office-video/album-resize-copy-desk.png) as @image1.
+## Episode 319 · [Why does a space after sum matter?](319-name-rules.md)
 
-Show @image1 on the office monitor. Keep the original sheet on the left.
+**0:25–1:15** [Load Check the invisible difference](../../../assets/illustrations/c-workshop/score-series/named-07-trace.svg) as @image1. Point to the space before the second closing bracket.
 
-**1:16–1:52 · Full-screen insert**
+**1:15–2:20** [Load Read the six decisions](../../../assets/illustrations/c-workshop/score-series/named-07-result.svg) as @image1. Compare the last two results with the byte limits from the previous lesson.
 
-[Load album-resize-copy-result.png](../../../assets/illustrations/office-video/album-resize-copy-result.png) as @image1.
+## Episode 320 · [Where does the next name go?](320-add-a-card.md)
 
-Cut to @image1 full screen. Follow the two possible replies before showing the fifth place.
+**0:25–1:15** [Load Find the next free position](../../../assets/illustrations/c-workshop/score-series/named-08-trace.svg) as @image1. Mark the free index before writing the new name.
 
-## Episode 210 · [Why ask for eight places when we only need five?](210-plan-space.md)
+**1:15–2:20** [Load Read the inserted record](../../../assets/illustrations/c-workshop/score-series/named-08-result.svg) as @image1. Check the line and the two counts independently.
 
-**0:30–1:24 · Office display**
+## Episode 321 · [There are two calls to printf. Which one should the name open?](321-same-name.md)
 
-[Load album-plan-space-desk.png](../../../assets/illustrations/office-video/album-plan-space-desk.png) as @image1.
+**0:25–1:15** [Load Read both output calls](../../../assets/illustrations/c-workshop/score-series/named-09-trace.svg) as @image1. Compare the text inside the two sets of quotation marks.
 
-Show @image1 on the office monitor. Circle the spare places after the first arrival.
+**1:15–2:20** [Load Check the value after refusal](../../../assets/illustrations/c-workshop/score-series/named-09-result.svg) as @image1. Read the stored number last to check that the first entry survived.
 
-**1:24–2:00 · Full-screen insert**
+## Episode 322 · [Can two names take me to the same statement?](322-one-photo.md)
 
-[Load album-plan-space-result.png](../../../assets/illustrations/office-video/album-plan-space-result.png) as @image1.
+**0:25–1:15** [Load Scan all three rows](../../../assets/illustrations/c-workshop/score-series/named-10-trace.svg) as @image1. Follow the line numbers through the intervening row.
 
-Cut to @image1 full screen. Ask for predictions before reading the final row.
+**1:15–2:20** [Load Count the names for line 10](../../../assets/illustrations/c-workshop/score-series/named-10-result.svg) as @image1. Read both names and compare their count with the number of rows examined.
 
-## Episode 211 · [Where are the eight photographs?](211-reserve-only.md)
+## Episode 323 · [Why is line 11 refused when it exists in the source?](323-full-shelf.md)
 
-**0:39–1:24 · Office display**
+**0:25–1:15** [Load Count the occupied entries](../../../assets/illustrations/c-workshop/score-series/named-11-trace.svg) as @image1. Point to the four available indexes before revealing the fifth request.
 
-[Load album-reserve-only-desk.png](../../../assets/illustrations/office-video/album-reserve-only-desk.png) as @image1.
+**1:15–2:20** [Load Read the count after each request](../../../assets/illustrations/c-workshop/score-series/named-11-result.svg) as @image1. Compare the last two counts and the two acceptance flags.
 
-Show @image1 on the office monitor. Point to the two separate numbers.
+## Episode 324 · [How can I check that average opens the division?](324-find-by-label.md)
 
-**1:24–2:06 · Full-screen insert**
+**0:25–1:15** [Load Follow a name to its statement](../../../assets/illustrations/c-workshop/score-series/named-12-trace.svg) as @image1. Move the pointer from the name to the entry and then to the source array.
 
-[Load album-reserve-only-result.png](../../../assets/illustrations/office-video/album-reserve-only-result.png) as @image1.
+**1:15–2:20** [Load Read the selected source](../../../assets/illustrations/c-workshop/score-series/named-12-result.svg) as @image1. Compare the printed division with the original file and try an absent name.
 
-Cut to @image1 full screen. Cover the bottom line while Sara predicts it.
+## Episode 325 · [If I change division to average, do I have to find the line again?](325-new-label.md)
 
-## Episode 212 · [Can we finally put the ramp in the guide?](212-add-fifth.md)
+**0:25–1:15** [Load Compare the same row](../../../assets/illustrations/c-workshop/score-series/named-13-trace.svg) as @image1. Cover the line numbers and compare the names first.
 
-**0:31–1:17 · Office display**
+**1:15–2:20** [Load Check the new spelling](../../../assets/illustrations/c-workshop/score-series/named-13-result.svg) as @image1. Reveal the two numbers and check the statement they refer to.
 
-[Load album-add-fifth-desk.png](../../../assets/illustrations/office-video/album-add-fifth-desk.png) as @image1.
+## Episode 326 · [Why are there two replies when neither request changes anything?](326-rename-decisions.md)
 
-Show @image1 on the office monitor. Keep the lift visible as the request arrives.
+**0:25–1:15** [Load Read the proposed edits](../../../assets/illustrations/c-workshop/score-series/named-14-trace.svg) as @image1. Point to the two different owners of the original spellings.
 
-**1:17–2:03 · Full-screen insert**
+**1:15–2:20** [Load Check each comparison](../../../assets/illustrations/c-workshop/score-series/named-14-result.svg) as @image1. Read the comparison beside each one before checking the first record.
 
-[Load album-add-fifth-result.png](../../../assets/illustrations/office-video/album-add-fifth-result.png) as @image1.
+## Episode 327 · [How do I correct a name that points to the wrong printf?](327-move-one-mark.md)
 
-Cut to @image1 full screen. Find number 17 before revealing the ramp.
+**0:25–1:15** [Load Choose the right output](../../../assets/illustrations/c-workshop/score-series/named-15-trace.svg) as @image1. Point to the value supplied after the format string on line 11.
 
-## Episode 213 · [How do we put the ramp just before the lift?](213-insert-before.md)
+**1:15–2:20** [Load Inspect the saved number](../../../assets/illustrations/c-workshop/score-series/named-15-result.svg) as @image1. Check that the invalid request did not undo the correction.
 
-**0:33–1:14 · Office display**
+## Episode 328 · [What happens to output when I remove average?](328-close-the-gap.md)
 
-[Load album-insert-before-desk.png](../../../assets/illustrations/office-video/album-insert-before-desk.png) as @image1.
+**0:25–1:15** [Load Move the whole entry](../../../assets/illustrations/c-workshop/score-series/named-16-trace.svg) as @image1. Show the one entry after average and move both its fields.
 
-Show @image1 on the office monitor. Follow picture 17 from index 3 to index 4.
+**1:15–2:20** [Load Read the remaining entries](../../../assets/illustrations/c-workshop/score-series/named-16-result.svg) as @image1. Check that output moved to index 1 and still refers to line 11.
 
-**1:14–1:52 · Full-screen insert**
+## Episode 329 · [Can an index still be valid and point to the wrong statement?](329-look-again.md)
 
-[Load album-insert-before-result.png](../../../assets/illustrations/office-video/album-insert-before-result.png) as @image1.
+**0:25–1:15** [Load Read the same index twice](../../../assets/illustrations/c-workshop/score-series/named-17-trace.svg) as @image1. Keep a finger over index 1 while the names move.
 
-Cut to @image1 full screen. Count the three affected photographs aloud.
+**1:15–2:20** [Load Check the second lookup](../../../assets/illustrations/c-workshop/score-series/named-17-result.svg) as @image1. Read the new index and source line separately.
 
-## Episode 214 · [Why can’t I keep pointing at the lift?](214-borrow-again.md)
+## Episode 330 · [What exactly do I copy before I change a name?](330-undo-one-edit.md)
 
-**0:21–1:20 · Office display**
+**0:25–1:15** [Load Follow the saved table](../../../assets/illustrations/c-workshop/score-series/named-18-trace.svg) as @image1. Trace the two arrays and locate the one that did not change.
 
-[Load album-borrow-again-desk.png](../../../assets/illustrations/office-video/album-borrow-again-desk.png) as @image1.
+**1:15–2:20** [Load Read the three states](../../../assets/illustrations/c-workshop/score-series/named-18-result.svg) as @image1. Compare the edited and saved strings before revealing the restored row.
 
-Show @image1 on the office monitor. Hold a finger over index 3 and compare the two numbers in that column.
+## Episode 331 · [What happens to the last letter when the name is too long?](331-type-a-name.md)
 
-**1:20–1:56 · Full-screen insert**
+**0:25–1:15** [Load Find the end of the first request](../../../assets/illustrations/c-workshop/score-series/named-19-trace.svg) as @image1. Point to the ninth letter and then the first Enter.
 
-[Load album-borrow-again-result.png](../../../assets/illustrations/office-video/album-borrow-again-result.png) as @image1.
+**1:15–2:20** [Load Try again in the same run](../../../assets/illustrations/c-workshop/score-series/named-19-result.svg) as @image1. Leave the program open for the second request and read the complete accepted word.
 
-Cut to @image1 full screen. Underline the selected number on the last line.
+## Episode 332 · [Where does the name end in average=10?](332-find-an-equals.md)
 
-## Episode 215 · [Can we try a failed request on purpose?](215-refuse-space.md)
+**0:25–1:15** [Load Find both parts](../../../assets/illustrations/c-workshop/score-series/named-20-trace.svg) as @image1. Count seven letters before the separator and find the next character.
 
-**0:29–1:13 · Office display**
+**1:15–2:20** [Load Display the two fields](../../../assets/illustrations/c-workshop/score-series/named-20-result.svg) as @image1. Point out that the right field is still text.
 
-[Load album-refuse-space-desk.png](../../../assets/illustrations/office-video/album-refuse-space-desk.png) as @image1.
+## Episode 333 · [Why did the program print sum when I typed average=10x?](333-type-one-card.md)
 
-Show @image1 on the office monitor. Stop on the catalogue rule before showing the reply.
+**0:25–1:15** [Load Check the proposed replacement](../../../assets/illustrations/c-workshop/score-series/named-21-trace.svg) as @image1. Stop at the bad character before showing the unchanged row.
 
-**1:13–1:56 · Full-screen insert**
+**1:15–2:20** [Load Compare failure with success](../../../assets/illustrations/c-workshop/score-series/named-21-result.svg) as @image1. Read the first number on each run before interpreting the saved pair.
 
-[Load album-refuse-space-result.png](../../../assets/illustrations/office-video/album-refuse-space-result.png) as @image1.
+## Episode 334 · [After Back, which line gets the name I type?](334-name-the-view.md)
 
-Cut to @image1 full screen. Point to Accepted and then count the four retained rows.
+**0:25–1:15** [Load Follow Back before naming](../../../assets/illustrations/c-workshop/score-series/named-22-trace.svg) as @image1. Move the cursor back without erasing the last entry.
 
-## Episode 216 · [Is counting the pictures enough?](216-unchanged-book.md)
+**1:15–2:20** [Load Read the stored number](../../../assets/illustrations/c-workshop/score-series/named-22-result.svg) as @image1. Compare the number printed with the cursor and the last visit.
 
-**0:29–1:19 · Office display**
+## Episode 335 · [Can I return to scanf after looking up average?](335-ask-by-name.md)
 
-[Load album-unchanged-book-desk.png](../../../assets/illustrations/office-video/album-unchanged-book-desk.png) as @image1.
+**0:25–1:15** [Load Connect the name and history](../../../assets/illustrations/c-workshop/score-series/named-23-trace.svg) as @image1. Point to the separate jobs of the name table and history.
 
-Show @image1 on the office monitor. Let the viewer spot the first letter.
+**1:15–2:20** [Load Check both destinations](../../../assets/illustrations/c-workshop/score-series/named-23-result.svg) as @image1. Match the expression and the return line to the original source.
 
-**1:19–2:00 · Full-screen insert**
+## Episode 336 · [How do I see which names I can actually open?](336-two-requests.md)
 
-[Load album-unchanged-book-result.png](../../../assets/illustrations/office-video/album-unchanged-book-result.png) as @image1.
+**0:25–1:15** [Load Read the available choices](../../../assets/illustrations/c-workshop/score-series/named-24-trace.svg) as @image1. Read both names before asking for output.
 
-Cut to @image1 full screen. Pause before showing the last line.
+**1:15–2:20** [Load Retry an unknown name](../../../assets/illustrations/c-workshop/score-series/named-24-result.svg) as @image1. At the second prompt type sum and show Line 9 on the terminal.
 
-## Episode 217 · [Can the person at reception add a photograph?](217-ask-photo.md)
+## Episode 337 · [How do we know which version line 10 belongs to?](337-read-the-header.md)
 
-**0:29–1:03 · Office display**
+**0:25–1:15** [Load Compare the two headers](../../../assets/illustrations/c-workshop/score-series/named-25-trace.svg) as @image1. Cover the matching entries and read the filenames at the top.
 
-[Load album-ask-photo-desk.png](../../../assets/illustrations/office-video/album-ask-photo-desk.png) as @image1.
+**1:15–2:20** [Load Check the first physical row](../../../assets/illustrations/c-workshop/score-series/named-25-result.svg) as @image1. Point to the count for the first file and the failed header for the second.
 
-Show @image1 on the office monitor. Point to the space after the colon.
+## Episode 338 · [Why does the message say row three when only two names were saved?](338-problem-line.md)
 
-**1:03–1:47 · Full-screen insert**
+**0:25–1:15** [Load Count every row](../../../assets/illustrations/c-workshop/score-series/named-26-trace.svg) as @image1. Count from the header and underline the final x.
 
-[Load album-ask-photo-result.png](../../../assets/illustrations/office-video/album-ask-photo-result.png) as @image1.
+**1:15–2:20** [Load Separate the two replies](../../../assets/illustrations/c-workshop/score-series/named-26-result.svg) as @image1. Identify the reader status and then the exit code of the checking program.
 
-Cut to @image1 full screen. Let Islam predict the second reply.
+## Episode 339 · [Did the first valid line replace one of my names?](339-keep-my-list.md)
 
-## Episode 218 · [Why does the old reader stop at the lift?](218-read-five.md)
+**0:25–1:15** [Load Inspect the partial read](../../../assets/illustrations/c-workshop/score-series/named-27-trace.svg) as @image1. Follow sum into the temporary table and stop before replacing the original.
 
-**0:36–1:11 · Office display**
+**1:15–2:20** [Load Check both retained entries](../../../assets/illustrations/c-workshop/score-series/named-27-result.svg) as @image1. Read both names, including the first one that could have changed.
 
-[Load album-read-five-desk.png](../../../assets/illustrations/office-video/album-read-five-desk.png) as @image1.
+## Episode 340 · [Will both digits fit after an eight-letter name?](340-longest-line.md)
 
-Show @image1 on the office monitor. Include the heading as Islam counts again.
+**0:25–1:15** [Load Count twelve bytes](../../../assets/illustrations/c-workshop/score-series/named-28-trace.svg) as @image1. Count the zero digit and the terminating zero as two different bytes.
 
-**1:11–2:02 · Full-screen insert**
+**1:15–2:20** [Load Read the longest allowed row](../../../assets/illustrations/c-workshop/score-series/named-28-result.svg) as @image1. Compare the reported buffer size with the eleven visible characters.
 
-[Load album-read-five-result.png](../../../assets/illustrations/office-video/album-read-five-result.png) as @image1.
+## Episode 341 · [What happens if I run the save command twice?](341-write-a-list.md)
 
-Cut to @image1 full screen. Trace the last line back to picture 17.
+**0:25–1:15** [Load Inspect the intended output](../../../assets/illustrations/c-workshop/score-series/named-29-trace.svg) as @image1. Point to the header and the two lines to write.
 
-## Episode 219 · [If the last line is wrong, which file am I looking at?](219-keep-open.md)
+**1:15–2:20** [Load Try the same destination twice](../../../assets/illustrations/c-workshop/score-series/named-29-result.svg) as @image1. Keep the first file visible while repeating the command.
 
-**0:30–1:12 · Office display**
+## Episode 342 · [Does getting two names back mean we saved the right two?](342-read-it-back.md)
 
-[Load album-keep-open-desk.png](../../../assets/illustrations/office-video/album-keep-open-desk.png) as @image1.
+**0:25–1:15** [Load Compare corresponding entries](../../../assets/illustrations/c-workshop/score-series/named-30-trace.svg) as @image1. Compare the first fields before moving across to the second pair.
 
-Show @image1 on the office monitor. Read the ID as well as the title.
+**1:15–2:20** [Load Read the comparison](../../../assets/illustrations/c-workshop/score-series/named-30-result.svg) as @image1. Describe which comparison would fail if only the first number changed.
 
-**1:12–1:50 · Full-screen insert**
+## Episode 343 · [Is an empty list the same as a missing file?](343-blank-list.md)
 
-[Load album-keep-open-result.png](../../../assets/illustrations/office-video/album-keep-open-result.png) as @image1.
+**0:25–1:15** [Load Compare three different inputs](../../../assets/illustrations/c-workshop/score-series/named-31-trace.svg) as @image1. Point to the header that makes an empty list readable.
 
-Cut to @image1 full screen. Read the two lines below the warning.
+**1:15–2:20** [Load Read the count only after success](../../../assets/illustrations/c-workshop/score-series/named-31-result.svg) as @image1. Check that absent.txt does not exist before showing the second command.
 
-## Episode 220 · [Does the comma in the title make another column?](220-save-six.md)
+## Episode 344 · [The shorter program still has a line 6. Is it the same line?](344-check-the-edition.md)
 
-**0:37–1:13 · Office display**
+**0:25–1:15** [Load Read the two versions](../../../assets/illustrations/c-workshop/score-series/named-32-trace.svg) as @image1. Show the missing prompt, then compare the two input checks.
 
-[Load album-save-six-desk.png](../../../assets/illustrations/office-video/album-save-six-desk.png) as @image1.
+**1:15–2:20** [Load Follow the two names](../../../assets/illustrations/c-workshop/score-series/named-32-result.svg) as @image1. Read the two outcomes before referring back to the original file.
 
-Show @image1 on the office monitor. Trace the opening and closing quotation marks.
+## Episode 345 · [Can I call a bookmark b and still use Back?](345-open-by-prefix.md)
 
-**1:13–1:58 · Full-screen insert**
+**0:25–1:15** [Load Read the prefix](../../../assets/illustrations/c-workshop/score-series/named-33-trace.svg) as @image1. Point to b in the input check and then to the extra colon in the command.
 
-[Load album-save-six-result.png](../../../assets/illustrations/office-video/album-save-six-result.png) as @image1.
+**1:15–2:20** [Load Compare two arguments](../../../assets/illustrations/c-workshop/score-series/named-33-result.svg) as @image1. Read the two outputs without suggesting that this short example moves a cursor.
 
-Cut to @image1 full screen. Cut from the filename to the last line.
+## Episode 346 · [Can I see every name for the division while I read it?](346-name-on-screen.md)
 
-## Episode 221 · [These two files look different. Are the pictures the same?](221-proof-values.md)
+**0:25–1:15** [Load Connect each matching name](../../../assets/illustrations/c-workshop/score-series/named-34-trace.svg) as @image1. Return to the first label and check the intervening row.
 
-**0:31–1:22 · Office display**
+**1:15–2:20** [Load Read the statement and its labels](../../../assets/illustrations/c-workshop/score-series/named-34-result.svg) as @image1. Keep the statement visible above both names.
 
-[Load album-proof-values-desk.png](../../../assets/illustrations/office-video/album-proof-values-desk.png) as @image1.
+## Episode 347 · [Can I save the line I am on and come back to it by name?](347-desk-requests.md)
 
-Show @image1 on the office monitor. Compare the two first lines before discussing the reader.
+**0:25–1:15** [Load Type one command per line](../../../assets/illustrations/c-workshop/score-series/named-35-trace.svg) as @image1. Point to the plus sign on the first use of sum.
 
-**1:22–1:56 · Full-screen insert**
+**1:15–2:20** [Load Read the selected output](../../../assets/illustrations/c-workshop/score-series/named-35-result.svg) as @image1. Contrast the repeated display after naming with the move when reopening sum.
 
-[Load album-proof-values-result.png](../../../assets/illustrations/office-video/album-proof-values-result.png) as @image1.
+## Episode 348 · [How can I open average after closing the program?](348-named-viewer.md)
 
-Cut to @image1 full screen. Follow the title, number and page across the two columns.
+**0:25–1:15** [Load Inspect labels-new.txt](../../../assets/illustrations/c-workshop/score-series/named-36-trace.svg) as @image1. Read the header and compare each row with the original source.
 
-## Episode 222 · [Why did my change appear in both copies?](222-independent-draft.md)
+**1:15–2:20** [Load Open a saved name in another run](../../../assets/illustrations/c-workshop/score-series/named-36-result.svg) as @image1. Wait for the prompt to return before starting the second command.
 
-**0:27–1:19 · Office display**
+## Episode 349 · [When do two entries actually disagree?](349-compare-a-pair.md)
 
-[Load album-independent-draft-desk.png](../../../assets/illustrations/office-video/album-independent-draft-desk.png) as @image1.
+**0:25–1:15** [Load Compare the fields](../../../assets/illustrations/c-workshop/score-series/named-37-trace.svg) as @image1. Keep the first entry fixed and change one field on the right.
 
-Show @image1 on the office monitor. Point out where the characters actually live.
+**1:15–2:20** [Load Compare two valid requests](../../../assets/illustrations/c-workshop/score-series/named-37-result.svg) as @image1. Ask which number the shared name would open in the second example.
 
-**1:19–2:03 · Full-screen insert**
+## Episode 350 · [Why do two lists of two names give three entries?](350-combine-two-lists.md)
 
-[Load album-independent-draft-result.png](../../../assets/illustrations/office-video/album-independent-draft-result.png) as @image1.
+**0:25–1:15** [Load Read the two lists](../../../assets/illustrations/c-workshop/score-series/named-38-trace.svg) as @image1. Underline the matching pair in each list.
 
-Cut to @image1 full screen. Cover the draft and read the original again.
+**1:15–2:20** [Load Check the combined order](../../../assets/illustrations/c-workshop/score-series/named-38-result.svg) as @image1. Count the three lines before showing the separate capacity example.
 
-## Episode 223 · [Why is the help desk missing when only the second number was wrong?](223-two-arrivals.md)
+## Episode 351 · [Can a conflict on the last row change the first result?](351-stop-at-a-clash.md)
 
-**0:43–1:23 · Office display**
+**0:25–1:15** [Load Stop at the last entry](../../../assets/illustrations/c-workshop/score-series/named-39-trace.svg) as @image1. Allow output into the working copy before comparing the two values for average.
 
-[Load album-two-arrivals-desk.png](../../../assets/illustrations/office-video/album-two-arrivals-desk.png) as @image1.
+**1:15–2:20** [Load Check all the original entries](../../../assets/illustrations/c-workshop/score-series/named-39-result.svg) as @image1. Check the destination as well as both inputs.
 
-Show @image1 on the office monitor. Pause on the two seventeens.
+## Episode 352 · [How do I know the saved names still open the right lines?](352-third-copy.md)
 
-**1:23–1:59 · Full-screen insert**
+**0:25–1:15** [Load Compare the three statements](../../../assets/illustrations/c-workshop/score-series/named-40-trace.svg) as @image1. Check 9, 10 and 11 against the original listing before the run.
 
-[Load album-two-arrivals-result.png](../../../assets/illustrations/office-video/album-two-arrivals-result.png) as @image1.
+**1:15–2:20** [Load Read the reopened source](../../../assets/illustrations/c-workshop/score-series/named-40-result.svg) as @image1. Point to the words inside printf and compare them with the prompt on line 6.
 
-Cut to @image1 full screen. Compare the final line for each request.
+## Episode 353 · [Can I find average just by typing av?](353-remember-east.md)
 
-## Episode 224 · [Can I send this copy to reception?](224-handover-guide.md)
+**0:25–1:15** [Load Two ways to compare](../../../assets/illustrations/c-workshop/score-series/fragment-01-trace.svg) as @image1. Point to the e and the end of the shorter string.
 
-**0:31–1:09 · Office display**
+**1:15–2:20** [Load Read the two answers](../../../assets/illustrations/c-workshop/score-series/fragment-01-result.svg) as @image1. Pause on the second answer before changing v to g.
 
-[Load album-handover-guide-desk.png](../../../assets/illustrations/office-video/album-handover-guide-desk.png) as @image1.
+## Episode 354 · [What if I type a third letter?](354-use-typed-length.md)
 
-Show @image1 on the office monitor. Read the final title from left to right.
+**0:25–1:15** [Load Measure each request](../../../assets/illustrations/c-workshop/score-series/fragment-02-trace.svg) as @image1. Line up the third letter of the two longer requests.
 
-**1:09–1:57 · Full-screen insert**
+**1:15–2:20** [Load Read length and match](../../../assets/illustrations/c-workshop/score-series/fragment-02-result.svg) as @image1. Read the middle column before revealing the last one.
 
-[Load album-handover-guide-result.png](../../../assets/illustrations/office-video/album-handover-guide-result.png) as @image1.
+## Episode 355 · [Why did sums find sum?](355-shorter-label.md)
 
-Cut to @image1 full screen. Hold the two halves of the list together.
+**0:25–1:15** [Load Compare the fourth position](../../../assets/illustrations/c-workshop/score-series/fragment-03-trace.svg) as @image1. Draw the boundary after m, then move it one place.
 
-## Episode 225 · [If the count changes, where does the last picture go?](225-shorter-list.md)
+**1:15–2:20** [Load Compare the two limits](../../../assets/illustrations/c-workshop/score-series/fragment-03-result.svg) as @image1. Point to the limit used for each line.
 
-**0:25–1:07 · Office display**
+## Episode 356 · [How can no letters match a name?](356-nothing-typed.md)
 
-[Load album-shorter-list-desk.png](../../../assets/illustrations/office-video/album-shorter-list-desk.png) as @image1.
+**0:25–1:15** [Load An empty string](../../../assets/illustrations/c-workshop/score-series/fragment-04-trace.svg) as @image1. Hold on the empty quotation marks.
 
-Show @image1 on the office monitor. Cover the fourth row on the right.
+**1:15–2:20** [Load Read both decisions](../../../assets/illustrations/c-workshop/score-series/fragment-04-result.svg) as @image1. Read the last two lines together.
 
-**1:07–1:53 · Full-screen insert**
+## Episode 357 · [Which name should pr find first?](357-keep-looking.md)
 
-[Load album-shorter-list-result.png](../../../assets/illustrations/office-video/album-shorter-list-result.png) as @image1.
+**0:25–1:15** [Load Follow the prefix pr](../../../assets/illustrations/c-workshop/score-series/fragment-05-trace.svg) as @image1. Touch each row, including the one with no tick.
 
-Cut to @image1 full screen. Circle the count and capacity separately.
+**1:15–2:20** [Load Read all the results](../../../assets/illustrations/c-workshop/score-series/fragment-05-result.svg) as @image1. Match the total to the two printed names.
 
-## Episode 226 · [Why did the lift disappear instead of the loading bay?](226-close-gap.md)
+## Episode 358 · [Why is the second result at index three?](358-which-card.md)
 
-**0:27–1:10 · Office display**
+**0:25–1:15** [Load Filter four stored names](../../../assets/illustrations/c-workshop/score-series/fragment-06-trace.svg) as @image1. Cover the row numbers and let the viewer fill them in.
 
-[Load album-close-gap-desk.png](../../../assets/illustrations/office-video/album-close-gap-desk.png) as @image1.
+**1:15–2:20** [Load Read the row and its index](../../../assets/illustrations/c-workshop/score-series/fragment-06-result.svg) as @image1. Draw a line from row two back to index three.
 
-Show @image1 on the office monitor. Point to number 5 before following number 8.
+## Episode 359 · [What do input and output have in common?](359-lift-anywhere.md)
 
-**1:10–1:48 · Full-screen insert**
+**0:25–1:15** [Load Look beyond the first letter](../../../assets/illustrations/c-workshop/score-series/fragment-07-trace.svg) as @image1. Underline put at the ends of the first two names.
 
-[Load album-close-gap-result.png](../../../assets/illustrations/office-video/album-close-gap-result.png) as @image1.
+**1:15–2:20** [Load Only matching names appear](../../../assets/illustrations/c-workshop/score-series/fragment-07-result.svg) as @image1. Pause before revealing that prompt is absent.
 
-Cut to @image1 full screen. Trace the source of the first copy.
+## Episode 360 · [Does put start at three or four?](360-where-it-starts.md)
 
-## Episode 227 · [Which door did you mean?](227-select-picture.md)
+**0:25–1:15** [Load Count bytes from zero](../../../assets/illustrations/c-workshop/score-series/fragment-08-trace.svg) as @image1. Move the mark three times, keeping it before p.
 
-**0:27–1:02 · Office display**
+**1:15–2:20** [Load Read the same position twice](../../../assets/illustrations/c-workshop/score-series/fragment-08-result.svg) as @image1. Compare both numbers with the p in the first screen.
 
-[Load album-select-picture-desk.png](../../../assets/illustrations/office-video/album-select-picture-desk.png) as @image1.
+## Episode 361 · [Why does the program print verage?](361-print-the-hit.md)
 
-Show @image1 on the office monitor. Match the number on the slip to the first record.
+**0:25–1:15** [Load Start both readings at v](../../../assets/illustrations/c-workshop/score-series/fragment-09-trace.svg) as @image1. Cover the letters before v, then cover age.
 
-**1:02–1:49 · Full-screen insert**
+**1:15–2:20** [Load Compare two formats](../../../assets/illustrations/c-workshop/score-series/fragment-09-result.svg) as @image1. Point out the dot and the star in the source.
 
-[Load album-select-picture-result.png](../../../assets/illustrations/office-video/album-select-picture-result.png) as @image1.
+## Episode 362 · [Can we show where the letters were found?](362-frame-the-match.md)
 
-Cut to @image1 full screen. Trace Loading bay to its new position.
+**0:25–1:15** [Load Split at the match](../../../assets/illustrations/c-workshop/score-series/fragment-10-trace.svg) as @image1. Draw vertical guides on either side of ver.
 
-## Episode 228 · [Why has the ramp gone at the back?](228-space-for-ramp.md)
+**1:15–2:20** [Load Keep the whole name visible](../../../assets/illustrations/c-workshop/score-series/fragment-10-result.svg) as @image1. Follow the three pieces from left to right.
 
-**0:33–1:17 · Office display**
+## Episode 363 · [How do I find the second a in average?](363-little-word.md)
 
-[Load album-space-for-ramp-desk.png](../../../assets/illustrations/office-video/album-space-for-ramp-desk.png) as @image1.
+**0:25–1:15** [Load Keep the original scale](../../../assets/illustrations/c-workshop/score-series/fragment-11-trace.svg) as @image1. Cover the first a without moving the scale.
 
-Show @image1 on the office monitor. Pause before revealing the first free index.
+**1:15–2:20** [Load Read the two positions](../../../assets/illustrations/c-workshop/score-series/fragment-11-result.svg) as @image1. Point to the two offsets and trace the final search.
 
-**1:17–1:46 · Full-screen insert**
+## Episode 364 · [Why are there three letters but only two results?](364-one-row-per-name.md)
 
-[Load album-space-for-ramp-result.png](../../../assets/illustrations/office-video/album-space-for-ramp-result.png) as @image1.
+**0:25–1:15** [Load Count rows and letters](../../../assets/illustrations/c-workshop/score-series/fragment-12-trace.svg) as @image1. Mark both a characters before ticking the row once.
 
-Cut to @image1 full screen. Hold the two views side by side.
+**1:15–2:20** [Load Keep one result per name](../../../assets/illustrations/c-workshop/score-series/fragment-12-result.svg) as @image1. Read the two totals with their headings.
 
-## Episode 229 · [How did you know where to put it back?](229-put-it-back.md)
+## Episode 365 · [Should AvE find average?](365-cases-on-paper.md)
 
-**0:29–1:01 · Office display**
+**0:25–1:15** [Load Make a separate copy](../../../assets/illustrations/c-workshop/score-series/fragment-13-trace.svg) as @image1. Indicate the terminator in the last position of each array.
 
-[Load album-put-it-back-desk.png](../../../assets/illustrations/office-video/album-put-it-back-desk.png) as @image1.
+**1:15–2:20** [Load Check both spellings](../../../assets/illustrations/c-workshop/score-series/fragment-13-result.svg) as @image1. Read the original and the copy in the same output line.
 
-Show @image1 on the office monitor. Point to the saved index.
+## Episode 366 · [Should in put become input?](366-space-pending.md)
 
-**1:01–1:50 · Full-screen insert**
+**0:25–1:15** [Load Mark the half-open range](../../../assets/illustrations/c-workshop/score-series/fragment-14-trace.svg) as @image1. Point to the first included byte and the first excluded byte.
 
-[Load album-put-it-back-result.png](../../../assets/illustrations/office-video/album-put-it-back-result.png) as @image1.
+**1:15–2:20** [Load Inspect the inner space](../../../assets/illustrations/c-workshop/score-series/fragment-14-result.svg) as @image1. Count the six bytes between the brackets.
 
-Cut to @image1 full screen. Read the moves from top to bottom.
+## Episode 367 · [When is a search term ready to use?](367-search-spelling.md)
 
-## Episode 230 · [Can a wrong guide have the right page count?](230-check-positions.md)
+**0:25–1:15** [Load Check a proposed key](../../../assets/illustrations/c-workshop/score-series/fragment-15-trace.svg) as @image1. Walk through the three spellings in order.
 
-**0:30–1:03 · Office display**
+**1:15–2:20** [Load Compare five requests](../../../assets/illustrations/c-workshop/score-series/fragment-15-result.svg) as @image1. Compare the last two lengths before discussing lookup.
 
-[Load album-check-positions-desk.png](../../../assets/illustrations/office-video/album-check-positions-desk.png) as @image1.
+## Episode 368 · [Can we search the names saved in the last chapter?](368-saved-starts.md)
 
-Show @image1 on the office monitor. Cover the right column until Sara has written her answer.
+**0:25–1:15** [Load Open input-names.txt](../../../assets/illustrations/c-workshop/score-series/fragment-16-trace.svg) as @image1. Point out the filename above the two saved entries.
 
-**1:03–1:36 · Full-screen insert**
+**1:15–2:20** [Load Look up the input statement](../../../assets/illustrations/c-workshop/score-series/fragment-16-result.svg) as @image1. Trace the seven back to the scanf call.
 
-[Load album-check-positions-result.png](../../../assets/illustrations/office-video/album-check-positions-result.png) as @image1.
+## Episode 369 · [When should put find two names?](369-three-modes.md)
 
-Cut to @image1 full screen. Follow the two outcomes before comparing counts.
+**0:25–1:15** [Load Decide which rule applies](../../../assets/illustrations/c-workshop/score-series/fragment-17-trace.svg) as @image1. Trace input in all three columns before moving down.
 
-## Episode 231 · [Why do both captions start with L?](231-compare-captions.md)
+**1:15–2:20** [Load Read the counts in order](../../../assets/illustrations/c-workshop/score-series/fragment-17-result.svg) as @image1. Ask for all three counts before uncovering the final row.
 
-**0:32–1:02 · Office display**
+## Episode 370 · [Are these really two different results?](370-two-labels-one-photo.md)
 
-[Load album-compare-captions-desk.png](../../../assets/illustrations/office-video/album-compare-captions-desk.png) as @image1.
+**0:25–1:15** [Load One line with two labels](../../../assets/illustrations/c-workshop/score-series/fragment-18-trace.svg) as @image1. Point to the call and read both labels for it.
 
-Show @image1 on the office monitor. Reveal the two highlighted letters together.
+**1:15–2:20** [Load Read both saved names](../../../assets/illustrations/c-workshop/score-series/fragment-18-result.svg) as @image1. Keep the two sevens aligned.
 
-**1:02–1:50 · Full-screen insert**
+## Episode 371 · [Can I change the search without recompiling?](371-ask-the-list.md)
 
-[Load album-compare-captions-result.png](../../../assets/illustrations/office-video/album-compare-captions-result.png) as @image1.
+**0:25–1:15** [Load Enter a term in the terminal](../../../assets/illustrations/c-workshop/score-series/fragment-19-trace.svg) as @image1. Type PUT without changing the saved file.
 
-Cut to @image1 full screen. Point from the function call to the first rule.
+**1:15–2:20** [Load Compare the two names](../../../assets/illustrations/c-workshop/score-series/fragment-19-result.svg) as @image1. Point to the row numbers and the final total.
 
-## Episode 232 · [How can the fourth page be first?](232-page-slips.md)
+## Episode 372 · [Why check zero before subtracting one?](372-choose-a-line.md)
 
-**0:32–1:02 · Office display**
+**0:25–1:15** [Load Check the boundaries](../../../assets/illustrations/c-workshop/score-series/fragment-20-trace.svg) as @image1. Mark the two usable positions and cross out the others.
 
-[Load album-page-slips-desk.png](../../../assets/illustrations/office-video/album-page-slips-desk.png) as @image1.
+**1:15–2:20** [Load Try all four numbers](../../../assets/illustrations/c-workshop/score-series/fragment-20-result.svg) as @image1. Trace the first and last replies back to the guard.
 
-Show @image1 on the office monitor. Follow the page number with each title.
+## Episode 373 · [Should the program accept 2x as row two?](373-read-my-choice.md)
 
-**1:02–1:37 · Full-screen insert**
+**0:25–1:15** [Load Decide which requests are valid](../../../assets/illustrations/c-workshop/score-series/fragment-21-trace.svg) as @image1. Separate the spelling check from the range check.
 
-[Load album-page-slips-result.png](../../../assets/illustrations/office-video/album-page-slips-result.png) as @image1.
+**1:15–2:20** [Load Compare five choices](../../../assets/illustrations/c-workshop/score-series/fragment-21-result.svg) as @image1. Point out the difference between 2x and 11.
 
-Cut to @image1 full screen. Trace the top line across to page 4.
+## Episode 374 · [What if the rows move after I choose one?](374-card-moved.md)
 
-## Episode 233 · [Where do you put the next slip?](233-file-the-slips.md)
+**0:25–1:15** [Load Swap only the original table](../../../assets/illustrations/c-workshop/score-series/fragment-22-trace.svg) as @image1. Keep the menu still as the two table rows exchange places.
 
-**0:31–1:05 · Office display**
+**1:15–2:20** [Load Check the selected pair](../../../assets/illustrations/c-workshop/score-series/fragment-22-result.svg) as @image1. Connect the saved output to the new first row.
 
-[Load album-file-the-slips-desk.png](../../../assets/illustrations/office-video/album-file-the-slips-desk.png) as @image1.
+## Episode 375 · [Is the same name enough to reopen a result?](375-different-pair.md)
 
-Show @image1 on the office monitor. Pause after each move.
+**0:25–1:15** [Load Read the two calls](../../../assets/illustrations/c-workshop/score-series/fragment-23-trace.svg) as @image1. Read the prompt and the result aloud.
 
-**1:05–1:40 · Full-screen insert**
+**1:15–2:20** [Load Refuse a changed target](../../../assets/illustrations/c-workshop/score-series/fragment-23-result.svg) as @image1. Point to the different numbers beside the same name.
 
-[Load album-file-the-slips-result.png](../../../assets/illustrations/office-video/album-file-the-slips-result.png) as @image1.
+## Episode 376 · [How do we get from result two to line eleven?](376-open-the-answer.md)
 
-Cut to @image1 full screen. Follow West door from first insertion to last place.
+**0:25–1:15** [Load Follow row two](../../../assets/illustrations/c-workshop/score-series/fragment-24-trace.svg) as @image1. Trace two to eleven and then to index ten.
 
-## Episode 234 · [Which lift did the visitor mean?](234-two-lifts.md)
+**1:15–2:20** [Load Display the source as text](../../../assets/illustrations/c-workshop/score-series/fragment-24-result.svg) as @image1. Point to the literal percent sign in the displayed line.
 
-**0:37–1:10 · Office display**
+## Episode 377 · [Can a valid name lead to a missing line?](377-missing-from-pocket.md)
 
-[Load album-two-lifts-desk.png](../../../assets/illustrations/office-video/album-two-lifts-desk.png) as @image1.
+**0:25–1:15** [Load Inspect the two structures](../../../assets/illustrations/c-workshop/score-series/fragment-25-trace.svg) as @image1. Point to the two different counts.
 
-Show @image1 on the office monitor. Point to the two matching strings.
+**1:15–2:20** [Load Check both conditions](../../../assets/illustrations/c-workshop/score-series/fragment-25-result.svg) as @image1. Read both messages before explaining the second one.
 
-**1:10–1:45 · Full-screen insert**
+## Episode 378 · [What should Back remember after a search?](378-search-and-back.md)
 
-[Load album-two-lifts-result.png](../../../assets/illustrations/office-video/album-two-lifts-result.png) as @image1.
+**0:25–1:15** [Load Separate visits and choices](../../../assets/illustrations/c-workshop/score-series/fragment-26-trace.svg) as @image1. Move the cursor between the two visits only.
 
-Cut to @image1 full screen. Read both page numbers aloud.
+**1:15–2:20** [Load Follow the history cursor](../../../assets/illustrations/c-workshop/score-series/fragment-26-result.svg) as @image1. Pause on Back and compare it with the original line.
 
-## Episode 235 · [Why is the index sending me to the wrong page?](235-refresh-slips.md)
+## Episode 379 · [Why can I still select an old result?](379-clear-old-answers.md)
 
-**0:35–1:00 · Office display**
+**0:25–1:15** [Load Predict when row two exists](../../../assets/illustrations/c-workshop/score-series/fragment-27-trace.svg) as @image1. Ask when the second row should disappear.
 
-[Load album-refresh-slips-desk.png](../../../assets/illustrations/office-video/album-refresh-slips-desk.png) as @image1.
+**1:15–2:20** [Load Read one search at a time](../../../assets/illustrations/c-workshop/score-series/fragment-27-result.svg) as @image1. Look for the message after each count.
 
-Show @image1 on the office monitor. Hold the old slip beside the new last page.
+## Episode 380 · [How many letters do I need to type?](380-one-more-letter.md)
 
-**1:00–1:53 · Full-screen insert**
+**0:25–1:15** [Load Compare the third letters](../../../assets/illustrations/c-workshop/score-series/fragment-28-trace.svg) as @image1. Cover every letter after r and then uncover one more.
 
-[Load album-refresh-slips-result.png](../../../assets/illustrations/office-video/album-refresh-slips-result.png) as @image1.
+**1:15–2:20** [Load Watch the count drop](../../../assets/illustrations/c-workshop/score-series/fragment-28-result.svg) as @image1. Point to the first line with a count of one.
 
-Cut to @image1 full screen. Point to the new number.
+## Episode 381 · [Can the program finish typing for me?](381-finish-the-start.md)
 
-## Episode 236 · [What happens to the index when we add the ramp?](236-desk-index.md)
+**0:25–1:15** [Load Stop before the first difference](../../../assets/illustrations/c-workshop/score-series/fragment-29-trace.svg) as @image1. Underline only the letters that agree in position.
 
-**0:32–1:03 · Office display**
+**1:15–2:20** [Load Complete one extra letter](../../../assets/illustrations/c-workshop/score-series/fragment-29-result.svg) as @image1. Reveal the r and leave the third character undecided.
 
-[Load album-desk-index-desk.png](../../../assets/illustrations/office-video/album-desk-index-desk.png) as @image1.
+## Episode 382 · [Can I put printf before prompt?](382-sort-the-menu.md)
 
-Show @image1 on the office monitor. Count the photographs before revealing how many slips are needed.
+**0:25–1:15** [Load Sort a copy](../../../assets/illustrations/c-workshop/score-series/fragment-30-trace.svg) as @image1. Keep the line number beside each name during the swap.
 
-**1:03–1:38 · Full-screen insert**
+**1:15–2:20** [Load Check the original order](../../../assets/illustrations/c-workshop/score-series/fragment-30-result.svg) as @image1. Read the last line after the two sorted results.
 
-[Load album-desk-index-result.png](../../../assets/illustrations/office-video/album-desk-index-result.png) as @image1.
+## Episode 383 · [Does print mean print or printf?](383-exact-on-top.md)
 
-Cut to @image1 full screen. Hold on both views while Sara reads the ID.
+**0:25–1:15** [Load Find the complete name](../../../assets/illustrations/c-workshop/score-series/fragment-31-trace.svg) as @image1. Read the ending of each name, including the final f.
 
-## Episode 237 · [Why did you only send me one photograph?](237-every-lift.md)
+**1:15–2:20** [Load Check the new first row](../../../assets/illustrations/c-workshop/score-series/fragment-31-result.svg) as @image1. Check that the numbers stayed with the names.
 
-**0:38–1:13 · Office display**
+## Episode 384 · [Why reject two valid line numbers?](384-only-this-guide.md)
 
-[Load album-every-lift-desk.png](../../../assets/illustrations/office-video/album-every-lift-desk.png) as @image1.
+**0:25–1:15** [Load Inspect wrong-listing.txt](../../../assets/illustrations/c-workshop/score-series/fragment-32-trace.svg) as @image1. Underline after in the header and before in the expected name.
 
-Show @image1 on the office monitor. Stop at the first Lift until Sara asks you to carry on.
+**1:15–2:20** [Load Locate the rejection](../../../assets/illustrations/c-workshop/score-series/fragment-32-result.svg) as @image1. Compare the reported row with the header.
 
-**1:13–1:47 · Full-screen insert**
+## Episode 385 · [When is it safe to skip the menu?](385-one-candidate.md)
 
-[Load album-every-lift-result.png](../../../assets/illustrations/office-video/album-every-lift-result.png) as @image1.
+**0:25–1:15** [Load Choose an action](../../../assets/illustrations/c-workshop/score-series/fragment-33-trace.svg) as @image1. Ask for a decision before displaying each action.
 
-Cut to @image1 full screen. Read the two IDs before revealing the count.
+**1:15–2:20** [Load Read the three branches](../../../assets/illustrations/c-workshop/score-series/fragment-33-result.svg) as @image1. Compare the single match with the two-name request.
 
-## Episode 238 · [How do I find repeats if I don’t know the title?](238-neighbouring-slips.md)
+## Episode 386 · [Is the slash part of the name?](386-request-mark.md)
 
-**0:32–1:13 · Office display**
+**0:25–1:15** [Load Separate command and term](../../../assets/illustrations/c-workshop/score-series/fragment-34-trace.svg) as @image1. Cover just the slash while keeping the A visible.
 
-[Load album-neighbouring-slips-desk.png](../../../assets/illustrations/office-video/album-neighbouring-slips-desk.png) as @image1.
+**1:15–2:20** [Load Read four command forms](../../../assets/illustrations/c-workshop/score-series/fragment-34-result.svg) as @image1. Compare the first three commands one character at a time.
 
-Show @image1 on the office monitor. Trace from the unsorted guide to the adjacent Lift entries.
+## Episode 387 · [Should I enter 2 or #2?](387-number-or-row.md)
 
-**1:13–1:48 · Full-screen insert**
+**0:25–1:15** [Load Read the two number systems](../../../assets/illustrations/c-workshop/score-series/fragment-35-trace.svg) as @image1. Follow the number two through both routes.
 
-[Load album-neighbouring-slips-result.png](../../../assets/illustrations/office-video/album-neighbouring-slips-result.png) as @image1.
+**1:15–2:20** [Load Compare the same digits](../../../assets/illustrations/c-workshop/score-series/fragment-35-result.svg) as @image1. Compare the two commands containing eleven.
 
-Cut to @image1 full screen. Move two fingers down the list one line at a time.
+## Episode 388 · [Will the rest of a long word become another search?](388-unfinished-line.md)
 
-## Episode 239 · [Do three photographs give us two repeats or three?](239-caption-groups.md)
+**0:25–1:15** [Load Fit four letters and a terminator](../../../assets/illustrations/c-workshop/score-series/fragment-36-trace.svg) as @image1. Cover the last three letters and mark the end of the line.
 
-**0:32–1:15 · Office display**
+**1:15–2:20** [Load Discard one invalid request](../../../assets/illustrations/c-workshop/score-series/fragment-36-result.svg) as @image1. Point out that age never appears as a separate request.
 
-[Load album-caption-groups-desk.png](../../../assets/illustrations/office-video/album-caption-groups-desk.png) as @image1.
+## Episode 389 · [How can I tell if a change breaks the search?](389-count-the-replies.md)
 
-Show @image1 on the office monitor. Point to B once on the left and twice on the right.
+**0:25–1:15** [Load Predict the four counts](../../../assets/illustrations/c-workshop/score-series/fragment-37-trace.svg) as @image1. Ask for the expected values before revealing them.
 
-**1:15–1:49 · Full-screen insert**
+**1:15–2:20** [Load Compare expected and actual](../../../assets/illustrations/c-workshop/score-series/fragment-37-result.svg) as @image1. Point to the first pair and the exit status.
 
-[Load album-caption-groups-result.png](../../../assets/illustrations/office-video/album-caption-groups-result.png) as @image1.
+## Episode 390 · [Can the count be right and the highlight wrong?](390-verify-highlights.md)
 
-Cut to @image1 full screen. Cover the end mark until the three slips have been counted.
+**0:25–1:15** [Load Mark the start of put](../../../assets/illustrations/c-workshop/score-series/fragment-38-trace.svg) as @image1. Align the p in each name with its offset.
 
-## Episode 240 · [Which photograph will the library give us?](240-one-answer.md)
+**1:15–2:20** [Load Check the offsets](../../../assets/illustrations/c-workshop/score-series/fragment-38-result.svg) as @image1. Read minus one as no match, never as an array index.
 
-**0:38–1:24 · Office display**
+## Episode 391 · [Can I replay my keyboard searches from a file?](391-two-readers.md)
 
-[Load album-one-answer-desk.png](../../../assets/illustrations/office-video/album-one-answer-desk.png) as @image1.
+**0:25–1:15** [Load Read search-terms.txt](../../../assets/illustrations/c-workshop/score-series/fragment-39-trace.svg) as @image1. Show each request on a separate line.
 
-Show @image1 on the office monitor. Cover one page and ask which call can still be answered.
+**1:15–2:20** [Load Compare the four replies](../../../assets/illustrations/c-workshop/score-series/fragment-39-result.svg) as @image1. Match the final message with the space inside the last request.
 
-**1:24–2:02 · Full-screen insert**
+## Episode 392 · [How do I get from put to the line that prints the answer?](392-search-the-guide.md)
 
-[Load album-one-answer-result.png](../../../assets/illustrations/office-video/album-one-answer-result.png) as @image1.
+**0:25–1:15** [Load Choose the second result](../../../assets/illustrations/c-workshop/score-series/fragment-40-trace.svg) as @image1. Read both names and point to the second row.
 
-Cut to @image1 full screen. Show one result at a time. These are alternatives.
+**1:15–2:20** [Load Check the line and clear the menu](../../../assets/illustrations/c-workshop/score-series/fragment-40-result.svg) as @image1. Read line eleven aloud, then show what happens after a miss.
 
-## Episode 241 · [We found Lift. Why are you still looking?](241-left-edge.md)
+## Episode 393 · [Does the order of the words matter?](393-word-order.md)
 
-**0:35–1:10 · Office display**
+**0:25–1:15** [Load Read the original prompt](../../../assets/illustrations/c-workshop/score-series/prompt-words-01-trace.svg) as @image1. Underline the last two words of the prompt.
 
-[Load album-left-edge-desk.png](../../../assets/illustrations/office-video/album-left-edge-desk.png) as @image1.
+**1:15–2:20** [Load Compare the three questions](../../../assets/illustrations/c-workshop/score-series/prompt-words-01-result.svg) as @image1. Read the middle result before revealing the last one.
 
-Show @image1 on the office monitor. Point to both Lift entries before moving the right marker.
+## Episode 394 · [Is age a word in the result message?](394-sign-or-design.md)
 
-**1:10–1:53 · Full-screen insert**
+**0:25–1:15** [Load Look just before the match](../../../assets/illustrations/c-workshop/score-series/prompt-words-02-trace.svg) as @image1. Point to the r without covering the a.
 
-[Load album-left-edge-result.png](../../../assets/illustrations/office-video/album-left-edge-result.png) as @image1.
+**1:15–2:20** [Load See the difference](../../../assets/illustrations/c-workshop/score-series/prompt-words-02-result.svg) as @image1. Compare the two answers and their labels.
 
-Cut to @image1 full screen. Keep the array index and the printed page in view.
+## Episode 395 · [Why can't three and average match together?](395-one-label.md)
 
-## Episode 242 · [Where does the lift section finish?](242-both-edges.md)
+**0:25–1:15** [Load Compare the two messages](../../../assets/illustrations/c-workshop/score-series/prompt-words-03-trace.svg) as @image1. Mark each word without moving it into another row.
 
-**0:38–1:17 · Office display**
+**1:15–2:20** [Load Check both rows independently](../../../assets/illustrations/c-workshop/score-series/prompt-words-03-result.svg) as @image1. Read across each row before comparing the last column.
 
-[Load album-both-edges-desk.png](../../../assets/illustrations/office-video/album-both-edges-desk.png) as @image1.
+## Episode 396 · [What happens if I press the space bar three times?](396-split-a-copy.md)
 
-Show @image1 on the office monitor. Hold the ruler just above West door.
+**0:25–1:15** [Load Count the separators](../../../assets/illustrations/c-workshop/score-series/prompt-words-04-trace.svg) as @image1. Mark positions seven and ten on the input.
 
-**1:17–1:47 · Full-screen insert**
+**1:15–2:20** [Load Check the original spacing](../../../assets/illustrations/c-workshop/score-series/prompt-words-04-result.svg) as @image1. Hold on the three spaces in the last line.
 
-[Load album-both-edges-result.png](../../../assets/illustrations/office-video/album-both-edges-result.png) as @image1.
+## Episode 397 · [Do three and THREE count as two words?](397-two-different-words.md)
 
-Cut to @image1 full screen. Read the page numbers aloud.
+**0:25–1:15** [Load Check the lowercase copies](../../../assets/illustrations/c-workshop/score-series/prompt-words-05-trace.svg) as @image1. Show the two identical copies below the original spelling.
 
-## Episode 243 · [What if both lists say two and one is wrong?](243-check-captions.md)
+**1:15–2:20** [Load Compare the four requests](../../../assets/illustrations/c-workshop/score-series/prompt-words-05-result.svg) as @image1. Read the reason for each zero before moving on.
 
-**0:35–1:14 · Office display**
+## Episode 398 · [Why do seven letters need eight bytes?](398-first-word-box.md)
 
-[Load album-check-captions-desk.png](../../../assets/illustrations/office-video/album-check-captions-desk.png) as @image1.
+**0:25–1:15** [Load Count the eight bytes](../../../assets/illustrations/c-workshop/score-series/prompt-words-06-trace.svg) as @image1. Count the seven letters before revealing the last box.
 
-Show @image1 on the office monitor. Cover the last line of both reports until Adam has counted them.
+**1:15–2:20** [Load Keep the last valid request](../../../assets/illustrations/c-workshop/score-series/prompt-words-06-result.svg) as @image1. Compare the rejected request with the retained first word.
 
-**1:14–1:48 · Full-screen insert**
+## Episode 399 · [Could two lines accidentally give one answer?](399-same-photo-trap.md)
 
-[Load album-check-captions-result.png](../../../assets/illustrations/office-video/album-check-captions-result.png) as @image1.
+**0:25–1:15** [Load Keep the flags local](../../../assets/illustrations/c-workshop/score-series/prompt-words-07-trace.svg) as @image1. Circle three and average on different lines.
 
-Cut to @image1 full screen. Reveal the deliberate disagreement only in the last scene.
+**1:15–2:20** [Load Read prompt then result](../../../assets/illustrations/c-workshop/score-series/prompt-words-07-result.svg) as @image1. Compare the last two rows one word at a time.
 
-## Episode 244 · [How can two empty answers be different?](244-missing-position.md)
+## Episode 400 · [Can I find the line if I forget the order?](400-find-the-sign.md)
 
-**0:34–1:05 · Office display**
+**0:25–1:15** [Load Match the words in one message](../../../assets/illustrations/c-workshop/score-series/prompt-words-08-trace.svg) as @image1. Follow the two entered words back to the result message.
 
-[Load desk-missing-position-desk.png](../../../assets/illustrations/office-video/desk-missing-position-desk.png) as @image1.
+**1:15–2:20** [Load Read the statement on line eleven](../../../assets/illustrations/c-workshop/score-series/prompt-words-08-result.svg) as @image1. Read the format code as part of the displayed source.
 
-Show @image1 on the office monitor. Draw each short mark between the lines of the guide.
+## Episode 401 · [Does 07 mean the month or the day?](401-envelope-date.md)
 
-**1:05–1:53 · Full-screen insert**
+**0:25–1:15** [Load Read from left to right](../../../assets/illustrations/c-workshop/score-series/calendar-01-trace.svg) as @image1. Underline July and then the middle field.
 
-[Load desk-missing-position-result.png](../../../assets/illustrations/office-video/desk-missing-position-result.png) as @image1.
+**1:15–2:20** [Load Check the three values](../../../assets/illustrations/c-workshop/score-series/calendar-01-result.svg) as @image1. Read each number with its printed label.
 
-Cut to @image1 full screen. Keep the middle result visible as Islam changes her prediction.
+## Episode 402 · [Can I pass a complete date to a function?](402-photo-fields.md)
 
-## Episode 245 · [What happens before the first photograph arrives?](245-empty-guide.md)
+**0:25–1:15** [Load Place each value under its member](../../../assets/illustrations/c-workshop/score-series/calendar-02-trace.svg) as @image1. Read the declaration before filling the second row.
 
-**0:31–1:02 · Office display**
+**1:15–2:20** [Load Read month before day](../../../assets/illustrations/c-workshop/score-series/calendar-02-result.svg) as @image1. Read the arguments in show in their printed order.
 
-[Load desk-empty-guide-desk.png](../../../assets/illustrations/office-video/desk-empty-guide-desk.png) as @image1.
+## Episode 403 · [How do I keep the date ten characters wide?](403-date-width.md)
 
-Show @image1 on the office monitor. Place the first photograph only after checking the empty list.
+**0:25–1:15** [Load Count digits and separators](../../../assets/illustrations/c-workshop/score-series/calendar-03-trace.svg) as @image1. Line up the dates at the first hyphen.
 
-**1:02–1:50 · Full-screen insert**
+**1:15–2:20** [Load See what minimum width means](../../../assets/illustrations/c-workshop/score-series/calendar-03-result.svg) as @image1. Compare the year in the first and last lines.
 
-[Load desk-empty-guide-result.png](../../../assets/illustrations/office-video/desk-empty-guide-result.png) as @image1.
+## Episode 404 · [Why does December come before July on this list?](404-october-first.md)
 
-Cut to @image1 full screen. Read the four included indices and stop before 4.
+**0:25–1:15** [Load Compare digits in position](../../../assets/illustrations/c-workshop/score-series/calendar-04-trace.svg) as @image1. Cover the second digit of twelve in the first comparison.
 
-## Episode 246 · [Why did my phone find only one lift?](246-capital-letter.md)
+**1:15–2:20** [Load Read the ordering test](../../../assets/illustrations/c-workshop/score-series/calendar-04-result.svg) as @image1. Explain the less-than-zero expression before showing one.
 
-**0:36–1:16 · Office display**
+## Episode 405 · [How does the program know when a month ends?](405-last-day.md)
 
-[Load desk-capital-letter-desk.png](../../../assets/illustrations/office-video/desk-capital-letter-desk.png) as @image1.
+**0:25–1:15** [Load Match a month with its position](../../../assets/illustrations/c-workshop/score-series/calendar-05-trace.svg) as @image1. Point from April to index three.
 
-Show @image1 on the office monitor. Trace each original to the copy beside it.
+**1:15–2:20** [Load Check the edge of the array](../../../assets/illustrations/c-workshop/score-series/calendar-05-result.svg) as @image1. Stop before month thirteen and ask which branch runs.
 
-**1:16–1:52 · Full-screen insert**
+## Episode 406 · [Why did 2000 have a leap day but 1900 didn't?](406-leap-day.md)
 
-[Load desk-capital-letter-result.png](../../../assets/illustrations/office-video/desk-capital-letter-result.png) as @image1.
+**0:25–1:15** [Load Follow the tests in order](../../../assets/illustrations/c-workshop/score-series/calendar-06-trace.svg) as @image1. Contrast the first two years before considering the others.
 
-Cut to @image1 full screen. Wait for Sara to try the upper-case request before showing the second panel.
+**1:15–2:20** [Load Check February in four years](../../../assets/illustrations/c-workshop/score-series/calendar-06-result.svg) as @image1. Point from each century to its February length.
 
-## Episode 247 · [Can I type LIFT in capitals?](247-same-key.md)
+## Episode 407 · [Can a ten-character date still be wrong?](407-ten-characters.md)
 
-**0:38–1:08 · Office display**
+**0:25–1:15** [Load Mark the two separators](../../../assets/illustrations/c-workshop/score-series/calendar-07-trace.svg) as @image1. Count from zero and pause on positions four and seven.
 
-[Load desk-same-key-desk.png](../../../assets/illustrations/office-video/desk-same-key-desk.png) as @image1.
+**1:15–2:20** [Load Check the limits of this test](../../../assets/illustrations/c-workshop/score-series/calendar-07-result.svg) as @image1. Read the last result before explaining what it means.
 
-Show @image1 on the office monitor. Cover the lower lines while Sara compares the two originals.
+## Episode 408 · [How do the characters zero and seven become 7?](408-read-the-digits.md)
 
-**1:08–1:45 · Full-screen insert**
+**0:25–1:15** [Load Convert two positions](../../../assets/illustrations/c-workshop/score-series/calendar-08-trace.svg) as @image1. Compare the first digit in each pair.
 
-[Load desk-same-key-result.png](../../../assets/illustrations/office-video/desk-same-key-result.png) as @image1.
+**1:15–2:20** [Load Read two fields and an invalid pair](../../../assets/illustrations/c-workshop/score-series/calendar-08-result.svg) as @image1. Point to the two starting positions in the original date.
 
-Cut to @image1 full screen. Place the cursor beside the closing quote on the right.
+## Episode 409 · [What happens to my date when a correction fails?](409-keep-the-good-date.md)
 
-## Episode 248 · [Why did you sort the same list twice?](248-sort-the-keys.md)
+**0:25–1:15** [Load Keep two separate values](../../../assets/illustrations/c-workshop/score-series/calendar-09-trace.svg) as @image1. Keep the valid date visible while checking the second one.
 
-**0:35–1:15 · Office display**
+**1:15–2:20** [Load Check the date after refusal](../../../assets/illustrations/c-workshop/score-series/calendar-09-result.svg) as @image1. Read the status and retained date separately.
 
-[Load desk-sort-the-keys-desk.png](../../../assets/illustrations/office-video/desk-sort-the-keys-desk.png) as @image1.
+## Episode 410 · [How can I check the reader without typing every date again?](410-calendar-cases.md)
 
-Show @image1 on the office monitor. Show the right column without moving any cards.
+**0:25–1:15** [Load Predict the reader response](../../../assets/illustrations/c-workshop/score-series/calendar-10-trace.svg) as @image1. Ask what changes between the two leap-day requests.
 
-**1:15–1:45 · Full-screen insert**
+**1:15–2:20** [Load Read the failure count](../../../assets/illustrations/c-workshop/score-series/calendar-10-result.svg) as @image1. Explain why none of the six dates is printed.
 
-[Load desk-sort-the-keys-result.png](../../../assets/illustrations/office-video/desk-sort-the-keys-result.png) as @image1.
+## Episode 411 · [Is February always earlier than July?](411-which-print-first.md)
 
-Cut to @image1 full screen. Follow the last card into the second position.
+**0:25–1:15** [Load Compare the year first](../../../assets/illustrations/c-workshop/score-series/calendar-11-trace.svg) as @image1. Cover the month and day until the first decision is made.
 
-## Episode 249 · [Can we read the original caption back?](249-desk-matches.md)
+**1:15–2:20** [Load Reverse the comparison](../../../assets/illustrations/c-workshop/score-series/calendar-11-result.svg) as @image1. Read the signs in order and then compare a date with itself.
 
-**0:36–1:14 · Office display**
+## Episode 412 · [What does 186 mean after the comma?](412-separate-the-number.md)
 
-[Load desk-desk-matches-desk.png](../../../assets/illustrations/office-video/desk-desk-matches-desk.png) as @image1.
+**0:25–1:15** [Load Find the separator](../../../assets/illustrations/c-workshop/score-series/calendar-12-trace.svg) as @image1. Indicate the first character after the comma.
 
-Show @image1 on the office monitor. Reveal the original column when Islam opens page 5.
+**1:15–2:20** [Load Print both parts and the original](../../../assets/illustrations/c-workshop/score-series/calendar-12-result.svg) as @image1. Compare the last line with the original input.
 
-**1:14–1:47 · Full-screen insert**
+## Episode 413 · [Can a number be in range and still be wrong?](413-one-note-per-print.md)
 
-[Load desk-desk-matches-result.png](../../../assets/illustrations/office-video/desk-desk-matches-result.png) as @image1.
+**0:25–1:15** [Load Check a proposed record](../../../assets/illustrations/c-workshop/score-series/calendar-13-trace.svg) as @image1. Mark the lower and upper boundaries around 110.
 
-Cut to @image1 full screen. Hold on the spelling of picture 42.
+**1:15–2:20** [Load Display the two fields](../../../assets/illustrations/c-workshop/score-series/calendar-13-result.svg) as @image1. Point to the two spaces that separate the printed fields.
 
-## Episode 250 · [How many captions need a second look?](250-desk-repeats.md)
+## Episode 414 · [Where does each line go when I open the file?](414-read-the-insert.md)
 
-**0:36–1:14 · Office display**
+**0:25–1:15** [Load Open calendar-checks.txt](../../../assets/illustrations/c-workshop/score-series/calendar-14-trace.svg) as @image1. Draw a line between each date and its expected number.
 
-[Load desk-desk-repeats-desk.png](../../../assets/illustrations/office-video/desk-desk-repeats-desk.png) as @image1.
+**1:15–2:20** [Load Compare the order after reading](../../../assets/illustrations/c-workshop/score-series/calendar-14-result.svg) as @image1. Read the first and last records before checking the count.
 
-Show @image1 on the office monitor. Read the first two groups before revealing which ones are kept.
+## Episode 415 · [What if the last line repeats the first one?](415-refuse-the-copy.md)
 
-**1:14–1:44 · Full-screen insert**
+**0:25–1:15** [Load Trace the repeated date](../../../assets/illustrations/c-workshop/score-series/calendar-15-trace.svg) as @image1. Underline the matching dates in rows one and three.
 
-[Load desk-desk-repeats-result.png](../../../assets/illustrations/office-video/desk-desk-repeats-result.png) as @image1.
+**1:15–2:20** [Load Check the old list after the error](../../../assets/illustrations/c-workshop/score-series/calendar-15-result.svg) as @image1. Keep the earlier April entry visible when checking the result.
 
-Cut to @image1 full screen. Show the second panel when Islam looks at the clock.
+## Episode 416 · [How do I find the entry for leap day?](416-dates-beside-names.md)
 
-## Episode 251 · [Should Lift lobby be on the list too?](251-desk-prefix.md)
+**0:25–1:15** [Load Match all three fields](../../../assets/illustrations/c-workshop/score-series/calendar-16-trace.svg) as @image1. Compare the year first, then month and day.
 
-**0:36–1:12 · Office display**
+**1:15–2:20** [Load Read the matching record](../../../assets/illustrations/c-workshop/score-series/calendar-16-result.svg) as @image1. Trace index one back to the second row in the file.
 
-[Load desk-desk-prefix-desk.png](../../../assets/illustrations/office-video/desk-desk-prefix-desk.png) as @image1.
+## Episode 417 · [Why didn't the program find 31 January?](417-dates-missing.md)
 
-Show @image1 on the office monitor. Use paper to cover the ends of the captions.
+**0:25–1:15** [Load Check validity and membership](../../../assets/illustrations/c-workshop/score-series/calendar-17-trace.svg) as @image1. Check the date before reading the four saved rows.
 
-**1:12–1:49 · Full-screen insert**
+**1:15–2:20** [Load Read the two replies](../../../assets/illustrations/c-workshop/score-series/calendar-17-result.svg) as @image1. Point to the separate answer for each question.
 
-[Load desk-desk-prefix-result.png](../../../assets/illustrations/office-video/desk-desk-prefix-result.png) as @image1.
+## Episode 418 · [Why does the reader say row two when only one row passed?](418-no-such-page.md)
 
-Cut to @image1 full screen. Keep the space and the quotation marks visible.
+**0:25–1:15** [Load Locate the invalid date](../../../assets/illustrations/c-workshop/score-series/calendar-18-trace.svg) as @image1. Point to the second physical line.
 
-## Episode 252 · [What if Lift is the last word?](252-part-of-caption.md)
+**1:15–2:20** [Load Distinguish a row from a count](../../../assets/illustrations/c-workshop/score-series/calendar-18-result.svg) as @image1. Compare the reported location with the final list count.
 
-**0:38–1:14 · Office display**
+## Episode 419 · [Why does the search stop after July?](419-one-visit.md)
 
-[Load desk-part-of-caption-desk.png](../../../assets/illustrations/office-video/desk-part-of-caption-desk.png) as @image1.
+**0:25–1:15** [Load Read every year in file order](../../../assets/illustrations/c-workshop/score-series/calendar-19-trace.svg) as @image1. Cover the month and day while checking the year.
 
-Show @image1 on the office monitor. Pause after y and point out the space.
+**1:15–2:20** [Load Check the selected rows](../../../assets/illustrations/c-workshop/score-series/calendar-19-result.svg) as @image1. Read the April row after the skipped entry.
 
-**1:14–1:47 · Full-screen insert**
+## Episode 420 · [Do the dates at both ends count?](420-include-both-days.md)
 
-[Load desk-part-of-caption-result.png](../../../assets/illustrations/office-video/desk-part-of-caption-result.png) as @image1.
+**0:25–1:15** [Load Include the two boundary dates](../../../assets/illustrations/c-workshop/score-series/calendar-20-trace.svg) as @image1. Draw a closed mark at each boundary.
 
-Cut to @image1 full screen. Trace the last result back to the original caption.
+**1:15–2:20** [Load Keep the order of the file](../../../assets/illustrations/c-workshop/score-series/calendar-20-result.svg) as @image1. Compare the first printed row with the end of the range.
 
-## Episode 253 · [Do I really have to type those quotation marks?](253-read-caption.md)
+## Episode 421 · [Do I have to sort the whole file to find the latest date?](421-latest-visit.md)
 
-**0:36–1:11 · Office display**
+**0:25–1:15** [Load Track the best position so far](../../../assets/illustrations/c-workshop/score-series/calendar-21-trace.svg) as @image1. Move the marker only when the comparison changes the choice.
 
-[Load desk-read-caption-desk.png](../../../assets/illustrations/office-video/desk-read-caption-desk.png) as @image1.
+**1:15–2:20** [Load Read the selected file row](../../../assets/illustrations/c-workshop/score-series/calendar-21-result.svg) as @image1. Compare row three with the later position in the file.
 
-Show @image1 on the office monitor. Point to the name of the program on the first line only.
+## Episode 422 · [Will sorting change the line numbers in my file?](422-date-order-copy.md)
 
-**1:11–1:49 · Full-screen insert**
+**0:25–1:15** [Load Compare two orders](../../../assets/illustrations/c-workshop/score-series/calendar-22-trace.svg) as @image1. Point out that each year is compared before the day number.
 
-[Load desk-read-caption-result.png](../../../assets/illustrations/office-video/desk-read-caption-result.png) as @image1.
+**1:15–2:20** [Load Check the original after sorting](../../../assets/illustrations/c-workshop/score-series/calendar-22-result.svg) as @image1. Follow July from the sorted copy back to the original.
 
-Cut to @image1 full screen. Hold for the blank line message.
+## Episode 423 · [What if I type one extra character?](423-ask-for-a-day.md)
 
-## Episode 254 · [Why did the next search start halfway through my last question?](254-try-another.md)
+**0:25–1:15** [Load Allow for the terminator](../../../assets/illustrations/c-workshop/score-series/calendar-23-trace.svg) as @image1. Count the ten typed characters and reserve the last byte.
 
-**0:34–1:21 · Office display**
+**1:15–2:20** [Load Read the converted fields](../../../assets/illustrations/c-workshop/score-series/calendar-23-result.svg) as @image1. Compare 02 on input with the integer 2 on output.
 
-[Load desk-try-another-desk.png](../../../assets/illustrations/office-video/desk-try-another-desk.png) as @image1.
+## Episode 424 · [How do I try another date without reopening the file?](424-visit-viewer.md)
 
-Show @image1 on the office monitor. Fold the written question just after the f.
+**0:25–1:15** [Load Prepare the three requests](../../../assets/illustrations/c-workshop/score-series/calendar-24-trace.svg) as @image1. Point to the two February dates and compare the day fields.
 
-**1:21–1:54 · Full-screen insert**
+**1:15–2:20** [Load Check the three replies](../../../assets/illustrations/c-workshop/score-series/calendar-24-result.svg) as @image1. Read the last two messages and distinguish their causes.
 
-[Load desk-try-another-result.png](../../../assets/illustrations/office-video/desk-try-another-result.png) as @image1.
+## Episode 425 · [How can day 58 come after day 186?](425-compare-prints.md)
 
-Cut to @image1 full screen. Wait for Adam to type Lift before showing Ready.
+**0:25–1:15** [Load Keep the year beside the ordinal](../../../assets/illustrations/c-workshop/score-series/calendar-25-trace.svg) as @image1. Point to the years before comparing the numbers.
 
-## Episode 255 · [Can I ask a second question without reopening the guide?](255-reception-search.md)
+**1:15–2:20** [Load Check two different statements](../../../assets/illustrations/c-workshop/score-series/calendar-25-result.svg) as @image1. Read each sentence before its truth value.
 
-**0:33–1:08 · Office display**
+## Episode 426 · [Do I count the starting day as well?](426-count-midnights.md)
 
-[Load desk-reception-search-desk.png](../../../assets/illustrations/office-video/desk-reception-search-desk.png) as @image1.
+**0:25–1:15** [Load Count the steps between dates](../../../assets/illustrations/c-workshop/score-series/calendar-26-trace.svg) as @image1. Move from January to February before counting the first step.
 
-Show @image1 on the office monitor. Trace the row from page to picture ID.
+**1:15–2:20** [Load Compare the two totals](../../../assets/illustrations/c-workshop/score-series/calendar-26-result.svg) as @image1. Compare each answer with the wording beside it.
 
-**1:08–1:45 · Full-screen insert**
+## Episode 427 · [How do we know 19 April is day 110?](427-days-since-january.md)
 
-[Load desk-reception-search-result.png](../../../assets/illustrations/office-video/desk-reception-search-result.png) as @image1.
+**0:25–1:15** [Load Add the completed months](../../../assets/illustrations/c-workshop/score-series/calendar-27-trace.svg) as @image1. Stop at March before bringing in the day of April.
 
-Cut to @image1 full screen. Leave the third answer visible before closing the desk.
+**1:15–2:20** [Load Trace the running total](../../../assets/illustrations/c-workshop/score-series/calendar-27-result.svg) as @image1. Show how the last nineteen days change 91 to 110.
 
-## Episode 256 · [Can the list change while the total stays the same?](256-count-editions.md)
+## Episode 428 · [How many days separate July 2024 and February 2026?](428-across-new-year.md)
 
-**0:34–1:09 · Office display**
+**0:25–1:15** [Load Divide the interval at year ends](../../../assets/illustrations/c-workshop/score-series/calendar-28-trace.svg) as @image1. Put a marker at each year boundary.
 
-[Load edition-count-editions-desk.png](../../../assets/illustrations/office-video/edition-count-editions-desk.png) as @image1.
+**1:15–2:20** [Load Check the three contributions](../../../assets/illustrations/c-workshop/score-series/calendar-28-result.svg) as @image1. Add the three parts before revealing the final line.
 
-Show @image1 on the office monitor. Align the two page numbers across the desk.
+## Episode 429 · [What should happen when I reverse the dates?](429-check-the-gap.md)
 
-**1:09–1:43 · Full-screen insert**
+**0:25–1:15** [Load Set the expected direction](../../../assets/illustrations/c-workshop/score-series/calendar-29-trace.svg) as @image1. Point at the first and second date in each pair.
 
-[Load edition-count-editions-result.png](../../../assets/illustrations/office-video/edition-count-editions-result.png) as @image1.
+**1:15–2:20** [Load Check five intervals](../../../assets/illustrations/c-workshop/score-series/calendar-29-result.svg) as @image1. Compare the two signs before reading the long interval.
 
-Cut to @image1 full screen. Follow the IDs before looking at the pages.
+## Episode 430 · [Can I try another pair without editing the program?](430-choose-a-pair.md)
 
-## Episode 257 · [Did we lose picture seventeen?](257-follow-the-id.md)
+**0:25–1:15** [Load Read the argument positions](../../../assets/illustrations/c-workshop/score-series/calendar-30-trace.svg) as @image1. Mark the two spaces between the three parts.
 
-**0:35–1:11 · Office display**
+**1:15–2:20** [Load Check the signed result](../../../assets/illustrations/c-workshop/score-series/calendar-30-result.svg) as @image1. Swap the two dates without changing the executable.
 
-[Load edition-follow-the-id-desk.png](../../../assets/illustrations/office-video/edition-follow-the-id-desk.png) as @image1.
+## Episode 431 · [Why did the file reader accept 59 for leap day?](431-proof-the-pair.md)
 
-Show @image1 on the office monitor. Cover the bottom line of each panel until Sara reveals the new wording.
+**0:25–1:15** [Load Inspect row two](../../../assets/illustrations/c-workshop/score-series/calendar-31-trace.svg) as @image1. Put the two files side by side at the second line.
 
-**1:11–1:48 · Full-screen insert**
+**1:15–2:20** [Load Read the deliberate failure](../../../assets/illustrations/c-workshop/score-series/calendar-31-result.svg) as @image1. Show the reported row and the expected nonzero status.
 
-[Load edition-follow-the-id-result.png](../../../assets/illustrations/office-video/edition-follow-the-id-result.png) as @image1.
+## Episode 432 · [Can I trust the interval if a different row is wrong?](432-entrance-proof.md)
 
-Cut to @image1 full screen. Show ID 68 when Sara turns the print over.
+**0:25–1:15** [Load Check the whole file](../../../assets/illustrations/c-workshop/score-series/calendar-32-trace.svg) as @image1. Identify the selected rows and then inspect the other two.
 
-## Episode 258 · [How do we compare two piles without moving the pages?](258-order-the-ids.md)
+**1:15–2:20** [Load Read the completed report](../../../assets/illustrations/c-workshop/score-series/calendar-32-result.svg) as @image1. Compare the final number with the three-part calculation.
 
-**0:41–1:13 · Office display**
+## Episode 433 · [Why did the clock print 9:5 instead of 09:05?](433-camera-label.md)
 
-[Load edition-order-the-ids-desk.png](../../../assets/illustrations/office-video/edition-order-the-ids-desk.png) as @image1.
+**0:25–1:15** [Load Read the digits in pairs](../../../assets/illustrations/c-workshop/score-series/minute-dial-01-trace.svg) as @image1. Point to the two positions on each side of the colon.
 
-Show @image1 on the office monitor. Move a loose slip and leave both booklets still.
+**1:15–2:20** [Load Read the same values twice](../../../assets/illustrations/c-workshop/score-series/minute-dial-01-result.svg) as @image1. Keep both lines on screen and compare the minutes.
 
-**1:13–1:47 · Full-screen insert**
+## Episode 434 · [Why is 09:05 minute 545?](434-minute-scale.md)
 
-[Load edition-order-the-ids-result.png](../../../assets/illustrations/office-video/edition-order-the-ids-result.png) as @image1.
+**0:25–1:15** [Load Count the complete hours](../../../assets/illustrations/c-workshop/score-series/minute-dial-02-trace.svg) as @image1. Trace the increase from midnight to one o'clock.
 
-Cut to @image1 full screen. Hold on the unchanged printed row.
+**1:15–2:20** [Load Compare the two counts](../../../assets/illustrations/c-workshop/score-series/minute-dial-02-result.svg) as @image1. Show where the last five minutes enter the calculation.
 
-## Episode 259 · [Which picture numbers stayed on the list?](259-compare-piles.md)
+## Episode 435 · [How can I get 09:05 back from 545?](435-clock-face.md)
 
-**0:38–1:12 · Office display**
+**0:25–1:15** [Load Divide one count two ways](../../../assets/illustrations/c-workshop/score-series/minute-dial-03-trace.svg) as @image1. Point out the amount left after taking nine full hours.
 
-[Load edition-compare-piles-desk.png](../../../assets/illustrations/office-video/edition-compare-piles-desk.png) as @image1.
+**1:15–2:20** [Load Read the clock again](../../../assets/illustrations/c-workshop/score-series/minute-dial-03-result.svg) as @image1. Read the first and last lines as well as minute 545.
 
-Show @image1 on the office monitor. Keep the right hand still as the first left number is passed.
+## Episode 436 · [Is a colon in the right place enough to make a valid time?](436-clock-writing.md)
 
-**1:12–1:40 · Full-screen insert**
+**0:25–1:15** [Load Check the two limits](../../../assets/illustrations/c-workshop/score-series/minute-dial-04-trace.svg) as @image1. Put the minute field beside the permitted range.
 
-[Load edition-compare-piles-result.png](../../../assets/illustrations/office-video/edition-compare-piles-result.png) as @image1.
+**1:15–2:20** [Load Read all six decisions](../../../assets/illustrations/c-workshop/score-series/minute-dial-04-result.svg) as @image1. Compare the two rejected limits with the last accepted reading.
 
-Cut to @image1 full screen. Point to the final slip before showing the last line.
+## Episode 437 · [What happens to the saved time if I mistype the new one?](437-clock-desk.md)
 
-## Episode 260 · [Can we keep our place when a new guide arrives?](260-change-edition.md)
+**0:25–1:15** [Load Follow the two separate values](../../../assets/illustrations/c-workshop/score-series/minute-dial-05-trace.svg) as @image1. Leave the saved value visible while checking the input.
 
-**0:41–1:09 · Office display**
+**1:15–2:20** [Load Read the replacement](../../../assets/illustrations/c-workshop/score-series/minute-dial-05-result.svg) as @image1. Match the typed reading to the last line.
 
-[Load edition-change-edition-desk.png](../../../assets/illustrations/office-video/edition-change-edition-desk.png) as @image1.
+## Episode 438 · [How do I tell which reading comes first?](438-same-minute.md)
 
-Show @image1 on the office monitor. Hold the note in view while Sara closes the booklet.
+**0:25–1:15** [Load Use the same starting point](../../../assets/illustrations/c-workshop/score-series/minute-dial-06-trace.svg) as @image1. Cover the hours briefly, then reveal both complete readings.
 
-**1:09–1:45 · Full-screen insert**
+**1:15–2:20** [Load Compare the two integers](../../../assets/illustrations/c-workshop/score-series/minute-dial-06-result.svg) as @image1. Read the two counts before revealing the comparison.
 
-[Load edition-change-edition-result.png](../../../assets/illustrations/office-video/edition-change-edition-result.png) as @image1.
+## Episode 439 · [Why do the same two readings give both 45 and minus 45?](439-signed-gap.md)
 
-Cut to @image1 full screen. Follow 42 to the fourth page.
+**0:25–1:15** [Load Mark the direction](../../../assets/illustrations/c-workshop/score-series/minute-dial-07-trace.svg) as @image1. Point to the value at the end of the arrow first.
 
-## Episode 261 · [What if the new file uses a number twice?](261-keep-working-guide.md)
+**1:15–2:20** [Load Compare the signs](../../../assets/illustrations/c-workshop/score-series/minute-dial-07-result.svg) as @image1. Read the labels on the left before comparing the numbers.
 
-**0:32–1:07 · Office display**
+## Episode 440 · [What should the clock show an hour after 23:30?](440-clock-window.md)
 
-[Load edition-keep-working-guide-desk.png](../../../assets/illustrations/office-video/edition-keep-working-guide-desk.png) as @image1.
+**0:25–1:15** [Load Cross the day boundary](../../../assets/illustrations/c-workshop/score-series/minute-dial-08-trace.svg) as @image1. Place the midnight mark between the start and finish.
 
-Show @image1 on the office monitor. Uncover the first column slowly so the repeated 8 is visible.
+**1:15–2:20** [Load Read the day and the clock](../../../assets/illustrations/c-workshop/score-series/minute-dial-08-result.svg) as @image1. Keep the day count visible when the clock returns to zero hours.
 
-**1:07–1:46 · Full-screen insert**
+## Episode 441 · [How can 00:30 be an hour later than 23:30?](441-midnight-print.md)
 
-[Load edition-keep-working-guide-result.png](../../../assets/illustrations/office-video/edition-keep-working-guide-result.png) as @image1.
+**0:25–1:15** [Load Separate the two days](../../../assets/illustrations/c-workshop/score-series/minute-dial-09-trace.svg) as @image1. Mark the start and finish on opposite sides of midnight.
 
-Cut to @image1 full screen. Ask Islam for the earlier pages before showing the right panel.
+**1:15–2:20** [Load Check the result in two ways](../../../assets/illustrations/c-workshop/score-series/minute-dial-09-result.svg) as @image1. Add the two thirties and compare with the last line.
 
-## Episode 262 · [How can the third picture be on line four?](262-read-the-refusal.md)
+## Episode 442 · [Where does the second reading start?](442-camera-slip.md)
 
-**0:36–1:12 · Office display**
+**0:25–1:15** [Load Locate the separator](../../../assets/illustrations/c-workshop/score-series/minute-dial-10-trace.svg) as @image1. Move the pointer from the space to the next digit.
 
-[Load proof-read-the-refusal-desk.png](../../../assets/illustrations/office-video/proof-read-the-refusal-desk.png) as @image1.
+**1:15–2:20** [Load Read the original and the two counts](../../../assets/illustrations/c-workshop/score-series/minute-dial-10-result.svg) as @image1. Compare the first line with the unchanged input.
 
-Show @image1 on the office monitor. Match West door on the two sides.
+## Episode 443 · [Can a bad end time change a valid start?](443-confirmed-slip.md)
 
-**1:12–1:43 · Full-screen insert**
+**0:25–1:15** [Load Trace the temporary pair](../../../assets/illustrations/c-workshop/score-series/minute-dial-11-trace.svg) as @image1. Show the different starts before checking the invalid minute.
 
-[Load proof-read-the-refusal-result.png](../../../assets/illustrations/office-video/proof-read-the-refusal-result.png) as @image1.
+**1:15–2:20** [Load Check both saved values](../../../assets/illustrations/c-workshop/score-series/minute-dial-11-result.svg) as @image1. Point to both retained values, then the exit status.
 
-Cut to @image1 full screen. Show both replies and pause before pointing to line 4.
+## Episode 444 · [How do I find the first incorrect time in a file?](444-night-shift.md)
 
-## Episode 263 · [How do I find the first eight without scrolling back?](263-remember-a-line.md)
+**0:25–1:15** [Load Check the source lines](../../../assets/illustrations/c-workshop/score-series/minute-dial-12-trace.svg) as @image1. Follow the first two lines and predict the result for the third.
 
-**0:37–1:16 · Office display**
+**1:15–2:20** [Load Read the interval report](../../../assets/illustrations/c-workshop/score-series/minute-dial-12-result.svg) as @image1. Match each result to the corresponding editor line.
 
-[Load proof-remember-a-line-desk.png](../../../assets/illustrations/office-video/proof-remember-a-line-desk.png) as @image1.
+## Episode 445 · [Why do we add four hours when the sign is minus?](445-clock-check.md)
 
-Show @image1 on the office monitor. Write 2 beside the first subscript, then 3 beside the second.
+**0:25–1:15** [Load Read the offset separately](../../../assets/illustrations/c-workshop/score-series/offsets-01-trace.svg) as @image1. Point at the sign only after reading the local time aloud.
 
-**1:16–1:47 · Full-screen insert**
+**1:15–2:20** [Load Check the sign in the arithmetic](../../../assets/illustrations/c-workshop/score-series/offsets-01-result.svg) as @image1. Write 1130 minus negative 240 alongside the result.
 
-[Load proof-remember-a-line-result.png](../../../assets/illustrations/office-video/proof-remember-a-line-result.png) as @image1.
+## Episode 446 · [Are these readings four hours apart or simultaneous?](446-second-camera.md)
 
-Cut to @image1 full screen. Pause on the 2 and let Adam read the pair.
+**0:25–1:15** [Load Choose a common reference](../../../assets/illustrations/c-workshop/score-series/offsets-02-trace.svg) as @image1. Circle the Z, then trace the correction on the other line.
 
-## Episode 264 · [Will any unused number do?](264-check-the-labels.md)
+**1:15–2:20** [Load Compare the differences](../../../assets/illustrations/c-workshop/score-series/offsets-02-result.svg) as @image1. Cover the second result until the calculation is complete.
 
-**0:38–1:08 · Office display**
+## Episode 447 · [Where did the twentieth of December come from?](447-date-edge.md)
 
-[Load proof-check-the-labels-desk.png](../../../assets/illustrations/office-video/proof-check-the-labels-desk.png) as @image1.
+**0:25–1:15** [Load Mark the end of 19 December](../../../assets/illustrations/c-workshop/score-series/offsets-03-trace.svg) as @image1. Keep the seconds visible as the hour crosses midnight.
 
-Show @image1 on the office monitor. Read across the bottom row, starting with the signed list.
+**1:15–2:20** [Load Read the date as well as the time](../../../assets/illustrations/c-workshop/score-series/offsets-03-result.svg) as @image1. Compare the date on the first screen with the final date.
 
-**1:08–1:40 · Full-screen insert**
+## Episode 448 · [Why does the return trip have a day change of minus one?](448-check-again.md)
 
-[Load proof-check-the-labels-result.png](../../../assets/illustrations/office-video/proof-check-the-labels-result.png) as @image1.
+**0:25–1:15** [Load Count back from midnight](../../../assets/illustrations/c-workshop/score-series/offsets-04-trace.svg) as @image1. Indicate the midnight that separates the two dates.
 
-Cut to @image1 full screen. Return to the original label before showing the correction.
+**1:15–2:20** [Load Check the round trip](../../../assets/illustrations/c-workshop/score-series/offsets-04-result.svg) as @image1. Point to the two signs before revealing the net change.
 
-## Episode 265 · [Why has the right picture got the wrong page?](265-keep-id-and-page.md)
+## Episode 449 · [Do plus zero and minus zero mean the same thing here?](449-whose-camera.md)
 
-**0:33–1:13 · Office display**
+**0:25–1:15** [Load Read two separate fields](../../../assets/illustrations/c-workshop/score-series/offsets-05-trace.svg) as @image1. Cover the sign and ask what information has disappeared.
 
-[Load proof-keep-id-and-page-desk.png](../../../assets/illustrations/office-video/proof-keep-id-and-page-desk.png) as @image1.
+**1:15–2:20** [Load Compare four input strings](../../../assets/illustrations/c-workshop/score-series/offsets-05-result.svg) as @image1. Read both zero offsets and then the invalid minute.
 
-Show @image1 on the office monitor. Trace both numbers across the display together.
+## Episode 450 · [What if two readings are equally close?](450-closest-print.md)
 
-**1:13–1:40 · Full-screen insert**
+**0:25–1:15** [Load Measure from minute 1370](../../../assets/illustrations/c-workshop/score-series/offsets-06-trace.svg) as @image1. Trace each subtraction from the same reference point.
 
-[Load proof-keep-id-and-page-result.png](../../../assets/illustrations/office-video/proof-keep-id-and-page-result.png) as @image1.
+**1:15–2:20** [Load Keep both exact matches](../../../assets/illustrations/c-workshop/score-series/offsets-06-result.svg) as @image1. Read both original spellings of the matching minute.
 
-Cut to @image1 full screen. Let Sara check the print before revealing the caption.
+## Episode 451 · [Which of two equal readings comes first after sorting?](451-tray-order.md)
 
-## Episode 266 · [Can you tell me where each picture went?](266-pair-the-pages.md)
+**0:25–1:15** [Load Insert the last reading](../../../assets/illustrations/c-workshop/score-series/offsets-07-trace.svg) as @image1. Move the largest position to the right on paper.
 
-**0:39–1:13 · Office display**
+**1:15–2:20** [Load Read the two equal keys](../../../assets/illustrations/c-workshop/score-series/offsets-07-result.svg) as @image1. Compare the order of the two text fields with the first screen.
 
-[Load proof-pair-the-pages-desk.png](../../../assets/illustrations/office-video/proof-pair-the-pages-desk.png) as @image1.
+## Episode 452 · [Can we catch a bad argument before printing part of the answer?](452-morning-proof.md)
 
-Show @image1 on the office monitor. Point at 30 on each side and move both markers.
+**0:25–1:15** [Load Map the arguments](../../../assets/illustrations/c-workshop/score-series/offsets-08-trace.svg) as @image1. Point out the sign inside each argument.
 
-**1:13–1:38 · Full-screen insert**
+**1:15–2:20** [Load Compare the three converted readings](../../../assets/illustrations/c-workshop/score-series/offsets-08-result.svg) as @image1. Read the day column before comparing the clock faces.
 
-[Load proof-pair-the-pages-result.png](../../../assets/illustrations/office-video/proof-pair-the-pages-result.png) as @image1.
+## Episode 453 · [Why include the day when the clock already shows the time?](453-proof-line.md)
 
-Cut to @image1 full screen. Read the bottom row from left to right.
+**0:25–1:15** [Load Keep the day beside the clock](../../../assets/illustrations/c-workshop/score-series/time-file-01-trace.svg) as @image1. Cover the day column briefly.
 
-## Episode 267 · [Can I check a different heading without changing the program?](267-answer-the-printer.md)
+**1:15–2:20** [Load Check the alignment](../../../assets/illustrations/c-workshop/score-series/time-file-01-result.svg) as @image1. Read both rows from left to right.
 
-**0:33–1:09 · Office display**
+## Episode 454 · [Why does a twelve-character line need thirteen bytes?](454-measure-line.md)
 
-[Load proof-answer-the-printer-desk.png](../../../assets/illustrations/office-video/proof-answer-the-printer-desk.png) as @image1.
+**0:25–1:15** [Load Count the bytes](../../../assets/illustrations/c-workshop/score-series/time-file-02-trace.svg) as @image1. Point out both spaces as you count.
 
-Show @image1 on the office monitor. Leave the space between the two words in both examples.
+**1:15–2:20** [Load Compare length and capacity](../../../assets/illustrations/c-workshop/score-series/time-file-02-result.svg) as @image1. Show that the zero on line two is the result of a comparison.
 
-**1:09–1:39 · Full-screen insert**
+## Episode 455 · [What happens if I run the save command twice?](455-single-proof.md)
 
-[Load proof-answer-the-printer-result.png](../../../assets/illustrations/office-video/proof-answer-the-printer-result.png) as @image1.
+**0:25–1:15** [Load Check the requested path](../../../assets/illustrations/c-workshop/score-series/time-file-03-trace.svg) as @image1. Underline the x in the open mode.
 
-Cut to @image1 full screen. Keep both 8s visible while Sammy opens the guide.
+**1:15–2:20** [Load Inspect the file after the first run](../../../assets/illustrations/c-workshop/score-series/time-file-03-result.svg) as @image1. Distinguish terminal output from the line in the file.
 
-## Episode 268 · [Who changed the capital letters in my index?](268-choose-a-heading.md)
+## Episode 456 · [Why read a second time when the report has one line?](456-read-the-slip.md)
 
-**0:42–1:20 · Office display**
+**0:25–1:15** [Load Check two conditions](../../../assets/illustrations/c-workshop/score-series/time-file-04-trace.svg) as @image1. Point at the line ending after UTC.
 
-[Load print-choose-a-heading-desk.png](../../../assets/illustrations/office-video/print-choose-a-heading-desk.png) as @image1.
+**1:15–2:20** [Load Read both answers](../../../assets/illustrations/c-workshop/score-series/time-file-04-result.svg) as @image1. Keep the two results visible when discussing the extra line.
 
-Show @image1 on the office monitor. Cover the right column until Islam reads page 2.
+## Episode 457 · [Where do the good rows go when a later row fails?](457-hold-the-tray.md)
 
-**1:20–1:49 · Full-screen insert**
+**0:25–1:15** [Load Compare row two](../../../assets/illustrations/c-workshop/score-series/time-file-05-trace.svg) as @image1. Underline the last two characters of each line.
 
-[Load print-choose-a-heading-result.png](../../../assets/illustrations/office-video/print-choose-a-heading-result.png) as @image1.
+**1:15–2:20** [Load Check the accepted list](../../../assets/illustrations/c-workshop/score-series/time-file-05-result.svg) as @image1. Describe the count as the number of accepted rows.
 
-Cut to @image1 full screen. Pause between the third and fourth headings.
+## Episode 458 · [Why does the middle row belong to tomorrow?](458-save-the-tray.md)
 
-## Episode 269 · [Where do I put the last comma?](269-print-the-gaps.md)
+**0:25–1:15** [Load Trace each row](../../../assets/illustrations/c-workshop/score-series/time-file-06-trace.svg) as @image1. Trace the second input directly across the page.
 
-**0:34–1:07 · Office display**
+**1:15–2:20** [Load Inspect the new report](../../../assets/illustrations/c-workshop/score-series/time-file-06-result.svg) as @image1. Match the first and last results back to their inputs.
 
-[Load print-print-the-gaps-desk.png](../../../assets/illustrations/office-video/print-print-the-gaps-desk.png) as @image1.
+## Episode 459 · [Could the row count be right and the report still be wrong?](459-inspect-the-copy.md)
 
-Show @image1 on the office monitor. Hold on the lack of punctuation after the 8.
+**0:25–1:15** [Load Inspect the changed minute](../../../assets/illustrations/c-workshop/score-series/time-file-07-trace.svg) as @image1. Point at the one differing digit.
 
-**1:07–1:39 · Full-screen insert**
+**1:15–2:20** [Load Check the unchanged reference](../../../assets/illustrations/c-workshop/score-series/time-file-07-result.svg) as @image1. Show the reference result before trying the changed copy.
 
-[Load print-print-the-gaps-result.png](../../../assets/illustrations/office-video/print-print-the-gaps-result.png) as @image1.
+## Episode 460 · [When is it safe to say the saved lines match?](460-verified-report.md)
 
-Cut to @image1 full screen. Follow the three contributions into the completed Lift line.
+**0:25–1:15** [Load Follow the filenames](../../../assets/illustrations/c-workshop/score-series/time-file-08-trace.svg) as @image1. Point to the two uses of the same output path.
 
-## Episode 270 · [Why can’t we print pages two to five?](270-consecutive-pages.md)
+**1:15–2:20** [Load Check the final confirmation](../../../assets/illustrations/c-workshop/score-series/time-file-08-result.svg) as @image1. Keep the confirmation and the status together.
 
-**0:40–1:14 · Office display**
+## Episode 461 · [What does 41 identify in the course?](461-number-on-the-back.md)
 
-[Load print-consecutive-pages-desk.png](../../../assets/illustrations/office-video/print-consecutive-pages-desk.png) as @image1.
+**0:25–1:15** [Load Read the course entries](../../../assets/illustrations/c-workshop/score-series/outline-key-01-trace.svg) as @image1. Point to the number before reading the title.
 
-Show @image1 on the office monitor. Pause on page 3, then follow the jump to page 4.
+**1:15–2:20** [Load Read the first entry in two parts](../../../assets/illustrations/c-workshop/score-series/outline-key-01-result.svg) as @image1. Compare the two lines with the single outline entry.
 
-**1:14–1:44 · Full-screen insert**
+## Episode 462 · [How can I pass the number and the title together?](462-caption-card.md)
 
-[Load print-consecutive-pages-result.png](../../../assets/illustrations/office-video/print-consecutive-pages-result.png) as @image1.
+**0:25–1:15** [Load Identify the members](../../../assets/illustrations/c-workshop/score-series/outline-key-02-trace.svg) as @image1. Follow the two initial values into their members.
 
-Cut to @image1 full screen. Read the second line in both directions.
+**1:15–2:20** [Load Compare with the outline](../../../assets/illustrations/c-workshop/score-series/outline-key-02-result.svg) as @image1. Trace the full stop and space back to the format string.
 
-## Episode 271 · [What happens if I run it twice?](271-save-an-index.md)
+## Episode 463 · [Why is lesson 50 at index 3?](463-four-caption-cards.md)
 
-**0:37–1:13 · Office display**
+**0:25–1:15** [Load Count from zero](../../../assets/illustrations/c-workshop/score-series/outline-key-03-trace.svg) as @image1. Count the moves between rows.
 
-[Load print-save-an-index-desk.png](../../../assets/illustrations/office-video/print-save-an-index-desk.png) as @image1.
+**1:15–2:20** [Load Read the two columns](../../../assets/illustrations/c-workshop/score-series/outline-key-03-result.svg) as @image1. Show the gap in the right column only.
 
-Show @image1 on the office monitor. Trace the three letters in order and stop on x.
+## Episode 464 · [When can the search stop?](464-find-one-print.md)
 
-**1:13–1:48 · Full-screen insert**
+**0:25–1:15** [Load Look for 43](../../../assets/illustrations/c-workshop/score-series/outline-key-04-trace.svg) as @image1. Stop the pointer at the first matching number.
 
-[Load print-save-an-index-result.png](../../../assets/illustrations/office-video/print-save-an-index-result.png) as @image1.
+**1:15–2:20** [Load Read the trace](../../../assets/illustrations/c-workshop/score-series/outline-key-04-result.svg) as @image1. Read the last line and locate the return statement.
 
-Cut to @image1 full screen. Return to the file after the second message.
+## Episode 465 · [Why does a search for Loop miss Nested loops?](465-both-entrances.md)
 
-## Episode 272 · [Can two indexes have six lines and still disagree?](272-check-an-index.md)
+**0:25–1:15** [Load Look at the first letter](../../../assets/illustrations/c-workshop/score-series/outline-key-05-trace.svg) as @image1. Compare the capital and lowercase forms side by side.
 
-**0:36–1:09 · Office display**
+**1:15–2:20** [Load Read all the matches](../../../assets/illustrations/c-workshop/score-series/outline-key-05-result.svg) as @image1. Point out the missing third line without changing the source.
 
-[Load print-check-an-index-desk.png](../../../assets/illustrations/office-video/print-check-an-index-desk.png) as @image1.
+## Episode 466 · [How do we keep one entry per number?](466-conflicting-cards.md)
 
-Show @image1 on the office monitor. Pause at each of the two spaces after Lift.
+**0:25–1:15** [Load Check before storing](../../../assets/illustrations/c-workshop/score-series/outline-key-06-trace.svg) as @image1. Keep the existing number visible during the second search.
 
-**1:09–1:41 · Full-screen insert**
+**1:15–2:20** [Load Compare return values and size](../../../assets/illustrations/c-workshop/score-series/outline-key-06-result.svg) as @image1. Point at the returned zero and then the unchanged count.
 
-[Load print-check-an-index-result.png](../../../assets/illustrations/office-video/print-check-an-index-result.png) as @image1.
+## Episode 467 · [How do we tell whether the pointer refers to a lesson?](467-borrow-a-card.md)
 
-Cut to @image1 full screen. Use the original pages to decide which number belongs in the proof.
+**0:25–1:15** [Load Read the pointer result](../../../assets/illustrations/c-workshop/score-series/outline-key-07-trace.svg) as @image1. Trace the first result to its structure.
 
-## Episode 273 · [How did I bookmark the wrong lift?](273-wrong-bookmark.md)
+**1:15–2:20** [Load Use the two branches](../../../assets/illustrations/c-workshop/score-series/outline-key-07-result.svg) as @image1. Point to the branch that avoids reading a missing entry.
 
-**0:40–1:13 · Office display**
+## Episode 468 · [How do I keep the entire title after the number?](468-album-caption.md)
 
-[Load bookmark-wrong-bookmark-desk.png](../../../assets/illustrations/office-video/bookmark-wrong-bookmark-desk.png) as @image1.
+**0:25–1:15** [Load Mark the separator](../../../assets/illustrations/c-workshop/score-series/outline-key-08-trace.svg) as @image1. Start at the full stop and move two positions.
 
-Show @image1 on the office monitor. Zoom to the numbers on the two prints.
+**1:15–2:20** [Load Inspect the parsed members](../../../assets/illustrations/c-workshop/score-series/outline-key-08-result.svg) as @image1. Read the complete title including its spaces.
 
-**1:13–1:46 · Full-screen insert**
+## Episode 469 · [How can I check that the program read the file I opened?](469-read-the-guide.md)
 
-[Load bookmark-wrong-bookmark-result.png](../../../assets/illustrations/office-video/bookmark-wrong-bookmark-result.png) as @image1.
+**0:25–1:15** [Load Read the saved extract](../../../assets/illustrations/c-workshop/score-series/outline-key-09-trace.svg) as @image1. Highlight the first line and the filename.
 
-Cut to @image1 full screen. Reveal the revised column slowly. Pause on 17.
+**1:15–2:20** [Load Check the first result](../../../assets/illustrations/c-workshop/score-series/outline-key-09-result.svg) as @image1. Compare the first printed title with the editor.
 
-## Episode 274 · [If the first position is zero, why can’t I ask for page zero?](274-page-before-index.md)
+## Episode 470 · [Is 49 invalid or just absent from the list?](470-number-request.md)
 
-**0:37–1:17 · Office display**
+**0:25–1:15** [Load Separate validity from membership](../../../assets/illustrations/c-workshop/score-series/outline-key-10-trace.svg) as @image1. Trace 49 through both checks.
 
-[Load bookmark-page-before-index-desk.png](../../../assets/illustrations/office-video/bookmark-page-before-index-desk.png) as @image1.
+**1:15–2:20** [Load Read the seven classifications](../../../assets/illustrations/c-workshop/score-series/outline-key-10-result.svg) as @image1. Compare the last accepted number with the next integer.
 
-Show @image1 on the office monitor. Track Adam’s finger from the first cell to the fourth.
+## Episode 471 · [How do I stop a long entry being mistaken for a shorter number?](471-ask-for-a-print.md)
 
-**1:17–1:45 · Full-screen insert**
+**0:25–1:15** [Load Check the input capacity](../../../assets/illustrations/c-workshop/score-series/outline-key-11-trace.svg) as @image1. Show the three digit places before the terminator.
 
-[Load bookmark-page-before-index-result.png](../../../assets/illustrations/office-video/bookmark-page-before-index-result.png) as @image1.
+**1:15–2:20** [Load Read the keyboard response](../../../assets/illustrations/c-workshop/score-series/outline-key-11-result.svg) as @image1. Wait for the prompt before entering 42.
 
-Cut to @image1 full screen. Read both accepted pages before discussing an empty guide.
+## Episode 472 · [Why did only one of the printed titles change?](472-keep-the-caption.md)
 
-## Episode 275 · [Can I close the guide and still keep the bookmark?](275-read-a-mark.md)
+**0:25–1:15** [Load Follow the address](../../../assets/illustrations/c-workshop/score-series/outline-key-12-trace.svg) as @image1. Keep the arrow fixed while changing the first box.
 
-**0:33–1:11 · Office display**
+**1:15–2:20** [Load Compare the two titles](../../../assets/illustrations/c-workshop/score-series/outline-key-12-result.svg) as @image1. Trace each label to the object it reads.
 
-[Load bookmark-read-a-mark-desk.png](../../../assets/illustrations/office-video/bookmark-read-a-mark-desk.png) as @image1.
+## Episode 473 · [How do I find the line to open in my editor?](473-trace-the-print.md)
 
-Show @image1 on the office monitor. Move from the printed line to the three fields.
+**0:25–1:15** [Load Map positions to editor lines](../../../assets/illustrations/c-workshop/score-series/outline-key-13-trace.svg) as @image1. Move from the first element to the match one step at a time.
 
-**1:11–1:41 · Full-screen insert**
+**1:15–2:20** [Load Read all three numbers](../../../assets/illustrations/c-workshop/score-series/outline-key-13-result.svg) as @image1. Point to the one added to the index.
 
-[Load bookmark-read-a-mark-result.png](../../../assets/illustrations/office-video/bookmark-read-a-mark-result.png) as @image1.
+## Episode 474 · [Where did the two characters between the fields go?](474-read-one-sleeve.md)
 
-Cut to @image1 full screen. Hide the album and ask Islam to read the bookmark.
+**0:25–1:15** [Load Account for every character](../../../assets/illustrations/c-workshop/score-series/outline-key-14-trace.svg) as @image1. Count the space after the full stop separately.
 
-## Episode 276 · [The caption has changed. Is this still my photograph?](276-find-the-print.md)
+**1:15–2:20** [Load Check the original row](../../../assets/illustrations/c-workshop/score-series/outline-key-14-result.svg) as @image1. Compare the original line with the two lengths.
 
-**0:37–1:14 · Office display**
+## Episode 475 · [What if the number is present but the title is empty?](475-correct-a-sleeve.md)
 
-[Load bookmark-find-the-print-desk.png](../../../assets/illustrations/office-video/bookmark-find-the-print-desk.png) as @image1.
+**0:25–1:15** [Load Check a partial replacement](../../../assets/illustrations/c-workshop/score-series/outline-key-15-trace.svg) as @image1. Place the cursor just beyond the separator.
 
-Show @image1 on the office monitor. Cover the caption column until Sara finds 17.
+**1:15–2:20** [Load Inspect the saved entry](../../../assets/illustrations/c-workshop/score-series/outline-key-15-result.svg) as @image1. Compare both saved fields with their original values.
 
-**1:14–1:47 · Full-screen insert**
+## Episode 476 · [Why does the reader report line three when line one has the same number?](476-two-sleeves.md)
 
-[Load bookmark-find-the-print-result.png](../../../assets/illustrations/office-video/bookmark-find-the-print-result.png) as @image1.
+**0:25–1:15** [Load Check the next number](../../../assets/illustrations/c-workshop/score-series/outline-key-16-trace.svg) as @image1. Mark the earlier number when you reach row three.
 
-Cut to @image1 full screen. Keep the absent result on screen as Sammy moves his finger away.
+**1:15–2:20** [Load Separate reader status from program status](../../../assets/illustrations/c-workshop/score-series/outline-key-16-result.svg) as @image1. Explain why the retained count is four and not two.
 
-## Episode 277 · [How do I get the page number as well as the name?](277-return-a-page.md)
+## Episode 477 · [Should the program sort the lessons as it reads them?](477-original-sheet.md)
 
-**0:33–1:15 · Office display**
+**0:25–1:15** [Load Read the input as supplied](../../../assets/illustrations/c-workshop/score-series/outline-key-17-trace.svg) as @image1. Underline the first two numbers in the editor.
 
-[Load bookmark-return-a-page-desk.png](../../../assets/illustrations/office-video/bookmark-return-a-page-desk.png) as @image1.
+**1:15–2:20** [Load Compare row and lesson](../../../assets/illustrations/c-workshop/score-series/outline-key-17-result.svg) as @image1. Compare the left column with the editor line numbers.
 
-Show @image1 on the office monitor. Keep both markers aligned as Adam counts.
+## Episode 478 · [Can a valid number have the wrong title?](478-compare-the-label.md)
 
-**1:15–1:45 · Full-screen insert**
+**0:25–1:15** [Load Compare with one reference](../../../assets/illustrations/c-workshop/score-series/outline-key-18-trace.svg) as @image1. Keep the reference title visible while changing the candidate.
 
-[Load bookmark-return-a-page-result.png](../../../assets/illustrations/office-video/bookmark-return-a-page-result.png) as @image1.
+**1:15–2:20** [Load Compare both candidates](../../../assets/illustrations/c-workshop/score-series/outline-key-18-result.svg) as @image1. Read the matching number and differing word aloud.
 
-Cut to @image1 full screen. Point to page 3 and read the title with it.
+## Episode 479 · [Should the search stop after the first missing number?](479-check-the-set.md)
 
-## Episode 278 · [Did the photograph move, or did somebody rename it?](278-read-the-changes.md)
+**0:25–1:15** [Load Mark the requests](../../../assets/illustrations/c-workshop/score-series/outline-key-19-trace.svg) as @image1. Pause at the first missing number and then continue down the list.
 
-**0:37–1:09 · Office display**
+**1:15–2:20** [Load Check the complete list of misses](../../../assets/illustrations/c-workshop/score-series/outline-key-19-result.svg) as @image1. Count the two lines before the total.
 
-[Load bookmark-read-the-changes-desk.png](../../../assets/illustrations/office-video/bookmark-read-the-changes-desk.png) as @image1.
+## Episode 480 · [Can I ask for the last lesson first?](480-caption-the-report.md)
 
-Show @image1 on the office monitor. Cover the right column for a moment.
+**0:25–1:15** [Load Connect each request to a position](../../../assets/illustrations/c-workshop/score-series/outline-key-20-trace.svg) as @image1. Trace the request for 50 to the last element.
 
-**1:09–1:42 · Full-screen insert**
+**1:15–2:20** [Load Read the requested sequence](../../../assets/illustrations/c-workshop/score-series/outline-key-20-result.svg) as @image1. Compare the final line with the first lesson in the original.
 
-[Load bookmark-read-the-changes-result.png](../../../assets/illustrations/office-video/bookmark-read-the-changes-result.png) as @image1.
+## Episode 481 · [How can four lookups succeed when two rows are wrong?](481-swapped-numbers.md)
 
-Cut to @image1 full screen. Read the page first, then the new words.
+**0:25–1:15** [Load Keep the numbers fixed](../../../assets/illustrations/c-workshop/score-series/outline-key-21-trace.svg) as @image1. Move between the two title columns without changing rows.
 
-## Episode 279 · [Has someone taken my photograph out of the guide?](279-missing-print.md)
+**1:15–2:20** [Load Read the two counters](../../../assets/illustrations/c-workshop/score-series/outline-key-21-result.svg) as @image1. Point to the two checks and the difference between the counters.
 
-**0:36–1:12 · Office display**
+## Episode 482 · [Which line should I compare when two entries change places?](482-check-the-backs.md)
 
-[Load bookmark-missing-print-desk.png](../../../assets/illustrations/office-video/bookmark-missing-print-desk.png) as @image1.
+**0:25–1:15** [Load Compare by position](../../../assets/illustrations/c-workshop/score-series/outline-key-22-trace.svg) as @image1. Place one finger at the same row in each list.
 
-Show @image1 on the office monitor. Keep the guide titles visible while comparing the IDs.
+**1:15–2:20** [Load Open the first differing line](../../../assets/illustrations/c-workshop/score-series/outline-key-22-result.svg) as @image1. Read the two numbers in their labelled order.
 
-**1:12–1:43 · Full-screen insert**
+## Episode 483 · [Does The while count as the full lesson title?](483-approved-wording.md)
 
-[Load bookmark-missing-print-result.png](../../../assets/illustrations/office-video/bookmark-missing-print-result.png) as @image1.
+**0:25–1:15** [Load Mark the end of the prefix](../../../assets/illustrations/c-workshop/score-series/outline-key-23-trace.svg) as @image1. Show the space immediately after while in the full title.
 
-Cut to @image1 full screen. Ask what the third message can tell us.
+**1:15–2:20** [Load Compare two questions](../../../assets/illustrations/c-workshop/score-series/outline-key-23-result.svg) as @image1. Read each answer with its own question.
 
-## Episode 280 · [How did my lift turn into a mixing desk?](280-which-guide.md)
+## Episode 484 · [What has to agree before we accept all four entries?](484-meeting-labels.md)
 
-**0:34–1:11 · Office display**
+**0:25–1:15** [Load Check every field in order](../../../assets/illustrations/c-workshop/score-series/outline-key-24-trace.svg) as @image1. Follow the first number and title across the two sources.
 
-[Load bookmark-which-guide-desk.png](../../../assets/illustrations/office-video/bookmark-which-guide-desk.png) as @image1.
+**1:15–2:20** [Load Check the complete extract](../../../assets/illustrations/c-workshop/score-series/outline-key-24-result.svg) as @image1. Wait for all four comparisons before showing the result.
 
-Show @image1 on the office monitor. Show both cover titles before revealing the number.
+## Episode 485 · [Can two files have four rows each and still disagree?](485-read-the-note.md)
 
-**1:11–1:44 · Full-screen insert**
+**0:25–1:15** [Load Read the numbers in order](../../../assets/illustrations/c-workshop/score-series/outline-compare-01-trace.svg) as @image1. Cover the titles until you have checked the numbers.
 
-[Load bookmark-which-guide-result.png](../../../assets/illustrations/office-video/bookmark-which-guide-result.png) as @image1.
+**1:15–2:20** [Load Check what the program measured](../../../assets/illustrations/c-workshop/score-series/outline-compare-01-result.svg) as @image1. Read out exactly what these three lines establish.
 
-Cut to @image1 full screen. Pause at the collection decision, then continue with Reception.
+## Episode 486 · [Does exchanging two rows count as one change or two?](486-compare-lists.md)
 
-## Episode 281 · [Why did typing 17B bring up photograph 17?](281-whole-number.md)
+**0:25–1:15** [Load Compare the two positions](../../../assets/illustrations/c-workshop/score-series/outline-compare-02-trace.svg) as @image1. Point to the two positions involved in one exchange.
 
-**0:37–1:16 · Office display**
+**1:15–2:20** [Load Count the affected rows](../../../assets/illustrations/c-workshop/score-series/outline-compare-02-result.svg) as @image1. Check the total against the number of printed rows.
 
-[Load bookmark-whole-number-desk.png](../../../assets/illustrations/office-video/bookmark-whole-number-desk.png) as @image1.
+## Episode 487 · [Why is a shorter title counted differently from a missing lesson?](487-check-the-words.md)
 
-Show @image1 on the office monitor. Zoom to the B, leaving the two digits visible.
+**0:25–1:15** [Load Follow each number](../../../assets/illustrations/c-workshop/score-series/outline-compare-03-trace.svg) as @image1. Follow the first search through to the text comparison.
 
-**1:16–1:44 · Full-screen insert**
+**1:15–2:20** [Load Read the two diagnoses](../../../assets/illustrations/c-workshop/score-series/outline-compare-03-result.svg) as @image1. Stop after the failed lookup for 42.
 
-[Load bookmark-whole-number-result.png](../../../assets/illustrations/office-video/bookmark-whole-number-result.png) as @image1.
+## Episode 488 · [How do we find a lesson we never asked for?](488-extra-prints.md)
 
-Cut to @image1 full screen. Point to Check before turning to the right column.
+**0:25–1:15** [Load Reverse the direction](../../../assets/illustrations/c-workshop/score-series/outline-compare-04-trace.svg) as @image1. Point to the file supplying the numbers this time.
 
-## Episode 282 · [Can I try the number again without starting over?](282-ask-for-photo.md)
+**1:15–2:20** [Load Identify the additional entry](../../../assets/illustrations/c-workshop/score-series/outline-compare-04-result.svg) as @image1. Find the same entry in the complete outline.
 
-**0:37–1:08 · Office display**
+## Episode 489 · [How can one function return all the differences?](489-approved-set.md)
 
-[Load bookmark-ask-for-photo-desk.png](../../../assets/illustrations/office-video/bookmark-ask-for-photo-desk.png) as @image1.
+**0:25–1:15** [Load Make a tally](../../../assets/illustrations/c-workshop/score-series/outline-compare-05-trace.svg) as @image1. Trace each changed entry to one counter.
 
-Show @image1 on the office monitor. Reveal the replies one by one.
+**1:15–2:20** [Load Read the three counts and two decisions](../../../assets/illustrations/c-workshop/score-series/outline-compare-05-result.svg) as @image1. Distinguish the three quantities from the two yes or no answers.
 
-**1:08–1:40 · Full-screen insert**
+## Episode 490 · [Is an unchanged count enough to prove the old entries survived?](490-last-good-list.md)
 
-[Load bookmark-ask-for-photo-result.png](../../../assets/illustrations/office-video/bookmark-ask-for-photo-result.png) as @image1.
+**0:25–1:15** [Load Keep a separate copy](../../../assets/illustrations/c-workshop/score-series/outline-compare-06-trace.svg) as @image1. Point out the copy made before the second call.
 
-Cut to @image1 full screen. Hold the warning, then cut to the successful lookup.
+**1:15–2:20** [Load Inspect the refusal and the saved list](../../../assets/illustrations/c-workshop/score-series/outline-compare-06-result.svg) as @image1. Read the row number separately from the result of the check.
 
-## Episode 283 · [Why did my photographs come back in a different order?](283-saved-order.md)
+## Episode 491 · [Can we save a new order without accepting a change of wording?](491-export-captions.md)
 
-**0:35–1:14 · Office display**
+**0:25–1:15** [Load Check content before writing](../../../assets/illustrations/c-workshop/score-series/outline-compare-07-trace.svg) as @image1. Compare the same number in different positions.
 
-[Load bookmark-saved-order-desk.png](../../../assets/illustrations/office-video/bookmark-saved-order-desk.png) as @image1.
+**1:15–2:20** [Load Read the first two saved lines](../../../assets/illustrations/c-workshop/score-series/outline-compare-07-result.svg) as @image1. Show the first two lines in the saved file.
 
-Show @image1 on the office monitor. Follow the route down the page without sorting.
+## Episode 492 · [Which file should the saved copy match?](492-verify-export.md)
 
-**1:14–1:42 · Full-screen insert**
+**0:25–1:15** [Load Trace the two comparisons](../../../assets/illustrations/c-workshop/score-series/outline-compare-08-trace.svg) as @image1. Connect the reference to the request and the request to the saved copy.
 
-[Load bookmark-saved-order-result.png](../../../assets/illustrations/office-video/bookmark-saved-order-result.png) as @image1.
+**1:15–2:20** [Load Read back every entry](../../../assets/illustrations/c-workshop/score-series/outline-compare-08-result.svg) as @image1. Point to the checked sequence after the file has been reopened.
 
-Cut to @image1 full screen. Compare the two answers for 17 first.
+## Episode 493 · [How do I turn a result I can see into a test?](493-one-decision.md)
 
-## Episode 284 · [What if I only wrote down the page number?](284-move-a-bookmark.md)
+**0:25–1:15** [Load Start with a known case](../../../assets/illustrations/c-workshop/score-series/outline-test-01-trace.svg) as @image1. Write the expected answer before revealing the call.
 
-**0:38–1:14 · Office display**
+**1:15–2:20** [Load Check the decision and the status](../../../assets/illustrations/c-workshop/score-series/outline-test-01-result.svg) as @image1. Read the two ones before checking the status.
 
-[Load bookmark-move-a-bookmark-desk.png](../../../assets/illustrations/office-video/bookmark-move-a-bookmark-desk.png) as @image1.
+## Episode 494 · [How can zero mean the check passed?](494-a-good-refusal.md)
 
-Show @image1 on the office monitor. Trace from the ribbon through the number to the revised page.
+**0:25–1:15** [Load Separate the two decisions](../../../assets/illustrations/c-workshop/score-series/outline-test-02-trace.svg) as @image1. Point at the missing count before asking the first question.
 
-**1:14–1:55 · Full-screen insert**
+**1:15–2:20** [Load Identify each result](../../../assets/illustrations/c-workshop/score-series/outline-test-02-result.svg) as @image1. Read the answer, message and terminal status in order.
 
-[Load bookmark-move-a-bookmark-result.png](../../../assets/illustrations/office-video/bookmark-move-a-bookmark-result.png) as @image1.
+## Episode 495 · [Which count did we forget to check?](495-decision-cases.md)
 
-Cut to @image1 full screen. Let Sara read the new caption before showing the original one again.
+**0:25–1:15** [Load Isolate the three inputs](../../../assets/illustrations/c-workshop/score-series/outline-test-03-trace.svg) as @image1. Read the third row across all four columns.
 
-## Episode 285 · [What will be left when I close the program?](285-save-one-mark.md)
+**1:15–2:20** [Load Read the failure count](../../../assets/illustrations/c-workshop/score-series/outline-test-03-result.svg) as @image1. Describe what a disagreement would print before the total.
 
-**0:38–1:13 · Office display**
+## Episode 496 · [Is a changed title a missing lesson as well?](496-one-word-change.md)
 
-[Load saved-save-one-mark-desk.png](../../../assets/illustrations/office-video/saved-save-one-mark-desk.png) as @image1.
+**0:25–1:15** [Load Change one field](../../../assets/illustrations/c-workshop/score-series/outline-test-04-trace.svg) as @image1. Cover the titles and compare the two keys first.
 
-Show @image1 on the office monitor. Zoom in on the two lines of text.
+**1:15–2:20** [Load Check the classification](../../../assets/illustrations/c-workshop/score-series/outline-test-04-result.svg) as @image1. Read every counter including the two zeros.
 
-**1:13–1:42 · Full-screen insert**
+## Episode 497 · [Can identical titles hide a change of key?](497-two-entrance-test.md)
 
-[Load saved-save-one-mark-result.png](../../../assets/illustrations/office-video/saved-save-one-mark-result.png) as @image1.
+**0:25–1:15** [Load Hold the words constant](../../../assets/illustrations/c-workshop/score-series/outline-test-05-trace.svg) as @image1. Emphasise that the second pair is deliberately incorrect.
 
-Cut to @image1 full screen. Leave the two messages side by side for a moment.
+**1:15–2:20** [Load Check both directions](../../../assets/illustrations/c-workshop/score-series/outline-test-05-result.svg) as @image1. Trace the missing number first and the extra number second.
 
-## Episode 286 · [Can we read yesterday’s note without opening the guide?](286-read-one-mark.md)
+## Episode 498 · [What should stay the same after a swap?](498-turn-the-pair.md)
 
-**0:38–1:22 · Office display**
+**0:25–1:15** [Load Trace the temporary variable](../../../assets/illustrations/c-workshop/score-series/outline-test-06-trace.svg) as @image1. Keep the saved entry visible during the middle assignment.
 
-[Load saved-read-one-mark-desk.png](../../../assets/illustrations/office-video/saved-read-one-mark-desk.png) as @image1.
+**1:15–2:20** [Load Read both decisions](../../../assets/illustrations/c-workshop/score-series/outline-test-06-result.svg) as @image1. Read the two different expectations before the status.
 
-Show @image1 on the office monitor. Read each line and then point to its copy.
+## Episode 499 · [Could the reader put back the wrong version of the list?](499-refuse-and-keep.md)
 
-**1:22–1:50 · Full-screen insert**
+**0:25–1:15** [Load Protect the current order](../../../assets/illustrations/c-workshop/score-series/outline-test-07-trace.svg) as @image1. Point to the two different first entries.
 
-[Load saved-read-one-mark-result.png](../../../assets/illustrations/office-video/saved-read-one-mark-result.png) as @image1.
+**1:15–2:20** [Load Check the first entry and the rest](../../../assets/illustrations/c-workshop/score-series/outline-test-07-result.svg) as @image1. Explain why the test also checks the remaining positions.
 
-Cut to @image1 full screen. Zoom closely on the closing bracket in each reply.
+## Episode 500 · [Which check failed and which file should I open?](500-caption-checks.md)
 
-## Episode 287 · [How do you know there’s nothing else in the file?](287-one-more-read.md)
+**0:25–1:15** [Load Compare the five expectations](../../../assets/illustrations/c-workshop/score-series/outline-test-08-trace.svg) as @image1. Point to the two rows with different kinds of exchange.
 
-**0:31–1:04 · Office display**
+**1:15–2:20** [Load Read the five decisions](../../../assets/illustrations/c-workshop/score-series/outline-test-08-result.svg) as @image1. Match each filename to its expected decision.
 
-[Load saved-one-more-read-desk.png](../../../assets/illustrations/office-video/saved-one-more-read-desk.png) as @image1.
+## Episode 501 · [If the lesson numbers match, what else could be different?](501-which-line.md)
 
-Show @image1 on the office monitor. Reveal the last entry on the right only after the question.
+**0:25–1:15** [Load Read the first eight bytes](../../../assets/illustrations/c-workshop/score-series/text-rows-01-trace.svg) as @image1. Cover the numbers and uncover the first different letters.
 
-**1:04–1:43 · Full-screen insert**
+**1:15–2:20** [Load Compare the whole string](../../../assets/illustrations/c-workshop/score-series/text-rows-01-result.svg) as @image1. Trace the comparison with zero before reading the result.
 
-[Load saved-one-more-read-result.png](../../../assets/illustrations/office-video/saved-one-more-read-result.png) as @image1.
+## Episode 502 · [What happens if only the first file opens?](502-open-the-pair.md)
 
-Cut to @image1 full screen. Pause after the first line break and then show the next one.
+**0:25–1:15** [Load Follow the two open calls](../../../assets/illustrations/c-workshop/score-series/text-rows-02-trace.svg) as @image1. Point at the return path after the second open fails.
 
-## Episode 288 · [Which number do we keep if the new note is wrong?](288-validate-the-note.md)
+**1:15–2:20** [Load Check both closes](../../../assets/illustrations/c-workshop/score-series/text-rows-02-result.svg) as @image1. Follow both close calls in the source.
 
-**0:37–1:08 · Office display**
+## Episode 503 · [Why does the first line look a byte longer than its title?](503-read-the-heading.md)
 
-[Load saved-validate-the-note-desk.png](../../../assets/illustrations/office-video/saved-validate-the-note-desk.png) as @image1.
+**0:25–1:15** [Load Locate the line ending](../../../assets/illustrations/c-workshop/score-series/text-rows-03-trace.svg) as @image1. Count the spaces, then point to the newline outside the title.
 
-Show @image1 on the office monitor. Let Islam put the numbers in separate boxes.
+**1:15–2:20** [Load Measure the content](../../../assets/illustrations/c-workshop/score-series/text-rows-03-result.svg) as @image1. Highlight where the zero ends the string.
 
-**1:08–1:38 · Full-screen insert**
+## Episode 504 · [Does a second call to fgets always start on the next line?](504-half-a-heading.md)
 
-[Load saved-validate-the-note-result.png](../../../assets/illustrations/office-video/saved-validate-the-note-result.png) as @image1.
+**0:25–1:15** [Load Divide the first line into pieces](../../../assets/illustrations/c-workshop/score-series/text-rows-04-trace.svg) as @image1. Draw the first boundary immediately after the space.
 
-Cut to @image1 full screen. Read the saved number after each decision.
+**1:15–2:20** [Load Two reads of one line](../../../assets/illustrations/c-workshop/score-series/text-rows-04-result.svg) as @image1. Point out the letters still waiting in the input.
 
-## Episode 289 · [Where did my page number come from this morning?](289-reopen-photo.md)
+## Episode 505 · [Does a blank line count towards the total?](505-count-whole-lines.md)
 
-**0:28–0:58 · Office display**
+**0:25–1:15** [Load Number the lines in each file](../../../assets/illustrations/c-workshop/score-series/text-rows-05-trace.svg) as @image1. Move a ruler down both files and pause at the blank line.
 
-[Load saved-reopen-photo-desk.png](../../../assets/illustrations/office-video/saved-reopen-photo-desk.png) as @image1.
+**1:15–2:20** [Load Count the original first](../../../assets/illustrations/c-workshop/score-series/text-rows-05-result.svg) as @image1. Run the second command again with the other input name.
 
-Show @image1 on the office monitor. Start on the left and uncover the right panel.
+## Episode 506 · [Can the second read overwrite the first line?](506-read-in-pairs.md)
 
-**0:58–1:33 · Full-screen insert**
+**0:25–1:15** [Load Trace each destination](../../../assets/illustrations/c-workshop/score-series/text-rows-06-trace.svg) as @image1. Point to the two arrays in the structure definition.
 
-[Load saved-reopen-photo-result.png](../../../assets/illustrations/office-video/saved-reopen-photo-result.png) as @image1.
+**1:15–2:20** [Load Read both copies](../../../assets/illustrations/c-workshop/score-series/text-rows-06-result.svg) as @image1. Exchange the filenames and predict the two labels.
 
-Cut to @image1 full screen. Hold the two results while Sara checks the guide.
+## Episode 507 · [How do I report a line number I can find in the editor?](507-first-changed-line.md)
 
-## Episode 290 · [Can a program give the right warning and still be wrong?](290-check-replies.md)
+**0:25–1:15** [Load Trace the loop counter](../../../assets/illustrations/c-workshop/score-series/text-rows-07-trace.svg) as @image1. Keep the line number on screen as you compare the titles.
 
-**0:22–0:58 · Office display**
+**1:15–2:20** [Load Locate the first changed pair](../../../assets/illustrations/c-workshop/score-series/text-rows-07-result.svg) as @image1. Open line two in each file and highlight the missing word.
 
-[Load saved-check-replies-desk.png](../../../assets/illustrations/office-video/saved-check-replies-desk.png) as @image1.
+## Episode 508 · [How can the program tell which file ended first?](508-a-shorter-copy.md)
 
-Show @image1 on the office monitor. Wait for Adam to write both entries.
+**0:25–1:15** [Load Read the fourth pair](../../../assets/illustrations/c-workshop/score-series/text-rows-08-trace.svg) as @image1. Place the end marker below the last entry on the right.
 
-**0:58–1:27 · Full-screen insert**
+**1:15–2:20** [Load Identify the shorter copy](../../../assets/illustrations/c-workshop/score-series/text-rows-08-result.svg) as @image1. Compare the reported line with the number of successful pairs.
 
-[Load saved-check-replies-result.png](../../../assets/illustrations/office-video/saved-check-replies-result.png) as @image1.
+## Episode 509 · [What does an empty string tell us after a successful read?](509-an-empty-line.md)
 
-Cut to @image1 full screen. Cover both numbers until Adam has compared the text.
+**0:25–1:15** [Load Read the result before the length](../../../assets/illustrations/c-workshop/score-series/text-rows-09-trace.svg) as @image1. Cover the third row and ask whether another read is necessary.
 
-## Episode 291 · [Why would we ask for the same photograph twice?](291-read-the-walk.md)
+**1:15–2:20** [Load Continue after an empty string](../../../assets/illustrations/c-workshop/score-series/text-rows-09-result.svg) as @image1. Trace the final successful read and the end check separately.
 
-**0:33–1:10 · Office display**
+## Episode 510 · [Why check for a read error before checking for the end?](510-paired-read-results.md)
 
-[Load saved-read-the-walk-desk.png](../../../assets/illustrations/office-video/saved-read-the-walk-desk.png) as @image1.
+**0:25–1:15** [Load Decide what the pair means](../../../assets/illustrations/c-workshop/score-series/text-rows-10-trace.svg) as @image1. Point at the error checks above the end checks.
 
-Show @image1 on the office monitor. Follow the circles from left to right.
+**1:15–2:20** [Load Classify consecutive reads](../../../assets/illustrations/c-workshop/score-series/text-rows-10-result.svg) as @image1. Match the fourth result to the shorter file on the left.
 
-**1:10–1:44 · Full-screen insert**
+## Episode 511 · [Why is index 8 shown as column 9?](511-point-to-the-column.md)
 
-[Load saved-read-the-walk-result.png](../../../assets/illustrations/office-video/saved-read-the-walk-result.png) as @image1.
+**0:25–1:15** [Load Count the same position twice](../../../assets/illustrations/c-workshop/score-series/text-rows-11-trace.svg) as @image1. Point first at the space and then at the two different letters.
 
-Cut to @image1 full screen. Compare the first and last lines.
+**1:15–2:20** [Load Compare the first different letters](../../../assets/illustrations/c-workshop/score-series/text-rows-11-result.svg) as @image1. Trace the subtraction back to the array index.
 
-## Episode 292 · [Do you mean stop three or line three?](292-locate-a-bad-stop.md)
+## Episode 512 · [How do we show a difference that looks blank?](512-a-space-apart.md)
 
-**0:30–1:05 · Office display**
+**0:25–1:15** [Load Replace spaces with dots on paper](../../../assets/illustrations/c-workshop/score-series/text-rows-12-trace.svg) as @image1. Show the dots as a reading aid and leave ordinary spaces in the code.
 
-[Load saved-locate-a-bad-stop-desk.png](../../../assets/illustrations/office-video/saved-locate-a-bad-stop-desk.png) as @image1.
+**1:15–2:20** [Load Give the space a label](../../../assets/illustrations/c-workshop/score-series/text-rows-12-result.svg) as @image1. Move the highlight one position beyond the shared space.
 
-Show @image1 on the office monitor. Move across from 17B to stop 3.
+## Episode 513 · [Which characters differ when one string is a prefix?](513-a-line-ends.md)
 
-**1:05–1:35 · Full-screen insert**
+**0:25–1:15** [Load Look just after the shared prefix](../../../assets/illustrations/c-workshop/score-series/text-rows-13-trace.svg) as @image1. Pause after the r in both strings before uncovering the labels.
 
-[Load saved-locate-a-bad-stop-result.png](../../../assets/illustrations/office-video/saved-locate-a-bad-stop-result.png) as @image1.
+**1:15–2:20** [Load Display the two different bytes](../../../assets/illustrations/c-workshop/score-series/text-rows-13-result.svg) as @image1. Read the byte column and then show the zero in memory.
 
-Cut to @image1 full screen. Point to line two when Sara asks about the empty walk.
+## Episode 514 · [Did three different pairs really need three edits?](514-out-of-step.md)
 
-## Episode 293 · [When is a full route too long?](293-eight-stops.md)
+**0:25–1:15** [Load Compare by position](../../../assets/illustrations/c-workshop/score-series/text-rows-14-trace.svg) as @image1. Keep both columns fixed as you move down one row at a time.
 
-**0:25–1:02 · Office display**
+**1:15–2:20** [Load Count the pairs that disagree](../../../assets/illustrations/c-workshop/score-series/text-rows-14-result.svg) as @image1. Trace the same lesson number diagonally across the gap.
 
-[Load saved-eight-stops-desk.png](../../../assets/illustrations/office-video/saved-eight-stops-desk.png) as @image1.
+## Episode 515 · [Where does reading resume after a rejected line?](515-which-input.md)
 
-Show @image1 on the office monitor. Point to the final box and read its position.
+**0:25–1:15** [Load Reserve one byte for zero](../../../assets/illustrations/c-workshop/score-series/text-rows-15-trace.svg) as @image1. Count the whole numbered entry, including every space.
 
-**1:02–1:41 · Full-screen insert**
+**1:15–2:20** [Load Read again after rejection](../../../assets/illustrations/c-workshop/score-series/text-rows-15-result.svg) as @image1. Point to 42 at the start of the second read.
 
-[Load saved-eight-stops-result.png](../../../assets/illustrations/office-video/saved-eight-stops-result.png) as @image1.
+## Episode 516 · [Can I change the input files without compiling again?](516-compare-lines.md)
 
-Cut to @image1 full screen. Reveal line ten after the first column.
+**0:25–1:15** [Load Predict the first difference](../../../assets/illustrations/c-workshop/score-series/text-rows-16-trace.svg) as @image1. Point at the two filenames in the run command and at the matching arrays.
 
-## Episode 294 · [How much of the old tour did we lose?](294-keep-the-walk.md)
+**1:15–2:20** [Load Read the line, column and status](../../../assets/illustrations/c-workshop/score-series/text-rows-16-result.svg) as @image1. Change the second argument only and repeat the run command.
 
-**0:31–1:02 · Office display**
+## Episode 517 · [Can a valid course title be too long for the reader?](517-beyond-sixteen.md)
 
-[Load saved-keep-the-walk-desk.png](../../../assets/illustrations/office-video/saved-keep-the-walk-desk.png) as @image1.
+**0:25–1:15** [Load Reserve space for the terminator](../../../assets/illustrations/c-workshop/score-series/wide-text-01-trace.svg) as @image1. Point at the array size before counting the text.
 
-Show @image1 on the office monitor. Keep the two sheets visible together.
+**1:15–2:20** [Load Read past a rejection](../../../assets/illustrations/c-workshop/score-series/wide-text-01-result.svg) as @image1. Connect line three to lesson 82 in the supplied outline.
 
-**1:02–1:37 · Full-screen insert**
+## Episode 518 · [Can I measure a title before I allocate space for it?](518-one-byte-forward.md)
 
-[Load saved-keep-the-walk-result.png](../../../assets/illustrations/office-video/saved-keep-the-walk-result.png) as @image1.
+**0:25–1:15** [Load Trace the first three bytes](../../../assets/illustrations/c-workshop/score-series/wide-text-02-trace.svg) as @image1. Trace the digits separately before pointing to the full stop.
 
-Cut to @image1 full screen. Wait for Islam to read both ends.
+**1:15–2:20** [Load Read the lengths](../../../assets/illustrations/c-workshop/score-series/wide-text-02-result.svg) as @image1. Write the extra byte for the terminator beside the longer length.
 
-## Episode 295 · [Why is there a gap on the pocket card?](295-print-the-itinerary.md)
+## Episode 519 · [Why use a second pointer for realloc?](519-count-the-caption.md)
 
-**0:39–1:11 · Office display**
+**0:25–1:15** [Load Keep the original pointer until success](../../../assets/illustrations/c-workshop/score-series/wide-text-03-trace.svg) as @image1. Underline the two different pointer variables in the code.
 
-[Load saved-print-the-itinerary-desk.png](../../../assets/illustrations/office-video/saved-print-the-itinerary-desk.png) as @image1.
+**1:15–2:20** [Load Restore the rest of the title](../../../assets/illustrations/c-workshop/score-series/wide-text-03-result.svg) as @image1. Show the old terminator being replaced by the capital S.
 
-Show @image1 on the office monitor. Trace the two columns across the desk.
+## Episode 520 · [Why does a shorter line still have a larger buffer?](520-widest-print.md)
 
-**1:11–1:40 · Full-screen insert**
+**0:25–1:15** [Load Trace the growth decisions](../../../assets/illustrations/c-workshop/score-series/wide-text-04-trace.svg) as @image1. Mark the byte that triggers growth and the one reserved for zero.
 
-[Load saved-print-the-itinerary-result.png](../../../assets/illustrations/office-video/saved-print-the-itinerary-result.png) as @image1.
+**1:15–2:20** [Load Read size and capacity separately](../../../assets/illustrations/c-workshop/score-series/wide-text-04-result.svg) as @image1. Cover the capacity column and identify the longest text first.
 
-Cut to @image1 full screen. Cover the dash briefly, then reveal stop four.
+## Episode 521 · [Is the last byte in the array part of the title?](521-column-on-demand.md)
 
-## Episode 296 · [How can we tell which way round the walk was saved?](296-save-the-return.md)
+**0:25–1:15** [Load Number the last word](../../../assets/illustrations/c-workshop/score-series/wide-text-05-trace.svg) as @image1. Follow the first and last letters down to their array indices.
 
-**0:29–1:03 · Office display**
+**1:15–2:20** [Load Check both ends of the word](../../../assets/illustrations/c-workshop/score-series/wide-text-05-result.svg) as @image1. Show the length check before the subtraction.
 
-[Load saved-save-the-return-desk.png](../../../assets/illustrations/office-video/saved-save-the-return-desk.png) as @image1.
+## Episode 522 · [Will the comparison notice one capital letter near the end?](522-two-long-captions.md)
 
-Show @image1 on the office monitor. Ask Adam to predict the second number.
+**0:25–1:15** [Load Read beyond the earlier limit](../../../assets/illustrations/c-workshop/score-series/wide-text-06-trace.svg) as @image1. Cover the final word and ask whether the prefix proves equality.
 
-**1:03–1:38 · Full-screen insert**
+**1:15–2:20** [Load Compare the same position in both files](../../../assets/illustrations/c-workshop/score-series/wide-text-06-result.svg) as @image1. Reveal the capital letter and the lower-case letter together.
 
-[Load saved-save-the-return-result.png](../../../assets/illustrations/office-video/saved-save-the-return-result.png) as @image1.
+## Episode 523 · [How much text is missing after the word Shared?](523-hold-the-short-side.md)
 
-Cut to @image1 full screen. Pause at the second row before checking the remaining three.
+**0:25–1:15** [Load Check the two conditions](../../../assets/illustrations/c-workshop/score-series/wide-text-07-trace.svg) as @image1. Point to the last d and then the space immediately after it.
 
-## Episode 297 · [Why did Back skip seven pages?](297-last-view.md)
+**1:15–2:20** [Load Print the missing part](../../../assets/illustrations/c-workshop/score-series/wide-text-07-result.svg) as @image1. Keep the leading space visible inside the brackets.
 
-**0:42–1:15 · Office display**
+## Episode 524 · [What happens when the shorter file has no next title?](524-two-more-prints.md)
 
-[Load trail-last-view-desk.png](../../../assets/illustrations/office-video/trail-last-view-desk.png) as @image1.
+**0:25–1:15** [Load Count the available inputs](../../../assets/illustrations/c-workshop/score-series/wide-text-08-trace.svg) as @image1. Keep the blank position on the right separate from an empty line.
 
-Show @image1 on the office monitor. Slide the marker to the left with Sara.
+**1:15–2:20** [Load Read the three counts](../../../assets/illustrations/c-workshop/score-series/wide-text-08-result.svg) as @image1. Swap the column labels and ask which count changes.
 
-**1:15–1:41 · Full-screen insert**
+## Episode 525 · [What if the final title has no newline?](525-last-letter.md)
 
-[Load trail-last-view-result.png](../../../assets/illustrations/office-video/trail-last-view-result.png) as @image1.
+**0:25–1:15** [Load Trace the final two reads](../../../assets/illustrations/c-workshop/score-series/wide-text-09-trace.svg) as @image1. Underline the last letter and show the absence of a newline.
 
-Cut to @image1 full screen. Let Sara call out the page before revealing it.
+**1:15–2:20** [Load Check the last letter](../../../assets/illustrations/c-workshop/score-series/wide-text-09-result.svg) as @image1. Change only the string ending and compare the two runs.
 
-## Episode 298 · [How can zero mean two different things?](298-empty-view.md)
+## Episode 526 · [Can two lines contain the same text and have different endings?](526-ending-policy.md)
 
-**0:29–1:05 · Office display**
+**0:25–1:15** [Load Write the same title twice](../../../assets/illustrations/c-workshop/score-series/wide-text-10-trace.svg) as @image1. Point at the argument that adds a newline to just one file.
 
-[Load trail-empty-view-desk.png](../../../assets/illustrations/office-video/trail-empty-view-desk.png) as @image1.
+**1:15–2:20** [Load Choose what counts as equal](../../../assets/illustrations/c-workshop/score-series/wide-text-10-result.svg) as @image1. Change the second argument and predict both outputs.
 
-Show @image1 on the office monitor. Place 12 in the first empty space.
+## Episode 527 · [If ten bytes are missing, how many lines changed?](527-all-corrections.md)
 
-**1:05–1:45 · Full-screen insert**
+**0:25–1:15** [Load Mark lines with different text](../../../assets/illustrations/c-workshop/score-series/wide-text-11-trace.svg) as @image1. Place one mark beside each affected title.
 
-[Load trail-empty-view-result.png](../../../assets/illustrations/office-video/trail-empty-view-result.png) as @image1.
+**1:15–2:20** [Load Read both positions](../../../assets/illustrations/c-workshop/score-series/wide-text-11-result.svg) as @image1. Cross out the first difference and predict the new total.
 
-Cut to @image1 full screen. Pause on the count before revealing each answer.
+## Episode 528 · [How can I tell a difference from an incomplete comparison?](528-review-lines.md)
 
-## Episode 299 · [Which button should light up first?](299-edge-buttons.md)
+**0:25–1:15** [Load Choose one result per position](../../../assets/illustrations/c-workshop/score-series/wide-text-12-trace.svg) as @image1. Trace the return after each reported difference.
 
-**0:36–1:08 · Office display**
+**1:15–2:20** [Load Read the total before the status](../../../assets/illustrations/c-workshop/score-series/wide-text-12-result.svg) as @image1. Point to the total and the exit status separately.
 
-[Load trail-edge-buttons-desk.png](../../../assets/illustrations/office-video/trail-edge-buttons-desk.png) as @image1.
+## Episode 529 · [Why should a test pass when the titles differ?](529-expected-change.md)
 
-Show @image1 on the office monitor. Let Islam pick a direction at each end.
+**0:25–1:15** [Load Separate the two questions](../../../assets/illustrations/c-workshop/score-series/reader-check-01-trace.svg) as @image1. Circle the two letters and pause before showing the verdict.
 
-**1:08–1:42 · Full-screen insert**
+**1:15–2:20** [Load Check the decision](../../../assets/illustrations/c-workshop/score-series/reader-check-01-result.svg) as @image1. Read the comparison result separately from the exit status.
 
-[Load trail-edge-buttons-result.png](../../../assets/illustrations/office-video/trail-edge-buttons-result.png) as @image1.
+## Episode 530 · [Would the test notice a wrong position?](530-check-the-column.md)
 
-Cut to @image1 full screen. Trace the two lines that both end in 12.
+**0:25–1:15** [Load Count the prefix](../../../assets/illustrations/c-workshop/score-series/reader-check-02-trace.svg) as @image1. Ask for the column before running the code.
 
-## Episode 300 · [Did Back work if the picture stayed the same?](300-same-again.md)
+**1:15–2:20** [Load Compare the two numbers](../../../assets/illustrations/c-workshop/score-series/reader-check-02-result.svg) as @image1. Change only the expectation, then repeat the command.
 
-**0:29–1:09 · Office display**
+## Episode 531 · [Can two inputs with no letters give different results?](531-blank-against-empty.md)
 
-[Load trail-same-again-desk.png](../../../assets/illustrations/office-video/trail-same-again-desk.png) as @image1.
+**0:25–1:15** [Load Keep the inputs distinct](../../../assets/illustrations/c-workshop/score-series/reader-check-03-trace.svg) as @image1. Point at the byte counts passed to the helper.
 
-Show @image1 on the office monitor. Show the marker on the last card.
+**1:15–2:20** [Load Check both predictions](../../../assets/illustrations/c-workshop/score-series/reader-check-03-result.svg) as @image1. Read the labels as two separate questions.
 
-**1:09–1:41 · Full-screen insert**
+## Episode 532 · [How do we check that the reader carries on?](532-after-the-gap.md)
 
-[Load trail-same-again-result.png](../../../assets/illustrations/office-video/trail-same-again-result.png) as @image1.
+**0:25–1:15** [Load Plan three reads](../../../assets/illustrations/c-workshop/score-series/reader-check-04-trace.svg) as @image1. Trace both newline escapes in the source string.
 
-Cut to @image1 full screen. Cover the IDs while reading the visit count.
+**1:15–2:20** [Load Record the three answers](../../../assets/illustrations/c-workshop/score-series/reader-check-04-result.svg) as @image1. Cover the last answer before adding another newline.
 
-## Episode 301 · [What happened to the photograph I could go forward to?](301-new-direction.md)
+## Episode 533 · [How do we check several titles with one loop?](533-proof-expectations.md)
 
-**0:33–1:08 · Office display**
+**0:25–1:15** [Load Choose three different cases](../../../assets/illustrations/c-workshop/score-series/reader-check-05-trace.svg) as @image1. Cover the expected column and count from the reference.
 
-[Load trail-new-direction-desk.png](../../../assets/illustrations/office-video/trail-new-direction-desk.png) as @image1.
+**1:15–2:20** [Load Follow the table](../../../assets/illustrations/c-workshop/score-series/reader-check-05-result.svg) as @image1. Point to the third row and show the space after Nested.
 
-Show @image1 on the office monitor. Pause on 12 before the new choice.
+## Episode 534 · [Does the first difference move when the inputs change sides?](534-reverse-the-proof.md)
 
-**1:08–1:40 · Full-screen insert**
+**0:25–1:15** [Load Look at the first unequal byte](../../../assets/illustrations/c-workshop/score-series/reader-check-06-trace.svg) as @image1. Place a marker after the word Nested and keep it fixed.
 
-[Load trail-new-direction-result.png](../../../assets/illustrations/office-video/trail-new-direction-result.png) as @image1.
+**1:15–2:20** [Load Read the two positions](../../../assets/illustrations/c-workshop/score-series/reader-check-06-result.svg) as @image1. Exchange the two strings without moving the marker.
 
-Cut to @image1 full screen. Fold the old path after 12.
+## Episode 535 · [Why can equal lengths still give a different column?](535-tab-at-the-desk.md)
 
-## Episode 302 · [Where can I put a fifth photograph?](302-recent-four.md)
+**0:25–1:15** [Load Compare bytes rather than screen width](../../../assets/illustrations/c-workshop/score-series/reader-check-07-trace.svg) as @image1. Show the backslash and t in the source and one byte in the diagram.
 
-**0:34–1:10 · Office display**
+**1:15–2:20** [Load Read the lengths and the position](../../../assets/illustrations/c-workshop/score-series/reader-check-07-result.svg) as @image1. Switch to two spaces and recount from the first digit.
 
-[Load trail-recent-four-desk.png](../../../assets/illustrations/office-video/trail-recent-four-desk.png) as @image1.
+## Episode 536 · [Why does strlen miss part of the test file?](536-inside-the-string.md)
 
-Show @image1 on the office monitor. Let Adam choose the oldest visit.
+**0:25–1:15** [Load Count what reaches the stream](../../../assets/illustrations/c-workshop/score-series/reader-check-08-trace.svg) as @image1. Distinguish the zero inside the title from the final zero.
 
-**1:10–1:39 · Full-screen insert**
+**1:15–2:20** [Load Check the actual sample size](../../../assets/illustrations/c-workshop/score-series/reader-check-08-result.svg) as @image1. Compare the two byte counts before explaining the rejection.
 
-[Load trail-recent-four-result.png](../../../assets/illustrations/office-video/trail-recent-four-result.png) as @image1.
+## Episode 537 · [How can a test tell whether the loop read the next pair?](537-read-past-a-change.md)
 
-Cut to @image1 full screen. Trace each copy to its new place.
+**0:25–1:15** [Load Plan two different results](../../../assets/illustrations/c-workshop/score-series/reader-check-09-trace.svg) as @image1. Point at the second expected value before running the program.
 
-## Episode 303 · [Why did your Back button move my picture?](303-second-desk.md)
+**1:15–2:20** [Load Read the second answer](../../../assets/illustrations/c-workshop/score-series/reader-check-09-result.svg) as @image1. Mark the second pair and the separate end check.
 
-**0:25–1:06 · Office display**
+## Episode 538 · [Did the longer title survive the allocation change?](538-far-column.md)
 
-[Load trail-second-desk-desk.png](../../../assets/illustrations/office-video/trail-second-desk-desk.png) as @image1.
+**0:25–1:15** [Load Trace the changed byte](../../../assets/illustrations/c-workshop/score-series/reader-check-10-trace.svg) as @image1. Trace both strings past the former limit.
 
-Show @image1 on the office monitor. Point to the shared clip before showing the copy.
+**1:15–2:20** [Load Check length before content](../../../assets/illustrations/c-workshop/score-series/reader-check-10-result.svg) as @image1. Move the edit by one byte and compare the two checks.
 
-**1:06–1:34 · Full-screen insert**
+## Episode 539 · [What should stay the same when the line ending changes?](539-endings-table.md)
 
-[Load trail-second-desk-result.png](../../../assets/illustrations/office-video/trail-second-desk-result.png) as @image1.
+**0:25–1:15** [Load Separate text from its ending](../../../assets/illustrations/c-workshop/score-series/reader-check-11-trace.svg) as @image1. Keep the shared title in view while changing only the ending.
 
-Cut to @image1 full screen. Follow the two columns from top to bottom.
+**1:15–2:20** [Load Run all three cases](../../../assets/illustrations/c-workshop/score-series/reader-check-11-result.svg) as @image1. Distinguish the ending flag from the status of each test.
 
-## Episode 304 · [How does the viewer know whether I want a photo or a button?](304-open-a-visit.md)
+## Episode 540 · [How will I know which check failed after a change?](540-proof-suite.md)
 
-**0:38–1:14 · Office display**
+**0:25–1:15** [Load Group the seven checks](../../../assets/illustrations/c-workshop/score-series/reader-check-12-trace.svg) as @image1. Point to the two groups before running the program.
 
-[Load trail-open-a-visit-desk.png](../../../assets/illustrations/office-video/trail-open-a-visit-desk.png) as @image1.
+**1:15–2:20** [Load Inspect the named results](../../../assets/illustrations/c-workshop/score-series/reader-check-12-result.svg) as @image1. Change one expected position and find the corresponding name.
 
-Show @image1 on the office monitor. Read each row as a request followed by an action.
+## Episode 541 · [Is the last unpaired lesson necessarily the extra one?](541-one-extra-stop.md)
 
-**1:14–1:46 · Full-screen insert**
+**0:25–1:15** [Load Match the lesson numbers](../../../assets/illustrations/c-workshop/score-series/extra-row-01-trace.svg) as @image1. Trace lesson 50 diagonally between the two arrays.
 
-[Load trail-open-a-visit-result.png](../../../assets/illustrations/office-video/trail-open-a-visit-result.png) as @image1.
+**1:15–2:20** [Load Read the positional comparison](../../../assets/illustrations/c-workshop/score-series/extra-row-01-result.svg) as @image1. Compare the last message with the actual extra number.
 
-Cut to @image1 full screen. Ask Sara to find the last page before displaying it.
+## Episode 542 · [Where do the two outlines first disagree?](542-front-agreement.md)
 
-## Episode 305 · [Can I still go forward after a typing mistake?](305-protect-forward.md)
+**0:25–1:15** [Load Keep a running count](../../../assets/illustrations/c-workshop/score-series/extra-row-02-trace.svg) as @image1. Point to the bounds checks before either array access.
 
-**0:30–1:06 · Office display**
+**1:15–2:20** [Load Read the next pair](../../../assets/illustrations/c-workshop/score-series/extra-row-02-result.svg) as @image1. Show index two beside row three.
 
-[Load trail-protect-forward-desk.png](../../../assets/illustrations/office-video/trail-protect-forward-desk.png) as @image1.
+## Episode 543 · [How can the last two lessons agree on different rows?](543-back-agreement.md)
 
-Show @image1 on the office monitor. Read the number on the paper first.
+**0:25–1:15** [Load Use separate last indices](../../../assets/illustrations/c-workshop/score-series/extra-row-03-trace.svg) as @image1. Put one pointer at the end of each list, then step back together.
 
-**1:06–1:35 · Full-screen insert**
+**1:15–2:20** [Load Check the common suffix](../../../assets/illustrations/c-workshop/score-series/extra-row-03-result.svg) as @image1. Show the two row numbers before the matching count.
 
-[Load trail-protect-forward-result.png](../../../assets/illustrations/office-video/trail-protect-forward-result.png) as @image1.
+## Episode 544 · [Which row lies between the matching ends?](544-between-the-matches.md)
 
-Cut to @image1 full screen. Reveal the last line only after Sara predicts it.
+**0:25–1:15** [Load Find the inclusive limits](../../../assets/illustrations/c-workshop/score-series/extra-row-04-trace.svg) as @image1. Hide the third row and compare the other three in order.
 
-## Episode 306 · [Will my old bookmark bring back the whole afternoon?](306-resume-the-strip.md)
+**1:15–2:20** [Load Read the one possible title](../../../assets/illustrations/c-workshop/score-series/extra-row-04-result.svg) as @image1. Trace row three to index two of the longer array.
 
-**0:30–1:10 · Office display**
+## Episode 545 · [Can the files tell us which identical line was added?](545-which-lift.md)
 
-[Load trail-resume-the-strip-desk.png](../../../assets/illustrations/office-video/trail-resume-the-strip-desk.png) as @image1.
+**0:25–1:15** [Load Match from each end](../../../assets/illustrations/c-workshop/score-series/extra-row-05-trace.svg) as @image1. Cover row two, then row three, without changing either file.
 
-Show @image1 on the office monitor. Leave the saved lines on screen for Adam to inspect.
+**1:15–2:20** [Load Keep both answers](../../../assets/illustrations/c-workshop/score-series/extra-row-05-result.svg) as @image1. Underline the first and last possible positions together.
 
-**1:10–1:42 · Full-screen insert**
+## Episode 546 · [Why keep both copies of a repeated lesson?](546-load-the-walk.md)
 
-[Load trail-resume-the-strip-result.png](../../../assets/illustrations/office-video/trail-resume-the-strip-result.png) as @image1.
+**0:25–1:15** [Load Keep the physical row positions](../../../assets/illustrations/c-workshop/score-series/extra-row-06-trace.svg) as @image1. Read the row numbers and the two copies of lesson 42 aloud.
 
-Cut to @image1 full screen. Point at the visit count before trying Back.
+**1:15–2:20** [Load Inspect every stored line](../../../assets/illustrations/c-workshop/score-series/extra-row-06-result.svg) as @image1. Point from both pointers to their own rows in storage.
 
-## Episode 307 · [Why can I only go back three times on a five-stop walk?](307-replay-the-walk.md)
+## Episode 547 · [What if the extra title is the very first line?](547-check-gap-positions.md)
 
-**0:31–1:04 · Office display**
+**0:25–1:15** [Load Predict the interval](../../../assets/illustrations/c-workshop/score-series/extra-row-07-trace.svg) as @image1. Mark the unchanged order of 41 and 43 in the first three rows.
 
-[Load trail-replay-the-walk-desk.png](../../../assets/illustrations/office-video/trail-replay-the-walk-desk.png) as @image1.
+**1:15–2:20** [Load Check both limits](../../../assets/illustrations/c-workshop/score-series/extra-row-07-result.svg) as @image1. Cover the second limit of Repeat and show what would be missed.
 
-Show @image1 on the office monitor. Cover the first stop on the paper walk.
+## Episode 548 · [When can we name one extra line with confidence?](548-locate-gap.md)
 
-**1:04–1:29 · Full-screen insert**
+**0:25–1:15** [Load Check the order of the files](../../../assets/illustrations/c-workshop/score-series/extra-row-08-trace.svg) as @image1. Hide and reveal the third entry of the longer list.
 
-[Load trail-replay-the-walk-result.png](../../../assets/illustrations/office-video/trail-replay-the-walk-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on 42 while revealing the first saved stop.
-
-## Episode 308 · [Can I use Back and Forward myself now?](308-photo-console.md)
-
-**0:35–1:07 · Office display**
-
-[Load trail-photo-console-desk.png](../../../assets/illustrations/office-video/trail-photo-console-desk.png) as @image1.
-
-Show @image1 on the office monitor. Let Sara type each request before showing the result.
-
-**1:07–1:37 · Full-screen insert**
-
-[Load trail-photo-console-result.png](../../../assets/illustrations/office-video/trail-photo-console-result.png) as @image1.
-
-Cut to @image1 full screen. Compare the last replies before Sara presses Enter.
-
-## Episode 309 · [Will Save remember the lift or the door?](309-which-visit.md)
-
-**0:43–1:16 · Office display**
-
-[Load note-which-visit-desk.png](../../../assets/illustrations/office-video/note-which-visit-desk.png) as @image1.
-
-Show @image1 on the office monitor. Ask Sara to point at the photograph to keep.
-
-**1:16–1:44 · Full-screen insert**
-
-[Load note-which-visit-result.png](../../../assets/illustrations/office-video/note-which-visit-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on the middle line before pressing Forward.
-
-## Episode 310 · [What happens if I press Save twice?](310-keep-the-door.md)
-
-**0:32–1:04 · Office display**
-
-[Load note-keep-the-door-desk.png](../../../assets/illustrations/office-video/note-keep-the-door-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point out the identical names before the second click.
-
-**1:04–1:40 · Full-screen insert**
-
-[Load note-keep-the-door-result.png](../../../assets/illustrations/office-video/note-keep-the-door-result.png) as @image1.
-
-Cut to @image1 full screen. Show Adam reading the note separately.
-
-## Episode 311 · [Can a bookmark be valid but unavailable here?](311-reopen-at-reception.md)
-
-**0:34–1:11 · Office display**
-
-[Load note-reopen-at-reception-desk.png](../../../assets/illustrations/office-video/note-reopen-at-reception-desk.png) as @image1.
-
-Show @image1 on the office monitor. Let Islam read the collection names first.
-
-**1:11–1:39 · Full-screen insert**
-
-[Load note-reopen-at-reception-result.png](../../../assets/illustrations/office-video/note-reopen-at-reception-result.png) as @image1.
-
-Cut to @image1 full screen. Reveal the last row after the door opens.
-
-## Episode 312 · [Can you open my photograph on a fresh screen?](312-bookmark-viewer.md)
-
-**0:32–1:02 · Office display**
-
-[Load note-bookmark-viewer-desk.png](../../../assets/illustrations/office-video/note-bookmark-viewer-desk.png) as @image1.
-
-Show @image1 on the office monitor. Wait for the save message before ending the session.
-
-**1:02–1:36 · Full-screen insert**
-
-[Load note-bookmark-viewer-result.png](../../../assets/illustrations/office-video/note-bookmark-viewer-result.png) as @image1.
-
-Cut to @image1 full screen. Turn over Sara’s paper prediction.
-
-## Episode 313 · [Sammy, whose bookmark am I opening?](313-two-names.md)
-
-**0:33–1:05 · Office display**
-
-[Load names-two-names-desk.png](../../../assets/illustrations/office-video/names-two-names-desk.png) as @image1.
-
-Show @image1 on the office monitor. Reveal the photograph numbers after the names.
-
-**1:05–1:43 · Full-screen insert**
-
-[Load names-two-names-result.png](../../../assets/illustrations/office-video/names-two-names-result.png) as @image1.
-
-Cut to @image1 full screen. Trace the dot on each line. Read the first two lines together and then the next two.
-
-## Episode 314 · [Do I need a new print statement for every bookmark?](314-read-the-list.md)
-
-**0:36–1:11 · Office display**
-
-[Load names-read-the-list-desk.png](../../../assets/illustrations/office-video/names-read-the-list-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point out the unused place on the right.
-
-**1:11–1:49 · Full-screen insert**
-
-[Load names-read-the-list-result.png](../../../assets/illustrations/office-video/names-read-the-list-result.png) as @image1.
-
-Cut to @image1 full screen. Match each expression with its value.
-
-## Episode 315 · [Why did lift open the lift lobby?](315-match-a-name.md)
-
-**0:31–1:05 · Office display**
-
-[Load names-match-a-name-desk.png](../../../assets/illustrations/office-video/names-match-a-name-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover and then reveal the word lobby.
-
-**1:05–1:39 · Full-screen insert**
-
-[Load names-match-a-name-result.png](../../../assets/illustrations/office-video/names-match-a-name-result.png) as @image1.
-
-Cut to @image1 full screen. Pause at the capital L on the last line.
-
-## Episode 316 · [Why do I keep getting the first photo?](316-missing-name.md)
-
-**0:32–1:07 · Office display**
-
-[Load names-missing-name-desk.png](../../../assets/illustrations/office-video/names-missing-name-desk.png) as @image1.
-
-Show @image1 on the office monitor. Stop Adam’s finger just beyond ramp.
-
-**1:07–1:47 · Full-screen insert**
-
-[Load names-missing-name-result.png](../../../assets/illustrations/office-video/names-missing-name-result.png) as @image1.
-
-Cut to @image1 full screen. Keep the successful requests visible above and below.
-
-## Episode 317 · [How did both labels change at once?](317-keep-a-copy.md)
-
-**0:31–1:09 · Office display**
-
-[Load names-keep-a-copy-desk.png](../../../assets/illustrations/office-video/names-keep-a-copy-desk.png) as @image1.
-
-Show @image1 on the office monitor. Change the pad while leaving the card untouched.
-
-**1:09–1:48 · Full-screen insert**
-
-[Load names-keep-a-copy-result.png](../../../assets/illustrations/office-video/names-keep-a-copy-result.png) as @image1.
-
-Cut to @image1 full screen. Read each row from left to right.
-
-## Episode 318 · [Will twelve letters fit in twelve spaces?](318-name-space.md)
-
-**0:31–1:16 · Office display**
-
-[Load names-name-space-desk.png](../../../assets/illustrations/office-video/names-name-space-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the space between the words and then the marker.
-
-**1:16–1:50 · Full-screen insert**
-
-[Load names-name-space-result.png](../../../assets/illustrations/office-video/names-name-space-result.png) as @image1.
-
-Cut to @image1 full screen. Let Sara add the final s before comparing the totals.
-
-## Episode 319 · [Why can I see two names that look exactly alike?](319-name-rules.md)
-
-**0:28–1:04 · Office display**
-
-[Load names-name-rules-desk.png](../../../assets/illustrations/office-video/names-name-rules-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold both labels steady for the comparison.
-
-**1:04–1:41 · Full-screen insert**
-
-[Load names-name-rules-result.png](../../../assets/illustrations/office-video/names-name-rules-result.png) as @image1.
-
-Cut to @image1 full screen. Read the last two lines together.
-
-## Episode 320 · [Can I reuse the same box for the next name?](320-add-a-card.md)
-
-**0:33–1:18 · Office display**
-
-[Load names-add-a-card-desk.png](../../../assets/illustrations/office-video/names-add-a-card-desk.png) as @image1.
-
-Show @image1 on the office monitor. Place the window label beside arrival.
-
-**1:18–1:43 · Full-screen insert**
-
-[Load names-add-a-card-result.png](../../../assets/illustrations/office-video/names-add-a-card-result.png) as @image1.
-
-Cut to @image1 full screen. Compare the first and second replies.
-
-## Episode 321 · [Which photograph wins if we both call it entrance?](321-same-name.md)
-
-**0:30–1:06 · Office display**
-
-[Load names-same-name-desk.png](../../../assets/illustrations/office-video/names-same-name-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold the two requests side by side.
-
-**1:06–1:39 · Full-screen insert**
-
-[Load names-same-name-result.png](../../../assets/illustrations/office-video/names-same-name-result.png) as @image1.
-
-Cut to @image1 full screen. Read the two photo numbers after the second attempt.
-
-## Episode 322 · [Can I call the same photograph something else?](322-one-photo.md)
-
-**0:35–1:12 · Office display**
-
-[Load names-one-photo-desk.png](../../../assets/illustrations/office-video/names-one-photo-desk.png) as @image1.
-
-Show @image1 on the office monitor. Begin with the numbers, then uncover the labels.
-
-**1:12–1:45 · Full-screen insert**
-
-[Load names-one-photo-result.png](../../../assets/illustrations/office-video/names-one-photo-result.png) as @image1.
-
-Cut to @image1 full screen. Pause after the first match.
-
-## Episode 323 · [What should I do when all four places are taken?](323-full-shelf.md)
-
-**0:31–1:05 · Office display**
-
-[Load names-full-shelf-desk.png](../../../assets/illustrations/office-video/names-full-shelf-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold the fifth request outside the row.
-
-**1:05–1:40 · Full-screen insert**
-
-[Load names-full-shelf-result.png](../../../assets/illustrations/office-video/names-full-shelf-result.png) as @image1.
-
-Cut to @image1 full screen. Read the second request carefully.
-
-## Episode 324 · [What page is my bookmark on today?](324-find-by-label.md)
-
-**0:35–1:12 · Office display**
-
-[Load names-find-by-label-desk.png](../../../assets/illustrations/office-video/names-find-by-label-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to 17 in both places.
-
-**1:12–1:44 · Full-screen insert**
-
-[Load names-find-by-label-result.png](../../../assets/illustrations/office-video/names-find-by-label-result.png) as @image1.
-
-Cut to @image1 full screen. Compare each pair of replies.
-
-## Episode 325 · [Can I change entrance to west door without losing the picture?](325-new-label.md)
-
-**0:36–1:15 · Office display**
-
-[Load names-new-label-desk.png](../../../assets/illustrations/office-video/names-new-label-desk.png) as @image1.
-
-Show @image1 on the office monitor. Place the new word over the original.
-
-**1:15–1:42 · Full-screen insert**
-
-[Load names-new-label-result.png](../../../assets/illustrations/office-video/names-new-label-result.png) as @image1.
-
-Cut to @image1 full screen. Count the cards before reading the new name.
-
-## Episode 326 · [Why is the same name sometimes all right?](326-rename-decisions.md)
-
-**0:33–1:07 · Office display**
-
-[Load names-rename-decisions-desk.png](../../../assets/illustrations/office-video/names-rename-decisions-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to each position with a different hand.
-
-**1:07–1:39 · Full-screen insert**
-
-[Load names-rename-decisions-result.png](../../../assets/illustrations/office-video/names-rename-decisions-result.png) as @image1.
-
-Cut to @image1 full screen. Read the messages in order.
-
-## Episode 327 · [If the meeting point moves, do the drivers move too?](327-move-one-mark.md)
-
-**0:35–1:14 · Office display**
-
-[Load names-move-one-mark-desk.png](../../../assets/illustrations/office-video/names-move-one-mark-desk.png) as @image1.
-
-Show @image1 on the office monitor. Keep a finger on arrival.
-
-**1:14–1:49 · Full-screen insert**
-
-[Load names-move-one-mark-result.png](../../../assets/illustrations/office-video/names-move-one-mark-result.png) as @image1.
-
-Cut to @image1 full screen. Leave the second card in place.
-
-## Episode 328 · [If I take out the middle card, where does the next one go?](328-close-the-gap.md)
-
-**0:31–1:10 · Office display**
-
-[Load names-close-the-gap-desk.png](../../../assets/illustrations/office-video/names-close-the-gap-desk.png) as @image1.
-
-Show @image1 on the office monitor. Count the two cards on the right.
-
-**1:10–1:45 · Full-screen insert**
-
-[Load names-close-the-gap-result.png](../../../assets/illustrations/office-video/names-close-the-gap-result.png) as @image1.
-
-Cut to @image1 full screen. Compare each label with its number.
-
-## Episode 329 · [Why did the same position open another photograph?](329-look-again.md)
-
-**0:31–1:10 · Office display**
-
-[Load names-look-again-desk.png](../../../assets/illustrations/office-video/names-look-again-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold a pointer level with position 1.
-
-**1:10–1:38 · Full-screen insert**
-
-[Load names-look-again-result.png](../../../assets/illustrations/office-video/names-look-again-result.png) as @image1.
-
-Cut to @image1 full screen. Highlight the photograph number.
-
-## Episode 330 · [Can you put the list back the way it was?](330-undo-one-edit.md)
-
-**0:31–1:06 · Office display**
-
-[Load names-undo-one-edit-desk.png](../../../assets/illustrations/office-video/names-undo-one-edit-desk.png) as @image1.
-
-Show @image1 on the office monitor. Leave arrival visible while Islam tries the edit.
-
-**1:06–1:41 · Full-screen insert**
-
-[Load names-undo-one-edit-result.png](../../../assets/illustrations/office-video/names-undo-one-edit-result.png) as @image1.
-
-Cut to @image1 full screen. Replay the last two rows.
-
-## Episode 331 · [Can I type west door with a space in the middle?](331-type-a-name.md)
-
-**0:32–1:03 · Office display**
-
-[Load names-type-a-name-desk.png](../../../assets/illustrations/office-video/names-type-a-name-desk.png) as @image1.
-
-Show @image1 on the office monitor. Stop after west while Islam waits.
-
-**1:03–1:45 · Full-screen insert**
-
-[Load names-type-a-name-result.png](../../../assets/illustrations/office-video/names-type-a-name-result.png) as @image1.
-
-Cut to @image1 full screen. Count the space as one character.
-
-## Episode 332 · [How does it know where the name finishes?](332-find-an-equals.md)
-
-**0:37–1:11 · Office display**
-
-[Load names-find-an-equals-desk.png](../../../assets/illustrations/office-video/names-find-an-equals-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the equals sign after door.
-
-**1:11–1:52 · Full-screen insert**
-
-[Load names-find-an-equals-result.png](../../../assets/illustrations/office-video/names-find-an-equals-result.png) as @image1.
-
-Cut to @image1 full screen. Read the last tail exactly as written.
-
-## Episode 333 · [Is the number seventeen or seventeen B?](333-type-one-card.md)
-
-**0:31–1:05 · Office display**
-
-[Load names-type-one-card-desk.png](../../../assets/illustrations/office-video/names-type-one-card-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the rejected part of each line.
-
-**1:05–1:42 · Full-screen insert**
-
-[Load names-type-one-card-result.png](../../../assets/illustrations/office-video/names-type-one-card-result.png) as @image1.
-
-Cut to @image1 full screen. Compare the first and last refusal.
-
-## Episode 334 · [Do I have to type the photo number again?](334-name-the-view.md)
-
-**0:34–1:12 · Office display**
-
-[Load names-name-the-view-desk.png](../../../assets/illustrations/office-video/names-name-the-view-desk.png) as @image1.
-
-Show @image1 on the office monitor. Show the marker on the earlier visit.
-
-**1:12–1:44 · Full-screen insert**
-
-[Load names-name-the-view-result.png](../../../assets/illustrations/office-video/names-name-the-view-result.png) as @image1.
-
-Cut to @image1 full screen. Read the number before Islam types.
-
-## Episode 335 · [Can I go back after opening a bookmark?](335-ask-by-name.md)
-
-**0:34–1:09 · Office display**
-
-[Load names-ask-by-name-desk.png](../../../assets/illustrations/office-video/names-ask-by-name-desk.png) as @image1.
-
-Show @image1 on the office monitor. Label the two lists before reading them.
-
-**1:09–1:40 · Full-screen insert**
-
-[Load names-ask-by-name-result.png](../../../assets/illustrations/office-video/names-ask-by-name-result.png) as @image1.
-
-Cut to @image1 full screen. Press Back once and read the photo number.
-
-## Episode 336 · [How do I know which bookmarks are still available?](336-two-requests.md)
-
-**0:31–1:12 · Office display**
-
-[Load names-two-requests-desk.png](../../../assets/illustrations/office-video/names-two-requests-desk.png) as @image1.
-
-Show @image1 on the office monitor. Read the labels before the first prompt.
-
-**1:12–1:43 · Full-screen insert**
-
-[Load names-two-requests-result.png](../../../assets/illustrations/office-video/names-two-requests-result.png) as @image1.
-
-Cut to @image1 full screen. Leave time to read the two names.
-
-## Episode 337 · [Which desk sent me this list?](337-read-the-header.md)
-
-**0:33–1:05 · Office display**
-
-[Load names-read-the-header-desk.png](../../../assets/illustrations/office-video/names-read-the-header-desk.png) as @image1.
-
-Show @image1 on the office monitor. Uncover the top lines together.
-
-**1:05–1:43 · Full-screen insert**
-
-[Load names-read-the-header-result.png](../../../assets/illustrations/office-video/names-read-the-header-result.png) as @image1.
-
-Cut to @image1 full screen. Compare the two heading checks. Now uncover the third file one line at a time.
-
-## Episode 338 · [Which line do you want me to correct?](338-problem-line.md)
-
-**0:37–1:13 · Office display**
-
-[Load names-problem-line-desk.png](../../../assets/illustrations/office-video/names-problem-line-desk.png) as @image1.
-
-Show @image1 on the office monitor. Show the B on line three.
-
-**1:13–1:49 · Full-screen insert**
-
-[Load names-problem-line-result.png](../../../assets/illustrations/office-video/names-problem-line-result.png) as @image1.
-
-Cut to @image1 full screen. Read the line numbers before explaining the messages.
-
-## Episode 339 · [Did you just replace my good list with half a file?](339-keep-my-list.md)
-
-**0:32–1:14 · Office display**
-
-[Load names-keep-my-list-desk.png](../../../assets/illustrations/office-video/names-keep-my-list-desk.png) as @image1.
-
-Show @image1 on the office monitor. Keep the old card visible.
-
-**1:14–1:49 · Full-screen insert**
-
-[Load names-keep-my-list-result.png](../../../assets/illustrations/office-video/names-keep-my-list-result.png) as @image1.
-
-Cut to @image1 full screen. Compare the last two lines.
-
-## Episode 340 · [Will the last digit fit?](340-longest-line.md)
-
-**0:35–1:03 · Office display**
-
-[Load names-longest-line-desk.png](../../../assets/illustrations/office-video/names-longest-line-desk.png) as @image1.
-
-Show @image1 on the office monitor. Count the space before moving to the digits.
-
-**1:03–1:42 · Full-screen insert**
-
-[Load names-longest-line-result.png](../../../assets/illustrations/office-video/names-longest-line-result.png) as @image1.
-
-Cut to @image1 full screen. Hold the last nines in view.
-
-## Episode 341 · [Can I save this list without losing yesterday’s?](341-write-a-list.md)
-
-**0:34–1:08 · Office display**
-
-[Load names-write-a-list-desk.png](../../../assets/illustrations/office-video/names-write-a-list-desk.png) as @image1.
-
-Show @image1 on the office monitor. Start with the empty folder. Reveal the three lines.
-
-**1:08–1:41 · Full-screen insert**
-
-[Load names-write-a-list-result.png](../../../assets/illustrations/office-video/names-write-a-list-result.png) as @image1.
-
-Cut to @image1 full screen. Pause on the second reply.
-
-## Episode 342 · [How do I know both names came back?](342-read-it-back.md)
-
-**0:30–1:04 · Office display**
-
-[Load names-read-it-back-desk.png](../../../assets/illustrations/office-video/names-read-it-back-desk.png) as @image1.
-
-Show @image1 on the office monitor. Reveal the numbers after Sara reads the names.
-
-**1:04–1:35 · Full-screen insert**
-
-[Load names-read-it-back-result.png](../../../assets/illustrations/office-video/names-read-it-back-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the new expectation before showing the second result.
-
-## Episode 343 · [Why is the first line still there?](343-blank-list.md)
-
-**0:24–0:59 · Office display**
-
-[Load names-blank-list-desk.png](../../../assets/illustrations/office-video/names-blank-list-desk.png) as @image1.
-
-Show @image1 on the office monitor. Start with the headings and uncover the rows.
-
-**0:59–1:34 · Full-screen insert**
-
-[Load names-blank-list-result.png](../../../assets/illustrations/office-video/names-blank-list-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on zero before showing the blank line question.
-
-## Episode 344 · [Will my bookmarks work in the pocket guide?](344-check-the-edition.md)
-
-**0:32–0:59 · Office display**
-
-[Load names-check-the-edition-desk.png](../../../assets/illustrations/office-video/names-check-the-edition-desk.png) as @image1.
-
-Show @image1 on the office monitor. Let Sara find the last number herself.
-
-**0:59–1:32 · Full-screen insert**
-
-[Load names-check-the-edition-result.png](../../../assets/illustrations/office-video/names-check-the-edition-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the third reply after the missing one.
-
-## Episode 345 · [What if I call a bookmark b?](345-open-by-prefix.md)
-
-**0:38–1:15 · Office display**
-
-[Load names-open-by-prefix-desk.png](../../../assets/illustrations/office-video/names-open-by-prefix-desk.png) as @image1.
-
-Show @image1 on the office monitor. Keep the lowercase b visible in both rows.
-
-**1:15–1:43 · Full-screen insert**
-
-[Load names-open-by-prefix-result.png](../../../assets/illustrations/office-video/names-open-by-prefix-result.png) as @image1.
-
-Cut to @image1 full screen. Pause after Back before revealing Forward.
-
-## Episode 346 · [Can I save the picture I’m looking at?](346-name-on-screen.md)
-
-**0:41–1:18 · Office display**
-
-[Load names-name-on-screen-desk.png](../../../assets/illustrations/office-video/names-name-on-screen-desk.png) as @image1.
-
-Show @image1 on the office monitor. Reveal the number beside West door.
-
-**1:18–1:45 · Full-screen insert**
-
-[Load names-name-on-screen-result.png](../../../assets/illustrations/office-video/names-name-on-screen-result.png) as @image1.
-
-Cut to @image1 full screen. Keep the first number on screen.
-
-## Episode 347 · [Can I still go forward after a typing mistake?](347-desk-requests.md)
-
-**0:35–1:09 · Office display**
-
-[Load names-desk-requests-desk.png](../../../assets/illustrations/office-video/names-desk-requests-desk.png) as @image1.
-
-Show @image1 on the office monitor. Show exactly where the second o is missing.
-
-**1:09–1:41 · Full-screen insert**
-
-[Load names-desk-requests-result.png](../../../assets/illustrations/office-video/names-desk-requests-result.png) as @image1.
-
-Cut to @image1 full screen. Pause before revealing page three.
-
-## Episode 348 · [Will both names be there in the morning?](348-named-viewer.md)
-
-**0:32–1:00 · Office display**
-
-[Load names-named-viewer-desk.png](../../../assets/illustrations/office-video/names-named-viewer-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cut from s to the three saved lines.
-
-**1:00–1:32 · Full-screen insert**
-
-[Load names-named-viewer-result.png](../../../assets/illustrations/office-video/names-named-viewer-result.png) as @image1.
-
-Cut to @image1 full screen. Reveal the names only after the read.
-
-## Episode 349 · [Did we both save the same thing?](349-compare-a-pair.md)
-
-**0:35–1:07 · Office display**
-
-[Load names-compare-a-pair-desk.png](../../../assets/illustrations/office-video/names-compare-a-pair-desk.png) as @image1.
-
-Show @image1 on the office monitor. Reveal the numbers after both speakers have read the names.
-
-**1:07–1:37 · Full-screen insert**
-
-[Load names-compare-a-pair-result.png](../../../assets/illustrations/office-video/names-compare-a-pair-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on the last pair until Islam identifies the ramp.
-
-## Episode 350 · [Can two more names fit in one space?](350-combine-two-lists.md)
-
-**0:34–1:09 · Office display**
-
-[Load names-combine-two-lists-desk.png](../../../assets/illustrations/office-video/names-combine-two-lists-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold the matching names level.
-
-**1:09–1:41 · Full-screen insert**
-
-[Load names-combine-two-lists-result.png](../../../assets/illustrations/office-video/names-combine-two-lists-result.png) as @image1.
-
-Cut to @image1 full screen. Read the additions before counting the cards.
-
-## Episode 351 · [What happened to the first card?](351-stop-at-a-clash.md)
-
-**0:31–1:03 · Office display**
-
-[Load names-stop-at-a-clash-desk.png](../../../assets/illustrations/office-video/names-stop-at-a-clash-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the two numbers beside arrival.
-
-**1:03–1:35 · Full-screen insert**
-
-[Load names-stop-at-a-clash-result.png](../../../assets/illustrations/office-video/names-stop-at-a-clash-result.png) as @image1.
-
-Cut to @image1 full screen. Follow the two answers at the bottom.
-
-## Episode 352 · [Which copy should I take with me?](352-third-copy.md)
-
-**0:39–1:14 · Office display**
-
-[Load names-third-copy-desk.png](../../../assets/illustrations/office-video/names-third-copy-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the third filename when Islam finds east.
-
-**1:14–1:41 · Full-screen insert**
-
-[Load names-third-copy-result.png](../../../assets/illustrations/office-video/names-third-copy-result.png) as @image1.
-
-Cut to @image1 full screen. Read down the two columns together. Then cut to Islam picking up the list.
-
-## Episode 353 · [Sammy, what did I call that entrance?](353-remember-east.md)
-
-**0:40–1:12 · Office display**
-
-[Load find-remember-east-desk.png](../../../assets/illustrations/office-video/find-remember-east-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the ends of both labels, then uncover them.
-
-**1:12–1:41 · Full-screen insert**
-
-[Load find-remember-east-result.png](../../../assets/illustrations/office-video/find-remember-east-result.png) as @image1.
-
-Cut to @image1 full screen. Hold both answers together.
-
-## Episode 354 · [Do I have to count the letters myself?](354-use-typed-length.md)
-
-**0:39–1:11 · Office display**
-
-[Load find-use-typed-length-desk.png](../../../assets/illustrations/office-video/find-use-typed-length-desk.png) as @image1.
-
-Show @image1 on the office monitor. Tap both highlighted letters as you count.
-
-**1:11–1:47 · Full-screen insert**
-
-[Load find-use-typed-length-result.png](../../../assets/illustrations/office-video/find-use-typed-length-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the space before the last letter.
-
-## Episode 355 · [What if the name ends first?](355-shorter-label.md)
-
-**0:37–1:10 · Office display**
-
-[Load find-shorter-label-desk.png](../../../assets/illustrations/office-video/find-shorter-label-desk.png) as @image1.
-
-Show @image1 on the office monitor. Align END with SP in the first pair.
-
-**1:10–1:43 · Full-screen insert**
-
-[Load find-shorter-label-result.png](../../../assets/illustrations/office-video/find-shorter-label-result.png) as @image1.
-
-Cut to @image1 full screen. Reveal the short label before the longer one.
-
-## Episode 356 · [Why did every name come up?](356-nothing-typed.md)
-
-**0:37–1:11 · Office display**
-
-[Load find-nothing-typed-desk.png](../../../assets/illustrations/office-video/find-nothing-typed-desk.png) as @image1.
-
-Show @image1 on the office monitor. Pause on zero before showing the search prompt.
-
-**1:11–1:47 · Full-screen insert**
-
-[Load find-nothing-typed-result.png](../../../assets/illustrations/office-video/find-nothing-typed-result.png) as @image1.
-
-Cut to @image1 full screen. Distinguish the viewer rule from the little comparison program.
-
-## Episode 357 · [Why did the lobby disappear?](357-keep-looking.md)
-
-**0:35–1:04 · Office display**
-
-[Load find-keep-looking-desk.png](../../../assets/illustrations/office-video/find-keep-looking-desk.png) as @image1.
-
-Show @image1 on the office monitor. Follow all four names before reading the total.
-
-**1:04–1:34 · Full-screen insert**
-
-[Load find-keep-looking-result.png](../../../assets/illustrations/office-video/find-keep-looking-result.png) as @image1.
-
-Cut to @image1 full screen. Keep the second name visible as Sammy moves the card.
-
-## Episode 358 · [I pressed two. Why am I looking at a lift?](358-which-card.md)
-
-**0:33–1:01 · Office display**
-
-[Load find-which-card-desk.png](../../../assets/illustrations/office-video/find-which-card-desk.png) as @image1.
-
-Show @image1 on the office monitor. Follow the second row across.
-
-**1:01–1:35 · Full-screen insert**
-
-[Load find-which-card-result.png](../../../assets/illustrations/office-video/find-which-card-result.png) as @image1.
-
-Cut to @image1 full screen. Change only the card position.
-
-## Episode 359 · [What if I remember the last word?](359-lift-anywhere.md)
-
-**0:37–1:07 · Office display**
-
-[Load find-lift-anywhere-desk.png](../../../assets/illustrations/office-video/find-lift-anywhere-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move the pointer past the space before showing the match.
-
-**1:07–1:45 · Full-screen insert**
-
-[Load find-lift-anywhere-result.png](../../../assets/illustrations/office-video/find-lift-anywhere-result.png) as @image1.
-
-Cut to @image1 full screen. Read both answers for north lift.
-
-## Episode 360 · [Why does the screen say six when I count seven?](360-where-it-starts.md)
-
-**0:34–1:04 · Office display**
-
-[Load find-where-it-starts-desk.png](../../../assets/illustrations/office-video/find-where-it-starts-desk.png) as @image1.
-
-Show @image1 on the office monitor. Count from the box numbered zero.
-
-**1:04–1:36 · Full-screen insert**
-
-[Load find-where-it-starts-result.png](../../../assets/illustrations/office-video/find-where-it-starts-result.png) as @image1.
-
-Cut to @image1 full screen. Point to 6 and 7 before revealing the letter.
-
-## Episode 361 · [I asked for lift. Why did I get the lobby as well?](361-print-the-hit.md)
-
-**0:37–1:10 · Office display**
-
-[Load find-print-the-hit-desk.png](../../../assets/illustrations/office-video/find-print-the-hit-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the end marker after the y.
-
-**1:10–1:43 · Full-screen insert**
-
-[Load find-print-the-hit-result.png](../../../assets/illustrations/office-video/find-print-the-hit-result.png) as @image1.
-
-Cut to @image1 full screen. Compare the two conversions.
-
-## Episode 362 · [Can you show me where you found it?](362-frame-the-match.md)
-
-**0:36–1:15 · Office display**
-
-[Load find-frame-the-match-desk.png](../../../assets/illustrations/office-video/find-frame-the-match-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold the first and second b in view.
-
-**1:15–1:44 · Full-screen insert**
-
-[Load find-frame-the-match-result.png](../../../assets/illustrations/office-video/find-frame-the-match-result.png) as @image1.
-
-Cut to @image1 full screen. Show what happens at the start and end.
-
-## Episode 363 · [Does a lift in forklift count?](363-little-word.md)
-
-**0:35–1:04 · Office display**
-
-[Load find-little-word-desk.png](../../../assets/illustrations/office-video/find-little-word-desk.png) as @image1.
-
-Show @image1 on the office monitor. Uncover the k and then the e.
-
-**1:04–1:36 · Full-screen insert**
-
-[Load find-little-word-result.png](../../../assets/illustrations/office-video/find-little-word-result.png) as @image1.
-
-Cut to @image1 full screen. Read the right column in order.
-
-## Episode 364 · [Did we save that photograph twice?](364-one-row-per-name.md)
-
-**0:33–1:09 · Office display**
-
-[Load find-one-row-per-name-desk.png](../../../assets/illustrations/office-video/find-one-row-per-name-desk.png) as @image1.
-
-Show @image1 on the office monitor. Underline both copies of door.
-
-**1:09–1:43 · Full-screen insert**
-
-[Load find-one-row-per-name-result.png](../../../assets/illustrations/office-video/find-one-row-per-name-result.png) as @image1.
-
-Cut to @image1 full screen. Follow the headings before reading the numbers.
-
-## Episode 365 · [Does the capital letter make a difference?](365-cases-on-paper.md)
-
-**0:39–1:13 · Office display**
-
-[Load find-cases-on-paper-desk.png](../../../assets/illustrations/office-video/find-cases-on-paper-desk.png) as @image1.
-
-Show @image1 on the office monitor. Count the moves along each row.
-
-**1:13–1:48 · Full-screen insert**
-
-[Load find-cases-on-paper-result.png](../../../assets/illustrations/office-video/find-cases-on-paper-result.png) as @image1.
-
-Cut to @image1 full screen. Show the original before the copy.
-
-## Episode 366 · [How did two spaces get in there?](366-space-pending.md)
-
-**0:33–1:08 · Office display**
-
-[Load find-space-pending-desk.png](../../../assets/illustrations/office-video/find-space-pending-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold the word Lobby out of view until L arrives.
-
-**1:08–1:39 · Full-screen insert**
-
-[Load find-space-pending-result.png](../../../assets/illustrations/office-video/find-space-pending-result.png) as @image1.
-
-Cut to @image1 full screen. Compare the distance to each bracket.
-
-## Episode 367 · [What will the computer actually look for?](367-search-spelling.md)
-
-**0:32–1:05 · Office display**
-
-[Load find-search-spelling-desk.png](../../../assets/illustrations/office-video/find-search-spelling-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to Search for before reading the second line.
-
-**1:05–1:37 · Full-screen insert**
-
-[Load find-search-spelling-result.png](../../../assets/illustrations/office-video/find-search-spelling-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on the final s.
-
-## Episode 368 · [Do I have to type the names in again?](368-saved-starts.md)
-
-**0:36–1:15 · Office display**
-
-[Load find-saved-starts-desk.png](../../../assets/illustrations/office-video/find-saved-starts-desk.png) as @image1.
-
-Show @image1 on the office monitor. Start at reception and read down the file.
-
-**1:15–1:45 · Full-screen insert**
-
-[Load find-saved-starts-result.png](../../../assets/illustrations/office-video/find-saved-starts-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the choice before the photo number.
-
-## Episode 369 · [Which search should I use?](369-three-modes.md)
-
-**0:37–1:08 · Office display**
-
-[Load find-three-modes-desk.png](../../../assets/illustrations/office-video/find-three-modes-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the letter just before each match.
-
-**1:08–1:39 · Full-screen insert**
-
-[Load find-three-modes-result.png](../../../assets/illustrations/office-video/find-three-modes-result.png) as @image1.
-
-Cut to @image1 full screen. Finish with the zero before discussing a fair comparison.
-
-## Episode 370 · [Why do both answers say seventeen?](370-two-labels-one-photo.md)
-
-**0:33–1:03 · Office display**
-
-[Load find-two-labels-one-photo-desk.png](../../../assets/illustrations/office-video/find-two-labels-one-photo-desk.png) as @image1.
-
-Show @image1 on the office monitor. Follow the first two numbers together.
-
-**1:03–1:35 · Full-screen insert**
-
-[Load find-two-labels-one-photo-result.png](../../../assets/illustrations/office-video/find-two-labels-one-photo-result.png) as @image1.
-
-Cut to @image1 full screen. Move 9 into the middle for the second explanation.
-
-## Episode 371 · [Can I type the next search myself?](371-ask-the-list.md)
-
-**0:32–1:03 · Office display**
-
-[Load find-ask-the-list-desk.png](../../../assets/illustrations/office-video/find-ask-the-list-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold the first row before pressing Enter.
-
-**1:03–1:39 · Full-screen insert**
-
-[Load find-ask-the-list-result.png](../../../assets/illustrations/office-video/find-ask-the-list-result.png) as @image1.
-
-Cut to @image1 full screen. Show the last reply after Sara tries again.
-
-## Episode 372 · [Can I put two and a question mark?](372-choose-a-line.md)
-
-**0:34–1:03 · Office display**
-
-[Load find-choose-a-line-desk.png](../../../assets/illustrations/office-video/find-choose-a-line-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace the question mark before moving to the three.
-
-**1:03–1:39 · Full-screen insert**
-
-[Load find-choose-a-line-result.png](../../../assets/illustrations/office-video/find-choose-a-line-result.png) as @image1.
-
-Cut to @image1 full screen. Hold choice two beside position one.
-
-## Episode 373 · [How did you know I meant the lobby?](373-read-my-choice.md)
-
-**0:36–1:09 · Office display**
-
-[Load find-read-my-choice-desk.png](../../../assets/illustrations/office-video/find-read-my-choice-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace the second name to its photograph.
-
-**1:09–1:44 · Full-screen insert**
-
-[Load find-read-my-choice-result.png](../../../assets/illustrations/office-video/find-read-my-choice-result.png) as @image1.
-
-Cut to @image1 full screen. Leave the projector blank while the pair is read.
-
-## Episode 374 · [Did you move my bookmark?](374-card-moved.md)
-
-**0:35–1:06 · Office display**
-
-[Load find-card-moved-desk.png](../../../assets/illustrations/office-video/find-card-moved-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move from the highlighted name on the left to the same name on the right.
-
-**1:06–1:34 · Full-screen insert**
-
-[Load find-card-moved-result.png](../../../assets/illustrations/office-video/find-card-moved-result.png) as @image1.
-
-Cut to @image1 full screen. Compare the two pairs before returning to the desk.
-
-## Episode 375 · [What if somebody changed the photo?](375-different-pair.md)
-
-**0:35–1:08 · Office display**
-
-[Load find-different-pair-desk.png](../../../assets/illustrations/office-video/find-different-pair-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hide the numbers until Islam asks to see them.
-
-**1:08–1:38 · Full-screen insert**
-
-[Load find-different-pair-result.png](../../../assets/illustrations/office-video/find-different-pair-result.png) as @image1.
-
-Cut to @image1 full screen. Hold the three replies together.
-
-## Episode 376 · [Can we put the lobby on the screen now?](376-open-the-answer.md)
-
-**0:33–1:04 · Office display**
-
-[Load find-open-the-answer-desk.png](../../../assets/illustrations/office-video/find-open-the-answer-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to choice two and then to 44.
-
-**1:04–1:39 · Full-screen insert**
-
-[Load find-open-the-answer-result.png](../../../assets/illustrations/office-video/find-open-the-answer-result.png) as @image1.
-
-Cut to @image1 full screen. Trace the three rows in order.
-
-## Episode 377 · [How can you find a name and still have no picture?](377-missing-from-pocket.md)
-
-**0:38–1:09 · Office display**
-
-[Load find-missing-from-pocket-desk.png](../../../assets/illustrations/office-video/find-missing-from-pocket-desk.png) as @image1.
-
-Show @image1 on the office monitor. Check all four IDs before showing the reply.
-
-**1:09–1:46 · Full-screen insert**
-
-[Load find-missing-from-pocket-result.png](../../../assets/illustrations/office-video/find-missing-from-pocket-result.png) as @image1.
-
-Cut to @image1 full screen. Keep the original picture number in view.
-
-## Episode 378 · [Can I look something up without losing my way forward?](378-search-and-back.md)
-
-**0:32–1:03 · Office display**
-
-[Load find-search-and-back-desk.png](../../../assets/illustrations/office-video/find-search-and-back-desk.png) as @image1.
-
-Show @image1 on the office monitor. Place the pencil at 12 and leave 17 visible.
-
-**1:03–1:34 · Full-screen insert**
-
-[Load find-search-and-back-result.png](../../../assets/illustrations/office-video/find-search-and-back-result.png) as @image1.
-
-Cut to @image1 full screen. Pause on 44 before trying Forward.
-
-## Episode 379 · [Can the second answer still open after a failed search?](379-clear-old-answers.md)
-
-**0:38–1:12 · Office display**
-
-[Load find-clear-old-answers-desk.png](../../../assets/illustrations/office-video/find-clear-old-answers-desk.png) as @image1.
-
-Show @image1 on the office monitor. Leave Sara’s note visible beside the monitor.
-
-**1:12–1:44 · Full-screen insert**
-
-[Load find-clear-old-answers-result.png](../../../assets/illustrations/office-video/find-clear-old-answers-result.png) as @image1.
-
-Cut to @image1 full screen. Start with four, then point to zero.
-
-## Episode 380 · [Can I narrow it down as I type?](380-one-more-letter.md)
-
-**0:32–1:08 · Office display**
-
-[Load find-one-more-letter-desk.png](../../../assets/illustrations/office-video/find-one-more-letter-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the e just before the gap.
-
-**1:08–1:42 · Full-screen insert**
-
-[Load find-one-more-letter-result.png](../../../assets/illustrations/office-video/find-one-more-letter-result.png) as @image1.
-
-Cut to @image1 full screen. Cover the last two counts until Adam predicts them.
-
-## Episode 381 · [How much of the name can you finish for me?](381-finish-the-start.md)
-
-**0:29–0:59 · Office display**
-
-[Load find-finish-the-start-desk.png](../../../assets/illustrations/office-video/find-finish-the-start-desk.png) as @image1.
-
-Show @image1 on the office monitor. Compare the first letters of the second words.
-
-**0:59–1:34 · Full-screen insert**
-
-[Load find-finish-the-start-result.png](../../../assets/illustrations/office-video/find-finish-the-start-result.png) as @image1.
-
-Cut to @image1 full screen. Pause on east before showing the longer request.
-
-## Episode 382 · [Can we put the names in alphabetical order?](382-sort-the-menu.md)
-
-**0:39–1:08 · Office display**
-
-[Load find-sort-the-menu-desk.png](../../../assets/illustrations/office-video/find-sort-the-menu-desk.png) as @image1.
-
-Show @image1 on the office monitor. Slip the new card between the first two.
-
-**1:08–1:42 · Full-screen insert**
-
-[Load find-sort-the-menu-result.png](../../../assets/illustrations/office-video/find-sort-the-menu-result.png) as @image1.
-
-Cut to @image1 full screen. Follow the nine as the card moves.
-
-## Episode 383 · [I typed the whole name. Can it come up first?](383-exact-on-top.md)
-
-**0:34–1:05 · Office display**
-
-[Load find-exact-on-top-desk.png](../../../assets/illustrations/office-video/find-exact-on-top-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold the second slip before moving the first.
-
-**1:05–1:37 · Full-screen insert**
-
-[Load find-exact-on-top-result.png](../../../assets/illustrations/office-video/find-exact-on-top-result.png) as @image1.
-
-Cut to @image1 full screen. Compare both first names after the search changes.
-
-## Episode 384 · [Which pictures can I show with this guide?](384-only-this-guide.md)
-
-**0:30–1:04 · Office display**
-
-[Load find-only-this-guide-desk.png](../../../assets/illustrations/office-video/find-only-this-guide-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the matching 30s and leave 42 alone.
-
-**1:04–1:38 · Full-screen insert**
-
-[Load find-only-this-guide-result.png](../../../assets/illustrations/office-video/find-only-this-guide-result.png) as @image1.
-
-Cut to @image1 full screen. Compare the first two numbers with the last.
-
-## Episode 385 · [There’s only one answer. Shall I open it?](385-one-candidate.md)
-
-**0:42–1:09 · Office display**
-
-[Load find-one-candidate-desk.png](../../../assets/illustrations/office-video/find-one-candidate-desk.png) as @image1.
-
-Show @image1 on the office monitor. Show the word lobby before the photo number.
-
-**1:09–1:45 · Full-screen insert**
-
-[Load find-one-candidate-result.png](../../../assets/illustrations/office-video/find-one-candidate-result.png) as @image1.
-
-Cut to @image1 full screen. Trace both rows in order.
-
-## Episode 386 · [Can I tell it where to look?](386-request-mark.md)
-
-**0:30–1:12 · Office display**
-
-[Load find-request-mark-desk.png](../../../assets/illustrations/office-video/find-request-mark-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the symbols, then reveal them.
-
-**1:12–1:54 · Full-screen insert**
-
-[Load find-request-mark-result.png](../../../assets/illustrations/office-video/find-request-mark-result.png) as @image1.
-
-Cut to @image1 full screen. Pause on the last zero.
-
-## Episode 387 · [Do you mean picture two or the second picture?](387-number-or-row.md)
-
-**0:28–1:13 · Office display**
-
-[Load find-number-or-row-desk.png](../../../assets/illustrations/office-video/find-number-or-row-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the left number and follow the line to 44.
-
-**1:13–1:44 · Full-screen insert**
-
-[Load find-number-or-row-result.png](../../../assets/illustrations/office-video/find-number-or-row-result.png) as @image1.
-
-Cut to @image1 full screen. Keep the two identical replies in view.
-
-## Episode 388 · [What if I paste too much into the search box?](388-unfinished-line.md)
-
-**0:33–1:15 · Office display**
-
-[Load find-unfinished-line-desk.png](../../../assets/illustrations/office-video/find-unfinished-line-desk.png) as @image1.
-
-Show @image1 on the office monitor. Count both spaces aloud.
-
-**1:15–1:48 · Full-screen insert**
-
-[Load find-unfinished-line-result.png](../../../assets/illustrations/office-video/find-unfinished-line-result.png) as @image1.
-
-Cut to @image1 full screen. Contrast the first and last replies.
-
-## Episode 389 · [How do we know the search still works tomorrow?](389-count-the-replies.md)
-
-**0:34–1:14 · Office display**
-
-[Load find-count-the-replies-desk.png](../../../assets/illustrations/office-video/find-count-the-replies-desk.png) as @image1.
-
-Show @image1 on the office monitor. Put a finger over the reply column and ask what was lost.
-
-**1:14–1:48 · Full-screen insert**
-
-[Load find-count-the-replies-result.png](../../../assets/illustrations/office-video/find-count-the-replies-result.png) as @image1.
-
-Cut to @image1 full screen. Point back to the sixth row of the program.
-
-## Episode 390 · [Are the brackets around the right word?](390-verify-highlights.md)
-
-**0:34–1:08 · Office display**
-
-[Load find-verify-highlights-desk.png](../../../assets/illustrations/office-video/find-verify-highlights-desk.png) as @image1.
-
-Show @image1 on the office monitor. Count from zero and pause on the gap.
-
-**1:08–1:45 · Full-screen insert**
-
-[Load find-verify-highlights-result.png](../../../assets/illustrations/office-video/find-verify-highlights-result.png) as @image1.
-
-Cut to @image1 full screen. Trace the second name to the pair 9 and 4.
-
-## Episode 391 · [Why did my choice open your picture?](391-two-readers.md)
-
-**0:41–1:10 · Office display**
-
-[Load find-two-readers-desk.png](../../../assets/illustrations/office-video/find-two-readers-desk.png) as @image1.
-
-Show @image1 on the office monitor. Put a separate sheet beside each keyboard.
-
-**1:10–1:47 · Full-screen insert**
-
-[Load find-two-readers-result.png](../../../assets/illustrations/office-video/find-two-readers-result.png) as @image1.
-
-Cut to @image1 full screen. Move from each choice to its page.
-
-## Episode 392 · [Can I find the sign again without knowing its name?](392-search-the-guide.md)
-
-**0:35–1:07 · Office display**
-
-[Load find-search-the-guide-desk.png](../../../assets/illustrations/office-video/find-search-the-guide-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to both names before choosing the first.
-
-**1:07–1:40 · Full-screen insert**
-
-[Load find-search-the-guide-result.png](../../../assets/illustrations/office-video/find-search-the-guide-result.png) as @image1.
-
-Cut to @image1 full screen. Leave the last number visible while Islam makes the call.
-
-## Episode 393 · [Was it east sign or sign east?](393-word-order.md)
-
-**0:39–1:06 · Office display**
-
-[Load pair-word-order-desk.png](../../../assets/illustrations/office-video/pair-word-order-desk.png) as @image1.
-
-Show @image1 on the office monitor. Slide the envelope right until sign lines up.
-
-**1:06–1:43 · Full-screen insert**
-
-[Load pair-word-order-result.png](../../../assets/illustrations/office-video/pair-word-order-result.png) as @image1.
-
-Cut to @image1 full screen. Pause on the two ones before revealing the last row.
-
-## Episode 394 · [Why did a drawing come up with the signs?](394-sign-or-design.md)
-
-**0:36–1:07 · Office display**
-
-[Load pair-sign-or-design-desk.png](../../../assets/illustrations/office-video/pair-sign-or-design-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover de and uncover the e.
-
-**1:07–1:41 · Full-screen insert**
-
-[Load pair-sign-or-design-result.png](../../../assets/illustrations/office-video/pair-sign-or-design-result.png) as @image1.
-
-Cut to @image1 full screen. Track the photo number as the first row disappears.
-
-## Episode 395 · [Can the two words be on different labels?](395-one-label.md)
-
-**0:39–1:09 · Office display**
-
-[Load pair-one-label-desk.png](../../../assets/illustrations/office-video/pair-one-label-desk.png) as @image1.
-
-Show @image1 on the office monitor. Connect the two highlighted names with a pencil.
-
-**1:09–1:41 · Full-screen insert**
-
-[Load pair-one-label-result.png](../../../assets/illustrations/office-video/pair-one-label-result.png) as @image1.
-
-Cut to @image1 full screen. Keep the left column visible as the right is read.
-
-## Episode 396 · [Can I type both words on one line?](396-split-a-copy.md)
-
-**0:39–1:16 · Office display**
-
-[Load pair-split-a-copy-desk.png](../../../assets/illustrations/office-video/pair-split-a-copy-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the space, then move one place to the right.
-
-**1:16–1:47 · Full-screen insert**
-
-[Load pair-split-a-copy-result.png](../../../assets/illustrations/office-video/pair-split-a-copy-result.png) as @image1.
-
-Cut to @image1 full screen. Follow the second row, then read the original.
-
-## Episode 397 · [How many spaces did I put in there?](397-two-different-words.md)
-
-**0:30–1:10 · Office display**
-
-[Load pair-two-different-words-desk.png](../../../assets/illustrations/office-video/pair-two-different-words-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover each outside SP before counting the remaining gaps.
-
-**1:10–1:42 · Full-screen insert**
-
-[Load pair-two-different-words-result.png](../../../assets/illustrations/office-video/pair-two-different-words-result.png) as @image1.
-
-Cut to @image1 full screen. Wait for Islam to explain the last line.
-
-## Episode 398 · [Why has the yellow box moved?](398-first-word-box.md)
-
-**0:38–1:09 · Office display**
-
-[Load pair-first-word-box-desk.png](../../../assets/illustrations/office-video/pair-first-word-box-desk.png) as @image1.
-
-Show @image1 on the office monitor. Count the space after east.
-
-**1:09–1:45 · Full-screen insert**
-
-[Load pair-first-word-box-result.png](../../../assets/illustrations/office-video/pair-first-word-box-result.png) as @image1.
-
-Cut to @image1 full screen. Keep the photo number in the same place for the cut.
-
-## Episode 399 · [Is the same photograph enough?](399-same-photo-trap.md)
-
-**0:37–1:05 · Office display**
-
-[Load pair-same-photo-trap-desk.png](../../../assets/illustrations/office-video/pair-same-photo-trap-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the photo numbers with an envelope.
-
-**1:05–1:53 · Full-screen insert**
-
-[Load pair-same-photo-trap-result.png](../../../assets/illustrations/office-video/pair-same-photo-trap-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the whole name, then reveal the number.
-
-## Episode 400 · [Can you find it from the note on the envelope?](400-find-the-sign.md)
-
-**0:31–1:05 · Office display**
-
-[Load pair-find-the-sign-desk.png](../../../assets/illustrations/office-video/pair-find-the-sign-desk.png) as @image1.
-
-Show @image1 on the office monitor. Leave the request above the saved label.
-
-**1:05–1:40 · Full-screen insert**
-
-[Load pair-find-the-sign-result.png](../../../assets/illustrations/office-video/pair-find-the-sign-result.png) as @image1.
-
-Cut to @image1 full screen. Read the two replies to #1 aloud.
-
-## Episode 401 · [Sammy, is that March or April?](401-envelope-date.md)
-
-**0:38–1:10 · Office display**
-
-[Load date-envelope-date-desk.png](../../../assets/illustrations/office-video/date-envelope-date-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to March 4 first. Pause before pointing to April 3.
-
-**1:10–1:44 · Full-screen insert**
-
-[Load date-envelope-date-result.png](../../../assets/illustrations/office-video/date-envelope-date-result.png) as @image1.
-
-Cut to @image1 full screen. Hold the written month beside 04.
-
-## Episode 402 · [Can we keep the number and the date together?](402-photo-fields.md)
-
-**0:25–1:01 · Office display**
-
-[Load date-photo-fields-desk.png](../../../assets/illustrations/office-video/date-photo-fields-desk.png) as @image1.
-
-Show @image1 on the office monitor. Exchange the two paper cards without separating the figures.
-
-**1:01–1:38 · Full-screen insert**
-
-[Load date-photo-fields-result.png](../../../assets/illustrations/office-video/date-photo-fields-result.png) as @image1.
-
-Cut to @image1 full screen. Trace outside.month from left to right.
-
-## Episode 403 · [Where did the zero go?](403-date-width.md)
-
-**0:35–1:13 · Office display**
-
-[Load date-date-width-desk.png](../../../assets/illustrations/office-video/date-date-width-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point inside the second pair of brackets.
-
-**1:13–1:42 · Full-screen insert**
-
-[Load date-date-width-result.png](../../../assets/illustrations/office-video/date-date-width-result.png) as @image1.
-
-Cut to @image1 full screen. Keep the label and the plain integer together.
-
-## Episode 404 · [Why did October come before April?](404-october-first.md)
-
-**0:35–1:09 · Office display**
-
-[Load date-october-first-desk.png](../../../assets/illustrations/office-video/date-october-first-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the year and everything after the first month digit.
-
-**1:09–1:41 · Full-screen insert**
-
-[Load date-october-first-result.png](../../../assets/illustrations/office-video/date-october-first-result.png) as @image1.
-
-Cut to @image1 full screen. Stop on the highlighted zero.
-
-## Episode 405 · [Can the camera have taken that on 31 April?](405-last-day.md)
-
-**0:40–1:16 · Office display**
-
-[Load date-last-day-desk.png](../../../assets/illustrations/office-video/date-last-day-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace the last day of April to the next morning.
-
-**1:16–1:49 · Full-screen insert**
-
-[Load date-last-day-result.png](../../../assets/illustrations/office-video/date-last-day-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the bounds first and the answer second.
-
-## Episode 406 · [Why was there a 29 February in that diary?](406-leap-day.md)
-
-**0:31–1:09 · Office display**
-
-[Load date-leap-day-desk.png](../../../assets/illustrations/office-video/date-leap-day-desk.png) as @image1.
-
-Show @image1 on the office monitor. Pause on 29 February before asking about centuries.
-
-**1:09–1:43 · Full-screen insert**
-
-[Load date-leap-day-result.png](../../../assets/illustrations/office-video/date-leap-day-result.png) as @image1.
-
-Cut to @image1 full screen. Follow 2000 through the first question.
-
-## Episode 407 · [Would you accept a date with a letter in it?](407-ten-characters.md)
-
-**0:36–1:11 · Office display**
-
-[Load date-ten-characters-desk.png](../../../assets/illustrations/office-video/date-ten-characters-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the zero under the first digit and count to the dash.
-
-**1:11–1:41 · Full-screen insert**
-
-[Load date-ten-characters-result.png](../../../assets/illustrations/office-video/date-ten-characters-result.png) as @image1.
-
-Cut to @image1 full screen. Reveal the last line after the others.
-
-## Episode 408 · [How do the two digits become thirty one?](408-read-the-digits.md)
-
-**0:36–1:06 · Office display**
-
-[Load date-read-the-digits-desk.png](../../../assets/illustrations/office-video/date-read-the-digits-desk.png) as @image1.
-
-Show @image1 on the office monitor. Slide the 3 into the tens place.
-
-**1:06–1:42 · Full-screen insert**
-
-[Load date-read-the-digits-result.png](../../../assets/illustrations/office-video/date-read-the-digits-result.png) as @image1.
-
-Cut to @image1 full screen. Trace only the two month digits.
-
-## Episode 409 · [Did that mistake change the date we saved?](409-keep-the-good-date.md)
-
-**0:41–1:09 · Office display**
-
-[Load date-keep-the-good-date-desk.png](../../../assets/illustrations/office-video/date-keep-the-good-date-desk.png) as @image1.
-
-Show @image1 on the office monitor. Keep the saved date in sight as Sara writes.
-
-**1:09–1:43 · Full-screen insert**
-
-[Load date-keep-the-good-date-result.png](../../../assets/illustrations/office-video/date-keep-the-good-date-result.png) as @image1.
-
-Cut to @image1 full screen. Show March surviving the first attempt.
-
-## Episode 410 · [How would we catch a mistake that only happens in February?](410-calendar-cases.md)
-
-**0:32–1:03 · Office display**
-
-[Load date-calendar-cases-desk.png](../../../assets/illustrations/office-video/date-calendar-cases-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the gap where 31 April would have to fit.
-
-**1:03–1:36 · Full-screen insert**
-
-[Load date-calendar-cases-result.png](../../../assets/illustrations/office-video/date-calendar-cases-result.png) as @image1.
-
-Cut to @image1 full screen. Circle the century in each year.
-
-## Episode 411 · [Which East entry picture came first?](411-which-print-first.md)
-
-**0:35–1:07 · Office display**
-
-[Load date-which-print-first-desk.png](../../../assets/illustrations/office-video/date-which-print-first-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the day on both cards.
-
-**1:07–1:48 · Full-screen insert**
-
-[Load date-which-print-first-result.png](../../../assets/illustrations/office-video/date-which-print-first-result.png) as @image1.
-
-Cut to @image1 full screen. Hold the second row while Islam looks for a time.
-
-## Episode 412 · [What if the photograph number has three digits?](412-separate-the-number.md)
-
-**0:44–1:08 · Office display**
-
-[Load date-separate-the-number-desk.png](../../../assets/illustrations/office-video/date-separate-the-number-desk.png) as @image1.
-
-Show @image1 on the office monitor. Slide down the equals signs, one line at a time.
-
-**1:08–1:44 · Full-screen insert**
-
-[Load date-separate-the-number-result.png](../../../assets/illustrations/office-video/date-separate-the-number-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the number before revealing the date reply.
-
-## Episode 413 · [Two dates for photo eight. Which one do we keep?](413-one-note-per-print.md)
-
-**0:37–1:18 · Office display**
-
-[Load date-one-note-per-print-desk.png](../../../assets/illustrations/office-video/date-one-note-per-print-desk.png) as @image1.
-
-Show @image1 on the office monitor. Compare dates first, then cover the date column.
-
-**1:18–1:45 · Full-screen insert**
-
-[Load date-one-note-per-print-result.png](../../../assets/illustrations/office-video/date-one-note-per-print-result.png) as @image1.
-
-Cut to @image1 full screen. Return to the first row for the original date.
-
-## Episode 414 · [How do we read the dates from the file?](414-read-the-insert.md)
-
-**0:34–1:14 · Office display**
-
-[Load date-read-the-insert-desk.png](../../../assets/illustrations/office-video/date-read-the-insert-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point out the two ends of the list.
-
-**1:14–1:46 · Full-screen insert**
-
-[Load date-read-the-insert-result.png](../../../assets/illustrations/office-video/date-read-the-insert-result.png) as @image1.
-
-Cut to @image1 full screen. Compare line four in both copies.
-
-## Episode 415 · [Did the first two lines sneak through?](415-refuse-the-copy.md)
-
-**0:36–1:14 · Office display**
-
-[Load date-refuse-the-copy-desk.png](../../../assets/illustrations/office-video/date-refuse-the-copy-desk.png) as @image1.
-
-Show @image1 on the office monitor. Line up both dates and cover the rest.
-
-**1:14–1:46 · Full-screen insert**
-
-[Load date-refuse-the-copy-result.png](../../../assets/illustrations/office-video/date-refuse-the-copy-result.png) as @image1.
-
-Cut to @image1 full screen. Reveal the saved date last.
-
-## Episode 416 · [Could you put the date beside East entry?](416-dates-beside-names.md)
-
-**0:30–1:03 · Office display**
-
-[Load date-dates-beside-names-desk.png](../../../assets/illustrations/office-video/date-dates-beside-names-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace 55 across the two columns.
-
-**1:03–1:49 · Full-screen insert**
-
-[Load date-dates-beside-names-result.png](../../../assets/illustrations/office-video/date-dates-beside-names-result.png) as @image1.
-
-Cut to @image1 full screen. Hold both dates while Islam checks them.
-
-## Episode 417 · [Do I put today’s date in the empty spaces?](417-dates-missing.md)
-
-**0:41–1:14 · Office display**
-
-[Load date-dates-missing-desk.png](../../../assets/illustrations/office-video/date-dates-missing-desk.png) as @image1.
-
-Show @image1 on the office monitor. Tick 8 and 17. Leave 30 unticked.
-
-**1:14–1:43 · Full-screen insert**
-
-[Load date-dates-missing-result.png](../../../assets/illustrations/office-video/date-dates-missing-result.png) as @image1.
-
-Cut to @image1 full screen. Show how the numbers distinguish the two captions.
-
-## Episode 418 · [Where does this loose print belong?](418-no-such-page.md)
-
-**0:32–1:09 · Office display**
-
-[Load date-no-such-page-desk.png](../../../assets/illustrations/office-video/date-no-such-page-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move the insert to the left of the guide.
-
-**1:09–1:45 · Full-screen insert**
-
-[Load date-no-such-page-result.png](../../../assets/illustrations/office-video/date-no-such-page-result.png) as @image1.
-
-Cut to @image1 full screen. Keep the loose print separate from page 1.
-
-## Episode 419 · [Did we take anything else that day?](419-one-visit.md)
-
-**0:33–1:05 · Office display**
-
-[Load date-one-visit-desk.png](../../../assets/illustrations/office-video/date-one-visit-desk.png) as @image1.
-
-Show @image1 on the office monitor. Pause at 55 before continuing to 44.
-
-**1:05–1:35 · Full-screen insert**
-
-[Load date-one-visit-result.png](../../../assets/illustrations/office-video/date-one-visit-result.png) as @image1.
-
-Cut to @image1 full screen. Point out that the two counts finish on different numbers.
-
-## Episode 420 · [Does Friday count as well?](420-include-both-days.md)
-
-**0:39–1:10 · Office display**
-
-[Load date-include-both-days-desk.png](../../../assets/illustrations/office-video/date-include-both-days-desk.png) as @image1.
-
-Show @image1 on the office monitor. Start at the left circle, then show the right circle.
-
-**1:10–1:42 · Full-screen insert**
-
-[Load date-include-both-days-result.png](../../../assets/illustrations/office-video/date-include-both-days-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on 30 April while Islam asks about the boundary.
-
-## Episode 421 · [Which one was the last picture we took?](421-latest-visit.md)
-
-**0:36–1:04 · Office display**
-
-[Load date-latest-visit-desk.png](../../../assets/illustrations/office-video/date-latest-visit-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move a finger only when the date advances.
-
-**1:04–1:40 · Full-screen insert**
-
-[Load date-latest-visit-result.png](../../../assets/illustrations/office-video/date-latest-visit-result.png) as @image1.
-
-Cut to @image1 full screen. Present both answers together.
-
-## Episode 422 · [Can I have the dates in order and still keep my original?](422-date-order-copy.md)
-
-**0:34–1:11 · Office display**
-
-[Load date-date-order-copy-desk.png](../../../assets/illustrations/office-video/date-date-order-copy-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold the February card above the row, then insert it.
-
-**1:11–1:46 · Full-screen insert**
-
-[Load date-date-order-copy-result.png](../../../assets/illustrations/office-video/date-date-order-copy-result.png) as @image1.
-
-Cut to @image1 full screen. Spot picture 44 on each sheet.
-
-## Episode 423 · [Can I try the date again without starting over?](423-ask-for-a-day.md)
-
-**0:34–1:10 · Office display**
-
-[Load date-ask-for-a-day-desk.png](../../../assets/illustrations/office-video/date-ask-for-a-day-desk.png) as @image1.
-
-Show @image1 on the office monitor. Pause after each reply before revealing the next line.
-
-**1:10–1:44 · Full-screen insert**
-
-[Load date-ask-for-a-day-result.png](../../../assets/illustrations/office-video/date-ask-for-a-day-result.png) as @image1.
-
-Cut to @image1 full screen. Trace the two routes back to the question.
-
-## Episode 424 · [Which pages should I print for that visit?](424-visit-viewer.md)
-
-**0:36–1:10 · Office display**
-
-[Load date-visit-viewer-desk.png](../../../assets/illustrations/office-video/date-visit-viewer-desk.png) as @image1.
-
-Show @image1 on the office monitor. Follow both lines from photo number to page number.
-
-**1:10–1:37 · Full-screen insert**
-
-[Load date-visit-viewer-result.png](../../../assets/illustrations/office-video/date-visit-viewer-result.png) as @image1.
-
-Cut to @image1 full screen. Point to 55 as Islam checks the envelope.
-
-## Episode 425 · [Can we see the two entrances side by side?](425-compare-prints.md)
-
-**0:37–1:10 · Office display**
-
-[Load date-compare-prints-desk.png](../../../assets/illustrations/office-video/date-compare-prints-desk.png) as @image1.
-
-Show @image1 on the office monitor. Leave both cards visible before moving either one.
-
-**1:10–1:43 · Full-screen insert**
-
-[Load date-compare-prints-result.png](../../../assets/illustrations/office-video/date-compare-prints-result.png) as @image1.
-
-Cut to @image1 full screen. Move the paper prints under their dates.
-
-## Episode 426 · [Is that one day or two?](426-count-midnights.md)
-
-**0:37–1:06 · Office display**
-
-[Load date-count-midnights-desk.png](../../../assets/illustrations/office-video/date-count-midnights-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace the step from 3 to 4.
-
-**1:06–1:35 · Full-screen insert**
-
-[Load date-count-midnights-result.png](../../../assets/illustrations/office-video/date-count-midnights-result.png) as @image1.
-
-Cut to @image1 full screen. Hold the two answers for 3 to 4 together.
-
-## Episode 427 · [What comes after the last day of March?](427-days-since-january.md)
-
-**0:34–1:05 · Office display**
-
-[Load date-days-since-january-desk.png](../../../assets/illustrations/office-video/date-days-since-january-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover April until the March total is clear.
-
-**1:05–1:37 · Full-screen insert**
-
-[Load date-days-since-january-result.png](../../../assets/illustrations/office-video/date-days-since-january-result.png) as @image1.
-
-Cut to @image1 full screen. Follow the two numbers to the subtraction.
-
-## Episode 428 · [How far is New Year’s Day from the night before?](428-across-new-year.md)
-
-**0:32–1:15 · Office display**
-
-[Load date-across-new-year-desk.png](../../../assets/illustrations/office-video/date-across-new-year-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move from 31 December to the next morning.
-
-**1:15–1:50 · Full-screen insert**
-
-[Load date-across-new-year-result.png](../../../assets/illustrations/office-video/date-across-new-year-result.png) as @image1.
-
-Cut to @image1 full screen. Cover the matching digits on the right.
-
-## Episode 429 · [What would tell us we counted February twice?](429-check-the-gap.md)
-
-**0:37–1:10 · Office display**
-
-[Load date-check-the-gap-desk.png](../../../assets/illustrations/office-video/date-check-the-gap-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the two totals until Sara predicts the gap.
-
-**1:10–1:40 · Full-screen insert**
-
-[Load date-check-the-gap-result.png](../../../assets/illustrations/office-video/date-check-the-gap-result.png) as @image1.
-
-Cut to @image1 full screen. Read the year before giving the answer.
-
-## Episode 430 · [What if we’ve got three prints of the lift?](430-choose-a-pair.md)
-
-**0:29–1:04 · Office display**
-
-[Load date-choose-a-pair-desk.png](../../../assets/illustrations/office-video/date-choose-a-pair-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point out the small l and the longer caption.
-
-**1:04–1:46 · Full-screen insert**
-
-[Load date-choose-a-pair-result.png](../../../assets/illustrations/office-video/date-choose-a-pair-result.png) as @image1.
-
-Cut to @image1 full screen. Point to both figures for each name.
-
-## Episode 431 · [What should we check before we send those pictures?](431-proof-the-pair.md)
-
-**0:34–1:05 · Office display**
-
-[Load date-proof-the-pair-desk.png](../../../assets/illustrations/office-video/date-proof-the-pair-desk.png) as @image1.
-
-Show @image1 on the office monitor. Swap just the paper page numbers while Sara watches.
-
-**1:05–1:39 · Full-screen insert**
-
-[Load date-proof-the-pair-result.png](../../../assets/illustrations/office-video/date-proof-the-pair-result.png) as @image1.
-
-Cut to @image1 full screen. Hold the identical gap in view for the second reply.
-
-## Episode 432 · [Can I see the entrance before and after?](432-entrance-proof.md)
-
-**0:28–1:09 · Office display**
-
-[Load date-entrance-proof-desk.png](../../../assets/illustrations/office-video/date-entrance-proof-desk.png) as @image1.
-
-Show @image1 on the office monitor. Match each sleeve to its date before revealing the gap.
-
-**1:09–1:37 · Full-screen insert**
-
-[Load date-entrance-proof-result.png](../../../assets/illustrations/office-video/date-entrance-proof-result.png) as @image1.
-
-Cut to @image1 full screen. Leave the middle row visible as Adam explains.
-
-## Episode 433 · [Which photograph did you take first?](433-camera-label.md)
-
-**0:31–1:18 · Office display**
-
-[Load clock-camera-label-desk.png](../../../assets/illustrations/office-video/clock-camera-label-desk.png) as @image1.
-
-Show @image1 on the office monitor. Let Sara point out the page numbers.
-
-**1:18–1:46 · Full-screen insert**
-
-[Load clock-camera-label-result.png](../../../assets/illustrations/office-video/clock-camera-label-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on the two hours while Sara explains.
-
-## Episode 434 · [Why can’t I just take 958 away from 1003?](434-minute-scale.md)
-
-**0:26–1:16 · Office display**
-
-[Load clock-minute-scale-desk.png](../../../assets/illustrations/office-video/clock-minute-scale-desk.png) as @image1.
-
-Show @image1 on the office monitor. Touch the spaces as Adam counts.
-
-**1:16–1:45 · Full-screen insert**
-
-[Load clock-minute-scale-result.png](../../../assets/illustrations/office-video/clock-minute-scale-result.png) as @image1.
-
-Cut to @image1 full screen. Show the subtraction after both totals.
-
-## Episode 435 · [What time is minute 598?](435-clock-face.md)
-
-**0:39–1:05 · Office display**
-
-[Load clock-clock-face-desk.png](../../../assets/illustrations/office-video/clock-clock-face-desk.png) as @image1.
-
-Show @image1 on the office monitor. Follow the subtraction on the left.
-
-**1:05–1:53 · Full-screen insert**
-
-[Load clock-clock-face-result.png](../../../assets/illustrations/office-video/clock-clock-face-result.png) as @image1.
-
-Cut to @image1 full screen. Move from the remainder to the printed label.
-
-## Episode 436 · [Can the camera really say 09:75?](436-clock-writing.md)
-
-**0:35–1:22 · Office display**
-
-[Load clock-clock-writing-desk.png](../../../assets/illustrations/office-video/clock-clock-writing-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the first character of the second label.
-
-**1:22–1:48 · Full-screen insert**
-
-[Load clock-clock-writing-result.png](../../../assets/illustrations/office-video/clock-clock-writing-result.png) as @image1.
-
-Cut to @image1 full screen. Wait for Adam to pick the fourth slip.
-
-## Episode 437 · [Where did my last good time go?](437-clock-desk.md)
-
-**0:32–1:20 · Office display**
-
-[Load clock-clock-desk-desk.png](../../../assets/illustrations/office-video/clock-clock-desk-desk.png) as @image1.
-
-Show @image1 on the office monitor. Show the two cards together.
-
-**1:20–1:51 · Full-screen insert**
-
-[Load clock-clock-desk-result.png](../../../assets/illustrations/office-video/clock-clock-desk-result.png) as @image1.
-
-Cut to @image1 full screen. Leave both 09:57 readings visible.
-
-## Episode 438 · [Did we take both pictures at exactly the same time?](438-same-minute.md)
-
-**0:34–1:21 · Office display**
-
-[Load clock-same-minute-desk.png](../../../assets/illustrations/office-video/clock-same-minute-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold while Islam supplies possible seconds.
-
-**1:21–1:48 · Full-screen insert**
-
-[Load clock-same-minute-result.png](../../../assets/illustrations/office-video/clock-same-minute-result.png) as @image1.
-
-Cut to @image1 full screen. Ask for a prediction before the last reply.
-
-## Episode 439 · [Why does my answer have a minus sign?](439-signed-gap.md)
-
-**0:29–1:06 · Office display**
-
-[Load clock-signed-gap-desk.png](../../../assets/illustrations/office-video/clock-signed-gap-desk.png) as @image1.
-
-Show @image1 on the office monitor. Show both minute numbers before the answer.
-
-**1:06–1:49 · Full-screen insert**
-
-[Load clock-signed-gap-result.png](../../../assets/illustrations/office-video/clock-signed-gap-result.png) as @image1.
-
-Cut to @image1 full screen. Keep the subtraction direction fixed as the prints swap.
-
-## Episode 440 · [Do you want the picture taken at ten as well?](440-clock-window.md)
-
-**0:30–1:21 · Office display**
-
-[Load clock-clock-window-desk.png](../../../assets/illustrations/office-video/clock-clock-window-desk.png) as @image1.
-
-Show @image1 on the office monitor. Let Sara move the boundary print.
-
-**1:21–1:51 · Full-screen insert**
-
-[Load clock-clock-window-result.png](../../../assets/illustrations/office-video/clock-clock-window-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on 10:00 as Sara reads the comparison.
-
-## Episode 441 · [Is midnight earlier or later?](441-midnight-print.md)
-
-**0:31–1:13 · Office display**
-
-[Load clock-midnight-print-desk.png](../../../assets/illustrations/office-video/clock-midnight-print-desk.png) as @image1.
-
-Show @image1 on the office monitor. Uncover the two dates together.
-
-**1:13–1:48 · Full-screen insert**
-
-[Load clock-midnight-print-result.png](../../../assets/illustrations/office-video/clock-midnight-print-result.png) as @image1.
-
-Cut to @image1 full screen. Pause once on each side of midnight.
-
-## Episode 442 · [Will a date and a time fit on one line?](442-camera-slip.md)
-
-**0:35–1:17 · Office display**
-
-[Load clock-camera-slip-desk.png](../../../assets/illustrations/office-video/clock-camera-slip-desk.png) as @image1.
-
-Show @image1 on the office monitor. Count from zero through the separator.
-
-**1:17–1:48 · Full-screen insert**
-
-[Load clock-camera-slip-result.png](../../../assets/illustrations/office-video/clock-camera-slip-result.png) as @image1.
-
-Cut to @image1 full screen. Trace the second string from position 11.
-
-## Episode 443 · [Why did Thursday end up with Wednesday’s time?](443-confirmed-slip.md)
-
-**0:37–1:19 · Office display**
-
-[Load clock-confirmed-slip-desk.png](../../../assets/illustrations/office-video/clock-confirmed-slip-desk.png) as @image1.
-
-Show @image1 on the office monitor. Compare the days before checking the minute.
-
-**1:19–1:52 · Full-screen insert**
-
-[Load clock-confirmed-slip-result.png](../../../assets/illustrations/office-video/clock-confirmed-slip-result.png) as @image1.
-
-Cut to @image1 full screen. Show the two accepted fields changing together.
-
-## Episode 444 · [Can we check the whole night’s photographs before we print them?](444-night-shift.md)
-
-**0:36–1:07 · Office display**
-
-[Load clock-night-shift-desk.png](../../../assets/illustrations/office-video/clock-night-shift-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move the ruler down after each comparison.
-
-**1:07–1:47 · Full-screen insert**
-
-[Load clock-night-shift-result.png](../../../assets/illustrations/office-video/clock-night-shift-result.png) as @image1.
-
-Cut to @image1 full screen. Pause on the final reply while Islam checks the prints.
-
-## Episode 445 · [Why have we got three different times in one photograph?](445-clock-check.md)
-
-**0:33–1:16 · Office display**
-
-[Load shoot-clock-check-desk.png](../../../assets/illustrations/office-video/shoot-clock-check-desk.png) as @image1.
-
-Show @image1 on the office monitor. Read the clock in the picture before the labels.
-
-**1:16–1:51 · Full-screen insert**
-
-[Load shoot-clock-check-result.png](../../../assets/illustrations/office-video/shoot-clock-check-result.png) as @image1.
-
-Cut to @image1 full screen. Pause before Adam checks both sums.
-
-## Episode 446 · [Did the sign go up before it arrived?](446-second-camera.md)
-
-**0:33–1:19 · Office display**
-
-[Load shoot-second-camera-desk.png](../../../assets/illustrations/office-video/shoot-second-camera-desk.png) as @image1.
-
-Show @image1 on the office monitor. Identify the camera before showing the correction.
-
-**1:19–1:50 · Full-screen insert**
-
-[Load shoot-second-camera-result.png](../../../assets/illustrations/office-video/shoot-second-camera-result.png) as @image1.
-
-Cut to @image1 full screen. Count forward across ten o’clock.
-
-## Episode 447 · [Why is last night’s picture in today’s folder?](447-date-edge.md)
-
-**0:30–1:21 · Office display**
-
-[Load shoot-date-edge-desk.png](../../../assets/illustrations/office-video/shoot-date-edge-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move back through the four minute marks.
-
-**1:21–1:55 · Full-screen insert**
-
-[Load shoot-date-edge-result.png](../../../assets/illustrations/office-video/shoot-date-edge-result.png) as @image1.
-
-Cut to @image1 full screen. Compare the last two day labels.
-
-## Episode 448 · [Is four minutes still the right correction?](448-check-again.md)
-
-**0:34–1:15 · Office display**
-
-[Load shoot-check-again-desk.png](../../../assets/illustrations/office-video/shoot-check-again-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover 10:56 until Adam says 10:57.
-
-**1:15–1:44 · Full-screen insert**
-
-[Load shoot-check-again-result.png](../../../assets/illustrations/office-video/shoot-check-again-result.png) as @image1.
-
-Cut to @image1 full screen. Hold the second row while Adam explains.
-
-## Episode 449 · [What if I don’t know which camera took it?](449-whose-camera.md)
-
-**0:33–1:22 · Office display**
-
-[Load shoot-whose-camera-desk.png](../../../assets/illustrations/office-video/shoot-whose-camera-desk.png) as @image1.
-
-Show @image1 on the office monitor. Leave room for Sara to ask about camera C.
-
-**1:22–1:52 · Full-screen insert**
-
-[Load shoot-whose-camera-result.png](../../../assets/illustrations/office-video/shoot-whose-camera-result.png) as @image1.
-
-Cut to @image1 full screen. Compare the first and last decisions.
-
-## Episode 450 · [Which photograph is closest to ten o’clock?](450-closest-print.md)
-
-**0:32–1:18 · Office display**
-
-[Load shoot-closest-print-desk.png](../../../assets/illustrations/office-video/shoot-closest-print-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move the pencil left and right from ten.
-
-**1:18–1:50 · Full-screen insert**
-
-[Load shoot-closest-print-result.png](../../../assets/illustrations/office-video/shoot-closest-print-result.png) as @image1.
-
-Cut to @image1 full screen. Hold both matches while Islam looks through the envelopes.
-
-## Episode 451 · [Why are these prints in the same order as before?](451-tray-order.md)
-
-**0:37–1:18 · Office display**
-
-[Load shoot-tray-order-desk.png](../../../assets/illustrations/office-video/shoot-tray-order-desk.png) as @image1.
-
-Show @image1 on the office monitor. Keep a finger on number 1.
-
-**1:18–1:51 · Full-screen insert**
-
-[Load shoot-tray-order-result.png](../../../assets/illustrations/office-video/shoot-tray-order-result.png) as @image1.
-
-Cut to @image1 full screen. Read down the right column.
-
-## Episode 452 · [Can I have the whole list before I send the prints out?](452-morning-proof.md)
-
-**0:42–1:18 · Office display**
-
-[Load shoot-morning-proof-desk.png](../../../assets/illustrations/office-video/shoot-morning-proof-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to line three before the order changes.
-
-**1:18–1:54 · Full-screen insert**
-
-[Load shoot-morning-proof-result.png](../../../assets/illustrations/office-video/shoot-morning-proof-result.png) as @image1.
-
-Cut to @image1 full screen. Follow the second row from left to right.
-
-## Episode 453 · [What do you want me to save?](453-proof-line.md)
-
-**0:39–1:13 · Office display**
-
-[Load report-proof-line-desk.png](../../../assets/illustrations/office-video/report-proof-line-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the second camera letter.
-
-**1:13–1:46 · Full-screen insert**
-
-[Load report-proof-line-result.png](../../../assets/illustrations/office-video/report-proof-line-result.png) as @image1.
-
-Cut to @image1 full screen. Read the four fields across the bottom.
-
-## Episode 454 · [Why is the sleeve number missing?](454-measure-line.md)
-
-**0:31–1:03 · Office display**
-
-[Load report-measure-line-desk.png](../../../assets/illustrations/office-video/report-measure-line-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the last digit on the short strip.
-
-**1:03–1:49 · Full-screen insert**
-
-[Load report-measure-line-result.png](../../../assets/illustrations/office-video/report-measure-line-result.png) as @image1.
-
-Cut to @image1 full screen. Point out equality in the top row.
-
-## Episode 455 · [Can I save this without writing over yesterday’s copy?](455-single-proof.md)
-
-**0:41–1:16 · Office display**
-
-[Load report-single-proof-desk.png](../../../assets/illustrations/office-video/report-single-proof-desk.png) as @image1.
-
-Show @image1 on the office monitor. Let Islam point out the last letter.
-
-**1:16–1:46 · Full-screen insert**
-
-[Load report-single-proof-result.png](../../../assets/illustrations/office-video/report-single-proof-result.png) as @image1.
-
-Cut to @image1 full screen. Keep the first copy visible.
-
-## Episode 456 · [How do I know there isn’t a second line?](456-read-the-slip.md)
-
-**0:32–1:06 · Office display**
-
-[Load report-read-the-slip-desk.png](../../../assets/illustrations/office-video/report-read-the-slip-desk.png) as @image1.
-
-Show @image1 on the office monitor. Keep the second lines covered at first.
-
-**1:06–1:39 · Full-screen insert**
-
-[Load report-read-the-slip-result.png](../../../assets/illustrations/office-video/report-read-the-slip-result.png) as @image1.
-
-Cut to @image1 full screen. Read the last case separately.
-
-## Episode 457 · [If the second line is wrong, what happens to the first?](457-hold-the-tray.md)
-
-**0:34–1:09 · Office display**
-
-[Load report-hold-the-tray-desk.png](../../../assets/illustrations/office-video/report-hold-the-tray-desk.png) as @image1.
-
-Show @image1 on the office monitor. Keep the first tray in view.
-
-**1:09–1:49 · Full-screen insert**
-
-[Load report-hold-the-tray-result.png](../../../assets/illustrations/office-video/report-hold-the-tray-result.png) as @image1.
-
-Cut to @image1 full screen. Let Islam identify the second sleeve.
-
-## Episode 458 · [Can I open the list tomorrow?](458-save-the-tray.md)
-
-**0:37–1:10 · Office display**
-
-[Load report-save-the-tray-desk.png](../../../assets/illustrations/office-video/report-save-the-tray-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move from the original name to the proposed name.
-
-**1:10–1:51 · Full-screen insert**
-
-[Load report-save-the-tray-result.png](../../../assets/illustrations/office-video/report-save-the-tray-result.png) as @image1.
-
-Cut to @image1 full screen. Match the second line to the original list.
-
-## Episode 459 · [How did you find the mistake so quickly?](459-inspect-the-copy.md)
-
-**0:37–1:07 · Office display**
-
-[Load report-inspect-the-copy-desk.png](../../../assets/illustrations/office-video/report-inspect-the-copy-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover and reveal the source numbers.
-
-**1:07–1:48 · Full-screen insert**
-
-[Load report-inspect-the-copy-result.png](../../../assets/illustrations/office-video/report-inspect-the-copy-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the matching original time.
-
-## Episode 460 · [Can I take this copy to the meeting?](460-verified-report.md)
-
-**0:35–1:13 · Office display**
-
-[Load report-verified-report-desk.png](../../../assets/illustrations/office-video/report-verified-report-desk.png) as @image1.
-
-Show @image1 on the office monitor. Read each filename before pressing Enter.
-
-**1:13–1:48 · Full-screen insert**
-
-[Load report-verified-report-result.png](../../../assets/illustrations/office-video/report-verified-report-result.png) as @image1.
-
-Cut to @image1 full screen. Read the final count with Islam.
-
-## Episode 461 · [Which ten o’clock picture shows the entrance?](461-number-on-the-back.md)
-
-**0:38–1:22 · Office display**
-
-[Load match-number-on-the-back-desk.png](../../../assets/illustrations/office-video/match-number-on-the-back-desk.png) as @image1.
-
-Show @image1 on the office monitor. Follow the source line to its sleeve. Keep the backs covered for the question.
-
-**1:22–1:48 · Full-screen insert**
-
-[Load match-number-on-the-back-result.png](../../../assets/illustrations/office-video/match-number-on-the-back-result.png) as @image1.
-
-Cut to @image1 full screen. Reveal the two numbers, then the captions underneath them.
-
-## Episode 462 · [How do I keep the number and the words together?](462-caption-card.md)
-
-**0:37–1:12 · Office display**
-
-[Load match-caption-card-desk.png](../../../assets/illustrations/office-video/match-caption-card-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point across from caption to the words on the lobby card.
-
-**1:12–1:49 · Full-screen insert**
-
-[Load match-caption-card-result.png](../../../assets/illustrations/office-video/match-caption-card-result.png) as @image1.
-
-Cut to @image1 full screen. Swap both fields together when Islam changes her mind.
-
-## Episode 463 · [Where is photo forty four in a tray of four prints?](463-four-caption-cards.md)
-
-**0:33–1:16 · Office display**
-
-[Load match-four-caption-cards-desk.png](../../../assets/illustrations/office-video/match-four-caption-cards-desk.png) as @image1.
-
-Show @image1 on the office monitor. Lift the third card away. Keep its slot label visible.
-
-**1:16–1:52 · Full-screen insert**
-
-[Load match-four-caption-cards-result.png](../../../assets/illustrations/office-video/match-four-caption-cards-result.png) as @image1.
-
-Cut to @image1 full screen. Point at the brackets, then at the member name.
-
-## Episode 464 · [How do I get the computer to look for me?](464-find-one-print.md)
-
-**0:38–1:12 · Office display**
-
-[Load match-find-one-print-desk.png](../../../assets/illustrations/office-video/match-find-one-print-desk.png) as @image1.
-
-Show @image1 on the office monitor. Read each comparison with Adam.
-
-**1:12–1:54 · Full-screen insert**
-
-[Load match-find-one-print-result.png](../../../assets/illustrations/office-video/match-find-one-print-result.png) as @image1.
-
-Cut to @image1 full screen. Pause after the third comparison.
-
-## Episode 465 · [Why have I got two pictures of the same entrance?](465-both-entrances.md)
-
-**0:37–1:19 · Office display**
-
-[Load match-both-entrances-desk.png](../../../assets/illustrations/office-video/match-both-entrances-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold the two photos while Sara points to the sign.
-
-**1:19–1:53 · Full-screen insert**
-
-[Load match-both-entrances-result.png](../../../assets/illustrations/office-video/match-both-entrances-result.png) as @image1.
-
-Cut to @image1 full screen. Reveal the last row when Sara asks for the earlier print.
-
-## Episode 466 · [What if two different pictures both say forty four?](466-conflicting-cards.md)
-
-**0:32–1:06 · Office display**
-
-[Load match-conflicting-cards-desk.png](../../../assets/illustrations/office-video/match-conflicting-cards-desk.png) as @image1.
-
-Show @image1 on the office monitor. Reverse the cards as Sammy asks the question.
-
-**1:06–1:48 · Full-screen insert**
-
-[Load match-conflicting-cards-result.png](../../../assets/illustrations/office-video/match-conflicting-cards-result.png) as @image1.
-
-Cut to @image1 full screen. Wait for the guide before correcting the ramp card.
-
-## Episode 467 · [Can I see the card you found?](467-borrow-a-card.md)
-
-**0:32–1:08 · Office display**
-
-[Load match-borrow-a-card-desk.png](../../../assets/illustrations/office-video/match-borrow-a-card-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to slot 2 without lifting the card.
-
-**1:08–1:42 · Full-screen insert**
-
-[Load match-borrow-a-card-result.png](../../../assets/illustrations/office-video/match-borrow-a-card-result.png) as @image1.
-
-Cut to @image1 full screen. Follow each request separately.
-
-## Episode 468 · [Do I need to write another search for the full guide?](468-album-caption.md)
-
-**0:38–1:13 · Office display**
-
-[Load match-album-caption-desk.png](../../../assets/illustrations/office-video/match-album-caption-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold the pointer on the title member.
-
-**1:13–1:49 · Full-screen insert**
-
-[Load match-album-caption-result.png](../../../assets/illustrations/office-video/match-album-caption-result.png) as @image1.
-
-Cut to @image1 full screen. Stop on the search result before showing release.
-
-## Episode 469 · [Can we use the list we’ve already typed?](469-read-the-guide.md)
-
-**0:34–1:14 · Office display**
-
-[Load match-read-the-guide-desk.png](../../../assets/illustrations/office-video/match-read-the-guide-desk.png) as @image1.
-
-Show @image1 on the office monitor. Line up the heading with the empty top of the guide.
-
-**1:14–1:48 · Full-screen insert**
-
-[Load match-read-the-guide-result.png](../../../assets/illustrations/office-video/match-read-the-guide-result.png) as @image1.
-
-Cut to @image1 full screen. Leave both uses of 44 visible.
-
-## Episode 470 · [What’s wrong with typing 44A?](470-number-request.md)
-
-**0:37–1:12 · Office display**
-
-[Load match-number-request-desk.png](../../../assets/illustrations/office-video/match-number-request-desk.png) as @image1.
-
-Show @image1 on the office monitor. Leave the A visible as Adam explains.
-
-**1:12–1:45 · Full-screen insert**
-
-[Load match-number-request-result.png](../../../assets/illustrations/office-video/match-number-request-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the gap immediately before the fourth closing bracket.
-
-## Episode 471 · [Can I look up another photo without starting again?](471-ask-for-a-print.md)
-
-**0:34–1:05 · Office display**
-
-[Load match-ask-for-a-print-desk.png](../../../assets/illustrations/office-video/match-ask-for-a-print-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace the way back to the first box.
-
-**1:05–1:50 · Full-screen insert**
-
-[Load match-ask-for-a-print-result.png](../../../assets/illustrations/office-video/match-ask-for-a-print-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on the difference between the second and third replies.
-
-## Episode 472 · [Is photo 44 on page 44?](472-keep-the-caption.md)
-
-**0:33–1:04 · Office display**
-
-[Load match-keep-the-caption-desk.png](../../../assets/illustrations/office-video/match-keep-the-caption-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point at line one before counting the photographs.
-
-**1:04–1:48 · Full-screen insert**
-
-[Load match-keep-the-caption-result.png](../../../assets/illustrations/office-video/match-keep-the-caption-result.png) as @image1.
-
-Cut to @image1 full screen. Close the book and leave the three details on screen.
-
-## Episode 473 · [Which print was third when we started?](473-trace-the-print.md)
-
-**0:32–1:11 · Office display**
-
-[Load match-trace-the-print-desk.png](../../../assets/illustrations/office-video/match-trace-the-print-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace B 09:57 from the third line to the second.
-
-**1:11–2:03 · Full-screen insert**
-
-[Load match-trace-the-print-result.png](../../../assets/illustrations/office-video/match-trace-the-print-result.png) as @image1.
-
-Cut to @image1 full screen. Zoom in on place two and original line three.
-
-## Episode 474 · [Where did the number 44 come from?](474-read-one-sleeve.md)
-
-**0:31–1:01 · Office display**
-
-[Load match-read-one-sleeve-desk.png](../../../assets/illustrations/office-video/match-read-one-sleeve-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the space after the seven.
-
-**1:01–1:49 · Full-screen insert**
-
-[Load match-read-one-sleeve-result.png](../../../assets/illustrations/office-video/match-read-one-sleeve-result.png) as @image1.
-
-Cut to @image1 full screen. Pause before revealing the number from the back.
-
-## Episode 475 · [What if I copy only half the label?](475-correct-a-sleeve.md)
-
-**0:45–1:15 · Office display**
-
-[Load match-correct-a-sleeve-desk.png](../../../assets/illustrations/office-video/match-correct-a-sleeve-desk.png) as @image1.
-
-Show @image1 on the office monitor. Circle the question mark and leave the left side alone.
-
-**1:15–1:50 · Full-screen insert**
-
-[Load match-correct-a-sleeve-result.png](../../../assets/illustrations/office-video/match-correct-a-sleeve-result.png) as @image1.
-
-Cut to @image1 full screen. Underline the words Last complete label.
-
-## Episode 476 · [Can the same camera take two photos in a minute?](476-two-sleeves.md)
-
-**0:38–1:08 · Office display**
-
-[Load match-two-sleeves-desk.png](../../../assets/illustrations/office-video/match-two-sleeves-desk.png) as @image1.
-
-Show @image1 on the office monitor. Show the two number 44s before pointing to B 09:57.
-
-**1:08–1:45 · Full-screen insert**
-
-[Load match-two-sleeves-result.png](../../../assets/illustrations/office-video/match-two-sleeves-result.png) as @image1.
-
-Cut to @image1 full screen. Pause on the two unchanged totals.
-
-## Episode 477 · [How do I know I have the whole list?](477-original-sheet.md)
-
-**0:32–1:09 · Office display**
-
-[Load match-original-sheet-desk.png](../../../assets/illustrations/office-video/match-original-sheet-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the last digit and ask about the fourth line.
-
-**1:09–1:43 · Full-screen insert**
-
-[Load match-original-sheet-result.png](../../../assets/illustrations/office-video/match-original-sheet-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on the different outcomes.
-
-## Episode 478 · [What if the two lists have the same length but a different order?](478-compare-the-label.md)
-
-**0:33–1:16 · Office display**
-
-[Load match-compare-the-label-desk.png](../../../assets/illustrations/office-video/match-compare-the-label-desk.png) as @image1.
-
-Show @image1 on the office monitor. Zoom in on 09:57 and 09:59.
-
-**1:16–1:48 · Full-screen insert**
-
-[Load match-compare-the-label-result.png](../../../assets/illustrations/office-video/match-compare-the-label-result.png) as @image1.
-
-Cut to @image1 full screen. Follow the second place to photo 44.
-
-## Episode 479 · [What happens if just one photo has no caption?](479-check-the-set.md)
-
-**0:44–1:19 · Office display**
-
-[Load match-check-the-set-desk.png](../../../assets/illustrations/office-video/match-check-the-set-desk.png) as @image1.
-
-Show @image1 on the office monitor. Keep the last space empty.
-
-**1:19–1:48 · Full-screen insert**
-
-[Load match-check-the-set-result.png](../../../assets/illustrations/office-video/match-check-the-set-result.png) as @image1.
-
-Cut to @image1 full screen. Read the missing number before the total.
-
-## Episode 480 · [Which ten o’clock picture shows the entrance?](480-caption-the-report.md)
-
-**0:35–1:08 · Office display**
-
-[Load match-caption-the-report-desk.png](../../../assets/illustrations/office-video/match-caption-the-report-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace the line before revealing the caption.
-
-**1:08–1:37 · Full-screen insert**
-
-[Load match-caption-the-report-result.png](../../../assets/illustrations/office-video/match-caption-the-report-result.png) as @image1.
-
-Cut to @image1 full screen. Show both ten o’clock rows together.
-
-## Episode 481 · [Can both lookups succeed and both captions be wrong?](481-swapped-numbers.md)
-
-**0:34–1:16 · Office display**
-
-[Load match-swapped-numbers-desk.png](../../../assets/illustrations/office-video/match-swapped-numbers-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold the door and the lift together while Sara reads the numbers.
-
-**1:16–1:48 · Full-screen insert**
-
-[Load match-swapped-numbers-result.png](../../../assets/illustrations/office-video/match-swapped-numbers-result.png) as @image1.
-
-Cut to @image1 full screen. Compare camera A with the door on the previous screen.
-
-## Episode 482 · [How do we find both mistakes in one pass?](482-check-the-backs.md)
-
-**0:39–1:10 · Office display**
-
-[Load match-check-the-backs-desk.png](../../../assets/illustrations/office-video/match-check-the-backs-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace the number 8 from line one to line three.
-
-**1:10–1:41 · Full-screen insert**
-
-[Load match-check-the-backs-result.png](../../../assets/illustrations/office-video/match-check-the-backs-result.png) as @image1.
-
-Cut to @image1 full screen. Keep both lines visible as Sara checks the numbers.
-
-## Episode 483 · [Is Lift short for Lift lobby?](483-approved-wording.md)
-
-**0:30–1:01 · Office display**
-
-[Load match-approved-wording-desk.png](../../../assets/illustrations/office-video/match-approved-wording-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover and uncover the word lobby.
-
-**1:01–1:48 · Full-screen insert**
-
-[Load match-approved-wording-result.png](../../../assets/illustrations/office-video/match-approved-wording-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on the extra word in the middle row.
-
-## Episode 484 · [Are these the four labels we agreed to print?](484-meeting-labels.md)
-
-**0:32–1:08 · Office display**
-
-[Load match-meeting-labels-desk.png](../../../assets/illustrations/office-video/match-meeting-labels-desk.png) as @image1.
-
-Show @image1 on the office monitor. Follow place two to the third entry on the handwritten note.
-
-**1:08–1:48 · Full-screen insert**
-
-[Load match-meeting-labels-result.png](../../../assets/illustrations/office-video/match-meeting-labels-result.png) as @image1.
-
-Cut to @image1 full screen. Keep the two warnings visible until Sara has read them.
-
-## Episode 485 · [Do I need to recompile when a caption changes?](485-read-the-note.md)
-
-**0:40–1:12 · Office display**
-
-[Load approval-read-the-note-desk.png](../../../assets/illustrations/office-video/approval-read-the-note-desk.png) as @image1.
-
-Show @image1 on the office monitor. Pause at the comma after 8.
-
-**1:12–1:37 · Full-screen insert**
-
-[Load approval-read-the-note-result.png](../../../assets/illustrations/office-video/approval-read-the-note-result.png) as @image1.
-
-Cut to @image1 full screen. Point out photo 30 in second place.
-
-## Episode 486 · [Do different rows mean different photographs?](486-compare-lists.md)
-
-**0:33–1:05 · Office display**
-
-[Load approval-compare-lists-desk.png](../../../assets/illustrations/office-video/approval-compare-lists-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the last two lines, then show them.
-
-**1:05–1:47 · Full-screen insert**
-
-[Load approval-compare-lists-result.png](../../../assets/illustrations/office-video/approval-compare-lists-result.png) as @image1.
-
-Cut to @image1 full screen. Read the open questions aloud.
-
-## Episode 487 · [The entrance is there, so what’s missing?](487-check-the-words.md)
-
-**0:33–1:05 · Office display**
-
-[Load approval-check-the-words-desk.png](../../../assets/illustrations/office-video/approval-check-the-words-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the sign over the first door.
-
-**1:05–1:37 · Full-screen insert**
-
-[Load approval-check-the-words-result.png](../../../assets/illustrations/office-video/approval-check-the-words-result.png) as @image1.
-
-Cut to @image1 full screen. Compare the two captions for 44.
-
-## Episode 488 · [How could all four be right and the order still be wrong?](488-extra-prints.md)
-
-**0:27–1:07 · Office display**
-
-[Load approval-extra-prints-desk.png](../../../assets/illustrations/office-video/approval-extra-prints-desk.png) as @image1.
-
-Show @image1 on the office monitor. Follow the fifth print to the approval list.
-
-**1:07–1:37 · Full-screen insert**
-
-[Load approval-extra-prints-result.png](../../../assets/illustrations/office-video/approval-extra-prints-result.png) as @image1.
-
-Cut to @image1 full screen. Keep the last row highlighted.
-
-## Episode 489 · [How many things should we ask the printer to check?](489-approved-set.md)
-
-**0:35–1:09 · Office display**
-
-[Load approval-approved-set-desk.png](../../../assets/illustrations/office-video/approval-approved-set-desk.png) as @image1.
-
-Show @image1 on the office monitor. Read each number alongside its reason.
-
-**1:09–1:52 · Full-screen insert**
-
-[Load approval-approved-set-result.png](../../../assets/illustrations/office-video/approval-approved-set-result.png) as @image1.
-
-Cut to @image1 full screen. Point at the one beside Wording.
-
-## Episode 490 · [If a new file is rejected, what’s still on my screen?](490-last-good-list.md)
-
-**0:34–1:06 · Office display**
-
-[Load approval-last-good-list-desk.png](../../../assets/illustrations/office-video/approval-last-good-list-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace both occurrences of 44.
-
-**1:06–1:45 · Full-screen insert**
-
-[Load approval-last-good-list-result.png](../../../assets/illustrations/office-video/approval-last-good-list-result.png) as @image1.
-
-Cut to @image1 full screen. Pause on the filename in the last line.
-
-## Episode 491 · [Can I save the printer’s order without changing our list?](491-export-captions.md)
-
-**0:34–1:04 · Office display**
-
-[Load approval-export-captions-desk.png](../../../assets/illustrations/office-video/approval-export-captions-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold on the second photograph in each order.
-
-**1:04–1:45 · Full-screen insert**
-
-[Load approval-export-captions-result.png](../../../assets/illustrations/office-video/approval-export-captions-result.png) as @image1.
-
-Cut to @image1 full screen. Pause for the message on the second attempt.
-
-## Episode 492 · [Did we save the right pictures in the right order?](492-verify-export.md)
-
-**0:34–1:10 · Office display**
-
-[Load approval-verify-export-desk.png](../../../assets/illustrations/office-video/approval-verify-export-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace the arrow as Sara explains why position matters.
-
-**1:10–1:49 · Full-screen insert**
-
-[Load approval-verify-export-result.png](../../../assets/illustrations/office-video/approval-verify-export-result.png) as @image1.
-
-Cut to @image1 full screen. Point at the quote marks and then the two equal titles.
-
-## Episode 493 · [How do I test a C function on its own?](493-one-decision.md)
-
-**0:42–1:10 · Office display**
-
-[Load test-one-decision-desk.png](../../../assets/illustrations/office-video/test-one-decision-desk.png) as @image1.
-
-Show @image1 on the office monitor. Let Islam say yes before revealing the next screen.
-
-**1:10–1:38 · Full-screen insert**
-
-[Load test-one-decision-result.png](../../../assets/illustrations/office-video/test-one-decision-result.png) as @image1.
-
-Cut to @image1 full screen. Point first at expected, then at actual.
-
-## Episode 494 · [How can saying no be a pass?](494-a-good-refusal.md)
-
-**0:34–1:02 · Office display**
-
-[Load test-a-good-refusal-desk.png](../../../assets/illustrations/office-video/test-a-good-refusal-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the words above each answer.
-
-**1:02–1:43 · Full-screen insert**
-
-[Load test-a-good-refusal-result.png](../../../assets/illustrations/office-video/test-a-good-refusal-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on the changed expectation.
-
-## Episode 495 · [Which of the three counts did we forget to check?](495-decision-cases.md)
-
-**0:46–1:16 · Office display**
-
-[Load test-decision-cases-desk.png](../../../assets/illustrations/office-video/test-decision-cases-desk.png) as @image1.
-
-Show @image1 on the office monitor. Read the extra row from left to right.
-
-**1:16–1:47 · Full-screen insert**
-
-[Load test-decision-cases-result.png](../../../assets/illustrations/office-video/test-decision-cases-result.png) as @image1.
-
-Cut to @image1 full screen. Mark the extra row while discussing a possible failure.
-
-## Episode 496 · [Would one short caption count as two mistakes?](496-one-word-change.md)
-
-**0:44–1:21 · Office display**
-
-[Load test-one-word-change-desk.png](../../../assets/illustrations/office-video/test-one-word-change-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to lobby on the left.
-
-**1:21–1:48 · Full-screen insert**
-
-[Load test-one-word-change-result.png](../../../assets/illustrations/office-video/test-one-word-change-result.png) as @image1.
-
-Cut to @image1 full screen. Pause on the final 1.
-
-## Episode 497 · [Can I test two different photos with the same caption?](497-two-entrance-test.md)
-
-**0:35–1:17 · Office display**
-
-[Load test-two-entrance-test-desk.png](../../../assets/illustrations/office-video/test-two-entrance-test-desk.png) as @image1.
-
-Show @image1 on the office monitor. Let Sara show the numbers on the backs.
-
-**1:17–1:44 · Full-screen insert**
-
-[Load test-two-entrance-test-result.png](../../../assets/illustrations/office-video/test-two-entrance-test-result.png) as @image1.
-
-Cut to @image1 full screen. Cover the last row until Sara answers.
-
-## Episode 498 · [What should stay the same when two photographs change places?](498-turn-the-pair.md)
-
-**0:35–1:05 · Office display**
-
-[Load test-turn-the-pair-desk.png](../../../assets/illustrations/office-video/test-turn-the-pair-desk.png) as @image1.
-
-Show @image1 on the office monitor. Follow photo 44 into the first place on the right.
-
-**1:05–1:35 · Full-screen insert**
-
-[Load test-turn-the-pair-result.png](../../../assets/illustrations/office-video/test-turn-the-pair-result.png) as @image1.
-
-Cut to @image1 full screen. Read the two questions before the answers.
-
-## Episode 499 · [Did the reader keep the old list when it refused the new one?](499-refuse-and-keep.md)
-
-**0:35–1:09 · Office display**
-
-[Load test-refuse-and-keep-desk.png](../../../assets/illustrations/office-video/test-refuse-and-keep-desk.png) as @image1.
-
-Show @image1 on the office monitor. Show two physical sheets before the replacement.
-
-**1:09–1:47 · Full-screen insert**
-
-[Load test-refuse-and-keep-result.png](../../../assets/illustrations/office-video/test-refuse-and-keep-result.png) as @image1.
-
-Cut to @image1 full screen. Pause on the reason before reading the line.
-
-## Episode 500 · [Can I check all the printer’s replies with one command?](500-caption-checks.md)
-
-**0:39–1:09 · Office display**
-
-[Load test-caption-checks-desk.png](../../../assets/illustrations/office-video/test-caption-checks-desk.png) as @image1.
-
-Show @image1 on the office monitor. Pause at the last value on the third row.
-
-**1:09–1:47 · Full-screen insert**
-
-[Load test-caption-checks-result.png](../../../assets/illustrations/office-video/test-caption-checks-result.png) as @image1.
-
-Cut to @image1 full screen. Point at returned-labels.csv as Adam asks about printing.
-
-## Episode 501 · [Which line do you want me to change?](501-which-line.md)
-
-**0:37–1:15 · Office display**
-
-[Load line-which-line-desk.png](../../../assets/illustrations/office-video/line-which-line-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move down both lists together. Stop at photo 44.
-
-**1:15–1:53 · Full-screen insert**
-
-[Load line-which-line-result.png](../../../assets/illustrations/office-video/line-which-line-result.png) as @image1.
-
-Cut to @image1 full screen. Zoom in on the 4 in the margin and the 44 in the text.
-
-## Episode 502 · [Can we read both files without touching the originals?](502-open-the-pair.md)
-
-**0:37–1:14 · Office display**
-
-[Load line-open-the-pair-desk.png](../../../assets/illustrations/office-video/line-open-the-pair-desk.png) as @image1.
-
-Show @image1 on the office monitor. Keep a pointer on the first line of each file.
-
-**1:14–1:51 · Full-screen insert**
-
-[Load line-open-the-pair-result.png](../../../assets/illustrations/office-video/line-open-the-pair-result.png) as @image1.
-
-Cut to @image1 full screen. Cover the second file before following the error path.
-
-## Episode 503 · [Why is there a gap after the heading?](503-read-the-heading.md)
-
-**0:36–1:22 · Office display**
-
-[Load line-read-the-heading-desk.png](../../../assets/illustrations/office-video/line-read-the-heading-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to square nine on each line.
-
-**1:22–1:50 · Full-screen insert**
-
-[Load line-read-the-heading-result.png](../../../assets/illustrations/office-video/line-read-the-heading-result.png) as @image1.
-
-Cut to @image1 full screen. Pause on both lengths so Adam can count again.
-
-## Episode 504 · [Can one line take two reads?](504-half-a-heading.md)
-
-**0:35–1:12 · Office display**
-
-[Load line-half-a-heading-desk.png](../../../assets/illustrations/office-video/line-half-a-heading-desk.png) as @image1.
-
-Show @image1 on the office monitor. Read the five tiles before the first NUL.
-
-**1:12–1:41 · Full-screen insert**
-
-[Load line-half-a-heading-result.png](../../../assets/illustrations/office-video/line-half-a-heading-result.png) as @image1.
-
-Cut to @image1 full screen. Bring both halves together before showing the LF result.
-
-## Episode 505 · [When is it safe to count another line?](505-count-whole-lines.md)
-
-**0:41–1:25 · Office display**
-
-[Load line-count-whole-lines-desk.png](../../../assets/illustrations/office-video/line-count-whole-lines-desk.png) as @image1.
-
-Show @image1 on the office monitor. Pause on ROW_OK and then show the other three.
-
-**1:25–1:57 · Full-screen insert**
-
-[Load line-count-whole-lines-result.png](../../../assets/illustrations/office-video/line-count-whole-lines-result.png) as @image1.
-
-Cut to @image1 full screen. Zoom in on the editor margin alongside Lift lobby.
-
-## Episode 506 · [How do I keep my place in both files?](506-read-in-pairs.md)
-
-**0:32–1:06 · Office display**
-
-[Load line-read-in-pairs-desk.png](../../../assets/illustrations/office-video/line-read-in-pairs-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace both reads before the comparison.
-
-**1:06–1:48 · Full-screen insert**
-
-[Load line-read-in-pairs-result.png](../../../assets/illustrations/office-video/line-read-in-pairs-result.png) as @image1.
-
-Cut to @image1 full screen. Look for spaces after the comma.
-
-## Episode 507 · [Which line should I read back to the printer?](507-first-changed-line.md)
-
-**0:36–1:02 · Office display**
-
-[Load line-first-changed-line-desk.png](../../../assets/illustrations/office-video/line-first-changed-line-desk.png) as @image1.
-
-Show @image1 on the office monitor. Follow the first three matches. Stop at four.
-
-**1:02–1:48 · Full-screen insert**
-
-[Load line-first-changed-line-result.png](../../../assets/illustrations/office-video/line-first-changed-line-result.png) as @image1.
-
-Cut to @image1 full screen. Pause at the closing bracket after Lift.
-
-## Episode 508 · [Why did the program miss the last photograph?](508-a-shorter-copy.md)
-
-**0:33–1:19 · Office display**
-
-[Load line-a-shorter-copy-desk.png](../../../assets/illustrations/office-video/line-a-shorter-copy-desk.png) as @image1.
-
-Show @image1 on the office monitor. Keep the left sheet visible as the right one ends.
-
-**1:19–1:51 · Full-screen insert**
-
-[Load line-a-shorter-copy-result.png](../../../assets/illustrations/office-video/line-a-shorter-copy-result.png) as @image1.
-
-Cut to @image1 full screen. Point to ROW_OK when Adam names the longer file.
-
-## Episode 509 · [Is a blank line the end of the file?](509-an-empty-line.md)
-
-**0:31–1:06 · Office display**
-
-[Load line-an-empty-line-desk.png](../../../assets/illustrations/office-video/line-an-empty-line-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move the cursor from line three to four.
-
-**1:06–1:36 · Full-screen insert**
-
-[Load line-an-empty-line-result.png](../../../assets/illustrations/office-video/line-an-empty-line-result.png) as @image1.
-
-Cut to @image1 full screen. Pause on line four so the continuation is visible.
-
-## Episode 510 · [Can we give each outcome a name?](510-paired-read-results.md)
-
-**0:39–1:11 · Office display**
-
-[Load line-paired-read-results-desk.png](../../../assets/illustrations/office-video/line-paired-read-results-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the last row until both files have ended.
-
-**1:11–1:51 · Full-screen insert**
-
-[Load line-paired-read-results-result.png](../../../assets/illustrations/office-video/line-paired-read-results-result.png) as @image1.
-
-Cut to @image1 full screen. Read the final line as well as the highlighted one.
-
-## Episode 511 · [Where exactly does Lift become Left?](511-point-to-the-column.md)
-
-**0:31–1:06 · Office display**
-
-[Load line-point-to-the-column-desk.png](../../../assets/illustrations/office-video/line-point-to-the-column-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the highlighted tiles until Adam has counted from the start.
-
-**1:06–1:38 · Full-screen insert**
-
-[Load line-point-to-the-column-result.png](../../../assets/illustrations/office-video/line-point-to-the-column-result.png) as @image1.
-
-Cut to @image1 full screen. Zoom from column five to index four.
-
-## Episode 512 · [Why do both captions look the same?](512-a-space-apart.md)
-
-**0:37–1:23 · Office display**
-
-[Load line-a-space-apart-desk.png](../../../assets/illustrations/office-video/line-a-space-apart-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace the two spaces before the lower-case l.
-
-**1:23–1:54 · Full-screen insert**
-
-[Load line-a-space-apart-result.png](../../../assets/illustrations/office-video/line-a-space-apart-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on Space after reading the position.
-
-## Episode 513 · [What can I print when one line runs out?](513-a-line-ends.md)
-
-**0:31–1:20 · Office display**
-
-[Load line-a-line-ends-desk.png](../../../assets/illustrations/office-video/line-a-line-ends-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to NUL without adding a digit to the paper.
-
-**1:20–1:52 · Full-screen insert**
-
-[Load line-a-line-ends-result.png](../../../assets/illustrations/office-video/line-a-line-ends-result.png) as @image1.
-
-Cut to @image1 full screen. Uncover the two copies of the ramp caption.
-
-## Episode 514 · [Did somebody really change three captions?](514-out-of-step.md)
-
-**0:32–1:17 · Office display**
-
-[Load line-out-of-step-desk.png](../../../assets/illustrations/office-video/line-out-of-step-desk.png) as @image1.
-
-Show @image1 on the office monitor. Follow 30,Lift diagonally from left to right.
-
-**1:17–1:49 · Full-screen insert**
-
-[Load line-out-of-step-result.png](../../../assets/illustrations/office-video/line-out-of-step-result.png) as @image1.
-
-Cut to @image1 full screen. Keep line six visible while Adam points out line five.
-
-## Episode 515 · [Which file couldn’t you read?](515-which-input.md)
-
-**0:34–1:06 · Office display**
-
-[Load line-which-input-desk.png](../../../assets/illustrations/office-video/line-which-input-desk.png) as @image1.
-
-Show @image1 on the office monitor. Read the filename above each result.
-
-**1:06–1:46 · Full-screen insert**
-
-[Load line-which-input-result.png](../../../assets/illustrations/office-video/line-which-input-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on the filename while Islam changes windows.
-
-## Episode 516 · [Can I check the next copy without changing the program?](516-compare-lines.md)
-
-**0:35–1:10 · Office display**
-
-[Load line-compare-lines-desk.png](../../../assets/illustrations/office-video/line-compare-lines-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the last argument as Islam changes the copy.
-
-**1:10–1:45 · Full-screen insert**
-
-[Load line-compare-lines-result.png](../../../assets/illustrations/office-video/line-compare-lines-result.png) as @image1.
-
-Cut to @image1 full screen. Show both filenames while Islam reads the two captions.
-
-## Episode 517 · [Why did the comparison stop at the entrance?](517-beyond-sixteen.md)
-
-**0:32–1:02 · Office display**
-
-[Load proofs-beyond-sixteen-desk.png](../../../assets/illustrations/office-video/proofs-beyond-sixteen-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the right panel before Islam counts.
-
-**1:02–1:48 · Full-screen insert**
-
-[Load proofs-beyond-sixteen-result.png](../../../assets/illustrations/office-video/proofs-beyond-sixteen-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on the last two results together.
-
-## Episode 518 · [How can I read a line that won’t fit?](518-one-byte-forward.md)
-
-**0:33–1:03 · Office display**
-
-[Load proofs-one-byte-forward-desk.png](../../../assets/illustrations/office-video/proofs-one-byte-forward-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the ninth tile in each row.
-
-**1:03–1:51 · Full-screen insert**
-
-[Load proofs-one-byte-forward-result.png](../../../assets/illustrations/office-video/proofs-one-byte-forward-result.png) as @image1.
-
-Cut to @image1 full screen. Move the pointer to the 8 and then to the comma.
-
-## Episode 519 · [Where do I start counting again?](519-count-the-caption.md)
-
-**0:38–1:12 · Office display**
-
-[Load proofs-count-the-caption-desk.png](../../../assets/illustrations/office-video/proofs-count-the-caption-desk.png) as @image1.
-
-Show @image1 on the office monitor. Trace the two possible endings into the box on the right.
-
-**1:12–1:52 · Full-screen insert**
-
-[Load proofs-count-the-caption-result.png](../../../assets/illustrations/office-video/proofs-count-the-caption-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on 21 while Sara checks the spaces.
-
-## Episode 520 · [Which caption needs the most room?](520-widest-print.md)
-
-**0:28–1:02 · Office display**
-
-[Load proofs-widest-print-desk.png](../../../assets/illustrations/office-video/proofs-widest-print-desk.png) as @image1.
-
-Show @image1 on the office monitor. Align the two thirties and point at the earlier one.
-
-**1:02–1:50 · Full-screen insert**
-
-[Load proofs-widest-print-result.png](../../../assets/illustrations/office-video/proofs-widest-print-result.png) as @image1.
-
-Cut to @image1 full screen. Pause over the extra equals sign.
-
-## Episode 521 · [Can you show me just column seventeen?](521-column-on-demand.md)
-
-**0:36–1:22 · Office display**
-
-[Load proofs-column-on-demand-desk.png](../../../assets/illustrations/office-video/proofs-column-on-demand-desk.png) as @image1.
-
-Show @image1 on the office monitor. Put the cursor at the start of line two.
-
-**1:22–1:53 · Full-screen insert**
-
-[Load proofs-column-on-demand-result.png](../../../assets/illustrations/office-video/proofs-column-on-demand-result.png) as @image1.
-
-Cut to @image1 full screen. Reveal the three results in order.
-
-## Episode 522 · [Did the printer use the same letter?](522-two-long-captions.md)
-
-**0:32–1:02 · Office display**
-
-[Load proofs-two-long-captions-desk.png](../../../assets/illustrations/office-video/proofs-two-long-captions-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to both letters at position 17.
-
-**1:02–1:51 · Full-screen insert**
-
-[Load proofs-two-long-captions-result.png](../../../assets/illustrations/office-video/proofs-two-long-captions-result.png) as @image1.
-
-Cut to @image1 full screen. Leave the result up as Sara changes a second letter.
-
-## Episode 523 · [What happened to the start of the next line?](523-hold-the-short-side.md)
-
-**0:33–1:05 · Office display**
-
-[Load proofs-hold-the-short-side-desk.png](../../../assets/illustrations/office-video/proofs-hold-the-short-side-desk.png) as @image1.
-
-Show @image1 on the office monitor. Keep the pointer still on the right as the left advances.
-
-**1:05–1:51 · Full-screen insert**
-
-[Load proofs-hold-the-short-side-result.png](../../../assets/illustrations/office-video/proofs-hold-the-short-side-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the agreement below the changed caption.
-
-## Episode 524 · [Are there any more pictures on the second sheet?](524-two-more-prints.md)
-
-**0:31–1:06 · Office display**
-
-[Load proofs-two-more-prints-desk.png](../../../assets/illustrations/office-video/proofs-two-more-prints-desk.png) as @image1.
-
-Show @image1 on the office monitor. Uncover the luggage room only after line 6 has been read.
-
-**1:06–1:56 · Full-screen insert**
-
-[Load proofs-two-more-prints-result.png](../../../assets/illustrations/office-video/proofs-two-more-prints-result.png) as @image1.
-
-Cut to @image1 full screen. Pause when both readers have finished.
-
-## Episode 525 · [Can a line finish without a newline?](525-last-letter.md)
-
-**0:35–1:19 · Office display**
-
-[Load proofs-last-letter-desk.png](../../../assets/illustrations/office-video/proofs-last-letter-desk.png) as @image1.
-
-Show @image1 on the office monitor. Pause on the t before showing the extra LF.
-
-**1:19–1:47 · Full-screen insert**
-
-[Load proofs-last-letter-result.png](../../../assets/illustrations/office-video/proofs-last-letter-result.png) as @image1.
-
-Cut to @image1 full screen. Point out the single last label in the first result.
-
-## Episode 526 · [Should I report a missing newline?](526-ending-policy.md)
-
-**0:35–1:24 · Office display**
-
-[Load proofs-ending-policy-desk.png](../../../assets/illustrations/office-video/proofs-ending-policy-desk.png) as @image1.
-
-Show @image1 on the office monitor. Slide the number up to the t, then down a line.
-
-**1:24–1:49 · Full-screen insert**
-
-[Load proofs-ending-policy-result.png](../../../assets/illustrations/office-video/proofs-ending-policy-result.png) as @image1.
-
-Cut to @image1 full screen. Underline position five immediately after the t.
-
-## Episode 527 · [How many lines shall I ask them to check?](527-all-corrections.md)
-
-**0:36–1:22 · Office display**
-
-[Load proofs-all-corrections-desk.png](../../../assets/illustrations/office-video/proofs-all-corrections-desk.png) as @image1.
-
-Show @image1 on the office monitor. Circle the line number beside the shorter caption.
-
-**1:22–1:55 · Full-screen insert**
-
-[Load proofs-all-corrections-result.png](../../../assets/illustrations/office-video/proofs-all-corrections-result.png) as @image1.
-
-Cut to @image1 full screen. Point to 3 before showing the whole line of output.
-
-## Episode 528 · [Can I take a list of corrections to the printer?](528-review-lines.md)
-
-**0:32–1:16 · Office display**
-
-[Load proofs-review-lines-desk.png](../../../assets/illustrations/office-video/proofs-review-lines-desk.png) as @image1.
-
-Show @image1 on the office monitor. Zoom in as Islam types the last filename.
-
-**1:16–1:53 · Full-screen insert**
-
-[Load proofs-review-lines-result.png](../../../assets/illustrations/office-video/proofs-review-lines-result.png) as @image1.
-
-Cut to @image1 full screen. Pause at Copy only before reading the totals.
-
-## Episode 529 · [How can a difference be a pass?](529-expected-change.md)
-
-**0:33–1:14 · Office display**
-
-[Load checks-expected-change-desk.png](../../../assets/illustrations/office-video/checks-expected-change-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the prediction while Adam reads both signs.
-
-**1:14–1:50 · Full-screen insert**
-
-[Load checks-expected-change-result.png](../../../assets/illustrations/office-video/checks-expected-change-result.png) as @image1.
-
-Cut to @image1 full screen. Uncover PASS only after Adam reads the first reply.
-
-## Episode 530 · [What if the program points at the wrong letter?](530-check-the-column.md)
-
-**0:28–1:19 · Office display**
-
-[Load checks-check-the-column-desk.png](../../../assets/illustrations/office-video/checks-check-the-column-desk.png) as @image1.
-
-Show @image1 on the office monitor. Leave the pencil under the i and e.
-
-**1:19–1:51 · Full-screen insert**
-
-[Load checks-check-the-column-result.png](../../../assets/illustrations/office-video/checks-check-the-column-result.png) as @image1.
-
-Cut to @image1 full screen. Show this insert when Sammy deliberately enters four.
-
-## Episode 531 · [Is a blank line the same as an empty file?](531-blank-against-empty.md)
-
-**0:36–1:30 · Office display**
-
-[Load checks-blank-against-empty-desk.png](../../../assets/illustrations/office-video/checks-blank-against-empty-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to the single LF on the right.
-
-**1:30–2:00 · Full-screen insert**
-
-[Load checks-blank-against-empty-result.png](../../../assets/illustrations/office-video/checks-blank-against-empty-result.png) as @image1.
-
-Cut to @image1 full screen. Cover the second answer until Islam asks for it.
-
-## Episode 532 · [Will the next photograph still match?](532-after-the-gap.md)
-
-**0:37–1:09 · Office display**
-
-[Load checks-after-the-gap-desk.png](../../../assets/illustrations/office-video/checks-after-the-gap-desk.png) as @image1.
-
-Show @image1 on the office monitor. Follow the row for the ramp from left to right.
-
-**1:09–1:42 · Full-screen insert**
-
-[Load checks-after-the-gap-result.png](../../../assets/illustrations/office-video/checks-after-the-gap-result.png) as @image1.
-
-Cut to @image1 full screen. Show the exercise result as Adam spots the change.
-
-## Episode 533 · [Do I have to write that loop every time?](533-proof-expectations.md)
-
-**0:50–1:20 · Office display**
-
-[Load checks-proof-expectations-desk.png](../../../assets/illustrations/office-video/checks-proof-expectations-desk.png) as @image1.
-
-Show @image1 on the office monitor. Count the two digits and comma with Sara.
-
-**1:20–1:56 · Full-screen insert**
-
-[Load checks-proof-expectations-result.png](../../../assets/illustrations/office-video/checks-proof-expectations-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the extra question below the three predictions.
-
-## Episode 534 · [What changes if I swap the files?](534-reverse-the-proof.md)
-
-**0:34–1:16 · Office display**
-
-[Load checks-reverse-the-proof-desk.png](../../../assets/illustrations/office-video/checks-reverse-the-proof-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move the extra Hall entry from right to left.
-
-**1:16–1:53 · Full-screen insert**
-
-[Load checks-reverse-the-proof-result.png](../../../assets/illustrations/office-video/checks-reverse-the-proof-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the two sides as Islam reads them.
-
-## Episode 535 · [Why did the text line up in one editor and move in another?](535-tab-at-the-desk.md)
-
-**0:37–1:27 · Office display**
-
-[Load checks-tab-at-the-desk-desk.png](../../../assets/illustrations/office-video/checks-tab-at-the-desk-desk.png) as @image1.
-
-Show @image1 on the office monitor. Highlight tile seven as the cursor moves.
-
-**1:27–2:00 · Full-screen insert**
-
-[Load checks-tab-at-the-desk-result.png](../../../assets/illustrations/office-video/checks-tab-at-the-desk-result.png) as @image1.
-
-Cut to @image1 full screen. Show why the second space now matters.
-
-## Episode 536 · [Where did the rest of the sign go?](536-inside-the-string.md)
-
-**0:40–1:15 · Office display**
-
-[Load checks-inside-the-string-desk.png](../../../assets/illustrations/office-video/checks-inside-the-string-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold on slot four before pointing to slot seven.
-
-**1:15–1:57 · Full-screen insert**
-
-[Load checks-inside-the-string-result.png](../../../assets/illustrations/office-video/checks-inside-the-string-result.png) as @image1.
-
-Cut to @image1 full screen. Frame the two sizes while Sara explains her choice.
-
-## Episode 537 · [If we have found the mistake, why keep reading?](537-read-past-a-change.md)
-
-**0:33–1:09 · Office display**
-
-[Load checks-read-past-a-change-desk.png](../../../assets/illustrations/office-video/checks-read-past-a-change-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move from the first letter to the last tile.
-
-**1:09–1:53 · Full-screen insert**
-
-[Load checks-read-past-a-change-result.png](../../../assets/illustrations/office-video/checks-read-past-a-change-result.png) as @image1.
-
-Cut to @image1 full screen. Switch to the second result after the line feed is restored.
-
-## Episode 538 · [How can I test a long line without typing it?](538-far-column.md)
-
-**0:32–1:06 · Office display**
-
-[Load checks-far-column-desk.png](../../../assets/illustrations/office-video/checks-far-column-desk.png) as @image1.
-
-Show @image1 on the office monitor. Walk along the six tiles before changing the size.
-
-**1:06–1:56 · Full-screen insert**
-
-[Load checks-far-column-result.png](../../../assets/illustrations/office-video/checks-far-column-result.png) as @image1.
-
-Cut to @image1 full screen. Pause after the first two numbers for a prediction.
-
-## Episode 539 · [Can I keep the rule for line endings in one place?](539-endings-table.md)
-
-**0:45–1:17 · Office display**
-
-[Load checks-endings-table-desk.png](../../../assets/illustrations/office-video/checks-endings-table-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover the right column until Islam chooses the messages.
-
-**1:17–1:48 · Full-screen insert**
-
-[Load checks-endings-table-result.png](../../../assets/illustrations/office-video/checks-endings-table-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the third result before the last pass.
-
-## Episode 540 · [Which checks should I keep for the next change?](540-proof-suite.md)
-
-**0:45–1:19 · Office display**
-
-[Load checks-proof-suite-desk.png](../../../assets/illustrations/office-video/checks-proof-suite-desk.png) as @image1.
-
-Show @image1 on the office monitor. Keep Adam’s check in view when he recognises it.
-
-**1:19–1:53 · Full-screen insert**
-
-[Load checks-proof-suite-result.png](../../../assets/illustrations/office-video/checks-proof-suite-result.png) as @image1.
-
-Cut to @image1 full screen. Leave space for Sara to draw the extra character.
-
-## Episode 541 · [Why are three lines marked when I added only one?](541-one-extra-stop.md)
-
-**0:53–1:25 · Office display**
-
-[Load walk-one-extra-stop-desk.png](../../../assets/illustrations/office-video/walk-one-extra-stop-desk.png) as @image1.
-
-Show @image1 on the office monitor. Start at East and follow each route down the screen.
-
-**1:25–1:52 · Full-screen insert**
-
-[Load walk-one-extra-stop-result.png](../../../assets/illustrations/office-video/walk-one-extra-stop-result.png) as @image1.
-
-Cut to @image1 full screen. Cover Desk and read the surviving words in order.
-
-## Episode 542 · [How much of the old walk can we keep at the start?](542-front-agreement.md)
-
-**0:36–1:11 · Office display**
-
-[Load walk-front-agreement-desk.png](../../../assets/illustrations/office-video/walk-front-agreement-desk.png) as @image1.
-
-Show @image1 on the office monitor. Put a mark beside East only.
-
-**1:11–1:53 · Full-screen insert**
-
-[Load walk-front-agreement-result.png](../../../assets/illustrations/office-video/walk-front-agreement-result.png) as @image1.
-
-Cut to @image1 full screen. Move from array index 1 to printed line 2.
-
-## Episode 543 · [Do the last two signs still belong together?](543-back-agreement.md)
-
-**0:33–1:21 · Office display**
-
-[Load walk-back-agreement-desk.png](../../../assets/illustrations/office-video/walk-back-agreement-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move the ruler from the bottom pair to the lift.
-
-**1:21–1:54 · Full-screen insert**
-
-[Load walk-back-agreement-result.png](../../../assets/illustrations/office-video/walk-back-agreement-result.png) as @image1.
-
-Cut to @image1 full screen. Pause at the first disagreement working upwards.
-
-## Episode 544 · [Can one extra stop explain the whole report?](544-between-the-matches.md)
-
-**0:49–1:22 · Office display**
-
-[Load walk-between-the-matches-desk.png](../../../assets/illustrations/office-video/walk-between-the-matches-desk.png) as @image1.
-
-Show @image1 on the office monitor. Hold the two lists level with the gap opposite Desk.
-
-**1:22–1:49 · Full-screen insert**
-
-[Load walk-between-the-matches-result.png](../../../assets/illustrations/office-video/walk-between-the-matches-result.png) as @image1.
-
-Cut to @image1 full screen. Reveal the printed line only after the two counts agree.
-
-## Episode 545 · [Which of the two Lift lines was added?](545-which-lift.md)
-
-**0:31–0:59 · Office display**
-
-[Load walk-which-lift-desk.png](../../../assets/illustrations/office-video/walk-which-lift-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move the pointer to the two alternative Lift rows.
-
-**0:59–1:47 · Full-screen insert**
-
-[Load walk-which-lift-result.png](../../../assets/illustrations/office-video/walk-which-lift-result.png) as @image1.
-
-Cut to @image1 full screen. Show the pair together when Sara draws the bracket.
-
-## Episode 546 · [Why has the answer moved down a line?](546-load-the-walk.md)
-
-**0:30–1:01 · Office display**
-
-[Load walk-load-the-walk-desk.png](../../../assets/illustrations/office-video/walk-load-the-walk-desk.png) as @image1.
-
-Show @image1 on the office monitor. Move from the first line to the number beside Desk.
-
-**1:01–1:44 · Full-screen insert**
-
-[Load walk-load-the-walk-result.png](../../../assets/illustrations/office-video/walk-load-the-walk-result.png) as @image1.
-
-Cut to @image1 full screen. Hold on the counts as Sammy checks the file size.
-
-## Episode 547 · [How do we test a gap at the very beginning?](547-check-gap-positions.md)
-
-**0:41–1:16 · Office display**
-
-[Load walk-check-gap-positions-desk.png](../../../assets/illustrations/office-video/walk-check-gap-positions-desk.png) as @image1.
-
-Show @image1 on the office monitor. Cover Lift to make the sheets agree.
-
-**1:16–1:53 · Full-screen insert**
-
-[Load walk-check-gap-positions-result.png](../../../assets/illustrations/office-video/walk-check-gap-positions-result.png) as @image1.
-
-Cut to @image1 full screen. Point to the two ends of the repeat range.
-
-## Episode 548 · [Can I give the printer just one line to check?](548-locate-gap.md)
-
-**0:26–1:15 · Office display**
-
-[Load walk-locate-gap-desk.png](../../../assets/illustrations/office-video/walk-locate-gap-desk.png) as @image1.
-
-Show @image1 on the office monitor. Point to 3 before reading the photo number.
-
-**1:15–1:44 · Full-screen insert**
-
-[Load walk-locate-gap-result.png](../../../assets/illustrations/office-video/walk-locate-gap-result.png) as @image1.
-
-Cut to @image1 full screen. Leave the three choices visible while Islam decides.
+**1:15–2:20** [Load Read the unique result](../../../assets/illustrations/c-workshop/score-series/extra-row-08-result.svg) as @image1. Point to the distinction between row three and lesson 43.
 
 ## Episode 549 · [Which PowerShell do I open?](549-open-powershell.md)
 
-**0:26–1:05 · Windows Search showing two PowerShell choices**
+**0:25–1:15 · The two PowerShell entries**
 
-[Load windows-search-powershell-choices-update38.jpeg](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg) as @image1.
+[Load windows-search-powershell-choices-update38.jpeg](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg) as @image1. Point to the two names in Windows Search. Open PowerShell and wait for the prompt.
 
-Zoom to @image1. Islam points out the word Windows in the first result.
+**1:15–2:20 · The version table**
 
-**1:05–1:52 · PowerShell displays the version columns**
+[Load windows-powershell-version.png](../../../assets/screenshots/windows-powershell-version.png) as @image1. Read Major, Minor and Patch across one row. Switch to the live terminal for the last command.
 
-[Load windows-powershell-version.png](../../../assets/screenshots/windows-powershell-version.png) as @image1.
+## Episode 550 · [Does this message mean GCC is missing?](550-find-gcc.md)
 
-Sammy changes @image1 to the version screenshot. Hold on the first three columns.
+**0:25–1:15 · PowerShell cannot find gcc**
 
-## Episode 550 · [I installed GCC yesterday. Where has it gone?](550-find-gcc.md)
+[Load windows-gcc-not-found.png](../../../assets/screenshots/windows-gcc-not-found.png) as @image1. Underline the first red line. Type the file check in the same window and pause for the result.
 
-**0:25–1:15 · PowerShell cannot recognise gcc**
+**1:15–2:20 · The UCRT64 compiler and its version**
 
-[Load windows-gcc-not-found.png](../../../assets/screenshots/windows-gcc-not-found.png) as @image1.
+[Load windows-gcc-found.png](../../../assets/screenshots/windows-gcc-found.png) as @image1. Trace the folder in Path to the Source column and then to GCC’s own version line.
 
-Put the error screenshot on @image1. Point to gcc, then pause on the first line.
+## Episode 551 · [Where do I install GCC?](551-install-gcc.md)
 
-**1:15–1:51 · PowerShell finds UCRT64 GCC and prints the compiler version**
+**0:25–1:15 · A folder can exist without gcc.exe**
 
-[Load windows-gcc-found.png](../../../assets/screenshots/windows-gcc-found.png) as @image1.
+[Load missing-compiler.png](../../../assets/illustrations/first-programs/missing-compiler.png) as @image1. Compare the file check with the folder check. Open MSYS2 UCRT64 from Start.
 
-Replace @image1 with the successful screenshot. Sammy follows the first command with his finger, then points to Source.
+**1:15–2:20 · Bash and PowerShell side by side**
 
-## Episode 551 · [Why does the command work in only one window?](551-install-gcc.md)
+[Load two-shells.png](../../../assets/illustrations/first-programs/two-shells.png) as @image1. Hold on the UCRT64 prompt during installation. Switch back to PowerShell for the file check.
 
-**0:31–1:20 · Separate jobs for UCRT64 and PowerShell**
+## Episode 552 · [Which copy of hello.c will GCC read?](552-save-hello.md)
 
-[Load two-shells.png](../../../assets/illustrations/first-programs/two-shells.png) as @image1.
+**0:25–1:15 · The saved C source**
 
-Show the two columns on @image1. Sara traces the left column first.
+[Load saved-source.png](../../../assets/illustrations/first-programs/saved-source.png) as @image1. Read hello.c in PowerShell. Point to the punctuation inside the quotes in the call to puts.
 
-**1:20–1:50 · A PowerShell check for the exact compiler file**
+**1:15–2:20 · The editor and the file on disk**
 
-[Load check-gcc-file.png](../../../assets/illustrations/first-programs/check-gcc-file.png) as @image1.
+[Load before-save.svg](../../../assets/illustrations/first-programs/before-save.svg) as @image1. Compare the last character of the two strings. Save and repeat Get-Content in the live window.
 
-Change @image1 to the PowerShell mock-up. Point at the full filename and hold on True.
+## Episode 553 · [I saved hello.c. Why hasn’t the output changed?](553-build-run.md)
 
-## Episode 552 · [Why can’t the compiler see what I just typed?](552-save-hello.md)
+**0:25–1:15 · The first successful build**
 
-**0:27–1:05 · The empty editing area in Visual Studio Code**
+[Load compiled-hello.png](../../../assets/illustrations/first-programs/compiled-hello.png) as @image1. Show the input and output filenames. Run the program and pause on the exclamation mark.
 
-[Load c-average-empty-editor.png](../../../assets/screenshots/c-average-empty-editor.png) as @image1.
+**1:15–2:20 · Two programs built from hello.c**
 
-Use @image1 to point to the file tab in the earlier editor example, then return to Islam’s hello.c tab.
+[Load two-hello-programs.svg](../../../assets/illustrations/first-programs/two-hello-programs.svg) as @image1. Run each successful build once. Freeze the two output lines together.
 
-**1:05–1:54 · Get-Content displays the saved greeting**
+## Episode 554 · [Why is GCC pointing at return?](554-compiler-messages.md)
 
-[Load saved-source.png](../../../assets/illustrations/first-programs/saved-source.png) as @image1.
+**0:25–1:15 · The first compiler diagnostic**
 
-Show the saved source on @image1. Hold on the line containing puts.
+[Load syntax-error.png](../../../assets/illustrations/first-programs/syntax-error.png) as @image1. Show the copy named practice.c. Trace back one line from return to the missing semicolon.
 
-## Episode 553 · [I saved the new greeting. Why am I seeing the old one?](553-build-run.md)
+**1:15–2:20 · A check and a full build**
 
-**0:29–1:11 · A source file containing the original greeting**
+[Load syntax-or-build.png](../../../assets/illustrations/first-programs/syntax-or-build.png) as @image1. Point to each exit status before revealing whether trial.exe exists.
 
-[Load saved-source.png](../../../assets/illustrations/first-programs/saved-source.png) as @image1.
+## Episode 555 · [How does GCC find GTK 4?](555-prepare-gtk.md)
 
-Show the original listing on @image1. Point out the line that Islam changed on her own machine.
+**0:25–1:15 · The two UCRT64 applications**
 
-**1:11–1:46 · A successful compile followed by a separate run**
+[Load tools-together.png](../../../assets/illustrations/first-programs/tools-together.png) as @image1. Read the containing folders, then show the GTK version in PowerShell.
 
-[Load compiled-hello.png](../../../assets/illustrations/first-programs/compiled-hello.png) as @image1.
+**1:15–2:20 · Check the programs before the package**
 
-Show the original build on @image1. Trace from hello.c to the name after the output option.
-
-## Episode 554 · [Why is GCC pointing at a line that looks right?](554-compiler-messages.md)
-
-**0:26–1:05 · GCC reports a missing semicolon near return**
-
-[Load syntax-error.png](../../../assets/illustrations/first-programs/syntax-error.png) as @image1.
-
-Zoom to @image1. Hold the compiler message long enough for Adam to read it.
-
-**1:05–1:42 · The complete puts instruction with its semicolon**
-
-[Load saved-source.png](../../../assets/illustrations/first-programs/saved-source.png) as @image1.
-
-Switch @image1 to the complete saved file. Point to the mark immediately after the closing parenthesis.
-
-## Episode 555 · [If GCC already works, why do we need another tool?](555-prepare-gtk.md)
-
-**0:28–1:13 · A terminal greeting produced by the first C program**
-
-[Load compiled-hello.png](../../../assets/illustrations/first-programs/compiled-hello.png) as @image1.
-
-Show the terminal on @image1. Point to the one line produced by the program.
-
-**1:13–1:50 · GCC and pkg-config share a UCRT64 folder**
-
-[Load tools-together.png](../../../assets/illustrations/first-programs/tools-together.png) as @image1.
-
-Switch @image1 to the two tool locations. Sara follows the paths from the drive letter to bin.
+[Load gtk-which-tool.png](../../../assets/illustrations/first-programs/gtk-which-tool.png) as @image1. Follow each check down the screen, then type the GLib version check in the same window.
 
 ## Episode 556 · [Who calls the function when I click Continue?](556-visitor-window.md)
 
-**0:30–1:16 · The GTK window opens with the label Ready and a Continue button.**
+**0:25–1:15 · The initial label and button**
 
-[Load hello-wait.png](../../../assets/illustrations/c-arguments/hello-wait.png) as @image1.
+[Load hello-wait.png](../../../assets/illustrations/c-arguments/hello-wait.png) as @image1. Point to Ready. Hold the pointer above Continue without clicking. Highlight the connection in the source.
 
-The window is waiting for input. The button is available.
+**1:15–2:20 · The label after the click**
 
-**1:16–2:12 · The callback replaces Ready with Hello, World! and dims the Continue button.**
-
-[Load hello-click.png](../../../assets/illustrations/c-arguments/hello-click.png) as @image1.
-
-The same window now displays the greeting. The button is unavailable.
-
-<!-- Connect the clicked signal to a visible change of state. Retain the earlier greeting in source for comparison.
-## Episode 556 · [Who calls the function when I click Continue?](556-visitor-window.md)
-
-**0:28–1:06 · Visitor desk window before the click**
-
-[Load visitor-before.png](../../../assets/illustrations/first-programs/visitor-before.png) as @image1.
-
-Show @image1 with the first greeting. Sara points to Continue without clicking.
-
-**1:06–1:42 · The same window after the greeting changes**
-
-[Load visitor-after.png](../../../assets/illustrations/first-programs/visitor-after.png) as @image1.
-
-Change @image1 on the click. Hold on Welcome, Sara! and the dimmed button.
-
-
--->
+[Load hello-click.png](../../../assets/illustrations/c-arguments/hello-click.png) as @image1. Keep the first view until Sara clicks. Then show the new text and the disabled button.
 
 ## Episode 557 · [Where will my answers go?](557-name-preview.md)
 
@@ -8255,7 +4829,7 @@ Show the corrected run on @image1. Hold at the second question before revealing 
 ## Episode 564 · [Why replace the newline with zero?](564-last-line.md)
 
 1. At 0:00 use [the original display](../../../assets/illustrations/c-workshop/read_scores/output.svg) as @image1.
-2. At 0:25 show [the source excerpt](../../../assets/illustrations/c-workshop/read_scores/step-8.svg). Highlight `char *newline = strchr(line, '\n');`.
+2. At 0:25 show [the source excerpt](../../../assets/illustrations/c-workshop/read_scores/step-8.svg). Highlight `*newline = '\0';`.
 3. At 1:00 follow the [written exercise](../../../start/reading-input-c/08-last-line.md). Redraw the first four cells for 72 after this assignment.
 4. At 1:40 confirm the result. The first two cells still contain digits. The third now ends the string.
 
@@ -16121,6 +12695,10 @@ Switch @image1 to the editor and PowerShell comparison.
 
 ## Episode 878 · [Where did I save average.c?](878-recover-list.md)
 
+**0:00–0:32 · Open the source**
+
+Show [PowerShell](../../../assets/screenshots/c-average-open-command.png) and [the empty editor tab](../../../assets/screenshots/c-average-empty-editor.png) on @image1. Compare the filename on the command line with the tab before entering the listing.
+
 **0:32–1:18 · The editor shows the header, comment, main function, variables, prompt and input statement.**
 
 [Load average-editor-before.png](../../../assets/illustrations/c-average/average-editor-before.png) as @image1.
@@ -16328,6 +12906,230 @@ Show @image1. Pause at each of the three results.
 [Load scores-read-after.png](../../../assets/illustrations/c-average/scores-read-after.png) as @image1.
 
 Switch @image1 to PowerShell. Islam reads the file before running the new program.
+
+## Episode 893 · [What can GCC check before we write the function?](893-mean-header.md)
+
+**0:36–1:24 · The prototype in mean.h declares two parameters and a double result.**
+
+[Load mean-header-step.svg](../../../assets/illustrations/c-separate-build/mean-header-step.svg) as @image1.
+
+Show @image1. Trace the two parameters with the pointer. Pause at the semicolon.
+
+**1:24–2:10 · PowerShell checks main.c and returns to the prompt without producing a program.**
+
+[Load mean-header-result.svg](../../../assets/illustrations/c-separate-build/mean-header-result.svg) as @image1.
+
+Switch to the second screen for @image1. Hold on the command. Let the viewer find the next prompt.
+
+## Episode 894 · [Where did the compiler put the calculation?](894-mean-objects.md)
+
+**0:36–1:24 · In mean.c the function body adds three scores and divides the total by count.**
+
+[Load mean-objects-step.svg](../../../assets/illustrations/c-separate-build/mean-objects-step.svg) as @image1.
+
+Show @image1. Move from the opening brace to the division below the loop.
+
+**1:24–2:10 · GCC produces caller.o from main.c and calculation.o from mean.c.**
+
+[Load mean-objects-result.svg](../../../assets/illustrations/c-separate-build/mean-objects-result.svg) as @image1.
+
+Switch to the second screen for @image1. Point to each source and then its output after -o.
+
+## Episode 895 · [Why did the link fail after both files compiled?](895-mean-link.md)
+
+**0:36–1:24 · The link with caller.o alone leaves the reference to mean unresolved.**
+
+[Load mean-link-step.svg](../../../assets/illustrations/c-separate-build/mean-link-step.svg) as @image1.
+
+Show @image1. Hold on the word mean. Leave the failed command in view.
+
+**1:24–2:10 · The corrected link uses both objects. The array program displays Mean = 59.33.**
+
+[Load mean-link-result.svg](../../../assets/illustrations/c-separate-build/mean-link-result.svg) as @image1.
+
+Switch to the second screen for @image1. Underline calculation.o and reveal the output after the prediction.
+
+## Episode 896 · [How do we know we read exactly three scores?](896-mean-reader.md)
+
+**0:36–1:24 · The count check protects the array. A separate character read checks for extra input.**
+
+[Load mean-reader-step.svg](../../../assets/illustrations/c-separate-build/mean-reader-step.svg) as @image1.
+
+Show @image1. Trace the condition left to right and stop before the fourth read.
+
+**1:24–2:10 · The reader links with calculation.o and reports three scores with the same mean.**
+
+[Load mean-reader-result.svg](../../../assets/illustrations/c-separate-build/mean-reader-result.svg) as @image1.
+
+Switch to the second screen for @image1. Compare reader.o with the previous caller.o. Keep calculation.o visible.
+
+## Episode 897 · [How does Make know what to build?](897-mean-make.md)
+
+**0:36–1:24 · The rule for main.o names main.c and mean.h as prerequisites.**
+
+[Load mean-make-step.svg](../../../assets/illustrations/c-separate-build/mean-make-step.svg) as @image1.
+
+Show @image1. Read the target first. Point at each prerequisite before the recipe.
+
+**1:24–2:10 · Make compiles mean.c once and uses mean.o in two link commands.**
+
+[Load mean-make-result.svg](../../../assets/illustrations/c-separate-build/mean-make-result.svg) as @image1.
+
+Switch to the second screen for @image1. Count the three lines with -c. Point to mean.o in each link.
+
+## Episode 898 · [Will changing one line rebuild both programs?](898-mean-rebuild.md)
+
+**0:36–1:24 · The common header feeds all three compilations. Both executables depend on mean.o.**
+
+[Load mean-rebuild-step.svg](../../../assets/illustrations/c-separate-build/mean-rebuild-step.svg) as @image1.
+
+Show @image1. Follow main.c into average. Then trace both paths out of mean.o.
+
+**1:24–2:10 · Only main.o and average.exe need new commands after the format change.**
+
+[Load mean-rebuild-result.svg](../../../assets/illustrations/c-separate-build/mean-rebuild-result.svg) as @image1.
+
+Switch to the second screen for @image1. Stop at -n and ask which command would rebuild read_scores.
+
+## Episode 899 · [What does CMake do before the compiler starts?](899-mean-cmake.md)
+
+**0:36–1:24 · CMake gives the mean library to the average and read_scores targets.**
+
+[Load mean-cmake-step.svg](../../../assets/illustrations/c-separate-build/mean-cmake-step.svg) as @image1.
+
+Show @image1. Highlight mean in the first line and in both target_link_libraries calls.
+
+**1:24–2:10 · The static build directory holds libmean.a and both program files.**
+
+[Load mean-cmake-result.svg](../../../assets/illustrations/c-separate-build/mean-cmake-result.svg) as @image1.
+
+Switch to the second screen for @image1. Trace the build-static prefix on each command and compare the results.
+
+## Episode 900 · [How can we tell which program needs the library?](900-mean-shared.md)
+
+**0:36–1:24 · MinGW produces an archive in build-static and a DLL with its import library in build-shared.**
+
+[Load mean-shared-step.svg](../../../assets/illustrations/c-separate-build/mean-shared-step.svg) as @image1.
+
+Show @image1. Pause on the last extension of each filename. Distinguish .dll from .dll.a.
+
+**1:24–2:10 · On Linux only the shared build lists libmean.so in its required libraries.**
+
+[Load mean-shared-result.svg](../../../assets/illustrations/c-separate-build/mean-shared-result.svg) as @image1.
+
+Switch to the second screen for @image1. Point to the two directory names and hold on the matching NEEDED entry.
+
+## Episode 901 · [Where did the name size_t come from?](901-score-types.md)
+
+**0:36–1:24 · The standard header provides size_t. The count comes from dividing two sizes.**
+
+[Load score-types-step.svg](../../../assets/illustrations/c-defined-types/score-types-step.svg) as @image1.
+
+Show @image1. Point to stddef.h, then move from size_t to count. Read the two operands of the division.
+
+**1:24–2:10 · PowerShell shows a count of three and the mean 59.33.**
+
+[Load score-types-result.svg](../../../assets/illustrations/c-defined-types/score-types-result.svg) as @image1.
+
+Switch the screen to the second asset for @image1. Read the count before the average. Predict both lines for just the first two scores.
+
+## Episode 902 · [Did typedef create a variable?](902-score-alias.md)
+
+**0:36–1:24 · Score is another name for int. The variable selected receives the score at index one.**
+
+[Load score-alias-step.svg](../../../assets/illustrations/c-defined-types/score-alias-step.svg) as @image1.
+
+Show @image1. Point at the capital S in Score. Move to the variable selected on the fifth line.
+
+**1:24–2:10 · Selected and original both contain 73. The alias and int have the same size.**
+
+[Load score-alias-result.svg](../../../assets/illustrations/c-defined-types/score-alias-result.svg) as @image1.
+
+Switch the screen to the second asset for @image1. Read both values. Ask whether two unrelated types could also have equal sizes.
+
+## Episode 903 · [Why does SECOND mean one?](903-score-index.md)
+
+**0:36–1:24 · FIRST, SECOND and THIRD name indices 0, 1 and 2. They select 72, 73 and 33.**
+
+[Load score-index-step.svg](../../../assets/illustrations/c-defined-types/score-index-step.svg) as @image1.
+
+Show @image1. Start at index zero. Move along to SECOND and down to its stored value.
+
+**1:24–2:10 · The last index is 2. The count is 3. SECOND selects the score 73.**
+
+[Load score-index-result.svg](../../../assets/illustrations/c-defined-types/score-index-result.svg) as @image1.
+
+Switch the screen to the second asset for @image1. Contrast the last index with the count before changing the selection.
+
+## Episode 904 · [Is an empty set the same as a mean of zero?](904-mean-status.md)
+
+**0:36–1:24 · Zero scores take the MEAN_EMPTY branch. Three scores take the MEAN_READY branch.**
+
+[Load mean-status-step.svg](../../../assets/illustrations/c-defined-types/mean-status-step.svg) as @image1.
+
+Show @image1. Trace the count of zero to the message. Trace the positive count to the division.
+
+**1:24–2:10 · An empty input produces No scores. The three original scores produce Mean = 59.33.**
+
+[Load mean-status-result.svg](../../../assets/illustrations/c-defined-types/mean-status-result.svg) as @image1.
+
+Switch the screen to the second asset for @image1. Hold on the first line before asking what a single score of zero would print.
+
+## Episode 905 · [Can we keep the exact answer?](905-fraction.md)
+
+**0:36–1:24 · The numerator 178 and denominator 3 belong to the same struct fraction object named mean.**
+
+[Load fraction-step.svg](../../../assets/illustrations/c-defined-types/fraction-step.svg) as @image1.
+
+Show @image1. Follow the numerator into the top of the fraction and the denominator into the bottom.
+
+**1:24–2:10 · The original fraction 178/3 appears above the rounded decimal 59.33.**
+
+[Load fraction-result.svg](../../../assets/illustrations/c-defined-types/fraction-result.svg) as @image1.
+
+Switch the screen to the second asset for @image1. Point at the slash in the first line, then the decimal point in the second.
+
+## Episode 906 · [What if I write the denominator first?](906-initialise-members.md)
+
+**0:36–1:24 · The complete fraction names both members. The partial initialiser names only the numerator.**
+
+[Load initialise-members-step.svg](../../../assets/illustrations/c-defined-types/initialise-members-step.svg) as @image1.
+
+Show @image1. Cover the last line until the two named values have been identified.
+
+**1:24–2:10 · The complete fraction is 178/3. The missing denominator is zero and division is refused.**
+
+[Load initialise-members-result.svg](../../../assets/illustrations/c-defined-types/initialise-members-result.svg) as @image1.
+
+Switch the screen to the second asset for @image1. Pause on the zero. Point out that the program printed the warning itself.
+
+## Episode 907 · [Will the first fraction change as well?](907-copy-fraction.md)
+
+**0:36–1:24 · Both fractions begin at 145/2. The first stays at 145/2 and the copy changes to 178/3.**
+
+[Load copy-fraction-step.svg](../../../assets/illustrations/c-defined-types/copy-fraction-step.svg) as @image1.
+
+Show @image1. Read the two columns at the assignment. Follow the sum and count in the right column.
+
+**1:24–2:10 · The first fraction stays at 145/2 while the second becomes 178/3.**
+
+[Load copy-fraction-result.svg](../../../assets/illustrations/c-defined-types/copy-fraction-result.svg) as @image1.
+
+Switch the screen to the second asset for @image1. Read each pair of integers. Ask which statement changed the count.
+
+## Episode 908 · [How can a function give me two pieces of information?](908-return-mean.md)
+
+**0:36–1:24 · MeanResult groups an enumeration member called status and a double member called value.**
+
+[Load return-mean-step.svg](../../../assets/illustrations/c-defined-types/return-mean-step.svg) as @image1.
+
+Show @image1. Point at status first and value second. Follow the closing brace to the alias.
+
+**1:24–2:10 · The first call supplies a count of zero. The second supplies three and returns the mean 59.33.**
+
+[Load return-mean-result.svg](../../../assets/illustrations/c-defined-types/return-mean-result.svg) as @image1.
+
+Switch the screen to the second asset for @image1. Read the messages in order. Change the second count to two in the editor and rebuild.
 
 <!-- The two C chapters now use one calculation from input to file handling. Previous links are retained for comparison.
 ## Episode 877 · [Please don’t save over that file](877-recover-set.md)
@@ -17597,4 +14399,6105 @@ Bring up @image1. @image2 covers the proposed title with a sheet of paper.
 Replace @image1 with the two results. @image3 follows the first line.
 
 
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Episode 127 · [Why is there a blank line after every picture?](127-first-line-back.md)
+
+**0:26–1:10 · Office display**
+
+[Load row-double.png](../../../assets/illustrations/office-video/row-double.png) as @image1.
+
+Load @image1. @image2 points to the backslash and n.
+
+**1:10–1:55 · Full-screen insert**
+
+[Load row-single.png](../../../assets/illustrations/office-video/row-single.png) as @image1.
+
+Switch @image1 to the compact list. @image4 traces the three rows.
+
+## Episode 128 · [How did one long line become two pictures?](128-extra-picture.md)
+
+**0:27–1:13 · Office display**
+
+[Load row-frags.png](../../../assets/illustrations/office-video/row-frags.png) as @image1.
+
+Zoom to @image1. @image2 draws six squares below the first line.
+
+**1:13–1:56 · Full-screen insert**
+
+[Load row-chunks.png](../../../assets/illustrations/office-video/row-chunks.png) as @image1.
+
+Change @image1 to the two fragments. @image5 follows the second line.
+
+## Episode 129 · [Have we lost the last picture?](129-no-final-enter.md)
+
+**0:27–1:11 · Office display**
+
+[Load row-tail.png](../../../assets/illustrations/office-video/row-tail.png) as @image1.
+
+Display @image1. @image2 points just beyond the r in the second file.
+
+**1:11–1:56 · Full-screen insert**
+
+[Load row-empty.png](../../../assets/illustrations/office-video/row-empty.png) as @image1.
+
+Swap @image1 to the table. @image3 holds up a finger when text is waiting.
+
+## Episode 130 · [Why did the caption stop halfway across the screen?](130-hidden-zero.md)
+
+**0:27–1:11 · Office display**
+
+[Load row-hidden.png](../../../assets/illustrations/office-video/row-hidden.png) as @image1.
+
+Show @image1. @image2 points to column seven and @image5 reads the remaining columns.
+
+**1:11–1:55 · Full-screen insert**
+
+[Load row-counted.png](../../../assets/illustrations/office-video/row-counted.png) as @image1.
+
+Change @image1 to the terminal results. @image2 indicates the first two counts.
+
+## Episode 131 · [Why is there an extra byte at the end of this line?](131-two-line-endings.md)
+
+**0:27–1:12 · Office display**
+
+[Load row-breaks.png](../../../assets/illustrations/office-video/row-breaks.png) as @image1.
+
+Bring up @image1. @image2 follows the row with ten file bytes.
+
+**1:12–1:56 · Full-screen insert**
+
+[Load row-bare.png](../../../assets/illustrations/office-video/row-bare.png) as @image1.
+
+Change @image1 to the escaped text. @image4 points inside the word Bay.
+
+## Episode 132 · [Can we recover after a line is too long?](132-next-good-row.md)
+
+**0:28–1:13 · Office display**
+
+[Load row-limit.png](../../../assets/illustrations/office-video/row-limit.png) as @image1.
+
+Display @image1. @image4 follows each step from left to right.
+
+**1:13–1:57 · Full-screen insert**
+
+[Load row-recover.png](../../../assets/illustrations/office-video/row-recover.png) as @image1.
+
+Switch @image1 to the file and terminal. @image2 points to the good row after the error.
+
+## Episode 133 · [Which line should I correct?](133-which-line.md)
+
+**0:27–1:12 · Office display**
+
+[Load inspect-marks.png](../../../assets/illustrations/office-video/inspect-marks.png) as @image1.
+
+Zoom to the editor on @image1. @image3 points to the margin.
+
+**1:12–1:57 · Full-screen insert**
+
+[Load inspect-terminal.png](../../../assets/illustrations/office-video/inspect-terminal.png) as @image1.
+
+Replace @image1 with the inspection report. @image2 follows the lines from top to bottom.
+
+## Episode 134 · [Why did all the pictures get the last caption?](134-hold-one-row.md)
+
+**0:27–1:13 · Office display**
+
+[Load store-reuse.png](../../../assets/illustrations/office-video/store-reuse.png) as @image1.
+
+Show @image1. @image2 writes on a small whiteboard and hands @image5 three notes.
+
+**1:13–1:55 · Full-screen insert**
+
+[Load store-copy.png](../../../assets/illustrations/office-video/store-copy.png) as @image1.
+
+Swap @image1 to the copies. @image5 lays her notes out in order.
+
+## Episode 135 · [What if two pictures have the same ID?](135-number-twice.md)
+
+**0:28–1:12 · Office display**
+
+[Load identity-two.png](../../../assets/illustrations/office-video/identity-two.png) as @image1.
+
+Display @image1. @image2 covers the ID column and then reveals it.
+
+**1:12–1:57 · Full-screen insert**
+
+[Load identity-report.png](../../../assets/illustrations/office-video/identity-report.png) as @image1.
+
+Switch @image1 to the report. @image4 points to the two line numbers.
+
+## Episode 136 · [Does a rejected picture take up a place?](136-last-empty-slot.md)
+
+**0:26–1:12 · Office display**
+
+[Load shelf-free.png](../../../assets/illustrations/office-video/shelf-free.png) as @image1.
+
+Bring up @image1. @image2 moves the pictures onto the stands as @image4 reads.
+
+**1:12–1:57 · Full-screen insert**
+
+[Load shelf-limit.png](../../../assets/illustrations/office-video/shelf-limit.png) as @image1.
+
+Replace @image1 with the array and output. @image2 points to the two numbered positions.
+
+## Episode 137 · [Should we replace the old sheet when one row fails?](137-replace-the-sheet.md)
+
+**0:26–1:11 · Office display**
+
+[Load stage-candidate.png](../../../assets/illustrations/office-video/stage-candidate.png) as @image1.
+
+Show @image1. @image2 points to the proposed pair while @image3 holds the original proof.
+
+**1:11–1:56 · Full-screen insert**
+
+[Load stage-retain.png](../../../assets/illustrations/office-video/stage-retain.png) as @image1.
+
+Replace @image1 with the results table. @image3 hands @image2 the missing title.
+
+## Episode 138 · [How do we check a whole file before accepting it?](138-check-a-file.md)
+
+**0:27–1:14 · Office display**
+
+[Load load-decision.png](../../../assets/illustrations/office-video/load-decision.png) as @image1.
+
+Show @image1. @image2 follows the three boxes with the mouse.
+
+**1:14–1:58 · Full-screen insert**
+
+[Load load-close.png](../../../assets/illustrations/office-video/load-close.png) as @image1.
+
+Replace @image1 with the two runs. @image5 covers the right side first.
+
+## Episode 139 · [How do we check both sides of a limit?](139-exactly-enough.md)
+
+**0:26–1:11 · Office display**
+
+[Load test-near.png](../../../assets/illustrations/office-video/test-near.png) as @image1.
+
+Show @image1. @image4 covers the last column. @image2 points to the exclamation mark.
+
+**1:11–1:56 · Full-screen insert**
+
+[Load test-keep.png](../../../assets/illustrations/office-video/test-keep.png) as @image1.
+
+Replace @image1 with case eleven. @image2 points to the expected ID.
+
+## Episode 140 · [Can we check a broken file without damaging our own?](140-test-the-reader.md)
+
+**0:28–1:13 · Office display**
+
+[Load test-octets.png](../../../assets/illustrations/office-video/test-octets.png) as @image1.
+
+Load @image1. @image2 points to the third line and follows it to the right.
+
+**1:13–1:59 · Full-screen insert**
+
+[Load test-read.png](../../../assets/illustrations/office-video/test-read.png) as @image1.
+
+Switch @image1 to the sequence of reads. @image3 counts from the fifth read onwards.
+
+## Episode 141 · [Did the picture change or did it move?](141-row-moved.md)
+
+**0:27–1:12 · Office display**
+
+[Load compare-index.png](../../../assets/illustrations/office-video/compare-index.png) as @image1.
+
+Display @image1. @image5 points to the two highlighted rows.
+
+**1:12–1:55 · Full-screen insert**
+
+[Load compare-id.png](../../../assets/illustrations/office-video/compare-id.png) as @image1.
+
+Switch @image1 to the matched rows. @image2 moves the pointer up the right list.
+
+## Episode 142 · [Which title actually changed?](142-caption-changed.md)
+
+**0:27–1:11 · Office display**
+
+[Load compare-title.png](../../../assets/illustrations/office-video/compare-title.png) as @image1.
+
+Zoom to @image1. @image2 covers the last digit of each caption.
+
+**1:11–1:57 · Full-screen insert**
+
+[Load compare-diff.png](../../../assets/illustrations/office-video/compare-diff.png) as @image1.
+
+Replace @image1 with the comparison table. @image3 points to picture eight.
+
+## Episode 143 · [How many pictures arrived and how many went missing?](143-missing-and-new.md)
+
+**0:27–1:13 · Office display**
+
+[Load compare-two.png](../../../assets/illustrations/office-video/compare-two.png) as @image1.
+
+Show @image1. @image2 traces the left column and @image4 checks the right.
+
+**1:13–1:57 · Full-screen insert**
+
+[Load compare-both.png](../../../assets/illustrations/office-video/compare-both.png) as @image1.
+
+Swap @image1 to the report. @image4 now leads the search.
+
+## Episode 144 · [Can we trust the differences between these two sheets?](144-review-two-files.md)
+
+**0:28–1:13 · Office display**
+
+[Load compare-gate.png](../../../assets/illustrations/office-video/compare-gate.png) as @image1.
+
+Display @image1. @image5 points to the x in the revised list.
+
+**1:13–1:58 · Full-screen insert**
+
+[Load compare-report.png](../../../assets/illustrations/office-video/compare-report.png) as @image1.
+
+Replace @image1 with the complete comparison. @image2 lets each person read one result.
+
+## Episode 145 · [Why did the editor swap my columns?](145-caption-columns.md)
+
+**0:27–1:13 · Office display**
+
+[Load csv-order.png](../../../assets/illustrations/office-video/csv-order.png) as @image1.
+
+Display @image1. @image2 traces the first column of each list.
+
+**1:13–1:57 · Full-screen insert**
+
+[Load csv-heading.png](../../../assets/illustrations/office-video/csv-heading.png) as @image1.
+
+Change @image1 to the terminal. @image3 points to the space in the third heading.
+
+## Episode 146 · [Where did the empty caption go?](146-empty-column.md)
+
+**0:28–1:13 · Office display**
+
+[Load csv-empty.png](../../../assets/illustrations/office-video/csv-empty.png) as @image1.
+
+Show @image1. @image2 draws two boxes on paper for @image4.
+
+**1:13–1:57 · Full-screen insert**
+
+[Load csv-count.png](../../../assets/illustrations/office-video/csv-count.png) as @image1.
+
+Change @image1 to the bracketed output. @image4 counts pairs on the last line.
+
+## Episode 147 · [Does this comma start another column?](147-title-comma.md)
+
+**0:27–1:12 · Office display**
+
+[Load csv-quoted.png](../../../assets/illustrations/office-video/csv-quoted.png) as @image1.
+
+Show @image1. @image2 points to the marks before East and after door.
+
+**1:12–1:57 · Full-screen insert**
+
+[Load csv-scan.png](../../../assets/illustrations/office-video/csv-scan.png) as @image1.
+
+Change @image1 to the trace. @image5 follows the two labels under each row.
+
+## Episode 148 · [Why are there three quotation marks after the A?](148-two-quote-marks.md)
+
+**0:27–1:12 · Office display**
+
+[Load csv-door.png](../../../assets/illustrations/office-video/csv-door.png) as @image1.
+
+Show @image1. @image2 covers the first and last marks with two fingers.
+
+**1:12–1:57 · Full-screen insert**
+
+[Load csv-close.png](../../../assets/illustrations/office-video/csv-close.png) as @image1.
+
+Change @image1 to the three endings. @image5 points to the unfinished example.
+
+## Episode 149 · [Can we read the editor’s picture list?](149-read-export.md)
+
+**0:27–1:13 · Office display**
+
+[Load csv-field.png](../../../assets/illustrations/office-video/csv-field.png) as @image1.
+
+Show @image1. @image2 traces the change from the file to the middle box.
+
+**1:13–1:58 · Full-screen insert**
+
+[Load csv-checked.png](../../../assets/illustrations/office-video/csv-checked.png) as @image1.
+
+Replace @image1 with the two terminal runs. @image3 points to the line numbers.
+
+## Episode 150 · [Did the caption survive the trip back?](150-caption-round-trip.md)
+
+**0:28–1:13 · Office display**
+
+[Load csv-out.png](../../../assets/illustrations/office-video/csv-out.png) as @image1.
+
+Show @image1. @image5 follows the title from left to right.
+
+**1:13–1:59 · Full-screen insert**
+
+[Load csv-back.png](../../../assets/illustrations/office-video/csv-back.png) as @image1.
+
+Switch @image1 to the four results. @image4 points to 999.
+
+## Episode 151 · [Would our reader notice a damaged caption?](151-damaged-caption.md)
+
+**0:26–1:12 · Office display**
+
+[Load reject-fields.png](../../../assets/illustrations/office-video/reject-fields.png) as @image1.
+
+Show @image1. @image2 points to the two versions of the title.
+
+**1:12–1:57 · Full-screen insert**
+
+[Load reject-proof.png](../../../assets/illustrations/office-video/reject-proof.png) as @image1.
+
+Replace @image1 with the expected results. @image5 reads across case two.
+
+## Episode 152 · [Why did every line pass but the whole list fail?](152-file-or-row.md)
+
+**0:28–1:12 · Office display**
+
+[Load csv-repeat.png](../../../assets/illustrations/office-video/csv-repeat.png) as @image1.
+
+Show @image1. @image3 points at each number in turn.
+
+**1:12–1:57 · Full-screen insert**
+
+[Load csv-import.png](../../../assets/illustrations/office-video/csv-import.png) as @image1.
+
+Switch @image1 to the two results. @image2 indicates the duplicate warning.
+
+## Episode 153 · [Can two different files describe the same photographs?](153-different-files.md)
+
+**0:27–1:12 · Office display**
+
+[Load content-files.png](../../../assets/illustrations/office-video/content-files.png) as @image1.
+
+Display @image1. @image2 points to picture twelve on both sides.
+
+**1:12–1:57 · Full-screen insert**
+
+[Load content-match.png](../../../assets/illustrations/office-video/content-match.png) as @image1.
+
+Replace @image1 with the table of decoded fields. @image4 points to the comma.
+
+## Episode 154 · [Why is the wrong picture on the cover?](154-cover-moved.md)
+
+**0:27–1:12 · Office display**
+
+[Load cover-files.png](../../../assets/illustrations/office-video/cover-files.png) as @image1.
+
+Load @image1. @image2 points first to the left, then to the right.
+
+**1:12–1:57 · Full-screen insert**
+
+[Load cover-compare.png](../../../assets/illustrations/office-video/cover-compare.png) as @image1.
+
+Swap @image1 to the comparison results. @image3 reads the last line.
+
+## Episode 155 · [How can we check the writer without trusting the reader?](155-check-the-writer.md)
+
+**0:28–1:14 · Office display**
+
+[Load golden-line.png](../../../assets/illustrations/office-video/golden-line.png) as @image1.
+
+Reveal @image1. @image5 counts on the paper while @image2 points to each part.
+
+**1:14–1:58 · Full-screen insert**
+
+[Load golden-count.png](../../../assets/illustrations/office-video/golden-count.png) as @image1.
+
+Replace @image1 with the final positions. @image2 points at position eighteen.
+
+## Episode 156 · [Is the whole picture list ready to print?](156-proof-before-printing.md)
+
+**0:28–1:14 · Office display**
+
+[Load proof-path.png](../../../assets/illustrations/office-video/proof-path.png) as @image1.
+
+Show @image1. @image2 follows the boxes while @image4 checks the original list.
+
+**1:14–1:59 · Full-screen insert**
+
+[Load proof-sheet.png](../../../assets/illustrations/office-video/proof-sheet.png) as @image1.
+
+Change @image1 to the two outcomes. @image5 points to the lower result.
+
+## Episode 157 · [Why did my title arrive in two pieces?](157-two-words.md)
+
+**0:26–1:12 · Office display**
+
+[Load args-split.png](../../../assets/illustrations/office-video/args-split.png) as @image1.
+
+Show @image1. @image2 points to the two pairs of brackets.
+
+**1:12–1:56 · Full-screen insert**
+
+[Load args-one.png](../../../assets/illustrations/office-video/args-one.png) as @image1.
+
+Replace @image1 with the two terminal examples. @image3 types the quoted title.
+
+## Episode 158 · [Did the reader ask for picture 8 or picture 8x?](158-typed-number.md)
+
+**0:28–1:13 · Office display**
+
+[Load typed-input.png](../../../assets/illustrations/office-video/typed-input.png) as @image1.
+
+Show @image1. @image4 points to each of the four entries.
+
+**1:13–1:57 · Full-screen insert**
+
+[Load typed-test.png](../../../assets/illustrations/office-video/typed-test.png) as @image1.
+
+Change @image1 to the calculation. @image2 writes 125 on a pad.
+
+## Episode 159 · [What if I only remember one word of the title?](159-title-fragment.md)
+
+**0:27–1:13 · Office display**
+
+[Load title-whole.png](../../../assets/illustrations/office-video/title-whole.png) as @image1.
+
+Show @image1. @image2 moves along the title as @image5 counts.
+
+**1:13–1:57 · Full-screen insert**
+
+[Load title-part.png](../../../assets/illustrations/office-video/title-part.png) as @image1.
+
+Replace @image1 with the comparison table. @image5 points at the first row.
+
+## Episode 160 · [Does a capital D make a difference?](160-capital-door.md)
+
+**0:28–1:13 · Office display**
+
+[Load search-case.png](../../../assets/illustrations/office-video/search-case.png) as @image1.
+
+Bring up @image1. @image2 points to the letters in both titles.
+
+**1:13–1:58 · Full-screen insert**
+
+[Load search-walk.png](../../../assets/illustrations/office-video/search-walk.png) as @image1.
+
+Replace @image1 with the four pairs. @image5 covers the left column.
+
+## Episode 161 · [Can I search the picture list from my terminal?](161-search-the-file.md)
+
+**0:27–1:12 · Office display**
+
+[Load query-help.png](../../../assets/illustrations/office-video/query-help.png) as @image1.
+
+Show @image1. @image2 indicates the file, mode and value on each line.
+
+**1:12–1:58 · Full-screen insert**
+
+[Load query-result.png](../../../assets/illustrations/office-video/query-result.png) as @image1.
+
+Change @image1 to the checked sheet. @image3 points at both matching photographs.
+
+## Episode 162 · [Did the search fail or did it find nothing?](162-nothing-found.md)
+
+**0:27–1:13 · Office display**
+
+[Load query-states.png](../../../assets/illustrations/office-video/query-states.png) as @image1.
+
+Display @image1. @image2 covers the final column while @image4 predicts each result.
+
+**1:13–1:59 · Full-screen insert**
+
+[Load query-exit.png](../../../assets/illustrations/office-video/query-exit.png) as @image1.
+
+Change @image1 to the PowerShell example. @image2 points to each result.
+
+## Episode 163 · [What if two pictures have the same title?](163-two-matches.md)
+
+**0:28–1:14 · Office display**
+
+[Load pick-pair.png](../../../assets/illustrations/office-video/pick-pair.png) as @image1.
+
+Display @image1. @image2 points to the first and last captions.
+
+**1:14–1:59 · Full-screen insert**
+
+[Load pick-title.png](../../../assets/illustrations/office-video/pick-title.png) as @image1.
+
+Swap @image1 to the two searches. @image4 reads both matching IDs aloud.
+
+## Episode 164 · [How do I keep the right picture selected?](164-remember-my-picture.md)
+
+**0:28–1:13 · Office display**
+
+[Load pick-shift.png](../../../assets/illustrations/office-video/pick-shift.png) as @image1.
+
+Display @image1. @image5 points to the third row in each column.
+
+**1:13–1:59 · Full-screen insert**
+
+[Load pick-gone.png](../../../assets/illustrations/office-video/pick-gone.png) as @image1.
+
+Switch @image1 to the three results. @image2 points to the middle message.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Episode 165 · [Can I see the change before you make it?](165-preview.md)
+
+**0:35–1:35 · Office display**
+
+[Load caption-preview-desk.png](../../../assets/illustrations/office-video/caption-preview-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the eight positions with Sara, including the space.
+
+**1:35–2:14 · Full-screen insert**
+
+[Load caption-preview-result.png](../../../assets/illustrations/office-video/caption-preview-result.png) as @image1.
+
+Cut to @image1 full screen. Keep both lines visible as Sammy covers the preview.
+
+## Episode 166 · [Why did both captions change?](166-alias.md)
+
+**0:37–1:26 · Office display**
+
+[Load caption-alias-desk.png](../../../assets/illustrations/office-video/caption-alias-desk.png) as @image1.
+
+Show @image1 on the office monitor. Draw a single arrow from view to cover. Leave proof apart.
+
+**1:26–2:23 · Full-screen insert**
+
+[Load caption-alias-result.png](../../../assets/illustrations/office-video/caption-alias-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the proof line last.
+
+## Episode 167 · [Where did those extra letters come from?](167-shorter.md)
+
+**0:33–1:39 · Office display**
+
+[Load caption-shorter-desk.png](../../../assets/illustrations/office-video/caption-shorter-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the right pane while Adam reads beyond the k.
+
+**1:39–2:16 · Full-screen insert**
+
+[Load caption-shorter-result.png](../../../assets/illustrations/office-video/caption-shorter-result.png) as @image1.
+
+Cut to @image1 full screen. Point at position 4, then at the closing bracket.
+
+## Episode 168 · [Can a title look right and still be wrong?](168-fit.md)
+
+**0:31–1:33 · Office display**
+
+[Load caption-fit-desk.png](../../../assets/illustrations/office-video/caption-fit-desk.png) as @image1.
+
+Show @image1 on the office monitor. Count the space as Sara points to the last box.
+
+**1:33–2:14 · Full-screen insert**
+
+[Load caption-fit-result.png](../../../assets/illustrations/office-video/caption-fit-result.png) as @image1.
+
+Cut to @image1 full screen. Read across one line at a time. Pause after Dock.
+
+## Episode 169 · [Why is the editor asking me to save again?](169-same.md)
+
+**0:36–1:36 · Office display**
+
+[Load caption-same-desk.png](../../../assets/illustrations/office-video/caption-same-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the middle row after the capital D returns.
+
+**1:36–2:14 · Full-screen insert**
+
+[Load caption-same-result.png](../../../assets/illustrations/office-video/caption-same-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the last ID before revealing the last zero.
+
+## Episode 170 · [If I press Cancel, what has to go back?](170-decision.md)
+
+**0:33–1:19 · Office display**
+
+[Load caption-decision-desk.png](../../../assets/illustrations/office-video/caption-decision-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the left hand proof on the desk.
+
+**1:19–2:14 · Full-screen insert**
+
+[Load caption-decision-result.png](../../../assets/illustrations/office-video/caption-decision-result.png) as @image1.
+
+Cut to @image1 full screen. Cover the final lines at first. Ask which one changes.
+
+## Episode 171 · [Did I just rename the wrong photograph?](171-moved-edit.md)
+
+**0:30–1:17 · Office display**
+
+[Load caption-moved-edit-desk.png](../../../assets/illustrations/office-video/caption-moved-edit-desk.png) as @image1.
+
+Show @image1 on the office monitor. Slide a marker from the bottom left to the top right.
+
+**1:17–2:13 · Full-screen insert**
+
+[Load caption-moved-edit-result.png](../../../assets/illustrations/office-video/caption-moved-edit-result.png) as @image1.
+
+Cut to @image1 full screen. Ask Adam to check picture 5 as well as the cover.
+
+## Episode 172 · [Whose caption are we about to replace?](172-conflict.md)
+
+**0:30–1:11 · Office display**
+
+[Load caption-conflict-desk.png](../../../assets/illustrations/office-video/caption-conflict-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the proposed line and compare the other two.
+
+**1:11–2:14 · Full-screen insert**
+
+[Load caption-conflict-result.png](../../../assets/illustrations/office-video/caption-conflict-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on Staff door before asking what to do next.
+
+## Episode 173 · [Can we take that change back?](173-undo.md)
+
+**0:31–1:17 · Office display**
+
+[Load caption-undo-desk.png](../../../assets/illustrations/office-video/caption-undo-desk.png) as @image1.
+
+Show @image1 on the office monitor. Use a finger to join the two Staff gate labels.
+
+**1:17–2:14 · Full-screen insert**
+
+[Load caption-undo-result.png](../../../assets/illustrations/office-video/caption-undo-result.png) as @image1.
+
+Cut to @image1 full screen. Zoom in on the two spellings of Staff.
+
+## Episode 174 · [Why did Redo disappear?](174-history.md)
+
+**0:28–1:11 · Office display**
+
+[Load caption-history-desk.png](../../../assets/illustrations/office-video/caption-history-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold on the middle line with Redo available.
+
+**1:11–2:08 · Full-screen insert**
+
+[Load caption-history-result.png](../../../assets/illustrations/office-video/caption-history-result.png) as @image1.
+
+Cut to @image1 full screen. Slide the new slip over the previous one.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Episode 175 · [Why did it take only the first word?](175-typing.md)
+
+**0:31–1:23 · Office display**
+
+[Load caption-typing-desk.png](../../../assets/illustrations/office-video/caption-typing-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow the space with the cursor. Let Islam finish typing.
+
+**1:23–2:15 · Full-screen insert**
+
+[Load caption-typing-result.png](../../../assets/illustrations/office-video/caption-typing-result.png) as @image1.
+
+Cut to @image1 full screen. Point at each outcome as Sara reads the corresponding input.
+
+## Episode 176 · [Does a word beginning with a mean Apply?](176-confirm.md)
+
+**0:35–1:22 · Office display**
+
+[Load caption-confirm-desk.png](../../../assets/illustrations/office-video/caption-confirm-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold on the letter a while Sammy waits.
+
+**1:22–2:12 · Full-screen insert**
+
+[Load caption-confirm-result.png](../../../assets/illustrations/office-video/caption-confirm-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the word later before moving to the final title.
+
+## Episode 177 · [Can we edit the cover together?](177-desk.md)
+
+**0:32–1:34 · Office display**
+
+[Load caption-desk-desk.png](../../../assets/illustrations/office-video/caption-desk-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let Adam type the command first and wait for the question.
+
+**1:34–2:16 · Full-screen insert**
+
+[Load caption-desk-result.png](../../../assets/illustrations/office-video/caption-desk-result.png) as @image1.
+
+Cut to @image1 full screen. Show the two program runs side by side.
+
+## Episode 178 · [Why has the photographer sent a second list?](178-plan.md)
+
+**0:36–1:34 · Office display**
+
+[Load caption-plan-desk.png](../../../assets/illustrations/office-video/caption-plan-desk.png) as @image1.
+
+Show @image1 on the office monitor. Draw a line from the first correction to the final picture.
+
+**1:34–2:15 · Full-screen insert**
+
+[Load caption-plan-result.png](../../../assets/illustrations/office-video/caption-plan-result.png) as @image1.
+
+Cut to @image1 full screen. Ask Sara to find the third photograph in the right pane.
+
+## Episode 179 · [What if the second picture is missing?](179-staging.md)
+
+**0:33–1:13 · Office display**
+
+[Load caption-staging-desk.png](../../../assets/illustrations/office-video/caption-staging-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep both copies on screen until the next request arrives.
+
+**1:13–2:12 · Full-screen insert**
+
+[Load caption-staging-result.png](../../../assets/illustrations/office-video/caption-staging-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the original caption at the bottom of the right pane.
+
+## Episode 180 · [Do we really need three new labels?](180-difference.md)
+
+**0:30–1:10 · Office display**
+
+[Load caption-difference-desk.png](../../../assets/illustrations/office-video/caption-difference-desk.png) as @image1.
+
+Show @image1 on the office monitor. Ask Islam to cross through the identical request on the paper copy.
+
+**1:10–2:09 · Full-screen insert**
+
+[Load caption-difference-result.png](../../../assets/illustrations/office-video/caption-difference-result.png) as @image1.
+
+Cut to @image1 full screen. Count the printed changes independently of the requests.
+
+## Episode 181 · [Will a comma split my caption in two?](181-proof-copy.md)
+
+**0:27–1:10 · Office display**
+
+[Load caption-proof-copy-desk.png](../../../assets/illustrations/office-video/caption-proof-copy-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow the quotation marks on either side of East, door.
+
+**1:10–2:14 · Full-screen insert**
+
+[Load caption-proof-copy-result.png](../../../assets/illustrations/office-video/caption-proof-copy-result.png) as @image1.
+
+Cut to @image1 full screen. Trace the return to the heading before revealing the comparison.
+
+## Episode 182 · [What happens if that file already exists?](182-new-copy.md)
+
+**0:33–1:15 · Office display**
+
+[Load caption-new-copy-desk.png](../../../assets/illustrations/office-video/caption-new-copy-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the two names before showing the first changed row.
+
+**1:15–2:15 · Full-screen insert**
+
+[Load caption-new-copy-result.png](../../../assets/illustrations/office-video/caption-new-copy-result.png) as @image1.
+
+Cut to @image1 full screen. Keep yesterday’s proof beside the second message.
+
+## Episode 183 · [What if all the names are right but the cover is wrong?](183-read-back.md)
+
+**0:33–1:13 · Office display**
+
+[Load caption-read-back-desk.png](../../../assets/illustrations/office-video/caption-read-back-desk.png) as @image1.
+
+Show @image1 on the office monitor. Place a paper cover over the lower two lines in each column.
+
+**1:13–2:13 · Full-screen insert**
+
+[Load caption-read-back-result.png](../../../assets/illustrations/office-video/caption-read-back-result.png) as @image1.
+
+Cut to @image1 full screen. Use the picture numbers as well as the names when reading the report.
+
+## Episode 184 · [Can we go from the correction slip to the finished file?](184-editor.md)
+
+**0:28–1:11 · Office display**
+
+[Load caption-editor-desk.png](../../../assets/illustrations/office-video/caption-editor-desk.png) as @image1.
+
+Show @image1 on the office monitor. Have Sara compare the middle line before deciding.
+
+**1:11–2:11 · Full-screen insert**
+
+[Load caption-editor-result.png](../../../assets/illustrations/office-video/caption-editor-result.png) as @image1.
+
+Cut to @image1 full screen. Hold the final file name and the count for five seconds.
+
+## Episode 185 · [Who changed the name of the door?](185-three-copies.md)
+
+**0:36–1:18 · Office display**
+
+[Load caption-three-copies-desk.png](../../../assets/illustrations/office-video/caption-three-copies-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hide the earlier title and let the team compare the two new labels.
+
+**1:18–2:15 · Full-screen insert**
+
+[Load caption-three-copies-result.png](../../../assets/illustrations/office-video/caption-three-copies-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal one starting word at a time. Keep the later names on the desk.
+
+## Episode 186 · [What if we both made the same correction?](186-agreement.md)
+
+**0:32–1:14 · Office display**
+
+[Load caption-agreement-desk.png](../../../assets/illustrations/office-video/caption-agreement-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the original names in view before pointing at the pair of new ones.
+
+**1:14–2:08 · Full-screen insert**
+
+[Load caption-agreement-result.png](../../../assets/illustrations/office-video/caption-agreement-result.png) as @image1.
+
+Cut to @image1 full screen. Move the cursor under the d in each version.
+
+## Episode 187 · [Did I ask you to put the old title back?](187-old-note.md)
+
+**0:36–1:38 · Office display**
+
+[Load caption-old-note-desk.png](../../../assets/illustrations/office-video/caption-old-note-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the two morning names together as Adam reads his note.
+
+**1:38–2:13 · Full-screen insert**
+
+[Load caption-old-note-result.png](../../../assets/illustrations/office-video/caption-old-note-result.png) as @image1.
+
+Cut to @image1 full screen. Move the note away from the current title and back to the morning proof.
+
+## Episode 188 · [Why can’t you find my photograph?](188-missing-id.md)
+
+**0:33–1:24 · Office display**
+
+[Load caption-missing-id-desk.png](../../../assets/illustrations/office-video/caption-missing-id-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move a ruler across the two lists to show where 12 has gone.
+
+**1:24–2:13 · Full-screen insert**
+
+[Load caption-missing-id-result.png](../../../assets/illustrations/office-video/caption-missing-id-result.png) as @image1.
+
+Cut to @image1 full screen. Keep both messages in view when Sammy phones the office.
+
+## Episode 189 · [Can I see which changes need my attention?](189-verdict.md)
+
+**0:37–1:20 · Office display**
+
+[Load caption-verdict-desk.png](../../../assets/illustrations/office-video/caption-verdict-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep a finger on number 17 while reading down the notes.
+
+**1:20–2:15 · Full-screen insert**
+
+[Load caption-verdict-result.png](../../../assets/illustrations/office-video/caption-verdict-result.png) as @image1.
+
+Cut to @image1 full screen. Trace each request across the report. Leave the question count on screen.
+
+## Episode 190 · [Where did the picture of the lift go?](190-combine.md)
+
+**0:34–1:18 · Office display**
+
+[Load caption-combine-desk.png](../../../assets/illustrations/office-video/caption-combine-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let Sara look for 17 on the left before showing the right.
+
+**1:18–2:13 · Full-screen insert**
+
+[Load caption-combine-result.png](../../../assets/illustrations/office-video/caption-combine-result.png) as @image1.
+
+Cut to @image1 full screen. Hold the top and bottom rows in view and point to East entry.
+
+## Episode 191 · [Who gets to choose the final wording?](191-resolution.md)
+
+**0:35–1:30 · Office display**
+
+[Load caption-resolution-desk.png](../../../assets/illustrations/office-video/caption-resolution-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to each name as the photographer gives a decision.
+
+**1:30–2:17 · Full-screen insert**
+
+[Load caption-resolution-result.png](../../../assets/illustrations/office-video/caption-resolution-result.png) as @image1.
+
+Cut to @image1 full screen. Place the decision on a separate slip and return the remaining two.
+
+## Episode 192 · [How do we know we haven’t missed a case?](192-review-cases.md)
+
+**0:29–1:22 · Office display**
+
+[Load caption-review-cases-desk.png](../../../assets/illustrations/office-video/caption-review-cases-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the fourth and fifth lines together and underline the file choice.
+
+**1:22–2:13 · Full-screen insert**
+
+[Load caption-review-cases-result.png](../../../assets/illustrations/office-video/caption-review-cases-result.png) as @image1.
+
+Cut to @image1 full screen. Highlight the third row before showing the total.
+
+## Episode 193 · [Which four pictures are we sending to the printer?](193-final-proof.md)
+
+**0:40–1:20 · Office display**
+
+[Load caption-final-proof-desk.png](../../../assets/illustrations/office-video/caption-final-proof-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the complete list while the team read the rows aloud.
+
+**1:20–2:10 · Full-screen insert**
+
+[Load caption-final-proof-result.png](../../../assets/illustrations/office-video/caption-final-proof-result.png) as @image1.
+
+Cut to @image1 full screen. Show the file name moving from the first output to the next input.
+
+## Episode 194 · [Which photograph is on page four?](194-page-number.md)
+
+**0:39–1:25 · Office display**
+
+[Load caption-page-number-desk.png](../../../assets/illustrations/office-video/caption-page-number-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to page four and then to number 17.
+
+**1:25–2:08 · Full-screen insert**
+
+[Load caption-page-number-result.png](../../../assets/illustrations/office-video/caption-page-number-result.png) as @image1.
+
+Cut to @image1 full screen. Trace the index column down from zero.
+
+## Episode 195 · [Is swapping two pictures the same as moving a page?](195-swap-pages.md)
+
+**0:31–1:22 · Office display**
+
+[Load caption-swap-pages-desk.png](../../../assets/illustrations/office-video/caption-swap-pages-desk.png) as @image1.
+
+Show @image1 on the office monitor. Compare the two highlighted titles.
+
+**1:22–2:16 · Full-screen insert**
+
+[Load caption-swap-pages-result.png](../../../assets/illustrations/office-video/caption-swap-pages-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the held door to the bottom row.
+
+## Episode 196 · [Which picture do we move first?](196-move-cover.md)
+
+**0:30–1:25 · Office display**
+
+[Load caption-move-cover-desk.png](../../../assets/illustrations/office-video/caption-move-cover-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the copies from right to left.
+
+**1:25–2:14 · Full-screen insert**
+
+[Load caption-move-cover-result.png](../../../assets/illustrations/office-video/caption-move-cover-result.png) as @image1.
+
+Cut to @image1 full screen. Pause before revealing the first row on the right.
+
+## Episode 197 · [Can we move three pictures together?](197-move-back.md)
+
+**0:37–1:32 · Office display**
+
+[Load caption-move-back-desk.png](../../../assets/illustrations/office-video/caption-move-back-desk.png) as @image1.
+
+Show @image1 on the office monitor. Slide a strip spanning all three photographs one place to the left.
+
+**1:32–2:19 · Full-screen insert**
+
+[Load caption-move-back-result.png](../../../assets/illustrations/office-video/caption-move-back-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the byte count before reading the last line.
+
+## Episode 198 · [Can you put the lift on page two?](198-place-photo.md)
+
+**0:35–1:26 · Office display**
+
+[Load caption-place-photo-desk.png](../../../assets/illustrations/office-video/caption-place-photo-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the cover visible and follow number 17.
+
+**1:26–2:15 · Full-screen insert**
+
+[Load caption-place-photo-result.png](../../../assets/illustrations/office-video/caption-place-photo-result.png) as @image1.
+
+Cut to @image1 full screen. Underline 17 and 2 before pointing to the highlighted page.
+
+## Episode 199 · [Would moving it back prove we got it right?](199-page-cases.md)
+
+**0:37–1:32 · Office display**
+
+[Load caption-page-cases-desk.png](../../../assets/illustrations/office-video/caption-page-cases-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause on the empty frames so the viewer can fill them.
+
+**1:32–2:14 · Full-screen insert**
+
+[Load caption-page-cases-result.png](../../../assets/illustrations/office-video/caption-page-cases-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the diagonal and then the row for 17.
+
+## Episode 200 · [Which copy did the printer open?](200-visitor-proof.md)
+
+**0:36–1:22 · Office display**
+
+[Load caption-visitor-proof-desk.png](../../../assets/illustrations/office-video/caption-visitor-proof-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep both names and both covers in the same shot.
+
+**1:22–2:06 · Full-screen insert**
+
+[Load caption-visitor-proof-result.png](../../../assets/illustrations/office-video/caption-visitor-proof-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the first two data rows during the telephone call.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Episode 201 · [Where do I put the fifth photograph?](201-four-places.md)
+
+**0:33–1:13 · Office display**
+
+[Load album-four-places-desk.png](../../../assets/illustrations/office-video/album-four-places-desk.png) as @image1.
+
+Show @image1 on the office monitor. Count from the door to the lift. Keep the ramp separate.
+
+**1:13–1:57 · Full-screen insert**
+
+[Load album-four-places-result.png](../../../assets/illustrations/office-video/album-four-places-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the last index before circling the count.
+
+## Episode 202 · [Why did you write three when this is page four?](202-last-place.md)
+
+**0:28–1:21 · Office display**
+
+[Load album-last-place-desk.png](../../../assets/illustrations/office-video/album-last-place-desk.png) as @image1.
+
+Show @image1 on the office monitor. Show the free fourth box first. Reveal the filled box after Adam chooses three.
+
+**1:21–2:04 · Full-screen insert**
+
+[Load album-last-place-result.png](../../../assets/illustrations/office-video/album-last-place-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the assignment before revealing the increment.
+
+## Episode 203 · [Why does it say the sheet is full when I’ve sent the same picture twice?](203-same-number.md)
+
+**0:40–1:25 · Office display**
+
+[Load album-same-number-desk.png](../../../assets/illustrations/office-video/album-same-number-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the matching number and the two different captions.
+
+**1:25–2:05 · Full-screen insert**
+
+[Load album-same-number-result.png](../../../assets/illustrations/office-video/album-same-number-result.png) as @image1.
+
+Cut to @image1 full screen. Read across one row at a time.
+
+## Episode 204 · [What happens when I leave the title blank?](204-accept-photo.md)
+
+**0:29–1:15 · Office display**
+
+[Load album-accept-photo-desk.png](../../../assets/illustrations/office-video/album-accept-photo-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold on the empty title before showing the count.
+
+**1:15–1:59 · Full-screen insert**
+
+[Load album-accept-photo-result.png](../../../assets/illustrations/office-video/album-accept-photo-result.png) as @image1.
+
+Cut to @image1 full screen. Underline the two words in memory.
+
+## Episode 205 · [Can we keep the photograph without changing the sheet?](205-loose-print.md)
+
+**0:32–1:19 · Office display**
+
+[Load album-loose-print-desk.png](../../../assets/illustrations/office-video/album-loose-print-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the outline of the approved list in view.
+
+**1:19–2:01 · Full-screen insert**
+
+[Load album-loose-print-result.png](../../../assets/illustrations/office-video/album-loose-print-result.png) as @image1.
+
+Cut to @image1 full screen. Read the number of the returned photograph.
+
+## Episode 206 · [If we need five places, why don’t we make five?](206-larger-proof.md)
+
+**0:32–1:13 · Office display**
+
+[Load album-larger-proof-desk.png](../../../assets/illustrations/office-video/album-larger-proof-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the last occupied place in each array.
+
+**1:13–1:57 · Full-screen insert**
+
+[Load album-larger-proof-result.png](../../../assets/illustrations/office-video/album-larger-proof-result.png) as @image1.
+
+Cut to @image1 full screen. Pause with the two lists side by side.
+
+## Episode 207 · [What if we don’t know the size until the file arrives?](207-request-space.md)
+
+**0:32–1:16 · Office display**
+
+[Load album-request-space-desk.png](../../../assets/illustrations/office-video/album-request-space-desk.png) as @image1.
+
+Show @image1 on the office monitor. Use both files to explain why the request is made at run time.
+
+**1:16–2:00 · Full-screen insert**
+
+[Load album-request-space-result.png](../../../assets/illustrations/office-video/album-request-space-result.png) as @image1.
+
+Cut to @image1 full screen. Point out the refusal before following the successful path.
+
+## Episode 208 · [Does sizeof know how many pictures I asked for?](208-measure-room.md)
+
+**0:32–1:19 · Office display**
+
+[Load album-measure-room-desk.png](../../../assets/illustrations/office-video/album-measure-room-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read across from each expression to its meaning.
+
+**1:19–1:54 · Full-screen insert**
+
+[Load album-measure-room-result.png](../../../assets/illustrations/office-video/album-measure-room-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the paper example separate from the program results.
+
+## Episode 209 · [Can we keep the four pictures we’ve already copied?](209-resize-copy.md)
+
+**0:29–1:16 · Office display**
+
+[Load album-resize-copy-desk.png](../../../assets/illustrations/office-video/album-resize-copy-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the original sheet on the left.
+
+**1:16–1:52 · Full-screen insert**
+
+[Load album-resize-copy-result.png](../../../assets/illustrations/office-video/album-resize-copy-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the two possible replies before showing the fifth place.
+
+## Episode 210 · [Why ask for eight places when we only need five?](210-plan-space.md)
+
+**0:30–1:24 · Office display**
+
+[Load album-plan-space-desk.png](../../../assets/illustrations/office-video/album-plan-space-desk.png) as @image1.
+
+Show @image1 on the office monitor. Circle the spare places after the first arrival.
+
+**1:24–2:00 · Full-screen insert**
+
+[Load album-plan-space-result.png](../../../assets/illustrations/office-video/album-plan-space-result.png) as @image1.
+
+Cut to @image1 full screen. Ask for predictions before reading the final row.
+
+## Episode 211 · [Where are the eight photographs?](211-reserve-only.md)
+
+**0:39–1:24 · Office display**
+
+[Load album-reserve-only-desk.png](../../../assets/illustrations/office-video/album-reserve-only-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the two separate numbers.
+
+**1:24–2:06 · Full-screen insert**
+
+[Load album-reserve-only-result.png](../../../assets/illustrations/office-video/album-reserve-only-result.png) as @image1.
+
+Cut to @image1 full screen. Cover the bottom line while Sara predicts it.
+
+## Episode 212 · [Can we finally put the ramp in the guide?](212-add-fifth.md)
+
+**0:31–1:17 · Office display**
+
+[Load album-add-fifth-desk.png](../../../assets/illustrations/office-video/album-add-fifth-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the lift visible as the request arrives.
+
+**1:17–2:03 · Full-screen insert**
+
+[Load album-add-fifth-result.png](../../../assets/illustrations/office-video/album-add-fifth-result.png) as @image1.
+
+Cut to @image1 full screen. Find number 17 before revealing the ramp.
+
+## Episode 213 · [How do we put the ramp just before the lift?](213-insert-before.md)
+
+**0:33–1:14 · Office display**
+
+[Load album-insert-before-desk.png](../../../assets/illustrations/office-video/album-insert-before-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow picture 17 from index 3 to index 4.
+
+**1:14–1:52 · Full-screen insert**
+
+[Load album-insert-before-result.png](../../../assets/illustrations/office-video/album-insert-before-result.png) as @image1.
+
+Cut to @image1 full screen. Count the three affected photographs aloud.
+
+## Episode 214 · [Why can’t I keep pointing at the lift?](214-borrow-again.md)
+
+**0:21–1:20 · Office display**
+
+[Load album-borrow-again-desk.png](../../../assets/illustrations/office-video/album-borrow-again-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold a finger over index 3 and compare the two numbers in that column.
+
+**1:20–1:56 · Full-screen insert**
+
+[Load album-borrow-again-result.png](../../../assets/illustrations/office-video/album-borrow-again-result.png) as @image1.
+
+Cut to @image1 full screen. Underline the selected number on the last line.
+
+## Episode 215 · [Can we try a failed request on purpose?](215-refuse-space.md)
+
+**0:29–1:13 · Office display**
+
+[Load album-refuse-space-desk.png](../../../assets/illustrations/office-video/album-refuse-space-desk.png) as @image1.
+
+Show @image1 on the office monitor. Stop on the catalogue rule before showing the reply.
+
+**1:13–1:56 · Full-screen insert**
+
+[Load album-refuse-space-result.png](../../../assets/illustrations/office-video/album-refuse-space-result.png) as @image1.
+
+Cut to @image1 full screen. Point to Accepted and then count the four retained rows.
+
+## Episode 216 · [Is counting the pictures enough?](216-unchanged-book.md)
+
+**0:29–1:19 · Office display**
+
+[Load album-unchanged-book-desk.png](../../../assets/illustrations/office-video/album-unchanged-book-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let the viewer spot the first letter.
+
+**1:19–2:00 · Full-screen insert**
+
+[Load album-unchanged-book-result.png](../../../assets/illustrations/office-video/album-unchanged-book-result.png) as @image1.
+
+Cut to @image1 full screen. Pause before showing the last line.
+
+## Episode 217 · [Can the person at reception add a photograph?](217-ask-photo.md)
+
+**0:29–1:03 · Office display**
+
+[Load album-ask-photo-desk.png](../../../assets/illustrations/office-video/album-ask-photo-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the space after the colon.
+
+**1:03–1:47 · Full-screen insert**
+
+[Load album-ask-photo-result.png](../../../assets/illustrations/office-video/album-ask-photo-result.png) as @image1.
+
+Cut to @image1 full screen. Let Islam predict the second reply.
+
+## Episode 218 · [Why does the old reader stop at the lift?](218-read-five.md)
+
+**0:36–1:11 · Office display**
+
+[Load album-read-five-desk.png](../../../assets/illustrations/office-video/album-read-five-desk.png) as @image1.
+
+Show @image1 on the office monitor. Include the heading as Islam counts again.
+
+**1:11–2:02 · Full-screen insert**
+
+[Load album-read-five-result.png](../../../assets/illustrations/office-video/album-read-five-result.png) as @image1.
+
+Cut to @image1 full screen. Trace the last line back to picture 17.
+
+## Episode 219 · [If the last line is wrong, which file am I looking at?](219-keep-open.md)
+
+**0:30–1:12 · Office display**
+
+[Load album-keep-open-desk.png](../../../assets/illustrations/office-video/album-keep-open-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read the ID as well as the title.
+
+**1:12–1:50 · Full-screen insert**
+
+[Load album-keep-open-result.png](../../../assets/illustrations/office-video/album-keep-open-result.png) as @image1.
+
+Cut to @image1 full screen. Read the two lines below the warning.
+
+## Episode 220 · [Does the comma in the title make another column?](220-save-six.md)
+
+**0:37–1:13 · Office display**
+
+[Load album-save-six-desk.png](../../../assets/illustrations/office-video/album-save-six-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the opening and closing quotation marks.
+
+**1:13–1:58 · Full-screen insert**
+
+[Load album-save-six-result.png](../../../assets/illustrations/office-video/album-save-six-result.png) as @image1.
+
+Cut to @image1 full screen. Cut from the filename to the last line.
+
+## Episode 221 · [These two files look different. Are the pictures the same?](221-proof-values.md)
+
+**0:31–1:22 · Office display**
+
+[Load album-proof-values-desk.png](../../../assets/illustrations/office-video/album-proof-values-desk.png) as @image1.
+
+Show @image1 on the office monitor. Compare the two first lines before discussing the reader.
+
+**1:22–1:56 · Full-screen insert**
+
+[Load album-proof-values-result.png](../../../assets/illustrations/office-video/album-proof-values-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the title, number and page across the two columns.
+
+## Episode 222 · [Why did my change appear in both copies?](222-independent-draft.md)
+
+**0:27–1:19 · Office display**
+
+[Load album-independent-draft-desk.png](../../../assets/illustrations/office-video/album-independent-draft-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point out where the characters actually live.
+
+**1:19–2:03 · Full-screen insert**
+
+[Load album-independent-draft-result.png](../../../assets/illustrations/office-video/album-independent-draft-result.png) as @image1.
+
+Cut to @image1 full screen. Cover the draft and read the original again.
+
+## Episode 223 · [Why is the help desk missing when only the second number was wrong?](223-two-arrivals.md)
+
+**0:43–1:23 · Office display**
+
+[Load album-two-arrivals-desk.png](../../../assets/illustrations/office-video/album-two-arrivals-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause on the two seventeens.
+
+**1:23–1:59 · Full-screen insert**
+
+[Load album-two-arrivals-result.png](../../../assets/illustrations/office-video/album-two-arrivals-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the final line for each request.
+
+## Episode 224 · [Can I send this copy to reception?](224-handover-guide.md)
+
+**0:31–1:09 · Office display**
+
+[Load album-handover-guide-desk.png](../../../assets/illustrations/office-video/album-handover-guide-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read the final title from left to right.
+
+**1:09–1:57 · Full-screen insert**
+
+[Load album-handover-guide-result.png](../../../assets/illustrations/office-video/album-handover-guide-result.png) as @image1.
+
+Cut to @image1 full screen. Hold the two halves of the list together.
+
+## Episode 225 · [If the count changes, where does the last picture go?](225-shorter-list.md)
+
+**0:25–1:07 · Office display**
+
+[Load album-shorter-list-desk.png](../../../assets/illustrations/office-video/album-shorter-list-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the fourth row on the right.
+
+**1:07–1:53 · Full-screen insert**
+
+[Load album-shorter-list-result.png](../../../assets/illustrations/office-video/album-shorter-list-result.png) as @image1.
+
+Cut to @image1 full screen. Circle the count and capacity separately.
+
+## Episode 226 · [Why did the lift disappear instead of the loading bay?](226-close-gap.md)
+
+**0:27–1:10 · Office display**
+
+[Load album-close-gap-desk.png](../../../assets/illustrations/office-video/album-close-gap-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to number 5 before following number 8.
+
+**1:10–1:48 · Full-screen insert**
+
+[Load album-close-gap-result.png](../../../assets/illustrations/office-video/album-close-gap-result.png) as @image1.
+
+Cut to @image1 full screen. Trace the source of the first copy.
+
+## Episode 227 · [Which door did you mean?](227-select-picture.md)
+
+**0:27–1:02 · Office display**
+
+[Load album-select-picture-desk.png](../../../assets/illustrations/office-video/album-select-picture-desk.png) as @image1.
+
+Show @image1 on the office monitor. Match the number on the slip to the first record.
+
+**1:02–1:49 · Full-screen insert**
+
+[Load album-select-picture-result.png](../../../assets/illustrations/office-video/album-select-picture-result.png) as @image1.
+
+Cut to @image1 full screen. Trace Loading bay to its new position.
+
+## Episode 228 · [Why has the ramp gone at the back?](228-space-for-ramp.md)
+
+**0:33–1:17 · Office display**
+
+[Load album-space-for-ramp-desk.png](../../../assets/illustrations/office-video/album-space-for-ramp-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause before revealing the first free index.
+
+**1:17–1:46 · Full-screen insert**
+
+[Load album-space-for-ramp-result.png](../../../assets/illustrations/office-video/album-space-for-ramp-result.png) as @image1.
+
+Cut to @image1 full screen. Hold the two views side by side.
+
+## Episode 229 · [How did you know where to put it back?](229-put-it-back.md)
+
+**0:29–1:01 · Office display**
+
+[Load album-put-it-back-desk.png](../../../assets/illustrations/office-video/album-put-it-back-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the saved index.
+
+**1:01–1:50 · Full-screen insert**
+
+[Load album-put-it-back-result.png](../../../assets/illustrations/office-video/album-put-it-back-result.png) as @image1.
+
+Cut to @image1 full screen. Read the moves from top to bottom.
+
+## Episode 230 · [Can a wrong guide have the right page count?](230-check-positions.md)
+
+**0:30–1:03 · Office display**
+
+[Load album-check-positions-desk.png](../../../assets/illustrations/office-video/album-check-positions-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the right column until Sara has written her answer.
+
+**1:03–1:36 · Full-screen insert**
+
+[Load album-check-positions-result.png](../../../assets/illustrations/office-video/album-check-positions-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the two outcomes before comparing counts.
+
+## Episode 231 · [Why do both captions start with L?](231-compare-captions.md)
+
+**0:32–1:02 · Office display**
+
+[Load album-compare-captions-desk.png](../../../assets/illustrations/office-video/album-compare-captions-desk.png) as @image1.
+
+Show @image1 on the office monitor. Reveal the two highlighted letters together.
+
+**1:02–1:50 · Full-screen insert**
+
+[Load album-compare-captions-result.png](../../../assets/illustrations/office-video/album-compare-captions-result.png) as @image1.
+
+Cut to @image1 full screen. Point from the function call to the first rule.
+
+## Episode 232 · [How can the fourth page be first?](232-page-slips.md)
+
+**0:32–1:02 · Office display**
+
+[Load album-page-slips-desk.png](../../../assets/illustrations/office-video/album-page-slips-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow the page number with each title.
+
+**1:02–1:37 · Full-screen insert**
+
+[Load album-page-slips-result.png](../../../assets/illustrations/office-video/album-page-slips-result.png) as @image1.
+
+Cut to @image1 full screen. Trace the top line across to page 4.
+
+## Episode 233 · [Where do you put the next slip?](233-file-the-slips.md)
+
+**0:31–1:05 · Office display**
+
+[Load album-file-the-slips-desk.png](../../../assets/illustrations/office-video/album-file-the-slips-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause after each move.
+
+**1:05–1:40 · Full-screen insert**
+
+[Load album-file-the-slips-result.png](../../../assets/illustrations/office-video/album-file-the-slips-result.png) as @image1.
+
+Cut to @image1 full screen. Follow West door from first insertion to last place.
+
+## Episode 234 · [Which lift did the visitor mean?](234-two-lifts.md)
+
+**0:37–1:10 · Office display**
+
+[Load album-two-lifts-desk.png](../../../assets/illustrations/office-video/album-two-lifts-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the two matching strings.
+
+**1:10–1:45 · Full-screen insert**
+
+[Load album-two-lifts-result.png](../../../assets/illustrations/office-video/album-two-lifts-result.png) as @image1.
+
+Cut to @image1 full screen. Read both page numbers aloud.
+
+## Episode 235 · [Why is the index sending me to the wrong page?](235-refresh-slips.md)
+
+**0:35–1:00 · Office display**
+
+[Load album-refresh-slips-desk.png](../../../assets/illustrations/office-video/album-refresh-slips-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the old slip beside the new last page.
+
+**1:00–1:53 · Full-screen insert**
+
+[Load album-refresh-slips-result.png](../../../assets/illustrations/office-video/album-refresh-slips-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the new number.
+
+## Episode 236 · [What happens to the index when we add the ramp?](236-desk-index.md)
+
+**0:32–1:03 · Office display**
+
+[Load album-desk-index-desk.png](../../../assets/illustrations/office-video/album-desk-index-desk.png) as @image1.
+
+Show @image1 on the office monitor. Count the photographs before revealing how many slips are needed.
+
+**1:03–1:38 · Full-screen insert**
+
+[Load album-desk-index-result.png](../../../assets/illustrations/office-video/album-desk-index-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on both views while Sara reads the ID.
+
+## Episode 237 · [Why did you only send me one photograph?](237-every-lift.md)
+
+**0:38–1:13 · Office display**
+
+[Load album-every-lift-desk.png](../../../assets/illustrations/office-video/album-every-lift-desk.png) as @image1.
+
+Show @image1 on the office monitor. Stop at the first Lift until Sara asks you to carry on.
+
+**1:13–1:47 · Full-screen insert**
+
+[Load album-every-lift-result.png](../../../assets/illustrations/office-video/album-every-lift-result.png) as @image1.
+
+Cut to @image1 full screen. Read the two IDs before revealing the count.
+
+## Episode 238 · [How do I find repeats if I don’t know the title?](238-neighbouring-slips.md)
+
+**0:32–1:13 · Office display**
+
+[Load album-neighbouring-slips-desk.png](../../../assets/illustrations/office-video/album-neighbouring-slips-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace from the unsorted guide to the adjacent Lift entries.
+
+**1:13–1:48 · Full-screen insert**
+
+[Load album-neighbouring-slips-result.png](../../../assets/illustrations/office-video/album-neighbouring-slips-result.png) as @image1.
+
+Cut to @image1 full screen. Move two fingers down the list one line at a time.
+
+## Episode 239 · [Do three photographs give us two repeats or three?](239-caption-groups.md)
+
+**0:32–1:15 · Office display**
+
+[Load album-caption-groups-desk.png](../../../assets/illustrations/office-video/album-caption-groups-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to B once on the left and twice on the right.
+
+**1:15–1:49 · Full-screen insert**
+
+[Load album-caption-groups-result.png](../../../assets/illustrations/office-video/album-caption-groups-result.png) as @image1.
+
+Cut to @image1 full screen. Cover the end mark until the three slips have been counted.
+
+## Episode 240 · [Which photograph will the library give us?](240-one-answer.md)
+
+**0:38–1:24 · Office display**
+
+[Load album-one-answer-desk.png](../../../assets/illustrations/office-video/album-one-answer-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover one page and ask which call can still be answered.
+
+**1:24–2:02 · Full-screen insert**
+
+[Load album-one-answer-result.png](../../../assets/illustrations/office-video/album-one-answer-result.png) as @image1.
+
+Cut to @image1 full screen. Show one result at a time. These are alternatives.
+
+## Episode 241 · [We found Lift. Why are you still looking?](241-left-edge.md)
+
+**0:35–1:10 · Office display**
+
+[Load album-left-edge-desk.png](../../../assets/illustrations/office-video/album-left-edge-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to both Lift entries before moving the right marker.
+
+**1:10–1:53 · Full-screen insert**
+
+[Load album-left-edge-result.png](../../../assets/illustrations/office-video/album-left-edge-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the array index and the printed page in view.
+
+## Episode 242 · [Where does the lift section finish?](242-both-edges.md)
+
+**0:38–1:17 · Office display**
+
+[Load album-both-edges-desk.png](../../../assets/illustrations/office-video/album-both-edges-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the ruler just above West door.
+
+**1:17–1:47 · Full-screen insert**
+
+[Load album-both-edges-result.png](../../../assets/illustrations/office-video/album-both-edges-result.png) as @image1.
+
+Cut to @image1 full screen. Read the page numbers aloud.
+
+## Episode 243 · [What if both lists say two and one is wrong?](243-check-captions.md)
+
+**0:35–1:14 · Office display**
+
+[Load album-check-captions-desk.png](../../../assets/illustrations/office-video/album-check-captions-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the last line of both reports until Adam has counted them.
+
+**1:14–1:48 · Full-screen insert**
+
+[Load album-check-captions-result.png](../../../assets/illustrations/office-video/album-check-captions-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the deliberate disagreement only in the last scene.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Episode 244 · [How can two empty answers be different?](244-missing-position.md)
+
+**0:34–1:05 · Office display**
+
+[Load desk-missing-position-desk.png](../../../assets/illustrations/office-video/desk-missing-position-desk.png) as @image1.
+
+Show @image1 on the office monitor. Draw each short mark between the lines of the guide.
+
+**1:05–1:53 · Full-screen insert**
+
+[Load desk-missing-position-result.png](../../../assets/illustrations/office-video/desk-missing-position-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the middle result visible as Islam changes her prediction.
+
+## Episode 245 · [What happens before the first photograph arrives?](245-empty-guide.md)
+
+**0:31–1:02 · Office display**
+
+[Load desk-empty-guide-desk.png](../../../assets/illustrations/office-video/desk-empty-guide-desk.png) as @image1.
+
+Show @image1 on the office monitor. Place the first photograph only after checking the empty list.
+
+**1:02–1:50 · Full-screen insert**
+
+[Load desk-empty-guide-result.png](../../../assets/illustrations/office-video/desk-empty-guide-result.png) as @image1.
+
+Cut to @image1 full screen. Read the four included indices and stop before 4.
+
+## Episode 246 · [Why did my phone find only one lift?](246-capital-letter.md)
+
+**0:36–1:16 · Office display**
+
+[Load desk-capital-letter-desk.png](../../../assets/illustrations/office-video/desk-capital-letter-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace each original to the copy beside it.
+
+**1:16–1:52 · Full-screen insert**
+
+[Load desk-capital-letter-result.png](../../../assets/illustrations/office-video/desk-capital-letter-result.png) as @image1.
+
+Cut to @image1 full screen. Wait for Sara to try the upper-case request before showing the second panel.
+
+## Episode 247 · [Can I type LIFT in capitals?](247-same-key.md)
+
+**0:38–1:08 · Office display**
+
+[Load desk-same-key-desk.png](../../../assets/illustrations/office-video/desk-same-key-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the lower lines while Sara compares the two originals.
+
+**1:08–1:45 · Full-screen insert**
+
+[Load desk-same-key-result.png](../../../assets/illustrations/office-video/desk-same-key-result.png) as @image1.
+
+Cut to @image1 full screen. Place the cursor beside the closing quote on the right.
+
+## Episode 248 · [Why did you sort the same list twice?](248-sort-the-keys.md)
+
+**0:35–1:15 · Office display**
+
+[Load desk-sort-the-keys-desk.png](../../../assets/illustrations/office-video/desk-sort-the-keys-desk.png) as @image1.
+
+Show @image1 on the office monitor. Show the right column without moving any cards.
+
+**1:15–1:45 · Full-screen insert**
+
+[Load desk-sort-the-keys-result.png](../../../assets/illustrations/office-video/desk-sort-the-keys-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the last card into the second position.
+
+## Episode 249 · [Can we read the original caption back?](249-desk-matches.md)
+
+**0:36–1:14 · Office display**
+
+[Load desk-desk-matches-desk.png](../../../assets/illustrations/office-video/desk-desk-matches-desk.png) as @image1.
+
+Show @image1 on the office monitor. Reveal the original column when Islam opens page 5.
+
+**1:14–1:47 · Full-screen insert**
+
+[Load desk-desk-matches-result.png](../../../assets/illustrations/office-video/desk-desk-matches-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the spelling of picture 42.
+
+## Episode 250 · [How many captions need a second look?](250-desk-repeats.md)
+
+**0:36–1:14 · Office display**
+
+[Load desk-desk-repeats-desk.png](../../../assets/illustrations/office-video/desk-desk-repeats-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read the first two groups before revealing which ones are kept.
+
+**1:14–1:44 · Full-screen insert**
+
+[Load desk-desk-repeats-result.png](../../../assets/illustrations/office-video/desk-desk-repeats-result.png) as @image1.
+
+Cut to @image1 full screen. Show the second panel when Islam looks at the clock.
+
+## Episode 251 · [Should Lift lobby be on the list too?](251-desk-prefix.md)
+
+**0:36–1:12 · Office display**
+
+[Load desk-desk-prefix-desk.png](../../../assets/illustrations/office-video/desk-desk-prefix-desk.png) as @image1.
+
+Show @image1 on the office monitor. Use paper to cover the ends of the captions.
+
+**1:12–1:49 · Full-screen insert**
+
+[Load desk-desk-prefix-result.png](../../../assets/illustrations/office-video/desk-desk-prefix-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the space and the quotation marks visible.
+
+## Episode 252 · [What if Lift is the last word?](252-part-of-caption.md)
+
+**0:38–1:14 · Office display**
+
+[Load desk-part-of-caption-desk.png](../../../assets/illustrations/office-video/desk-part-of-caption-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause after y and point out the space.
+
+**1:14–1:47 · Full-screen insert**
+
+[Load desk-part-of-caption-result.png](../../../assets/illustrations/office-video/desk-part-of-caption-result.png) as @image1.
+
+Cut to @image1 full screen. Trace the last result back to the original caption.
+
+## Episode 253 · [Do I really have to type those quotation marks?](253-read-caption.md)
+
+**0:36–1:11 · Office display**
+
+[Load desk-read-caption-desk.png](../../../assets/illustrations/office-video/desk-read-caption-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the name of the program on the first line only.
+
+**1:11–1:49 · Full-screen insert**
+
+[Load desk-read-caption-result.png](../../../assets/illustrations/office-video/desk-read-caption-result.png) as @image1.
+
+Cut to @image1 full screen. Hold for the blank line message.
+
+## Episode 254 · [Why did the next search start halfway through my last question?](254-try-another.md)
+
+**0:34–1:21 · Office display**
+
+[Load desk-try-another-desk.png](../../../assets/illustrations/office-video/desk-try-another-desk.png) as @image1.
+
+Show @image1 on the office monitor. Fold the written question just after the f.
+
+**1:21–1:54 · Full-screen insert**
+
+[Load desk-try-another-result.png](../../../assets/illustrations/office-video/desk-try-another-result.png) as @image1.
+
+Cut to @image1 full screen. Wait for Adam to type Lift before showing Ready.
+
+## Episode 255 · [Can I ask a second question without reopening the guide?](255-reception-search.md)
+
+**0:33–1:08 · Office display**
+
+[Load desk-reception-search-desk.png](../../../assets/illustrations/office-video/desk-reception-search-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the row from page to picture ID.
+
+**1:08–1:45 · Full-screen insert**
+
+[Load desk-reception-search-result.png](../../../assets/illustrations/office-video/desk-reception-search-result.png) as @image1.
+
+Cut to @image1 full screen. Leave the third answer visible before closing the desk.
+
+## Episode 256 · [Can the list change while the total stays the same?](256-count-editions.md)
+
+**0:34–1:09 · Office display**
+
+[Load edition-count-editions-desk.png](../../../assets/illustrations/office-video/edition-count-editions-desk.png) as @image1.
+
+Show @image1 on the office monitor. Align the two page numbers across the desk.
+
+**1:09–1:43 · Full-screen insert**
+
+[Load edition-count-editions-result.png](../../../assets/illustrations/office-video/edition-count-editions-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the IDs before looking at the pages.
+
+## Episode 257 · [Did we lose picture seventeen?](257-follow-the-id.md)
+
+**0:35–1:11 · Office display**
+
+[Load edition-follow-the-id-desk.png](../../../assets/illustrations/office-video/edition-follow-the-id-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the bottom line of each panel until Sara reveals the new wording.
+
+**1:11–1:48 · Full-screen insert**
+
+[Load edition-follow-the-id-result.png](../../../assets/illustrations/office-video/edition-follow-the-id-result.png) as @image1.
+
+Cut to @image1 full screen. Show ID 68 when Sara turns the print over.
+
+## Episode 258 · [How do we compare two piles without moving the pages?](258-order-the-ids.md)
+
+**0:41–1:13 · Office display**
+
+[Load edition-order-the-ids-desk.png](../../../assets/illustrations/office-video/edition-order-the-ids-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move a loose slip and leave both booklets still.
+
+**1:13–1:47 · Full-screen insert**
+
+[Load edition-order-the-ids-result.png](../../../assets/illustrations/office-video/edition-order-the-ids-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the unchanged printed row.
+
+## Episode 259 · [Which picture numbers stayed on the list?](259-compare-piles.md)
+
+**0:38–1:12 · Office display**
+
+[Load edition-compare-piles-desk.png](../../../assets/illustrations/office-video/edition-compare-piles-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the right hand still as the first left number is passed.
+
+**1:12–1:40 · Full-screen insert**
+
+[Load edition-compare-piles-result.png](../../../assets/illustrations/office-video/edition-compare-piles-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the final slip before showing the last line.
+
+## Episode 260 · [Can we keep our place when a new guide arrives?](260-change-edition.md)
+
+**0:41–1:09 · Office display**
+
+[Load edition-change-edition-desk.png](../../../assets/illustrations/office-video/edition-change-edition-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the note in view while Sara closes the booklet.
+
+**1:09–1:45 · Full-screen insert**
+
+[Load edition-change-edition-result.png](../../../assets/illustrations/office-video/edition-change-edition-result.png) as @image1.
+
+Cut to @image1 full screen. Follow 42 to the fourth page.
+
+## Episode 261 · [What if the new file uses a number twice?](261-keep-working-guide.md)
+
+**0:32–1:07 · Office display**
+
+[Load edition-keep-working-guide-desk.png](../../../assets/illustrations/office-video/edition-keep-working-guide-desk.png) as @image1.
+
+Show @image1 on the office monitor. Uncover the first column slowly so the repeated 8 is visible.
+
+**1:07–1:46 · Full-screen insert**
+
+[Load edition-keep-working-guide-result.png](../../../assets/illustrations/office-video/edition-keep-working-guide-result.png) as @image1.
+
+Cut to @image1 full screen. Ask Islam for the earlier pages before showing the right panel.
+
+## Episode 262 · [How can the third picture be on line four?](262-read-the-refusal.md)
+
+**0:36–1:12 · Office display**
+
+[Load proof-read-the-refusal-desk.png](../../../assets/illustrations/office-video/proof-read-the-refusal-desk.png) as @image1.
+
+Show @image1 on the office monitor. Match West door on the two sides.
+
+**1:12–1:43 · Full-screen insert**
+
+[Load proof-read-the-refusal-result.png](../../../assets/illustrations/office-video/proof-read-the-refusal-result.png) as @image1.
+
+Cut to @image1 full screen. Show both replies and pause before pointing to line 4.
+
+## Episode 263 · [How do I find the first eight without scrolling back?](263-remember-a-line.md)
+
+**0:37–1:16 · Office display**
+
+[Load proof-remember-a-line-desk.png](../../../assets/illustrations/office-video/proof-remember-a-line-desk.png) as @image1.
+
+Show @image1 on the office monitor. Write 2 beside the first subscript, then 3 beside the second.
+
+**1:16–1:47 · Full-screen insert**
+
+[Load proof-remember-a-line-result.png](../../../assets/illustrations/office-video/proof-remember-a-line-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on the 2 and let Adam read the pair.
+
+## Episode 264 · [Will any unused number do?](264-check-the-labels.md)
+
+**0:38–1:08 · Office display**
+
+[Load proof-check-the-labels-desk.png](../../../assets/illustrations/office-video/proof-check-the-labels-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read across the bottom row, starting with the signed list.
+
+**1:08–1:40 · Full-screen insert**
+
+[Load proof-check-the-labels-result.png](../../../assets/illustrations/office-video/proof-check-the-labels-result.png) as @image1.
+
+Cut to @image1 full screen. Return to the original label before showing the correction.
+
+## Episode 265 · [Why has the right picture got the wrong page?](265-keep-id-and-page.md)
+
+**0:33–1:13 · Office display**
+
+[Load proof-keep-id-and-page-desk.png](../../../assets/illustrations/office-video/proof-keep-id-and-page-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace both numbers across the display together.
+
+**1:13–1:40 · Full-screen insert**
+
+[Load proof-keep-id-and-page-result.png](../../../assets/illustrations/office-video/proof-keep-id-and-page-result.png) as @image1.
+
+Cut to @image1 full screen. Let Sara check the print before revealing the caption.
+
+## Episode 266 · [Can you tell me where each picture went?](266-pair-the-pages.md)
+
+**0:39–1:13 · Office display**
+
+[Load proof-pair-the-pages-desk.png](../../../assets/illustrations/office-video/proof-pair-the-pages-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point at 30 on each side and move both markers.
+
+**1:13–1:38 · Full-screen insert**
+
+[Load proof-pair-the-pages-result.png](../../../assets/illustrations/office-video/proof-pair-the-pages-result.png) as @image1.
+
+Cut to @image1 full screen. Read the bottom row from left to right.
+
+## Episode 267 · [Can I check a different heading without changing the program?](267-answer-the-printer.md)
+
+**0:33–1:09 · Office display**
+
+[Load proof-answer-the-printer-desk.png](../../../assets/illustrations/office-video/proof-answer-the-printer-desk.png) as @image1.
+
+Show @image1 on the office monitor. Leave the space between the two words in both examples.
+
+**1:09–1:39 · Full-screen insert**
+
+[Load proof-answer-the-printer-result.png](../../../assets/illustrations/office-video/proof-answer-the-printer-result.png) as @image1.
+
+Cut to @image1 full screen. Keep both 8s visible while Sammy opens the guide.
+
+## Episode 268 · [Who changed the capital letters in my index?](268-choose-a-heading.md)
+
+**0:42–1:20 · Office display**
+
+[Load print-choose-a-heading-desk.png](../../../assets/illustrations/office-video/print-choose-a-heading-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the right column until Islam reads page 2.
+
+**1:20–1:49 · Full-screen insert**
+
+[Load print-choose-a-heading-result.png](../../../assets/illustrations/office-video/print-choose-a-heading-result.png) as @image1.
+
+Cut to @image1 full screen. Pause between the third and fourth headings.
+
+## Episode 269 · [Where do I put the last comma?](269-print-the-gaps.md)
+
+**0:34–1:07 · Office display**
+
+[Load print-print-the-gaps-desk.png](../../../assets/illustrations/office-video/print-print-the-gaps-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold on the lack of punctuation after the 8.
+
+**1:07–1:39 · Full-screen insert**
+
+[Load print-print-the-gaps-result.png](../../../assets/illustrations/office-video/print-print-the-gaps-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the three contributions into the completed Lift line.
+
+## Episode 270 · [Why can’t we print pages two to five?](270-consecutive-pages.md)
+
+**0:40–1:14 · Office display**
+
+[Load print-consecutive-pages-desk.png](../../../assets/illustrations/office-video/print-consecutive-pages-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause on page 3, then follow the jump to page 4.
+
+**1:14–1:44 · Full-screen insert**
+
+[Load print-consecutive-pages-result.png](../../../assets/illustrations/office-video/print-consecutive-pages-result.png) as @image1.
+
+Cut to @image1 full screen. Read the second line in both directions.
+
+## Episode 271 · [What happens if I run it twice?](271-save-an-index.md)
+
+**0:37–1:13 · Office display**
+
+[Load print-save-an-index-desk.png](../../../assets/illustrations/office-video/print-save-an-index-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the three letters in order and stop on x.
+
+**1:13–1:48 · Full-screen insert**
+
+[Load print-save-an-index-result.png](../../../assets/illustrations/office-video/print-save-an-index-result.png) as @image1.
+
+Cut to @image1 full screen. Return to the file after the second message.
+
+## Episode 272 · [Can two indexes have six lines and still disagree?](272-check-an-index.md)
+
+**0:36–1:09 · Office display**
+
+[Load print-check-an-index-desk.png](../../../assets/illustrations/office-video/print-check-an-index-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause at each of the two spaces after Lift.
+
+**1:09–1:41 · Full-screen insert**
+
+[Load print-check-an-index-result.png](../../../assets/illustrations/office-video/print-check-an-index-result.png) as @image1.
+
+Cut to @image1 full screen. Use the original pages to decide which number belongs in the proof.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Episode 273 · [How did I bookmark the wrong lift?](273-wrong-bookmark.md)
+
+**0:40–1:13 · Office display**
+
+[Load bookmark-wrong-bookmark-desk.png](../../../assets/illustrations/office-video/bookmark-wrong-bookmark-desk.png) as @image1.
+
+Show @image1 on the office monitor. Zoom to the numbers on the two prints.
+
+**1:13–1:46 · Full-screen insert**
+
+[Load bookmark-wrong-bookmark-result.png](../../../assets/illustrations/office-video/bookmark-wrong-bookmark-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the revised column slowly. Pause on 17.
+
+## Episode 274 · [If the first position is zero, why can’t I ask for page zero?](274-page-before-index.md)
+
+**0:37–1:17 · Office display**
+
+[Load bookmark-page-before-index-desk.png](../../../assets/illustrations/office-video/bookmark-page-before-index-desk.png) as @image1.
+
+Show @image1 on the office monitor. Track Adam’s finger from the first cell to the fourth.
+
+**1:17–1:45 · Full-screen insert**
+
+[Load bookmark-page-before-index-result.png](../../../assets/illustrations/office-video/bookmark-page-before-index-result.png) as @image1.
+
+Cut to @image1 full screen. Read both accepted pages before discussing an empty guide.
+
+## Episode 275 · [Can I close the guide and still keep the bookmark?](275-read-a-mark.md)
+
+**0:33–1:11 · Office display**
+
+[Load bookmark-read-a-mark-desk.png](../../../assets/illustrations/office-video/bookmark-read-a-mark-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move from the printed line to the three fields.
+
+**1:11–1:41 · Full-screen insert**
+
+[Load bookmark-read-a-mark-result.png](../../../assets/illustrations/office-video/bookmark-read-a-mark-result.png) as @image1.
+
+Cut to @image1 full screen. Hide the album and ask Islam to read the bookmark.
+
+## Episode 276 · [The caption has changed. Is this still my photograph?](276-find-the-print.md)
+
+**0:37–1:14 · Office display**
+
+[Load bookmark-find-the-print-desk.png](../../../assets/illustrations/office-video/bookmark-find-the-print-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the caption column until Sara finds 17.
+
+**1:14–1:47 · Full-screen insert**
+
+[Load bookmark-find-the-print-result.png](../../../assets/illustrations/office-video/bookmark-find-the-print-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the absent result on screen as Sammy moves his finger away.
+
+## Episode 277 · [How do I get the page number as well as the name?](277-return-a-page.md)
+
+**0:33–1:15 · Office display**
+
+[Load bookmark-return-a-page-desk.png](../../../assets/illustrations/office-video/bookmark-return-a-page-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep both markers aligned as Adam counts.
+
+**1:15–1:45 · Full-screen insert**
+
+[Load bookmark-return-a-page-result.png](../../../assets/illustrations/office-video/bookmark-return-a-page-result.png) as @image1.
+
+Cut to @image1 full screen. Point to page 3 and read the title with it.
+
+## Episode 278 · [Did the photograph move, or did somebody rename it?](278-read-the-changes.md)
+
+**0:37–1:09 · Office display**
+
+[Load bookmark-read-the-changes-desk.png](../../../assets/illustrations/office-video/bookmark-read-the-changes-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the right column for a moment.
+
+**1:09–1:42 · Full-screen insert**
+
+[Load bookmark-read-the-changes-result.png](../../../assets/illustrations/office-video/bookmark-read-the-changes-result.png) as @image1.
+
+Cut to @image1 full screen. Read the page first, then the new words.
+
+## Episode 279 · [Has someone taken my photograph out of the guide?](279-missing-print.md)
+
+**0:36–1:12 · Office display**
+
+[Load bookmark-missing-print-desk.png](../../../assets/illustrations/office-video/bookmark-missing-print-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the guide titles visible while comparing the IDs.
+
+**1:12–1:43 · Full-screen insert**
+
+[Load bookmark-missing-print-result.png](../../../assets/illustrations/office-video/bookmark-missing-print-result.png) as @image1.
+
+Cut to @image1 full screen. Ask what the third message can tell us.
+
+## Episode 280 · [How did my lift turn into a mixing desk?](280-which-guide.md)
+
+**0:34–1:11 · Office display**
+
+[Load bookmark-which-guide-desk.png](../../../assets/illustrations/office-video/bookmark-which-guide-desk.png) as @image1.
+
+Show @image1 on the office monitor. Show both cover titles before revealing the number.
+
+**1:11–1:44 · Full-screen insert**
+
+[Load bookmark-which-guide-result.png](../../../assets/illustrations/office-video/bookmark-which-guide-result.png) as @image1.
+
+Cut to @image1 full screen. Pause at the collection decision, then continue with Reception.
+
+## Episode 281 · [Why did typing 17B bring up photograph 17?](281-whole-number.md)
+
+**0:37–1:16 · Office display**
+
+[Load bookmark-whole-number-desk.png](../../../assets/illustrations/office-video/bookmark-whole-number-desk.png) as @image1.
+
+Show @image1 on the office monitor. Zoom to the B, leaving the two digits visible.
+
+**1:16–1:44 · Full-screen insert**
+
+[Load bookmark-whole-number-result.png](../../../assets/illustrations/office-video/bookmark-whole-number-result.png) as @image1.
+
+Cut to @image1 full screen. Point to Check before turning to the right column.
+
+## Episode 282 · [Can I try the number again without starting over?](282-ask-for-photo.md)
+
+**0:37–1:08 · Office display**
+
+[Load bookmark-ask-for-photo-desk.png](../../../assets/illustrations/office-video/bookmark-ask-for-photo-desk.png) as @image1.
+
+Show @image1 on the office monitor. Reveal the replies one by one.
+
+**1:08–1:40 · Full-screen insert**
+
+[Load bookmark-ask-for-photo-result.png](../../../assets/illustrations/office-video/bookmark-ask-for-photo-result.png) as @image1.
+
+Cut to @image1 full screen. Hold the warning, then cut to the successful lookup.
+
+## Episode 283 · [Why did my photographs come back in a different order?](283-saved-order.md)
+
+**0:35–1:14 · Office display**
+
+[Load bookmark-saved-order-desk.png](../../../assets/illustrations/office-video/bookmark-saved-order-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow the route down the page without sorting.
+
+**1:14–1:42 · Full-screen insert**
+
+[Load bookmark-saved-order-result.png](../../../assets/illustrations/office-video/bookmark-saved-order-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the two answers for 17 first.
+
+## Episode 284 · [What if I only wrote down the page number?](284-move-a-bookmark.md)
+
+**0:38–1:14 · Office display**
+
+[Load bookmark-move-a-bookmark-desk.png](../../../assets/illustrations/office-video/bookmark-move-a-bookmark-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace from the ribbon through the number to the revised page.
+
+**1:14–1:55 · Full-screen insert**
+
+[Load bookmark-move-a-bookmark-result.png](../../../assets/illustrations/office-video/bookmark-move-a-bookmark-result.png) as @image1.
+
+Cut to @image1 full screen. Let Sara read the new caption before showing the original one again.
+
+## Episode 285 · [What will be left when I close the program?](285-save-one-mark.md)
+
+**0:38–1:13 · Office display**
+
+[Load saved-save-one-mark-desk.png](../../../assets/illustrations/office-video/saved-save-one-mark-desk.png) as @image1.
+
+Show @image1 on the office monitor. Zoom in on the two lines of text.
+
+**1:13–1:42 · Full-screen insert**
+
+[Load saved-save-one-mark-result.png](../../../assets/illustrations/office-video/saved-save-one-mark-result.png) as @image1.
+
+Cut to @image1 full screen. Leave the two messages side by side for a moment.
+
+## Episode 286 · [Can we read yesterday’s note without opening the guide?](286-read-one-mark.md)
+
+**0:38–1:22 · Office display**
+
+[Load saved-read-one-mark-desk.png](../../../assets/illustrations/office-video/saved-read-one-mark-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read each line and then point to its copy.
+
+**1:22–1:50 · Full-screen insert**
+
+[Load saved-read-one-mark-result.png](../../../assets/illustrations/office-video/saved-read-one-mark-result.png) as @image1.
+
+Cut to @image1 full screen. Zoom closely on the closing bracket in each reply.
+
+## Episode 287 · [How do you know there’s nothing else in the file?](287-one-more-read.md)
+
+**0:31–1:04 · Office display**
+
+[Load saved-one-more-read-desk.png](../../../assets/illustrations/office-video/saved-one-more-read-desk.png) as @image1.
+
+Show @image1 on the office monitor. Reveal the last entry on the right only after the question.
+
+**1:04–1:43 · Full-screen insert**
+
+[Load saved-one-more-read-result.png](../../../assets/illustrations/office-video/saved-one-more-read-result.png) as @image1.
+
+Cut to @image1 full screen. Pause after the first line break and then show the next one.
+
+## Episode 288 · [Which number do we keep if the new note is wrong?](288-validate-the-note.md)
+
+**0:37–1:08 · Office display**
+
+[Load saved-validate-the-note-desk.png](../../../assets/illustrations/office-video/saved-validate-the-note-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let Islam put the numbers in separate boxes.
+
+**1:08–1:38 · Full-screen insert**
+
+[Load saved-validate-the-note-result.png](../../../assets/illustrations/office-video/saved-validate-the-note-result.png) as @image1.
+
+Cut to @image1 full screen. Read the saved number after each decision.
+
+## Episode 289 · [Where did my page number come from this morning?](289-reopen-photo.md)
+
+**0:28–0:58 · Office display**
+
+[Load saved-reopen-photo-desk.png](../../../assets/illustrations/office-video/saved-reopen-photo-desk.png) as @image1.
+
+Show @image1 on the office monitor. Start on the left and uncover the right panel.
+
+**0:58–1:33 · Full-screen insert**
+
+[Load saved-reopen-photo-result.png](../../../assets/illustrations/office-video/saved-reopen-photo-result.png) as @image1.
+
+Cut to @image1 full screen. Hold the two results while Sara checks the guide.
+
+## Episode 290 · [Can a program give the right warning and still be wrong?](290-check-replies.md)
+
+**0:22–0:58 · Office display**
+
+[Load saved-check-replies-desk.png](../../../assets/illustrations/office-video/saved-check-replies-desk.png) as @image1.
+
+Show @image1 on the office monitor. Wait for Adam to write both entries.
+
+**0:58–1:27 · Full-screen insert**
+
+[Load saved-check-replies-result.png](../../../assets/illustrations/office-video/saved-check-replies-result.png) as @image1.
+
+Cut to @image1 full screen. Cover both numbers until Adam has compared the text.
+
+## Episode 291 · [Why would we ask for the same photograph twice?](291-read-the-walk.md)
+
+**0:33–1:10 · Office display**
+
+[Load saved-read-the-walk-desk.png](../../../assets/illustrations/office-video/saved-read-the-walk-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow the circles from left to right.
+
+**1:10–1:44 · Full-screen insert**
+
+[Load saved-read-the-walk-result.png](../../../assets/illustrations/office-video/saved-read-the-walk-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the first and last lines.
+
+## Episode 292 · [Do you mean stop three or line three?](292-locate-a-bad-stop.md)
+
+**0:30–1:05 · Office display**
+
+[Load saved-locate-a-bad-stop-desk.png](../../../assets/illustrations/office-video/saved-locate-a-bad-stop-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move across from 17B to stop 3.
+
+**1:05–1:35 · Full-screen insert**
+
+[Load saved-locate-a-bad-stop-result.png](../../../assets/illustrations/office-video/saved-locate-a-bad-stop-result.png) as @image1.
+
+Cut to @image1 full screen. Point to line two when Sara asks about the empty walk.
+
+## Episode 293 · [When is a full route too long?](293-eight-stops.md)
+
+**0:25–1:02 · Office display**
+
+[Load saved-eight-stops-desk.png](../../../assets/illustrations/office-video/saved-eight-stops-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the final box and read its position.
+
+**1:02–1:41 · Full-screen insert**
+
+[Load saved-eight-stops-result.png](../../../assets/illustrations/office-video/saved-eight-stops-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal line ten after the first column.
+
+## Episode 294 · [How much of the old tour did we lose?](294-keep-the-walk.md)
+
+**0:31–1:02 · Office display**
+
+[Load saved-keep-the-walk-desk.png](../../../assets/illustrations/office-video/saved-keep-the-walk-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the two sheets visible together.
+
+**1:02–1:37 · Full-screen insert**
+
+[Load saved-keep-the-walk-result.png](../../../assets/illustrations/office-video/saved-keep-the-walk-result.png) as @image1.
+
+Cut to @image1 full screen. Wait for Islam to read both ends.
+
+## Episode 295 · [Why is there a gap on the pocket card?](295-print-the-itinerary.md)
+
+**0:39–1:11 · Office display**
+
+[Load saved-print-the-itinerary-desk.png](../../../assets/illustrations/office-video/saved-print-the-itinerary-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the two columns across the desk.
+
+**1:11–1:40 · Full-screen insert**
+
+[Load saved-print-the-itinerary-result.png](../../../assets/illustrations/office-video/saved-print-the-itinerary-result.png) as @image1.
+
+Cut to @image1 full screen. Cover the dash briefly, then reveal stop four.
+
+## Episode 296 · [How can we tell which way round the walk was saved?](296-save-the-return.md)
+
+**0:29–1:03 · Office display**
+
+[Load saved-save-the-return-desk.png](../../../assets/illustrations/office-video/saved-save-the-return-desk.png) as @image1.
+
+Show @image1 on the office monitor. Ask Adam to predict the second number.
+
+**1:03–1:38 · Full-screen insert**
+
+[Load saved-save-the-return-result.png](../../../assets/illustrations/office-video/saved-save-the-return-result.png) as @image1.
+
+Cut to @image1 full screen. Pause at the second row before checking the remaining three.
+
+## Episode 297 · [Why did Back skip seven pages?](297-last-view.md)
+
+**0:42–1:15 · Office display**
+
+[Load trail-last-view-desk.png](../../../assets/illustrations/office-video/trail-last-view-desk.png) as @image1.
+
+Show @image1 on the office monitor. Slide the marker to the left with Sara.
+
+**1:15–1:41 · Full-screen insert**
+
+[Load trail-last-view-result.png](../../../assets/illustrations/office-video/trail-last-view-result.png) as @image1.
+
+Cut to @image1 full screen. Let Sara call out the page before revealing it.
+
+## Episode 298 · [How can zero mean two different things?](298-empty-view.md)
+
+**0:29–1:05 · Office display**
+
+[Load trail-empty-view-desk.png](../../../assets/illustrations/office-video/trail-empty-view-desk.png) as @image1.
+
+Show @image1 on the office monitor. Place 12 in the first empty space.
+
+**1:05–1:45 · Full-screen insert**
+
+[Load trail-empty-view-result.png](../../../assets/illustrations/office-video/trail-empty-view-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on the count before revealing each answer.
+
+## Episode 299 · [Which button should light up first?](299-edge-buttons.md)
+
+**0:36–1:08 · Office display**
+
+[Load trail-edge-buttons-desk.png](../../../assets/illustrations/office-video/trail-edge-buttons-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let Islam pick a direction at each end.
+
+**1:08–1:42 · Full-screen insert**
+
+[Load trail-edge-buttons-result.png](../../../assets/illustrations/office-video/trail-edge-buttons-result.png) as @image1.
+
+Cut to @image1 full screen. Trace the two lines that both end in 12.
+
+## Episode 300 · [Did Back work if the picture stayed the same?](300-same-again.md)
+
+**0:29–1:09 · Office display**
+
+[Load trail-same-again-desk.png](../../../assets/illustrations/office-video/trail-same-again-desk.png) as @image1.
+
+Show @image1 on the office monitor. Show the marker on the last card.
+
+**1:09–1:41 · Full-screen insert**
+
+[Load trail-same-again-result.png](../../../assets/illustrations/office-video/trail-same-again-result.png) as @image1.
+
+Cut to @image1 full screen. Cover the IDs while reading the visit count.
+
+## Episode 301 · [What happened to the photograph I could go forward to?](301-new-direction.md)
+
+**0:33–1:08 · Office display**
+
+[Load trail-new-direction-desk.png](../../../assets/illustrations/office-video/trail-new-direction-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause on 12 before the new choice.
+
+**1:08–1:40 · Full-screen insert**
+
+[Load trail-new-direction-result.png](../../../assets/illustrations/office-video/trail-new-direction-result.png) as @image1.
+
+Cut to @image1 full screen. Fold the old path after 12.
+
+## Episode 302 · [Where can I put a fifth photograph?](302-recent-four.md)
+
+**0:34–1:10 · Office display**
+
+[Load trail-recent-four-desk.png](../../../assets/illustrations/office-video/trail-recent-four-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let Adam choose the oldest visit.
+
+**1:10–1:39 · Full-screen insert**
+
+[Load trail-recent-four-result.png](../../../assets/illustrations/office-video/trail-recent-four-result.png) as @image1.
+
+Cut to @image1 full screen. Trace each copy to its new place.
+
+## Episode 303 · [Why did your Back button move my picture?](303-second-desk.md)
+
+**0:25–1:06 · Office display**
+
+[Load trail-second-desk-desk.png](../../../assets/illustrations/office-video/trail-second-desk-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the shared clip before showing the copy.
+
+**1:06–1:34 · Full-screen insert**
+
+[Load trail-second-desk-result.png](../../../assets/illustrations/office-video/trail-second-desk-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the two columns from top to bottom.
+
+## Episode 304 · [How does the viewer know whether I want a photo or a button?](304-open-a-visit.md)
+
+**0:38–1:14 · Office display**
+
+[Load trail-open-a-visit-desk.png](../../../assets/illustrations/office-video/trail-open-a-visit-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read each row as a request followed by an action.
+
+**1:14–1:46 · Full-screen insert**
+
+[Load trail-open-a-visit-result.png](../../../assets/illustrations/office-video/trail-open-a-visit-result.png) as @image1.
+
+Cut to @image1 full screen. Ask Sara to find the last page before displaying it.
+
+## Episode 305 · [Can I still go forward after a typing mistake?](305-protect-forward.md)
+
+**0:30–1:06 · Office display**
+
+[Load trail-protect-forward-desk.png](../../../assets/illustrations/office-video/trail-protect-forward-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read the number on the paper first.
+
+**1:06–1:35 · Full-screen insert**
+
+[Load trail-protect-forward-result.png](../../../assets/illustrations/office-video/trail-protect-forward-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the last line only after Sara predicts it.
+
+## Episode 306 · [Will my old bookmark bring back the whole afternoon?](306-resume-the-strip.md)
+
+**0:30–1:10 · Office display**
+
+[Load trail-resume-the-strip-desk.png](../../../assets/illustrations/office-video/trail-resume-the-strip-desk.png) as @image1.
+
+Show @image1 on the office monitor. Leave the saved lines on screen for Adam to inspect.
+
+**1:10–1:42 · Full-screen insert**
+
+[Load trail-resume-the-strip-result.png](../../../assets/illustrations/office-video/trail-resume-the-strip-result.png) as @image1.
+
+Cut to @image1 full screen. Point at the visit count before trying Back.
+
+## Episode 307 · [Why can I only go back three times on a five-stop walk?](307-replay-the-walk.md)
+
+**0:31–1:04 · Office display**
+
+[Load trail-replay-the-walk-desk.png](../../../assets/illustrations/office-video/trail-replay-the-walk-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the first stop on the paper walk.
+
+**1:04–1:29 · Full-screen insert**
+
+[Load trail-replay-the-walk-result.png](../../../assets/illustrations/office-video/trail-replay-the-walk-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on 42 while revealing the first saved stop.
+
+## Episode 308 · [Can I use Back and Forward myself now?](308-photo-console.md)
+
+**0:35–1:07 · Office display**
+
+[Load trail-photo-console-desk.png](../../../assets/illustrations/office-video/trail-photo-console-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let Sara type each request before showing the result.
+
+**1:07–1:37 · Full-screen insert**
+
+[Load trail-photo-console-result.png](../../../assets/illustrations/office-video/trail-photo-console-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the last replies before Sara presses Enter.
+
+## Episode 309 · [Will Save remember the lift or the door?](309-which-visit.md)
+
+**0:43–1:16 · Office display**
+
+[Load note-which-visit-desk.png](../../../assets/illustrations/office-video/note-which-visit-desk.png) as @image1.
+
+Show @image1 on the office monitor. Ask Sara to point at the photograph to keep.
+
+**1:16–1:44 · Full-screen insert**
+
+[Load note-which-visit-result.png](../../../assets/illustrations/office-video/note-which-visit-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the middle line before pressing Forward.
+
+## Episode 310 · [What happens if I press Save twice?](310-keep-the-door.md)
+
+**0:32–1:04 · Office display**
+
+[Load note-keep-the-door-desk.png](../../../assets/illustrations/office-video/note-keep-the-door-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point out the identical names before the second click.
+
+**1:04–1:40 · Full-screen insert**
+
+[Load note-keep-the-door-result.png](../../../assets/illustrations/office-video/note-keep-the-door-result.png) as @image1.
+
+Cut to @image1 full screen. Show Adam reading the note separately.
+
+## Episode 311 · [Can a bookmark be valid but unavailable here?](311-reopen-at-reception.md)
+
+**0:34–1:11 · Office display**
+
+[Load note-reopen-at-reception-desk.png](../../../assets/illustrations/office-video/note-reopen-at-reception-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let Islam read the collection names first.
+
+**1:11–1:39 · Full-screen insert**
+
+[Load note-reopen-at-reception-result.png](../../../assets/illustrations/office-video/note-reopen-at-reception-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the last row after the door opens.
+
+## Episode 312 · [Can you open my photograph on a fresh screen?](312-bookmark-viewer.md)
+
+**0:32–1:02 · Office display**
+
+[Load note-bookmark-viewer-desk.png](../../../assets/illustrations/office-video/note-bookmark-viewer-desk.png) as @image1.
+
+Show @image1 on the office monitor. Wait for the save message before ending the session.
+
+**1:02–1:36 · Full-screen insert**
+
+[Load note-bookmark-viewer-result.png](../../../assets/illustrations/office-video/note-bookmark-viewer-result.png) as @image1.
+
+Cut to @image1 full screen. Turn over Sara’s paper prediction.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Episode 313 · [Sammy, whose bookmark am I opening?](313-two-names.md)
+
+**0:33–1:05 · Office display**
+
+[Load names-two-names-desk.png](../../../assets/illustrations/office-video/names-two-names-desk.png) as @image1.
+
+Show @image1 on the office monitor. Reveal the photograph numbers after the names.
+
+**1:05–1:43 · Full-screen insert**
+
+[Load names-two-names-result.png](../../../assets/illustrations/office-video/names-two-names-result.png) as @image1.
+
+Cut to @image1 full screen. Trace the dot on each line. Read the first two lines together and then the next two.
+
+## Episode 314 · [Do I need a new print statement for every bookmark?](314-read-the-list.md)
+
+**0:36–1:11 · Office display**
+
+[Load names-read-the-list-desk.png](../../../assets/illustrations/office-video/names-read-the-list-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point out the unused place on the right.
+
+**1:11–1:49 · Full-screen insert**
+
+[Load names-read-the-list-result.png](../../../assets/illustrations/office-video/names-read-the-list-result.png) as @image1.
+
+Cut to @image1 full screen. Match each expression with its value.
+
+## Episode 315 · [Why did lift open the lift lobby?](315-match-a-name.md)
+
+**0:31–1:05 · Office display**
+
+[Load names-match-a-name-desk.png](../../../assets/illustrations/office-video/names-match-a-name-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover and then reveal the word lobby.
+
+**1:05–1:39 · Full-screen insert**
+
+[Load names-match-a-name-result.png](../../../assets/illustrations/office-video/names-match-a-name-result.png) as @image1.
+
+Cut to @image1 full screen. Pause at the capital L on the last line.
+
+## Episode 316 · [Why do I keep getting the first photo?](316-missing-name.md)
+
+**0:32–1:07 · Office display**
+
+[Load names-missing-name-desk.png](../../../assets/illustrations/office-video/names-missing-name-desk.png) as @image1.
+
+Show @image1 on the office monitor. Stop Adam’s finger just beyond ramp.
+
+**1:07–1:47 · Full-screen insert**
+
+[Load names-missing-name-result.png](../../../assets/illustrations/office-video/names-missing-name-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the successful requests visible above and below.
+
+## Episode 317 · [How did both labels change at once?](317-keep-a-copy.md)
+
+**0:31–1:09 · Office display**
+
+[Load names-keep-a-copy-desk.png](../../../assets/illustrations/office-video/names-keep-a-copy-desk.png) as @image1.
+
+Show @image1 on the office monitor. Change the pad while leaving the card untouched.
+
+**1:09–1:48 · Full-screen insert**
+
+[Load names-keep-a-copy-result.png](../../../assets/illustrations/office-video/names-keep-a-copy-result.png) as @image1.
+
+Cut to @image1 full screen. Read each row from left to right.
+
+## Episode 318 · [Will twelve letters fit in twelve spaces?](318-name-space.md)
+
+**0:31–1:16 · Office display**
+
+[Load names-name-space-desk.png](../../../assets/illustrations/office-video/names-name-space-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the space between the words and then the marker.
+
+**1:16–1:50 · Full-screen insert**
+
+[Load names-name-space-result.png](../../../assets/illustrations/office-video/names-name-space-result.png) as @image1.
+
+Cut to @image1 full screen. Let Sara add the final s before comparing the totals.
+
+## Episode 319 · [Why can I see two names that look exactly alike?](319-name-rules.md)
+
+**0:28–1:04 · Office display**
+
+[Load names-name-rules-desk.png](../../../assets/illustrations/office-video/names-name-rules-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold both labels steady for the comparison.
+
+**1:04–1:41 · Full-screen insert**
+
+[Load names-name-rules-result.png](../../../assets/illustrations/office-video/names-name-rules-result.png) as @image1.
+
+Cut to @image1 full screen. Read the last two lines together.
+
+## Episode 320 · [Can I reuse the same box for the next name?](320-add-a-card.md)
+
+**0:33–1:18 · Office display**
+
+[Load names-add-a-card-desk.png](../../../assets/illustrations/office-video/names-add-a-card-desk.png) as @image1.
+
+Show @image1 on the office monitor. Place the window label beside arrival.
+
+**1:18–1:43 · Full-screen insert**
+
+[Load names-add-a-card-result.png](../../../assets/illustrations/office-video/names-add-a-card-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the first and second replies.
+
+## Episode 321 · [Which photograph wins if we both call it entrance?](321-same-name.md)
+
+**0:30–1:06 · Office display**
+
+[Load names-same-name-desk.png](../../../assets/illustrations/office-video/names-same-name-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the two requests side by side.
+
+**1:06–1:39 · Full-screen insert**
+
+[Load names-same-name-result.png](../../../assets/illustrations/office-video/names-same-name-result.png) as @image1.
+
+Cut to @image1 full screen. Read the two photo numbers after the second attempt.
+
+## Episode 322 · [Can I call the same photograph something else?](322-one-photo.md)
+
+**0:35–1:12 · Office display**
+
+[Load names-one-photo-desk.png](../../../assets/illustrations/office-video/names-one-photo-desk.png) as @image1.
+
+Show @image1 on the office monitor. Begin with the numbers, then uncover the labels.
+
+**1:12–1:45 · Full-screen insert**
+
+[Load names-one-photo-result.png](../../../assets/illustrations/office-video/names-one-photo-result.png) as @image1.
+
+Cut to @image1 full screen. Pause after the first match.
+
+## Episode 323 · [What should I do when all four places are taken?](323-full-shelf.md)
+
+**0:31–1:05 · Office display**
+
+[Load names-full-shelf-desk.png](../../../assets/illustrations/office-video/names-full-shelf-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the fifth request outside the row.
+
+**1:05–1:40 · Full-screen insert**
+
+[Load names-full-shelf-result.png](../../../assets/illustrations/office-video/names-full-shelf-result.png) as @image1.
+
+Cut to @image1 full screen. Read the second request carefully.
+
+## Episode 324 · [What page is my bookmark on today?](324-find-by-label.md)
+
+**0:35–1:12 · Office display**
+
+[Load names-find-by-label-desk.png](../../../assets/illustrations/office-video/names-find-by-label-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to 17 in both places.
+
+**1:12–1:44 · Full-screen insert**
+
+[Load names-find-by-label-result.png](../../../assets/illustrations/office-video/names-find-by-label-result.png) as @image1.
+
+Cut to @image1 full screen. Compare each pair of replies.
+
+## Episode 325 · [Can I change entrance to west door without losing the picture?](325-new-label.md)
+
+**0:36–1:15 · Office display**
+
+[Load names-new-label-desk.png](../../../assets/illustrations/office-video/names-new-label-desk.png) as @image1.
+
+Show @image1 on the office monitor. Place the new word over the original.
+
+**1:15–1:42 · Full-screen insert**
+
+[Load names-new-label-result.png](../../../assets/illustrations/office-video/names-new-label-result.png) as @image1.
+
+Cut to @image1 full screen. Count the cards before reading the new name.
+
+## Episode 326 · [Why is the same name sometimes all right?](326-rename-decisions.md)
+
+**0:33–1:07 · Office display**
+
+[Load names-rename-decisions-desk.png](../../../assets/illustrations/office-video/names-rename-decisions-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to each position with a different hand.
+
+**1:07–1:39 · Full-screen insert**
+
+[Load names-rename-decisions-result.png](../../../assets/illustrations/office-video/names-rename-decisions-result.png) as @image1.
+
+Cut to @image1 full screen. Read the messages in order.
+
+## Episode 327 · [If the meeting point moves, do the drivers move too?](327-move-one-mark.md)
+
+**0:35–1:14 · Office display**
+
+[Load names-move-one-mark-desk.png](../../../assets/illustrations/office-video/names-move-one-mark-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep a finger on arrival.
+
+**1:14–1:49 · Full-screen insert**
+
+[Load names-move-one-mark-result.png](../../../assets/illustrations/office-video/names-move-one-mark-result.png) as @image1.
+
+Cut to @image1 full screen. Leave the second card in place.
+
+## Episode 328 · [If I take out the middle card, where does the next one go?](328-close-the-gap.md)
+
+**0:31–1:10 · Office display**
+
+[Load names-close-the-gap-desk.png](../../../assets/illustrations/office-video/names-close-the-gap-desk.png) as @image1.
+
+Show @image1 on the office monitor. Count the two cards on the right.
+
+**1:10–1:45 · Full-screen insert**
+
+[Load names-close-the-gap-result.png](../../../assets/illustrations/office-video/names-close-the-gap-result.png) as @image1.
+
+Cut to @image1 full screen. Compare each label with its number.
+
+## Episode 329 · [Why did the same position open another photograph?](329-look-again.md)
+
+**0:31–1:10 · Office display**
+
+[Load names-look-again-desk.png](../../../assets/illustrations/office-video/names-look-again-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold a pointer level with position 1.
+
+**1:10–1:38 · Full-screen insert**
+
+[Load names-look-again-result.png](../../../assets/illustrations/office-video/names-look-again-result.png) as @image1.
+
+Cut to @image1 full screen. Highlight the photograph number.
+
+## Episode 330 · [Can you put the list back the way it was?](330-undo-one-edit.md)
+
+**0:31–1:06 · Office display**
+
+[Load names-undo-one-edit-desk.png](../../../assets/illustrations/office-video/names-undo-one-edit-desk.png) as @image1.
+
+Show @image1 on the office monitor. Leave arrival visible while Islam tries the edit.
+
+**1:06–1:41 · Full-screen insert**
+
+[Load names-undo-one-edit-result.png](../../../assets/illustrations/office-video/names-undo-one-edit-result.png) as @image1.
+
+Cut to @image1 full screen. Replay the last two rows.
+
+## Episode 331 · [Can I type west door with a space in the middle?](331-type-a-name.md)
+
+**0:32–1:03 · Office display**
+
+[Load names-type-a-name-desk.png](../../../assets/illustrations/office-video/names-type-a-name-desk.png) as @image1.
+
+Show @image1 on the office monitor. Stop after west while Islam waits.
+
+**1:03–1:45 · Full-screen insert**
+
+[Load names-type-a-name-result.png](../../../assets/illustrations/office-video/names-type-a-name-result.png) as @image1.
+
+Cut to @image1 full screen. Count the space as one character.
+
+## Episode 332 · [How does it know where the name finishes?](332-find-an-equals.md)
+
+**0:37–1:11 · Office display**
+
+[Load names-find-an-equals-desk.png](../../../assets/illustrations/office-video/names-find-an-equals-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the equals sign after door.
+
+**1:11–1:52 · Full-screen insert**
+
+[Load names-find-an-equals-result.png](../../../assets/illustrations/office-video/names-find-an-equals-result.png) as @image1.
+
+Cut to @image1 full screen. Read the last tail exactly as written.
+
+## Episode 333 · [Is the number seventeen or seventeen B?](333-type-one-card.md)
+
+**0:31–1:05 · Office display**
+
+[Load names-type-one-card-desk.png](../../../assets/illustrations/office-video/names-type-one-card-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the rejected part of each line.
+
+**1:05–1:42 · Full-screen insert**
+
+[Load names-type-one-card-result.png](../../../assets/illustrations/office-video/names-type-one-card-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the first and last refusal.
+
+## Episode 334 · [Do I have to type the photo number again?](334-name-the-view.md)
+
+**0:34–1:12 · Office display**
+
+[Load names-name-the-view-desk.png](../../../assets/illustrations/office-video/names-name-the-view-desk.png) as @image1.
+
+Show @image1 on the office monitor. Show the marker on the earlier visit.
+
+**1:12–1:44 · Full-screen insert**
+
+[Load names-name-the-view-result.png](../../../assets/illustrations/office-video/names-name-the-view-result.png) as @image1.
+
+Cut to @image1 full screen. Read the number before Islam types.
+
+## Episode 335 · [Can I go back after opening a bookmark?](335-ask-by-name.md)
+
+**0:34–1:09 · Office display**
+
+[Load names-ask-by-name-desk.png](../../../assets/illustrations/office-video/names-ask-by-name-desk.png) as @image1.
+
+Show @image1 on the office monitor. Label the two lists before reading them.
+
+**1:09–1:40 · Full-screen insert**
+
+[Load names-ask-by-name-result.png](../../../assets/illustrations/office-video/names-ask-by-name-result.png) as @image1.
+
+Cut to @image1 full screen. Press Back once and read the photo number.
+
+## Episode 336 · [How do I know which bookmarks are still available?](336-two-requests.md)
+
+**0:31–1:12 · Office display**
+
+[Load names-two-requests-desk.png](../../../assets/illustrations/office-video/names-two-requests-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read the labels before the first prompt.
+
+**1:12–1:43 · Full-screen insert**
+
+[Load names-two-requests-result.png](../../../assets/illustrations/office-video/names-two-requests-result.png) as @image1.
+
+Cut to @image1 full screen. Leave time to read the two names.
+
+## Episode 337 · [Which desk sent me this list?](337-read-the-header.md)
+
+**0:33–1:05 · Office display**
+
+[Load names-read-the-header-desk.png](../../../assets/illustrations/office-video/names-read-the-header-desk.png) as @image1.
+
+Show @image1 on the office monitor. Uncover the top lines together.
+
+**1:05–1:43 · Full-screen insert**
+
+[Load names-read-the-header-result.png](../../../assets/illustrations/office-video/names-read-the-header-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the two heading checks. Now uncover the third file one line at a time.
+
+## Episode 338 · [Which line do you want me to correct?](338-problem-line.md)
+
+**0:37–1:13 · Office display**
+
+[Load names-problem-line-desk.png](../../../assets/illustrations/office-video/names-problem-line-desk.png) as @image1.
+
+Show @image1 on the office monitor. Show the B on line three.
+
+**1:13–1:49 · Full-screen insert**
+
+[Load names-problem-line-result.png](../../../assets/illustrations/office-video/names-problem-line-result.png) as @image1.
+
+Cut to @image1 full screen. Read the line numbers before explaining the messages.
+
+## Episode 339 · [Did you just replace my good list with half a file?](339-keep-my-list.md)
+
+**0:32–1:14 · Office display**
+
+[Load names-keep-my-list-desk.png](../../../assets/illustrations/office-video/names-keep-my-list-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the old card visible.
+
+**1:14–1:49 · Full-screen insert**
+
+[Load names-keep-my-list-result.png](../../../assets/illustrations/office-video/names-keep-my-list-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the last two lines.
+
+## Episode 340 · [Will the last digit fit?](340-longest-line.md)
+
+**0:35–1:03 · Office display**
+
+[Load names-longest-line-desk.png](../../../assets/illustrations/office-video/names-longest-line-desk.png) as @image1.
+
+Show @image1 on the office monitor. Count the space before moving to the digits.
+
+**1:03–1:42 · Full-screen insert**
+
+[Load names-longest-line-result.png](../../../assets/illustrations/office-video/names-longest-line-result.png) as @image1.
+
+Cut to @image1 full screen. Hold the last nines in view.
+
+## Episode 341 · [Can I save this list without losing yesterday’s?](341-write-a-list.md)
+
+**0:34–1:08 · Office display**
+
+[Load names-write-a-list-desk.png](../../../assets/illustrations/office-video/names-write-a-list-desk.png) as @image1.
+
+Show @image1 on the office monitor. Start with the empty folder. Reveal the three lines.
+
+**1:08–1:41 · Full-screen insert**
+
+[Load names-write-a-list-result.png](../../../assets/illustrations/office-video/names-write-a-list-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on the second reply.
+
+## Episode 342 · [How do I know both names came back?](342-read-it-back.md)
+
+**0:30–1:04 · Office display**
+
+[Load names-read-it-back-desk.png](../../../assets/illustrations/office-video/names-read-it-back-desk.png) as @image1.
+
+Show @image1 on the office monitor. Reveal the numbers after Sara reads the names.
+
+**1:04–1:35 · Full-screen insert**
+
+[Load names-read-it-back-result.png](../../../assets/illustrations/office-video/names-read-it-back-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the new expectation before showing the second result.
+
+## Episode 343 · [Why is the first line still there?](343-blank-list.md)
+
+**0:24–0:59 · Office display**
+
+[Load names-blank-list-desk.png](../../../assets/illustrations/office-video/names-blank-list-desk.png) as @image1.
+
+Show @image1 on the office monitor. Start with the headings and uncover the rows.
+
+**0:59–1:34 · Full-screen insert**
+
+[Load names-blank-list-result.png](../../../assets/illustrations/office-video/names-blank-list-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on zero before showing the blank line question.
+
+## Episode 344 · [Will my bookmarks work in the pocket guide?](344-check-the-edition.md)
+
+**0:32–0:59 · Office display**
+
+[Load names-check-the-edition-desk.png](../../../assets/illustrations/office-video/names-check-the-edition-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let Sara find the last number herself.
+
+**0:59–1:32 · Full-screen insert**
+
+[Load names-check-the-edition-result.png](../../../assets/illustrations/office-video/names-check-the-edition-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the third reply after the missing one.
+
+## Episode 345 · [What if I call a bookmark b?](345-open-by-prefix.md)
+
+**0:38–1:15 · Office display**
+
+[Load names-open-by-prefix-desk.png](../../../assets/illustrations/office-video/names-open-by-prefix-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the lowercase b visible in both rows.
+
+**1:15–1:43 · Full-screen insert**
+
+[Load names-open-by-prefix-result.png](../../../assets/illustrations/office-video/names-open-by-prefix-result.png) as @image1.
+
+Cut to @image1 full screen. Pause after Back before revealing Forward.
+
+## Episode 346 · [Can I save the picture I’m looking at?](346-name-on-screen.md)
+
+**0:41–1:18 · Office display**
+
+[Load names-name-on-screen-desk.png](../../../assets/illustrations/office-video/names-name-on-screen-desk.png) as @image1.
+
+Show @image1 on the office monitor. Reveal the number beside West door.
+
+**1:18–1:45 · Full-screen insert**
+
+[Load names-name-on-screen-result.png](../../../assets/illustrations/office-video/names-name-on-screen-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the first number on screen.
+
+## Episode 347 · [Can I still go forward after a typing mistake?](347-desk-requests.md)
+
+**0:35–1:09 · Office display**
+
+[Load names-desk-requests-desk.png](../../../assets/illustrations/office-video/names-desk-requests-desk.png) as @image1.
+
+Show @image1 on the office monitor. Show exactly where the second o is missing.
+
+**1:09–1:41 · Full-screen insert**
+
+[Load names-desk-requests-result.png](../../../assets/illustrations/office-video/names-desk-requests-result.png) as @image1.
+
+Cut to @image1 full screen. Pause before revealing page three.
+
+## Episode 348 · [Will both names be there in the morning?](348-named-viewer.md)
+
+**0:32–1:00 · Office display**
+
+[Load names-named-viewer-desk.png](../../../assets/illustrations/office-video/names-named-viewer-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cut from s to the three saved lines.
+
+**1:00–1:32 · Full-screen insert**
+
+[Load names-named-viewer-result.png](../../../assets/illustrations/office-video/names-named-viewer-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the names only after the read.
+
+## Episode 349 · [Did we both save the same thing?](349-compare-a-pair.md)
+
+**0:35–1:07 · Office display**
+
+[Load names-compare-a-pair-desk.png](../../../assets/illustrations/office-video/names-compare-a-pair-desk.png) as @image1.
+
+Show @image1 on the office monitor. Reveal the numbers after both speakers have read the names.
+
+**1:07–1:37 · Full-screen insert**
+
+[Load names-compare-a-pair-result.png](../../../assets/illustrations/office-video/names-compare-a-pair-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the last pair until Islam identifies the ramp.
+
+## Episode 350 · [Can two more names fit in one space?](350-combine-two-lists.md)
+
+**0:34–1:09 · Office display**
+
+[Load names-combine-two-lists-desk.png](../../../assets/illustrations/office-video/names-combine-two-lists-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the matching names level.
+
+**1:09–1:41 · Full-screen insert**
+
+[Load names-combine-two-lists-result.png](../../../assets/illustrations/office-video/names-combine-two-lists-result.png) as @image1.
+
+Cut to @image1 full screen. Read the additions before counting the cards.
+
+## Episode 351 · [What happened to the first card?](351-stop-at-a-clash.md)
+
+**0:31–1:03 · Office display**
+
+[Load names-stop-at-a-clash-desk.png](../../../assets/illustrations/office-video/names-stop-at-a-clash-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the two numbers beside arrival.
+
+**1:03–1:35 · Full-screen insert**
+
+[Load names-stop-at-a-clash-result.png](../../../assets/illustrations/office-video/names-stop-at-a-clash-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the two answers at the bottom.
+
+## Episode 352 · [Which copy should I take with me?](352-third-copy.md)
+
+**0:39–1:14 · Office display**
+
+[Load names-third-copy-desk.png](../../../assets/illustrations/office-video/names-third-copy-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the third filename when Islam finds east.
+
+**1:14–1:41 · Full-screen insert**
+
+[Load names-third-copy-result.png](../../../assets/illustrations/office-video/names-third-copy-result.png) as @image1.
+
+Cut to @image1 full screen. Read down the two columns together. Then cut to Islam picking up the list.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the source search examples taught in the linked lessons.
+## Episode 353 · [Sammy, what did I call that entrance?](353-remember-east.md)
+
+**0:40–1:12 · Office display**
+
+[Load find-remember-east-desk.png](../../../assets/illustrations/office-video/find-remember-east-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the ends of both labels, then uncover them.
+
+**1:12–1:41 · Full-screen insert**
+
+[Load find-remember-east-result.png](../../../assets/illustrations/office-video/find-remember-east-result.png) as @image1.
+
+Cut to @image1 full screen. Hold both answers together.
+
+## Episode 354 · [Do I have to count the letters myself?](354-use-typed-length.md)
+
+**0:39–1:11 · Office display**
+
+[Load find-use-typed-length-desk.png](../../../assets/illustrations/office-video/find-use-typed-length-desk.png) as @image1.
+
+Show @image1 on the office monitor. Tap both highlighted letters as you count.
+
+**1:11–1:47 · Full-screen insert**
+
+[Load find-use-typed-length-result.png](../../../assets/illustrations/office-video/find-use-typed-length-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the space before the last letter.
+
+## Episode 355 · [What if the name ends first?](355-shorter-label.md)
+
+**0:37–1:10 · Office display**
+
+[Load find-shorter-label-desk.png](../../../assets/illustrations/office-video/find-shorter-label-desk.png) as @image1.
+
+Show @image1 on the office monitor. Align END with SP in the first pair.
+
+**1:10–1:43 · Full-screen insert**
+
+[Load find-shorter-label-result.png](../../../assets/illustrations/office-video/find-shorter-label-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the short label before the longer one.
+
+## Episode 356 · [Why did every name come up?](356-nothing-typed.md)
+
+**0:37–1:11 · Office display**
+
+[Load find-nothing-typed-desk.png](../../../assets/illustrations/office-video/find-nothing-typed-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause on zero before showing the search prompt.
+
+**1:11–1:47 · Full-screen insert**
+
+[Load find-nothing-typed-result.png](../../../assets/illustrations/office-video/find-nothing-typed-result.png) as @image1.
+
+Cut to @image1 full screen. Distinguish the viewer rule from the little comparison program.
+
+## Episode 357 · [Why did the lobby disappear?](357-keep-looking.md)
+
+**0:35–1:04 · Office display**
+
+[Load find-keep-looking-desk.png](../../../assets/illustrations/office-video/find-keep-looking-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow all four names before reading the total.
+
+**1:04–1:34 · Full-screen insert**
+
+[Load find-keep-looking-result.png](../../../assets/illustrations/office-video/find-keep-looking-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the second name visible as Sammy moves the card.
+
+## Episode 358 · [I pressed two. Why am I looking at a lift?](358-which-card.md)
+
+**0:33–1:01 · Office display**
+
+[Load find-which-card-desk.png](../../../assets/illustrations/office-video/find-which-card-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow the second row across.
+
+**1:01–1:35 · Full-screen insert**
+
+[Load find-which-card-result.png](../../../assets/illustrations/office-video/find-which-card-result.png) as @image1.
+
+Cut to @image1 full screen. Change only the card position.
+
+## Episode 359 · [What if I remember the last word?](359-lift-anywhere.md)
+
+**0:37–1:07 · Office display**
+
+[Load find-lift-anywhere-desk.png](../../../assets/illustrations/office-video/find-lift-anywhere-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move the pointer past the space before showing the match.
+
+**1:07–1:45 · Full-screen insert**
+
+[Load find-lift-anywhere-result.png](../../../assets/illustrations/office-video/find-lift-anywhere-result.png) as @image1.
+
+Cut to @image1 full screen. Read both answers for north lift.
+
+## Episode 360 · [Why does the screen say six when I count seven?](360-where-it-starts.md)
+
+**0:34–1:04 · Office display**
+
+[Load find-where-it-starts-desk.png](../../../assets/illustrations/office-video/find-where-it-starts-desk.png) as @image1.
+
+Show @image1 on the office monitor. Count from the box numbered zero.
+
+**1:04–1:36 · Full-screen insert**
+
+[Load find-where-it-starts-result.png](../../../assets/illustrations/office-video/find-where-it-starts-result.png) as @image1.
+
+Cut to @image1 full screen. Point to 6 and 7 before revealing the letter.
+
+## Episode 361 · [I asked for lift. Why did I get the lobby as well?](361-print-the-hit.md)
+
+**0:37–1:10 · Office display**
+
+[Load find-print-the-hit-desk.png](../../../assets/illustrations/office-video/find-print-the-hit-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the end marker after the y.
+
+**1:10–1:43 · Full-screen insert**
+
+[Load find-print-the-hit-result.png](../../../assets/illustrations/office-video/find-print-the-hit-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the two conversions.
+
+## Episode 362 · [Can you show me where you found it?](362-frame-the-match.md)
+
+**0:36–1:15 · Office display**
+
+[Load find-frame-the-match-desk.png](../../../assets/illustrations/office-video/find-frame-the-match-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the first and second b in view.
+
+**1:15–1:44 · Full-screen insert**
+
+[Load find-frame-the-match-result.png](../../../assets/illustrations/office-video/find-frame-the-match-result.png) as @image1.
+
+Cut to @image1 full screen. Show what happens at the start and end.
+
+## Episode 363 · [Does a lift in forklift count?](363-little-word.md)
+
+**0:35–1:04 · Office display**
+
+[Load find-little-word-desk.png](../../../assets/illustrations/office-video/find-little-word-desk.png) as @image1.
+
+Show @image1 on the office monitor. Uncover the k and then the e.
+
+**1:04–1:36 · Full-screen insert**
+
+[Load find-little-word-result.png](../../../assets/illustrations/office-video/find-little-word-result.png) as @image1.
+
+Cut to @image1 full screen. Read the right column in order.
+
+## Episode 364 · [Did we save that photograph twice?](364-one-row-per-name.md)
+
+**0:33–1:09 · Office display**
+
+[Load find-one-row-per-name-desk.png](../../../assets/illustrations/office-video/find-one-row-per-name-desk.png) as @image1.
+
+Show @image1 on the office monitor. Underline both copies of door.
+
+**1:09–1:43 · Full-screen insert**
+
+[Load find-one-row-per-name-result.png](../../../assets/illustrations/office-video/find-one-row-per-name-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the headings before reading the numbers.
+
+## Episode 365 · [Does the capital letter make a difference?](365-cases-on-paper.md)
+
+**0:39–1:13 · Office display**
+
+[Load find-cases-on-paper-desk.png](../../../assets/illustrations/office-video/find-cases-on-paper-desk.png) as @image1.
+
+Show @image1 on the office monitor. Count the moves along each row.
+
+**1:13–1:48 · Full-screen insert**
+
+[Load find-cases-on-paper-result.png](../../../assets/illustrations/office-video/find-cases-on-paper-result.png) as @image1.
+
+Cut to @image1 full screen. Show the original before the copy.
+
+## Episode 366 · [How did two spaces get in there?](366-space-pending.md)
+
+**0:33–1:08 · Office display**
+
+[Load find-space-pending-desk.png](../../../assets/illustrations/office-video/find-space-pending-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the word Lobby out of view until L arrives.
+
+**1:08–1:39 · Full-screen insert**
+
+[Load find-space-pending-result.png](../../../assets/illustrations/office-video/find-space-pending-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the distance to each bracket.
+
+## Episode 367 · [What will the computer actually look for?](367-search-spelling.md)
+
+**0:32–1:05 · Office display**
+
+[Load find-search-spelling-desk.png](../../../assets/illustrations/office-video/find-search-spelling-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to Search for before reading the second line.
+
+**1:05–1:37 · Full-screen insert**
+
+[Load find-search-spelling-result.png](../../../assets/illustrations/office-video/find-search-spelling-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the final s.
+
+## Episode 368 · [Do I have to type the names in again?](368-saved-starts.md)
+
+**0:36–1:15 · Office display**
+
+[Load find-saved-starts-desk.png](../../../assets/illustrations/office-video/find-saved-starts-desk.png) as @image1.
+
+Show @image1 on the office monitor. Start at reception and read down the file.
+
+**1:15–1:45 · Full-screen insert**
+
+[Load find-saved-starts-result.png](../../../assets/illustrations/office-video/find-saved-starts-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the choice before the photo number.
+
+## Episode 369 · [Which search should I use?](369-three-modes.md)
+
+**0:37–1:08 · Office display**
+
+[Load find-three-modes-desk.png](../../../assets/illustrations/office-video/find-three-modes-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the letter just before each match.
+
+**1:08–1:39 · Full-screen insert**
+
+[Load find-three-modes-result.png](../../../assets/illustrations/office-video/find-three-modes-result.png) as @image1.
+
+Cut to @image1 full screen. Finish with the zero before discussing a fair comparison.
+
+## Episode 370 · [Why do both answers say seventeen?](370-two-labels-one-photo.md)
+
+**0:33–1:03 · Office display**
+
+[Load find-two-labels-one-photo-desk.png](../../../assets/illustrations/office-video/find-two-labels-one-photo-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow the first two numbers together.
+
+**1:03–1:35 · Full-screen insert**
+
+[Load find-two-labels-one-photo-result.png](../../../assets/illustrations/office-video/find-two-labels-one-photo-result.png) as @image1.
+
+Cut to @image1 full screen. Move 9 into the middle for the second explanation.
+
+## Episode 371 · [Can I type the next search myself?](371-ask-the-list.md)
+
+**0:32–1:03 · Office display**
+
+[Load find-ask-the-list-desk.png](../../../assets/illustrations/office-video/find-ask-the-list-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the first row before pressing Enter.
+
+**1:03–1:39 · Full-screen insert**
+
+[Load find-ask-the-list-result.png](../../../assets/illustrations/office-video/find-ask-the-list-result.png) as @image1.
+
+Cut to @image1 full screen. Show the last reply after Sara tries again.
+
+## Episode 372 · [Can I put two and a question mark?](372-choose-a-line.md)
+
+**0:34–1:03 · Office display**
+
+[Load find-choose-a-line-desk.png](../../../assets/illustrations/office-video/find-choose-a-line-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the question mark before moving to the three.
+
+**1:03–1:39 · Full-screen insert**
+
+[Load find-choose-a-line-result.png](../../../assets/illustrations/office-video/find-choose-a-line-result.png) as @image1.
+
+Cut to @image1 full screen. Hold choice two beside position one.
+
+## Episode 373 · [How did you know I meant the lobby?](373-read-my-choice.md)
+
+**0:36–1:09 · Office display**
+
+[Load find-read-my-choice-desk.png](../../../assets/illustrations/office-video/find-read-my-choice-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the second name to its photograph.
+
+**1:09–1:44 · Full-screen insert**
+
+[Load find-read-my-choice-result.png](../../../assets/illustrations/office-video/find-read-my-choice-result.png) as @image1.
+
+Cut to @image1 full screen. Leave the projector blank while the pair is read.
+
+## Episode 374 · [Did you move my bookmark?](374-card-moved.md)
+
+**0:35–1:06 · Office display**
+
+[Load find-card-moved-desk.png](../../../assets/illustrations/office-video/find-card-moved-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move from the highlighted name on the left to the same name on the right.
+
+**1:06–1:34 · Full-screen insert**
+
+[Load find-card-moved-result.png](../../../assets/illustrations/office-video/find-card-moved-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the two pairs before returning to the desk.
+
+## Episode 375 · [What if somebody changed the photo?](375-different-pair.md)
+
+**0:35–1:08 · Office display**
+
+[Load find-different-pair-desk.png](../../../assets/illustrations/office-video/find-different-pair-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hide the numbers until Islam asks to see them.
+
+**1:08–1:38 · Full-screen insert**
+
+[Load find-different-pair-result.png](../../../assets/illustrations/office-video/find-different-pair-result.png) as @image1.
+
+Cut to @image1 full screen. Hold the three replies together.
+
+## Episode 376 · [Can we put the lobby on the screen now?](376-open-the-answer.md)
+
+**0:33–1:04 · Office display**
+
+[Load find-open-the-answer-desk.png](../../../assets/illustrations/office-video/find-open-the-answer-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to choice two and then to 44.
+
+**1:04–1:39 · Full-screen insert**
+
+[Load find-open-the-answer-result.png](../../../assets/illustrations/office-video/find-open-the-answer-result.png) as @image1.
+
+Cut to @image1 full screen. Trace the three rows in order.
+
+## Episode 377 · [How can you find a name and still have no picture?](377-missing-from-pocket.md)
+
+**0:38–1:09 · Office display**
+
+[Load find-missing-from-pocket-desk.png](../../../assets/illustrations/office-video/find-missing-from-pocket-desk.png) as @image1.
+
+Show @image1 on the office monitor. Check all four IDs before showing the reply.
+
+**1:09–1:46 · Full-screen insert**
+
+[Load find-missing-from-pocket-result.png](../../../assets/illustrations/office-video/find-missing-from-pocket-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the original picture number in view.
+
+## Episode 378 · [Can I look something up without losing my way forward?](378-search-and-back.md)
+
+**0:32–1:03 · Office display**
+
+[Load find-search-and-back-desk.png](../../../assets/illustrations/office-video/find-search-and-back-desk.png) as @image1.
+
+Show @image1 on the office monitor. Place the pencil at 12 and leave 17 visible.
+
+**1:03–1:34 · Full-screen insert**
+
+[Load find-search-and-back-result.png](../../../assets/illustrations/office-video/find-search-and-back-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on 44 before trying Forward.
+
+## Episode 379 · [Can the second answer still open after a failed search?](379-clear-old-answers.md)
+
+**0:38–1:12 · Office display**
+
+[Load find-clear-old-answers-desk.png](../../../assets/illustrations/office-video/find-clear-old-answers-desk.png) as @image1.
+
+Show @image1 on the office monitor. Leave Sara’s note visible beside the monitor.
+
+**1:12–1:44 · Full-screen insert**
+
+[Load find-clear-old-answers-result.png](../../../assets/illustrations/office-video/find-clear-old-answers-result.png) as @image1.
+
+Cut to @image1 full screen. Start with four, then point to zero.
+
+## Episode 380 · [Can I narrow it down as I type?](380-one-more-letter.md)
+
+**0:32–1:08 · Office display**
+
+[Load find-one-more-letter-desk.png](../../../assets/illustrations/office-video/find-one-more-letter-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the e just before the gap.
+
+**1:08–1:42 · Full-screen insert**
+
+[Load find-one-more-letter-result.png](../../../assets/illustrations/office-video/find-one-more-letter-result.png) as @image1.
+
+Cut to @image1 full screen. Cover the last two counts until Adam predicts them.
+
+## Episode 381 · [How much of the name can you finish for me?](381-finish-the-start.md)
+
+**0:29–0:59 · Office display**
+
+[Load find-finish-the-start-desk.png](../../../assets/illustrations/office-video/find-finish-the-start-desk.png) as @image1.
+
+Show @image1 on the office monitor. Compare the first letters of the second words.
+
+**0:59–1:34 · Full-screen insert**
+
+[Load find-finish-the-start-result.png](../../../assets/illustrations/office-video/find-finish-the-start-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on east before showing the longer request.
+
+## Episode 382 · [Can we put the names in alphabetical order?](382-sort-the-menu.md)
+
+**0:39–1:08 · Office display**
+
+[Load find-sort-the-menu-desk.png](../../../assets/illustrations/office-video/find-sort-the-menu-desk.png) as @image1.
+
+Show @image1 on the office monitor. Slip the new card between the first two.
+
+**1:08–1:42 · Full-screen insert**
+
+[Load find-sort-the-menu-result.png](../../../assets/illustrations/office-video/find-sort-the-menu-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the nine as the card moves.
+
+## Episode 383 · [I typed the whole name. Can it come up first?](383-exact-on-top.md)
+
+**0:34–1:05 · Office display**
+
+[Load find-exact-on-top-desk.png](../../../assets/illustrations/office-video/find-exact-on-top-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the second slip before moving the first.
+
+**1:05–1:37 · Full-screen insert**
+
+[Load find-exact-on-top-result.png](../../../assets/illustrations/office-video/find-exact-on-top-result.png) as @image1.
+
+Cut to @image1 full screen. Compare both first names after the search changes.
+
+## Episode 384 · [Which pictures can I show with this guide?](384-only-this-guide.md)
+
+**0:30–1:04 · Office display**
+
+[Load find-only-this-guide-desk.png](../../../assets/illustrations/office-video/find-only-this-guide-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the matching 30s and leave 42 alone.
+
+**1:04–1:38 · Full-screen insert**
+
+[Load find-only-this-guide-result.png](../../../assets/illustrations/office-video/find-only-this-guide-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the first two numbers with the last.
+
+## Episode 385 · [There’s only one answer. Shall I open it?](385-one-candidate.md)
+
+**0:42–1:09 · Office display**
+
+[Load find-one-candidate-desk.png](../../../assets/illustrations/office-video/find-one-candidate-desk.png) as @image1.
+
+Show @image1 on the office monitor. Show the word lobby before the photo number.
+
+**1:09–1:45 · Full-screen insert**
+
+[Load find-one-candidate-result.png](../../../assets/illustrations/office-video/find-one-candidate-result.png) as @image1.
+
+Cut to @image1 full screen. Trace both rows in order.
+
+## Episode 386 · [Can I tell it where to look?](386-request-mark.md)
+
+**0:30–1:12 · Office display**
+
+[Load find-request-mark-desk.png](../../../assets/illustrations/office-video/find-request-mark-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the symbols, then reveal them.
+
+**1:12–1:54 · Full-screen insert**
+
+[Load find-request-mark-result.png](../../../assets/illustrations/office-video/find-request-mark-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on the last zero.
+
+## Episode 387 · [Do you mean picture two or the second picture?](387-number-or-row.md)
+
+**0:28–1:13 · Office display**
+
+[Load find-number-or-row-desk.png](../../../assets/illustrations/office-video/find-number-or-row-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the left number and follow the line to 44.
+
+**1:13–1:44 · Full-screen insert**
+
+[Load find-number-or-row-result.png](../../../assets/illustrations/office-video/find-number-or-row-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the two identical replies in view.
+
+## Episode 388 · [What if I paste too much into the search box?](388-unfinished-line.md)
+
+**0:33–1:15 · Office display**
+
+[Load find-unfinished-line-desk.png](../../../assets/illustrations/office-video/find-unfinished-line-desk.png) as @image1.
+
+Show @image1 on the office monitor. Count both spaces aloud.
+
+**1:15–1:48 · Full-screen insert**
+
+[Load find-unfinished-line-result.png](../../../assets/illustrations/office-video/find-unfinished-line-result.png) as @image1.
+
+Cut to @image1 full screen. Contrast the first and last replies.
+
+## Episode 389 · [How do we know the search still works tomorrow?](389-count-the-replies.md)
+
+**0:34–1:14 · Office display**
+
+[Load find-count-the-replies-desk.png](../../../assets/illustrations/office-video/find-count-the-replies-desk.png) as @image1.
+
+Show @image1 on the office monitor. Put a finger over the reply column and ask what was lost.
+
+**1:14–1:48 · Full-screen insert**
+
+[Load find-count-the-replies-result.png](../../../assets/illustrations/office-video/find-count-the-replies-result.png) as @image1.
+
+Cut to @image1 full screen. Point back to the sixth row of the program.
+
+## Episode 390 · [Are the brackets around the right word?](390-verify-highlights.md)
+
+**0:34–1:08 · Office display**
+
+[Load find-verify-highlights-desk.png](../../../assets/illustrations/office-video/find-verify-highlights-desk.png) as @image1.
+
+Show @image1 on the office monitor. Count from zero and pause on the gap.
+
+**1:08–1:45 · Full-screen insert**
+
+[Load find-verify-highlights-result.png](../../../assets/illustrations/office-video/find-verify-highlights-result.png) as @image1.
+
+Cut to @image1 full screen. Trace the second name to the pair 9 and 4.
+
+## Episode 391 · [Why did my choice open your picture?](391-two-readers.md)
+
+**0:41–1:10 · Office display**
+
+[Load find-two-readers-desk.png](../../../assets/illustrations/office-video/find-two-readers-desk.png) as @image1.
+
+Show @image1 on the office monitor. Put a separate sheet beside each keyboard.
+
+**1:10–1:47 · Full-screen insert**
+
+[Load find-two-readers-result.png](../../../assets/illustrations/office-video/find-two-readers-result.png) as @image1.
+
+Cut to @image1 full screen. Move from each choice to its page.
+
+## Episode 392 · [Can I find the sign again without knowing its name?](392-search-the-guide.md)
+
+**0:35–1:07 · Office display**
+
+[Load find-search-the-guide-desk.png](../../../assets/illustrations/office-video/find-search-the-guide-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to both names before choosing the first.
+
+**1:07–1:40 · Full-screen insert**
+
+[Load find-search-the-guide-result.png](../../../assets/illustrations/office-video/find-search-the-guide-result.png) as @image1.
+
+Cut to @image1 full screen. Leave the last number visible while Islam makes the call.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Episode 393 · [Was it east sign or sign east?](393-word-order.md)
+
+**0:39–1:06 · Office display**
+
+[Load pair-word-order-desk.png](../../../assets/illustrations/office-video/pair-word-order-desk.png) as @image1.
+
+Show @image1 on the office monitor. Slide the envelope right until sign lines up.
+
+**1:06–1:43 · Full-screen insert**
+
+[Load pair-word-order-result.png](../../../assets/illustrations/office-video/pair-word-order-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on the two ones before revealing the last row.
+
+## Episode 394 · [Why did a drawing come up with the signs?](394-sign-or-design.md)
+
+**0:36–1:07 · Office display**
+
+[Load pair-sign-or-design-desk.png](../../../assets/illustrations/office-video/pair-sign-or-design-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover de and uncover the e.
+
+**1:07–1:41 · Full-screen insert**
+
+[Load pair-sign-or-design-result.png](../../../assets/illustrations/office-video/pair-sign-or-design-result.png) as @image1.
+
+Cut to @image1 full screen. Track the photo number as the first row disappears.
+
+## Episode 395 · [Can the two words be on different labels?](395-one-label.md)
+
+**0:39–1:09 · Office display**
+
+[Load pair-one-label-desk.png](../../../assets/illustrations/office-video/pair-one-label-desk.png) as @image1.
+
+Show @image1 on the office monitor. Connect the two highlighted names with a pencil.
+
+**1:09–1:41 · Full-screen insert**
+
+[Load pair-one-label-result.png](../../../assets/illustrations/office-video/pair-one-label-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the left column visible as the right is read.
+
+## Episode 396 · [Can I type both words on one line?](396-split-a-copy.md)
+
+**0:39–1:16 · Office display**
+
+[Load pair-split-a-copy-desk.png](../../../assets/illustrations/office-video/pair-split-a-copy-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the space, then move one place to the right.
+
+**1:16–1:47 · Full-screen insert**
+
+[Load pair-split-a-copy-result.png](../../../assets/illustrations/office-video/pair-split-a-copy-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the second row, then read the original.
+
+## Episode 397 · [How many spaces did I put in there?](397-two-different-words.md)
+
+**0:30–1:10 · Office display**
+
+[Load pair-two-different-words-desk.png](../../../assets/illustrations/office-video/pair-two-different-words-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover each outside SP before counting the remaining gaps.
+
+**1:10–1:42 · Full-screen insert**
+
+[Load pair-two-different-words-result.png](../../../assets/illustrations/office-video/pair-two-different-words-result.png) as @image1.
+
+Cut to @image1 full screen. Wait for Islam to explain the last line.
+
+## Episode 398 · [Why has the yellow box moved?](398-first-word-box.md)
+
+**0:38–1:09 · Office display**
+
+[Load pair-first-word-box-desk.png](../../../assets/illustrations/office-video/pair-first-word-box-desk.png) as @image1.
+
+Show @image1 on the office monitor. Count the space after east.
+
+**1:09–1:45 · Full-screen insert**
+
+[Load pair-first-word-box-result.png](../../../assets/illustrations/office-video/pair-first-word-box-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the photo number in the same place for the cut.
+
+## Episode 399 · [Is the same photograph enough?](399-same-photo-trap.md)
+
+**0:37–1:05 · Office display**
+
+[Load pair-same-photo-trap-desk.png](../../../assets/illustrations/office-video/pair-same-photo-trap-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the photo numbers with an envelope.
+
+**1:05–1:53 · Full-screen insert**
+
+[Load pair-same-photo-trap-result.png](../../../assets/illustrations/office-video/pair-same-photo-trap-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the whole name, then reveal the number.
+
+## Episode 400 · [Can you find it from the note on the envelope?](400-find-the-sign.md)
+
+**0:31–1:05 · Office display**
+
+[Load pair-find-the-sign-desk.png](../../../assets/illustrations/office-video/pair-find-the-sign-desk.png) as @image1.
+
+Show @image1 on the office monitor. Leave the request above the saved label.
+
+**1:05–1:40 · Full-screen insert**
+
+[Load pair-find-the-sign-result.png](../../../assets/illustrations/office-video/pair-find-the-sign-result.png) as @image1.
+
+Cut to @image1 full screen. Read the two replies to #1 aloud.
+
+## Episode 401 · [Sammy, is that March or April?](401-envelope-date.md)
+
+**0:38–1:10 · Office display**
+
+[Load date-envelope-date-desk.png](../../../assets/illustrations/office-video/date-envelope-date-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to March 4 first. Pause before pointing to April 3.
+
+**1:10–1:44 · Full-screen insert**
+
+[Load date-envelope-date-result.png](../../../assets/illustrations/office-video/date-envelope-date-result.png) as @image1.
+
+Cut to @image1 full screen. Hold the written month beside 04.
+
+## Episode 402 · [Can we keep the number and the date together?](402-photo-fields.md)
+
+**0:25–1:01 · Office display**
+
+[Load date-photo-fields-desk.png](../../../assets/illustrations/office-video/date-photo-fields-desk.png) as @image1.
+
+Show @image1 on the office monitor. Exchange the two paper cards without separating the figures.
+
+**1:01–1:38 · Full-screen insert**
+
+[Load date-photo-fields-result.png](../../../assets/illustrations/office-video/date-photo-fields-result.png) as @image1.
+
+Cut to @image1 full screen. Trace outside.month from left to right.
+
+## Episode 403 · [Where did the zero go?](403-date-width.md)
+
+**0:35–1:13 · Office display**
+
+[Load date-date-width-desk.png](../../../assets/illustrations/office-video/date-date-width-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point inside the second pair of brackets.
+
+**1:13–1:42 · Full-screen insert**
+
+[Load date-date-width-result.png](../../../assets/illustrations/office-video/date-date-width-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the label and the plain integer together.
+
+## Episode 404 · [Why did October come before April?](404-october-first.md)
+
+**0:35–1:09 · Office display**
+
+[Load date-october-first-desk.png](../../../assets/illustrations/office-video/date-october-first-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the year and everything after the first month digit.
+
+**1:09–1:41 · Full-screen insert**
+
+[Load date-october-first-result.png](../../../assets/illustrations/office-video/date-october-first-result.png) as @image1.
+
+Cut to @image1 full screen. Stop on the highlighted zero.
+
+## Episode 405 · [Can the camera have taken that on 31 April?](405-last-day.md)
+
+**0:40–1:16 · Office display**
+
+[Load date-last-day-desk.png](../../../assets/illustrations/office-video/date-last-day-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the last day of April to the next morning.
+
+**1:16–1:49 · Full-screen insert**
+
+[Load date-last-day-result.png](../../../assets/illustrations/office-video/date-last-day-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the bounds first and the answer second.
+
+## Episode 406 · [Why was there a 29 February in that diary?](406-leap-day.md)
+
+**0:31–1:09 · Office display**
+
+[Load date-leap-day-desk.png](../../../assets/illustrations/office-video/date-leap-day-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause on 29 February before asking about centuries.
+
+**1:09–1:43 · Full-screen insert**
+
+[Load date-leap-day-result.png](../../../assets/illustrations/office-video/date-leap-day-result.png) as @image1.
+
+Cut to @image1 full screen. Follow 2000 through the first question.
+
+## Episode 407 · [Would you accept a date with a letter in it?](407-ten-characters.md)
+
+**0:36–1:11 · Office display**
+
+[Load date-ten-characters-desk.png](../../../assets/illustrations/office-video/date-ten-characters-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the zero under the first digit and count to the dash.
+
+**1:11–1:41 · Full-screen insert**
+
+[Load date-ten-characters-result.png](../../../assets/illustrations/office-video/date-ten-characters-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the last line after the others.
+
+## Episode 408 · [How do the two digits become thirty one?](408-read-the-digits.md)
+
+**0:36–1:06 · Office display**
+
+[Load date-read-the-digits-desk.png](../../../assets/illustrations/office-video/date-read-the-digits-desk.png) as @image1.
+
+Show @image1 on the office monitor. Slide the 3 into the tens place.
+
+**1:06–1:42 · Full-screen insert**
+
+[Load date-read-the-digits-result.png](../../../assets/illustrations/office-video/date-read-the-digits-result.png) as @image1.
+
+Cut to @image1 full screen. Trace only the two month digits.
+
+## Episode 409 · [Did that mistake change the date we saved?](409-keep-the-good-date.md)
+
+**0:41–1:09 · Office display**
+
+[Load date-keep-the-good-date-desk.png](../../../assets/illustrations/office-video/date-keep-the-good-date-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the saved date in sight as Sara writes.
+
+**1:09–1:43 · Full-screen insert**
+
+[Load date-keep-the-good-date-result.png](../../../assets/illustrations/office-video/date-keep-the-good-date-result.png) as @image1.
+
+Cut to @image1 full screen. Show March surviving the first attempt.
+
+## Episode 410 · [How would we catch a mistake that only happens in February?](410-calendar-cases.md)
+
+**0:32–1:03 · Office display**
+
+[Load date-calendar-cases-desk.png](../../../assets/illustrations/office-video/date-calendar-cases-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the gap where 31 April would have to fit.
+
+**1:03–1:36 · Full-screen insert**
+
+[Load date-calendar-cases-result.png](../../../assets/illustrations/office-video/date-calendar-cases-result.png) as @image1.
+
+Cut to @image1 full screen. Circle the century in each year.
+
+## Episode 411 · [Which East entry picture came first?](411-which-print-first.md)
+
+**0:35–1:07 · Office display**
+
+[Load date-which-print-first-desk.png](../../../assets/illustrations/office-video/date-which-print-first-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the day on both cards.
+
+**1:07–1:48 · Full-screen insert**
+
+[Load date-which-print-first-result.png](../../../assets/illustrations/office-video/date-which-print-first-result.png) as @image1.
+
+Cut to @image1 full screen. Hold the second row while Islam looks for a time.
+
+## Episode 412 · [What if the photograph number has three digits?](412-separate-the-number.md)
+
+**0:44–1:08 · Office display**
+
+[Load date-separate-the-number-desk.png](../../../assets/illustrations/office-video/date-separate-the-number-desk.png) as @image1.
+
+Show @image1 on the office monitor. Slide down the equals signs, one line at a time.
+
+**1:08–1:44 · Full-screen insert**
+
+[Load date-separate-the-number-result.png](../../../assets/illustrations/office-video/date-separate-the-number-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the number before revealing the date reply.
+
+## Episode 413 · [Two dates for photo eight. Which one do we keep?](413-one-note-per-print.md)
+
+**0:37–1:18 · Office display**
+
+[Load date-one-note-per-print-desk.png](../../../assets/illustrations/office-video/date-one-note-per-print-desk.png) as @image1.
+
+Show @image1 on the office monitor. Compare dates first, then cover the date column.
+
+**1:18–1:45 · Full-screen insert**
+
+[Load date-one-note-per-print-result.png](../../../assets/illustrations/office-video/date-one-note-per-print-result.png) as @image1.
+
+Cut to @image1 full screen. Return to the first row for the original date.
+
+## Episode 414 · [How do we read the dates from the file?](414-read-the-insert.md)
+
+**0:34–1:14 · Office display**
+
+[Load date-read-the-insert-desk.png](../../../assets/illustrations/office-video/date-read-the-insert-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point out the two ends of the list.
+
+**1:14–1:46 · Full-screen insert**
+
+[Load date-read-the-insert-result.png](../../../assets/illustrations/office-video/date-read-the-insert-result.png) as @image1.
+
+Cut to @image1 full screen. Compare line four in both copies.
+
+## Episode 415 · [Did the first two lines sneak through?](415-refuse-the-copy.md)
+
+**0:36–1:14 · Office display**
+
+[Load date-refuse-the-copy-desk.png](../../../assets/illustrations/office-video/date-refuse-the-copy-desk.png) as @image1.
+
+Show @image1 on the office monitor. Line up both dates and cover the rest.
+
+**1:14–1:46 · Full-screen insert**
+
+[Load date-refuse-the-copy-result.png](../../../assets/illustrations/office-video/date-refuse-the-copy-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the saved date last.
+
+## Episode 416 · [Could you put the date beside East entry?](416-dates-beside-names.md)
+
+**0:30–1:03 · Office display**
+
+[Load date-dates-beside-names-desk.png](../../../assets/illustrations/office-video/date-dates-beside-names-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace 55 across the two columns.
+
+**1:03–1:49 · Full-screen insert**
+
+[Load date-dates-beside-names-result.png](../../../assets/illustrations/office-video/date-dates-beside-names-result.png) as @image1.
+
+Cut to @image1 full screen. Hold both dates while Islam checks them.
+
+## Episode 417 · [Do I put today’s date in the empty spaces?](417-dates-missing.md)
+
+**0:41–1:14 · Office display**
+
+[Load date-dates-missing-desk.png](../../../assets/illustrations/office-video/date-dates-missing-desk.png) as @image1.
+
+Show @image1 on the office monitor. Tick 8 and 17. Leave 30 unticked.
+
+**1:14–1:43 · Full-screen insert**
+
+[Load date-dates-missing-result.png](../../../assets/illustrations/office-video/date-dates-missing-result.png) as @image1.
+
+Cut to @image1 full screen. Show how the numbers distinguish the two captions.
+
+## Episode 418 · [Where does this loose print belong?](418-no-such-page.md)
+
+**0:32–1:09 · Office display**
+
+[Load date-no-such-page-desk.png](../../../assets/illustrations/office-video/date-no-such-page-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move the insert to the left of the guide.
+
+**1:09–1:45 · Full-screen insert**
+
+[Load date-no-such-page-result.png](../../../assets/illustrations/office-video/date-no-such-page-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the loose print separate from page 1.
+
+## Episode 419 · [Did we take anything else that day?](419-one-visit.md)
+
+**0:33–1:05 · Office display**
+
+[Load date-one-visit-desk.png](../../../assets/illustrations/office-video/date-one-visit-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause at 55 before continuing to 44.
+
+**1:05–1:35 · Full-screen insert**
+
+[Load date-one-visit-result.png](../../../assets/illustrations/office-video/date-one-visit-result.png) as @image1.
+
+Cut to @image1 full screen. Point out that the two counts finish on different numbers.
+
+## Episode 420 · [Does Friday count as well?](420-include-both-days.md)
+
+**0:39–1:10 · Office display**
+
+[Load date-include-both-days-desk.png](../../../assets/illustrations/office-video/date-include-both-days-desk.png) as @image1.
+
+Show @image1 on the office monitor. Start at the left circle, then show the right circle.
+
+**1:10–1:42 · Full-screen insert**
+
+[Load date-include-both-days-result.png](../../../assets/illustrations/office-video/date-include-both-days-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on 30 April while Islam asks about the boundary.
+
+## Episode 421 · [Which one was the last picture we took?](421-latest-visit.md)
+
+**0:36–1:04 · Office display**
+
+[Load date-latest-visit-desk.png](../../../assets/illustrations/office-video/date-latest-visit-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move a finger only when the date advances.
+
+**1:04–1:40 · Full-screen insert**
+
+[Load date-latest-visit-result.png](../../../assets/illustrations/office-video/date-latest-visit-result.png) as @image1.
+
+Cut to @image1 full screen. Present both answers together.
+
+## Episode 422 · [Can I have the dates in order and still keep my original?](422-date-order-copy.md)
+
+**0:34–1:11 · Office display**
+
+[Load date-date-order-copy-desk.png](../../../assets/illustrations/office-video/date-date-order-copy-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the February card above the row, then insert it.
+
+**1:11–1:46 · Full-screen insert**
+
+[Load date-date-order-copy-result.png](../../../assets/illustrations/office-video/date-date-order-copy-result.png) as @image1.
+
+Cut to @image1 full screen. Spot picture 44 on each sheet.
+
+## Episode 423 · [Can I try the date again without starting over?](423-ask-for-a-day.md)
+
+**0:34–1:10 · Office display**
+
+[Load date-ask-for-a-day-desk.png](../../../assets/illustrations/office-video/date-ask-for-a-day-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause after each reply before revealing the next line.
+
+**1:10–1:44 · Full-screen insert**
+
+[Load date-ask-for-a-day-result.png](../../../assets/illustrations/office-video/date-ask-for-a-day-result.png) as @image1.
+
+Cut to @image1 full screen. Trace the two routes back to the question.
+
+## Episode 424 · [Which pages should I print for that visit?](424-visit-viewer.md)
+
+**0:36–1:10 · Office display**
+
+[Load date-visit-viewer-desk.png](../../../assets/illustrations/office-video/date-visit-viewer-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow both lines from photo number to page number.
+
+**1:10–1:37 · Full-screen insert**
+
+[Load date-visit-viewer-result.png](../../../assets/illustrations/office-video/date-visit-viewer-result.png) as @image1.
+
+Cut to @image1 full screen. Point to 55 as Islam checks the envelope.
+
+## Episode 425 · [Can we see the two entrances side by side?](425-compare-prints.md)
+
+**0:37–1:10 · Office display**
+
+[Load date-compare-prints-desk.png](../../../assets/illustrations/office-video/date-compare-prints-desk.png) as @image1.
+
+Show @image1 on the office monitor. Leave both cards visible before moving either one.
+
+**1:10–1:43 · Full-screen insert**
+
+[Load date-compare-prints-result.png](../../../assets/illustrations/office-video/date-compare-prints-result.png) as @image1.
+
+Cut to @image1 full screen. Move the paper prints under their dates.
+
+## Episode 426 · [Is that one day or two?](426-count-midnights.md)
+
+**0:37–1:06 · Office display**
+
+[Load date-count-midnights-desk.png](../../../assets/illustrations/office-video/date-count-midnights-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the step from 3 to 4.
+
+**1:06–1:35 · Full-screen insert**
+
+[Load date-count-midnights-result.png](../../../assets/illustrations/office-video/date-count-midnights-result.png) as @image1.
+
+Cut to @image1 full screen. Hold the two answers for 3 to 4 together.
+
+## Episode 427 · [What comes after the last day of March?](427-days-since-january.md)
+
+**0:34–1:05 · Office display**
+
+[Load date-days-since-january-desk.png](../../../assets/illustrations/office-video/date-days-since-january-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover April until the March total is clear.
+
+**1:05–1:37 · Full-screen insert**
+
+[Load date-days-since-january-result.png](../../../assets/illustrations/office-video/date-days-since-january-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the two numbers to the subtraction.
+
+## Episode 428 · [How far is New Year’s Day from the night before?](428-across-new-year.md)
+
+**0:32–1:15 · Office display**
+
+[Load date-across-new-year-desk.png](../../../assets/illustrations/office-video/date-across-new-year-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move from 31 December to the next morning.
+
+**1:15–1:50 · Full-screen insert**
+
+[Load date-across-new-year-result.png](../../../assets/illustrations/office-video/date-across-new-year-result.png) as @image1.
+
+Cut to @image1 full screen. Cover the matching digits on the right.
+
+## Episode 429 · [What would tell us we counted February twice?](429-check-the-gap.md)
+
+**0:37–1:10 · Office display**
+
+[Load date-check-the-gap-desk.png](../../../assets/illustrations/office-video/date-check-the-gap-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the two totals until Sara predicts the gap.
+
+**1:10–1:40 · Full-screen insert**
+
+[Load date-check-the-gap-result.png](../../../assets/illustrations/office-video/date-check-the-gap-result.png) as @image1.
+
+Cut to @image1 full screen. Read the year before giving the answer.
+
+## Episode 430 · [What if we’ve got three prints of the lift?](430-choose-a-pair.md)
+
+**0:29–1:04 · Office display**
+
+[Load date-choose-a-pair-desk.png](../../../assets/illustrations/office-video/date-choose-a-pair-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point out the small l and the longer caption.
+
+**1:04–1:46 · Full-screen insert**
+
+[Load date-choose-a-pair-result.png](../../../assets/illustrations/office-video/date-choose-a-pair-result.png) as @image1.
+
+Cut to @image1 full screen. Point to both figures for each name.
+
+## Episode 431 · [What should we check before we send those pictures?](431-proof-the-pair.md)
+
+**0:34–1:05 · Office display**
+
+[Load date-proof-the-pair-desk.png](../../../assets/illustrations/office-video/date-proof-the-pair-desk.png) as @image1.
+
+Show @image1 on the office monitor. Swap just the paper page numbers while Sara watches.
+
+**1:05–1:39 · Full-screen insert**
+
+[Load date-proof-the-pair-result.png](../../../assets/illustrations/office-video/date-proof-the-pair-result.png) as @image1.
+
+Cut to @image1 full screen. Hold the identical gap in view for the second reply.
+
+## Episode 432 · [Can I see the entrance before and after?](432-entrance-proof.md)
+
+**0:28–1:09 · Office display**
+
+[Load date-entrance-proof-desk.png](../../../assets/illustrations/office-video/date-entrance-proof-desk.png) as @image1.
+
+Show @image1 on the office monitor. Match each sleeve to its date before revealing the gap.
+
+**1:09–1:37 · Full-screen insert**
+
+[Load date-entrance-proof-result.png](../../../assets/illustrations/office-video/date-entrance-proof-result.png) as @image1.
+
+Cut to @image1 full screen. Leave the middle row visible as Adam explains.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Episode 433 · [Which photograph did you take first?](433-camera-label.md)
+
+**0:31–1:18 · Office display**
+
+[Load clock-camera-label-desk.png](../../../assets/illustrations/office-video/clock-camera-label-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let Sara point out the page numbers.
+
+**1:18–1:46 · Full-screen insert**
+
+[Load clock-camera-label-result.png](../../../assets/illustrations/office-video/clock-camera-label-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the two hours while Sara explains.
+
+## Episode 434 · [Why can’t I just take 958 away from 1003?](434-minute-scale.md)
+
+**0:26–1:16 · Office display**
+
+[Load clock-minute-scale-desk.png](../../../assets/illustrations/office-video/clock-minute-scale-desk.png) as @image1.
+
+Show @image1 on the office monitor. Touch the spaces as Adam counts.
+
+**1:16–1:45 · Full-screen insert**
+
+[Load clock-minute-scale-result.png](../../../assets/illustrations/office-video/clock-minute-scale-result.png) as @image1.
+
+Cut to @image1 full screen. Show the subtraction after both totals.
+
+## Episode 435 · [What time is minute 598?](435-clock-face.md)
+
+**0:39–1:05 · Office display**
+
+[Load clock-clock-face-desk.png](../../../assets/illustrations/office-video/clock-clock-face-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow the subtraction on the left.
+
+**1:05–1:53 · Full-screen insert**
+
+[Load clock-clock-face-result.png](../../../assets/illustrations/office-video/clock-clock-face-result.png) as @image1.
+
+Cut to @image1 full screen. Move from the remainder to the printed label.
+
+## Episode 436 · [Can the camera really say 09:75?](436-clock-writing.md)
+
+**0:35–1:22 · Office display**
+
+[Load clock-clock-writing-desk.png](../../../assets/illustrations/office-video/clock-clock-writing-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the first character of the second label.
+
+**1:22–1:48 · Full-screen insert**
+
+[Load clock-clock-writing-result.png](../../../assets/illustrations/office-video/clock-clock-writing-result.png) as @image1.
+
+Cut to @image1 full screen. Wait for Adam to pick the fourth slip.
+
+## Episode 437 · [Where did my last good time go?](437-clock-desk.md)
+
+**0:32–1:20 · Office display**
+
+[Load clock-clock-desk-desk.png](../../../assets/illustrations/office-video/clock-clock-desk-desk.png) as @image1.
+
+Show @image1 on the office monitor. Show the two cards together.
+
+**1:20–1:51 · Full-screen insert**
+
+[Load clock-clock-desk-result.png](../../../assets/illustrations/office-video/clock-clock-desk-result.png) as @image1.
+
+Cut to @image1 full screen. Leave both 09:57 readings visible.
+
+## Episode 438 · [Did we take both pictures at exactly the same time?](438-same-minute.md)
+
+**0:34–1:21 · Office display**
+
+[Load clock-same-minute-desk.png](../../../assets/illustrations/office-video/clock-same-minute-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold while Islam supplies possible seconds.
+
+**1:21–1:48 · Full-screen insert**
+
+[Load clock-same-minute-result.png](../../../assets/illustrations/office-video/clock-same-minute-result.png) as @image1.
+
+Cut to @image1 full screen. Ask for a prediction before the last reply.
+
+## Episode 439 · [Why does my answer have a minus sign?](439-signed-gap.md)
+
+**0:29–1:06 · Office display**
+
+[Load clock-signed-gap-desk.png](../../../assets/illustrations/office-video/clock-signed-gap-desk.png) as @image1.
+
+Show @image1 on the office monitor. Show both minute numbers before the answer.
+
+**1:06–1:49 · Full-screen insert**
+
+[Load clock-signed-gap-result.png](../../../assets/illustrations/office-video/clock-signed-gap-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the subtraction direction fixed as the prints swap.
+
+## Episode 440 · [Do you want the picture taken at ten as well?](440-clock-window.md)
+
+**0:30–1:21 · Office display**
+
+[Load clock-clock-window-desk.png](../../../assets/illustrations/office-video/clock-clock-window-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let Sara move the boundary print.
+
+**1:21–1:51 · Full-screen insert**
+
+[Load clock-clock-window-result.png](../../../assets/illustrations/office-video/clock-clock-window-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on 10:00 as Sara reads the comparison.
+
+## Episode 441 · [Is midnight earlier or later?](441-midnight-print.md)
+
+**0:31–1:13 · Office display**
+
+[Load clock-midnight-print-desk.png](../../../assets/illustrations/office-video/clock-midnight-print-desk.png) as @image1.
+
+Show @image1 on the office monitor. Uncover the two dates together.
+
+**1:13–1:48 · Full-screen insert**
+
+[Load clock-midnight-print-result.png](../../../assets/illustrations/office-video/clock-midnight-print-result.png) as @image1.
+
+Cut to @image1 full screen. Pause once on each side of midnight.
+
+## Episode 442 · [Will a date and a time fit on one line?](442-camera-slip.md)
+
+**0:35–1:17 · Office display**
+
+[Load clock-camera-slip-desk.png](../../../assets/illustrations/office-video/clock-camera-slip-desk.png) as @image1.
+
+Show @image1 on the office monitor. Count from zero through the separator.
+
+**1:17–1:48 · Full-screen insert**
+
+[Load clock-camera-slip-result.png](../../../assets/illustrations/office-video/clock-camera-slip-result.png) as @image1.
+
+Cut to @image1 full screen. Trace the second string from position 11.
+
+## Episode 443 · [Why did Thursday end up with Wednesday’s time?](443-confirmed-slip.md)
+
+**0:37–1:19 · Office display**
+
+[Load clock-confirmed-slip-desk.png](../../../assets/illustrations/office-video/clock-confirmed-slip-desk.png) as @image1.
+
+Show @image1 on the office monitor. Compare the days before checking the minute.
+
+**1:19–1:52 · Full-screen insert**
+
+[Load clock-confirmed-slip-result.png](../../../assets/illustrations/office-video/clock-confirmed-slip-result.png) as @image1.
+
+Cut to @image1 full screen. Show the two accepted fields changing together.
+
+## Episode 444 · [Can we check the whole night’s photographs before we print them?](444-night-shift.md)
+
+**0:36–1:07 · Office display**
+
+[Load clock-night-shift-desk.png](../../../assets/illustrations/office-video/clock-night-shift-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move the ruler down after each comparison.
+
+**1:07–1:47 · Full-screen insert**
+
+[Load clock-night-shift-result.png](../../../assets/illustrations/office-video/clock-night-shift-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on the final reply while Islam checks the prints.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Episode 445 · [Why have we got three different times in one photograph?](445-clock-check.md)
+
+**0:33–1:16 · Office display**
+
+[Load shoot-clock-check-desk.png](../../../assets/illustrations/office-video/shoot-clock-check-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read the clock in the picture before the labels.
+
+**1:16–1:51 · Full-screen insert**
+
+[Load shoot-clock-check-result.png](../../../assets/illustrations/office-video/shoot-clock-check-result.png) as @image1.
+
+Cut to @image1 full screen. Pause before Adam checks both sums.
+
+## Episode 446 · [Did the sign go up before it arrived?](446-second-camera.md)
+
+**0:33–1:19 · Office display**
+
+[Load shoot-second-camera-desk.png](../../../assets/illustrations/office-video/shoot-second-camera-desk.png) as @image1.
+
+Show @image1 on the office monitor. Identify the camera before showing the correction.
+
+**1:19–1:50 · Full-screen insert**
+
+[Load shoot-second-camera-result.png](../../../assets/illustrations/office-video/shoot-second-camera-result.png) as @image1.
+
+Cut to @image1 full screen. Count forward across ten o’clock.
+
+## Episode 447 · [Why is last night’s picture in today’s folder?](447-date-edge.md)
+
+**0:30–1:21 · Office display**
+
+[Load shoot-date-edge-desk.png](../../../assets/illustrations/office-video/shoot-date-edge-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move back through the four minute marks.
+
+**1:21–1:55 · Full-screen insert**
+
+[Load shoot-date-edge-result.png](../../../assets/illustrations/office-video/shoot-date-edge-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the last two day labels.
+
+## Episode 448 · [Is four minutes still the right correction?](448-check-again.md)
+
+**0:34–1:15 · Office display**
+
+[Load shoot-check-again-desk.png](../../../assets/illustrations/office-video/shoot-check-again-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover 10:56 until Adam says 10:57.
+
+**1:15–1:44 · Full-screen insert**
+
+[Load shoot-check-again-result.png](../../../assets/illustrations/office-video/shoot-check-again-result.png) as @image1.
+
+Cut to @image1 full screen. Hold the second row while Adam explains.
+
+## Episode 449 · [What if I don’t know which camera took it?](449-whose-camera.md)
+
+**0:33–1:22 · Office display**
+
+[Load shoot-whose-camera-desk.png](../../../assets/illustrations/office-video/shoot-whose-camera-desk.png) as @image1.
+
+Show @image1 on the office monitor. Leave room for Sara to ask about camera C.
+
+**1:22–1:52 · Full-screen insert**
+
+[Load shoot-whose-camera-result.png](../../../assets/illustrations/office-video/shoot-whose-camera-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the first and last decisions.
+
+## Episode 450 · [Which photograph is closest to ten o’clock?](450-closest-print.md)
+
+**0:32–1:18 · Office display**
+
+[Load shoot-closest-print-desk.png](../../../assets/illustrations/office-video/shoot-closest-print-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move the pencil left and right from ten.
+
+**1:18–1:50 · Full-screen insert**
+
+[Load shoot-closest-print-result.png](../../../assets/illustrations/office-video/shoot-closest-print-result.png) as @image1.
+
+Cut to @image1 full screen. Hold both matches while Islam looks through the envelopes.
+
+## Episode 451 · [Why are these prints in the same order as before?](451-tray-order.md)
+
+**0:37–1:18 · Office display**
+
+[Load shoot-tray-order-desk.png](../../../assets/illustrations/office-video/shoot-tray-order-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep a finger on number 1.
+
+**1:18–1:51 · Full-screen insert**
+
+[Load shoot-tray-order-result.png](../../../assets/illustrations/office-video/shoot-tray-order-result.png) as @image1.
+
+Cut to @image1 full screen. Read down the right column.
+
+## Episode 452 · [Can I have the whole list before I send the prints out?](452-morning-proof.md)
+
+**0:42–1:18 · Office display**
+
+[Load shoot-morning-proof-desk.png](../../../assets/illustrations/office-video/shoot-morning-proof-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to line three before the order changes.
+
+**1:18–1:54 · Full-screen insert**
+
+[Load shoot-morning-proof-result.png](../../../assets/illustrations/office-video/shoot-morning-proof-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the second row from left to right.
+
+## Episode 453 · [What do you want me to save?](453-proof-line.md)
+
+**0:39–1:13 · Office display**
+
+[Load report-proof-line-desk.png](../../../assets/illustrations/office-video/report-proof-line-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the second camera letter.
+
+**1:13–1:46 · Full-screen insert**
+
+[Load report-proof-line-result.png](../../../assets/illustrations/office-video/report-proof-line-result.png) as @image1.
+
+Cut to @image1 full screen. Read the four fields across the bottom.
+
+## Episode 454 · [Why is the sleeve number missing?](454-measure-line.md)
+
+**0:31–1:03 · Office display**
+
+[Load report-measure-line-desk.png](../../../assets/illustrations/office-video/report-measure-line-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the last digit on the short strip.
+
+**1:03–1:49 · Full-screen insert**
+
+[Load report-measure-line-result.png](../../../assets/illustrations/office-video/report-measure-line-result.png) as @image1.
+
+Cut to @image1 full screen. Point out equality in the top row.
+
+## Episode 455 · [Can I save this without writing over yesterday’s copy?](455-single-proof.md)
+
+**0:41–1:16 · Office display**
+
+[Load report-single-proof-desk.png](../../../assets/illustrations/office-video/report-single-proof-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let Islam point out the last letter.
+
+**1:16–1:46 · Full-screen insert**
+
+[Load report-single-proof-result.png](../../../assets/illustrations/office-video/report-single-proof-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the first copy visible.
+
+## Episode 456 · [How do I know there isn’t a second line?](456-read-the-slip.md)
+
+**0:32–1:06 · Office display**
+
+[Load report-read-the-slip-desk.png](../../../assets/illustrations/office-video/report-read-the-slip-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the second lines covered at first.
+
+**1:06–1:39 · Full-screen insert**
+
+[Load report-read-the-slip-result.png](../../../assets/illustrations/office-video/report-read-the-slip-result.png) as @image1.
+
+Cut to @image1 full screen. Read the last case separately.
+
+## Episode 457 · [If the second line is wrong, what happens to the first?](457-hold-the-tray.md)
+
+**0:34–1:09 · Office display**
+
+[Load report-hold-the-tray-desk.png](../../../assets/illustrations/office-video/report-hold-the-tray-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the first tray in view.
+
+**1:09–1:49 · Full-screen insert**
+
+[Load report-hold-the-tray-result.png](../../../assets/illustrations/office-video/report-hold-the-tray-result.png) as @image1.
+
+Cut to @image1 full screen. Let Islam identify the second sleeve.
+
+## Episode 458 · [Can I open the list tomorrow?](458-save-the-tray.md)
+
+**0:37–1:10 · Office display**
+
+[Load report-save-the-tray-desk.png](../../../assets/illustrations/office-video/report-save-the-tray-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move from the original name to the proposed name.
+
+**1:10–1:51 · Full-screen insert**
+
+[Load report-save-the-tray-result.png](../../../assets/illustrations/office-video/report-save-the-tray-result.png) as @image1.
+
+Cut to @image1 full screen. Match the second line to the original list.
+
+## Episode 459 · [How did you find the mistake so quickly?](459-inspect-the-copy.md)
+
+**0:37–1:07 · Office display**
+
+[Load report-inspect-the-copy-desk.png](../../../assets/illustrations/office-video/report-inspect-the-copy-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover and reveal the source numbers.
+
+**1:07–1:48 · Full-screen insert**
+
+[Load report-inspect-the-copy-result.png](../../../assets/illustrations/office-video/report-inspect-the-copy-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the matching original time.
+
+## Episode 460 · [Can I take this copy to the meeting?](460-verified-report.md)
+
+**0:35–1:13 · Office display**
+
+[Load report-verified-report-desk.png](../../../assets/illustrations/office-video/report-verified-report-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read each filename before pressing Enter.
+
+**1:13–1:48 · Full-screen insert**
+
+[Load report-verified-report-result.png](../../../assets/illustrations/office-video/report-verified-report-result.png) as @image1.
+
+Cut to @image1 full screen. Read the final count with Islam.
+
+## Episode 461 · [Which ten o’clock picture shows the entrance?](461-number-on-the-back.md)
+
+**0:38–1:22 · Office display**
+
+[Load match-number-on-the-back-desk.png](../../../assets/illustrations/office-video/match-number-on-the-back-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow the source line to its sleeve. Keep the backs covered for the question.
+
+**1:22–1:48 · Full-screen insert**
+
+[Load match-number-on-the-back-result.png](../../../assets/illustrations/office-video/match-number-on-the-back-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the two numbers, then the captions underneath them.
+
+## Episode 462 · [How do I keep the number and the words together?](462-caption-card.md)
+
+**0:37–1:12 · Office display**
+
+[Load match-caption-card-desk.png](../../../assets/illustrations/office-video/match-caption-card-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point across from caption to the words on the lobby card.
+
+**1:12–1:49 · Full-screen insert**
+
+[Load match-caption-card-result.png](../../../assets/illustrations/office-video/match-caption-card-result.png) as @image1.
+
+Cut to @image1 full screen. Swap both fields together when Islam changes her mind.
+
+## Episode 463 · [Where is photo forty four in a tray of four prints?](463-four-caption-cards.md)
+
+**0:33–1:16 · Office display**
+
+[Load match-four-caption-cards-desk.png](../../../assets/illustrations/office-video/match-four-caption-cards-desk.png) as @image1.
+
+Show @image1 on the office monitor. Lift the third card away. Keep its slot label visible.
+
+**1:16–1:52 · Full-screen insert**
+
+[Load match-four-caption-cards-result.png](../../../assets/illustrations/office-video/match-four-caption-cards-result.png) as @image1.
+
+Cut to @image1 full screen. Point at the brackets, then at the member name.
+
+## Episode 464 · [How do I get the computer to look for me?](464-find-one-print.md)
+
+**0:38–1:12 · Office display**
+
+[Load match-find-one-print-desk.png](../../../assets/illustrations/office-video/match-find-one-print-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read each comparison with Adam.
+
+**1:12–1:54 · Full-screen insert**
+
+[Load match-find-one-print-result.png](../../../assets/illustrations/office-video/match-find-one-print-result.png) as @image1.
+
+Cut to @image1 full screen. Pause after the third comparison.
+
+## Episode 465 · [Why have I got two pictures of the same entrance?](465-both-entrances.md)
+
+**0:37–1:19 · Office display**
+
+[Load match-both-entrances-desk.png](../../../assets/illustrations/office-video/match-both-entrances-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the two photos while Sara points to the sign.
+
+**1:19–1:53 · Full-screen insert**
+
+[Load match-both-entrances-result.png](../../../assets/illustrations/office-video/match-both-entrances-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the last row when Sara asks for the earlier print.
+
+## Episode 466 · [What if two different pictures both say forty four?](466-conflicting-cards.md)
+
+**0:32–1:06 · Office display**
+
+[Load match-conflicting-cards-desk.png](../../../assets/illustrations/office-video/match-conflicting-cards-desk.png) as @image1.
+
+Show @image1 on the office monitor. Reverse the cards as Sammy asks the question.
+
+**1:06–1:48 · Full-screen insert**
+
+[Load match-conflicting-cards-result.png](../../../assets/illustrations/office-video/match-conflicting-cards-result.png) as @image1.
+
+Cut to @image1 full screen. Wait for the guide before correcting the ramp card.
+
+## Episode 467 · [Can I see the card you found?](467-borrow-a-card.md)
+
+**0:32–1:08 · Office display**
+
+[Load match-borrow-a-card-desk.png](../../../assets/illustrations/office-video/match-borrow-a-card-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to slot 2 without lifting the card.
+
+**1:08–1:42 · Full-screen insert**
+
+[Load match-borrow-a-card-result.png](../../../assets/illustrations/office-video/match-borrow-a-card-result.png) as @image1.
+
+Cut to @image1 full screen. Follow each request separately.
+
+## Episode 468 · [Do I need to write another search for the full guide?](468-album-caption.md)
+
+**0:38–1:13 · Office display**
+
+[Load match-album-caption-desk.png](../../../assets/illustrations/office-video/match-album-caption-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the pointer on the title member.
+
+**1:13–1:49 · Full-screen insert**
+
+[Load match-album-caption-result.png](../../../assets/illustrations/office-video/match-album-caption-result.png) as @image1.
+
+Cut to @image1 full screen. Stop on the search result before showing release.
+
+## Episode 469 · [Can we use the list we’ve already typed?](469-read-the-guide.md)
+
+**0:34–1:14 · Office display**
+
+[Load match-read-the-guide-desk.png](../../../assets/illustrations/office-video/match-read-the-guide-desk.png) as @image1.
+
+Show @image1 on the office monitor. Line up the heading with the empty top of the guide.
+
+**1:14–1:48 · Full-screen insert**
+
+[Load match-read-the-guide-result.png](../../../assets/illustrations/office-video/match-read-the-guide-result.png) as @image1.
+
+Cut to @image1 full screen. Leave both uses of 44 visible.
+
+## Episode 470 · [What’s wrong with typing 44A?](470-number-request.md)
+
+**0:37–1:12 · Office display**
+
+[Load match-number-request-desk.png](../../../assets/illustrations/office-video/match-number-request-desk.png) as @image1.
+
+Show @image1 on the office monitor. Leave the A visible as Adam explains.
+
+**1:12–1:45 · Full-screen insert**
+
+[Load match-number-request-result.png](../../../assets/illustrations/office-video/match-number-request-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the gap immediately before the fourth closing bracket.
+
+## Episode 471 · [Can I look up another photo without starting again?](471-ask-for-a-print.md)
+
+**0:34–1:05 · Office display**
+
+[Load match-ask-for-a-print-desk.png](../../../assets/illustrations/office-video/match-ask-for-a-print-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the way back to the first box.
+
+**1:05–1:50 · Full-screen insert**
+
+[Load match-ask-for-a-print-result.png](../../../assets/illustrations/office-video/match-ask-for-a-print-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the difference between the second and third replies.
+
+## Episode 472 · [Is photo 44 on page 44?](472-keep-the-caption.md)
+
+**0:33–1:04 · Office display**
+
+[Load match-keep-the-caption-desk.png](../../../assets/illustrations/office-video/match-keep-the-caption-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point at line one before counting the photographs.
+
+**1:04–1:48 · Full-screen insert**
+
+[Load match-keep-the-caption-result.png](../../../assets/illustrations/office-video/match-keep-the-caption-result.png) as @image1.
+
+Cut to @image1 full screen. Close the book and leave the three details on screen.
+
+## Episode 473 · [Which print was third when we started?](473-trace-the-print.md)
+
+**0:32–1:11 · Office display**
+
+[Load match-trace-the-print-desk.png](../../../assets/illustrations/office-video/match-trace-the-print-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace B 09:57 from the third line to the second.
+
+**1:11–2:03 · Full-screen insert**
+
+[Load match-trace-the-print-result.png](../../../assets/illustrations/office-video/match-trace-the-print-result.png) as @image1.
+
+Cut to @image1 full screen. Zoom in on place two and original line three.
+
+## Episode 474 · [Where did the number 44 come from?](474-read-one-sleeve.md)
+
+**0:31–1:01 · Office display**
+
+[Load match-read-one-sleeve-desk.png](../../../assets/illustrations/office-video/match-read-one-sleeve-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the space after the seven.
+
+**1:01–1:49 · Full-screen insert**
+
+[Load match-read-one-sleeve-result.png](../../../assets/illustrations/office-video/match-read-one-sleeve-result.png) as @image1.
+
+Cut to @image1 full screen. Pause before revealing the number from the back.
+
+## Episode 475 · [What if I copy only half the label?](475-correct-a-sleeve.md)
+
+**0:45–1:15 · Office display**
+
+[Load match-correct-a-sleeve-desk.png](../../../assets/illustrations/office-video/match-correct-a-sleeve-desk.png) as @image1.
+
+Show @image1 on the office monitor. Circle the question mark and leave the left side alone.
+
+**1:15–1:50 · Full-screen insert**
+
+[Load match-correct-a-sleeve-result.png](../../../assets/illustrations/office-video/match-correct-a-sleeve-result.png) as @image1.
+
+Cut to @image1 full screen. Underline the words Last complete label.
+
+## Episode 476 · [Can the same camera take two photos in a minute?](476-two-sleeves.md)
+
+**0:38–1:08 · Office display**
+
+[Load match-two-sleeves-desk.png](../../../assets/illustrations/office-video/match-two-sleeves-desk.png) as @image1.
+
+Show @image1 on the office monitor. Show the two number 44s before pointing to B 09:57.
+
+**1:08–1:45 · Full-screen insert**
+
+[Load match-two-sleeves-result.png](../../../assets/illustrations/office-video/match-two-sleeves-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on the two unchanged totals.
+
+## Episode 477 · [How do I know I have the whole list?](477-original-sheet.md)
+
+**0:32–1:09 · Office display**
+
+[Load match-original-sheet-desk.png](../../../assets/illustrations/office-video/match-original-sheet-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the last digit and ask about the fourth line.
+
+**1:09–1:43 · Full-screen insert**
+
+[Load match-original-sheet-result.png](../../../assets/illustrations/office-video/match-original-sheet-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the different outcomes.
+
+## Episode 478 · [What if the two lists have the same length but a different order?](478-compare-the-label.md)
+
+**0:33–1:16 · Office display**
+
+[Load match-compare-the-label-desk.png](../../../assets/illustrations/office-video/match-compare-the-label-desk.png) as @image1.
+
+Show @image1 on the office monitor. Zoom in on 09:57 and 09:59.
+
+**1:16–1:48 · Full-screen insert**
+
+[Load match-compare-the-label-result.png](../../../assets/illustrations/office-video/match-compare-the-label-result.png) as @image1.
+
+Cut to @image1 full screen. Follow the second place to photo 44.
+
+## Episode 479 · [What happens if just one photo has no caption?](479-check-the-set.md)
+
+**0:44–1:19 · Office display**
+
+[Load match-check-the-set-desk.png](../../../assets/illustrations/office-video/match-check-the-set-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the last space empty.
+
+**1:19–1:48 · Full-screen insert**
+
+[Load match-check-the-set-result.png](../../../assets/illustrations/office-video/match-check-the-set-result.png) as @image1.
+
+Cut to @image1 full screen. Read the missing number before the total.
+
+## Episode 480 · [Which ten o’clock picture shows the entrance?](480-caption-the-report.md)
+
+**0:35–1:08 · Office display**
+
+[Load match-caption-the-report-desk.png](../../../assets/illustrations/office-video/match-caption-the-report-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the line before revealing the caption.
+
+**1:08–1:37 · Full-screen insert**
+
+[Load match-caption-the-report-result.png](../../../assets/illustrations/office-video/match-caption-the-report-result.png) as @image1.
+
+Cut to @image1 full screen. Show both ten o’clock rows together.
+
+## Episode 481 · [Can both lookups succeed and both captions be wrong?](481-swapped-numbers.md)
+
+**0:34–1:16 · Office display**
+
+[Load match-swapped-numbers-desk.png](../../../assets/illustrations/office-video/match-swapped-numbers-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the door and the lift together while Sara reads the numbers.
+
+**1:16–1:48 · Full-screen insert**
+
+[Load match-swapped-numbers-result.png](../../../assets/illustrations/office-video/match-swapped-numbers-result.png) as @image1.
+
+Cut to @image1 full screen. Compare camera A with the door on the previous screen.
+
+## Episode 482 · [How do we find both mistakes in one pass?](482-check-the-backs.md)
+
+**0:39–1:10 · Office display**
+
+[Load match-check-the-backs-desk.png](../../../assets/illustrations/office-video/match-check-the-backs-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the number 8 from line one to line three.
+
+**1:10–1:41 · Full-screen insert**
+
+[Load match-check-the-backs-result.png](../../../assets/illustrations/office-video/match-check-the-backs-result.png) as @image1.
+
+Cut to @image1 full screen. Keep both lines visible as Sara checks the numbers.
+
+## Episode 483 · [Is Lift short for Lift lobby?](483-approved-wording.md)
+
+**0:30–1:01 · Office display**
+
+[Load match-approved-wording-desk.png](../../../assets/illustrations/office-video/match-approved-wording-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover and uncover the word lobby.
+
+**1:01–1:48 · Full-screen insert**
+
+[Load match-approved-wording-result.png](../../../assets/illustrations/office-video/match-approved-wording-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the extra word in the middle row.
+
+## Episode 484 · [Are these the four labels we agreed to print?](484-meeting-labels.md)
+
+**0:32–1:08 · Office display**
+
+[Load match-meeting-labels-desk.png](../../../assets/illustrations/office-video/match-meeting-labels-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow place two to the third entry on the handwritten note.
+
+**1:08–1:48 · Full-screen insert**
+
+[Load match-meeting-labels-result.png](../../../assets/illustrations/office-video/match-meeting-labels-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the two warnings visible until Sara has read them.
+
+## Episode 485 · [Do I need to recompile when a caption changes?](485-read-the-note.md)
+
+**0:40–1:12 · Office display**
+
+[Load approval-read-the-note-desk.png](../../../assets/illustrations/office-video/approval-read-the-note-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause at the comma after 8.
+
+**1:12–1:37 · Full-screen insert**
+
+[Load approval-read-the-note-result.png](../../../assets/illustrations/office-video/approval-read-the-note-result.png) as @image1.
+
+Cut to @image1 full screen. Point out photo 30 in second place.
+
+## Episode 486 · [Do different rows mean different photographs?](486-compare-lists.md)
+
+**0:33–1:05 · Office display**
+
+[Load approval-compare-lists-desk.png](../../../assets/illustrations/office-video/approval-compare-lists-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the last two lines, then show them.
+
+**1:05–1:47 · Full-screen insert**
+
+[Load approval-compare-lists-result.png](../../../assets/illustrations/office-video/approval-compare-lists-result.png) as @image1.
+
+Cut to @image1 full screen. Read the open questions aloud.
+
+## Episode 487 · [The entrance is there, so what’s missing?](487-check-the-words.md)
+
+**0:33–1:05 · Office display**
+
+[Load approval-check-the-words-desk.png](../../../assets/illustrations/office-video/approval-check-the-words-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the sign over the first door.
+
+**1:05–1:37 · Full-screen insert**
+
+[Load approval-check-the-words-result.png](../../../assets/illustrations/office-video/approval-check-the-words-result.png) as @image1.
+
+Cut to @image1 full screen. Compare the two captions for 44.
+
+## Episode 488 · [How could all four be right and the order still be wrong?](488-extra-prints.md)
+
+**0:27–1:07 · Office display**
+
+[Load approval-extra-prints-desk.png](../../../assets/illustrations/office-video/approval-extra-prints-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow the fifth print to the approval list.
+
+**1:07–1:37 · Full-screen insert**
+
+[Load approval-extra-prints-result.png](../../../assets/illustrations/office-video/approval-extra-prints-result.png) as @image1.
+
+Cut to @image1 full screen. Keep the last row highlighted.
+
+## Episode 489 · [How many things should we ask the printer to check?](489-approved-set.md)
+
+**0:35–1:09 · Office display**
+
+[Load approval-approved-set-desk.png](../../../assets/illustrations/office-video/approval-approved-set-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read each number alongside its reason.
+
+**1:09–1:52 · Full-screen insert**
+
+[Load approval-approved-set-result.png](../../../assets/illustrations/office-video/approval-approved-set-result.png) as @image1.
+
+Cut to @image1 full screen. Point at the one beside Wording.
+
+## Episode 490 · [If a new file is rejected, what’s still on my screen?](490-last-good-list.md)
+
+**0:34–1:06 · Office display**
+
+[Load approval-last-good-list-desk.png](../../../assets/illustrations/office-video/approval-last-good-list-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace both occurrences of 44.
+
+**1:06–1:45 · Full-screen insert**
+
+[Load approval-last-good-list-result.png](../../../assets/illustrations/office-video/approval-last-good-list-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on the filename in the last line.
+
+## Episode 491 · [Can I save the printer’s order without changing our list?](491-export-captions.md)
+
+**0:34–1:04 · Office display**
+
+[Load approval-export-captions-desk.png](../../../assets/illustrations/office-video/approval-export-captions-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold on the second photograph in each order.
+
+**1:04–1:45 · Full-screen insert**
+
+[Load approval-export-captions-result.png](../../../assets/illustrations/office-video/approval-export-captions-result.png) as @image1.
+
+Cut to @image1 full screen. Pause for the message on the second attempt.
+
+## Episode 492 · [Did we save the right pictures in the right order?](492-verify-export.md)
+
+**0:34–1:10 · Office display**
+
+[Load approval-verify-export-desk.png](../../../assets/illustrations/office-video/approval-verify-export-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the arrow as Sara explains why position matters.
+
+**1:10–1:49 · Full-screen insert**
+
+[Load approval-verify-export-result.png](../../../assets/illustrations/office-video/approval-verify-export-result.png) as @image1.
+
+Cut to @image1 full screen. Point at the quote marks and then the two equal titles.
+
+## Episode 493 · [How do I test a C function on its own?](493-one-decision.md)
+
+**0:42–1:10 · Office display**
+
+[Load test-one-decision-desk.png](../../../assets/illustrations/office-video/test-one-decision-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let Islam say yes before revealing the next screen.
+
+**1:10–1:38 · Full-screen insert**
+
+[Load test-one-decision-result.png](../../../assets/illustrations/office-video/test-one-decision-result.png) as @image1.
+
+Cut to @image1 full screen. Point first at expected, then at actual.
+
+## Episode 494 · [How can saying no be a pass?](494-a-good-refusal.md)
+
+**0:34–1:02 · Office display**
+
+[Load test-a-good-refusal-desk.png](../../../assets/illustrations/office-video/test-a-good-refusal-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the words above each answer.
+
+**1:02–1:43 · Full-screen insert**
+
+[Load test-a-good-refusal-result.png](../../../assets/illustrations/office-video/test-a-good-refusal-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the changed expectation.
+
+## Episode 495 · [Which of the three counts did we forget to check?](495-decision-cases.md)
+
+**0:46–1:16 · Office display**
+
+[Load test-decision-cases-desk.png](../../../assets/illustrations/office-video/test-decision-cases-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read the extra row from left to right.
+
+**1:16–1:47 · Full-screen insert**
+
+[Load test-decision-cases-result.png](../../../assets/illustrations/office-video/test-decision-cases-result.png) as @image1.
+
+Cut to @image1 full screen. Mark the extra row while discussing a possible failure.
+
+## Episode 496 · [Would one short caption count as two mistakes?](496-one-word-change.md)
+
+**0:44–1:21 · Office display**
+
+[Load test-one-word-change-desk.png](../../../assets/illustrations/office-video/test-one-word-change-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to lobby on the left.
+
+**1:21–1:48 · Full-screen insert**
+
+[Load test-one-word-change-result.png](../../../assets/illustrations/office-video/test-one-word-change-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on the final 1.
+
+## Episode 497 · [Can I test two different photos with the same caption?](497-two-entrance-test.md)
+
+**0:35–1:17 · Office display**
+
+[Load test-two-entrance-test-desk.png](../../../assets/illustrations/office-video/test-two-entrance-test-desk.png) as @image1.
+
+Show @image1 on the office monitor. Let Sara show the numbers on the backs.
+
+**1:17–1:44 · Full-screen insert**
+
+[Load test-two-entrance-test-result.png](../../../assets/illustrations/office-video/test-two-entrance-test-result.png) as @image1.
+
+Cut to @image1 full screen. Cover the last row until Sara answers.
+
+## Episode 498 · [What should stay the same when two photographs change places?](498-turn-the-pair.md)
+
+**0:35–1:05 · Office display**
+
+[Load test-turn-the-pair-desk.png](../../../assets/illustrations/office-video/test-turn-the-pair-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow photo 44 into the first place on the right.
+
+**1:05–1:35 · Full-screen insert**
+
+[Load test-turn-the-pair-result.png](../../../assets/illustrations/office-video/test-turn-the-pair-result.png) as @image1.
+
+Cut to @image1 full screen. Read the two questions before the answers.
+
+## Episode 499 · [Did the reader keep the old list when it refused the new one?](499-refuse-and-keep.md)
+
+**0:35–1:09 · Office display**
+
+[Load test-refuse-and-keep-desk.png](../../../assets/illustrations/office-video/test-refuse-and-keep-desk.png) as @image1.
+
+Show @image1 on the office monitor. Show two physical sheets before the replacement.
+
+**1:09–1:47 · Full-screen insert**
+
+[Load test-refuse-and-keep-result.png](../../../assets/illustrations/office-video/test-refuse-and-keep-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on the reason before reading the line.
+
+## Episode 500 · [Can I check all the printer’s replies with one command?](500-caption-checks.md)
+
+**0:39–1:09 · Office display**
+
+[Load test-caption-checks-desk.png](../../../assets/illustrations/office-video/test-caption-checks-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause at the last value on the third row.
+
+**1:09–1:47 · Full-screen insert**
+
+[Load test-caption-checks-result.png](../../../assets/illustrations/office-video/test-caption-checks-result.png) as @image1.
+
+Cut to @image1 full screen. Point at returned-labels.csv as Adam asks about printing.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Episode 501 · [Which line do you want me to change?](501-which-line.md)
+
+**0:37–1:15 · Office display**
+
+[Load line-which-line-desk.png](../../../assets/illustrations/office-video/line-which-line-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move down both lists together. Stop at photo 44.
+
+**1:15–1:53 · Full-screen insert**
+
+[Load line-which-line-result.png](../../../assets/illustrations/office-video/line-which-line-result.png) as @image1.
+
+Cut to @image1 full screen. Zoom in on the 4 in the margin and the 44 in the text.
+
+## Episode 502 · [Can we read both files without touching the originals?](502-open-the-pair.md)
+
+**0:37–1:14 · Office display**
+
+[Load line-open-the-pair-desk.png](../../../assets/illustrations/office-video/line-open-the-pair-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep a pointer on the first line of each file.
+
+**1:14–1:51 · Full-screen insert**
+
+[Load line-open-the-pair-result.png](../../../assets/illustrations/office-video/line-open-the-pair-result.png) as @image1.
+
+Cut to @image1 full screen. Cover the second file before following the error path.
+
+## Episode 503 · [Why is there a gap after the heading?](503-read-the-heading.md)
+
+**0:36–1:22 · Office display**
+
+[Load line-read-the-heading-desk.png](../../../assets/illustrations/office-video/line-read-the-heading-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to square nine on each line.
+
+**1:22–1:50 · Full-screen insert**
+
+[Load line-read-the-heading-result.png](../../../assets/illustrations/office-video/line-read-the-heading-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on both lengths so Adam can count again.
+
+## Episode 504 · [Can one line take two reads?](504-half-a-heading.md)
+
+**0:35–1:12 · Office display**
+
+[Load line-half-a-heading-desk.png](../../../assets/illustrations/office-video/line-half-a-heading-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read the five tiles before the first NUL.
+
+**1:12–1:41 · Full-screen insert**
+
+[Load line-half-a-heading-result.png](../../../assets/illustrations/office-video/line-half-a-heading-result.png) as @image1.
+
+Cut to @image1 full screen. Bring both halves together before showing the LF result.
+
+## Episode 505 · [When is it safe to count another line?](505-count-whole-lines.md)
+
+**0:41–1:25 · Office display**
+
+[Load line-count-whole-lines-desk.png](../../../assets/illustrations/office-video/line-count-whole-lines-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause on ROW_OK and then show the other three.
+
+**1:25–1:57 · Full-screen insert**
+
+[Load line-count-whole-lines-result.png](../../../assets/illustrations/office-video/line-count-whole-lines-result.png) as @image1.
+
+Cut to @image1 full screen. Zoom in on the editor margin alongside Lift lobby.
+
+## Episode 506 · [How do I keep my place in both files?](506-read-in-pairs.md)
+
+**0:32–1:06 · Office display**
+
+[Load line-read-in-pairs-desk.png](../../../assets/illustrations/office-video/line-read-in-pairs-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace both reads before the comparison.
+
+**1:06–1:48 · Full-screen insert**
+
+[Load line-read-in-pairs-result.png](../../../assets/illustrations/office-video/line-read-in-pairs-result.png) as @image1.
+
+Cut to @image1 full screen. Look for spaces after the comma.
+
+## Episode 507 · [Which line should I read back to the printer?](507-first-changed-line.md)
+
+**0:36–1:02 · Office display**
+
+[Load line-first-changed-line-desk.png](../../../assets/illustrations/office-video/line-first-changed-line-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow the first three matches. Stop at four.
+
+**1:02–1:48 · Full-screen insert**
+
+[Load line-first-changed-line-result.png](../../../assets/illustrations/office-video/line-first-changed-line-result.png) as @image1.
+
+Cut to @image1 full screen. Pause at the closing bracket after Lift.
+
+## Episode 508 · [Why did the program miss the last photograph?](508-a-shorter-copy.md)
+
+**0:33–1:19 · Office display**
+
+[Load line-a-shorter-copy-desk.png](../../../assets/illustrations/office-video/line-a-shorter-copy-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the left sheet visible as the right one ends.
+
+**1:19–1:51 · Full-screen insert**
+
+[Load line-a-shorter-copy-result.png](../../../assets/illustrations/office-video/line-a-shorter-copy-result.png) as @image1.
+
+Cut to @image1 full screen. Point to ROW_OK when Adam names the longer file.
+
+## Episode 509 · [Is a blank line the end of the file?](509-an-empty-line.md)
+
+**0:31–1:06 · Office display**
+
+[Load line-an-empty-line-desk.png](../../../assets/illustrations/office-video/line-an-empty-line-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move the cursor from line three to four.
+
+**1:06–1:36 · Full-screen insert**
+
+[Load line-an-empty-line-result.png](../../../assets/illustrations/office-video/line-an-empty-line-result.png) as @image1.
+
+Cut to @image1 full screen. Pause on line four so the continuation is visible.
+
+## Episode 510 · [Can we give each outcome a name?](510-paired-read-results.md)
+
+**0:39–1:11 · Office display**
+
+[Load line-paired-read-results-desk.png](../../../assets/illustrations/office-video/line-paired-read-results-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the last row until both files have ended.
+
+**1:11–1:51 · Full-screen insert**
+
+[Load line-paired-read-results-result.png](../../../assets/illustrations/office-video/line-paired-read-results-result.png) as @image1.
+
+Cut to @image1 full screen. Read the final line as well as the highlighted one.
+
+## Episode 511 · [Where exactly does Lift become Left?](511-point-to-the-column.md)
+
+**0:31–1:06 · Office display**
+
+[Load line-point-to-the-column-desk.png](../../../assets/illustrations/office-video/line-point-to-the-column-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the highlighted tiles until Adam has counted from the start.
+
+**1:06–1:38 · Full-screen insert**
+
+[Load line-point-to-the-column-result.png](../../../assets/illustrations/office-video/line-point-to-the-column-result.png) as @image1.
+
+Cut to @image1 full screen. Zoom from column five to index four.
+
+## Episode 512 · [Why do both captions look the same?](512-a-space-apart.md)
+
+**0:37–1:23 · Office display**
+
+[Load line-a-space-apart-desk.png](../../../assets/illustrations/office-video/line-a-space-apart-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the two spaces before the lower-case l.
+
+**1:23–1:54 · Full-screen insert**
+
+[Load line-a-space-apart-result.png](../../../assets/illustrations/office-video/line-a-space-apart-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on Space after reading the position.
+
+## Episode 513 · [What can I print when one line runs out?](513-a-line-ends.md)
+
+**0:31–1:20 · Office display**
+
+[Load line-a-line-ends-desk.png](../../../assets/illustrations/office-video/line-a-line-ends-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to NUL without adding a digit to the paper.
+
+**1:20–1:52 · Full-screen insert**
+
+[Load line-a-line-ends-result.png](../../../assets/illustrations/office-video/line-a-line-ends-result.png) as @image1.
+
+Cut to @image1 full screen. Uncover the two copies of the ramp caption.
+
+## Episode 514 · [Did somebody really change three captions?](514-out-of-step.md)
+
+**0:32–1:17 · Office display**
+
+[Load line-out-of-step-desk.png](../../../assets/illustrations/office-video/line-out-of-step-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow 30,Lift diagonally from left to right.
+
+**1:17–1:49 · Full-screen insert**
+
+[Load line-out-of-step-result.png](../../../assets/illustrations/office-video/line-out-of-step-result.png) as @image1.
+
+Cut to @image1 full screen. Keep line six visible while Adam points out line five.
+
+## Episode 515 · [Which file couldn’t you read?](515-which-input.md)
+
+**0:34–1:06 · Office display**
+
+[Load line-which-input-desk.png](../../../assets/illustrations/office-video/line-which-input-desk.png) as @image1.
+
+Show @image1 on the office monitor. Read the filename above each result.
+
+**1:06–1:46 · Full-screen insert**
+
+[Load line-which-input-result.png](../../../assets/illustrations/office-video/line-which-input-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the filename while Islam changes windows.
+
+## Episode 516 · [Can I check the next copy without changing the program?](516-compare-lines.md)
+
+**0:35–1:10 · Office display**
+
+[Load line-compare-lines-desk.png](../../../assets/illustrations/office-video/line-compare-lines-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the last argument as Islam changes the copy.
+
+**1:10–1:45 · Full-screen insert**
+
+[Load line-compare-lines-result.png](../../../assets/illustrations/office-video/line-compare-lines-result.png) as @image1.
+
+Cut to @image1 full screen. Show both filenames while Islam reads the two captions.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Episode 517 · [Why did the comparison stop at the entrance?](517-beyond-sixteen.md)
+
+**0:32–1:02 · Office display**
+
+[Load proofs-beyond-sixteen-desk.png](../../../assets/illustrations/office-video/proofs-beyond-sixteen-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the right panel before Islam counts.
+
+**1:02–1:48 · Full-screen insert**
+
+[Load proofs-beyond-sixteen-result.png](../../../assets/illustrations/office-video/proofs-beyond-sixteen-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the last two results together.
+
+## Episode 518 · [How can I read a line that won’t fit?](518-one-byte-forward.md)
+
+**0:33–1:03 · Office display**
+
+[Load proofs-one-byte-forward-desk.png](../../../assets/illustrations/office-video/proofs-one-byte-forward-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the ninth tile in each row.
+
+**1:03–1:51 · Full-screen insert**
+
+[Load proofs-one-byte-forward-result.png](../../../assets/illustrations/office-video/proofs-one-byte-forward-result.png) as @image1.
+
+Cut to @image1 full screen. Move the pointer to the 8 and then to the comma.
+
+## Episode 519 · [Where do I start counting again?](519-count-the-caption.md)
+
+**0:38–1:12 · Office display**
+
+[Load proofs-count-the-caption-desk.png](../../../assets/illustrations/office-video/proofs-count-the-caption-desk.png) as @image1.
+
+Show @image1 on the office monitor. Trace the two possible endings into the box on the right.
+
+**1:12–1:52 · Full-screen insert**
+
+[Load proofs-count-the-caption-result.png](../../../assets/illustrations/office-video/proofs-count-the-caption-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on 21 while Sara checks the spaces.
+
+## Episode 520 · [Which caption needs the most room?](520-widest-print.md)
+
+**0:28–1:02 · Office display**
+
+[Load proofs-widest-print-desk.png](../../../assets/illustrations/office-video/proofs-widest-print-desk.png) as @image1.
+
+Show @image1 on the office monitor. Align the two thirties and point at the earlier one.
+
+**1:02–1:50 · Full-screen insert**
+
+[Load proofs-widest-print-result.png](../../../assets/illustrations/office-video/proofs-widest-print-result.png) as @image1.
+
+Cut to @image1 full screen. Pause over the extra equals sign.
+
+## Episode 521 · [Can you show me just column seventeen?](521-column-on-demand.md)
+
+**0:36–1:22 · Office display**
+
+[Load proofs-column-on-demand-desk.png](../../../assets/illustrations/office-video/proofs-column-on-demand-desk.png) as @image1.
+
+Show @image1 on the office monitor. Put the cursor at the start of line two.
+
+**1:22–1:53 · Full-screen insert**
+
+[Load proofs-column-on-demand-result.png](../../../assets/illustrations/office-video/proofs-column-on-demand-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the three results in order.
+
+## Episode 522 · [Did the printer use the same letter?](522-two-long-captions.md)
+
+**0:32–1:02 · Office display**
+
+[Load proofs-two-long-captions-desk.png](../../../assets/illustrations/office-video/proofs-two-long-captions-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to both letters at position 17.
+
+**1:02–1:51 · Full-screen insert**
+
+[Load proofs-two-long-captions-result.png](../../../assets/illustrations/office-video/proofs-two-long-captions-result.png) as @image1.
+
+Cut to @image1 full screen. Leave the result up as Sara changes a second letter.
+
+## Episode 523 · [What happened to the start of the next line?](523-hold-the-short-side.md)
+
+**0:33–1:05 · Office display**
+
+[Load proofs-hold-the-short-side-desk.png](../../../assets/illustrations/office-video/proofs-hold-the-short-side-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep the pointer still on the right as the left advances.
+
+**1:05–1:51 · Full-screen insert**
+
+[Load proofs-hold-the-short-side-result.png](../../../assets/illustrations/office-video/proofs-hold-the-short-side-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the agreement below the changed caption.
+
+## Episode 524 · [Are there any more pictures on the second sheet?](524-two-more-prints.md)
+
+**0:31–1:06 · Office display**
+
+[Load proofs-two-more-prints-desk.png](../../../assets/illustrations/office-video/proofs-two-more-prints-desk.png) as @image1.
+
+Show @image1 on the office monitor. Uncover the luggage room only after line 6 has been read.
+
+**1:06–1:56 · Full-screen insert**
+
+[Load proofs-two-more-prints-result.png](../../../assets/illustrations/office-video/proofs-two-more-prints-result.png) as @image1.
+
+Cut to @image1 full screen. Pause when both readers have finished.
+
+## Episode 525 · [Can a line finish without a newline?](525-last-letter.md)
+
+**0:35–1:19 · Office display**
+
+[Load proofs-last-letter-desk.png](../../../assets/illustrations/office-video/proofs-last-letter-desk.png) as @image1.
+
+Show @image1 on the office monitor. Pause on the t before showing the extra LF.
+
+**1:19–1:47 · Full-screen insert**
+
+[Load proofs-last-letter-result.png](../../../assets/illustrations/office-video/proofs-last-letter-result.png) as @image1.
+
+Cut to @image1 full screen. Point out the single last label in the first result.
+
+## Episode 526 · [Should I report a missing newline?](526-ending-policy.md)
+
+**0:35–1:24 · Office display**
+
+[Load proofs-ending-policy-desk.png](../../../assets/illustrations/office-video/proofs-ending-policy-desk.png) as @image1.
+
+Show @image1 on the office monitor. Slide the number up to the t, then down a line.
+
+**1:24–1:49 · Full-screen insert**
+
+[Load proofs-ending-policy-result.png](../../../assets/illustrations/office-video/proofs-ending-policy-result.png) as @image1.
+
+Cut to @image1 full screen. Underline position five immediately after the t.
+
+## Episode 527 · [How many lines shall I ask them to check?](527-all-corrections.md)
+
+**0:36–1:22 · Office display**
+
+[Load proofs-all-corrections-desk.png](../../../assets/illustrations/office-video/proofs-all-corrections-desk.png) as @image1.
+
+Show @image1 on the office monitor. Circle the line number beside the shorter caption.
+
+**1:22–1:55 · Full-screen insert**
+
+[Load proofs-all-corrections-result.png](../../../assets/illustrations/office-video/proofs-all-corrections-result.png) as @image1.
+
+Cut to @image1 full screen. Point to 3 before showing the whole line of output.
+
+## Episode 528 · [Can I take a list of corrections to the printer?](528-review-lines.md)
+
+**0:32–1:16 · Office display**
+
+[Load proofs-review-lines-desk.png](../../../assets/illustrations/office-video/proofs-review-lines-desk.png) as @image1.
+
+Show @image1 on the office monitor. Zoom in as Islam types the last filename.
+
+**1:16–1:53 · Full-screen insert**
+
+[Load proofs-review-lines-result.png](../../../assets/illustrations/office-video/proofs-review-lines-result.png) as @image1.
+
+Cut to @image1 full screen. Pause at Copy only before reading the totals.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Episode 529 · [How can a difference be a pass?](529-expected-change.md)
+
+**0:33–1:14 · Office display**
+
+[Load checks-expected-change-desk.png](../../../assets/illustrations/office-video/checks-expected-change-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the prediction while Adam reads both signs.
+
+**1:14–1:50 · Full-screen insert**
+
+[Load checks-expected-change-result.png](../../../assets/illustrations/office-video/checks-expected-change-result.png) as @image1.
+
+Cut to @image1 full screen. Uncover PASS only after Adam reads the first reply.
+
+## Episode 530 · [What if the program points at the wrong letter?](530-check-the-column.md)
+
+**0:28–1:19 · Office display**
+
+[Load checks-check-the-column-desk.png](../../../assets/illustrations/office-video/checks-check-the-column-desk.png) as @image1.
+
+Show @image1 on the office monitor. Leave the pencil under the i and e.
+
+**1:19–1:51 · Full-screen insert**
+
+[Load checks-check-the-column-result.png](../../../assets/illustrations/office-video/checks-check-the-column-result.png) as @image1.
+
+Cut to @image1 full screen. Show this insert when Sammy deliberately enters four.
+
+## Episode 531 · [Is a blank line the same as an empty file?](531-blank-against-empty.md)
+
+**0:36–1:30 · Office display**
+
+[Load checks-blank-against-empty-desk.png](../../../assets/illustrations/office-video/checks-blank-against-empty-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to the single LF on the right.
+
+**1:30–2:00 · Full-screen insert**
+
+[Load checks-blank-against-empty-result.png](../../../assets/illustrations/office-video/checks-blank-against-empty-result.png) as @image1.
+
+Cut to @image1 full screen. Cover the second answer until Islam asks for it.
+
+## Episode 532 · [Will the next photograph still match?](532-after-the-gap.md)
+
+**0:37–1:09 · Office display**
+
+[Load checks-after-the-gap-desk.png](../../../assets/illustrations/office-video/checks-after-the-gap-desk.png) as @image1.
+
+Show @image1 on the office monitor. Follow the row for the ramp from left to right.
+
+**1:09–1:42 · Full-screen insert**
+
+[Load checks-after-the-gap-result.png](../../../assets/illustrations/office-video/checks-after-the-gap-result.png) as @image1.
+
+Cut to @image1 full screen. Show the exercise result as Adam spots the change.
+
+## Episode 533 · [Do I have to write that loop every time?](533-proof-expectations.md)
+
+**0:50–1:20 · Office display**
+
+[Load checks-proof-expectations-desk.png](../../../assets/illustrations/office-video/checks-proof-expectations-desk.png) as @image1.
+
+Show @image1 on the office monitor. Count the two digits and comma with Sara.
+
+**1:20–1:56 · Full-screen insert**
+
+[Load checks-proof-expectations-result.png](../../../assets/illustrations/office-video/checks-proof-expectations-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the extra question below the three predictions.
+
+## Episode 534 · [What changes if I swap the files?](534-reverse-the-proof.md)
+
+**0:34–1:16 · Office display**
+
+[Load checks-reverse-the-proof-desk.png](../../../assets/illustrations/office-video/checks-reverse-the-proof-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move the extra Hall entry from right to left.
+
+**1:16–1:53 · Full-screen insert**
+
+[Load checks-reverse-the-proof-result.png](../../../assets/illustrations/office-video/checks-reverse-the-proof-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the two sides as Islam reads them.
+
+## Episode 535 · [Why did the text line up in one editor and move in another?](535-tab-at-the-desk.md)
+
+**0:37–1:27 · Office display**
+
+[Load checks-tab-at-the-desk-desk.png](../../../assets/illustrations/office-video/checks-tab-at-the-desk-desk.png) as @image1.
+
+Show @image1 on the office monitor. Highlight tile seven as the cursor moves.
+
+**1:27–2:00 · Full-screen insert**
+
+[Load checks-tab-at-the-desk-result.png](../../../assets/illustrations/office-video/checks-tab-at-the-desk-result.png) as @image1.
+
+Cut to @image1 full screen. Show why the second space now matters.
+
+## Episode 536 · [Where did the rest of the sign go?](536-inside-the-string.md)
+
+**0:40–1:15 · Office display**
+
+[Load checks-inside-the-string-desk.png](../../../assets/illustrations/office-video/checks-inside-the-string-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold on slot four before pointing to slot seven.
+
+**1:15–1:57 · Full-screen insert**
+
+[Load checks-inside-the-string-result.png](../../../assets/illustrations/office-video/checks-inside-the-string-result.png) as @image1.
+
+Cut to @image1 full screen. Frame the two sizes while Sara explains her choice.
+
+## Episode 537 · [If we have found the mistake, why keep reading?](537-read-past-a-change.md)
+
+**0:33–1:09 · Office display**
+
+[Load checks-read-past-a-change-desk.png](../../../assets/illustrations/office-video/checks-read-past-a-change-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move from the first letter to the last tile.
+
+**1:09–1:53 · Full-screen insert**
+
+[Load checks-read-past-a-change-result.png](../../../assets/illustrations/office-video/checks-read-past-a-change-result.png) as @image1.
+
+Cut to @image1 full screen. Switch to the second result after the line feed is restored.
+
+## Episode 538 · [How can I test a long line without typing it?](538-far-column.md)
+
+**0:32–1:06 · Office display**
+
+[Load checks-far-column-desk.png](../../../assets/illustrations/office-video/checks-far-column-desk.png) as @image1.
+
+Show @image1 on the office monitor. Walk along the six tiles before changing the size.
+
+**1:06–1:56 · Full-screen insert**
+
+[Load checks-far-column-result.png](../../../assets/illustrations/office-video/checks-far-column-result.png) as @image1.
+
+Cut to @image1 full screen. Pause after the first two numbers for a prediction.
+
+## Episode 539 · [Can I keep the rule for line endings in one place?](539-endings-table.md)
+
+**0:45–1:17 · Office display**
+
+[Load checks-endings-table-desk.png](../../../assets/illustrations/office-video/checks-endings-table-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover the right column until Islam chooses the messages.
+
+**1:17–1:48 · Full-screen insert**
+
+[Load checks-endings-table-result.png](../../../assets/illustrations/office-video/checks-endings-table-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the third result before the last pass.
+
+## Episode 540 · [Which checks should I keep for the next change?](540-proof-suite.md)
+
+**0:45–1:19 · Office display**
+
+[Load checks-proof-suite-desk.png](../../../assets/illustrations/office-video/checks-proof-suite-desk.png) as @image1.
+
+Show @image1 on the office monitor. Keep Adam’s check in view when he recognises it.
+
+**1:19–1:53 · Full-screen insert**
+
+[Load checks-proof-suite-result.png](../../../assets/illustrations/office-video/checks-proof-suite-result.png) as @image1.
+
+Cut to @image1 full screen. Leave space for Sara to draw the extra character.
+
+## Episode 541 · [Why are three lines marked when I added only one?](541-one-extra-stop.md)
+
+**0:53–1:25 · Office display**
+
+[Load walk-one-extra-stop-desk.png](../../../assets/illustrations/office-video/walk-one-extra-stop-desk.png) as @image1.
+
+Show @image1 on the office monitor. Start at East and follow each route down the screen.
+
+**1:25–1:52 · Full-screen insert**
+
+[Load walk-one-extra-stop-result.png](../../../assets/illustrations/office-video/walk-one-extra-stop-result.png) as @image1.
+
+Cut to @image1 full screen. Cover Desk and read the surviving words in order.
+
+## Episode 542 · [How much of the old walk can we keep at the start?](542-front-agreement.md)
+
+**0:36–1:11 · Office display**
+
+[Load walk-front-agreement-desk.png](../../../assets/illustrations/office-video/walk-front-agreement-desk.png) as @image1.
+
+Show @image1 on the office monitor. Put a mark beside East only.
+
+**1:11–1:53 · Full-screen insert**
+
+[Load walk-front-agreement-result.png](../../../assets/illustrations/office-video/walk-front-agreement-result.png) as @image1.
+
+Cut to @image1 full screen. Move from array index 1 to printed line 2.
+
+## Episode 543 · [Do the last two signs still belong together?](543-back-agreement.md)
+
+**0:33–1:21 · Office display**
+
+[Load walk-back-agreement-desk.png](../../../assets/illustrations/office-video/walk-back-agreement-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move the ruler from the bottom pair to the lift.
+
+**1:21–1:54 · Full-screen insert**
+
+[Load walk-back-agreement-result.png](../../../assets/illustrations/office-video/walk-back-agreement-result.png) as @image1.
+
+Cut to @image1 full screen. Pause at the first disagreement working upwards.
+
+## Episode 544 · [Can one extra stop explain the whole report?](544-between-the-matches.md)
+
+**0:49–1:22 · Office display**
+
+[Load walk-between-the-matches-desk.png](../../../assets/illustrations/office-video/walk-between-the-matches-desk.png) as @image1.
+
+Show @image1 on the office monitor. Hold the two lists level with the gap opposite Desk.
+
+**1:22–1:49 · Full-screen insert**
+
+[Load walk-between-the-matches-result.png](../../../assets/illustrations/office-video/walk-between-the-matches-result.png) as @image1.
+
+Cut to @image1 full screen. Reveal the printed line only after the two counts agree.
+
+## Episode 545 · [Which of the two Lift lines was added?](545-which-lift.md)
+
+**0:31–0:59 · Office display**
+
+[Load walk-which-lift-desk.png](../../../assets/illustrations/office-video/walk-which-lift-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move the pointer to the two alternative Lift rows.
+
+**0:59–1:47 · Full-screen insert**
+
+[Load walk-which-lift-result.png](../../../assets/illustrations/office-video/walk-which-lift-result.png) as @image1.
+
+Cut to @image1 full screen. Show the pair together when Sara draws the bracket.
+
+## Episode 546 · [Why has the answer moved down a line?](546-load-the-walk.md)
+
+**0:30–1:01 · Office display**
+
+[Load walk-load-the-walk-desk.png](../../../assets/illustrations/office-video/walk-load-the-walk-desk.png) as @image1.
+
+Show @image1 on the office monitor. Move from the first line to the number beside Desk.
+
+**1:01–1:44 · Full-screen insert**
+
+[Load walk-load-the-walk-result.png](../../../assets/illustrations/office-video/walk-load-the-walk-result.png) as @image1.
+
+Cut to @image1 full screen. Hold on the counts as Sammy checks the file size.
+
+## Episode 547 · [How do we test a gap at the very beginning?](547-check-gap-positions.md)
+
+**0:41–1:16 · Office display**
+
+[Load walk-check-gap-positions-desk.png](../../../assets/illustrations/office-video/walk-check-gap-positions-desk.png) as @image1.
+
+Show @image1 on the office monitor. Cover Lift to make the sheets agree.
+
+**1:16–1:53 · Full-screen insert**
+
+[Load walk-check-gap-positions-result.png](../../../assets/illustrations/office-video/walk-check-gap-positions-result.png) as @image1.
+
+Cut to @image1 full screen. Point to the two ends of the repeat range.
+
+## Episode 548 · [Can I give the printer just one line to check?](548-locate-gap.md)
+
+**0:26–1:15 · Office display**
+
+[Load walk-locate-gap-desk.png](../../../assets/illustrations/office-video/walk-locate-gap-desk.png) as @image1.
+
+Show @image1 on the office monitor. Point to 3 before reading the photo number.
+
+**1:15–1:44 · Full-screen insert**
+
+[Load walk-locate-gap-result.png](../../../assets/illustrations/office-video/walk-locate-gap-result.png) as @image1.
+
+Cut to @image1 full screen. Leave the three choices visible while Islam decides.
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Episode 549 · [Which PowerShell do I open?](549-open-powershell.md)
+
+**0:26–1:05 · Windows Search showing two PowerShell choices**
+
+[Load windows-search-powershell-choices-update38.jpeg](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg) as @image1.
+
+Zoom to @image1. Islam points out the word Windows in the first result.
+
+**1:05–1:52 · PowerShell displays the version columns**
+
+[Load windows-powershell-version.png](../../../assets/screenshots/windows-powershell-version.png) as @image1.
+
+Sammy changes @image1 to the version screenshot. Hold on the first three columns.
+
+## Episode 550 · [I installed GCC yesterday. Where has it gone?](550-find-gcc.md)
+
+**0:25–1:15 · PowerShell cannot recognise gcc**
+
+[Load windows-gcc-not-found.png](../../../assets/screenshots/windows-gcc-not-found.png) as @image1.
+
+Put the error screenshot on @image1. Point to gcc, then pause on the first line.
+
+**1:15–1:51 · PowerShell finds UCRT64 GCC and prints the compiler version**
+
+[Load windows-gcc-found.png](../../../assets/screenshots/windows-gcc-found.png) as @image1.
+
+Replace @image1 with the successful screenshot. Sammy follows the first command with his finger, then points to Source.
+
+## Episode 551 · [Why does the command work in only one window?](551-install-gcc.md)
+
+**0:31–1:20 · Separate jobs for UCRT64 and PowerShell**
+
+[Load two-shells.png](../../../assets/illustrations/first-programs/two-shells.png) as @image1.
+
+Show the two columns on @image1. Sara traces the left column first.
+
+**1:20–1:50 · A PowerShell check for the exact compiler file**
+
+[Load check-gcc-file.png](../../../assets/illustrations/first-programs/check-gcc-file.png) as @image1.
+
+Change @image1 to the PowerShell mock-up. Point at the full filename and hold on True.
+
+## Episode 552 · [Why can’t the compiler see what I just typed?](552-save-hello.md)
+
+**0:27–1:05 · The empty editing area in Visual Studio Code**
+
+[Load c-average-empty-editor.png](../../../assets/screenshots/c-average-empty-editor.png) as @image1.
+
+Use @image1 to point to the file tab in the earlier editor example, then return to Islam’s hello.c tab.
+
+**1:05–1:54 · Get-Content displays the saved greeting**
+
+[Load saved-source.png](../../../assets/illustrations/first-programs/saved-source.png) as @image1.
+
+Show the saved source on @image1. Hold on the line containing puts.
+
+## Episode 553 · [I saved the new greeting. Why am I seeing the old one?](553-build-run.md)
+
+**0:29–1:11 · A source file containing the original greeting**
+
+[Load saved-source.png](../../../assets/illustrations/first-programs/saved-source.png) as @image1.
+
+Show the original listing on @image1. Point out the line that Islam changed on her own machine.
+
+**1:11–1:46 · A successful compile followed by a separate run**
+
+[Load compiled-hello.png](../../../assets/illustrations/first-programs/compiled-hello.png) as @image1.
+
+Show the original build on @image1. Trace from hello.c to the name after the output option.
+
+## Episode 554 · [Why is GCC pointing at a line that looks right?](554-compiler-messages.md)
+
+**0:26–1:05 · GCC reports a missing semicolon near return**
+
+[Load syntax-error.png](../../../assets/illustrations/first-programs/syntax-error.png) as @image1.
+
+Zoom to @image1. Hold the compiler message long enough for Adam to read it.
+
+**1:05–1:42 · The complete puts instruction with its semicolon**
+
+[Load saved-source.png](../../../assets/illustrations/first-programs/saved-source.png) as @image1.
+
+Switch @image1 to the complete saved file. Point to the mark immediately after the closing parenthesis.
+
+## Episode 555 · [If GCC already works, why do we need another tool?](555-prepare-gtk.md)
+
+**0:28–1:13 · A terminal greeting produced by the first C program**
+
+[Load compiled-hello.png](../../../assets/illustrations/first-programs/compiled-hello.png) as @image1.
+
+Show the terminal on @image1. Point to the one line produced by the program.
+
+**1:13–1:50 · GCC and pkg-config share a UCRT64 folder**
+
+[Load tools-together.png](../../../assets/illustrations/first-programs/tools-together.png) as @image1.
+
+Switch @image1 to the two tool locations. Sara follows the paths from the drive letter to bin.
+
+## Episode 556 · [Who calls the function when I click Continue?](556-visitor-window.md)
+
+**0:30–1:16 · The GTK window opens with the label Ready and a Continue button.**
+
+[Load hello-wait.png](../../../assets/illustrations/c-arguments/hello-wait.png) as @image1.
+
+The window is waiting for input. The button is available.
+
+**1:16–2:12 · The callback replaces Ready with Hello, World! and dims the Continue button.**
+
+[Load hello-click.png](../../../assets/illustrations/c-arguments/hello-click.png) as @image1.
+
+The same window now displays the greeting. The button is unavailable.
+
+
+-->
+<!-- Connect the clicked signal to a visible change of state. Retain the earlier greeting in source for comparison.
+## Episode 556 · [Who calls the function when I click Continue?](556-visitor-window.md)
+
+**0:28–1:06 · Visitor desk window before the click**
+
+[Load visitor-before.png](../../../assets/illustrations/first-programs/visitor-before.png) as @image1.
+
+Show @image1 with the first greeting. Sara points to Continue without clicking.
+
+**1:06–1:42 · The same window after the greeting changes**
+
+[Load visitor-after.png](../../../assets/illustrations/first-programs/visitor-after.png) as @image1.
+
+Change @image1 on the click. Hold on Welcome, Sara! and the dimmed button.
+
+
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+2. At 0:25 show [the source excerpt](../../../assets/illustrations/c-workshop/read_scores/step-8.svg). Highlight `char *newline = strchr(line, '\n');`.
 -->

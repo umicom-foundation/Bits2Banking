@@ -37,21 +37,25 @@ MIT
     printf("From here: %s\n", found);
 ~~~
 
-**Sammy** “o appears at 4 and 8. The difference is four positions.”
+**Adam** “What does the t in the format mean?”
+
+**Sammy** “Subtracting pointers into one array gives a signed difference of type ptrdiff_t. The t tells printf the type of the argument. Each step here corresponds to one char element.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Draw arrows to text and found. Count how many steps separate them.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show a single row of characters with zero-based positions. Keep the first and last matches on that same row and leave absent matches unmarked.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The difference is four. The calculation does not need the machine address of either pointer.”
 
-**Sammy** “Here’s a question for the next step. Why does one pointer print several characters?”
+*Next question on @image1 · Why does one pointer print several characters?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-results-c/05-same-spelling.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-results-c/05-same-spelling.md) on screen.*
+
+[Work through the example](../../../start/visitor-results-c/05-same-spelling.md) · [Previous episode](616-replace-results.md) · [Next episode](618-order-results.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -114,4 +118,14 @@ Stage the office conversation “What if they both have exactly the same name?�
 
 [Work through the example](../../../start/visitor-results-c/05-same-spelling.md) · [Previous episode](616-replace-results.md) · [Next episode](618-order-results.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “o appears at 4 and 8. The difference is four positions.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-results-c/05-same-spelling.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why does one pointer print several characters?”
 -->

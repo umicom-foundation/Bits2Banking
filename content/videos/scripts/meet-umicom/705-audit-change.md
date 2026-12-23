@@ -37,21 +37,25 @@ MIT
     copy.value[1] = original.value[0];
 ~~~
 
-**Sammy** “The copy changes from 72, 73, 33 to 73, 72, 33. The original stays in order.”
+**Adam** “Have the two numbers changed places yet?”
+
+**Sammy** “Stop immediately after this assignment. Read both of the first two cells in the copy. One write has taken place. We still need the old first value to complete the exchange.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Pause after the pointer assignment. Write the three values that would be visible in copy at that instant.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the original and the copy side by side. Draw the pointer only to the selected member and pause after each write.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The intermediate state is 73, 73, 33. The original still holds 72, 73, 33.”
 
-**Sammy** “Here’s a question for the next step. Where can I recover the old first value?”
+*Next question on @image1 · Where can I recover the old first value?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/05-audit-change.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-amend-c/05-audit-change.md) on screen.*
+
+[Work through the example](../../../start/visitor-amend-c/05-audit-change.md) · [Previous episode](704-propose-count.md) · [Next episode](706-read-proposal.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “What should stay exactly the same?”
 
 [Work through the example](../../../start/visitor-amend-c/05-audit-change.md) · [Previous episode](704-propose-count.md) · [Next episode](706-read-proposal.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The copy changes from 72, 73, 33 to 73, 72, 33. The original stays in order.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/05-audit-change.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Where can I recover the old first value?”
 -->

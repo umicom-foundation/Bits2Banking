@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/389-count-the-replies.md
 
 PURPOSE:
-Stage the office conversation “How do we know the search still works tomorrow?”
+Demonstrate the lesson with count-results.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can I tell if a change breaks the search?
+
+**Episode 389** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Write the expected answers first
+
+*Islam and Sammy look at `count-results.c` on the office monitor.*
+
+**Islam** “I've just changed the comparison. I don't want to go through the menu by hand every time. Can we get the program to check the answers?”
+
+**Sammy** “Use only input and output. Before you look at the code, write down how many names contain put, in and av. Add an empty request and apply the rule we chose earlier.”
+
+## 0:25–1:15 · Predict the four counts
+
+*Show [Predict the four counts](../../../assets/illustrations/c-workshop/score-series/fragment-37-trace.svg) on @image1. Ask for the expected values before revealing them.*
+
+**Islam** “Two, one, zero and zero. I can check those by looking at the names. Why don't we calculate the expected values with the same search function?”
+
+**Sammy** “Each test record stores a search term and the count we expect. The loop compares that count with the result from search_labels. A difference increases failures. The last expression returns one if any case failed.”
+
+**Islam** “If the function made a mistake, we'd have the same mistake on both sides. Could we check that the test itself really works?”
+
+## 1:15–2:20 · Compare expected and actual
+
+*Show [Compare expected and actual](../../../assets/illustrations/c-workshop/score-series/fragment-37-result.svg) on @image1. Point to the first pair and the exit status.*
+
+**Sammy** “Let's deliberately give it one wrong expectation. Keep the search code as it is. Watch the line for put, then read the exit status immediately after running the program.”
+
+**Islam** “The results still show two names. Now the test expects one, so it should tell me there's a difference even though the other cases agree.”
+
+**Sammy** “Change the expected count for put to one and run the example again. The first row should disagree and the exit status should be one. Restore the original expectation after checking that the failure is visible.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/37-count-the-replies.md) · [Previous episode](388-unfinished-line.md) · [Next episode](390-verify-highlights.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do we know the search still works tomorrow?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do we know the search still works tomorrow?
 
 **Episode 389** · Target 2:09 · Umicom office
@@ -94,3 +137,5 @@ Load [find-count-the-replies-result.png](../../../assets/illustrations/office-vi
 **Sammy.** Keep that page open. We’ll need another column.
 
 [Work through the example](../../../start/computer-to-c/partial-names/37-count-the-replies.md) · [Previous episode](388-unfinished-line.md) · [Next episode](390-verify-highlights.md) · [Opening series](index.md)
+
+-->

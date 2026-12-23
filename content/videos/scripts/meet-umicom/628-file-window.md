@@ -37,13 +37,15 @@ MIT
 }
 ~~~
 
-**Sammy** “The visible number comes from the integer used by the formatter.”
+**Adam** “What would I miss if I stopped reading after setting the child?”
+
+**Sammy** “You’d know how the window is arranged. Presentation is a separate step. Find the call after the child has been attached, then compare the running window with that arrangement.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Find the line that makes the completed window visible.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the source and the finished window side by side. Trace the label back to its text and the window back to its application.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the window is empty, check both the append call and the main child of the window.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-window-c/08-file-window.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-window-c/08-file-window.md) on screen.*
+
+[Work through the example](../../../start/visitor-window-c/08-file-window.md) · [Previous episode](627-check-display.md) · [Next episode](629-ask-button.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,12 @@ Stage the office conversation “Why did my visitor window open without a search
 
 [Next episode · How do I know my button works?](629-ask-button.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The visible number comes from the integer used by the formatter.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-window-c/08-file-window.md) on screen.*
 -->

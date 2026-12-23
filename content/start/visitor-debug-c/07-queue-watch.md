@@ -29,11 +29,15 @@ The return statement runs after the final iteration. The local sum still exists 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/trace_sum/step-7.svg)
 
+**Why stop at the return statement instead of just after it?**
+
+The local sum is still in scope while this function is active. Inspect it now. After the return you’ll be back in the caller, which receives the value but has different local variables.
+
 ## Try it
 
 1. Start from the debugger position shown in the previous step. For the first step, start GDB with the compiled program.
 2. Find `return sum;` in `trace_sum.c`.
-3. Predict the result of this experiment. Use next until GDB shows return sum. Enter print sum.
+3. Use next until GDB shows return sum. Enter print sum.
 4. Keep GDB open between steps.
 
 ## Check your reasoning
@@ -132,4 +136,8 @@ In your own copy ask for two instead of three. Predict both changes before you r
 
 [Previous](06-queue-condition.md) · [Next](08-queue-recheck.md) · [Course contents](index.md) · [Office conversation 811](../../videos/scripts/meet-umicom/811-queue-watch.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use next until GDB shows return sum. Enter print sum.
 -->

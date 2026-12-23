@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/293-eight-stops.md
 
 PURPOSE:
-Stage the office conversation “When is a full route too long?”
+Show how to use the last place in a request array with last-request.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can the eighth request refer to line twelve?
+
+**Episode 293** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check two different limits
+
+*Sara and Sammy look at `last-request.c` on the office monitor.*
+
+**Sara** “Sammy, you said there was only room for eight requests. How did you manage to get twelve into the last space?”
+
+**Sammy** “Point to the last space for me. What number is underneath it if we start numbering the spaces at zero?”
+
+## 0:25–1:15 · Check capacity and value
+
+*Show [Check capacity and value](../../../assets/illustrations/c-workshop/score-series/mark-22-trace.svg) on @image1. Cover the last column and confirm the eighth entry fits.*
+
+**Sara** “Seven. That's our eighth space. Oh, twelve is what's in it. It's the number of the line I want to read. So those two numbers have different limits.”
+
+**Sammy** “Right. The listing has thirteen lines. Each of the eight spaces can hold a request for any one of them. Now look at the longer request file. What does it ask for next?”
+
+**Sara** “Line thirteen. We know that line exists. If it's refused, how do I know which limit we've reached?”
+
+## 1:15–2:20 · Read the boundary results
+
+*Show [Read the boundary results](../../../assets/illustrations/c-workshop/score-series/mark-22-result.svg) on @image1. Explain why the ninth row fails even with a valid source number.*
+
+**Sammy** “We've already filled the eight places before we get to that request. Look at the order of the checks. As soon as we see the array is full, we stop there.”
+
+**Sara** “So we never try to put the thirteen in a ninth place. Could I ask for thirteen earlier in the file instead?”
+
+**Sammy** “Yes. Try replacing the last number in a copy of the shorter file with thirteen. Keep the number of requests at eight. Then add one more request for line one. Which row would you expect to be refused now?”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/22-eight-stops.md) · [Previous episode](292-locate-a-bad-stop.md) · [Next episode](294-keep-the-walk.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “When is a full route too long?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # When is a full route too long?
 
 **Episode 293** · Target 2:15 · Umicom office
@@ -92,3 +135,5 @@ Load [saved-eight-stops-result.png](../../../assets/illustrations/office-video/s
 **Adam.** Seven. The label underneath, not the number printed inside the box.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/22-eight-stops.md) · [Previous episode](292-locate-a-bad-stop.md) · [Next episode](294-keep-the-walk.md) · [Opening series](index.md)
+
+-->

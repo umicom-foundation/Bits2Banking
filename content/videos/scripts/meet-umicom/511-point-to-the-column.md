@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/511-point-to-the-column.md
 
 PURPOSE:
-Stage the office conversation “Where exactly does Lift become Left?”
+Demonstrate the lesson with outline-column-number.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why is index 8 shown as column 9?
+
+**Episode 511** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Number the first nine characters
+
+*Sara and Sammy look at `outline-column-number.c` on the office monitor.*
+
+**Sara** “I've counted across to the w twice. I get nine. The debugger shows eight. Which answer should I use?”
+
+**Sammy** “Use both, Sara. Look just above the first digit. I've numbered the columns starting with one. Below the same digit I've written zero. That's the index we use in C. Now follow the two rows across.”
+
+## 0:25–1:15 · Count the same position twice
+
+*Show [Count the same position twice](../../../assets/illustrations/c-workshop/score-series/text-rows-11-trace.svg) on @image1. Point first at the space and then at the two different letters.*
+
+**Sara** “The eight characters at the beginning agree. The next letter is w on one line and f on the other. The index is eight.”
+
+**Sammy** “So our function adds one and reports column nine. That leaves us a useful answer for the case where the two strings agree all the way to the end. What could we return then?”
+
+**Sara** “Zero. But I see you subtracting one again when you print each letter. What happens if the answer was zero?”
+
+## 1:15–2:20 · Compare the first different letters
+
+*Show [Compare the first different letters](../../../assets/illustrations/c-workshop/score-series/text-rows-11-result.svg) on @image1. Trace the subtraction back to the array index.*
+
+**Sammy** “Look a few lines higher. We check the result first. If it's zero we print Same text and return. We only subtract one when we've got a real position to look up.”
+
+**Sara** “I'll make both titles the same. I should get the message and no index. Does counting bytes always give the column in the editor?”
+
+**Sammy** “With these letters and ordinary spaces, yes. A tab can spread across several screen positions, and some characters use several bytes. That's why we call it a byte column.”
+
+[Follow the written steps](../../../start/computer-to-c/compare-lines/11-point-to-the-column.md) · [Previous episode](510-paired-read-results.md) · [Next episode](512-a-space-apart.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where exactly does Lift become Left?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where exactly does Lift become Left?
 
 **Episode 511** · Target 2:11 · Umicom office
@@ -90,3 +133,5 @@ Load [line-point-to-the-column-result.png](../../../assets/illustrations/office-
 **Sammy.** Absolutely. Do that first. Only go looking for a character if we’ve actually found one.
 
 [Work through the example](../../../start/computer-to-c/compare-lines/11-point-to-the-column.md) · [Previous episode](510-paired-read-results.md) · [Next episode](512-a-space-apart.md) · [Opening series](index.md)
+
+-->

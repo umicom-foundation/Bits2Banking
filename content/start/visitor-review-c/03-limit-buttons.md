@@ -29,11 +29,15 @@ GTK emits a signal when the value changes. The connection supplies both the func
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_range/step-3.svg)
 
+**What happens if I change the number from the keyboard?**
+
+The signal is about the value. Confirm the new value with Enter. When the control’s value changes, the same display function can run without a click on either arrow.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `g_signal_connect(spin, "value-changed", G_CALLBACK(display), label);` in `score_range.c`.
-3. Predict the result of this experiment. Click the increase control and watch the two displayed numbers together.
+3. Click the increase control and watch the two displayed numbers together.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -170,4 +174,8 @@ Change the initial `.value` to `5` and recompile. Before your first click, **One
 
 [Previous](02-copy-delta.md) · [Next](04-quantity-note.md) · [Course contents](index.md) · [Office conversation 687](../../videos/scripts/meet-umicom/687-limit-buttons.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Click the increase control and watch the two displayed numbers together.
 -->

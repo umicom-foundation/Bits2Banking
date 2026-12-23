@@ -36,21 +36,25 @@ MIT
 struct view { GtkWidget *label; size_t index; };
 ~~~
 
-**Sammy** “The structure keeps the label pointer and current index together.”
+**Islam** “Does the program remember the number or its position?”
+
+**Sammy** “The structure holds an index and a pointer to a label. The index tells us where to read next after we advance. The label is where we display the value.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Name the field that changes on a click.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the index beside the visible label. Advance one click at a time and pause on the last index before the wrap to zero.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The index changes while the label object stays the same.”
 
-**Sammy** “Here’s a question for the next step. Why does the first position start at zero?”
+*Next question on @image1 · Why does the first position start at zero?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/01-button-pair.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-controls-c/01-button-pair.md) on screen.*
+
+[Work through the example](../../../start/visitor-controls-c/01-button-pair.md) · [Previous episode](660-browse-pages.md) · [Next episode](662-page-heading.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -117,4 +121,14 @@ Stage the office conversation “How can one function tell which button I presse
 
 [Work through the example](../../../start/visitor-controls-c/01-button-pair.md) · [Previous episode](660-browse-pages.md) · [Next episode](662-page-heading.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The structure keeps the label pointer and current index together.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/01-button-pair.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why does the first position start at zero?”
 -->

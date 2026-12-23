@@ -29,11 +29,15 @@ This format requires a complete line even for the final score. A third digit is 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_lines/step-6.svg)
 
+**Didn’t an earlier example accept the last number without a newline?**
+
+That reader allowed a final fragment. This format requires the same three input characters on every line, including the last. Compare the check at position two with that earlier rule.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `line[2] != '\n') return 0;` in `check_lines.c`.
-3. Predict the result of this experiment. Restore the scores and remove only the last newline.
+3. Restore the scores and remove only the last newline.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -115,4 +119,8 @@ In a separate practice copy change only the first line of the second sample to L
 
 [Previous](05-restore-name.md) · [Next](07-restore-end.md) · [Course contents](index.md) · [Office conversation 866](../../videos/scripts/meet-umicom/866-restore-lines.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the scores and remove only the last newline.
 -->

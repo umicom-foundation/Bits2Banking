@@ -29,11 +29,15 @@ The subscript selects one element. At the addition line i has already been initi
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/trace_sum/step-4.svg)
 
+**How do I separate the position from the number at that position?**
+
+Print the loop variable first. Then print the array element selected by it. Keep the two answers side by side so you can see which number will be added to the total.
+
 ## Try it
 
 1. Start from the debugger position shown in the previous step. For the first step, start GDB with the compiled program.
 2. Find `sum += values[i];` in `trace_sum.c`.
-3. Predict the result of this experiment. Pause at the first addition. Enter print i and print values[i] separately.
+3. Pause at the first addition. Enter print i and print values[i] separately.
 4. Keep GDB open between steps.
 
 ## Check your reasoning
@@ -143,4 +147,8 @@ Open a new session. This time use `next` on the call inside `prepare`. When you 
 
 [Previous](03-queue-next.md) · [Next](05-queue-caller.md) · [Course contents](index.md) · [Office conversation 808](../../videos/scripts/meet-umicom/808-queue-step.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Pause at the first addition. Enter print i and print values[i] separately.
 -->

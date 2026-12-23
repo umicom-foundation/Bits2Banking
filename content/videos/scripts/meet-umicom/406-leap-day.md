@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/406-leap-day.md
 
 PURPOSE:
-Stage the office conversation “Why was there a 29 February in that diary?”
+Demonstrate the lesson with calendar-february.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did 2000 have a leap day but 1900 didn't?
+
+**Episode 406** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check the century rule
+
+*Sara and Sammy look at `calendar-february.c` on the office monitor.*
+
+**Sara** “I divided both years by four and neither left a remainder. Why isn't that enough to tell me how many days February had?”
+
+**Sammy** “Start with the years 1900 and 2000. Check divisibility by four hundred first. If that test fails, check one hundred. For a year that isn't a multiple of one hundred, check four.”
+
+## 0:25–1:15 · Follow the tests in order
+
+*Show [Follow the tests in order](../../../assets/illustrations/c-workshop/score-series/calendar-06-trace.svg) on @image1. Contrast the first two years before considering the others.*
+
+**Sara** “Two thousand divides by four hundred. Nineteen hundred doesn't, but it does divide by a hundred. That's the difference I missed.”
+
+**Sammy** “The remainder operator % gives zero for an exact division. The function is_leap returns one for a leap year and zero otherwise. The month table adds that extra day only when the month is February.”
+
+**Sara** “What if I put the check for a hundred before the one for four hundred and immediately returned zero?”
+
+## 1:15–2:20 · Check February in four years
+
+*Show [Check February in four years](../../../assets/illustrations/c-workshop/score-series/calendar-06-result.svg) on @image1. Point from each century to its February length.*
+
+**Sammy** “Try tracing two thousand. It passes the hundred test as well. If we returned there, would we ever reach the exception that gives it a leap day?”
+
+**Sara** “No. The first return would settle the answer too early. I'll check the more specific case first.”
+
+**Sammy** “Look at the results for 2024 and 2025. Now change the month argument from two to April's number, four. All four replies should be thirty days. Check the month condition if April gains a day.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/06-leap-day.md) · [Previous episode](405-last-day.md) · [Next episode](407-ten-characters.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why was there a 29 February in that diary?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why was there a 29 February in that diary?
 
 **Episode 406** · Target 2:12 · Umicom office
@@ -88,3 +131,5 @@ Load [date-leap-day-result.png](../../../assets/illustrations/office-video/date-
 **Islam.** I’ll type it for you. Let me see what it says.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/06-leap-day.md) · [Previous episode](405-last-day.md) · [Next episode](407-ten-characters.md) · [Opening series](index.md)
+
+-->

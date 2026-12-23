@@ -37,21 +37,25 @@ MIT
             ++count;
 ~~~
 
-**Sammy** “Mark the lowercase l in hello, world. Count the characters from zero, then number just the marked characters starting at one.”
+**Islam** “How can I keep the two counters straight?”
+
+**Sammy** “Point to the character being inspected with one finger. Point to the next empty result slot with another. Every character moves the first finger. Only a match moves the second.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the first two matches. Put the value of i beside the value of count immediately before each assignment.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the characters from zero. Make a separate list of matching indices and number the choices from one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The first pair is 2 and 0. The next is 3 and 1. The neighbouring letters occupy different slots.”
 
-**Sammy** “Here’s a question for the next step. Why is the first result numbered one?”
+*Next question on @image1 · Why is the first result numbered one?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/04-digit-ticket.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-choice-c/04-digit-ticket.md) on screen.*
+
+[Work through the example](../../../start/visitor-choice-c/04-digit-ticket.md) · [Previous episode](695-match-positions.md) · [Next episode](697-allowed-ticket.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Would you accept a ticket marked 5a?”
 
 [Work through the example](../../../start/visitor-choice-c/04-digit-ticket.md) · [Previous episode](695-match-positions.md) · [Next episode](697-allowed-ticket.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Mark the lowercase l in hello, world. Count the characters from zero, then number just the marked characters starting at one.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/04-digit-ticket.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why is the first result numbered one?”
 -->

@@ -37,21 +37,25 @@ MIT
     long pos = strtol(argv[1], &end, 10);
 ~~~
 
-**Sammy** “The number 1 selects the middle value, 73.”
+**Adam** “Can I rely on the returned number alone to detect overflow?”
+
+**Sammy** “A value at the limit of the type may be a valid result. Clear the indicator just before conversion, then check it for a range error before using the result.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Read the order of the reset, the call and the ERANGE check. Try a string of 50 nines on a 64-bit long system.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the exact command line visible. Trace the argument through conversion and bounds checks before highlighting any array element.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The value exceeds the range of long. The program refuses the index.”
 
-**Sammy** “Here’s a question for the next step. Why check the sign before the cast?”
+*Next question on @image1 · Why check the sign before the cast?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/05-later-slip.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-confirm-c/05-later-slip.md) on screen.*
+
+[Work through the example](../../../start/visitor-confirm-c/05-later-slip.md) · [Previous episode](752-phone-note.md) · [Next episode](754-read-conflict.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Which list did you open?”
 
 [Work through the example](../../../start/visitor-confirm-c/05-later-slip.md) · [Previous episode](752-phone-note.md) · [Next episode](754-read-conflict.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The number 1 selects the middle value, 73.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/05-later-slip.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why check the sign before the cast?”
 -->

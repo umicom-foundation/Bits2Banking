@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/growing/index.md
 
 PURPOSE:
-Follow a new photograph from a full four-place array to a checked seven-page guide.
+Follow the average exercise from three fixed results to a resizable array and a searchable index.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,139 @@ LICENCE:
 MIT
 -->
 
+# Growing arrays and finding function calls in C
+
+An array holds three scores. Where can you put a fourth? Start by checking the last index. Then reserve more space, save the results and check the new average. In the final exercises you will look up the functions that read and display those numbers.
+
+The starting scores come from the CS50 arrays exercise. We use 0 and 100 to check the limits of a valid score. The last part of the chapter returns to the three-number average in Sammy Hegab’s *Introduction to C Programming*.
+
+If you have just [reordered the three results](../editing/39-visitor-proof.md), keep them in that order. If you are starting here, the first program includes all three records.
+
+**Start here** · [Prepare a folder for the C array exercises](00-files.md) · [Check whether an array is full](01-four-places.md)
+
+## Lessons and practice
+
+### Check the last available element
+
+Work out which indexes are safe to use before adding a fourth score.
+
+| Lesson | Video script |
+| --- | --- |
+| [01. Check whether an array is full](01-four-places.md) | [Episode 201](../../../videos/scripts/meet-umicom/201-four-places.md) |
+| [02. Write the last available element](02-last-place.md) | [Episode 202](../../../videos/scripts/meet-umicom/202-last-place.md) |
+| [03. Check for a repeated position](03-same-number.md) | [Episode 203](../../../videos/scripts/meet-umicom/203-same-number.md) |
+| [04. Validate a new position and score](04-accept-photo.md) | [Episode 204](../../../videos/scripts/meet-umicom/204-accept-photo.md) |
+| [05. Keep a proposed result separate](05-loose-print.md) | [Episode 205](../../../videos/scripts/meet-umicom/205-loose-print.md) |
+| [06. Copy the records into a larger array](06-larger-proof.md) | [Episode 206](../../../videos/scripts/meet-umicom/206-larger-proof.md) |
+
+[Add a fifth score to a full list](../../../simple-steps/add-a-fifth-picture.md)
+
+### Make room for another record
+
+Calculate the space needed, request it and follow a result when its index changes.
+
+| Lesson | Video script |
+| --- | --- |
+| [07. Request space while the program runs](07-request-space.md) | [Episode 207](../../../videos/scripts/meet-umicom/207-request-space.md) |
+| [08. Check the number of bytes before multiplying](08-measure-room.md) | [Episode 208](../../../videos/scripts/meet-umicom/208-measure-room.md) |
+| [09. Resize an allocated array](09-resize-copy.md) | [Episode 209](../../../videos/scripts/meet-umicom/209-resize-copy.md) |
+| [10. Plan the next capacity](10-plan-space.md) | [Episode 210](../../../videos/scripts/meet-umicom/210-plan-space.md) |
+| [11. Reserve space without adding a score](11-reserve-only.md) | [Episode 211](../../../videos/scripts/meet-umicom/211-reserve-only.md) |
+| [12. Add a fifth score to the list](12-add-fifth.md) | [Episode 212](../../../videos/scripts/meet-umicom/212-add-fifth.md) |
+| [13. Insert a record between two rows](13-insert-before.md) | [Episode 213](../../../videos/scripts/meet-umicom/213-insert-before.md) |
+| [14. Find the same position after a change](14-borrow-again.md) | [Episode 214](../../../videos/scripts/meet-umicom/214-borrow-again.md) |
+
+[Add a fifth score to a full list](../../../simple-steps/add-a-fifth-picture.md)
+
+### Handle a refused request
+
+Check what stays in memory when the request exceeds the limit. Then type a result yourself.
+
+| Lesson | Video script |
+| --- | --- |
+| [15. Try a request outside the permitted range](15-refuse-space.md) | [Episode 215](../../../videos/scripts/meet-umicom/215-refuse-space.md) |
+| [16. Check the contents after a refusal](16-unchanged-book.md) | [Episode 216](../../../videos/scripts/meet-umicom/216-unchanged-book.md) |
+| [17. Add a result from the keyboard](17-ask-photo.md) | [Episode 217](../../../videos/scripts/meet-umicom/217-ask-photo.md) |
+
+[Add a fifth score to a full list](../../../simple-steps/add-a-fifth-picture.md)
+
+### Read, change and save the scores
+
+Keep the current list while checking a file. Add two results and calculate the new mean.
+
+| Lesson | Video script |
+| --- | --- |
+| [18. Read five scores from a CSV file](18-read-five.md) | [Episode 218](../../../videos/scripts/meet-umicom/218-read-five.md) |
+| [19. Keep the open list when a file fails](19-keep-open.md) | [Episode 219](../../../videos/scripts/meet-umicom/219-keep-open.md) |
+| [20. Write a sixth result to a new file](20-save-six.md) | [Episode 220](../../../videos/scripts/meet-umicom/220-save-six.md) |
+| [21. Compare two lists after reading them back](21-proof-values.md) | [Episode 221](../../../videos/scripts/meet-umicom/221-proof-values.md) |
+| [22. Give a draft its own array](22-independent-draft.md) | [Episode 222](../../../videos/scripts/meet-umicom/222-independent-draft.md) |
+| [23. Accept two additions together](23-two-arrivals.md) | [Episode 223](../../../videos/scripts/meet-umicom/223-two-arrivals.md) |
+| [24. Calculate the mean from the current count](24-handover-guide.md) | [Episode 224](../../../videos/scripts/meet-umicom/224-handover-guide.md) |
+
+[Save seven scores and check the average](../../../simple-steps/check-the-growing-guide.md)
+
+[Can the array take one more result?](25-compare-space.md) · [Plan a removal before moving the records](26-short-proof.md)
+
+### Remove and restore a result
+
+Trace the records on either side of a gap. Check all five indexes and two invalid requests.
+
+| Lesson | Video script |
+| --- | --- |
+| [27. Shorten the active part of the list](27-shorter-list.md) | [Episode 225](../../../videos/scripts/meet-umicom/225-shorter-list.md) |
+| [28. Close a gap in the middle of an array](28-close-gap.md) | [Episode 226](../../../videos/scripts/meet-umicom/226-close-gap.md) |
+| [29. Find a position before taking out a row](29-select-picture.md) | [Episode 227](../../../videos/scripts/meet-umicom/227-select-picture.md) |
+| [30. Reuse space after a removal](30-space-for-ramp.md) | [Episode 228](../../../videos/scripts/meet-umicom/228-space-for-ramp.md) |
+| [31. Restore a removed row at its earlier index](31-put-it-back.md) | [Episode 229](../../../videos/scripts/meet-umicom/229-put-it-back.md) |
+| [32. Check every removal position](32-check-positions.md) | [Episode 230](../../../videos/scripts/meet-umicom/230-check-positions.md) |
+
+[Check the results after removing an element](../../../simple-steps/reuse-a-place.md)
+
+[Identify the three calls in the average program](33-reception.md)
+
+### Make an index of the average program
+
+Arrange the three calls by name and follow their numbers back to the program.
+
+| Lesson | Video script |
+| --- | --- |
+| [34. Compare two C function names](34-compare-captions.md) | [Episode 231](../../../videos/scripts/meet-umicom/231-compare-captions.md) |
+| [35. Give each call its own number](35-page-slips.md) | [Episode 232](../../../videos/scripts/meet-umicom/232-page-slips.md) |
+| [36. Insert names into a sorted array](36-file-the-slips.md) | [Episode 233](../../../videos/scripts/meet-umicom/233-file-the-slips.md) |
+| [37. Give equal names a predictable order](37-two-lifts.md) | [Episode 234](../../../videos/scripts/meet-umicom/234-two-lifts.md) |
+| [38. Rebuild the index after a source change](38-refresh-slips.md) | [Episode 235](../../../videos/scripts/meet-umicom/235-refresh-slips.md) |
+| [39. Read the source order beside its index](39-desk-index.md) | [Episode 236](../../../videos/scripts/meet-umicom/236-desk-index.md) |
+
+[Follow a function name back to its call](../../../simple-steps/read-the-index.md)
+
+[Decide whether you need one call or every call](40-find-captions.md)
+
+### Find every call to a function
+
+Compare a direct scan with a binary search for the first and last boundaries of a group.
+
+| Lesson | Video script |
+| --- | --- |
+| [41. Find every call with the same name](41-every-lift.md) | [Episode 237](../../../videos/scripts/meet-umicom/237-every-lift.md) |
+| [42. Find repeated names in adjacent rows](42-neighbouring-slips.md) | [Episode 238](../../../videos/scripts/meet-umicom/238-neighbouring-slips.md) |
+| [43. Count each distinct name once](43-caption-groups.md) | [Episode 239](../../../videos/scripts/meet-umicom/239-caption-groups.md) |
+| [44. Ask bsearch for one matching call](44-one-answer.md) | [Episode 240](../../../videos/scripts/meet-umicom/240-one-answer.md) |
+| [45. Find the first possible match](45-left-edge.md) | [Episode 241](../../../videos/scripts/meet-umicom/241-left-edge.md) |
+| [46. Return the whole range of matches](46-both-edges.md) | [Episode 242](../../../videos/scripts/meet-umicom/242-both-edges.md) |
+| [47. Check a binary search against a direct scan](47-check-captions.md) | [Episode 243](../../../videos/scripts/meet-umicom/243-check-captions.md) |
+
+[Check the call numbers returned by a search](../../../simple-steps/locate-every-caption.md)
+
+[File and compiler reference](../../../wiki/growing-album.md) · [Continue to the next chapter](../lookup/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Follow a new photograph from a full four-place array to a checked seven-page guide.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Adding records in C
 
 Sara wheels a camera trolley round the side of the building. The visitor guide shows the lift, but the photographs skip the ramp that gets her there. There’s a good reason nobody has added that photograph yet. The program has room for exactly four records and all four places are taken.
@@ -128,3 +261,5 @@ The fifth picture needs index 4. A four-place array ends at index 3. Either keep
 ## A search desk for reception
 
 [Build a caption search in C](../lookup/index.md). Try a missing word, a different spelling and a second request without reopening the guide.
+
+-->

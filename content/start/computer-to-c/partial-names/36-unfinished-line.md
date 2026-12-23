@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/partial-names/36-unfinished-line.md
 
 PURPOSE:
-Retire the last menu if the reader rejects a new line.
+Keep an overlong request out of the next search.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,87 @@ LICENCE:
 MIT
 -->
 
+# Read the whole request after an overlong line
+
+**Will the rest of a long word become another search?**
+
+## 1. Reserve space for the ending zero
+
+Draw five boxes. Leave the last one for the terminating zero. Try to fit `average` into the four remaining places. On a new line write `put`. That's the next request we want to read.
+
+![Fit four letters and a terminator. Remaining   a g e   end of line](../../../assets/illustrations/c-workshop/score-series/fragment-36-trace.svg)
+
+## 2. Read `read-fragment.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c)
+
+Save [read-fragment.c](../../../labs/native/score-series/read-fragment.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "bounded.h"
+
+int main(void)
+{
+    char text[5];
+    for (;;) {
+        enum line_state state = read_line(stdin, text, sizeof text);
+        if (state == LINE_END)
+            break;
+        if (state == LINE_ERROR)
+            return 2;
+        if (state == LINE_BAD) {
+            puts("Rejected line");
+            continue;
+        }
+        printf("Received [%s]\n", text);
+    }
+    return 0;
+}
+```
+
+The bounded reader keeps reading to the end of a rejected line. It reports `LINE_BAD` for the overlong input. The loop then starts again with the next complete line. We only display the buffer after a successful read.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `read-fragment.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+Type **average** and press Enter. Type **put** and press Enter. Finish with Ctrl+Z then Enter on Windows, or Ctrl+D on an empty line in a Linux terminal. Only then will the terminal be ready for the exit status command.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra read-fragment.c bounded.c -o read-fragment.exe
+.\read-fragment.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra read-fragment.c bounded.c -o read-fragment
+./read-fragment
+echo $?
+```
+
+**Expected result**
+
+![Discard one invalid request. Received \[put\]](../../../assets/illustrations/c-workshop/score-series/fragment-36-result.svg)
+
+You should see one rejection followed by `Received [put]`. A separate reply for `age` would mean the first line was split into two requests.
+
+**Try it yourself.** Replace `average` with `aver` and repeat the two-line demonstration. This time both entries should fit. If you see `age` as a separate entry in the first run, check where the reader stops consuming input.
+
+[Practice guide](../../../simple-steps/choose-a-bookmark.md) · [File and compiler reference](../../../wiki/partial-names.md)
+
+[Previous](35-number-or-row.md) · [Episode 388](../../../videos/scripts/meet-umicom/388-unfinished-line.md) · [Next](37-count-the-replies.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Retire the last menu if the reader rejects a new line.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Recover after a long line of input
 
 You paste text from a message. The line is longer than the viewer can read. Pressing `#1` now could open the first result from your previous search. Let’s prevent that.
@@ -105,3 +186,5 @@ The reader consumes the entire rejected line. Its last two letters cannot turn i
 Replace the long request with `/northliftwest`. It fits the line but the 13 letters exceed the limit for a name. Compare the message. Does `#1` still require another search?
 
 [Previous](35-number-or-row.md) · [Next](37-count-the-replies.md) · [Course contents](index.md) · [Office conversation 388](../../../videos/scripts/meet-umicom/388-unfinished-line.md)
+
+-->

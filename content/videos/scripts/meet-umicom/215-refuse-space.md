@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/215-refuse-space.md
 
 PURPOSE:
-Stage the office conversation “Can we try a failed request on purpose?”
+Show how to try a request outside the permitted range with refuse-reserve.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we check a refusal without exhausting memory?
+
+**Episode 215** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Find the early return
+
+*Sara and Sammy look at `refuse-reserve.c` on the office monitor.*
+
+**Sara** “Sammy, what if I want to see how the program handles a request it can't accept? I don't want to use up all the memory on my computer to find out.”
+
+**Sammy** “You don't need to. Let's start with a request we already know this particular list has to refuse. What's the largest position number we're using?”
+
+## 0:25–1:15 · Trace the limit
+
+*Show [Trace the limit](../../../assets/illustrations/c-workshop/score-series/grow-15-trace.svg) on @image1. Stop before the allocation call and underline the limit.*
+
+**Sara** “Ninety-nine. So if I ask it for a hundred places, that's outside the limit. But a hundred records wouldn't be very much memory.”
+
+**Sammy** “Exactly. That's why I want you to look at the order of the checks. Point to the line that compares the request with 99. Now find the line that actually asks for memory.”
+
+**Sara** “It's further down. We come straight back before we get to it. So we've checked what happens when our own rule says no.”
+
+## 1:15–2:20 · Read the expected refusal
+
+*Show [Read the expected refusal](../../../assets/illustrations/c-workshop/score-series/grow-15-result.svg) on @image1. Compare the request result with the overall status.*
+
+**Sammy** “That's right. We haven't made the allocator fail. That's a separate case. Now let's see what answer came back and what happened to the four records we had before.”
+
+**Sara** “Accepted is zero and the count's still four. Then the program status says zero too. Is that because we expected the request to be refused?”
+
+**Sammy** “Yes. Try asking for eight instead. The request should be accepted if the space is available. Look at the final return in this example before you interpret the new status.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/15-refuse-space.md) · [Previous episode](214-borrow-again.md) · [Next episode](216-unchanged-book.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we try a failed request on purpose?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we try a failed request on purpose?
 
 **Episode 215** · Target 2:15 · Umicom office
@@ -96,3 +139,5 @@ Load [album-refuse-space-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Yes. Let’s start with these four.
 
 [Work through the example](../../../start/computer-to-c/growing/15-refuse-space.md) · [Previous episode](214-borrow-again.md) · [Next episode](216-unchanged-book.md) · [Opening series](index.md)
+
+-->

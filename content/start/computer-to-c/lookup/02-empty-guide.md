@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/lookup/02-empty-guide.md
 
 PURPOSE:
-Check that empty, one-picture and all-equal indexes give usable boundaries.
+Check an empty input, a single occurrence and two equal names.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,78 @@ LICENCE:
 MIT
 -->
 
+# Check empty and single-element searches
+
+The same array can provide several small checks. Sort the three calls, then tell the search to use only the first zero, one or two entries.
+
+## 1. Cover the unused part
+
+With length zero, the loop condition `lo < hi` is false before the first comparison. At length one, the only name is `printf`. At length two, both entries have that spelling.
+
+![Read only the stated length. Length 2    printf  printf](../../../assets/illustrations/c-workshop/score-series/lookup-02-trace.svg)
+
+## 2. Read `search-limits.c`
+
+Save these supporting files in the same folder. [call-index.h](../../../labs/native/score-series/call-index.h) and [call-index.c](../../../labs/native/score-series/call-index.c) · [name-range.h](../../../labs/native/score-series/name-range.h) and [name-range.c](../../../labs/native/score-series/name-range.c)
+
+Save [search-limits.c](../../../labs/native/score-series/search-limits.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "name-range.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct call sorted[CALL_COUNT];
+    index_calls(calls, CALL_COUNT, sorted);
+    int failures = 0;
+    for (size_t n = 0; n <= 2; ++n) {
+        size_t a = first_at_least(sorted, n, "printf");
+        size_t b = first_after(sorted, n, "printf");
+        printf("Length %zu: [%zu, %zu)\n", n, a, b);
+        failures += a != 0 || b != n;
+    }
+    return failures != 0;
+}
+```
+
+The lower boundary should stay at zero. The upper one should equal the length supplied. A wrong boundary increments the failure count. Use the exit status to check the prediction even if the printed results look familiar.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `search-limits.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra search-limits.c call-index.c name-range.c -o search-limits.exe
+.\search-limits.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra search-limits.c call-index.c name-range.c -o search-limits
+./search-limits
+echo $?
+```
+
+![Follow the upper boundary. Length 2: \[0, 2)](../../../assets/illustrations/c-workshop/score-series/lookup-02-result.svg)
+
+Change the upper limit on `n` to 3. The last name is `scanf`, so the range for `printf` stays at `[0, 2)`. The original expectation now fails. Use `b != (n < 2 ? n : 2)` in place of `b != n` and check all four cases.
+
+[Practice guide](../../../simple-steps/three-caption-requests.md) · [File and compiler reference](../../../wiki/caption-lookup.md)
+
+[Previous](01-missing-position.md) · [Episode 245](../../../videos/scripts/meet-umicom/245-empty-guide.md) · [Next](03-capital-letter.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Check that empty, one-picture and all-equal indexes give usable boundaries.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Search empty, single and identical lists
 
 Reception opens before the photographer arrives. You want to know what the search will do when the list is empty. Later the photographer brings one print and then three others with the same heading.
@@ -92,3 +164,5 @@ Read `[0, 4)` as “start at zero and stop before four”. The square bracket in
 Change the last caption to `"Yard"`. Only the final check should fail. The actual last group of lifts now stops at 3. Can you explain why the empty and one-picture cases stay the same?
 
 [Previous](01-missing-position.md) · [Next](03-capital-letter.md) · [Course contents](index.md) · [Office conversation 245](../../../videos/scripts/meet-umicom/245-empty-guide.md)
+
+-->

@@ -214,7 +214,7 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 | Validate complete lines before storing scores | `learning-packs/visitor-restore-c.json` | 9 |
 | Command-line arguments in C | `learning-packs/visitor-snapshot-c.json` | 9 |
 | Introduction to C Programming | `learning-packs/visitor-recovery-c.json` | 9 |
-| Calculations, loops, arrays and files in C | `learning-packs/visitor-revision-c.json` | 9 |
+| Calculations, loops, arrays and files in C | `learning-packs/visitor-revision-c.json` | 25 |
 | RISC-V Assembly in a Linux terminal | `learning-packs/computer-to-c-riscv64.json` | 18 |
 | Count classroom supplies in C | `learning-packs/classroom-stock.json` | 5 |
 | Learning C foundations | `learning-packs/c-language-foundations.json` | 5 |
@@ -648,6 +648,16 @@ The destination must not already exist. Keep the old manifest for comparison. Ve
 
 <!-- The previous total counted only numbered chapters. The catalogue also includes setup.
 | Learning C++ | `learning-packs/learning-cpp.json` | 10 |
+-->
+
+
+<!-- The original nine lessons precede the eight steps on compiling several files. Retain the earlier count for comparison.
+| Calculations, loops, arrays and files in C | `learning-packs/visitor-revision-c.json` | 9 |
+-->
+
+
+<!-- The eight C type lessons extend the original seventeen entries. Retain the earlier count for comparison.
+| Calculations, loops, arrays and files in C | `learning-packs/visitor-revision-c.json` | 17 |
 -->
 
 ## Keep native packs stable during website publication

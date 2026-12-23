@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/158-typed-number.md
 
 PURPOSE:
-Stage the office conversation “Did the reader ask for picture 8 or picture 8x?”
+Show how to reject an incomplete position argument with choose-position.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Should the program accept 2x as position two?
+
+**Episode 158** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Check the length safely
+
+*Adam and Sammy look at `choose-position.c` on the office monitor.*
+
+**Adam** “Sammy, I’ve typed two followed by an x. The first character’s fine. Is the program going to take me to position two?”
+
+**Sammy** “Would you want it to? Let’s put the two possible arguments on the screen. Cover everything after the first character. Can you tell which one is which?”
+
+## 0:25–1:15 · Check the whole argument
+
+*Show [Check the whole argument](../../../assets/illustrations/c-workshop/score-series/record-42-trace.svg) on @image1. Pause on the second byte of each string.*
+
+**Adam** “No. They both start with two. I’d have to look in the next place. On the first one I’d expect the end of the string.”
+
+**Sammy** “That’s right. What tells a C program it’s reached that end? We used it when we were looking at the length of a string.”
+
+**Adam** “The zero byte. So if there’s an x in the next place, we’ve got more text than we asked for. What happens if I don’t type anything after the command?”
+
+## 1:15–2:20 · Try the same first digit
+
+*Show [Try the same first digit](../../../assets/illustrations/c-workshop/score-series/record-42-result.svg) on @image1. Ask which condition refuses the extra letter.*
+
+**Sammy** “That’s why I’ve put the argument count first. If it’s wrong, we already know we can’t accept the command. C stops there. We won’t try to read a missing argument.”
+
+**Adam** “And if the argument is empty, the very first character would already be zero. We wouldn’t need to go any further.”
+
+**Sammy** “Exactly. Let’s try the extra x, then the single digit. Read both the message and the exit status. Only the second command gives us a position to use.”
+
+[Follow the written steps](../../../start/computer-to-c/records/42-command-id.md) · [Previous episode](157-two-words.md) · [Next episode](159-title-fragment.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did the reader ask for picture 8 or picture 8x?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did the reader ask for picture 8 or picture 8x?
 
 **Episode 158** · Target 2:27 · Umicom office
@@ -98,3 +141,5 @@ Load [typed-test.png](../../../assets/illustrations/office-video/typed-test.png)
 **Sammy.** Exactly. We’ve checked what you asked for. We still have to find it.
 
 [Work through the example](../../../start/computer-to-c/records/42-command-id.md) · [Previous episode](157-two-words.md) · [Next episode](159-title-fragment.md) · [Opening series](index.md)
+
+-->

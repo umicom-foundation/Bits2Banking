@@ -29,11 +29,15 @@ The format ends with a newline. Each call to row finishes one line.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/visit_scores/step-5.svg)
 
+**Does the loop move to the next output line automatically?**
+
+The row function supplies a newline at the end of each call. The loop decides how many times to call it. Read the format string to see where each line ends.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("%zu: %d\n", i, value);` in `visit_scores.c`.
-3. Predict the result of this experiment. Pass a length of two to the first visit only.
+3. Pass a length of two to the first visit only.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -129,4 +133,8 @@ In a copy, change six to five. Keep the existing predictions for the first run. 
 
 [Previous](04-print-callback.md) · [Next](06-print-decline.md) · [Course contents](index.md) · [Office conversation 833](../../videos/scripts/meet-umicom/833-print-block.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Pass a length of two to the first visit only.
 -->

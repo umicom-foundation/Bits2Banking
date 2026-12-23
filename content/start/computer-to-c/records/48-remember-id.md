@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/records/48-remember-id.md
 
 PURPOSE:
-Keep a selected picture number across a reorder and handle its absence explicitly.
+Find the selected record again by its original position after a reorder.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,83 @@ LICENCE:
 MIT
 -->
 
+# Restore the selected record after a reorder
+
+Select the third data row in `ties.csv`. It holds position 3 and a score of 72. Now open `reordered.csv`. Which row contains that same record?
+
+## 1. Save the value that stays with the record
+
+An array index of 2 selects the third data row. Copy its original position into `key` before loading the next table into the same variable. A pointer into the old array would still refer to that slot after its contents changed.
+
+![Track position three. 3,72            2,73](../../../assets/illustrations/c-workshop/score-series/record-48-trace.svg)
+
+## 2. Read `restore-selection.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) and [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) and [columns.c](../../../labs/native/score-series/columns.c) · [csvfile.h](../../../labs/native/score-series/csvfile.h) and [csvfile.c](../../../labs/native/score-series/csvfile.c)
+
+Input for this exercise · [ties.csv](../../../labs/native/score-series/ties.csv) · [reordered.csv](../../../labs/native/score-series/reordered.csv)
+
+Save [restore-selection.c](../../../labs/native/score-series/restore-selection.c) in the [practice folder](index.md), or type the program below and use that filename.
+
+```c
+#include "csvfile.h"
+
+int main(int argc, char **argv)
+{
+    struct table t;
+    if (argc != 3 || load_csv(argv[1], &t))
+        return 2;
+    int selected = 2;
+    int key = t.rows[selected].position;
+    printf("Before: row %d, position %d\n", selected + 1, key);
+    if (load_csv(argv[2], &t))
+        return 2;
+    int now = index_of(&t, key);
+    if (now < 0)
+        return 1;
+    printf("After: row %d, position %d\n", now + 1, t.rows[now].position);
+    printf("Score: %d\n", t.rows[now].score);
+    return 0;
+}
+```
+
+Find the saved position again with `index_of`. Check the result before using it. In this example each file has the same three positions. In a different collection a missing key would require an explicit decision.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `restore-selection.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra restore-selection.c bounded.c results.c columns.c csvfile.c -o restore-selection.exe
+.\restore-selection.exe ties.csv reordered.csv
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra restore-selection.c bounded.c results.c columns.c csvfile.c -o restore-selection
+./restore-selection ties.csv reordered.csv
+echo $?
+```
+
+![Find the saved position again. After: row 1, position 3](../../../assets/illustrations/c-workshop/score-series/record-48-result.svg)
+
+Expect the selected row to move from 3 to 1 while the position stays 3. Swap the two file arguments. The program starts again from the third row of the first file. Predict the new key before running.
+
+[Practice guide](../../../simple-steps/remember-a-picture.md) · [File and compiler reference](../../../wiki/picture-records.md)
+
+[Previous](47-same-title.md) · [Episode 164](../../../videos/scripts/meet-umicom/164-remember-my-picture.md) · [Next](../editing/index.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Keep a selected picture number across a reorder and handle its absence explicitly.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Remember a picture after the list moves
 
 You selected the photograph of Door A. The editor has changed the cover and moved the photographs around. How can the program keep your selection?
@@ -115,3 +192,5 @@ The first replacement is valid but has no 12. Expect a request to choose again a
 [Read the office conversation for episode 164](../../../videos/scripts/meet-umicom/164-remember-my-picture.md) · [Picture record reference](../../../wiki/picture-records.md)
 
 [Continue with picture 12 · Preview a new title](../editing/01-preview.md)
+
+-->

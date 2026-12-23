@@ -29,11 +29,15 @@ Each call creates its own local loop variable. The second pass starts again at z
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/visit_scores/step-7.svg)
 
+**Will the first value of the second pass have a comma?**
+
+Each call starts a new loop with its own local index. On the first iteration the index is zero again, regardless of how many elements the earlier call printed.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `visit(a, n, field);` in `visit_scores.c`.
-3. Predict the result of this experiment. Restore the first length. Call visit with field and a length of one.
+3. Restore the first length. Call visit with field and a length of one.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -134,4 +138,8 @@ Replace both occurrences of the literal `"Dana"` in the copy into `form` with `"
 
 [Previous](06-print-decline.md) · [Next](08-print-retry.md) · [Course contents](index.md) · [Office conversation 835](../../videos/scripts/meet-umicom/835-print-snapshot.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the first length. Call visit with field and a length of one.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/210-plan-space.md
 
 PURPOSE:
-Stage the office conversation “Why ask for eight places when we only need five?”
+Show how to plan the next capacity with capacity-plan.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why reserve eight places for five scores?
+
+**Episode 210** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Follow the doubling rule
+
+*Islam and Sammy look at `capacity-plan.c` on the office monitor.*
+
+**Islam** “Sammy, I've only asked for one extra place. How have we gone from four to eight? Are we going to use all that memory straight away?”
+
+**Sammy** “We're trying one way of planning ahead. Suppose I ask for exactly five places and fill the last one. What happens when you bring me another result?”
+
+## 0:25–1:15 · Plan without allocating
+
+*Show [Plan without allocating](../../../assets/illustrations/c-workshop/score-series/grow-10-trace.svg) on @image1. Trace one doubling and the final capped request.*
+
+**Islam** “I'd need room for six. Then seven. I could be asking to change the size every time I added a score.”
+
+**Sammy** “That's it. Let's try doubling the capacity when we run out. Start with four and ask for five. Four isn't enough, so we consider eight. Now ask for six.”
+
+**Islam** “I've already got enough room. I can keep the eight. But when we get to 64 and double it, we're going to go past 99.”
+
+## 1:15–2:20 · Read the four decisions
+
+*Show [Read the four decisions](../../../assets/illustrations/c-workshop/score-series/grow-10-result.svg) on @image1. Compare the existing capacity of eight with a request for six.*
+
+**Sammy** “We are. That's why the last step checks the limit we've chosen for these position numbers. If you need 65, we'll stop at 99. Look at the first line as well. What happens if we start with three?”
+
+**Islam** “We'd get six. So it's doubling the space we've already got. It's not always going to give me four or eight.”
+
+**Sammy** “Exactly. Try starting with zero. You'll see why we need that little step to get us up to one. So far we've only calculated a size. We haven't asked for memory yet.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/10-plan-space.md) · [Previous episode](209-resize-copy.md) · [Next episode](211-reserve-only.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why ask for eight places when we only need five?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why ask for eight places when we only need five?
 
 **Episode 210** · Target 2:14 · Umicom office
@@ -94,3 +137,5 @@ Load [album-plan-space-result.png](../../../assets/illustrations/office-video/al
 **Islam.** Number nine. Eight still fits.
 
 [Work through the example](../../../start/computer-to-c/growing/10-plan-space.md) · [Previous episode](209-resize-copy.md) · [Next episode](211-reserve-only.md) · [Opening series](index.md)
+
+-->

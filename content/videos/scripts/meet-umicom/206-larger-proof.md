@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/206-larger-proof.md
 
 PURPOSE:
-Stage the office conversation “If we need five places, why don’t we make five?”
+Show how to copy the records into a larger array with copy-to-four.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did the average change when I added a score?
+
+**Episode 206** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check the new divisor
+
+*Sara and Sammy look at `copy-to-four.c` on the office monitor.*
+
+**Sara** “Sammy, I've added the fourth score. My total agrees with yours, but I'm getting 69 for the average. Where did the other half go?”
+
+**Sammy** “Let's start with the total. We had a hundred and seventy-eight. We've added a hundred. So what are you dividing by four?”
+
+## 0:25–1:15 · Compare the loop bounds
+
+*Show [Compare the loop bounds](../../../assets/illustrations/c-workshop/score-series/grow-06-trace.svg) on @image1. Underline the three copied scores and the one new score.*
+
+**Sara** “Two hundred and seventy-eight. If I do that on the calculator, I get 69 and a half. In the program I wrote total divided by four.”
+
+**Sammy** “And both of those are integers. When we divide them that way, the fractional part is discarded. Have a look at the first program we wrote to calculate an average. How did we write the three?”
+
+**Sara** “We put a decimal point and a zero after it. So this time I should write four point zero. Does it matter if I just change how I print the answer?”
+
+## 1:15–2:20 · Check the fraction
+
+*Show [Check the fraction](../../../assets/illustrations/c-workshop/score-series/grow-06-result.svg) on @image1. Compare the displayed fraction with integer division.*
+
+**Sammy** “The calculation happens before we print it. If you've already lost the half, changing the display won't bring it back. Let's change the division and use the matching format for a floating-point result.”
+
+**Sara** “There we are, 69.50. I noticed you used three in one loop and four in the other. Was that deliberate?”
+
+**Sammy** “Yes. We only had three records to copy. Once we'd filled the last place we had four scores to include in the average.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/06-larger-proof.md) · [Previous episode](205-loose-print.md) · [Next episode](207-request-space.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “If we need five places, why don’t we make five?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # If we need five places, why don’t we make five?
 
 **Episode 206** · Target 2:09 · Umicom office
@@ -90,3 +133,5 @@ Load [album-larger-proof-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Good. Change it back before somebody prints it.
 
 [Work through the example](../../../start/computer-to-c/growing/06-larger-proof.md) · [Previous episode](205-loose-print.md) · [Next episode](207-request-space.md) · [Opening series](index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/170-decision.md
 
 PURPOSE:
-Stage the office conversation “If I press Cancel, what has to go back?”
+Show how to apply or cancel a proposed score with apply-choice.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What does Cancel actually have to do?
+
+**Episode 170** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Decide before writing
+
+*Adam and Sammy look at `apply-choice.c` on the office monitor.*
+
+**Adam** “Sammy, when I press Cancel, how does the program put my old score back? I can't find a line anywhere that changes it back to 72.”
+
+**Sammy** “Well spotted. Look at the first two numbers. The 72 is the current score. The 33 is the one we're considering. Have we actually changed the current score yet?”
+
+## 0:25–1:15 · Find the only write
+
+*Show [Find the only write](../../../assets/illustrations/c-workshop/score-series/edit-06-trace.svg) on @image1. Trace the two early returns before the assignment.*
+
+**Adam** “No. We're passing them both to the function. And I've got Cancel at the end of the first call. Does it stop there?”
+
+**Sammy** “Follow the first condition. We're asking whether the choice is different from Apply. It is, so we return straight away. Look how far down the page the assignment is.”
+
+**Adam** “We never got there. So there's nothing to put back. What about the next one? That says Apply, but the score is 101.”
+
+## 1:15–2:20 · Separate a decision from program status
+
+*Show [Separate a decision from program status](../../../assets/illustrations/c-workshop/score-series/edit-06-result.svg) on @image1. Point to the unchanged score twice and then the accepted edit.*
+
+**Sammy** “Let's follow that as well. The choice is fine. Now check the range. A hundred is allowed. A hundred and one takes us straight back out. Watch the first two results.”
+
+**Adam** “They're both 72. And now the third one says 33. Why does the last line underneath say zero if that change worked?”
+
+**Sammy** “That's the result of the whole program. We expected two requests to be declined and one to go through. Zero tells us the checks agreed. Try it again with exactly a hundred.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/06-decision.md) · [Previous episode](169-same.md) · [Next episode](171-moved-edit.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “If I press Cancel, what has to go back?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # If I press Cancel, what has to go back?
 
 **Episode 170** · Target 2:39 · Umicom office
@@ -106,3 +149,5 @@ Load [caption-decision-result.png](../../../assets/illustrations/office-video/ca
 **Sara.** Twelve. Find twelve again before you change anything.
 
 [Work through the example](../../../start/computer-to-c/editing/06-decision.md) · [Previous episode](169-same.md) · [Next episode](171-moved-edit.md) · [Opening series](index.md)
+
+-->

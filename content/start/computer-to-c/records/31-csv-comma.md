@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/records/31-csv-comma.md
 
 PURPOSE:
-Follow a comma inside a quoted title without splitting it.
+Trace delimiters and commas inside a correctly quoted greeting.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,79 @@ LICENCE:
 MIT
 -->
 
+# Distinguish a quoted comma from a separator
+
+Use the greeting `hello, world` from the string lessons to examine CSV punctuation. Here the second field is text. We will return to numeric scores once the quotation rules are clear.
+
+## 1. Mark where the quotes open and close
+
+Write `1,"hello, world"` on one line. Underline the comma after 1. Circle the comma after hello. Only the first comma separates the fields.
+
+![Trace the two commas. At index 8 we are inside the quotes.](../../../assets/illustrations/c-workshop/score-series/record-31-trace.svg)
+
+## 2. Read `quoted-comma.c`
+
+Save [quoted-comma.c](../../../labs/native/score-series/quoted-comma.c) in the [practice folder](index.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    const char line[] = "1,\"hello, world\"";
+    int inside = 0;
+    int fields = 1;
+    for (size_t i = 0; line[i]; ++i) {
+        if (line[i] == '"')
+            inside = !inside;
+        if (line[i] == ',') {
+            printf("Index %zu: %s\n", i, inside ? "text" : "separator");
+            if (!inside)
+                ++fields;
+        }
+    }
+    printf("Fields: %d\n", fields);
+    return inside;
+}
+```
+
+The variable `inside` starts at zero. A quote changes it from zero to one or back again. This short trace assumes well-formed input. It shows which commas count. A complete check also has to reject misplaced quotes.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `quoted-comma.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra quoted-comma.c -o quoted-comma.exe
+.\quoted-comma.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra quoted-comma.c -o quoted-comma
+./quoted-comma
+echo $?
+```
+
+![Read the two decisions. Index 8: text](../../../assets/illustrations/c-workshop/score-series/record-31-result.svg)
+
+Remove the surrounding quotes from the CSV text in the initializer, keeping the outer C string delimiters. Expect three fields. Restore the quoted version before continuing.
+
+[Practice guide](../../../simple-steps/check-csv-captions.md) · [File and compiler reference](../../../wiki/picture-records.md)
+
+[Previous](30-csv-empty.md) · [Episode 147](../../../videos/scripts/meet-umicom/147-title-comma.md) · [Next](32-csv-quote.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Follow a comma inside a quoted title without splitting it.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Keep a comma inside a title
 
 The title on picture 8 reads `East, door`. The editor wants that punctuation to stay. How can we keep the whole caption in one column?
@@ -80,3 +153,5 @@ This trace assumes balanced marks. It won’t tell you if a quote was missing or
 [Previous](30-csv-empty.md) · [Next · Why are there three quotation marks after the A?](32-csv-quote.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 147](../../../videos/scripts/meet-umicom/147-title-comma.md) · [Picture record reference](../../../wiki/picture-records.md)
+
+-->

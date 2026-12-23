@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/404-october-first.md
 
 PURPOSE:
-Stage the office conversation “Why did October come before April?”
+Demonstrate the lesson with calendar-order.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does December come before July on this list?
+
+**Episode 404** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Find the first different character
+
+*Adam and Sammy look at `calendar-order.c` on the office monitor.*
+
+**Adam** “I compared the two dates as strings and December came first. How could the program think twelve comes before seven?”
+
+**Sammy** “Line up 2024-7-4 and 2024-12-31. Move past the year and the first hyphen. Cover everything except the next character in each line. Which two digits are we comparing?”
+
+## 0:25–1:15 · Compare digits in position
+
+*Show [Compare digits in position](../../../assets/illustrations/c-workshop/score-series/calendar-04-trace.svg) on @image1. Cover the second digit of twelve in the first comparison.*
+
+**Adam** “Seven and one. I keep reading the one and the two together because I know they mean December. The comparison only sees one character at a time.”
+
+**Sammy** “strcmp compares the first pair of differing bytes. The digit one comes before seven. With equal field widths the comparison is between zero and one instead. This gives calendar order for valid dates written in the same year-first format.”
+
+**Adam** “The last line prints one. I thought the function returned a negative number when the first string came earlier.”
+
+## 1:15–2:20 · Read the ordering test
+
+*Show [Read the ordering test](../../../assets/illustrations/c-workshop/score-series/calendar-04-result.svg) on @image1. Explain the less-than-zero expression before showing one.*
+
+**Sammy** “It can. Read the rest of the expression after the call. We're asking whether that return value is less than zero. What does the one tell us about that question?”
+
+**Adam** “It means yes. With both months printed using two digits, July comes before December as expected.”
+
+**Sammy** “Compare 2024-02-29 with 2024-04-19. Find the first different digit on paper. Then change the two strings in the second comparison and check whether it reports one.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/04-october-first.md) · [Previous episode](403-date-width.md) · [Next episode](405-last-day.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did October come before April?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did October come before April?
 
 **Episode 404** · Target 2:09 · Umicom office
@@ -82,3 +125,5 @@ Load [date-october-first-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Fair enough. Let’s open the diary before we go any further.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/04-october-first.md) · [Previous episode](403-date-width.md) · [Next episode](405-last-day.md) · [Opening series](index.md)
+
+-->

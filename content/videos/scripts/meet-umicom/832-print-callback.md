@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “Read the first score, 72, twice. Follow the first call to row and the second to field. Mark where each one places a separator.”
+**Islam** “Who chooses which score to send to the callback?”
+
+**Sammy** “The loop reads the array at the current position. It passes that position and its associated value. The printing function receives both without having to search the array again.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Write down the two arguments on the second iteration.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, point from the last argument to the selected function. Trace each printed character, including separators and line breaks.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The index is 1 and the value is 73.”
 
-**Sammy** “Here’s a question for the next step. What puts each result on its own line?”
+*Next question on @image1 · What puts each result on its own line?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/04-print-callback.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-printer-c/04-print-callback.md) on screen.*
+
+[Work through the example](../../../start/visitor-printer-c/04-print-callback.md) · [Previous episode](831-print-count.md) · [Next episode](833-print-block.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “What does a callback actually do?”
 
 [Work through the example](../../../start/visitor-printer-c/04-print-callback.md) · [Previous episode](831-print-count.md) · [Next episode](833-print-block.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Read the first score, 72, twice. Follow the first call to row and the second to field. Mark where each one places a separator.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/04-print-callback.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What puts each result on its own line?”
 -->

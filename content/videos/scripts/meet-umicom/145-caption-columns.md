@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/145-caption-columns.md
 
 PURPOSE:
-Stage the office conversation “Why did the editor swap my columns?”
+Show how to check the CSV header with header-order.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# If both columns contain numbers, which one is the score?
+
+**Episode 145** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read the column names in order
+
+*Islam and Sammy look at `header-order.c` on the office monitor.*
+
+**Islam** “Sammy, you’ve got the number one and then 72. If you send me just those two numbers, how do I know which one’s the score?”
+
+**Sammy** “You’ve put your finger on the reason I kept the first line. Let’s uncover it. Read the two words above those numbers.”
+
+## 0:25–1:15 · Two interpretations of one row
+
+*Show [Two interpretations of one row](../../../assets/illustrations/c-workshop/score-series/record-29-trace.svg) on @image1. Cover the heading and ask what 72 describes.*
+
+**Islam** “Position and score. So the first number tells me where the entry came from and the second one is the score. What happens if I change the order of the words?”
+
+**Sammy** “Try reading the numbers again with that new heading. What position would you be giving me this time?”
+
+**Islam** “Seventy-two. We’ve only got three entries. That doesn’t make sense. So you check the heading before you even look at the numbers.”
+
+## 1:15–2:20 · Compare the whole header
+
+*Show [Compare the whole header](../../../assets/illustrations/c-workshop/score-series/record-29-result.svg) on @image1. Mark the space that changes the third result.*
+
+**Sammy** “Yes. For these exercises we’ve agreed to use those exact column names in that order. Now look at the last example. The words are right. Can you see why that one still fails?”
+
+**Islam** “There’s a space after the comma. I thought it made the words easier to read. Does that space count as part of the second name?”
+
+**Sammy** “It does here. Let’s remove it and run the comparison again. When the two strings are identical, strcmp gives us zero. That’s the value we’re looking for in this check.”
+
+[Follow the written steps](../../../start/computer-to-c/records/29-csv-header.md) · [Previous episode](144-review-two-files.md) · [Next episode](146-empty-column.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did the editor swap my columns?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did the editor swap my columns?
 
 **Episode 145** · Target 2:27 · Umicom office
@@ -94,3 +137,5 @@ Load [csv-heading.png](../../../assets/illustrations/office-video/csv-heading.pn
 **Sammy.** Let’s see how we read that.
 
 [Work through the example](../../../start/computer-to-c/records/29-csv-header.md) · [Previous episode](144-review-two-files.md) · [Next episode](146-empty-column.md) · [Opening series](index.md)
+
+-->

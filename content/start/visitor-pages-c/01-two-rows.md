@@ -29,11 +29,15 @@ The starting index gives the first position and the width limits the number of e
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/array_slice/step-1.svg)
 
+**Which three means the first position?**
+
+Read the function declaration above the call. After the array and its length come the starting index and the requested width. The starting index counts from zero.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `show(a, n, 3, 3);` in `array_slice.c`.
-3. Predict the result of this experiment. Locate position 3 and the next two positions.
+3. Locate position 3 and the next two positions.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -131,4 +135,8 @@ Add `show(names, count, 5);` just before the return in `main`. Then change that 
 
 [Previous](00-practice.md) · [Next](02-page-count.md) · [Course contents](index.md) · [Office conversation 653](../../videos/scripts/meet-umicom/653-two-rows.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Locate position 3 and the next two positions.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/347-desk-requests.md
 
 PURPOSE:
-Stage the office conversation “Can I still go forward after a typing mistake?”
+Show how to use a name in an interactive source viewer with named-browser.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I save the line I am on and come back to it by name?
+
+**Episode 347** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Follow one request at a time
+
+*Adam and Sammy look at `named-browser.c` on the office monitor.*
+
+**Adam** “Sammy, can I do all of this without closing the program? I want to find the addition, give it a name, go somewhere else and come back to it.”
+
+**Sammy** “Start the viewer. Type nine and press Enter. There's the addition. Now put a plus sign in front of the word sum and press Enter again.”
+
+## 0:25–1:15 · Type one command per line
+
+*Show [Type one command per line](../../../assets/illustrations/c-workshop/score-series/named-35-trace.svg) on @image1. Point to the plus sign on the first use of sum.*
+
+**Adam** “It's printed the addition twice. Have I just put the same line into the history twice?”
+
+**Sammy** “No. The first request took us there. The second saved a name for the line we were already reading. Now type ten and tell me what you see.”
+
+**Adam** “The division. So if I want the addition again, do I put the plus sign in front of sum like I did the first time?”
+
+## 1:15–2:20 · Read the selected output
+
+*Show [Read the selected output](../../../assets/illustrations/c-workshop/score-series/named-35-result.svg) on @image1. Contrast the repeated display after naming with the move when reopening sum.*
+
+**Sammy** “Leave it off this time. The plus sign means give this line a name. The word on its own means open the line I named earlier. Try it.”
+
+**Adam** “There's nine again. If I type colon b now, I should go back to ten. Yes, there's the division. What if I try to give this one the name sum as well?”
+
+**Sammy** “Try it before you quit. You should see Request refused. Ask for sum again and check it still goes to nine. When you've finished, type colon q and press Enter.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/35-desk-requests.md) · [Previous episode](346-name-on-screen.md) · [Next episode](348-named-viewer.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I still go forward after a typing mistake?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I still go forward after a typing mistake?
 
 **Episode 347** · Target 2:11 · Umicom office
@@ -86,3 +129,5 @@ Load [names-desk-requests-result.png](../../../assets/illustrations/office-video
 **Sara.** Then before I go home, please show me how to keep the names as well as the pictures.
 
 [Work through the example](../../../start/computer-to-c/named-marks/35-desk-requests.md) · [Previous episode](346-name-on-screen.md) · [Next episode](348-named-viewer.md) · [Opening series](index.md)
+
+-->

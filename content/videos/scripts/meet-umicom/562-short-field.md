@@ -37,21 +37,35 @@ MIT
             return 1;
 ~~~
 
-**Sammy** “If the prompt repeats, check for unwanted characters after the number.”
+**Sara** “How can the same read give us two different messages?”
+
+**Sammy** “Look inside the parentheses following ferror. We’re checking the input stream after the read failed. An error takes the first message. An early end without that error takes the second.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the branch taken if input ends after two complete answers.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the input buffer. Show each digit, the newline and the terminating zero in separate cells. Pause before changing any byte.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Incomplete input appears for a clean end. The program does not average a missing value.”
 
-**Sammy** “Here’s a question for the next step. How do we know a whole line arrived?”
+**Sara** “What about the two answers I already entered?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/06-short-field.md) on screen.*
+**Sammy** “On this path the program returns before the summing loop. It never uses the unfilled third element, so it cannot print a three-score mean.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+72 then 73 then clean end     count = 2     Incomplete input
+~~~
+
+*Next question on @image1 · How do we know a whole line arrived?*
+
+*Leave the [written exercise](../../../start/reading-input-c/06-short-field.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/06-short-field.md) · [Previous episode](561-name-edges.md) · [Next episode](563-fresh-answer.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +138,14 @@ Stage the office conversation “Seven letters fit. Why is the program asking fo
 
 [Work through the example](../../../start/reading-input-c/06-short-field.md) · [Previous episode](561-name-edges.md) · [Next episode](563-fresh-answer.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the prompt repeats, check for unwanted characters after the number.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/06-short-field.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do we know a whole line arrived?”
 -->

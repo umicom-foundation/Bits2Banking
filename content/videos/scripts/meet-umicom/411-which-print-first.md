@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/411-which-print-first.md
 
 PURPOSE:
-Stage the office conversation “Which East entry picture came first?”
+Demonstrate the lesson with earlier-day.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is February always earlier than July?
+
+**Episode 411** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read the most significant field
+
+*Islam and Sammy look at `earlier-day.c` on the office monitor.*
+
+**Islam** “I looked at the month numbers and put February first. Then I noticed that the years were different. Where should the comparison start?”
+
+**Sammy** “Write 4 July 2024 and 27 February 2026 on separate lines. Cover the month and day in each row. Can you already decide which date comes first? When would you have to uncover the months?”
+
+## 0:25–1:15 · Compare the year first
+
+*Show [Compare the year first](../../../assets/illustrations/c-workshop/score-series/calendar-11-trace.svg) on @image1. Cover the month and day until the first decision is made.*
+
+**Islam** “The year settles it. July in 2024 comes before any month in 2026. I'd need the month if the years were the same.”
+
+**Sammy** “day_order compares the years first. It looks at the months only when the years agree. If the months agree as well, it compares the days. The result is negative for earlier, zero for equal and positive for later.”
+
+**Islam** “I see two comparisons with a minus sign between them. How does that give us the three answers?”
+
+## 1:15–2:20 · Reverse the comparison
+
+*Show [Reverse the comparison](../../../assets/illustrations/c-workshop/score-series/calendar-11-result.svg) on @image1. Read the signs in order and then compare a date with itself.*
+
+**Sammy** “Take the case where the first year is smaller. The greater-than test gives zero. The less-than test gives one. What is zero minus one? Now reverse the years.”
+
+**Islam** “Minus one, then plus one. With two equal dates both tests on the final day give zero.”
+
+**Sammy** “Keep both years at 2024 and compare 19 April with 4 July. The year check now passes to the month check. Which part of the function would run if you compared the same date with itself?”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/11-which-print-first.md) · [Previous episode](410-calendar-cases.md) · [Next episode](412-separate-the-number.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which East entry picture came first?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which East entry picture came first?
 
 **Episode 411** · Target 2:12 · Umicom office
@@ -90,3 +133,5 @@ Load [date-which-print-first-result.png](../../../assets/illustrations/office-vi
 **Sammy.** Yes. Let’s find a way of doing it without having to print the whole guide again.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/11-which-print-first.md) · [Previous episode](410-calendar-cases.md) · [Next episode](412-separate-the-number.md) · [Opening series](index.md)
+
+-->

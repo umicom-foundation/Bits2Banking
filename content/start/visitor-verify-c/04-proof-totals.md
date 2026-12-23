@@ -29,11 +29,15 @@ static size_t frequency(const int a[], size_t n, int value)
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/verify_order/step-4.svg)
 
+**Why can’t I just check whether each number is present?**
+
+Presence answers yes even if a number appears too often. Count its occurrences in both arrays. Compare those counts to detect a missing or duplicated copy.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `static size_t frequency(const int a[], size_t n, int value)` in `verify_order.c`.
-3. Predict the result of this experiment. Using the duplicate output, count the ones on each side.
+3. Using the duplicate output, count the ones on each side.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -148,4 +152,8 @@ Use `moved.txt` from exercise 2. Did changing the order change the total or the 
 
 [Previous](03-proof-spelling.md) · [Next](05-proof-extra.md) · [Course contents](index.md) · [Office conversation 792](../../videos/scripts/meet-umicom/792-proof-totals.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Using the duplicate output, count the ones on each side.
 -->

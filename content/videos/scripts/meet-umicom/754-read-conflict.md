@@ -37,21 +37,25 @@ MIT
         (unsigned long)pos >= sizeof scores / sizeof scores[0]) {
 ~~~
 
-**Sammy** “If the program asks for one index, enter it on the command line after the executable name.”
+**Sara** “Where does a negative index get rejected?”
+
+**Sammy** “Read the conditions in order. A negative value makes the sign check true. The remaining comparison is skipped, so this path never converts that negative value to an unsigned index.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Supply -1. Locate the condition that ends this attempt.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the exact command line visible. Trace the argument through conversion and bounds checks before highlighting any array element.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The sign check stops the expression before the unsigned conversion.”
 
-**Sammy** “Here’s a question for the next step. Can the index equal the length?”
+*Next question on @image1 · Can the index equal the length?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/06-read-conflict.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-confirm-c/06-read-conflict.md) on screen.*
+
+[Work through the example](../../../start/visitor-confirm-c/06-read-conflict.md) · [Previous episode](753-later-slip.md) · [Next episode](755-exact-yes.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -128,4 +132,14 @@ Stage the office conversation “What should the message tell me?”
 
 [Work through the example](../../../start/visitor-confirm-c/06-read-conflict.md) · [Previous episode](753-later-slip.md) · [Next episode](755-exact-yes.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the program asks for one index, enter it on the command line after the executable name.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/06-read-conflict.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can the index equal the length?”
 -->

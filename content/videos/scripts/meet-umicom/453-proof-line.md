@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/453-proof-line.md
 
 PURPOSE:
-Stage the office conversation “What do you want me to save?”
+Demonstrate the lesson with utc-layout.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why include the day when the clock already shows the time?
+
+**Episode 453** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read the report from the left
+
+*Sara and Sammy look at `utc-layout.c` on the office monitor.*
+
+**Sara** “Sammy, I was going to save just the time and the letters UTC. Would I still be able to tell which reading came first?”
+
+**Sammy** “Write 22:50 and 00:39 on separate lines. Look back at the previous calculation. Which reading carried into the next day? Put a signed day number in front of each reading.”
+
+## 0:25–1:15 · Keep the day beside the clock
+
+*Show [Keep the day beside the clock](../../../assets/illustrations/c-workshop/score-series/time-file-01-trace.svg) on @image1. Cover the day column briefly.*
+
+**Sara** “The second reading crossed midnight. If I leave out the day I'd be tempted to put it first because the hour is zero.”
+
+**Sammy** “The plus flag in the first conversion displays a sign even for zero. Each two-digit field reserves at least two places and fills an empty place with a zero. The words and spaces outside the conversions appear as written.”
+
+**Sara** “Does the zero in front of the minutes have the same purpose as the zero after the plus sign?”
+
+## 1:15–2:20 · Check the alignment
+
+*Show [Check the alignment](../../../assets/illustrations/c-workshop/score-series/time-file-01-result.svg) on @image1. Read both rows from left to right.*
+
+**Sammy** “Read the first line again. The zero after the plus tells us how many days to move. Now look at the hour field on the next line. How would we write midnight using two positions?”
+
+**Sara** “Zero zero. The padding keeps the clock in the same place. The number at the start has a different job. It tells me which day the clock belongs to.”
+
+**Sammy** “Change the first format from %+d to %d. Compare the left edges of the two clock fields. Restore the plus flag and predict how a day shift of minus one would appear.”
+
+[Follow the written steps](../../../start/computer-to-c/print-report/01-proof-line.md) · [Previous episode](452-morning-proof.md) · [Next episode](454-measure-line.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What do you want me to save?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What do you want me to save?
 
 **Episode 453** · Target 2:08 · Umicom office
@@ -88,3 +131,5 @@ Load [report-proof-line-result.png](../../../assets/illustrations/office-video/r
 **Islam.** That’s the line I want. Now all I need is a copy that’s still there when you close the terminal.
 
 [Work through the example](../../../start/computer-to-c/print-report/01-proof-line.md) · [Previous episode](452-morning-proof.md) · [Next episode](454-measure-line.md) · [Opening series](index.md)
+
+-->

@@ -29,11 +29,15 @@ The result also tells us where to insert a missing key while preserving order.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/lower_bound/step-6.svg)
 
+**Should I print Present just because the search returned a position?**
+
+Check the value there if the position is inside the array. A search for the first value at least as large as the key may land on a larger one.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Position: %zu\n", lo);` in `lower_bound.c`.
-3. Predict the result of this experiment. Use 50 as the key.
+3. Use 50 as the key.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -124,4 +128,8 @@ Replace the last visitor's name with `"Alina Noor"`. Leave the quantities alone.
 
 [Previous](05-end-prefix.md) · [Next](07-verify-prefix.md) · [Course contents](index.md) · [Office conversation 650](../../videos/scripts/meet-umicom/650-prefix-tickets.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use 50 as the key.
 -->

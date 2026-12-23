@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/182-new-copy.md
 
 PURPOSE:
-Stage the office conversation “What happens if that file already exists?”
+Show how to create a new file without replacing an earlier one with new-score-file.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What happens if I run the writer twice?
+
+**Episode 182** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Read the mode letters
+
+*Adam and Sammy look at `new-score-file.c` on the office monitor.*
+
+**Adam** “Sammy, the first time I ran it, it worked. I've pressed the same key again and now it says it can't create the file. I haven't changed a single line.”
+
+**Sammy** “Good. Leave that message there. Have a look in the folder. What's in there now that wasn't there before the first run?”
+
+## 0:25–1:15 · Check before opening
+
+*Show [Check before opening](../../../assets/illustrations/c-workshop/score-series/edit-18-trace.svg) on @image1. Point to the x at the end of the mode.*
+
+**Adam** “There's first-copy.csv. I can open it and see the three scores. Is the program trying to make another one with exactly the same name?”
+
+**Sammy** “It is. Look at the three letters in the call that opens the file. The last one's an x. We're asking to create a new file only if that name is available.”
+
+**Adam** “So the second time round, the file I made a minute ago is stopping me. If I'd changed one of the scores, would that first file still be there?”
+
+## 1:15–2:20 · Compare both attempts
+
+*Show [Compare both attempts](../../../assets/illustrations/c-workshop/score-series/edit-18-result.svg) on @image1. Keep the earlier file in place while repeating the command.*
+
+**Sammy** “Yes, with the original values. We haven't opened it for writing on this attempt. Let's check the last row in the editor and then look at the status in the terminal.”
+
+**Adam** “The last row's still the same. The status says two. Does two always mean there's a file there already?”
+
+**Sammy** “No. It tells us the file operation failed in this program. If it happened on the first attempt, I'd also check the folder and whether we can create a file there.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/18-new-copy.md) · [Previous episode](181-proof-copy.md) · [Next episode](183-read-back.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What happens if that file already exists?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What happens if that file already exists?
 
 **Episode 182** · Target 2:35 · Umicom office
@@ -94,3 +137,5 @@ Load [caption-new-copy-result.png](../../../assets/illustrations/office-video/ca
 **Sammy.** Give me one more minute. I’d like to open the copy we’re actually going to give him and read it back.
 
 [Work through the example](../../../start/computer-to-c/editing/18-new-copy.md) · [Previous episode](181-proof-copy.md) · [Next episode](183-read-back.md) · [Opening series](index.md)
+
+-->

@@ -59,6 +59,8 @@ MIT
 
 ![PowerShell shows .\mean_args.exe 72 73x 33 and the output Check score 2.](../../../assets/illustrations/c-arguments/mean-args-second.png)
 
+*Match each supplied score to the argument number. Stop at the first rejected argument.*
+
 **Sammy.** Add the letter x to the second score. If you were following that loop on paper, where would you stop?
 
 **Islam.** I’d have seventy-two in the total. Then the next conversion would leave the x behind.
@@ -67,7 +69,7 @@ MIT
 
 **Islam.** I can see the message. There’s no average underneath.
 
-**Sammy.** Good. A partial total divided by three would still look like an answer. We only want to display a result when all three scores have been accepted. Take the x out and check that you get the original answer again.
+**Sammy.** We stopped at the second argument. That’s why there’s no total on this run. Correct that argument and run the same program again.
 
 [Work through the example](../../../start/visitor-snapshot-c/06-desk-extend.md) · [Previous episode](873-desk-backup.md) · [Next episode](875-desk-changes.md) · [Opening series](index.md)
 
@@ -140,4 +142,8 @@ Stage the office conversation “Which part of Lee Park’s name did we lose?”
 
 [Work through the example](../../../start/visitor-snapshot-c/06-desk-extend.md) · [Previous episode](873-desk-backup.md) · [Next episode](875-desk-changes.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** Good. A partial total divided by three would still look like an answer. We only want to display a result when all three scores have been accepted. Take the x out and check that you get the original answer again.
 -->

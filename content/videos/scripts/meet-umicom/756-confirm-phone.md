@@ -37,13 +37,15 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “The number 1 selects the middle value, 73.”
+**Adam** “Which earlier check changes when another score is added?”
+
+**Sammy** “The length expression is calculated from the array declaration. Rebuild the program and compare the old length with the new one. The final read is reached only after the new bound is checked.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Append 72 as a fourth value. Try argument 3 again.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the exact command line visible. Trace the argument through conversion and bounds checks before highlighting any array element.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the program asks for one index, enter it on the command line after the executable name.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/08-confirm-phone.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-confirm-c/08-confirm-phone.md) on screen.*
+
+[Work through the example](../../../start/visitor-confirm-c/08-confirm-phone.md) · [Previous episode](755-exact-yes.md) · [Next episode](757-slip-lines.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -126,4 +130,12 @@ Stage the office conversation “What exactly did I just confirm?”
 
 [Next episode · Why did you leave the labels off?](757-slip-lines.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The number 1 selects the middle value, 73.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/08-confirm-phone.md) on screen.*
 -->

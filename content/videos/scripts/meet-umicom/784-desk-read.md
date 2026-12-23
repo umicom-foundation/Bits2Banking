@@ -37,21 +37,25 @@ MIT
         const char *s = argv[i];
 ~~~
 
-**Sammy** “Run the program with the two quoted arguments. On paper draw one pair of brackets per argument. Count only the characters inside each pair.”
+**Islam** “What would I find at the position equal to the count?”
+
+**Sammy** “C supplies a null pointer there. It marks the end of the pointer array. It doesn’t point to a string that you can pass to the string conversion.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the initial index. Write the legal indices for the original command.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the exact command before pressing Enter. Match each argument to one printed row and keep spaces inside the brackets visible.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Slots 0, 1 and 2 hold strings. The loop prints slots 1 and 2.”
 
-**Sammy** “Here’s a question for the next step. What happens to spaces inside quotes?”
+*Next question on @image1 · What happens to spaces inside quotes?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/04-desk-read.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-command-c/04-desk-read.md) on screen.*
+
+[Work through the example](../../../start/visitor-command-c/04-desk-read.md) · [Previous episode](783-desk-usage.md) · [Next episode](785-desk-lines.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Why can’t the program open a file I can see?�
 
 [Work through the example](../../../start/visitor-command-c/04-desk-read.md) · [Previous episode](783-desk-usage.md) · [Next episode](785-desk-lines.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Run the program with the two quoted arguments. On paper draw one pair of brackets per argument. Count only the characters inside each pair.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/04-desk-read.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What happens to spaces inside quotes?”
 -->

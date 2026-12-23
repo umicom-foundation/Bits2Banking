@@ -37,21 +37,25 @@ MIT
         if (a[i] == key) return 1;
 ~~~
 
-**Sammy** “If an edit appears to do nothing, check for a compile error before running the executable again.”
+**Sara** “Why does adding one make the loop stop a step earlier?”
+
+**Sammy** “On the last valid pass the index is one less than the length. Add one before comparing and those two numbers become equal. A strict less-than comparison now fails.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Compare 6 + 1 \< 7 and 6 \< 7 on paper.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the legal indices above the array. Mark each visited position and hold on the final index before revealing the three flags.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The first expression is false. The original expression is true.”
 
-**Sammy** “Here’s a question for the next step. How do we see the search path?”
+*Next question on @image1 · How do we see the search path?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/03-trace-five.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-repair-c/03-trace-five.md) on screen.*
+
+[Work through the example](../../../start/visitor-repair-c/03-trace-five.md) · [Previous episode](798-five-neighbours.md) · [Next episode](800-five-included.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Where did the zero come from?”
 
 [Work through the example](../../../start/visitor-repair-c/03-trace-five.md) · [Previous episode](798-five-neighbours.md) · [Next episode](800-five-included.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If an edit appears to do nothing, check for a compile error before running the executable again.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/03-trace-five.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do we see the search path?”
 -->

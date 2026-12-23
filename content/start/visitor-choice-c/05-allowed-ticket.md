@@ -29,11 +29,15 @@ The result list is numbered for a reader. The array starts at zero. Adding one w
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/occurrences/step-5.svg)
 
+**Which of those two numbers do I use to look back into the text?**
+
+The number on the left lets you choose a result starting at one. The number on the right is the position in the original text, counted from zero.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("%zu -> %zu\n", j + 1, positions[j]);` in `occurrences.c`.
-3. Predict the result of this experiment. Read the line 2 -\> 3 in both directions. Find the array entry that produced it.
+3. Read the line 2 -\> 3 in both directions. Find the array entry that produced it.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -127,4 +131,8 @@ Replace the last answer with `"2"`. It should open row 1. Try `"3"` as well. Sam
 
 [Previous](04-digit-ticket.md) · [Next](06-same-details.md) · [Course contents](index.md) · [Office conversation 697](../../videos/scripts/meet-umicom/697-allowed-ticket.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Read the line 2 -\> 3 in both directions. Find the array entry that produced it.
 -->

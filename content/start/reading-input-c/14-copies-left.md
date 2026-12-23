@@ -29,16 +29,28 @@ Continue returns control to the loop condition without executing the store or in
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-14.svg)
 
+**Will the invalid entry take up one of the three spaces?**
+
+Trace the jump back to the loop condition. The assignment and the increment are both below that jump. Neither runs, so the next valid answer gets the same position.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `continue;` in `read_scores.c`.
-3. Predict the result of this experiment. Enter 72, then x, then 73. Read each question number.
+3. Enter 72, then x, then 73. Read each question number.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
 
 The second prompt appears twice. The prompt after 73 asks for score 3.
+
+**Which prompt should I see twice?**
+
+Once the first reply is accepted the counter is one. The letter `x` leaves it at one. Both the refused entry and the corrected entry therefore answer the second prompt.
+
+~~~text
+Score 1 → 72     Score 2 → x     Score 2 → 73     Score 3
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 570](../../videos/scripts/meet-umicom/570-copies-left.md)
 
@@ -123,4 +135,8 @@ Check counts 1, 2 and 5. The spare amounts should be 4, 3 and 0. A requested cou
 
 [Previous](13-answer-checks.md) · [Next](15-desk-keys.md) · [Course contents](index.md) · [Office conversation 570](../../videos/scripts/meet-umicom/570-copies-left.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Enter 72, then x, then 73. Read each question number.
 -->

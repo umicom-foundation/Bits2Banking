@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/443-confirmed-slip.md
 
 PURPOSE:
-Stage the office conversation “Why did Thursday end up with Wednesday’s time?”
+Demonstrate the lesson with retain-time-pair.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can a bad end time change a valid start?
+
+**Episode 443** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Write down both original values
+
+*Adam and Sammy look at `retain-time-pair.c` on the office monitor.*
+
+**Adam** “I corrected the start time and made a mistake in the end time. If the program accepts just the first change, I could end up with two readings that never belonged together.”
+
+**Sammy** “First read 09:30 10:15. Record both minute counts. Now look at the proposed change to 23:30 00:60. Check the two fields separately. Which one would pass if we read it on its own?”
+
+## 0:25–1:15 · Trace the temporary pair
+
+*Show [Trace the temporary pair](../../../assets/illustrations/c-workshop/score-series/minute-dial-11-trace.svg) on @image1. Show the different starts before checking the invalid minute.*
+
+**Adam** “Twenty-three thirty would pass. The second one has sixty in the minute field. I want the first two numbers back exactly as they were.”
+
+**Sammy** “The reader puts both conversions in a temporary structure called draft. The assignment to the caller's structure comes after the two checks. A failure returns early, leaving both saved members unchanged. The program compares each member with its earlier value.”
+
+**Adam** “Why does the program give me a successful exit status when it has just refused my input?”
+
+## 1:15–2:20 · Check both saved values
+
+*Show [Check both saved values](../../../assets/illustrations/c-workshop/score-series/minute-dial-11-result.svg) on @image1. Point to both retained values, then the exit status.*
+
+**Sammy** “Read the last return statement. We're checking whether a rejected change has damaged either of the numbers we saved. What would count as a failure here?”
+
+**Adam** “Accepting the bad input would be a failure. Changing just one of the saved numbers would be a failure too. Neither happened, so the check succeeded.”
+
+**Sammy** “Correct the end to 00:30. The new pair should be accepted and give sixty minutes. This particular program checks for refusal, so the changed case should return one. Restore the incorrect end and check for zero again.”
+
+[Follow the written steps](../../../start/computer-to-c/camera-clock/11-confirmed-slip.md) · [Previous episode](442-camera-slip.md) · [Next episode](444-night-shift.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did Thursday end up with Wednesday’s time?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did Thursday end up with Wednesday’s time?
 
 **Episode 443** · Target 2:11 · Umicom office
@@ -90,3 +133,5 @@ Load [clock-confirmed-slip-result.png](../../../assets/illustrations/office-vide
 **Adam.** And make sure Wednesday’s still Wednesday.
 
 [Work through the example](../../../start/computer-to-c/camera-clock/11-confirmed-slip.md) · [Previous episode](442-camera-slip.md) · [Next episode](444-night-shift.md) · [Opening series](index.md)
+
+-->

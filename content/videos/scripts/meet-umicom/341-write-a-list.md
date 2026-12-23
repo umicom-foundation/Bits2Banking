@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/341-write-a-list.md
 
 PURPOSE:
-Stage the office conversation “Can I save this list without losing yesterday’s?”
+Show how to write a list under a new filename with create-names.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What happens if I run the save command twice?
+
+**Episode 341** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Check the list before opening the output
+
+*Adam and Sammy look at `create-names.c` on the office monitor.*
+
+**Adam** “Sammy, I've just run the same command twice. It worked the first time and the second time it says to check the output file. I haven't changed anything.”
+
+**Sammy** “Have a look in your folder. There's one thing there now that wasn't there before the first run. Can you find it?”
+
+## 0:25–1:15 · Inspect the intended output
+
+*Show [Inspect the intended output](../../../assets/illustrations/c-workshop/score-series/named-29-trace.svg) on @image1. Point to the header and the two lines to write.*
+
+**Adam** “There's a new text file with the names in it. Did you actually tell the program to refuse the second time?”
+
+**Sammy** “We told it to create a new file. See the x after the w in the open call? If that name is already in use, we want to leave the existing file alone.”
+
+**Adam** “So I can open the first one and check it. There's the header, then sum equals nine and average equals ten. How do I know the first write finished properly?”
+
+## 1:15–2:20 · Try the same destination twice
+
+*Show [Try the same destination twice](../../../assets/illustrations/c-workshop/score-series/named-29-result.svg) on @image1. Keep the first file visible while repeating the command.*
+
+**Sammy** “Look at where we print the count. We check the write and the close before we say how many names we wrote. And you've done another useful thing by opening it yourself.”
+
+**Adam** “If I get that message on my very first run, should I assume somebody's already made the file?”
+
+**Sammy** “Check the folder first. An existing name is one possibility. You might also be in a folder where you can't create files. Keep any earlier result and try a fresh practice folder.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/29-write-a-list.md) · [Previous episode](340-longest-line.md) · [Next episode](342-read-it-back.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I save this list without losing yesterday’s?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I save this list without losing yesterday’s?
 
 **Episode 341** · Target 2:12 · Umicom office
@@ -84,3 +127,5 @@ Load [names-write-a-list-result.png](../../../assets/illustrations/office-video/
 **Islam.** Good. Can we check whether the numbers have come back as well?
 
 [Work through the example](../../../start/computer-to-c/named-marks/29-write-a-list.md) · [Previous episode](340-longest-line.md) · [Next episode](342-read-it-back.md) · [Opening series](index.md)
+
+-->

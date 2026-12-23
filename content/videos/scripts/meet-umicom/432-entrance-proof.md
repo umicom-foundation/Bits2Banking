@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/432-entrance-proof.md
 
 PURPOSE:
-Stage the office conversation “Can I see the entrance before and after?”
+Demonstrate the lesson with calendar-report.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I trust the interval if a different row is wrong?
+
+**Episode 432** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read the report requirements
+
+*Islam and Sammy look at `calendar-report.c` on the office monitor.*
+
+**Islam** “I want to compare the July date with the one in February 2026. There's an error on another line in the file. Should I still get a report?”
+
+**Sammy** “Open calendar-checks.txt and locate 4 July 2024 and 27 February 2026. This report checks the entire file before it uses either entry. Predict what should happen when the second row has an incorrect day number.”
+
+## 0:25–1:15 · Check the whole file
+
+*Show [Check the whole file](../../../assets/illustrations/c-workshop/score-series/calendar-32-trace.svg) on @image1. Identify the selected rows and then inspect the other two.*
+
+**Islam** “If we're checking the entire file, that one bad number should stop the report even though neither of my chosen dates is wrong.”
+
+**Sammy** “The program checks the command arguments, loads the rows and compares every expected day with a fresh calculation. Only then does it find the two requested entries and print their signed difference. A missing date and a wrong day number produce different messages.”
+
+**Islam** “Would we get a different answer if we put the two requested rows next to each other in the file?”
+
+## 1:15–2:20 · Read the completed report
+
+*Show [Read the completed report](../../../assets/illustrations/c-workshop/score-series/calendar-32-result.svg) on @image1. Compare the final number with the three-part calculation.*
+
+**Sammy** “Look at how the program finds them. It uses the two dates in the command. It doesn't count rows between them. Which order determines whether the final number is positive or negative?”
+
+**Islam** “The order I give the dates on the command line. The file just supplies the records we check and display.”
+
+**Sammy** “Use calendar-wrong.txt in the same command. Expect a warning for row two and no interval. Return to the checked file and try 31 January 2024 as the first date. Why is that request valid but unavailable?”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/32-entrance-proof.md) · [Previous episode](431-proof-the-pair.md) · [Next episode](433-camera-label.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I see the entrance before and after?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I see the entrance before and after?
 
 **Episode 432** · Target 2:09 · Umicom office
@@ -92,3 +135,5 @@ Load [date-entrance-proof-result.png](../../../assets/illustrations/office-video
 [Work through the example](../../../start/computer-to-c/photo-dates/32-entrance-proof.md) · [Previous episode](431-proof-the-pair.md) · [Opening series](index.md)
 
 [Next episode · Which photograph did you take first?](433-camera-label.md)
+
+-->

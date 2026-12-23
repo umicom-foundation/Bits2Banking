@@ -29,11 +29,15 @@ static void changed(GObject *source, GParamSpec *property, gpointer data)
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/select_index/step-7.svg)
 
+**Does the middle parameter contain the score?**
+
+It describes the property that sent the notification. This function already knows which property it watches. It reads the selection from the first argument and updates the label through the last.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `static void changed(GObject *source, GParamSpec *property, gpointer data)` in `select_index.c`.
-3. Predict the result of this experiment. Trace the three parameters into the function. Identify the one deliberately ignored.
+3. Trace the three parameters into the function. Identify the one deliberately ignored.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -221,4 +225,8 @@ Close the window. In the practice file only, put five on line 10. Run again and 
 
 [Previous](06-hold-ticket.md) · [Next](08-save-selected.md) · [Course contents](index.md) · [Office conversation 715](../../videos/scripts/meet-umicom/715-try-extra.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the three parameters into the function. Identify the one deliberately ignored.
 -->

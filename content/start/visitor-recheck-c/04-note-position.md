@@ -29,11 +29,15 @@ The function ends and its local variables cease to exist. Neither assignment tar
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/swap_values/step-4.svg)
 
+**Did the first print give the wrong answer?**
+
+Read the variable names in the two calls. The first prints the local parameters after their exchange. The second prints the caller’s variables, which that exchange never touched.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("After copies: %d %d\n", x, y);` in `swap_values.c`.
-3. Predict the result of this experiment. Read the second line and identify which two variables printf reads.
+3. Read the second line and identify which two variables printf reads.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -126,4 +130,8 @@ In a practice copy, leave out `list.entries[0] = original;`. Predict what happen
 
 [Previous](03-note-value.md) · [Next](05-note-spelling.md) · [Course contents](index.md) · [Office conversation 744](../../videos/scripts/meet-umicom/744-note-position.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Read the second line and identify which two variables printf reads.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/250-desk-repeats.md
 
 PURPOSE:
-Stage the office conversation “How many captions need a second look?”
+Show how to count names and calls separately with count-uses.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can two functions account for three calls?
+
+**Episode 250** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Follow one pass of the inner loop
+
+*Islam and Sammy look at `count-uses.c` on the office monitor.*
+
+**Islam** “Sammy, I counted three calls in the average program, but the result at the bottom says two. Have I missed something?”
+
+**Sammy** “Let's read the program together. What do we call when we ask for the numbers? And what do we call to read them in?”
+
+## 0:25–1:15 · Count one name at a time
+
+*Show [Count one name at a time](../../../assets/illustrations/c-workshop/score-series/lookup-07-trace.svg) on @image1. Follow the printf row across all three calls.*
+
+**Islam** “Printf asks for the numbers and scanf reads them. Then we call printf again to display the average. Ah, I'm counting the second printf twice.”
+
+**Sammy** “You're right to count it twice if I ask how often we call it. Now let's ask how many different names we'd need to look up in the manual.”
+
+**Islam** “Only two. Is that why you've got a loop inside another loop? One goes through the manual and the other through our three calls?”
+
+## 1:15–2:20 · Check both totals
+
+*Show [Check both totals](../../../assets/illustrations/c-workshop/score-series/lookup-07-result.svg) on @image1. Add the first two counts and compare that sum with the last line.*
+
+**Sammy** “That's the idea. We've picked nine names from the header. Each time we choose a name we start a fresh count. Let's choose puts. How many calls do we find?”
+
+**Islam** “None. But that's just after printf in your list. If I forget to set the count back to zero I'll have two left over from printf.”
+
+**Sammy** “Exactly. Try that change in a copy and watch which names suddenly appear. Then put the counter back inside the outer loop. You should have three calls and two different names.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/07-desk-repeats.md) · [Previous episode](249-desk-matches.md) · [Next episode](251-desk-prefix.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How many captions need a second look?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How many captions need a second look?
 
 **Episode 250** · Target 2:08 · Umicom office
@@ -90,3 +133,5 @@ Load [desk-desk-repeats-result.png](../../../assets/illustrations/office-video/d
 **Islam.** Lift. I’ll open page two while you do that.
 
 [Work through the example](../../../start/computer-to-c/lookup/07-desk-repeats.md) · [Previous episode](249-desk-matches.md) · [Next episode](251-desk-prefix.md) · [Opening series](index.md)
+
+-->

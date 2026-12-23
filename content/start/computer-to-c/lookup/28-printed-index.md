@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/lookup/28-printed-index.md
 
 PURPOSE:
-Prepare the two files that print a caption index with compact page ranges.
+Associate each keyword with the correct line of the three-number average example.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,44 @@ LICENCE:
 MIT
 -->
 
+# Mark the keywords in the three-number average
+
+Here is the [complete average example](../growing/33-reception.md) with line numbers in the margin. Keep the blank line after the header. If you want to compile the program, use the unnumbered version on that page.
+
+```text
+01   #include <stdio.h>
+02
+03   int main(void)
+04   {
+05       float a, b, c, d, average;
+06       printf("Enter three numbers: ");
+07       if (scanf("%f %f %f", &a, &b, &c) != 3)
+08           return 1;
+09       d = a + b + c;
+10       average = d / 3.0;
+11       printf("The average is %f\n", average);
+12       return 0;
+13   }
+```
+
+## Make an index by hand
+
+1. Start at line 3. Record `int` and `void` separately, each with the number 3.
+2. Find the type in the declaration of the five variables. Write it down once.
+3. Find the keyword that makes the input check conditional. Then mark both places where the function returns.
+4. Sort your six entries by spelling and group equal words. Use the same line numbers as the listing.
+
+You should have five different keywords. The function names `printf` and `scanf` do not belong in this index. The earlier [function index](../growing/39-desk-index.md) answered a different question about this same program.
+
+[Previous](27-answer-the-printer.md) · [Next](29-choose-a-heading.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Prepare the two files that print a caption index with compact page ranges.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Make an index for the back of the guide
 
 Open the [original guide](00-files.md#receptioncsv). If a reader wants every photograph of the lift, which pages will you give them? Write the answer on a piece of paper. Keep it beside you while you put the index together.
@@ -113,3 +151,5 @@ int print_index(FILE *out, const struct DeskGuide *guide)
 If any write fails, the writer returns zero. The caller still needs to close the file. Leave an incomplete proof aside and check the folder before trying a fresh copy.
 
 [Start the first lesson](29-choose-a-heading.md) · [Previous](27-answer-the-printer.md) · [Course contents](index.md)
+
+-->

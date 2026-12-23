@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/340-longest-line.md
 
 PURPOSE:
-Stage the office conversation “Will the last digit fit?”
+Show how to size the input buffer for the longest row with binding-space.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Will both digits fit after an eight-letter name?
+
+**Episode 340** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Add the parts
+
+*Islam and Sammy look at `binding-space.c` on the office monitor.*
+
+**Islam** “Sammy, I counted eight letters in division and two digits in ten. You've given me twelve bytes. Where have the other two gone?”
+
+**Sammy** “Type the whole row exactly as it appears in the file. When you get to the last letter of division, what do you type before the one?”
+
+## 0:25–1:15 · Count twelve bytes
+
+*Show [Count twelve bytes](../../../assets/illustrations/c-workshop/score-series/named-28-trace.svg) on @image1. Count the zero digit and the terminating zero as two different bytes.*
+
+**Islam** “The equals sign. I forgot about that. So I'm up to eleven. Is the last byte for the Enter key at the end?”
+
+**Sammy** “Look at what our reader keeps. It handles the line ending separately. We want to hand a C string to the next function. What does that string have to end with?”
+
+**Islam** “A zero byte. Hang on, there's already a zero at the end of ten. Why can't we stop at that one?”
+
+## 1:15–2:20 · Read the longest allowed row
+
+*Show [Read the longest allowed row](../../../assets/illustrations/c-workshop/score-series/named-28-result.svg) on @image1. Compare the reported buffer size with the eleven visible characters.*
+
+**Sammy** “Point to the last two boxes. One contains the character you typed to write the number ten. The next one tells the string functions there are no more characters. What would happen if we left the digit out?”
+
+**Islam** “We'd have the number one instead of ten. So I've got eleven characters I can see and one byte that marks the end.”
+
+**Sammy** “That's it. Let's run the program and check both parts of the reply. The buffer should have twelve bytes, and the number that comes back should still be ten.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/28-longest-line.md) · [Previous episode](339-keep-my-list.md) · [Next episode](341-write-a-list.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Will the last digit fit?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Will the last digit fit?
 
 **Episode 340** · Target 2:11 · Umicom office
@@ -96,3 +139,5 @@ Load [names-longest-line-result.png](../../../assets/illustrations/office-video/
 **Adam.** Ten, including the space. I’ve even got room for another word if it’s short enough.
 
 [Work through the example](../../../start/computer-to-c/named-marks/28-longest-line.md) · [Previous episode](339-keep-my-list.md) · [Next episode](341-write-a-list.md) · [Opening series](index.md)
+
+-->

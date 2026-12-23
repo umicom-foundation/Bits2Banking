@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/362-frame-the-match.md
 
 PURPOSE:
-Stage the office conversation “Can you show me where you found it?”
+Demonstrate the lesson with frame-name.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we show where the letters were found?
+
+**Episode 362** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Divide the word into three parts
+
+*Islam and Sammy look at `frame-name.c` on the office monitor.*
+
+**Islam** “I want to see the whole name with the part I searched for marked inside it. Can I do that without making a bigger array?”
+
+**Sammy** “Write average and circle ver. Read what's before the circle, what's inside it and what's left at the end. We'll print those parts in that order, adding the two brackets as we go.”
+
+## 0:25–1:15 · Split at the match
+
+*Show [Split at the match](../../../assets/illustrations/c-workshop/score-series/fragment-10-trace.svg) on @image1. Draw vertical guides on either side of ver.*
+
+**Islam** “One letter before the circle, three inside and three after. If I printed the first part with an ordinary string format, wouldn't I get the entire word?”
+
+**Sammy** “The distance from name to hit gives the number of bytes before the match. fwrite prints just those bytes. Adding the length of the key to hit moves the pointer to the start of the remaining text.”
+
+**Islam** “Why is it safe to print the key in the brackets instead of copying those letters from the name?”
+
+## 1:15–2:20 · Keep the whole name visible
+
+*Show [Keep the whole name visible](../../../assets/illustrations/c-workshop/score-series/fragment-10-result.svg) on @image1. Follow the three pieces from left to right.*
+
+**Sammy** “Here the search compares the exact spelling. The three letters are identical. In a search that ignores case you might want to preserve the original capitals. Which letters follow the closing bracket?”
+
+**Islam** “A, g and e. I can still read average if I ignore the two brackets.”
+
+**Sammy** “Try ave, then age. Expect [ave]rage and aver[age]. One run has no letters before the opening bracket. The other has none after the closing bracket. Check that the brackets still appear in both.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/10-frame-the-match.md) · [Previous episode](361-print-the-hit.md) · [Next episode](363-little-word.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can you show me where you found it?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can you show me where you found it?
 
 **Episode 362** · Target 2:09 · Umicom office
@@ -88,3 +131,5 @@ Load [find-frame-the-match-result.png](../../../assets/illustrations/office-vide
 **Sammy.** That’s a very good way of checking it. Try a space in the middle of the bit you’re looking for.
 
 [Work through the example](../../../start/computer-to-c/partial-names/10-frame-the-match.md) · [Previous episode](361-print-the-hit.md) · [Next episode](363-little-word.md) · [Opening series](index.md)
+
+-->

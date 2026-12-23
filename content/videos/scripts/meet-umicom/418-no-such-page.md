@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/418-no-such-page.md
 
 PURPOSE:
-Stage the office conversation “Where does this loose print belong?”
+Demonstrate the lesson with invalid-day-row.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does the reader say row two when only one row passed?
+
+**Episode 418** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Number the physical lines
+
+*Sara and Sammy look at `invalid-day-row.c` on the office monitor.*
+
+**Sara** “I've got one good record and one bad one. The error says two but the list count says zero. Which number am I supposed to use?”
+
+**Sammy** “Open calendar-invalid.txt. Write one beside the July entry and two beside the February entry. Check the last day of February in 2024. Which line would you open in your editor to make a correction?”
+
+## 0:25–1:15 · Locate the invalid date
+
+*Show [Locate the invalid date](../../../assets/illustrations/c-workshop/score-series/calendar-18-trace.svg) on @image1. Point to the second physical line.*
+
+**Sara** “I'd open line two. The first date looks fine. I thought I would still be able to use that first entry.”
+
+**Sammy** “The reader has accepted one row into its temporary list when the second row fails. It reports the next physical row as the temporary count plus one. The caller's empty list is unchanged because the reader rejected the file.”
+
+**Sara** “What if the program couldn't open the file in the first place? Would that give me a bad row number as well?”
+
+## 1:15–2:20 · Distinguish a row from a count
+
+*Show [Distinguish a row from a count](../../../assets/illustrations/c-workshop/score-series/calendar-18-result.svg) on @image1. Compare the reported location with the final list count.*
+
+**Sammy** “There would be no line to point to. Check which branch handles a file error before printing the row. What does that message ask you to check?”
+
+**Sara** “The file and the folder. That's different from opening the file and correcting the date on line two.”
+
+**Sammy** “In a separate copy, change February 30 to February 29 and run the file reader with that filename. The copy should produce two good rows. Keep this rejection example for checking the original error.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/18-no-such-page.md) · [Previous episode](417-dates-missing.md) · [Next episode](419-one-visit.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where does this loose print belong?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where does this loose print belong?
 
 **Episode 418** · Target 2:08 · Umicom office
@@ -90,3 +133,5 @@ Load [date-no-such-page-result.png](../../../assets/illustrations/office-video/d
 **Sammy.** That’s a different question. We’ll need to keep looking even after we’ve found one.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/18-no-such-page.md) · [Previous episode](417-dates-missing.md) · [Next episode](419-one-visit.md) · [Opening series](index.md)
+
+-->

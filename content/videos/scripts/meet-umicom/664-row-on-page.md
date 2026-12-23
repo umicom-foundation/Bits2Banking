@@ -37,21 +37,25 @@ MIT
     gtk_window_present(GTK_WINDOW(win));
 ~~~
 
-**Sammy** “Start with 72 on screen. Press Next three times and record each value as it appears.”
+**Islam** “Is the last argument copied into the button label?”
+
+**Sammy** “The connection keeps the pointer to our state. When the signal arrives, GTK passes that pointer as the callback’s data argument. The callback decides what text to display.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Follow the last connection argument into data.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the index beside the visible label. Advance one click at a time and pause on the last index before the wrap to zero.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The callback receives the original structure.”
 
-**Sammy** “Here’s a question for the next step. Does the function copy the whole structure?”
+*Next question on @image1 · Does the function copy the whole structure?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/04-row-on-page.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-controls-c/04-row-on-page.md) on screen.*
+
+[Work through the example](../../../start/visitor-controls-c/04-row-on-page.md) · [Previous episode](663-page-labels.md) · [Next episode](665-page-question.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Can two different people both be on row zero?�
 
 [Work through the example](../../../start/visitor-controls-c/04-row-on-page.md) · [Previous episode](663-page-labels.md) · [Next episode](665-page-question.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Start with 72 on screen. Press Next three times and record each value as it appears.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/04-row-on-page.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does the function copy the whole structure?”
 -->

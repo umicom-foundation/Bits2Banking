@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/358-which-card.md
 
 PURPOSE:
-Stage the office conversation “I pressed two. Why am I looking at a lift?”
+Demonstrate the lesson with prefix-rows.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why is the second result at index three?
+
+**Episode 358** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Write two sets of numbers
+
+*Sara and Sammy look at `prefix-rows.c` on the office monitor.*
+
+**Sara** “The list on my screen has two rows. I looked in the array and the second answer was in the fourth place. Did I skip a name?”
+
+**Sammy** “Number the stored names from zero down the left of the page. Now write a second number on the right only when a name begins with pr. Start those numbers at one.”
+
+## 0:25–1:15 · Filter four stored names
+
+*Show [Filter four stored names](../../../assets/illustrations/c-workshop/score-series/fragment-06-trace.svg) on @image1. Cover the row numbers and let the viewer fill them in.*
+
+**Sara** “I've got one beside prompt and two beside printf. The first row number happens to agree with its index. That's what confused me.”
+
+**Sammy** “The variable i is the index in the original array. The variable shown counts the names we have displayed. We increase it just before printing a match. The unmatched names still occupy their original positions.”
+
+**Sara** “If I type two to select printf, can I just subtract one and go to index one?”
+
+## 1:15–2:20 · Read the row and its index
+
+*Show [Read the row and its index](../../../assets/illustrations/c-workshop/score-series/fragment-06-result.svg) on @image1. Draw a line from row two back to index three.*
+
+**Sammy** “Try it on the left side of your page. What name is stored at index one? Now compare it with the name beside row two on the right.”
+
+**Sara** “I'd get prompt. I'll need to keep track of the results separately if I want the row number to work.”
+
+**Sammy** “Move input to the end of the array, keeping the other names in order. The first result should still be prompt. Its index is now zero. Check the index of the second result as well.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/06-which-card.md) · [Previous episode](357-keep-looking.md) · [Next episode](359-lift-anywhere.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “I pressed two. Why am I looking at a lift?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # I pressed two. Why am I looking at a lift?
 
 **Episode 358** · Target 2:11 · Umicom office
@@ -86,3 +129,5 @@ Load [find-which-card-result.png](../../../assets/illustrations/office-video/fin
 **Adam.** And if I’ve moved anything on the desk I’ll do the search again before I choose. That way my arrows will still point to the right place.
 
 [Work through the example](../../../start/computer-to-c/partial-names/06-which-card.md) · [Previous episode](357-keep-looking.md) · [Next episode](359-lift-anywhere.md) · [Opening series](index.md)
+
+-->

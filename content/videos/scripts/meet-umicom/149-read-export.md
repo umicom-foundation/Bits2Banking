@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/149-read-export.md
 
 PURPOSE:
-Stage the office conversation “Can we read the editor’s picture list?”
+Show how to read a score from two CSV fields with decode-score.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# If a field is quoted, does that make it a valid score?
+
+**Episode 149** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Decode the text first
+
+*Adam and Sammy look at `decode-score.c` on the office monitor.*
+
+**Adam** “Sammy, I’ve put quotation marks around that last field exactly as you showed me. Why are you still rejecting the score?”
+
+**Sammy** “Well, let’s take it one step at a time. Look at the second example first. After we’ve taken the outside quotes off, what have we got?”
+
+## 0:25–1:15 · Two separate checks
+
+*Show [Two separate checks](../../../assets/illustrations/c-workshop/score-series/record-33-trace.svg) on @image1. Underline the comma that remains inside the last field.*
+
+**Adam** “Position two and a score of 73. Those are both fine. On the last example I get position three, then three, a comma and another three.”
+
+**Sammy** “Good. Did the comma start another column when you read it?”
+
+**Adam** “No. It was inside the quotes. So it’s part of the text I’ve just read. Oh, I see. We said every character in a score has to be a digit.”
+
+## 1:15–2:20 · Only valid records are displayed
+
+*Show [Only valid records are displayed](../../../assets/illustrations/c-workshop/score-series/record-33-result.svg) on @image1. Point to the two different reasons for refusal.*
+
+**Sammy** “That’s exactly where the second check comes in. We’ve managed to read two fields. Now we have to decide whether we can use those fields to make a score record. Can you see where we call the function from the earlier lesson?”
+
+**Adam** “There it is. We’ve put the position and the score together with the colon and space again. So the same check we wrote before still applies.”
+
+**Sammy** “Yes. Let’s check that upper limit again. Try a hundred and then 101. Quoting the second value won’t change the range we agreed to accept.”
+
+[Follow the written steps](../../../start/computer-to-c/records/33-csv-picture.md) · [Previous episode](148-two-quote-marks.md) · [Next episode](150-caption-round-trip.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we read the editor’s picture list?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we read the editor’s picture list?
 
 **Episode 149** · Target 2:28 · Umicom office
@@ -88,3 +131,5 @@ Load [csv-checked.png](../../../assets/illustrations/office-video/csv-checked.pn
 **Sammy.** Good. And then I’d like you to check what our own writer produces.
 
 [Work through the example](../../../start/computer-to-c/records/33-csv-picture.md) · [Previous episode](148-two-quote-marks.md) · [Next episode](150-caption-round-trip.md) · [Opening series](index.md)
+
+-->

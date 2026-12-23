@@ -2,10 +2,10 @@
   "schema": "umicom.learning.pack",
   "version": 1,
   "id": "bits2banking.computer-to-c-two-cameras",
-  "title": "Comparing two cameras in C",
+  "title": "Compare clock readings in UTC",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 2,
+  "revision": 3,
   "compatibility": {
     "minimum": [
       0,
@@ -21,11 +21,11 @@
   "resources": [
     {
       "id": "resource-5ccbaf37350456200659d1fc",
-      "title": "Comparing two cameras in C",
+      "title": "Compare clock readings in UTC",
       "topic": "computer-to-c-two-cameras",
       "path": "content/start/computer-to-c/two-cameras/index.md",
       "kind": "guide",
-      "sha256": "76f8278521cade8dbe337042cc0bce25402876c3244326121c795ee7c660b84b"
+      "sha256": "84216fd585034cc3953f55ffe44d267a891851bbb7fc72036a964dca02cd2bfd"
     },
     {
       "id": "resource-62016e1f58c0e4a04252be24",
@@ -53,427 +53,379 @@
     },
     {
       "id": "resource-d62d7054e743c5c93465f07e",
-      "title": "Set up the two camera examples",
+      "title": "Prepare the offset exercises",
       "topic": "computer-to-c-two-cameras",
       "path": "content/start/computer-to-c/two-cameras/00-files.md",
       "kind": "lesson",
-      "sha256": "e6d3f9d91fcc99815fb614430f5921c031b40b572e545eb984103416dfeb6c36"
+      "sha256": "7b9675a7f76434a32f28f394c9fa2eab13c678282ecacef882f49ed5d292084a"
     },
     {
       "id": "resource-a910b7e39dd6fe64007f243f",
-      "title": "Check both cameras against one clock",
+      "title": "Convert a local reading to UTC",
       "topic": "computer-to-c-two-cameras",
       "path": "content/start/computer-to-c/two-cameras/01-clock-check.md",
       "kind": "lesson",
-      "sha256": "7b37a0cdce5a1635d13b0c5923f0de5d12631a192aabf0877ad42f4d079299a2"
+      "sha256": "3ee9a4bd462b6244e6f021e85a0a022ca5ecd4d72fca8e92185d7be5d3a806ef"
     },
     {
       "id": "resource-7a75c04eb236db9045d086f0",
-      "title": "Compare corrected readings from two cameras",
+      "title": "Compare readings on the same time scale",
       "topic": "computer-to-c-two-cameras",
       "path": "content/start/computer-to-c/two-cameras/02-second-camera.md",
       "kind": "lesson",
-      "sha256": "f7dcd3a7f454006791479da7977122e2df734dac4b390687ea523e3f336091d8"
+      "sha256": "bb352388978bc2c5e9a32154d0733b1c07d277dc02d731c9b632531e77b97d47"
     },
     {
       "id": "resource-9a8bdf4f3c3d4eb48334441d",
-      "title": "Carry a correction across midnight",
+      "title": "Carry the date through midnight",
       "topic": "computer-to-c-two-cameras",
       "path": "content/start/computer-to-c/two-cameras/03-date-edge.md",
       "kind": "lesson",
-      "sha256": "90c3a9a3b71cf7ad5690fa2b41070f8329a1e2dd150bc67e83cf198e21a9480d"
+      "sha256": "4541a82ea970f5ea2bdc541a13277373e6b69f247570a0b216a74401a6db01c5"
     },
     {
       "id": "resource-6c4979a70f0863c8f7a9b566",
-      "title": "Compare two checks of the same clock",
+      "title": "Reverse a conversion to check the day",
       "topic": "computer-to-c-two-cameras",
       "path": "content/start/computer-to-c/two-cameras/04-check-again.md",
       "kind": "lesson",
-      "sha256": "674c4a85416d2655f6b670b4c64bae8dd9603655656579f7105de66a1c9b023e"
+      "sha256": "ff631349cd52f70c417faf3d1128ef8d7d042529a364bc582ca6f58331bb6b1d"
     },
     {
       "id": "resource-be7c059875344a9ca7f5e90b",
-      "title": "Read the camera letter before applying a correction",
+      "title": "Read a clock and its signed offset",
       "topic": "computer-to-c-two-cameras",
       "path": "content/start/computer-to-c/two-cameras/05-whose-camera.md",
       "kind": "lesson",
-      "sha256": "b810b6d45a5b9705541f774f66369ae0e00cbd7feeab42c501dfc487f8ca99b1"
+      "sha256": "fbe48a059f841851984beaba2824e1bb3d80f807341944ed0dc9732d8b7ab988"
     },
     {
       "id": "resource-6a2484e68c24fb1762ba71bf",
-      "title": "Find every print nearest to a requested minute",
+      "title": "Find every reading nearest to a reference",
       "topic": "computer-to-c-two-cameras",
       "path": "content/start/computer-to-c/two-cameras/06-closest-print.md",
       "kind": "lesson",
-      "sha256": "f1ee59c26cc7ff8bc75c0125a9d22140b5327b1e2d0e3ed511a9a34b9c80f62f"
+      "sha256": "be71e177baf70628df7457270491b84bfd5f4a8f590ce90ed3ddfd697e13e418"
     },
     {
       "id": "resource-7b58c0eb4ae8af1feea3f916",
-      "title": "Keep the original order when two readings tie",
+      "title": "Sort equal readings without changing their order",
       "topic": "computer-to-c-two-cameras",
       "path": "content/start/computer-to-c/two-cameras/07-tray-order.md",
       "kind": "lesson",
-      "sha256": "b6e414d57d759df073caa1379dd61ee3126e938797401ca3794f9a37ad48eaec"
+      "sha256": "cb2e6e7d8c9a99e43d870d90f207a5519a26188875c5f689ee45059f2071b78e"
     },
     {
       "id": "resource-18e83dbfe99399cf193e5c68",
-      "title": "Prepare a print list from both cameras",
+      "title": "Check three readings before printing a report",
       "topic": "computer-to-c-two-cameras",
       "path": "content/start/computer-to-c/two-cameras/08-morning-proof.md",
       "kind": "lesson",
-      "sha256": "a5f7a3605058bea3e4ed490c9c1ee0c59c633bb541b4c7d97cdc6fa38a769703"
+      "sha256": "02620c89a3872372c7340bdaa7744af04ff4ed49c3ec84e92d14c2a8254b6225"
     },
     {
       "id": "resource-6d3fc1c2a8c649a8a57ef623",
-      "title": "Check the list before you hand over the prints",
+      "title": "Compare three readings in UTC",
       "topic": "computer-to-c-two-cameras",
       "path": "content/simple-steps/prepare-the-shoot.md",
       "kind": "guide",
-      "sha256": "1bcb79b4537d2f739fbe350f0588038c45697a75e678e20a7ec89750c177ab3e"
+      "sha256": "2841c4e0a9013a52b084eff446c9582e828c370f39864cdb89a8359c20a0d4fc"
     },
     {
       "id": "resource-760430465cda2b4a31aef24a",
-      "title": "Read a two-camera print list",
+      "title": "Which files do I need for the offset programs?",
       "topic": "computer-to-c-two-cameras",
       "path": "content/wiki/two-cameras.md",
       "kind": "guide",
-      "sha256": "c7725ee850ec91faab28a51aa2dd22ef49d3d2055beb044af96879afb8252916"
+      "sha256": "679df049d3b768392ce10aef55a915b5eba979acea57f1ef48ca502e9c0baf31"
     },
     {
       "id": "resource-994831681646fccef879b262",
-      "title": "Office conversation 445 — Why have we got three different times in one photograph?",
+      "title": "Why do we add four hours when the sign is minus?",
       "topic": "computer-to-c-two-cameras",
       "path": "content/videos/scripts/meet-umicom/445-clock-check.md",
       "kind": "guide",
-      "sha256": "c245f462ba4c152df3e524b19784621b74d07f7ff9f6491aa0921e04a8931461"
+      "sha256": "ffd9eae07c857ee9fc9aa2ca7701f98ccfc6c398b63623a01a8d3b5c0cc1b97c"
     },
     {
       "id": "resource-160648ab8ecffdca712daa55",
-      "title": "Office conversation 446 — Did the sign go up before it arrived?",
+      "title": "Are these readings four hours apart or simultaneous?",
       "topic": "computer-to-c-two-cameras",
       "path": "content/videos/scripts/meet-umicom/446-second-camera.md",
       "kind": "guide",
-      "sha256": "5d05e77621b002bd4d687e6ded2aa620c7d6e99d08983da0a5d66986aefeca96"
+      "sha256": "3897b97a183f7484f6125425b626b4fcfca062ce6ad3d2e27213eff8ad54940e"
     },
     {
       "id": "resource-6a94e7779bbbb5bd00ba5298",
-      "title": "Office conversation 447 — Why is last night’s picture in today’s folder?",
+      "title": "Where did the twentieth of December come from?",
       "topic": "computer-to-c-two-cameras",
       "path": "content/videos/scripts/meet-umicom/447-date-edge.md",
       "kind": "guide",
-      "sha256": "30c9f6d3e01313d20450c6813d33fc99c3bfea342b4f6b0b3695ddc3ca3ba302"
+      "sha256": "673f544e77828db05c01e1bd9eaaa0a7b85c7fccbb03f6611909489edb8dbc55"
     },
     {
       "id": "resource-de94e97b0c7ffe9073adcde2",
-      "title": "Office conversation 448 — Is four minutes still the right correction?",
+      "title": "Why does the return trip have a day change of minus one?",
       "topic": "computer-to-c-two-cameras",
       "path": "content/videos/scripts/meet-umicom/448-check-again.md",
       "kind": "guide",
-      "sha256": "ab36e170431ce6c82b2a80ebb62abd576c345ddbc5b27377832b19943a041325"
+      "sha256": "67c5909963228de5d620d020688b293cc8afcc2eec5463ef1aa0501805d12051"
     },
     {
       "id": "resource-a93b6e394a30112c0ab0d196",
-      "title": "Office conversation 449 — What if I don’t know which camera took it?",
+      "title": "Do plus zero and minus zero mean the same thing here?",
       "topic": "computer-to-c-two-cameras",
       "path": "content/videos/scripts/meet-umicom/449-whose-camera.md",
       "kind": "guide",
-      "sha256": "10eba704fe1a807feb65cce12c97fd3802a406a08560247ef7f9d94eb45040d7"
+      "sha256": "4f492b50260f47775ac5344de162128ad8b123d097820c2b65f21f7fe23db9b2"
     },
     {
       "id": "resource-790c348ecb3cae289780afef",
-      "title": "Office conversation 450 — Which photograph is closest to ten o’clock?",
+      "title": "What if two readings are equally close?",
       "topic": "computer-to-c-two-cameras",
       "path": "content/videos/scripts/meet-umicom/450-closest-print.md",
       "kind": "guide",
-      "sha256": "4092ecaf03808f3392db92940b05f3b418bc97f2b2be89a69cb34f90ffe3ce63"
+      "sha256": "b367f5bc0feb0649a6de8556435a2b0993c83daba862704cdb418a132fb4280a"
     },
     {
       "id": "resource-81416debd1914fbff66c7bbf",
-      "title": "Office conversation 451 — Why are these prints in the same order as before?",
+      "title": "Which of two equal readings comes first after sorting?",
       "topic": "computer-to-c-two-cameras",
       "path": "content/videos/scripts/meet-umicom/451-tray-order.md",
       "kind": "guide",
-      "sha256": "7645d1145dd81ed3fad42206ad3cbb7aa9bb86586cd8009716947632c3d4f382"
+      "sha256": "ef2cd1df25f3a19b960da0b10d4dc2d8c3aba0ac6094dddb63f040f12506aefb"
     },
     {
       "id": "resource-709d308380766c363a4bcccd",
-      "title": "Office conversation 452 — Can I have the whole list before I send the prints out?",
+      "title": "Can we catch a bad argument before printing part of the answer?",
       "topic": "computer-to-c-two-cameras",
       "path": "content/videos/scripts/meet-umicom/452-morning-proof.md",
       "kind": "guide",
-      "sha256": "a892f9eee4e99e5a22c4cd21f0a9b4ac297d136ed8aa8d21398df741c175fc7d"
+      "sha256": "5c6eceb449abbfbf7b2dab7171b7fbe2686c224dbdd1ad84645f5355ccfa11bf"
     },
     {
-      "id": "resource-cad205007b2475facc6a058e",
-      "title": "One clock at reception",
+      "id": "resource-b72b76eba964255dd66789c9",
+      "title": "Read the offset separately",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-clock-check-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-01-trace.svg",
       "kind": "image",
-      "sha256": "9eb3b2e48157c249b4e82120e745ab660423af05c3efdbb43d55d5d0bf31d2fb"
+      "sha256": "cfc4646a6f8bda6d1f1dd52c75adb43a1a159febed11d23020dc7d1b9bff1415"
     },
     {
-      "id": "resource-704846b0a0ab7b92e615a7e6",
-      "title": "Reference minus camera",
+      "id": "resource-e750141d9f63ff641bc945e2",
+      "title": "Check the sign in the arithmetic",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-clock-check-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-01-result.svg",
       "kind": "image",
-      "sha256": "fac8daad2eed5eac2a1fbe2089cc775a3ef88fd810b0580d414fe22436432121"
+      "sha256": "712a6bba3441408e78dfcaf74d362dbaa4f1856fc62cf01af241cf03ad32f2c1"
     },
     {
-      "id": "resource-001f0ef3260ded88dd938c97",
-      "title": "Check the camera letters",
+      "id": "resource-b6c43efabaa5a02edb73b3ee",
+      "title": "Choose a common reference",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-second-camera-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-02-trace.svg",
       "kind": "image",
-      "sha256": "fc83ba7849f9de0d1e489cc342c829cc0b6a43c8b92974cc6210fcdde19799e0"
+      "sha256": "ae42ec8066a651597a8037d473cdffacc38e8c6c8467a9baed54aa19312b1a9e"
     },
     {
-      "id": "resource-169ffa09b5b4e991da9a3d99",
-      "title": "Keep the original beside the copy",
+      "id": "resource-6faa98b5505ea0f06fcbcdc0",
+      "title": "Compare the differences",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-second-camera-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-02-result.svg",
       "kind": "image",
-      "sha256": "196299764de8fdc37217bfe51c631552e3f780b4a80d87ae7e44c39a649a3445"
+      "sha256": "457454887c3301f1ea1fb62ffe1ba428a49549eb65a41d5f5096804780bfafd0"
     },
     {
-      "id": "resource-44915fb320a3288c37dfd7e0",
-      "title": "Start on Thursday",
+      "id": "resource-32234798469920e73ff12933",
+      "title": "Mark the end of 19 December",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-date-edge-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-03-trace.svg",
       "kind": "image",
-      "sha256": "82159927d0c644141309ce1de68d3f6db52bdf711c67226373f40ca35ade0434"
+      "sha256": "3299944419f75520f00bd182d4e32c5fe888251264676c29660c3487aba88f03"
     },
     {
-      "id": "resource-c4fa2f79ba4c15b2c97fc33c",
-      "title": "Keep the day with the time",
+      "id": "resource-ea04a1afe371d0214c04ff18",
+      "title": "Read the date as well as the time",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-date-edge-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-03-result.svg",
       "kind": "image",
-      "sha256": "cecedcb9dc63cc1277029806389b964553b0a03583b744486a5f8d12768133a6"
+      "sha256": "03997e9fce3a50872cc0d00d8136c015bc3c7c17fcde30b6ae5a7eb821ff3d61"
     },
     {
-      "id": "resource-507e9f8643811a2f3f46e56f",
-      "title": "Cover the second reading",
+      "id": "resource-617ffeb89023ab814a196d0a",
+      "title": "Count back from midnight",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-check-again-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-04-trace.svg",
       "kind": "image",
-      "sha256": "cdf0b85ac5ab115c7f76a52b9bd8b44ce67ddf477d6823e197372d1c93c4e5b1"
+      "sha256": "292141d77ae7e5aa34d06f697cead1901db464d71458579677e97056bc5fdb55"
     },
     {
-      "id": "resource-3afba3b512f3ac9b2c90ca3d",
-      "title": "Compare the two checks",
+      "id": "resource-7182f0e61ef5898914e55cc9",
+      "title": "Check the round trip",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-check-again-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-04-result.svg",
       "kind": "image",
-      "sha256": "a3ad9b97184772bf055bf4f6483d22527b944c11fddf8b01f216488555a285fe"
+      "sha256": "001d78167f7fc34c78dbe7042f24e559869cb161866ab13116bbbc44102f2b62"
     },
     {
-      "id": "resource-110736fb00d84ca408126a51",
-      "title": "One morning, two checked cameras",
+      "id": "resource-f02b63fca8e46e7c42854a41",
+      "title": "Read two separate fields",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-whose-camera-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-05-trace.svg",
       "kind": "image",
-      "sha256": "94c66c13ea2f10230afc93646900dd5d2b9051b968611bd620369d1909e47c7b"
+      "sha256": "98d86044b7447970472fafbd20614ae8e59913320de260292c6e3752163362e4"
     },
     {
-      "id": "resource-9eb095b6121a908210d070d4",
-      "title": "Check the corrected minute",
+      "id": "resource-df7b7e78f8fe1e995ebb15b1",
+      "title": "Compare four input strings",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-whose-camera-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-05-result.svg",
       "kind": "image",
-      "sha256": "bf8bfa7cf059f86ff9fb4534599d218dd01b82ba532b03d56f1f6b1f6511968a"
+      "sha256": "c46576d3c0e5fb23ce84d7d00bf86b2a10e40cad8fb42f9c377753860a2a4170"
     },
     {
-      "id": "resource-b727646cd8bda63e149dcecd",
-      "title": "Find the distance from ten",
+      "id": "resource-5257b1273f0da5bb39ad3b8f",
+      "title": "Measure from minute 1370",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-closest-print-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-06-trace.svg",
       "kind": "image",
-      "sha256": "814cf1e7c3441ca8c8ee23282899649cc133079e90bb2cd229a557cd491767d2"
+      "sha256": "1c632be6808cbade5786d9357f78505b34b7e12f918dc58490fe968261b7d613"
     },
     {
-      "id": "resource-d83215d6fee10b39d745a760",
-      "title": "Return the original labels",
+      "id": "resource-f47f2d6cb343664e76914c01",
+      "title": "Keep both exact matches",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-closest-print-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-06-result.svg",
       "kind": "image",
-      "sha256": "516cbb32a42a4ef39bc1665f53fc48934900d26ace3f9d41b05409d644c43302"
+      "sha256": "e8586247ce931db553adac7840341feab57abeb3b718ffa909d72be0e039f43b"
     },
     {
-      "id": "resource-68dc6523c4156346a159c5b0",
-      "title": "Make room for number 3",
+      "id": "resource-25f89e981b82adb69147e6ab",
+      "title": "Insert the last reading",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-tray-order-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-07-trace.svg",
       "kind": "image",
-      "sha256": "9e9f05ffd1469c973bc4e8c92b0738e2583d736d1a429090348eb81d0899261e"
+      "sha256": "233fa8fd278a3e83c911827ad5585536e720558107aa612bed1d97340c2374b0"
     },
     {
-      "id": "resource-a3488a4747e27decfbc1d48b",
-      "title": "Follow the sleeve numbers",
+      "id": "resource-2e0cf7be97943e4cadf07c47",
+      "title": "Read the two equal keys",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-tray-order-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-07-result.svg",
       "kind": "image",
-      "sha256": "24ef3e06ed8a928505cf760825a05bafcb9d91f7fdf062316bcf464d7439e4cd"
+      "sha256": "5db56ebfe75556818560870c3ccbdb6312d25bc2595a116d2d5e3eae0ea5f269"
     },
     {
-      "id": "resource-bf8297ede76d5f88e1a4f456",
-      "title": "Check the morning list",
+      "id": "resource-b0724bdd84c70302dcaf18ae",
+      "title": "Map the arguments",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-morning-proof-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-08-trace.svg",
       "kind": "image",
-      "sha256": "22cd87b4bde4417c1ed6aa10533b9983687eccd29315e9799b55f498f838dc9d"
+      "sha256": "798db539a5780591922cb27d13e7061b8af09baaa34f4449c30a9a47fd24facb"
     },
     {
-      "id": "resource-013758a8a169c3a2a52b842b",
-      "title": "Find the photograph on line three",
+      "id": "resource-4530b025467a2c6ad0b246ad",
+      "title": "Compare the three converted readings",
       "topic": "computer-to-c-two-cameras",
-      "path": "content/assets/illustrations/office-video/shoot-morning-proof-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/offsets-08-result.svg",
       "kind": "image",
-      "sha256": "7f8b4366e716034551bf654df15d45c56cfbccebe2970ee20c4707c3d718a93e"
+      "sha256": "3cafa738a93659d8013197581e97f91922b32b4cf90d4040333a2c273c16c9ef"
     },
     {
-      "id": "resource-89d7ee6014dfadc6b05ea07a",
-      "title": "shoot.h — Keep the camera letter and original reading beside a corrected minute.",
+      "id": "resource-0fefc1b34c7d70cc9dab0ed7",
+      "title": "offset-sign.c — Find UTC by subtracting a signed offset from a local reading.",
       "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/shoot.h",
+      "path": "content/labs/native/score-series/offset-sign.c",
       "kind": "example",
-      "sha256": "6e9395c01765795a030e2ef44d4af7a3426925fd44f3be6582451ab119429be5"
+      "sha256": "e1a0124a1adde3da8327f83e6b9887655d5e370d40666ab6bc4d5cd586185200"
     },
     {
-      "id": "resource-1e5b43150529388f0f38e869",
-      "title": "shoot.c — Apply only the agreed corrections for the two cameras in the morning exercise.",
+      "id": "resource-9f76ccce513f13f64f889ee7",
+      "title": "same-instant.c — Compare two representations of the same minute on one date.",
       "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/shoot.c",
+      "path": "content/labs/native/score-series/same-instant.c",
       "kind": "example",
-      "sha256": "fb12686b6b3d6a1ea5af70307681926af6e0514516f60d72556d91608dd53d30"
+      "sha256": "523e997e74de95ba334766502d48191718ffaea101419809f3da78a5050a91c9"
     },
     {
-      "id": "resource-6c2e13906ea0eeb16487e343",
-      "title": "print-order.h — Provide a small ordered tray that keeps the input line of every photograph.",
+      "id": "resource-9318a08fd3838230148d66be",
+      "title": "offset-midnight.c — Trace the published December conversion, retaining seconds and the date change.",
       "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/print-order.h",
+      "path": "content/labs/native/score-series/offset-midnight.c",
       "kind": "example",
-      "sha256": "4866c0e316f275f711a6ff9f20bc9f81a4a33cef70e5563c5b1942ff5ee83f44"
+      "sha256": "676be687f88c4ab7b449fb109de60f1fd5c66e04703eb62e81ead448cd0869eb"
     },
     {
-      "id": "resource-06a9b7fd8f7f1ec57b1427eb",
-      "title": "print-order.c — Insert a print in corrected minute order and retain the input order on a tie.",
+      "id": "resource-b338518c8c4171accc2b2da8",
+      "title": "utc-minute.h — Represent a UTC minute and its day relative to the supplied local date.",
       "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/print-order.c",
+      "path": "content/labs/native/score-series/utc-minute.h",
       "kind": "example",
-      "sha256": "383ae2f1f1272096aacacc096bf2d6515da24623206428175ae3458dbe0b2e51"
+      "sha256": "3aad13bc4dc65ed5bcaaa19e1d377a8d8765e0a43e192ffb1dbacd0cd7e2398f"
     },
     {
-      "id": "resource-385906d816698e18ee3af782",
-      "title": "morning-shoot.txt — Four labels from one morning. Keep the two records that share a corrected minute.",
+      "id": "resource-c78589450c0bafe65b3c5def",
+      "title": "utc-minute.c — Carry or borrow a day when applying a known signed offset.",
       "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/morning-shoot.txt",
+      "path": "content/labs/native/score-series/utc-minute.c",
       "kind": "example",
-      "sha256": "88880d18503e3e792cc8780c29940866804361c5c3d86cf06adaabdfee670b4f"
+      "sha256": "6ad1462fdf00c3149607037c032deb02610fefac5e58789da4d2fbb7634aac26"
     },
     {
-      "id": "resource-265116c4b8016152a4ae7f48",
-      "title": "unmarked-camera.txt — A second list includes a camera that has no agreed correction. Keep the letter C for the refusal exercise.",
+      "id": "resource-67ec45bbec5ac1e4dab28993",
+      "title": "offset-reverse.c — Check a conversion by exchanging the two readings and reversing the offset.",
       "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/unmarked-camera.txt",
+      "path": "content/labs/native/score-series/offset-reverse.c",
       "kind": "example",
-      "sha256": "4ef6f8e49b4cc93e7297e6cd9405a1213adb1922a9afa6cbe1b4ae0fe29ac034"
+      "sha256": "6db06bd95c6384e8fb9163363ff5aa64a93fd61a424648a2c271ea11afc2bc12"
     },
     {
-      "id": "resource-92b752728a91b0c89c43b99b",
-      "title": "clock-check.c — Calculate a signed correction for each camera from a shared reading.",
+      "id": "resource-68276cd26dcffff7fc9809e3",
+      "title": "read-offset.c — Check the sign, the clock and the offset before accepting a reading.",
       "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/clock-check.c",
+      "path": "content/labs/native/score-series/read-offset.c",
       "kind": "example",
-      "sha256": "51a448e0e0376c4108e6aac69f81e8a202e97fe3f44584b7ddb5af6f15a31e6d"
+      "sha256": "85e1d2e1f4c181429db59ded324a83b2f5501136e65c92cbde0cfd11b619c5a6"
     },
     {
-      "id": "resource-fa8c0c77a516b81f71629245",
-      "title": "second-camera.c — Keep the original times and compare two working copies.",
+      "id": "resource-5b1dee12c358e0b3aa8b0edd",
+      "title": "nearest-utc.c — Keep every tied result when looking for the nearest UTC minute.",
       "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/second-camera.c",
+      "path": "content/labs/native/score-series/nearest-utc.c",
       "kind": "example",
-      "sha256": "be9373eb4dd468ab6ac47a21dc952338240d0c548b114767f6130a3e21ba8ee8"
+      "sha256": "fd893c68f8c49f2dbb72a8bd844b176382adc7ac2b95b0b4cac9932e94507ae4"
     },
     {
-      "id": "resource-4657ae8bb35dd1468dca378c",
-      "title": "date-edge.c — Keep the change of day when a corrected reading falls outside today.",
+      "id": "resource-f331695f1bea14a4ce58b71e",
+      "title": "stable-utc.c — Keep the input order of equal UTC positions during insertion sort.",
       "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/date-edge.c",
+      "path": "content/labs/native/score-series/stable-utc.c",
       "kind": "example",
-      "sha256": "2e599c482012c73f80676f189c087f44c544c20d607f7bd925b942d268c09791"
+      "sha256": "1cdd3b6f75897699a16bb3313ed440a7340776e174dc3d5446f8642920de554c"
     },
     {
-      "id": "resource-456f3d54f99e1268c9a80516",
-      "title": "check-again.c — Withhold a fixed correction when two observations disagree.",
+      "id": "resource-6763b9c529ceb86127ee83c3",
+      "title": "utc-arguments.c — Check every command-line reading before displaying a UTC comparison.",
       "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/check-again.c",
+      "path": "content/labs/native/score-series/utc-arguments.c",
       "kind": "example",
-      "sha256": "3c750fc05e7a6dc451f548acd31cc2574ce6442a536f6050bb88ac95185f85ee"
+      "sha256": "b89808e3d8d1a2182dfc1109989a3183ae529509947c9adfd85bba66c7ded25f"
     },
     {
-      "id": "resource-f4954ee318c398db7977cae1",
-      "title": "whose-camera.c — Accept a photograph only when its camera and adjusted time fit the shoot.",
+      "id": "resource-3153e9cfcde84affd99a5951",
+      "title": "minute-dial.c — Convert exactly five time characters before replacing a stored minute.",
       "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/whose-camera.c",
+      "path": "content/labs/native/score-series/minute-dial.c",
       "kind": "example",
-      "sha256": "12b9c3f9c49b9973174db9967475ed717d24e57cccb314ddd32e96434d06a6b2"
+      "sha256": "4691d6895d90b6699106379127bffc7ffa19ba0a35f18e8797cbeadff68076fd"
     },
     {
-      "id": "resource-1d1e49bf5e63dba894820bfa",
-      "title": "closest-print.c — Find the shortest distance and report both sides of an equal choice.",
+      "id": "resource-d0dd2cc9e6dd7b6bc84962dd",
+      "title": "minute-dial.h — Share one checked representation for a minute within a day.",
       "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/closest-print.c",
+      "path": "content/labs/native/score-series/minute-dial.h",
       "kind": "example",
-      "sha256": "41dbe4a83cb104fec297d1217a1e744a39bd27e7034eb9c0844ea8fb1eaa1dd1"
-    },
-    {
-      "id": "resource-e6fd6a42e0f24909e8905d9c",
-      "title": "tray-order.c — Insert one print at a time without separating a photograph from its source line.",
-      "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/tray-order.c",
-      "kind": "example",
-      "sha256": "c4426e13885d4f43a73eed7d948de1c20c1152c34890db3e4cc2cc20d0c21ebc"
-    },
-    {
-      "id": "resource-b48cd2a924fc13dadf4b470f",
-      "title": "morning-proof.c — Read a complete file before showing the ordered print list.",
-      "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/morning-proof.c",
-      "kind": "example",
-      "sha256": "5b799bb771eb70d35d95457691c757c52015356e7da220ee065ca4fd269caf5d"
-    },
-    {
-      "id": "resource-9735461105580c9e7c1b53ad",
-      "title": "row.h — Line reader",
-      "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/row.h",
-      "kind": "example",
-      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
-    },
-    {
-      "id": "resource-36235d0a672f6d9d019d0f7a",
-      "title": "row.c — Line reader",
-      "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/row.c",
-      "kind": "example",
-      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
-    },
-    {
-      "id": "resource-c5538eeae3f9b7f6130d9a72",
-      "title": "camera-time.h — Clock reader",
-      "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/camera-time.h",
-      "kind": "example",
-      "sha256": "f8976eeebbf7aee09bc4a101b97991652f8a495212b7fc2f04ee4c682faf5e33"
-    },
-    {
-      "id": "resource-4bee4e2dee8f9fe54f53cf53",
-      "title": "camera-time.c — Clock reader",
-      "topic": "computer-to-c-two-cameras",
-      "path": "labs/native/picture-records/camera-time.c",
-      "kind": "example",
-      "sha256": "b329aa4632dbf57cbeda70f504e4c94e64c5ae5c355a83ed384e5531acca5f0c"
+      "sha256": "bd4c0448a8d3f33a895d40c6f488fc8dc4a78f1eb5ad5e5f395276c41e26acdd"
     }
   ]
 }

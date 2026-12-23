@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/records/47-same-title.md
 
 PURPOSE:
-Offer all exact matches and leave the choice with the person who knows the photograph.
+Keep all positions when more than one score is equal.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,81 @@ LICENCE:
 MIT
 -->
 
+# Return every position with the same score
+
+Open `ties.csv`. Both position 1 and position 3 have a score of 72. The positions are different, so both records are valid.
+
+## 1. Save a result for each match
+
+The array `positions` has room for three integers. Each input row can contribute at most one position. The variable `used` starts at zero and advances only on a match.
+
+![Keep both matching positions. 3              72         1, 3](../../../assets/illustrations/c-workshop/score-series/record-47-trace.svg)
+
+## 2. Read `all-matches.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) and [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) and [columns.c](../../../labs/native/score-series/columns.c) · [csvfile.h](../../../labs/native/score-series/csvfile.h) and [csvfile.c](../../../labs/native/score-series/csvfile.c)
+
+Input for this exercise · [ties.csv](../../../labs/native/score-series/ties.csv) · [scores.csv](../../../labs/native/score-series/scores.csv) · [reordered.csv](../../../labs/native/score-series/reordered.csv)
+
+Save [all-matches.c](../../../labs/native/score-series/all-matches.c) in the [practice folder](index.md), or type the program below and use that filename.
+
+```c
+#include "csvfile.h"
+
+int main(int argc, char **argv)
+{
+    struct table t;
+    if (argc != 2 || load_csv(argv[1], &t))
+        return 2;
+    int positions[POSITIONS];
+    int used = 0;
+    for (int i = 0; i < t.count; ++i)
+        if (t.rows[i].score == 72)
+            positions[used++] = t.rows[i].position;
+    for (int i = 0; i < used; ++i)
+        printf("Position %d\n", positions[i]);
+    printf("Matches: %d\n", used);
+    return used == 0;
+}
+```
+
+The search loop continues after the first 72. Each match stores the original position. The second loop displays only the occupied part of the array. If the count is zero the print loop does no work.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `all-matches.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra all-matches.c bounded.c results.c columns.c csvfile.c -o all-matches.exe
+.\all-matches.exe ties.csv
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra all-matches.c bounded.c results.c columns.c csvfile.c -o all-matches
+./all-matches ties.csv
+echo $?
+```
+
+![Finish the entire search. Position 3](../../../assets/illustrations/c-workshop/score-series/record-47-result.svg)
+
+Try `scores.csv` and expect a single match. Then run with `reordered.csv`. The program should still find both matches, this time in the opposite order. The score alone cannot identify the record we want to keep.
+
+[Practice guide](../../../simple-steps/remember-a-picture.md) · [File and compiler reference](../../../wiki/picture-records.md)
+
+[Previous](46-result.md) · [Episode 163](../../../videos/scripts/meet-umicom/163-two-matches.md) · [Next](48-remember-id.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Offer all exact matches and leave the choice with the person who knows the photograph.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Show every picture with the same title
 
 The photographer took two shots of Bay 2. One shows the entrance. The other shows the loading area. Both captions say exactly the same thing. Is that a mistake?
@@ -107,3 +182,5 @@ Try `'Bay 3'`. Expect `No picture has this title`. Now change 15 to 5 in a separ
 [Previous](46-result.md) · [Next · How do I keep the right picture selected?](48-remember-id.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 163](../../../videos/scripts/meet-umicom/163-two-matches.md) · [Picture record reference](../../../wiki/picture-records.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/257-follow-the-id.md
 
 PURPOSE:
-Stage the office conversation “Did we lose picture seventeen?”
+Show how to look up the same keyword in two editions with locate-int.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does int have the same index in both tables?
+
+**Episode 257** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count from zero
+
+*Adam and Sammy look at `locate-int.c` on the office monitor.*
+
+**Adam** “Sammy, I found int at number twenty in the first table. When I went to twenty in the next table, I got something completely different.”
+
+**Sammy** “Let's put the two lists side by side. Keep your finger on int in the first table. Now find it by spelling in the second one. What's the number?”
+
+## 0:25–1:15 · Read the local order
+
+*Show [Read the local order](../../../assets/illustrations/c-workshop/score-series/lookup-16-trace.svg) on @image1. Match the spellings across the two arrays.*
+
+**Adam** “Twenty-seven. That's seven places further down. Did all the new words go in before int?”
+
+**Sammy** “In these two tables they did. Look at how the extra keywords start. On the computers we're using, the underscore comes before the lowercase letters when we compare the bytes.”
+
+**Adam** “So if I saved the number twenty and opened the other list later, I wouldn't be able to depend on getting int back.”
+
+## 1:15–2:20 · Follow the word
+
+*Show [Follow the word](../../../assets/illustrations/c-workshop/score-series/lookup-16-result.svg) on @image1. Check both subscripts before reading the elements.*
+
+**Sammy** “Exactly. That's why we've searched again using the word. What would happen if you tried the same thing with the keyword that starts with an underscore followed by Atomic?”
+
+**Adam** “I can see it in the C11 list. I can't see it in the earlier one. Does the search give me a negative number when it's missing?”
+
+**Sammy** “Look at the last return in word_index. It gives you the length of the table you searched. Compare that with the largest index you're allowed to read before you use it.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/16-follow-the-id.md) · [Previous episode](256-count-editions.md) · [Next episode](258-order-the-ids.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did we lose picture seventeen?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did we lose picture seventeen?
 
 **Episode 257** · Target 2:23 · Umicom office
@@ -94,3 +137,5 @@ Load [edition-follow-the-id-result.png](../../../assets/illustrations/office-vid
 **Sammy.** Then I need a different message. I can’t tell you a picture’s missing if I haven’t managed to open the file.
 
 [Work through the example](../../../start/computer-to-c/lookup/16-follow-the-id.md) · [Previous episode](256-count-editions.md) · [Next episode](258-order-the-ids.md) · [Opening series](index.md)
+
+-->

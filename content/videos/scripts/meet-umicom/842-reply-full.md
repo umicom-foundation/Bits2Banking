@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “If the second result is zero, check whether your comparison accepts equality.”
+**Sara** “Why use the length as a missing position?”
+
+**Sammy** “Every valid index is strictly below the length. Returning the length gives us a value that can never identify a valid element. Zero has to remain available for the first element.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the array. Search for equality with 1.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the key and selected comparison above the array. Stop the trace at the first true result or at the end of the array.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The loop runs three times. The function returns 3 and the caller reports no equal score.”
 
-**Sammy** “Here’s a question for the next step. Why check the position before using it?”
+*Next question on @image1 · Why check the position before using it?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/06-reply-full.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-receipts-c/06-reply-full.md) on screen.*
+
+[Work through the example](../../../start/visitor-receipts-c/06-reply-full.md) · [Previous episode](841-reply-conflict.md) · [Next episode](843-reply-late.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Why can a full book still answer a question?”
 
 [Work through the example](../../../start/visitor-receipts-c/06-reply-full.md) · [Previous episode](841-reply-conflict.md) · [Next episode](843-reply-late.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the second result is zero, check whether your comparison accepts equality.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/06-reply-full.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why check the position before using it?”
 -->

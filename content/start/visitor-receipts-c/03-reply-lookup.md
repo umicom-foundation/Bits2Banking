@@ -29,11 +29,15 @@ The less-than operator excludes equality. A value equal to 72 cannot satisfy bel
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/stop_visit/step-3.svg)
 
+**Will a score equal to the key qualify as below it?**
+
+Read the operator aloud. It asks for strictly less. Equality fails that comparison, so the loop continues looking for a smaller score.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `return value < key;` in `stop_visit.c`.
-3. Predict the result of this experiment. Try the three values by hand and mark the first true result.
+3. Try the three values by hand and mark the first true result.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -121,4 +125,8 @@ Add Dana’s second order with number 42 before the first lookup. Repeat the pro
 
 [Previous](02-reply-number.md) · [Next](04-reply-repeat.md) · [Course contents](index.md) · [Office conversation 839](../../videos/scripts/meet-umicom/839-reply-lookup.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Try the three values by hand and mark the first true result.
 -->

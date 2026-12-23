@@ -37,13 +37,15 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “After the edit two scores agree, but the original middle value is still available.”
+**Adam** “Where should the restoration go if I want to see it?”
+
+**Sammy** “Put it after the edit and before the first print in the loop. The copy still holds the original values. An assignment after the loop would come too late to change the lines already printed.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Before the loop add a[1] = saved; in your copy.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the number and value columns. Keep the saved row separate and mark the assignment before updating any displayed value.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “Check that you saved the row before changing its value.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/08-broken-pair.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-rows-c/08-broken-pair.md) on screen.*
+
+[Work through the example](../../../start/visitor-rows-c/08-broken-pair.md) · [Previous episode](579-ticket-edit.md) · [Next episode](581-open-list.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,12 @@ Stage the office conversation “Sara, did you send me the whole list?”
 
 [Next episode · I can see the file. Why can’t the program find it?](581-open-list.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “After the edit two scores agree, but the original middle value is still available.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/08-broken-pair.md) on screen.*
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/match-photos/07-borrow-a-card.md
 
 PURPOSE:
-Return the address of an existing card and check for a missing result.
+Check a lookup result before reading the title through a pointer.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,81 @@ LICENCE:
 MIT
 -->
 
+# Use a pointer returned by a search
+
+**How do we tell whether the pointer refers to a lesson?**
+
+## 1. Compare two searches
+
+Look up 50 and then 49 in the four-entry extract. For the first request, point to the matching structure. For the second, leave your finger off the page. What could a function return to represent that second result?
+
+![Read the pointer result. 49      NULL](../../../assets/illustrations/c-workshop/score-series/outline-key-07-trace.svg)
+
+## 2. Read `borrow-topic.c`
+
+Save these supporting files in the same folder. [topic-list.h](../../../labs/native/score-series/topic-list.h) and [topic-list.c](../../../labs/native/score-series/topic-list.c)
+
+Save [borrow-topic.c](../../../labs/native/score-series/borrow-topic.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "topic-list.h"
+#include <stdio.h>
+
+int main(void)
+{
+    const int keys[] = {50, 49};
+    for (size_t i = 0; i < 2; ++i) {
+        const struct topic *hit = by_number(&outline, keys[i]);
+        if (hit)
+            printf("%d. %s\n", hit->number, hit->title);
+        else
+            printf("%d outside this extract\n", keys[i]);
+    }
+    return 0;
+}
+```
+
+The function returns the address of a matching entry or a null pointer. The condition `if (hit)` checks the pointer before the program uses the arrow operator. The caller reads the existing structure through a pointer to const.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `borrow-topic.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra borrow-topic.c topic-list.c -o borrow-topic.exe
+.\borrow-topic.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra borrow-topic.c topic-list.c -o borrow-topic
+./borrow-topic
+echo $?
+```
+
+**Expected result**
+
+![Use the two branches. 49 outside this extract](../../../assets/illustrations/c-workshop/score-series/outline-key-07-result.svg)
+
+The program prints the title for 50. It reports 49 outside this four-entry extract.
+
+**Try it yourself.** Try lesson 41 and then 120. Check both responses against the four entries. Leave the null check in place. Which object owns the title you print when the search succeeds?
+
+[Practice guide](../../../simple-steps/match-the-sleeves.md) · [File and compiler reference](../../../wiki/match-photos.md)
+
+[Previous](06-conflicting-cards.md) · [Episode 467](../../../videos/scripts/meet-umicom/467-borrow-a-card.md) · [Next](08-album-caption.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Return the address of an existing card and check for a missing result.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Return a pointer to the matching card
 
 Printing the caption inside the search worked for the first request. Now the caller would like to see the number as well. Return a pointer to the selected card so the caller can choose what to show.
@@ -92,3 +167,5 @@ Compare your terminal with this example.
 Try 99. You should get `No card`. Then ask for 8. The first card is at position zero, but its address is a valid result. You should see `8  East entry`.
 
 [Previous](06-conflicting-cards.md) · [Next](08-album-caption.md) · [Course contents](index.md) · [Office conversation 467](../../../videos/scripts/meet-umicom/467-borrow-a-card.md)
+
+-->

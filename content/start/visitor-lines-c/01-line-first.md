@@ -29,11 +29,15 @@ The embedded newline separates two groups of text. The second group ends at the 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/line_end/step-1.svg)
 
+**Is the newline written as two characters because I can see a backslash and a letter?**
+
+In this C literal those two source characters describe one newline. Count it once when you trace this temporary binary stream. There’s no second newline after the final exclamation mark.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int ok = fputs("HI!\nBYE!", in) >= 0 &&` in `line_end.c`.
-3. Predict the result of this experiment. Count the bytes in each group without the separator.
+3. Count the bytes in each group without the separator.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -123,4 +127,8 @@ Use a new name, `two-digits.in`, and put `'0', '5'` before the line feed in the 
 
 [Previous](00-practice.md) · [Next](02-line-blank.md) · [Course contents](index.md) · [Office conversation 821](../../videos/scripts/meet-umicom/821-line-first.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Count the bytes in each group without the separator.
 -->

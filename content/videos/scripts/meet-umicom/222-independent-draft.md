@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/222-independent-draft.md
 
 PURPOSE:
-Stage the office conversation “Why did my change appear in both copies?”
+Show how to give a draft its own array with independent-results.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did copying the structure stop working?
+
+**Episode 222** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Draw the two owners
+
+*Islam and Sammy look at `independent-results.c` on the office monitor.*
+
+**Islam** “Sammy, you showed me earlier how to make a copy of a structure. I've done the same thing with the list, but when I change the draft, the original changes as well.”
+
+**Sammy** “Have a look at what was inside that first structure. We had a position and a score. What have we got inside the list this time?”
+
+## 0:25–1:15 · Compare the two allocations
+
+*Show [Compare the two allocations](../../../assets/illustrations/c-workshop/score-series/grow-22-trace.svg) on @image1. Trace the pointer in each structure to its own array.*
+
+**Islam** “The count, the capacity and a pointer. Oh, I've copied the pointer. So I've still got the same address in both of them.”
+
+**Sammy** “Exactly. Let's draw those two arrows. At the moment they'd both finish at the same array. If I want to try a different score without touching the original, what do I need?”
+
+**Islam** “Another array. Then I can copy each position and score into that one. Is that what the loop in the middle's doing?”
+
+## 1:15–2:20 · Read each first element
+
+*Show [Read each first element](../../../assets/illustrations/c-workshop/score-series/grow-22-result.svg) on @image1. Point to the unchanged original and the edited draft.*
+
+**Sammy** “Yes. First we make sure we've got the space. Then we copy the records. Now change the first score in the draft to 72 and read both first scores.”
+
+**Islam** “The original's 33 and the draft's 72. I can see why you've got two calls to release at the end now.”
+
+**Sammy** “That's important. We have two separate allocations to give back. Simply copying the first address wouldn't have given us two allocations. Follow each arrow on the screen once more before you close the program.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/22-independent-draft.md) · [Previous episode](221-proof-values.md) · [Next episode](223-two-arrivals.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did my change appear in both copies?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did my change appear in both copies?
 
 **Episode 222** · Target 2:16 · Umicom office
@@ -96,3 +139,5 @@ Load [album-independent-draft-result.png](../../../assets/illustrations/office-v
 **Sara.** Just as well. They’ve sent two more photographs and I’m not sure about the second one.
 
 [Work through the example](../../../start/computer-to-c/growing/22-independent-draft.md) · [Previous episode](221-proof-values.md) · [Next episode](223-two-arrivals.md) · [Opening series](index.md)
+
+-->

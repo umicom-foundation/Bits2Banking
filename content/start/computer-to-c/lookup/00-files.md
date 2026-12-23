@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/lookup/00-files.md
 
 PURPOSE:
-Set up the nine-picture reception guide and provide all C reader, index and search sources.
+Prepare the local search functions and the exact text inputs for the keyword exercises.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,144 @@ LICENCE:
 MIT
 -->
 
+# Prepare the files for the lookup exercises
+
+The first exercise uses the search functions from [the previous chapter](../growing/47-check-captions.md). Save the files below even if you are starting here.
+
+## 1. Choose a working folder
+
+Open PowerShell or Bash. Run `gcc --version`. If the command is missing, see [Find GCC in PowerShell](../../first-workspace/02-find-gcc.md) on Windows or check the GCC package on Linux. Start in a writable folder and use an unused name for your practice directory.
+
+**PowerShell on Windows**
+
+```powershell
+New-Item -ItemType Directory -Name c-lookup
+Set-Location -LiteralPath c-lookup
+```
+
+**Bash on Linux**
+
+```bash
+mkdir c-lookup
+cd c-lookup
+```
+
+## 2. Open the first example
+
+Main program · [missing-name.c](../../../labs/native/score-series/missing-name.c)
+
+Save these supporting files in the same folder. [call-index.h](../../../labs/native/score-series/call-index.h) and [call-index.c](../../../labs/native/score-series/call-index.c) · [name-range.h](../../../labs/native/score-series/name-range.h) and [name-range.c](../../../labs/native/score-series/name-range.c)
+
+Check that all five files are in the same folder and none has an extra `.txt` extension. The headers give the compiler the declarations. The three C files provide the program and the functions it calls. Open [Find where a missing name belongs](01-missing-position.md) for the exact commands.
+
+## 3. Keep the text files for the later exercises
+
+When a lesson names one of the files below, save it in this folder. To type it yourself, use plain text without a byte order mark. Keep the underscores, capital letters, commas and spaces exactly as shown. A final newline is fine. A second blank line would be an extra input row.
+
+### added.txt
+
+[added.txt](../../../labs/native/score-series/added.txt) · all seven C11 additions
+
+```text
+_Alignas
+_Alignof
+_Atomic
+_Generic
+_Noreturn
+_Static_assert
+_Thread_local
+```
+
+### short-words.txt
+
+[short-words.txt](../../../labs/native/score-series/short-words.txt) · the first six additions
+
+```text
+_Alignas
+_Alignof
+_Atomic
+_Generic
+_Noreturn
+_Static_assert
+```
+
+### old-word.txt
+
+[old-word.txt](../../../labs/native/score-series/old-word.txt) · one keyword from the older table
+
+```text
+_Alignas
+_Alignof
+_Bool
+_Generic
+_Noreturn
+_Static_assert
+_Thread_local
+```
+
+### twice.txt
+
+[twice.txt](../../../labs/native/score-series/twice.txt) · one word on lines 2 and 6
+
+```text
+_Alignas
+_Alignof
+_Atomic
+_Generic
+_Noreturn
+_Alignof
+_Thread_local
+```
+
+### reverse-words.txt
+
+[reverse-words.txt](../../../labs/native/score-series/reverse-words.txt) · the seven additions in reverse order
+
+```text
+_Thread_local
+_Static_assert
+_Noreturn
+_Generic
+_Atomic
+_Alignof
+_Alignas
+```
+
+### keyword-lines.txt
+
+[keyword-lines.txt](../../../labs/native/score-series/keyword-lines.txt) · reference to the numbered program
+
+```text
+float 5
+if 7
+int 3
+return 8, 12
+void 3
+```
+
+### wrong-line.txt
+
+[wrong-line.txt](../../../labs/native/score-series/wrong-line.txt) · an incorrect line for return
+
+```text
+float 5
+if 7
+int 3
+return 8, 11
+void 3
+```
+
+[File and compiler reference](../../../wiki/caption-lookup.md)
+
+[Previous](index.md) · [Next](01-missing-position.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up the nine-picture reception guide and provide all C reader, index and search sources.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Prepare your search desk
 
 If you have not installed the compiler, follow [the C tools lesson](../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md) first. Use a fresh folder so you can keep the files from earlier exercises. If you already have a folder with that name, choose another name in both commands.
@@ -815,3 +953,5 @@ enum RowResult read_row(FILE *in, struct Row *out)
 ```
 
 [Start the first example](01-missing-position.md) · [Course contents](index.md)
+
+-->

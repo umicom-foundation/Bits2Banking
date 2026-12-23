@@ -37,21 +37,35 @@ MIT
         }
 ~~~
 
-**Sammy** “The sum is 178. The mean is about 59.33.”
+**Adam** “Will the invalid entry take up one of the three spaces?”
+
+**Sammy** “Trace the jump back to the loop condition. The assignment and the increment are both below that jump. Neither runs, so the next valid answer gets the same position.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Enter 72, then x, then 73. Read each question number.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, put the proposed value beside the prompt. Advance the counter only on the path that stores the score.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The second prompt appears twice. The prompt after 73 asks for score 3.”
 
-**Sammy** “Here’s a question for the next step. When can we safely store the number?”
+**Adam** “Which prompt should I see twice?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/14-copies-left.md) on screen.*
+**Sammy** “Once the first reply is accepted the counter is one. The letter x leaves it at one. Both the refused entry and the corrected entry therefore answer the second prompt.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+Score 1 → 72     Score 2 → x     Score 2 → 73     Score 3
+~~~
+
+*Next question on @image1 · When can we safely store the number?*
+
+*Leave the [written exercise](../../../start/reading-input-c/14-copies-left.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/14-copies-left.md) · [Previous episode](569-answer-checks.md) · [Next episode](571-desk-keys.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +136,14 @@ Stage the office conversation “When can zero be a perfectly good answer?”
 
 [Work through the example](../../../start/reading-input-c/14-copies-left.md) · [Previous episode](569-answer-checks.md) · [Next episode](571-desk-keys.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The sum is 178. The mean is about 59.33.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/14-copies-left.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. When can we safely store the number?”
 -->

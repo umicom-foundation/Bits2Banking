@@ -37,21 +37,25 @@ MIT
         else if (a[mid] > key) hi = mid;
 ~~~
 
-**Sammy** “Write the seven values in increasing order and number them from zero. Keep the key 50 visible. Cross out only positions the comparison rules out.”
+**Islam** “Why can I cross out the middle as well?”
+
+**Sammy** “We’ve just read it and found it too small. Everything to its left is at most that value. The next possible answer starts one position to the right.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Cross out 20 and all smaller values.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use one row for the sorted array and another for the indices. Mark the excluded upper bound just beyond the remaining candidates.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The next interval starts at index 4.”
 
-**Sammy** “Here’s a question for the next step. Why does the other branch keep mid as a bound?”
+*Next question on @image1 · Why does the other branch keep mid as a bound?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/04-missing-place.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-index-c/04-missing-place.md) on screen.*
+
+[Work through the example](../../../start/visitor-index-c/04-missing-place.md) · [Previous episode](639-halve-list.md) · [Next episode](641-all-equal.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Where does Nora belong if she isn’t on the li
 
 [Work through the example](../../../start/visitor-index-c/04-missing-place.md) · [Previous episode](639-halve-list.md) · [Next episode](641-all-equal.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Write the seven values in increasing order and number them from zero. Keep the key 50 visible. Cross out only positions the comparison rules out.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/04-missing-place.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why does the other branch keep mid as a bound?”
 -->

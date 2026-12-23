@@ -101,6 +101,10 @@ Supply one filename.
 
 The shell now passes `three` and `scores.txt` separately. The error goes to `stderr`, the stream used for diagnostics. A return value of one reports failure to the shell. To see it immediately after running the command, enter `$LASTEXITCODE` in PowerShell or `echo $?` in Bash.
 
+**Will creating the file make the unquoted command work?**
+
+The check on `argc` comes first. With two separate words after the program name, this invocation takes the error branch. This example only displays the supplied name. It never opens the file.
+
 [Previous](01-desk-begin.md) · [Contents](index.md) · [Video script 870](../../videos/scripts/meet-umicom/870-desk-show.md) · [Next · Why is 72 a string here?](03-desk-number.md)
 
 <!-- The original description is retained with the earlier lesson below.

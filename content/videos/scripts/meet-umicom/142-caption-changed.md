@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/142-caption-changed.md
 
 PURPOSE:
-Stage the office conversation “Which title actually changed?”
+Show how to compare matching scores with changed-score.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Did a score change or just move?
+
+**Episode 142** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Match before comparing
+
+*Islam and Sammy look at `changed-score.c` on the office monitor.*
+
+**Islam** “Sammy, I’ve compared the first two lines across the screen and I can see a lot of differences. You said you only changed one score.”
+
+**Sammy** “I did. Let me show you what else I did. Look at the position numbers down the left. Now read them down the right.”
+
+## 0:25–1:15 · Pair records by position
+
+*Show [Pair records by position](../../../assets/illustrations/c-workshop/score-series/record-22-trace.svg) on @image1. Trace position one across the rows, then compare the scores.*
+
+**Islam** “One, two, three on the left. Three, one, two on the right. So if I read straight across, I’m comparing two different entries.”
+
+**Sammy** “Exactly. Start with position one again. Follow it across to the other list. You’ll have to come down a line. What was the old score and what have we got now?”
+
+**Islam** “It was 72. Now it’s 73. But I’ve also got 73 for position two. How do you know which one to look at in the program?”
+
+## 1:15–2:20 · Report the changed value
+
+*Show [Report the changed value](../../../assets/illustrations/c-workshop/score-series/record-22-result.svg) on @image1. Ask why the two other positions did not appear.*
+
+**Sammy** “We give the search the position. It gives us the index where it found that position in the second table. Only then do we look at the score there.”
+
+**Islam** “So the two indices can be different. I was using the same one on both sides. That explains why I had so many changes.”
+
+**Sammy** “Try putting the 72 back. Leave the rows where they are. We should get to the end without printing a single changed score.”
+
+[Follow the written steps](../../../start/computer-to-c/records/22-diff.md) · [Previous episode](141-row-moved.md) · [Next episode](143-missing-and-new.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which title actually changed?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which title actually changed?
 
 **Episode 142** · Target 2:27 · Umicom office
@@ -88,3 +131,5 @@ Load [compare-diff.png](../../../assets/illustrations/office-video/compare-diff.
 **Sammy.** Give it a go. Then put the capital back and see whether you’re left with just the bay correction.
 
 [Work through the example](../../../start/computer-to-c/records/22-diff.md) · [Previous episode](141-row-moved.md) · [Next episode](143-missing-and-new.md) · [Opening series](index.md)
+
+-->

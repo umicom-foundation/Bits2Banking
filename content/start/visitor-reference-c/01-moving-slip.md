@@ -28,11 +28,15 @@ struct entry { int score, index; };
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/rank_scores/step-1.svg)
 
+**Why store the original position before sorting?**
+
+Once a row moves, its current position changes. A second field travels with the score and records where it came from. That lets us put the results back in the original order.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `struct entry { int score, index; };` in `rank_scores.c`.
-3. Predict the result of this experiment. Write the pair for the last element. Predict its new position.
+3. Write the pair for the last element. Predict its new position.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -112,4 +116,8 @@ In the second array put Nura last, after Sam Lee. The second name is Sam Lee aga
 
 [Previous](00-practice.md) · [Next](02-printed-ref.md) · [Course contents](index.md) · [Office conversation 717](../../videos/scripts/meet-umicom/717-moving-slip.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Write the pair for the last element. Predict its new position.
 -->

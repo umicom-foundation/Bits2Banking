@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/512-a-space-apart.md
 
 PURPOSE:
-Stage the office conversation “Why do both captions look the same?”
+Demonstrate the lesson with outline-space.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do we show a difference that looks blank?
+
+**Episode 512** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Mark the spaces
+
+*Adam and Sammy look at `outline-space.c` on the office monitor.*
+
+**Adam** “Sammy, I read both titles out loud. They're exactly the same. Why is the program stopping at the word for?”
+
+**Sammy** “Look just before the word. I'll put a dot on the screen wherever we have a space. I'm only doing that on the diagram. Leave the strings in your editor as they are.”
+
+## 0:25–1:15 · Replace spaces with dots on paper
+
+*Show [Replace spaces with dots on paper](../../../assets/illustrations/c-workshop/score-series/text-rows-12-trace.svg) on @image1. Show the dots as a reading aid and leave ordinary spaces in the code.*
+
+**Adam** “There's a second dot in the bottom line. It's very easy to miss. Is the program counting both spaces together?”
+
+**Sammy** “It compares one byte at a time. Both strings have a space after The. Move forward one more position. In the top row we've reached the letter f. What's underneath it?”
+
+**Adam** “Another space. Now I understand why it stopped at nine. If we just printed the space I'd be looking at an empty gap again.”
+
+## 1:15–2:20 · Give the space a label
+
+*Show [Give the space a label](../../../assets/illustrations/c-workshop/score-series/text-rows-12-result.svg) on @image1. Move the highlight one position beyond the shared space.*
+
+**Sammy** “Exactly. Read the condition in the program. If that character is a space, we print a label in brackets. We've changed how we display the answer. The comparison still uses the original text.”
+
+**Adam** “What if I take out the extra space before for and put it just before Loop instead?”
+
+**Sammy** “Try it. Remember there's already one space between the words. Both lines should agree through that one. Count across to the capital L in the first string. Write down its column before you run the program.”
+
+[Follow the written steps](../../../start/computer-to-c/compare-lines/12-a-space-apart.md) · [Previous episode](511-point-to-the-column.md) · [Next episode](513-a-line-ends.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why do both captions look the same?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why do both captions look the same?
 
 **Episode 512** · Target 2:13 · Umicom office
@@ -88,3 +131,5 @@ Load [line-a-space-apart-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Look at the letters as well. Remember what happened to Lift when somebody typed an e instead of an i?
 
 [Work through the example](../../../start/computer-to-c/compare-lines/12-a-space-apart.md) · [Previous episode](511-point-to-the-column.md) · [Next episode](513-a-line-ends.md) · [Opening series](index.md)
+
+-->

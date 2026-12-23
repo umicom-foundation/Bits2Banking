@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/417-dates-missing.md
 
 PURPOSE:
-Stage the office conversation “Do I put today’s date in the empty spaces?”
+Demonstrate the lesson with unlisted-day.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why didn't the program find 31 January?
+
+**Episode 417** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Ask two questions
+
+*Islam and Sammy look at `unlisted-day.c` on the office monitor.*
+
+**Islam** “I know January has thirty-one days. Why does the program tell me it hasn't got an answer for the thirty-first?”
+
+**Sammy** “First check 2024-01-31 against the calendar. Then open calendar-checks.txt and look for that exact date. Does every possible date in the year have a row in this short file?”
+
+## 0:25–1:15 · Check validity and membership
+
+*Show [Check validity and membership](../../../assets/illustrations/c-workshop/score-series/calendar-17-trace.svg) on @image1. Check the date before reading the four saved rows.*
+
+**Islam** “No. There's a February date, an April date and a July date from 2024. The other entry is in 2026. There's no January row.”
+
+**Sammy** “valid_day checks the month and day against the year. find_day asks whether a matching record exists in this particular list. When it returns the count, there's no matching array element to display.”
+
+**Islam** “If we know the date is valid, why can't we go straight to the position the search returned?”
+
+## 1:15–2:20 · Read the two replies
+
+*Show [Read the two replies](../../../assets/illustrations/c-workshop/score-series/calendar-17-result.svg) on @image1. Point to the separate answer for each question.*
+
+**Sammy** “Count the entries and write the index of the last one next to the count. Which of those numbers would take us one position past the last entry?”
+
+**Islam** “The count would. I'll check that first and show a message if the search didn't find anything.”
+
+**Sammy** “Use the February leap day as the key. It is valid and present. Now put the January date back and add 2024-01-31,31 to a separate copy of the input file. Point the reader at the copy and compare the results.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/17-dates-missing.md) · [Previous episode](416-dates-beside-names.md) · [Next episode](418-no-such-page.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Do I put today’s date in the empty spaces?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Do I put today’s date in the empty spaces?
 
 **Episode 417** · Target 2:08 · Umicom office
@@ -88,3 +131,5 @@ Load [date-dates-missing-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Exactly. Bring that little sheet over and we’ll see where it belongs.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/17-dates-missing.md) · [Previous episode](416-dates-beside-names.md) · [Next episode](418-no-such-page.md) · [Opening series](index.md)
+
+-->

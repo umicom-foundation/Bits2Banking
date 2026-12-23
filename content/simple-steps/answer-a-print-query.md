@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/simple-steps/answer-a-print-query.md
 
 PURPOSE:
-Practise distinguishing a rejected file, an empty search and a changed page in two editions.
+Practise the checks taught in missing-word.c with the same input and terminal commands.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,63 @@ LICENCE:
 MIT
 -->
 
+# Correct one repeated keyword and check the whole file
+
+Use the supplied copies of the C11 additions. Both files have seven lines. Only one lists seven different words.
+
+## 1. Compare the first six lines
+
+Main program · [missing-word.c](../labs/native/score-series/missing-word.c)
+
+Save these supporting files in the same folder. [c-words.h](../labs/native/score-series/c-words.h) and [c-words.c](../labs/native/score-series/c-words.c) · [bounded.h](../labs/native/score-series/bounded.h) and [bounded.c](../labs/native/score-series/bounded.c) · [additions.h](../labs/native/score-series/additions.h) and [additions.c](../labs/native/score-series/additions.c)
+
+Input for this exercise · [twice.txt](../labs/native/score-series/twice.txt) · [added.txt](../labs/native/score-series/added.txt)
+
+Open the two text files side by side. The words must be in the same order for this comparison. Look for `_Alignof` on lines 2 and 6 of `twice.txt`. Read line 6 of `added.txt`.
+
+## 2. Check the original
+
+Stop after a compiler error. The first run below should report a duplicate and return 1. The second checks the reference file and should return 0.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra missing-word.c c-words.c bounded.c additions.c -o missing-word.exe
+.\missing-word.exe twice.txt
+$LASTEXITCODE
+.\missing-word.exe added.txt
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra missing-word.c c-words.c bounded.c additions.c -o missing-word
+./missing-word twice.txt
+echo $?
+./missing-word added.txt
+echo $?
+```
+
+## 3. Save a separate correction
+
+1. Open `twice.txt` in your editor. Use **Save As** and choose a new file named `corrected.txt`.
+2. On line 6 type `_Static_assert` in place of `_Alignof`. Save the file as plain text with no byte order mark.
+3. In PowerShell type `.\missing-word.exe corrected.txt`. In Bash type `./missing-word corrected.txt`.
+
+![Read before editing](../assets/illustrations/c-workshop/score-series/lookup-24-result.svg)
+
+If the program returns 2, check that `added.txt` is available in the working folder, and check the spelling, line count and filename extension of the corrected copy. Extra spaces count as part of a word.
+
+[Worked lesson](../start/computer-to-c/lookup/24-check-the-labels.md) · [Episode 264](../videos/scripts/meet-umicom/264-check-the-labels.md) · [String and keyword lessons](../start/computer-to-c/lookup/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Practise distinguishing a rejected file, an empty search and a changed page in two editions.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Answer the printer’s next question
 
 The printer wants to know which page numbers need changing in a caption index. Keep the heading on each reply. A picture can move to another heading and still appear in the guide.
@@ -64,3 +121,5 @@ Look up West door. Write down the ID and both page numbers. The reply should sho
 [Review the three kinds of search](three-caption-requests.md) · [Return to the course](../start/computer-to-c/lookup/index.md)
 
 [Next exercise · Print the page numbers](../start/computer-to-c/lookup/28-printed-index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/446-second-camera.md
 
 PURPOSE:
-Stage the office conversation “Did the sign go up before it arrived?”
+Demonstrate the lesson with same-instant.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Are these readings four hours apart or simultaneous?
+
+**Episode 446** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Find the reference clock
+
+*Adam and Sammy look at `same-instant.c` on the office monitor.*
+
+**Adam** “I have one line ending in a Z and another ending in minus four hours. How do I tell whether they refer to the same time?”
+
+**Sammy** “Place eighteen fifty with an offset of minus four hours beside twenty-two fifty Z. The letter Z tells us the second reading is already in UTC. Both readings here belong to the same date and have zero seconds. Convert only the first one.”
+
+## 0:25–1:15 · Choose a common reference
+
+*Show [Choose a common reference](../../../assets/illustrations/c-workshop/score-series/offsets-02-trace.svg) on @image1. Circle the Z, then trace the correction on the other line.*
+
+**Adam** “So one clock reads four hours earlier, but that doesn't tell me how much time has actually passed between the two readings.”
+
+**Sammy** “The first subtraction compares the numbers on the two clocks. The second applies the signed offset before subtracting the reference reading. The corrected difference is measured in minutes. Zero means the two readings agree at that precision.”
+
+**Adam** “What happens if I change both of them by four hours just to be consistent?”
+
+## 1:15–2:20 · Compare the differences
+
+*Show [Compare the differences](../../../assets/illustrations/c-workshop/score-series/offsets-02-result.svg) on @image1. Cover the second result until the calculation is complete.*
+
+**Sammy** “Try it on paper. Add four to each number. Does the distance between them get any smaller? Think about which reading already uses our reference clock.”
+
+**Adam** “The distance stays the same. I'd be changing the reference as well. I only need to correct the local reading.”
+
+**Sammy** “Change the reference minute from fifty to fifty-one, save the file and compile again. The corrected difference should be minus one. Which reading is now a minute earlier? Restore the original value afterwards.”
+
+[Follow the written steps](../../../start/computer-to-c/two-cameras/02-second-camera.md) · [Previous episode](445-clock-check.md) · [Next episode](447-date-edge.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did the sign go up before it arrived?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did the sign go up before it arrived?
 
 **Episode 446** · Target 2:17 · Umicom office
@@ -92,3 +135,5 @@ Load [shoot-second-camera-result.png](../../../assets/illustrations/office-video
 **Sara.** Two minutes between the corrected readings. All right, I’ll put the two times underneath and let you explain the drilling.
 
 [Work through the example](../../../start/computer-to-c/two-cameras/02-second-camera.md) · [Previous episode](445-clock-check.md) · [Next episode](447-date-edge.md) · [Opening series](index.md)
+
+-->

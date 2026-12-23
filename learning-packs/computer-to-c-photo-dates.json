@@ -2,10 +2,10 @@
   "schema": "umicom.learning.pack",
   "version": 1,
   "id": "bits2banking.computer-to-c-photo-dates",
-  "title": "Finding photographs by date in C",
+  "title": "Read and compare calendar dates in C",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 2,
+  "revision": 3,
   "compatibility": {
     "minimum": [
       0,
@@ -21,11 +21,11 @@
   "resources": [
     {
       "id": "resource-9eec0fc37b17211f62030943",
-      "title": "Finding photographs by date in C",
+      "title": "Read and compare calendar dates in C",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/index.md",
       "kind": "guide",
-      "sha256": "3654ea92cd15a17587526deaa6a2a02e0fd18192aa1123db2794931d5fa78f5e"
+      "sha256": "dce914162444b547c16ae20f7812d621885cceabfb7de4b48bfaf16934d01555"
     },
     {
       "id": "resource-62016e1f58c0e4a04252be24",
@@ -53,1515 +53,1435 @@
     },
     {
       "id": "resource-a318dfd7ca55a44b8754e813",
-      "title": "Set up the photograph date examples",
+      "title": "Prepare the files for the calendar exercises",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/00-files.md",
       "kind": "lesson",
-      "sha256": "13ae57a9965bb60371a79c834086bb554dc8c83110a7fe14745aff4b5371b68d"
+      "sha256": "3a43f05e6f13f03cb238535ea22e3603c1f55ffbc76fcd48889da52c7b0a8aa7"
     },
     {
       "id": "resource-aa0c8af6e6045d2970e07c54",
-      "title": "Read a date on a photograph",
+      "title": "Read the year, month and day",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/01-envelope-date.md",
       "kind": "lesson",
-      "sha256": "f23cadb7b93b60ba7daa0f6d6dda03be55600dcaba383b4201f9afbaa16ed0b4"
+      "sha256": "99800c522dbd417dc4f88649aaeb5d617f4dc17090522b5695e11153e0915717"
     },
     {
       "id": "resource-cc4290a01df3f509f95526a8",
-      "title": "Keep a photo number with its date",
+      "title": "Keep the three fields in one structure",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/02-photo-fields.md",
       "kind": "lesson",
-      "sha256": "a79e8ec954c31a7e10961dfcce09b8b22feea61eae3d995a61cfed80f908c79b"
+      "sha256": "56dbb898d9aee855c503bb37a7efe653011f38d3fc3105ee4ec051deb8173273"
     },
     {
       "id": "resource-4ba41fffe0bd0a9cd43792d3",
-      "title": "Print a month and a day in two places",
+      "title": "Print a date with leading zeros",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/03-date-width.md",
       "kind": "lesson",
-      "sha256": "7b2d91eb01c8178f22d717ba6de3e28ff6a6783a636db88ff88a01cd53ee9b82"
+      "sha256": "4380ee842ece1d2315b30f29f1e43579f689d9a0eba2cd04eda9d8c3fb3ce656"
     },
     {
       "id": "resource-d9e9fca574599142c2df57fd",
-      "title": "Compare dates written as text",
+      "title": "Compare two dates as text",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/04-october-first.md",
       "kind": "lesson",
-      "sha256": "6bf72804beba17eda7f04f7d3645cbfb47d811d2a74f8939777780ad004453ff"
+      "sha256": "07dec8370ce27914203ec8e7495050e6a59d0d04c58ee4a9f7223c6a555191b3"
     },
     {
       "id": "resource-2e65e76e7ddca4d8d5928f27",
-      "title": "Look up the last day of a month",
+      "title": "Check the last day of a month",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/05-last-day.md",
       "kind": "lesson",
-      "sha256": "bedb3ebe04a1635adc84f3887eddb0e76481ce1ad916f081135abad81c98df03"
+      "sha256": "1062dd31c282a013c78c35f4da2b0ce66d7228416174aabf5b68ff61ca5435f3"
     },
     {
       "id": "resource-e128e47a2b2b00728f913fc7",
-      "title": "Decide whether February has an extra day",
+      "title": "Work out the length of February",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/06-leap-day.md",
       "kind": "lesson",
-      "sha256": "d8ad0c813a766ee28453480b8885b8a516e779d6d84acefd4cf3ee4785955565"
+      "sha256": "e88b1de77efa8019e62716592d81a1228c7796f942a15d86ee4432aa097ac038"
     },
     {
       "id": "resource-e51f4989583ce06d3edeaa05",
-      "title": "Check the outline of a date",
+      "title": "Check the layout before reading the digits",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/07-ten-characters.md",
       "kind": "lesson",
-      "sha256": "29915cf65f881fc36cacf5a2b0833cb5a144e3e0d279c21059d1de098fbea069"
+      "sha256": "e47e92e92f7861664270df8f5196f784392aeccee6a4762a2ac68776fe16b294"
     },
     {
       "id": "resource-36c95e51e04fefdd5f321104",
-      "title": "Read a small decimal field",
+      "title": "Convert two digits to a number",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/08-read-the-digits.md",
       "kind": "lesson",
-      "sha256": "6f4b82297f3559d0fae0c399c2130ee899767f03edfb3f8de322b0a94a4b06cf"
+      "sha256": "5c0ec32f24f6d19ddb324b851e2958f79d59ae40123d90a01ba665ed474c05ed"
     },
     {
       "id": "resource-cde79f67df6767613f940eaf",
-      "title": "Keep the last date until a correction is valid",
+      "title": "Keep the last valid date",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/09-keep-the-good-date.md",
       "kind": "lesson",
-      "sha256": "59bc6c8124ceffeecc25031b25f46089f6dea73ac5a41fff05d2fd59cfb9bbbd"
+      "sha256": "fca46b0e892c78868ad70fb9ec70d863b5dd6340f820e355374870d8e1b0dd52"
     },
     {
       "id": "resource-b2c1bcc8ddfb42dd333d071d",
-      "title": "Check the boundaries of a calendar",
+      "title": "Check the date reader with six cases",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/10-calendar-cases.md",
       "kind": "lesson",
-      "sha256": "c568f49fa8b4d9a640788818e75c78ebdd651c5beb6065b05d5fccd378a05639"
+      "sha256": "1f4f4e4b56aa586fd6fdeb8d34bfa85a2dac3c30ad71a165e816dcb58f010469"
     },
     {
       "id": "resource-61e33423436b026d25862651",
-      "title": "Compare the year, month and day in order",
+      "title": "Compare years before months and days",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/11-which-print-first.md",
       "kind": "lesson",
-      "sha256": "3f6ee044669d97d35a835a1c04c49548fab79242681777b4e18a8b1757528ba3"
+      "sha256": "9f1eb30ba19b75237a6f6fd8508d20cf069df219afaa14261a0e3474424adf99"
     },
     {
       "id": "resource-b6648e352e4730aca115b5ee",
-      "title": "Separate the photo number from its date",
+      "title": "Separate a date from its day number",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/12-separate-the-number.md",
       "kind": "lesson",
-      "sha256": "4f89fdda2f89d03e1faebefc78d0ff08d1611f2bfd0c0c1c5deed1bbdef9f873"
+      "sha256": "6cc0072feac5318325b463cda49c49a3df10df4b3909375c88cd055df28b1825"
     },
     {
       "id": "resource-fd4374771e0775a73e38b76c",
-      "title": "Tell a repeated number from a shared date",
+      "title": "Read a date and an expected day number",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/13-one-note-per-print.md",
       "kind": "lesson",
-      "sha256": "c3ae8899eaca7642654c82dc5470e6f82f3fd8de64e109e4aafc93e37b07bb54"
+      "sha256": "ee63188bd0f03bd90d8ce0b31d5102c260d75df07c0056deeca8bc97325c266a"
     },
     {
       "id": "resource-8af97b997d190e708ebbed07",
-      "title": "Load a page of photo dates",
+      "title": "Read four calendar records from a file",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/14-read-the-insert.md",
       "kind": "lesson",
-      "sha256": "549bb3e1a9c3e68c6469d8dc261b6870b4757c1ea60a5bf214d6599d9a035684"
+      "sha256": "9ceb04b382b2079dd1d7c62758565374bb91fcf9f9bb50b36352976d65f8e63a"
     },
     {
       "id": "resource-c489ec0f9a3ac73ea9375296",
-      "title": "Find a bad line without losing the current list",
+      "title": "Reject a duplicate date without losing a valid list",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/15-refuse-the-copy.md",
       "kind": "lesson",
-      "sha256": "05591b354802023d7ceb63b59b1dfe92119692a2a203232661ac0f688ce38dc1"
+      "sha256": "313fee0c3d7f15fe812699f59ba9a4b6b735ef6c55a5f9c6d9aa103f2c19e63a"
     },
     {
       "id": "resource-15db38d8030f736077fef918",
-      "title": "Look up the date of each picture with a shared caption",
+      "title": "Look up the expected value for a date",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/16-dates-beside-names.md",
       "kind": "lesson",
-      "sha256": "f4cd786581e642f8421636d8a71fa47dec03a87bda46c154dfe8db08f688db1b"
+      "sha256": "720fb808cd6f4292112b86b9ed49cc8c9445900c6652ebbcdd9ea4831b59d846"
     },
     {
       "id": "resource-dddd930d3c6053db2b26e314",
-      "title": "List photographs that still need dates",
+      "title": "Recognise a valid date missing from the list",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/17-dates-missing.md",
       "kind": "lesson",
-      "sha256": "191268f67e2473697fb2f7ecb12e6e930591f5fbc28b31fef7e1ecd428f7be1a"
+      "sha256": "50199c90976d2d4f60fc9fbce258853b2db7d02e26c6dcd64ca76cdd21c6a30d"
     },
     {
       "id": "resource-6a1c40c03dd9e68c5e82947f",
-      "title": "Find a date note that has no page",
+      "title": "Report the row that stopped a file load",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/18-no-such-page.md",
       "kind": "lesson",
-      "sha256": "6e9157aec7ea92677618b3384e9dc52605e2a561c33db10209755d47a3482017"
+      "sha256": "2bbeceaa19c726bc96599c3706e379b5e50a659ebdbc5ef33213a96a3441c79b"
     },
     {
       "id": "resource-ca9640116b151b80e921a9a6",
-      "title": "Find every picture from one day",
+      "title": "Select every record in a year",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/19-one-visit.md",
       "kind": "lesson",
-      "sha256": "b5e68588fd1cf2637991c56c1f126d63e62ec342a18a0f0070a623f4dea5ad62"
+      "sha256": "6382ee94ff7214c30a16717f11116fc2588f7d925b29a481985d387c2dd1517b"
     },
     {
       "id": "resource-47336238326c6fbd7cdfcce4",
-      "title": "Include both ends of a date range",
+      "title": "Include the first and last dates of a range",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/20-include-both-days.md",
       "kind": "lesson",
-      "sha256": "c4d5f30e75699d5c0a53725a142ecb0511a2367be3ae26749e4637c1790d1cb4"
+      "sha256": "f2dd55078521069f9cb51c7eca5657977d0a8c2c9b377a2560edf79ae18fa8de"
     },
     {
       "id": "resource-1502b11549aff7f786de5abe",
-      "title": "Return every picture on the latest date",
+      "title": "Find the latest date in one pass",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/21-latest-visit.md",
       "kind": "lesson",
-      "sha256": "ec17bdd89ad038e8d0ecf6c964744f99aefbb1ea50c64adbaa24fc12c6c25e23"
+      "sha256": "c84d251c66a4d442563342a3139129062b7f210eaff6ded89f1cf424da9b05d4"
     },
     {
       "id": "resource-ff9b4257c3e1b78c2f3387ed",
-      "title": "Put a copy of the notes in date order",
+      "title": "Sort a copy of the calendar records",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/22-date-order-copy.md",
       "kind": "lesson",
-      "sha256": "59430f2f9c4b302c272b95790bed2fb79a09cc245bc20ef5eb5ebd9b126c29af"
+      "sha256": "6e54cad41227d7ece92441caafa3e3ba3ca2a9131af03a922e8fefe6bef8a309"
     },
     {
       "id": "resource-e74c501a8f3d014c83cea71a",
-      "title": "Ask for a date at the keyboard",
+      "title": "Enter a complete date at the keyboard",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/23-ask-for-a-day.md",
       "kind": "lesson",
-      "sha256": "e4e72f0f5d6477e48e35cee1e770524ff77564ea09d3e7a171571e2c72b4b7a4"
+      "sha256": "1b6e625dcc6145b13601f4f5e9759ff497d7456e4ab51a65193e62463378db21"
     },
     {
       "id": "resource-d8f537ae3252a89db9bbc905",
-      "title": "Open the right guide pages from a date",
+      "title": "Look up several dates in one run",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/24-visit-viewer.md",
       "kind": "lesson",
-      "sha256": "6a720f8e3d55118a869da11e1869ee3aca0a40f7297d71bbf5a4a1249239b6e6"
+      "sha256": "0790552b4b6031808b294f33cad2b19b179d4f787baa4e5029324332c10d3b7d"
     },
     {
       "id": "resource-d04a188ac823b5543f29ef07",
-      "title": "Look up two dated prints without losing the first",
+      "title": "Keep the year with the day number",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/25-compare-prints.md",
       "kind": "lesson",
-      "sha256": "61d28fa57f6c22f197676f0426f378a5d817ffe5ae7658d78ca4e7d4439813d3"
+      "sha256": "79bb6f77a5a045e9bac94fed2532978987c3057db0573b5f90ebef4e068efc9f"
     },
     {
       "id": "resource-2af4a88092c04a685aa3bb39",
-      "title": "Count day changes between two dates",
+      "title": "Count elapsed days and included dates",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/26-count-midnights.md",
       "kind": "lesson",
-      "sha256": "0296dca5739665e3801c358987e797a840fd7db47bf8ac8e958cea30be2c90f9"
+      "sha256": "fbf9107a6960f145fb395e1063305b1c9f6cc716b2ab1db5f7b89d5f19d79e7a"
     },
     {
       "id": "resource-738e39705a3b6c7723ccb0d0",
-      "title": "Give each day a number within the year",
+      "title": "Calculate the day of the year",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/27-days-since-january.md",
       "kind": "lesson",
-      "sha256": "5993fd168aa0b576de597ffa3c8f1b4861bede6b6bf36407eeef4911d697d9bb"
+      "sha256": "9c98b10f4c6c02bd3d694948c166d769f3b0ce91ff8381f9cc4b28e3cf322a68"
     },
     {
       "id": "resource-f8c10dbab7b2fe47d45f6651",
-      "title": "Compare dates in different years",
+      "title": "Count days across the end of a year",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/28-across-new-year.md",
       "kind": "lesson",
-      "sha256": "a526d60906be3385dec3de54f494d4752a5e8afaf568e2555868d936720f84f1"
+      "sha256": "946b6afa3b25a26bff55f9f515c96a214b23ecd73fdd4bee0ed077bc838182ac"
     },
     {
       "id": "resource-14bc17fad3ad2d54a60b28ab",
-      "title": "Check a calendar calculation against known gaps",
+      "title": "Check the results in both directions",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/29-check-the-gap.md",
       "kind": "lesson",
-      "sha256": "b13578a5d26b6724dac6759d44586fa9f285cf2364392abbd5702a8121596992"
+      "sha256": "7ef4f6c970c36a249de0ffaade98b908286cb8fcf937b9fcfbfb9e0907fbe1db"
     },
     {
       "id": "resource-c6eadfce1f5d0bfcd76d06a3",
-      "title": "Count dated photographs for a caption",
+      "title": "Supply the two dates on the command line",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/30-choose-a-pair.md",
       "kind": "lesson",
-      "sha256": "b2e0642e848bb284885f4e5b9b661ec84584062fda91a0a3d5a8738c4241785c"
+      "sha256": "0cffaba39d3131e30d40117a18cc71923d976de222bbee95ae00fd672958dd68"
     },
     {
       "id": "resource-d2bbc4a99ff793e87a59d598",
-      "title": "Check the numbers, pages and dates together",
+      "title": "Find a wrong day number in a valid file",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/31-proof-the-pair.md",
       "kind": "lesson",
-      "sha256": "ae3446e2e28419d63424328aab573a35466659acb730e72e89601c20752b2f02"
+      "sha256": "1ac7a4ff689550ca7839f448a290fc297b36782ee0be308501b072ae48969600"
     },
     {
       "id": "resource-0d4fd6878e7f3ef66ddb5b98",
-      "title": "Prepare a two-picture comparison from the keyboard",
+      "title": "Verify a date file and compare two entries",
       "topic": "computer-to-c-photo-dates",
       "path": "content/start/computer-to-c/photo-dates/32-entrance-proof.md",
       "kind": "lesson",
-      "sha256": "ad64006499c7ccdf41e0525472160f334f32ac324d158bf4cc7a925c1b16fb88"
+      "sha256": "180e7e5e14eca19a767df0422705c28142a8587fa62e91a2b6851d8db6d49127"
     },
     {
       "id": "resource-8c566f2e8e6556f9e270023a",
-      "title": "Prepare a print request",
+      "title": "Verify a date file and calculate elapsed days",
       "topic": "computer-to-c-photo-dates",
       "path": "content/simple-steps/print-a-visit.md",
       "kind": "guide",
-      "sha256": "050c6d6f1f65f6a071eb5cc13df1c27978739809a6d0355f9576a3073b9064ed"
+      "sha256": "4b54b6e9dac1eba297bd5da726b8e301fa76be1bc23551257600cdc3f545086c"
     },
     {
       "id": "resource-53e24c764749ec444c04653a",
-      "title": "Photo dates and print requests",
+      "title": "Which files do I need for the calendar programs?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/wiki/photo-dates.md",
       "kind": "guide",
-      "sha256": "28f6224d0884214fd36e46c05233638001c6bc60760b2d5a65ad1738d0746cdc"
+      "sha256": "b8cc298d0cba22f920e529b16d160064807855174a74f4e87d87726f5085968e"
     },
     {
       "id": "resource-3e6d8a13c0b04325ac71dfe2",
-      "title": "Office conversation 401 — Sammy, is that March or April?",
+      "title": "Does 07 mean the month or the day?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/401-envelope-date.md",
       "kind": "guide",
-      "sha256": "32ee88c18ce02a63c5c2bd1674d108b5fe7d62a3fe4b5e6e89307be7115d3596"
+      "sha256": "db3c49501d1d07374a99ebaf3f1673fd6c499e4d86ab35f12d63b86433fd33b2"
     },
     {
       "id": "resource-59047fe04d3c23d0b1eb42b2",
-      "title": "Office conversation 402 — Can we keep the number and the date together?",
+      "title": "Can I pass a complete date to a function?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/402-photo-fields.md",
       "kind": "guide",
-      "sha256": "382c8c553b8e19bc1b1dcce77c82f73d4c2df02f3db48a86382611c1f750288a"
+      "sha256": "cc65bb8b7e355a4edb5de582e24c629c3a410978c12594aef41d1685aacb177e"
     },
     {
       "id": "resource-c1f2b7d155bda3ad679fb3b4",
-      "title": "Office conversation 403 — Where did the zero go?",
+      "title": "How do I keep the date ten characters wide?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/403-date-width.md",
       "kind": "guide",
-      "sha256": "7f2c6dab4c8a6ea2e0b05ca12052c6392684a5485ee7b6548ade6632fe6ddcfd"
+      "sha256": "c296c697023b7929832acb8c5778925e2dadcc72c0c75fe4ba82ba0d9145ea59"
     },
     {
       "id": "resource-68e127a108999a5447c48d55",
-      "title": "Office conversation 404 — Why did October come before April?",
+      "title": "Why does December come before July on this list?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/404-october-first.md",
       "kind": "guide",
-      "sha256": "75bd35390635e6eb04b0d148ff67687f4217d91eaed6c3e04e1bbfda8f1462eb"
+      "sha256": "2c55fceea1760c39169c310c4ed01567af61895c6b4b1d2e66b52cd22c725f44"
     },
     {
       "id": "resource-05abdcbd9686c478df40bbf9",
-      "title": "Office conversation 405 — Can the camera have taken that on 31 April?",
+      "title": "How does the program know when a month ends?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/405-last-day.md",
       "kind": "guide",
-      "sha256": "764c79f8ea90fbbfce6a03e90ba7c725261f715daf13220ba5742b14b2311a55"
+      "sha256": "fc88e4987352464833f8ab43a2921bce4e94794bd1044abca9efa04c0f3dc9c4"
     },
     {
       "id": "resource-df53b8fe9348165b1b85632c",
-      "title": "Office conversation 406 — Why was there a 29 February in that diary?",
+      "title": "Why did 2000 have a leap day but 1900 didn't?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/406-leap-day.md",
       "kind": "guide",
-      "sha256": "d1b8c98f255d7530b8c0c905ecd6b6c661feda3e87d893b57a5dedea6bac8fa9"
+      "sha256": "6c2ebd72d1f783200250b304d9aa3a5698fea632c45cdd3cab54adb8f5aca58a"
     },
     {
       "id": "resource-c53b725beda0f7b13284afd4",
-      "title": "Office conversation 407 — Would you accept a date with a letter in it?",
+      "title": "Can a ten-character date still be wrong?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/407-ten-characters.md",
       "kind": "guide",
-      "sha256": "04e2efbc821a16def9e3563c093a076a60493d6d249fef12870cc377b6a344be"
+      "sha256": "fd245dde1226e156f30c2d143cc9ee746e3b5af2a8d093423c7279bece80ff54"
     },
     {
       "id": "resource-cee585395ce3c2ea4eaec32d",
-      "title": "Office conversation 408 — How do the two digits become thirty one?",
+      "title": "How do the characters zero and seven become 7?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/408-read-the-digits.md",
       "kind": "guide",
-      "sha256": "39d47e478fdfb01374b025fa797309a6c2d4b57037e3c02bf086c03f39f44e52"
+      "sha256": "2820f14fef03410f03419b2f5d2310b33ce32baf6b8845d076b80713f4132303"
     },
     {
       "id": "resource-733105622ff3601aaddbf7ab",
-      "title": "Office conversation 409 — Did that mistake change the date we saved?",
+      "title": "What happens to my date when a correction fails?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/409-keep-the-good-date.md",
       "kind": "guide",
-      "sha256": "612adc1cc206e5c739da588dac36ae032eea5eb7a951012e4f4d0c800edf8d78"
+      "sha256": "2791a47f242836c18c1baa1d307bf35622adbedbf7f8ba617a11898122fdfb70"
     },
     {
       "id": "resource-15c96d64e3ee8556c4cfbdca",
-      "title": "Office conversation 410 — How would we catch a mistake that only happens in February?",
+      "title": "How can I check the reader without typing every date again?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/410-calendar-cases.md",
       "kind": "guide",
-      "sha256": "79ef8e2016b3f22435c1164199a8545afb8017541aae0b5372531b7df8d3ce5a"
+      "sha256": "aaa4c20ecd88642fe0f8c2a5198e0b0d71cf7d62bc0cc80ab0d36579f76a029d"
     },
     {
       "id": "resource-83b206b30309d0d64d7f8c7b",
-      "title": "Office conversation 411 — Which East entry picture came first?",
+      "title": "Is February always earlier than July?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/411-which-print-first.md",
       "kind": "guide",
-      "sha256": "7462d2403fae8d0e2a2a42d138279a88e16b17bc9f9a4b40d273f1263883dadf"
+      "sha256": "bbabd3e997810c5dbb80cb2e783447418bdd90385cba93815eefd964396bf635"
     },
     {
       "id": "resource-f48b704863f72ff30846f9ee",
-      "title": "Office conversation 412 — What if the photograph number has three digits?",
+      "title": "What does 186 mean after the comma?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/412-separate-the-number.md",
       "kind": "guide",
-      "sha256": "7d7228942fb158a16ff07d10d3fe9167cb5acbf9a9e276dfc61908ba07a7b2a8"
+      "sha256": "8f7f194dbf13e8a9bdfc7e885878fd81781561b49b68076bc2bc2545a684b108"
     },
     {
       "id": "resource-6a1990d52677709c54b6acbb",
-      "title": "Office conversation 413 — Two dates for photo eight. Which one do we keep?",
+      "title": "Can a number be in range and still be wrong?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/413-one-note-per-print.md",
       "kind": "guide",
-      "sha256": "84625735639a21a88ef70455490c3eb9d64f5b084ce4d39ba66eb8f664e98a0e"
+      "sha256": "28ead94327f8eaf74ddbbbff7084cdac6d84b75ba55ea854c005351114f20754"
     },
     {
       "id": "resource-ce4c6bc57f2360d41f5f7b59",
-      "title": "Office conversation 414 — How do we read the dates from the file?",
+      "title": "Where does each line go when I open the file?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/414-read-the-insert.md",
       "kind": "guide",
-      "sha256": "3e0ba5d1ec448c9dcc07a05080fa2a1682e2de11c3f0c6ce2e209c5a850ba24d"
+      "sha256": "21727a0e75bf2589d64676de03abb5308b50db7df147e74d67fdb59b0d25aed5"
     },
     {
       "id": "resource-a0e2beff099fb5ccc526ef76",
-      "title": "Office conversation 415 — Did the first two lines sneak through?",
+      "title": "What if the last line repeats the first one?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/415-refuse-the-copy.md",
       "kind": "guide",
-      "sha256": "ea9f8cb4ef1a4c4777b8b73616b84303d45d24c99d015ca17d851e5aa866744d"
+      "sha256": "f983fad3cc00e64243bbb07fb657289af7eb5c64203c3818ecfebedb9e106354"
     },
     {
       "id": "resource-04af2534cb11086b6c8bc2df",
-      "title": "Office conversation 416 — Could you put the date beside East entry?",
+      "title": "How do I find the entry for leap day?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/416-dates-beside-names.md",
       "kind": "guide",
-      "sha256": "ea724cc281ddbefc0bb897f5588ad95857dabf981ae313dbaf32c44387b5cee5"
+      "sha256": "51b784213a567f6e5550e05bd18ce8c3cdf0049b0367dc27ae1f7e6744e29b45"
     },
     {
       "id": "resource-47384b2b687c4b0c675613d0",
-      "title": "Office conversation 417 — Do I put today’s date in the empty spaces?",
+      "title": "Why didn't the program find 31 January?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/417-dates-missing.md",
       "kind": "guide",
-      "sha256": "eadf6a564f43d875019b8270b72f2ab1ea56130367db3f251596456fe7ecb1be"
+      "sha256": "0a708386fe25dddb5598dc806591424352bfd6fc834197b85c83dea675dac9df"
     },
     {
       "id": "resource-caf849211aa159e03e2afdd5",
-      "title": "Office conversation 418 — Where does this loose print belong?",
+      "title": "Why does the reader say row two when only one row passed?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/418-no-such-page.md",
       "kind": "guide",
-      "sha256": "8ed10274d9842378863457a9052fef4b1c49b204753436535be5c21542d5474a"
+      "sha256": "251a300d4ac67547eaa6231ea48dbfa5315e1ec5bb44228f535a4d9c488dba4f"
     },
     {
       "id": "resource-e5d29b74d46b10bd6bb7316b",
-      "title": "Office conversation 419 — Did we take anything else that day?",
+      "title": "Why does the search stop after July?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/419-one-visit.md",
       "kind": "guide",
-      "sha256": "7958988f201879e9629031848c2f1c8d99a60e2529dcc788d7d1de7052011c17"
+      "sha256": "96cc5f40bddc21c3cb986d52ad08bb99f1226a9d5682f26de815a023665a8b34"
     },
     {
       "id": "resource-6918bffc137500dfbc4f464c",
-      "title": "Office conversation 420 — Does Friday count as well?",
+      "title": "Do the dates at both ends count?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/420-include-both-days.md",
       "kind": "guide",
-      "sha256": "641fbc3bb217949f17cbb286013d8e1d1da93e7dbb89eb01e4ced317c60f8eed"
+      "sha256": "249487aefd1cc69f0e43659347a1f331f6c589b9cfd5b2e7eb3767fc1616a2c6"
     },
     {
       "id": "resource-5c5485a4220e6854b8f51d35",
-      "title": "Office conversation 421 — Which one was the last picture we took?",
+      "title": "Do I have to sort the whole file to find the latest date?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/421-latest-visit.md",
       "kind": "guide",
-      "sha256": "5b226c3d392902fbcd9807bfecdbe15dbf1c608e94d4b8288fc4936ba8dd425a"
+      "sha256": "67a5678e2f2685042046cee30b2ab3ab98321e41cfdd9a3cbebf0894f0db069d"
     },
     {
       "id": "resource-043315b81c84f5482fd45ff9",
-      "title": "Office conversation 422 — Can I have the dates in order and still keep my original?",
+      "title": "Will sorting change the line numbers in my file?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/422-date-order-copy.md",
       "kind": "guide",
-      "sha256": "4981f5333a1c16a0c9a3d0a253f46c622cac52824f0011ca2d1956e03d5e8de2"
+      "sha256": "0787d30bc33bad0004c56c67440da9168b4ff3bd2922101297f3af633ecf3a02"
     },
     {
       "id": "resource-528089ce5b0dae0ee07ddf63",
-      "title": "Office conversation 423 — Can I try the date again without starting over?",
+      "title": "What if I type one extra character?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/423-ask-for-a-day.md",
       "kind": "guide",
-      "sha256": "20caf49b4796397cf2530edf776a633200b87947e00809f062e828f8c5f6be61"
+      "sha256": "8c08b4590d7f13310ee3fd95a5eae762f4b36abb43f40ec7ec70ae53ee6fd7b5"
     },
     {
       "id": "resource-7424748931812579f8eca306",
-      "title": "Office conversation 424 — Which pages should I print for that visit?",
+      "title": "How do I try another date without reopening the file?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/424-visit-viewer.md",
       "kind": "guide",
-      "sha256": "4f386680d63bedcb36b6ff99de55811ff2d9e45f0fba41f7aeb06e9ff07ded5f"
+      "sha256": "fdf111aa156925b52a6148b013fdaf9c75cb8853b79dc8979f337144449336aa"
     },
     {
       "id": "resource-01b2ea6dede5fcda9d44043d",
-      "title": "Office conversation 425 — Can we see the two entrances side by side?",
+      "title": "How can day 58 come after day 186?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/425-compare-prints.md",
       "kind": "guide",
-      "sha256": "8f4f1593cbbc549d1c70d04a9038a0ab323677a29ddb1ad7d2905706549e6ccd"
+      "sha256": "dfb0e268ffd91a7b54a47a245a41f86cb61ac6154f9ddf21f5547e84b1b153e3"
     },
     {
       "id": "resource-256abb1c8a38d726564d8877",
-      "title": "Office conversation 426 — Is that one day or two?",
+      "title": "Do I count the starting day as well?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/426-count-midnights.md",
       "kind": "guide",
-      "sha256": "fa739a072c1a63169aa12ed8970babd0ae447c255683d7f163843b8337939977"
+      "sha256": "b2ace92821f138d6208cca8f37e72b60d1812505022f68fafac12ac11b85e942"
     },
     {
       "id": "resource-535518d593738aace8374e3c",
-      "title": "Office conversation 427 — What comes after the last day of March?",
+      "title": "How do we know 19 April is day 110?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/427-days-since-january.md",
       "kind": "guide",
-      "sha256": "c7314cfbb8515db83f1d3d77146668af0dcaacb446a6237e1829206729eb3d9a"
+      "sha256": "1da9ef05a2694f3e6a2787a21026bf53750565691ef4f4657b8e5834f4304425"
     },
     {
       "id": "resource-3b505ffb494d7dedfa0e9b23",
-      "title": "Office conversation 428 — How far is New Year’s Day from the night before?",
+      "title": "How many days separate July 2024 and February 2026?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/428-across-new-year.md",
       "kind": "guide",
-      "sha256": "00c2d79dda2237fe1db1546884476ee16ed6155e55b523d6889b350cfd25c041"
+      "sha256": "41153c4fdb3e34cd93c7c357d38969b0370faa7783242d3093212da2ad3b7565"
     },
     {
       "id": "resource-763f23684a523b5abe2ec2d6",
-      "title": "Office conversation 429 — What would tell us we counted February twice?",
+      "title": "What should happen when I reverse the dates?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/429-check-the-gap.md",
       "kind": "guide",
-      "sha256": "798ba4f60bc37ce5f9d83c7c28ddb591f471f1ede1d43a50e2b873e2893f901f"
+      "sha256": "fa1c85369161efef1ac49fdcc0dd5f0914b0c6a3bd172e0e77a78842322da94e"
     },
     {
       "id": "resource-666312da23c6a037f1220d51",
-      "title": "Office conversation 430 — What if we’ve got three prints of the lift?",
+      "title": "Can I try another pair without editing the program?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/430-choose-a-pair.md",
       "kind": "guide",
-      "sha256": "3d495eba0c492dc9c0dd85f6b5e104fc15a90f3829240f1366b6f9a7cac0ddf0"
+      "sha256": "99595362f7198d9aba574ddc07cef82ce4e61c1b7df1aca44b819b0aedf743f0"
     },
     {
       "id": "resource-1932169293bb3df75fca6720",
-      "title": "Office conversation 431 — What should we check before we send those pictures?",
+      "title": "Why did the file reader accept 59 for leap day?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/431-proof-the-pair.md",
       "kind": "guide",
-      "sha256": "f3d85d6e737d8c758317f382fb2483beaa1e0fcb1626d708eed740f667b82de0"
+      "sha256": "def7976d1f22b8af1f5b0beb9d484236d144006cc061aeb1df6e6474e178022c"
     },
     {
       "id": "resource-a74a07c5b504a2a03a80ff06",
-      "title": "Office conversation 432 — Can I see the entrance before and after?",
+      "title": "Can I trust the interval if a different row is wrong?",
       "topic": "computer-to-c-photo-dates",
       "path": "content/videos/scripts/meet-umicom/432-entrance-proof.md",
       "kind": "guide",
-      "sha256": "052a10ed406e39dcf7777a90e5544714d96c1b9b5f06fafea7dfa57ead0a142d"
+      "sha256": "6a18b8a7888ed27bf071161f8941928b440eaccbc4fb86b9c1e6929450c857eb"
     },
     {
-      "id": "resource-69b82e28c5a87292ecf040e5",
-      "title": "Two readings of 03/04/2024",
+      "id": "resource-ba8abbe222508cda6eda30f9",
+      "title": "Read from left to right",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-envelope-date-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-01-trace.svg",
       "kind": "image",
-      "sha256": "19eefc5064cc4f710e88cf760af2dbb3663138505d3c1baed95b0c6ea5cbd0f5"
+      "sha256": "a7389a3a9dffa4c96d4415f7207ae990287cfb3ddd4ac4ccd598f832bf4f4ffc"
     },
     {
-      "id": "resource-eaeb391c8d4383809c8e0ecc",
-      "title": "Write the date on the envelope",
+      "id": "resource-44e92033107feddc55408929",
+      "title": "Check the three values",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-envelope-date-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-01-result.svg",
       "kind": "image",
-      "sha256": "9f49c09f5e41b41fc75e936d151887a479e64e666b256f7a09cca0dc8a02eb5d"
+      "sha256": "5023b541748974160b6577307515811a7a383ae65f2d1ccdf32b70302bd8965e"
     },
     {
-      "id": "resource-60e36ca62ce85017119b89e3",
-      "title": "Keep each print with its date",
+      "id": "resource-9186a5d369d8d12241e96b05",
+      "title": "Place each value under its member",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-photo-fields-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-02-trace.svg",
       "kind": "image",
-      "sha256": "95c786bdc45ecc503916f7789c73c104db0c86e300c8a4989eca1625211e21cc"
+      "sha256": "8edfa8938e9db0294daac9186457dfb9778d5d421772c10f1998e7460f61d9ab"
     },
     {
-      "id": "resource-cca3e458f588e4b0b422f21d",
-      "title": "Read one part of each card",
+      "id": "resource-75531282cf2d77a0aa7b534d",
+      "title": "Read month before day",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-photo-fields-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-02-result.svg",
       "kind": "image",
-      "sha256": "97482763c5c8ad2e30ebd2c04bee8a3cfff2c56916351a30be0ebe430275eefc"
+      "sha256": "d11856df45a6aaae81b02f452d863434670f00107ca7907d4ee693f69bc7623b"
     },
     {
-      "id": "resource-55b133fa98539e41d41c4001",
-      "title": "Make the space visible",
+      "id": "resource-0511994c4832320a183ad4d1",
+      "title": "Count digits and separators",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-date-width-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-03-trace.svg",
       "kind": "image",
-      "sha256": "debd87df681141a3aee6c00915ee82c339bc8c459038b55d197b7219732667fb"
+      "sha256": "e7319eb03bdb54d10de98d99368a589d1120a3f76d8eb6ffb9069be72899fbb2"
     },
     {
-      "id": "resource-c8c989d92a6060146f5921a2",
-      "title": "The value remains four",
+      "id": "resource-b7a96f0322c82e7f17d78baf",
+      "title": "See what minimum width means",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-date-width-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-03-result.svg",
       "kind": "image",
-      "sha256": "168fc866ebad2b42b46d6a6a2689a8ec6d42c42d5eb4ee730b75c93154474703"
+      "sha256": "a88d62815c19947ee4b7173fae018dd20993023fa83c5076049b2e26224a31b6"
     },
     {
-      "id": "resource-1daf59e478c7c23bb5baee5c",
-      "title": "Compare one character at a time",
+      "id": "resource-f02c43e62800014517e588eb",
+      "title": "Compare digits in position",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-october-first-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-04-trace.svg",
       "kind": "image",
-      "sha256": "9be8deb36ff1ff0bc7e739a8e0ec07e605a2dc243ffa63b4ee3ecee89e8dd9fd"
+      "sha256": "8163817abb681b97a15bcc7fa63932e917bf3c2d2ecac0ad1169f97496f4ad20"
     },
     {
-      "id": "resource-e9b6347ce2888d229566d890",
-      "title": "Put the zero back",
+      "id": "resource-88c7cad0a71d292abc44d664",
+      "title": "Read the ordering test",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-october-first-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-04-result.svg",
       "kind": "image",
-      "sha256": "cd4ac5961002ac74ed53ceeef1907115a661a2d033afc971bc07376a0d5857ad"
+      "sha256": "ed1c5dee576ac05cb1adb6bc3332f55941b0c8134cd7522b5cab39cbbb29c0f8"
     },
     {
-      "id": "resource-3b91f332a31a7140f99e4a8a",
-      "title": "Turn the page after 30 April",
+      "id": "resource-739cf06ef7db5c327a6dbdef",
+      "title": "Match a month with its position",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-last-day-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-05-trace.svg",
       "kind": "image",
-      "sha256": "4d29948b4e37ca32b4eefab421fd0907a644e3ef93a2bbfdbe052559153fcfab"
+      "sha256": "39d21c26fb97d4251dd53263e17da3a9853ce9c659c64317969e4a984eb9cd0b"
     },
     {
-      "id": "resource-42820d5282545eb9da1d9313",
-      "title": "Look up April safely",
+      "id": "resource-d2a00fd36c43fa6f2aae34b3",
+      "title": "Check the edge of the array",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-last-day-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-05-result.svg",
       "kind": "image",
-      "sha256": "982379365b187a00b4762d14f0391fdb55667cf2ec2b1487268f004b3d1720e3"
+      "sha256": "f19e60d03a64492ceb4a150e330a700cbcf97bd9383a9a1d64be2dd8b643077f"
     },
     {
-      "id": "resource-d86c8822b8787e071c921185",
-      "title": "Look for the extra day",
+      "id": "resource-fb3b70224f5d666bd474fa01",
+      "title": "Follow the tests in order",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-leap-day-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-06-trace.svg",
       "kind": "image",
-      "sha256": "41beff4d26e28a13518f54f281f5805f6dd6910890bb664e5ec42cb02f193c50"
+      "sha256": "0bafcc53db69fc17e237d983f218632de656935602a722ec6f032f2dcc6e5fe4"
     },
     {
-      "id": "resource-4d25d6b3358b0e349f2b9fa5",
-      "title": "Which rule decides?",
+      "id": "resource-0301c2202800739734f620a3",
+      "title": "Check February in four years",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-leap-day-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-06-result.svg",
       "kind": "image",
-      "sha256": "1bf92ec3982cb729a095f319f0d27c1b717eb9e618a51d2859320ea959bdd225"
+      "sha256": "51791d9aabf33ff17857dc9f10e1016056c58ccae7a7660f166646fb2bde0ed3"
     },
     {
-      "id": "resource-ee49a326e8ae99991c8ff63c",
-      "title": "Count both dashes",
+      "id": "resource-fcf5c8db61226fb41464a42a",
+      "title": "Mark the two separators",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-ten-characters-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-07-trace.svg",
       "kind": "image",
-      "sha256": "ed9f37236a4f2d989546c0f172b8ab18149f32de0394483110d3475eafe18c1b"
+      "sha256": "725a7d624520ab330f1ea84d6ff09d7dce57990cafa077a993a0fc3d99d4fe7f"
     },
     {
-      "id": "resource-e2e8f6e8f60b27bf63cff92b",
-      "title": "Check the writing first",
+      "id": "resource-c5f8512025a46a24df3a8c3f",
+      "title": "Check the limits of this test",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-ten-characters-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-07-result.svg",
       "kind": "image",
-      "sha256": "d74fa934e4b4e6be74a7abd97530c19b566e365ef3316fb0bbc01cad8ae87c11"
+      "sha256": "b3d6a4e9985104b6d96a46c6e66a812520096791620383ef9cc0b6f4fe2ee7e9"
     },
     {
-      "id": "resource-710af1a86818e7929417c5df",
-      "title": "Read the day",
+      "id": "resource-c77dba2602b5ee84c018a1da",
+      "title": "Convert two positions",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-read-the-digits-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-08-trace.svg",
       "kind": "image",
-      "sha256": "a18ead632e6bdcb649b03545ab52815ec88c5a1b2d15aa537b319b89e8db74fa"
+      "sha256": "0849203364696a370d99e2a88152f8b8341f0f4f73d6da16adfc22ef69124133"
     },
     {
-      "id": "resource-2d9bbd9d894057e658c12988",
-      "title": "Read two places from position 5",
+      "id": "resource-1d423ea1fb21d2c837fcbc6e",
+      "title": "Read two fields and an invalid pair",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-read-the-digits-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-08-result.svg",
       "kind": "image",
-      "sha256": "fd33993d01e24e1b57a7ab64e9756240b7e2d9b84a757d0b4c1593184b090d84"
+      "sha256": "535009e0e1fa937536a1092316e4ba954e16bf7461a6737f4f742b77287cc8d3"
     },
     {
-      "id": "resource-61888571b0389f855b80d347",
-      "title": "Which card can we change?",
+      "id": "resource-28c2581823920d359bd3ca8a",
+      "title": "Keep two separate values",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-keep-the-good-date-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-09-trace.svg",
       "kind": "image",
-      "sha256": "f9f35c54e8ba2c9a566c2c5eb960cac852af7c6e7e9a70b0deba610e38d06948"
+      "sha256": "ff36fd7c4788f9ddb1f31a7e13ab972607f3168bfe7033ef40aa7bce05f59870"
     },
     {
-      "id": "resource-68663a76b1de8aba1e6abaa0",
-      "title": "What remains after each attempt?",
+      "id": "resource-fd8f75955b230edb2c7ab454",
+      "title": "Check the date after refusal",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-keep-the-good-date-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-09-result.svg",
       "kind": "image",
-      "sha256": "6a1c830be8a8105e25bde31fce70a07df3bcbe6ca8d696866987c040226b195b"
+      "sha256": "ca751431e5d0f015db825a17a6f503c9b30c489b8cc766301cfd4665380a382f"
     },
     {
-      "id": "resource-ece94bdcbf718f5a4aa900e8",
-      "title": "One day makes a difference",
+      "id": "resource-b5809bfedf521544321c87e6",
+      "title": "Predict the reader response",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-calendar-cases-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-10-trace.svg",
       "kind": "image",
-      "sha256": "26b2db3d0728caef34226e218ad9f9b59b0e76621ec2499101338c72753c587a"
+      "sha256": "c1959eb9b7e02442adab5a8b6aeee7062613c7b7e192067571234910839505c2"
     },
     {
-      "id": "resource-9eb4c2df9f79ee36e4bf76a3",
-      "title": "A prediction worth checking",
+      "id": "resource-f180c8a12fdaa2065defbf9f",
+      "title": "Read the failure count",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-calendar-cases-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-10-result.svg",
       "kind": "image",
-      "sha256": "6eb86f9de01098c676411563c543e05c56ecd18c7950633abedd70d3d477df1e"
+      "sha256": "e41ab8fe0290d68b91552d666e0f63b27712f724502ec64a0f84c56aded47de9"
     },
     {
-      "id": "resource-80a1e2d4a539a99fce556a52",
-      "title": "Read across until the figures differ",
+      "id": "resource-3866931dfae3ce2505dcce2d",
+      "title": "Compare the year first",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-which-print-first-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-11-trace.svg",
       "kind": "image",
-      "sha256": "f66e6e737bfb3b3688a38bd03feab0102e5b09e24fc5a743a8aa935a472b896f"
+      "sha256": "4c9ec25bf5a4f70e3d3372d0cb11d0d8d539d4c61e0dcbc8fedc6adcd2af1a69"
     },
     {
-      "id": "resource-39d183c4052cdb1dd6fd416b",
-      "title": "When the year and month agree",
+      "id": "resource-3e37ece9fbce57ee833d289b",
+      "title": "Reverse the comparison",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-which-print-first-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-11-result.svg",
       "kind": "image",
-      "sha256": "c81368577c0bb5a77fbb46a3ca903a2f1c67b8bc6b5c5cfb8684bfafd5996ed2"
+      "sha256": "752820830ebd88aab23f1cc5ef5fb325bf4927cb582e6ade18d3cf3f7868f0aa"
     },
     {
-      "id": "resource-19e471c39bdff838ca69dd62",
-      "title": "The number changes width",
+      "id": "resource-c8d1494632f3228e9b8e97fd",
+      "title": "Find the separator",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-separate-the-number-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-12-trace.svg",
       "kind": "image",
-      "sha256": "cb96b9665ab6226a353f7b0fb8b21d7d1c0ee1d8c7afb4aa256b6dee895b7c01"
+      "sha256": "3f83b6e19b70aa80b5638eb599cd7e3ca77453f1dcbc3e968d2c20b377167ccf"
     },
     {
-      "id": "resource-7c2f70f1cd7e2d217d3041e3",
-      "title": "Read each half separately",
+      "id": "resource-e9dc852239081fa1bded8a5d",
+      "title": "Print both parts and the original",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-separate-the-number-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-12-result.svg",
       "kind": "image",
-      "sha256": "07914a75dea8c0d31178650e5a6e847bc1203b99d685672b19b621afbda7cf26"
+      "sha256": "8e09ec130b73f56e228a10d51b8a1795e845916de6ed8297e8591fa72997715f"
     },
     {
-      "id": "resource-a27713e211363a6e20121965",
-      "title": "Which part repeats?",
+      "id": "resource-e6db164d52862ea994cf882d",
+      "title": "Check a proposed record",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-one-note-per-print-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-13-trace.svg",
       "kind": "image",
-      "sha256": "c9deede08ebde350a5ff8eb32ca3f5ad20ca819188c823409e6b648c0817e710"
+      "sha256": "bd56be1e578b6cf9f89611cde853206d8b446b9c6dcf6b40624e137980e6fc8f"
     },
     {
-      "id": "resource-014677ed7e00e4c70dff329c",
-      "title": "Two cards stay on the list",
+      "id": "resource-382e13878c4e164bf7101815",
+      "title": "Display the two fields",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-one-note-per-print-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-13-result.svg",
       "kind": "image",
-      "sha256": "3e5abf116c7e4bb6b969ee82790c33a15ca0121ad4bba4218089c8bf7703a78c"
+      "sha256": "123145a24f51fbb4e93349597787359c0d8e364e5bb853baab0c8558d39bd6aa"
     },
     {
-      "id": "resource-72bc20e59b4a0094d8d886b2",
-      "title": "Check the ends of the file",
+      "id": "resource-e633e0a1efdaff55c3793909",
+      "title": "Open calendar-checks.txt",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-read-the-insert-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-14-trace.svg",
       "kind": "image",
-      "sha256": "b1a6d491b4512424530492013618deb44a7fc8301d4a8228cbf9bd371468f6d5"
+      "sha256": "817bd53ddc04e616beff97230fba1e43670cffab2c2abc38cb68db4d7cf5654e"
     },
     {
-      "id": "resource-86bebab4c4f25963d778dfac",
-      "title": "The fourth line is still fourth",
+      "id": "resource-400c548fa942b61ba3b8bcd7",
+      "title": "Compare the order after reading",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-read-the-insert-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-14-result.svg",
       "kind": "image",
-      "sha256": "7ae6542996df3bf48d5feb98d3cf2212fc380c8bfa08ca5289ca298e2b8c60e7"
+      "sha256": "83b677390b4a2105c891a4a7a1fdfddc8d55b6605c703c1db214c5d03b5d5fb0"
     },
     {
-      "id": "resource-5b04b9ffd9775e33cef13efa",
-      "title": "What could change on line 1?",
+      "id": "resource-5cbb8addfd6d21798c51a755",
+      "title": "Trace the repeated date",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-refuse-the-copy-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-15-trace.svg",
       "kind": "image",
-      "sha256": "10330febb2e533133c57fdc06ad91f24c905d795703d1b489b197cadc605b1aa"
+      "sha256": "8913b6ec770df280bb6ff184e9f8a5854f20e12e928685ac84c5b87dbb7be637"
     },
     {
-      "id": "resource-9f8c17cdf3307c702a520a1f",
-      "title": "After line 3 is refused",
+      "id": "resource-f7e7bec2861b9ce08478a310",
+      "title": "Check the old list after the error",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-refuse-the-copy-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-15-result.svg",
       "kind": "image",
-      "sha256": "c4458b9cd490d191245b69e46562961e6f168b6e3cef697c1fd5699e11f0c35a"
+      "sha256": "f3a49f6ab34d49c936e231382040603144947db942ae2ac13be96cfc3367d4d5"
     },
     {
-      "id": "resource-7d8a77af9b3eddd56d23a7ea",
-      "title": "Follow 55 to the second note",
+      "id": "resource-6bfc1592b18b0f4e99f71d59",
+      "title": "Match all three fields",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-dates-beside-names-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-16-trace.svg",
       "kind": "image",
-      "sha256": "5ba36af9ad37b63cc765804aa78ec58527e853b70925ec349964efbc17b60e36"
+      "sha256": "4e65c10530b44c8ecaa5a5cfe942dc8dca2174f847da01406c3b9774fefd43c4"
     },
     {
-      "id": "resource-e2db54be929af0738bc029b4",
-      "title": "Read both dates at once",
+      "id": "resource-f4aab6ce2a29adc7413f9ad1",
+      "title": "Read the matching record",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-dates-beside-names-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-16-result.svg",
       "kind": "image",
-      "sha256": "6faa16a7207769d6ae68a4b222397ae72c715984352717ab6d3cd9159a9b9f75"
+      "sha256": "afa68e7088ca02249f0fe4ce806595b6dd78ee80c439129d169dc37f6bd7f5ce"
     },
     {
-      "id": "resource-f98b9168bb8360087bd48eb7",
-      "title": "Check each picture against the dates",
+      "id": "resource-a0517f41fe559e28976e5c10",
+      "title": "Check validity and membership",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-dates-missing-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-17-trace.svg",
       "kind": "image",
-      "sha256": "a36037a8c06fa2e2b958342161b679ab2fdb5f2692117731f08f7efde87b1598"
+      "sha256": "13254afde3c284c0229d1a948613d90329f63017537b973d470c526cd13000cc"
     },
     {
-      "id": "resource-f420462d8499c699068afb0a",
-      "title": "Ask the photographer for four dates",
+      "id": "resource-64c0474d57e8483e92207d16",
+      "title": "Read the two replies",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-dates-missing-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-17-result.svg",
       "kind": "image",
-      "sha256": "48a6fb53486c75dc84cc885861e0c5e4597938e0ec0225681a6ec542edf4ac95"
+      "sha256": "4c83fda7672dc73c6fc2e2eaf8bbc3dd7db622bd2ec2260f8a45e2289a3e8102"
     },
     {
-      "id": "resource-af5fdc05186716620803bfcc",
-      "title": "Start with the date insert",
+      "id": "resource-7f72eba0c6b6b87372e494c8",
+      "title": "Locate the invalid date",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-no-such-page-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-18-trace.svg",
       "kind": "image",
-      "sha256": "de0340bff514024ad192ef9dd55cdd67498cdaa4a457c09bdf54ff92e7ca55db"
+      "sha256": "098347688b1d37c5063cd977e223e873ca7970130ed7f057dec015a76933100e"
     },
     {
-      "id": "resource-bbec6f77b609c3916cb9626d",
-      "title": "Return a page only on success",
+      "id": "resource-42cc347b63f8e0121e03470d",
+      "title": "Distinguish a row from a count",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-no-such-page-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-18-result.svg",
       "kind": "image",
-      "sha256": "1a80407556491ad52a3b566f6ba6e2d78c8a45fcdd6d40504dc3bed11a2f1b14"
+      "sha256": "4a544166f02fc65d68d5bd1d6ffca2c888cad55659feb20f68251506f4ef7bbb"
     },
     {
-      "id": "resource-7300543cddc2919ab68b2746",
-      "title": "Follow the dates down the insert",
+      "id": "resource-077ca9afd8bb868acf33ff6b",
+      "title": "Read every year in file order",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-one-visit-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-19-trace.svg",
       "kind": "image",
-      "sha256": "58993dacb2810bd7c01464e7e8193b4b12d793f2e6b0ecf8280c477eb4e234fa"
+      "sha256": "893a83e0bd8be9125c894894590938232a486256efb35ede4156754541f8f2f4"
     },
     {
-      "id": "resource-1ee65742f0ee82dd29a06ff5",
-      "title": "Finish the whole sheet",
+      "id": "resource-4785f01a1955f0db9a15b88e",
+      "title": "Check the selected rows",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-one-visit-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-19-result.svg",
       "kind": "image",
-      "sha256": "c8ca8949557d1375a68e3eb4609e92c1eeeed81e00cb8feb50748ef61a2ef115"
+      "sha256": "a595efef27f051f92cc7ff616eff8d4b8355053905a151697efb8704aef0fcb4"
     },
     {
-      "id": "resource-017b0aa4f5361d3d8947aa70",
-      "title": "Keep the two days you circled",
+      "id": "resource-491d64cce5944acead37abfc",
+      "title": "Include the two boundary dates",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-include-both-days-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-20-trace.svg",
       "kind": "image",
-      "sha256": "901dbb5a56edf04d41121ebc1bc1eb701a33bff66c6d3883d3d16f193d06ab96"
+      "sha256": "6ae8e6e086c1a39b1c2ad920a1c44e681a9ea468626af5760c1b1029db34610e"
     },
     {
-      "id": "resource-2adb3462cf4e988b3b96a5e8",
-      "title": "Which dates survive?",
+      "id": "resource-82b374b491ac1d895018ebbe",
+      "title": "Keep the order of the file",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-include-both-days-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-20-result.svg",
       "kind": "image",
-      "sha256": "84ef97a44833595869956377ba7b071729cb1c2c2a3daaeb71eeaf988ae4b337"
+      "sha256": "7c608370e44a04d0ca8ccf77f40cde35d9c40b42ff5f21e467711a21fee19085"
     },
     {
-      "id": "resource-412f292fb8682fdfa84e490b",
-      "title": "The latest day seen so far",
+      "id": "resource-3dbfa1fb8d783f61d70c0a7b",
+      "title": "Track the best position so far",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-latest-visit-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-21-trace.svg",
       "kind": "image",
-      "sha256": "dd2737e488fc17eb7a051f9d00199528fe958d04eaa0976211fbdd7f3a5242b5"
+      "sha256": "8aad3825c8b2a2f1010ad66c618ae1aab3522e7ef90ab52eb2f816e7f540123c"
     },
     {
-      "id": "resource-8fe71b8ea5d7d69da3b71d79",
-      "title": "Go back for every match",
+      "id": "resource-5986f0e0076ce1b40af10fa3",
+      "title": "Read the selected file row",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-latest-visit-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-21-result.svg",
       "kind": "image",
-      "sha256": "70bc5e4054aac03c1243f2d5fab9a8f2873b2a391da8e7760a7a3d12a07d1c1e"
+      "sha256": "26cbea059dc414673c9da9f41a495bcee629c47b4835be27092171e268319a62"
     },
     {
-      "id": "resource-a3792b6c4e5912dbd6d18d59",
-      "title": "Make room for February",
+      "id": "resource-0fa7c6fb11dfcf78b10e63fa",
+      "title": "Compare two orders",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-date-order-copy-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-22-trace.svg",
       "kind": "image",
-      "sha256": "3dfefd5206a45f3b00d15d128e953ddc04a6407d0754737b49f3aab8c0a885ed"
+      "sha256": "893d3897b5bb866011a8207033f5b02c5d82e2138db9b4fe9fab774b8787f9f1"
     },
     {
-      "id": "resource-8fa4807b3dd33a98e28178c6",
-      "title": "Two ways to read the first four",
+      "id": "resource-56ca1be527d29efce3565aa3",
+      "title": "Check the original after sorting",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-date-order-copy-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-22-result.svg",
       "kind": "image",
-      "sha256": "80cd8aa10ae8adc214c9a54b4a15665acaee3ccbb5c32c1b0ae65d97035dfff5"
+      "sha256": "c48fa6a25a706fb250bf36ff85fae9656137080d54a15a4d8f863d26444361a8"
     },
     {
-      "id": "resource-a29480e35a930e1ae91d8db2",
-      "title": "Leave the terminal open",
+      "id": "resource-736de363f52fc0ee58aa31cd",
+      "title": "Allow for the terminator",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-ask-for-a-day-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-23-trace.svg",
       "kind": "image",
-      "sha256": "2824178e900bac9686c1eefd3006adc59bb5dde5c54cc9518db6c0e2abda320e"
+      "sha256": "4e30c8099eae9a92a190bd714177f9a4086ea3a95293ad950cf116360793ee52"
     },
     {
-      "id": "resource-690cc5b352208eefd2af9552",
-      "title": "Where does the loop go?",
+      "id": "resource-8eb64ce1d3b4b63f6017e7ee",
+      "title": "Read the converted fields",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-ask-for-a-day-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-23-result.svg",
       "kind": "image",
-      "sha256": "463aa76ca7978b121d1f8467dc9e31a7ad98a9d0dcca450baca28a27e909419c"
+      "sha256": "a4bbb97a8a18fbf5d2ebbd9a6d5395021f98cee61098a0985dd84e09a66b8218"
     },
     {
-      "id": "resource-c4038f84bfafe1d78296b01e",
-      "title": "Find both pictures from April 3",
+      "id": "resource-18489b74c5e96d21b069a601",
+      "title": "Prepare the three requests",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-visit-viewer-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-24-trace.svg",
       "kind": "image",
-      "sha256": "b4feff7b5c8b3662d3a952b37d49344a6b9d11d5a1135c31249b0fcce92a4b53"
+      "sha256": "a6779621462bf7785dbd18daf0ff81c69f3d8efaf614d1b39d00f444cc16c350"
     },
     {
-      "id": "resource-bd536120ee81c7acfacd7faa",
-      "title": "Which East entry did you want?",
+      "id": "resource-b01f5c7eb4b115723401e43c",
+      "title": "Check the three replies",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-visit-viewer-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-24-result.svg",
       "kind": "image",
-      "sha256": "6ce66e422509eeac1db99d604b6a1eab2aaabbd8ea71c7247a08ae42e2a536a7"
+      "sha256": "7f2eaec1a29dc3e1e8be0b2fe4b272d26c7d92ca24875d6c97c739dcac8b6673"
     },
     {
-      "id": "resource-0868c547979aaef7f00ca67c",
-      "title": "Two separate cards",
+      "id": "resource-ccda860be7a26132b6983977",
+      "title": "Keep the year beside the ordinal",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-compare-prints-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-25-trace.svg",
       "kind": "image",
-      "sha256": "1ff3e2121d2be78fdc149598d9ac0b185252bd1770716d1405e852d160abc0d6"
+      "sha256": "298c1bd30b0eabf70638b759b658a81819ff67050bd5652ec7997ec6dbfa275e"
     },
     {
-      "id": "resource-aa53d89c542c17a1229bf014",
-      "title": "Place the March print first",
+      "id": "resource-8f2e6ab478a98a79d1000662",
+      "title": "Check two different statements",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-compare-prints-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-25-result.svg",
       "kind": "image",
-      "sha256": "40b8e0e81485310d98a1418f70b6ab6c10793e2a0f29e1f783a1cba851ef9fa9"
+      "sha256": "f11c5e259ae7e49862be8cc870bef1b2ec06898082ce656f5e07fdb587e4e3ac"
     },
     {
-      "id": "resource-09b4adccc9e068576b58689d",
-      "title": "One change of day",
+      "id": "resource-cf21f8e53c94aaed604e6089",
+      "title": "Count the steps between dates",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-count-midnights-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-26-trace.svg",
       "kind": "image",
-      "sha256": "104075a97a8c9e989c17a7f97d4a3c7a9e2807842aac168d4c937c72bb9043b0"
+      "sha256": "f97a867785a1440e282646480bf69262af63681ccf4c771c2763544f7e3a5a2d"
     },
     {
-      "id": "resource-597c22e8f4466635af368d26",
-      "title": "What are you counting?",
+      "id": "resource-007ad0f70bd598a814c5cede",
+      "title": "Compare the two totals",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-count-midnights-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-26-result.svg",
       "kind": "image",
-      "sha256": "89ffd9a59daac8aa78f897a9b552fbf070232cc0870f99115695329ba0505693"
+      "sha256": "61139524f7d9f4d8e987de35fafd33a310a41223e099a9d1fe013b592b2e5f2f"
     },
     {
-      "id": "resource-59f48de1e3529e74541d17c8",
-      "title": "How far have we counted?",
+      "id": "resource-39477c579b3d78f158972bf7",
+      "title": "Add the completed months",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-days-since-january-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-27-trace.svg",
       "kind": "image",
-      "sha256": "a8402b0698d558ba538cc25eddf72c968ea9bcce633cc3bbd45c0ea5b99f5b6e"
+      "sha256": "312608a381efc3fdac0f90b02e28238211f01322aefa578bbf84689f4e5ad8e8"
     },
     {
-      "id": "resource-007385baad0e1f88f23e455b",
-      "title": "Measure from the same starting point",
+      "id": "resource-9f021691f98c45d8360c2b4b",
+      "title": "Trace the running total",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-days-since-january-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-27-result.svg",
       "kind": "image",
-      "sha256": "7e0fd2e167b5a0346cd48c545376e0e14f8d48eb3abd8a1c8dd0c09e1b0a2e23"
+      "sha256": "e9dd8e7fd81d743429e75f9fb7f0d74592dbec4f0ce05ebd23641bcf587e1a7b"
     },
     {
-      "id": "resource-ec1ddaab2dc9978d18fad773",
-      "title": "A new diary starts",
+      "id": "resource-e4440baa2f9f6368664c83a1",
+      "title": "Divide the interval at year ends",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-across-new-year-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-28-trace.svg",
       "kind": "image",
-      "sha256": "0e0db59c3400ab39c8a34a7fd270a02279fcb099500ad3f8f1160eba848f5b54"
+      "sha256": "873055b5485acf90bb222cb5240b2cfcef67caef09f1a369d317da6b80936440"
     },
     {
-      "id": "resource-f7316331de29ac657c24aa3d",
-      "title": "Two ways to number a day",
+      "id": "resource-3dd5cf7725d8043c72281c45",
+      "title": "Check the three contributions",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-across-new-year-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-28-result.svg",
       "kind": "image",
-      "sha256": "ae83b390c11485a4b2cdde86c92f9e73fc25af290afc7cc61ca8f1b8d9a597b3"
+      "sha256": "ae7b659db621744bfcfc1227044700ff59ada4a87734a2dd1a3e2a72683ad52b"
     },
     {
-      "id": "resource-0cc2095c420c4d1cbc98e171",
-      "title": "A mistake can cancel out",
+      "id": "resource-a848070fa9b0ea5085ecf2d5",
+      "title": "Set the expected direction",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-check-the-gap-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-29-trace.svg",
       "kind": "image",
-      "sha256": "1d549dab9ba511f68ec0fa76e36622bc1c7bb19c52f118a4969ba77e717c136d"
+      "sha256": "ae8d7aa7bc313c6b249c5177cc075764fbb7362072a92fea87aeb86e700dbcdd"
     },
     {
-      "id": "resource-d92bb98e21d11e46d86dd350",
-      "title": "Put the extra day between the dates",
+      "id": "resource-c097f9c27fcb4c32ffd7bea2",
+      "title": "Check five intervals",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-check-the-gap-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-29-result.svg",
       "kind": "image",
-      "sha256": "b38cdd2e40807ae9f972986a0068db6317642a66a866491ef90ae44d0170d480"
+      "sha256": "7fc610da420b0e975a8f10f99e4be59dda6dcde37f330012e04b8eddc9d893cf"
     },
     {
-      "id": "resource-117ffc03a15bb96e2d512ecf",
-      "title": "Three ways of writing a caption",
+      "id": "resource-2475c724bf51872007acef55",
+      "title": "Read the argument positions",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-choose-a-pair-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-30-trace.svg",
       "kind": "image",
-      "sha256": "f116ff57326b5ad63f12b061adcb95030bd6f97f39b3ec7f186221cbd1538bfd"
+      "sha256": "b55cecec5cff34452dcec2ae50d609ddea74a38b81a281c19cb025b8704af5c8"
     },
     {
-      "id": "resource-6273794150e26c91637ddc60",
-      "title": "Count both columns",
+      "id": "resource-26a19383aa1b927afe0bba7d",
+      "title": "Check the signed result",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-choose-a-pair-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-30-result.svg",
       "kind": "image",
-      "sha256": "533f529fbb21dccbd64e6a3ee08bf5f82fd87386cae5355e5ab009d0e0a1e9c3"
+      "sha256": "bd8ddabe5de08fa08c8857bd50633666da38844253ef1d9381e7d7ddd568b0b4"
     },
     {
-      "id": "resource-5fed2eea1c7dcc3fcaadd9b7",
-      "title": "What belongs on each side?",
+      "id": "resource-e82e89d7b0b7ced8f0f1a537",
+      "title": "Inspect row two",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-proof-the-pair-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-31-trace.svg",
       "kind": "image",
-      "sha256": "37a1d3d102318f30fa937945f25a2e2c8477d44a02ddd013adeab00fb84dfd41"
+      "sha256": "aeecd5254e8f09814a4b9fd07c74a34d4ba8c316e840a73c0c45823eff983af2"
     },
     {
-      "id": "resource-bed1bc4fd377668d392ebf70",
-      "title": "Keep the same gap and change a page",
+      "id": "resource-af9b3c21cef8fec41fdd7622",
+      "title": "Read the deliberate failure",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-proof-the-pair-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-31-result.svg",
       "kind": "image",
-      "sha256": "082d0f937da881c24ff4e4a9f5893d8bd5bbca18f19b1d5c7b1d1090df7b6db6"
+      "sha256": "9658abdd65ec1dd178f02023b262a581833a6de528177cf434e82dd421168639"
     },
     {
-      "id": "resource-f89c812beeb987dbd78ef2fe",
-      "title": "Two prints for East entry",
+      "id": "resource-01d95f6343707f4a60643113",
+      "title": "Check the whole file",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-entrance-proof-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-32-trace.svg",
       "kind": "image",
-      "sha256": "97d6affaa3d607da82335d2662fc39330b5e405991940556f8b51cf78f960cc5"
+      "sha256": "8a8798428ea5a3711b629a008371f1dcc875fb1646084bfe1599817de9c90349"
     },
     {
-      "id": "resource-cef83ed870b1d07d1c6fc449",
-      "title": "Know when to ask for a choice",
+      "id": "resource-6ea8ec0a491a8f1fe67ee57a",
+      "title": "Read the completed report",
       "topic": "computer-to-c-photo-dates",
-      "path": "content/assets/illustrations/office-video/date-entrance-proof-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/calendar-32-result.svg",
       "kind": "image",
-      "sha256": "4c575fe280e915e04a937bfde0dccd651899e2e9a60adc4613dcae372e3c88d6"
+      "sha256": "43ef1600d5ab400671e8d81ea5c28454c9095e84f638f8f0037b4360bbd980bf"
     },
     {
-      "id": "resource-d166addd4d956d6a31e892ba",
-      "title": "photo-date.h — Describe a calendar date and the possible reasons a note cannot be read.",
+      "id": "resource-100ba6795f80d58dbb8c2a75",
+      "title": "calendar-parts.c — Identify the year, month and day of a published calendar example.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/photo-date.h",
+      "path": "content/labs/native/score-series/calendar-parts.c",
       "kind": "example",
-      "sha256": "5b48b1bfa67d145dbeec081f5fa284b580326cac9f8a614ed1888058c69739e1"
+      "sha256": "eb9d591b2e49224b40f9a2fb5f76e98f50f0927db90768584317bf22d6f98384"
     },
     {
-      "id": "resource-8425320dc642919bcb217865",
-      "title": "photo-date.c — Read the four, two and two digits of an envelope date before changing a saved value.",
+      "id": "resource-e43102b65888a1d18a40b812",
+      "title": "calendar-value.c — Pass one complete calendar date to a display function.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/photo-date.c",
+      "path": "content/labs/native/score-series/calendar-value.c",
       "kind": "example",
-      "sha256": "c07a973c0cbcd3d092e5556815a58988dc7efa32fdc84d670ce34dd90f37304d"
+      "sha256": "fbe68429dcd14cd99cde38ec7267a9857de6079e8ec7a6092a64245b0aca0f11"
     },
     {
-      "id": "resource-8a3ca7804507c5a4578291ec",
-      "title": "date-notes.h — Attach one checked calendar date to each photograph number on a short insert.",
+      "id": "resource-a8ac79465c35790e6a60a02a",
+      "title": "calendar-width.c — Print each date field with the required minimum width.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/date-notes.h",
+      "path": "content/labs/native/score-series/calendar-width.c",
       "kind": "example",
-      "sha256": "7599638f08d600f6098e9883dfbe9f6350b49b78abca0da807d725cd406b5c80"
+      "sha256": "dd390aea44dd50a6d6cf9fc146cd6f017f3e677b9fd9be1eed69e55c3a5d53e9"
     },
     {
-      "id": "resource-2f513f9dcda0f1bc8c2ff8fe",
-      "title": "date-notes.c — Read an independent date insert without changing the photo guide or accepting a partial replacement.",
+      "id": "resource-1508367d9828f292a15eadf2",
+      "title": "calendar-order.c — Show why dates need padded fields for a text comparison.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/date-notes.c",
+      "path": "content/labs/native/score-series/calendar-order.c",
       "kind": "example",
-      "sha256": "b017df9276dd90e6d4fac1ce723f326be14b70b97e2e128548e32e6d188db472"
+      "sha256": "453ba954c79c259c7f80f839837b6cae35c8c31edf5e87e910b23bf801041a14"
     },
     {
-      "id": "resource-aa9383782f3c57ae09d7312b",
-      "title": "print-pair.h — Describe the evidence needed to compare two pictures with a shared caption.",
+      "id": "resource-1c2c1dcd81d6bb188aef22b3",
+      "title": "calendar-limits.c — Check the month before indexing a table of month lengths.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/print-pair.h",
+      "path": "content/labs/native/score-series/calendar-limits.c",
       "kind": "example",
-      "sha256": "1cf7e4cf041174c74dec8aae75cd58cff6b5a24dc2b2425aed274275aa2b30c0"
+      "sha256": "a3e2ec2c9a38417547f35decefe25e15f4ac41bd17f30f3dc358380509dd34a8"
     },
     {
-      "id": "resource-ee4c1c974d29e6cdf35f902d",
-      "title": "print-pair.c — Count all matching pictures before offering an ordered pair and its guide pages.",
+      "id": "resource-b24ae87ace385c055e2300e1",
+      "title": "civil-day.h — Declare the supported date range and calendar operations for the exercises.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/print-pair.c",
+      "path": "content/labs/native/score-series/civil-day.h",
       "kind": "example",
-      "sha256": "03c1f20e0a7d9ff2246b516c98fd8def25d8f7782b2feef28e53b73431dec4ee"
+      "sha256": "b4403b3f56ccdc59a55bbea8d0baa6aa6099884cb382cc95a89197268894955d"
     },
     {
-      "id": "resource-c0dc9faea0658f29fcec81c7",
-      "title": "print-dates.txt — Compare the two entrance photographs with two pictures from the same April visit, a leap day and the following year.",
+      "id": "resource-816f82c15ed929a390afb1c1",
+      "title": "civil-day.c — Keep Gregorian month lengths and date comparisons consistent across lessons.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/print-dates.txt",
+      "path": "content/labs/native/score-series/civil-day.c",
       "kind": "example",
-      "sha256": "f3a33ee2b88826f32614b1ac236b79158b87c77f63f5ced9425fbdd156f77995"
+      "sha256": "e68fa4c28ed2c218697bd54b33cbeff0716f66543896d8f93f636a869fe2ed93"
     },
     {
-      "id": "resource-0d16d727460fc7a20cb39ba8",
-      "title": "april-copy.txt — A proposed replacement with an impossible third date. Keep the existing notes when the file is refused.",
+      "id": "resource-14b1267b4033d16a9de98d55",
+      "title": "calendar-february.c — Use the Gregorian leap-year rules to determine the length of February.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/april-copy.txt",
+      "path": "content/labs/native/score-series/calendar-february.c",
       "kind": "example",
-      "sha256": "36a744d1892f6fa44bbdb2bc4f39e6e2133035280cbaac84220c23ec3d09ede0"
+      "sha256": "b3ec50564680633d7c99193209605b5f91f39c8dc0fac01593a4c29b92ac2702"
     },
     {
-      "id": "resource-9400838cd81519e99c19ed70",
-      "title": "loose-prints.txt — Two photos belong to this guide. Look for the loose print whose number has no page.",
+      "id": "resource-cd07c060551ce1076a33b8db",
+      "title": "date-layout.c — Check the field widths and separators independently of calendar validity.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/loose-prints.txt",
+      "path": "content/labs/native/score-series/date-layout.c",
       "kind": "example",
-      "sha256": "fb04fcefe5013cd5e0e9031766f0d070be80a25fa5fe3c7332661aa36d213e06"
+      "sha256": "c172c47d3df1b142d07ec2942ed87073505b08ed43028f4677240355d4fb0742"
     },
     {
-      "id": "resource-5193f99f051f45765bf5089c",
-      "title": "last-visit.txt — Two different pictures share the last date. A request for the newest must include both.",
+      "id": "resource-ac153c732fcc44f9632abd50",
+      "title": "calendar-digits.c — Convert a pair of decimal digits only after checking both characters.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/last-visit.txt",
+      "path": "content/labs/native/score-series/calendar-digits.c",
       "kind": "example",
-      "sha256": "9382aef6d65515c149c87f3d74451bd8d6c737882735b54a59fb97e0eb3b2d6e"
+      "sha256": "363ee03e576478448b058de155923c92d8f3d23f9f85f27d39bf757d5be6689b"
     },
     {
-      "id": "resource-d2024e514d3c5510800c8f74",
-      "title": "lift-visits.txt — Compare two entrance photos while the third lift picture still has no confirmed date.",
+      "id": "resource-d5862829e93823d2cb4c3cd1",
+      "title": "parse-day.h — Read a fixed-width calendar date without modifying the destination on failure.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/lift-visits.txt",
+      "path": "content/labs/native/score-series/parse-day.h",
       "kind": "example",
-      "sha256": "e8c59aa0f109bd9a852061f6f918321793d85bf56b445214d28b1302b9110ba4"
+      "sha256": "8b34b1b65cfc7f3c99e12a159b556caeaff684663b1592f4f97049bc1312c22d"
     },
     {
-      "id": "resource-65f30f320a5b735023b1a064",
-      "title": "envelope-date.c — Write a calendar date so the next reader knows which number is the month.",
+      "id": "resource-5c4431ff251679eb92e29a93",
+      "title": "parse-day.c — Validate the spelling and calendar fields before assigning a complete date.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/envelope-date.c",
+      "path": "content/labs/native/score-series/parse-day.c",
       "kind": "example",
-      "sha256": "83f147e2cee6fd67b6b6ec6f9207cf9d202ba7e300472375d3429610b63836e1"
+      "sha256": "a747c79f1331857331c99dc3d89050d1cf93ac2e19bd77bded24fb9101a56c37"
     },
     {
-      "id": "resource-ec628c587b4910130b71590e",
-      "title": "photo-fields.c — Use a structure to describe one dated picture.",
+      "id": "resource-2422d6d980bf716bf43d5e8b",
+      "title": "keep-valid-day.c — Demonstrate why a rejected date leaves the previous value intact.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/photo-fields.c",
+      "path": "content/labs/native/score-series/keep-valid-day.c",
       "kind": "example",
-      "sha256": "a6d1ff4a8251a107a1725be3a4359115036af1ff8d3018dc85d9a6ecf035a236"
+      "sha256": "f02393f7aa44ae7945b893aaefd30ce43a8638e5367ed773b8bd3d6e32610795"
     },
     {
-      "id": "resource-62db57fec10444f024c0746c",
-      "title": "date-width.c — Use a minimum field width and zero padding with printf.",
+      "id": "resource-d73c2e99fa13d128b608db84",
+      "title": "verify-calendar.c — Compare calendar results with independent boundary cases.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/date-width.c",
+      "path": "content/labs/native/score-series/verify-calendar.c",
       "kind": "example",
-      "sha256": "b610c3f363258d135a7779c116e939b86ddbb4dff7063617839bbe74b0213077"
+      "sha256": "e8cb99887e9c568c6a3d5fbca6412f53f0cde58f4749fb177ec44b499e867486"
     },
     {
-      "id": "resource-ad68308dab1d9aa11df413cb",
-      "title": "october-first.c — See when the order of the characters agrees with calendar order.",
+      "id": "resource-f7963b6955871ead05aed867",
+      "title": "earlier-day.c — Compare calendar components in order of significance.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/october-first.c",
+      "path": "content/labs/native/score-series/earlier-day.c",
       "kind": "example",
-      "sha256": "79e1253362e75f7f388d8bdbeb0f57c7088b92df84449da92f35468f7bf24423"
+      "sha256": "7ef6ca53d29af1f6ea0bcda4c19b0b8f3eb19e744a49299cb41b09673c1d954a"
     },
     {
-      "id": "resource-4b1ea5ff92aaf9d6a2e1be86",
-      "title": "last-day.c — Check a month before using it to look up a length in an array.",
+      "id": "resource-43b1d25c78caf9838e7923c9",
+      "title": "split-day-row.c — Split a fixed-width date from its expected day number without changing the source.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/last-day.c",
+      "path": "content/labs/native/score-series/split-day-row.c",
       "kind": "example",
-      "sha256": "d2635cc49cdb516f44b4901c50442adf9918bbe2e4a6e0ed167c0ff416ef66f4"
+      "sha256": "792acaca922846a9c761976ab15a263bb2b1782af111100ce75428e6516ced94"
     },
     {
-      "id": "resource-f7b7fbcb7ebf4a50c4dc8107",
-      "title": "leap-day.c — Apply the Gregorian calendar rules, including the two century cases.",
+      "id": "resource-ed4fbb500a2e6b711ce117e5",
+      "title": "ordinal-row.h — Store a date with its independently supplied day number.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/leap-day.c",
+      "path": "content/labs/native/score-series/ordinal-row.h",
       "kind": "example",
-      "sha256": "e0d845a7984233641f4d19041aa3e34e0090657024bdec75f6c61cdb779b6298"
+      "sha256": "90b75756d63188c50864b98de92f532d0f31e4114868b19b2e100ef854f19a12"
     },
     {
-      "id": "resource-57acd0acc4ae97630306b929",
-      "title": "ten-characters.c — Confirm the length and the position of every digit and dash before reading the values.",
+      "id": "resource-143105e3ffb4ffd3acd0e4c8",
+      "title": "ordinal-row.c — Validate both fields of a calendar row and reject duplicate dates.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/ten-characters.c",
+      "path": "content/labs/native/score-series/ordinal-row.c",
       "kind": "example",
-      "sha256": "25c51055e6920ed051c17c8f9e4b71bb6e564970b37f148afb1248109c74e8c9"
+      "sha256": "7ac1c19769031bc2017ee67284d8cdefd7e33fdd19ff3e628688dce509c33a82"
     },
     {
-      "id": "resource-6acdbfb0f12d24bf99d75a80",
-      "title": "read-the-digits.c — Build a number from a fixed group of checked digits.",
+      "id": "resource-47c28337b237166581c3cabf",
+      "title": "read-ordinal.c — Read an expected day number alongside its calendar date.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/read-the-digits.c",
+      "path": "content/labs/native/score-series/read-ordinal.c",
       "kind": "example",
-      "sha256": "ee07b199c4c3794240c680d42c5fc96e69f0cad64474897c82083b25aa9f6f48"
+      "sha256": "f67585c1623090caa2b62ad140925cfed8b603d8671c375e9aba12b1da533459"
     },
     {
-      "id": "resource-e1bb83069e1a05006087160d",
-      "title": "keep-the-good-date.c — Check a replacement in a separate structure before copying it to the original.",
+      "id": "resource-ff3c41e9a47adea94a385a88",
+      "title": "day-file.h — Read a set of date checks and report a rejected physical row.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/keep-the-good-date.c",
+      "path": "content/labs/native/score-series/day-file.h",
       "kind": "example",
-      "sha256": "fda6fecefe65a6c3cb4b705884f67277b91524942b05a743ff457fa41c885da3"
+      "sha256": "1fa147f65aa1a7ca4a1fe60568130ae4ab3f46e52b8d1e2176fb8fe80d26069d"
     },
     {
-      "id": "resource-e5351a125f60693736ab5208",
-      "title": "calendar-cases.c — Use a table of predictions to detect a change in date handling.",
+      "id": "resource-7c2e8c13caccfef4f4abc2f9",
+      "title": "day-file.c — Load complete calendar rows into a temporary list before accepting the file.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/calendar-cases.c",
+      "path": "content/labs/native/score-series/day-file.c",
       "kind": "example",
-      "sha256": "b025d5214ab0e0b905a7457240d7a3c7531680f45828304413e3fbbc7547108d"
+      "sha256": "f8f5d5c0911f6300f1cd7ca26c5322c1c7d9379f8e5d2b0754935aa26a28f0f7"
     },
     {
-      "id": "resource-8c9f0108c1abf33ce19e9a5f",
-      "title": "which-print-first.c — Choose the earlier of two known dates and recognise a tie.",
+      "id": "resource-92f62a292fc915cff4738e70",
+      "title": "load-ordinals.c — Read a complete file of calendar examples and display them in file order.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/which-print-first.c",
+      "path": "content/labs/native/score-series/load-ordinals.c",
       "kind": "example",
-      "sha256": "71ca7bc98a12e913b505250958e510eb693794e316860c4c383d6b51ab1fc070"
+      "sha256": "b9c27032b94cc52241bc1c43a27c9512ed5a489ead846451b6c0b39929c68bc9"
     },
     {
-      "id": "resource-c29ef878d4432c089a0d2f0d",
-      "title": "separate-the-number.c — Find a separator instead of guessing the width of a photo number.",
+      "id": "resource-8800522b96ac6bb4e199f20f",
+      "title": "refuse-repeat-day.c — Report a repeated calendar date without replacing a valid list.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/separate-the-number.c",
+      "path": "content/labs/native/score-series/refuse-repeat-day.c",
       "kind": "example",
-      "sha256": "591742002ce0a1f9379a2864ddf1736f1615a513d4b9f4040ae89bbad6151b35"
+      "sha256": "b7777f3d9efb8a05abb93df2705f9ba531bfa43208483c3d41f547192e52bd36"
     },
     {
-      "id": "resource-cbcdff68f00ca2547b083e9f",
-      "title": "one-note-per-print.c — Accept two different pictures taken on the same day while keeping one date per photo.",
+      "id": "resource-6f9fd9c35e3e874cac505d13",
+      "title": "look-up-ordinal.c — Use the full date as a lookup key for an expected ordinal.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/one-note-per-print.c",
+      "path": "content/labs/native/score-series/look-up-ordinal.c",
       "kind": "example",
-      "sha256": "0fe3613616e1590e11ae7d23e1d242cf05a6b74fd18949ab8841a93b09d45cfc"
+      "sha256": "332ba934c16c8209ff60d349ad2f19f60a22392a5b6a975545fbd981455eca6e"
     },
     {
-      "id": "resource-a5a8ac8d0fbf5913a274405e",
-      "title": "read-the-insert.c — Read the checked rows of a text file and display the dates in file order.",
+      "id": "resource-0f0d56e110afda3963903eb1",
+      "title": "unlisted-day.c — Distinguish a valid date from a date listed in the input file.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/read-the-insert.c",
+      "path": "content/labs/native/score-series/unlisted-day.c",
       "kind": "example",
-      "sha256": "3fc886af96337f4cf71643b625058ee051ae8ea4bc3859faef519d3366aa66f7"
+      "sha256": "bf7bcf04444c91f83498ddfb12215b0988f0b15a8c5405d3996f10d7664fe451"
     },
     {
-      "id": "resource-e64af92cf558096caaa03252",
-      "title": "refuse-the-copy.c — Use a temporary list to reject an incomplete replacement.",
+      "id": "resource-20b883744f0dba7ac2ce2ced",
+      "title": "invalid-day-row.c — Identify the first rejected row without counting it as accepted input.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/refuse-the-copy.c",
+      "path": "content/labs/native/score-series/invalid-day-row.c",
       "kind": "example",
-      "sha256": "689351b9f32fa403de7e4f5a15913c72c483c55d8ec5e4640374532dacd66bad"
+      "sha256": "e00e1080013b94208666088b5d00cc53bbe08555e23008a525c2a92684d64651"
     },
     {
-      "id": "resource-d2dde8c350530f4b951f9d8b",
-      "title": "dates-beside-names.c — Connect the guide and the insert using the picture number.",
+      "id": "resource-1f8b633e0a93293547518cba",
+      "title": "one-year-rows.c — Select all saved dates belonging to one year.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/dates-beside-names.c",
+      "path": "content/labs/native/score-series/one-year-rows.c",
       "kind": "example",
-      "sha256": "d4c0423afe63b23968208c38e74ae4bda628f489c06c7c90ce3023dfee01e935"
+      "sha256": "95fd7a45b7a6db57f0170b07181aa6e55916e541e0dc4509b7d5a3419c681099"
     },
     {
-      "id": "resource-4bca5c2e2e645b0e1d7594fe",
-      "title": "dates-missing.c — Print the guide entries that have no corresponding date note.",
+      "id": "resource-87c0fc0ba4deacae1de9e385",
+      "title": "inclusive-days.c — Include both endpoints when selecting dates in a closed interval.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/dates-missing.c",
+      "path": "content/labs/native/score-series/inclusive-days.c",
       "kind": "example",
-      "sha256": "ea2cd12f19b383708e7fc1d84265ce8e4a65b9ad3c8d8f9118fc1f7763eae0d8"
+      "sha256": "d75f593ca2b6fd7b2ce1176ca353473ba78582296c68c16e9ad85cbe13bfba5a"
     },
     {
-      "id": "resource-382be12926cb1cd21efa7beb",
-      "title": "no-such-page.c — Start with the insert to identify a photograph missing from this edition.",
+      "id": "resource-9f6b45ab3491b60691648469",
+      "title": "latest-day.c — Keep the latest date found during a single pass through the records.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/no-such-page.c",
+      "path": "content/labs/native/score-series/latest-day.c",
       "kind": "example",
-      "sha256": "c09b82d53f530b5175e49fe3fe91f5831797bdb46aad1624f1dfaff7248ad510"
+      "sha256": "8155068c430c889725c0e23f185e6175fbc9938bef24261ccbbe3c3a6e41534d"
     },
     {
-      "id": "resource-1f5cc14fd645061ac94a12b4",
-      "title": "one-visit.c — Check all the dates even after the first match.",
+      "id": "resource-1a69b56307b0901144158b46",
+      "title": "sort-ordinals.c — Sort an independent copy of the complete calendar records.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/one-visit.c",
+      "path": "content/labs/native/score-series/sort-ordinals.c",
       "kind": "example",
-      "sha256": "65371c45b2b7533bfea0bef338a38593959d0d096f987279005cf3eddc08159d"
+      "sha256": "6823990c484ff451f4a19623595b99777da2c626fca6e4c7b801a7494ae370b1"
     },
     {
-      "id": "resource-f310380e178b79ba7c7d8232",
-      "title": "include-both-days.c — Compare each date with a first and last allowed day.",
+      "id": "resource-d6c70fd26ebd52d7c923fe0a",
+      "title": "enter-calendar-day.c — Read one complete date from the terminal and check its validity.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/include-both-days.c",
+      "path": "content/labs/native/score-series/enter-calendar-day.c",
       "kind": "example",
-      "sha256": "017bc021f556180293f84baf1971e9f7c09832d7ac2ac55043a2d7c5aaf64530"
+      "sha256": "10f92b0ef93a3c29cb9b5e86ee8d54b807819cd104e458404dabe677b82d8c0f"
     },
     {
-      "id": "resource-8e1b62ea10b81793083056f0",
-      "title": "latest-visit.c — Use one pass to find the last date and a second to collect ties.",
+      "id": "resource-7b0bfe5cb26b6b7ff59dccfd",
+      "title": "calendar-query.c — Read repeated requests and distinguish a missing date from invalid input.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/latest-visit.c",
+      "path": "content/labs/native/score-series/calendar-query.c",
       "kind": "example",
-      "sha256": "5c70df0c18a886163922c57fc233b41d92b106fd19584fed62bc6b0c819f4364"
+      "sha256": "408162553a99f1ea3eaed034c6bacdf02d55db3ced0a91444358260d1b76b93c"
     },
     {
-      "id": "resource-48613880f9254e25f83621ea",
-      "title": "date-order-copy.c — Insert each note into its place while keeping photos from the same day in their original order.",
+      "id": "resource-b3af6ebe056e1d4adc3b895c",
+      "title": "compare-ordinal-years.c — Show why a day number needs a year before comparison.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/date-order-copy.c",
+      "path": "content/labs/native/score-series/compare-ordinal-years.c",
       "kind": "example",
-      "sha256": "f2799052a96109c6b243a5229167c9d92874da6ba1af5ebad1c305446535dde1"
+      "sha256": "bdf556a7baaa54d876ce44f7b6f410fd0c2320a6e75349bf5144f5ff8bfd07b2"
     },
     {
-      "id": "resource-85e406dbe1252704d41fe07d",
-      "title": "ask-for-a-day.c — Read a complete line, explain a mistake and wait for the next request.",
+      "id": "resource-77c5bb1e6a2d8abc68d6807c",
+      "title": "elapsed-in-year.c — Distinguish elapsed days from the inclusive number of calendar dates.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/ask-for-a-day.c",
+      "path": "content/labs/native/score-series/elapsed-in-year.c",
       "kind": "example",
-      "sha256": "4242daab90172ecebd7492a5fadfe3e232b4571c7a75c9375486ec33d57c2e89"
+      "sha256": "94e324cf06c525f7ab15f56c8d537a72ebefa3528a044912720be2b53aa3859a"
     },
     {
-      "id": "resource-20efd90210fafa19ae2f07fe",
-      "title": "visit-viewer.c — Combine the date reader, the notes and the guide in one keyboard program.",
+      "id": "resource-f7dfa70585764fff569c5ad0",
+      "title": "ordinal-day.h — Calculate a day number and a signed calendar difference for valid dates.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/visit-viewer.c",
+      "path": "content/labs/native/score-series/ordinal-day.h",
       "kind": "example",
-      "sha256": "cc0f3f2911dd64cd14dbc2e0dc17ea55255ad030596ca341320515e7c6a2d32f"
+      "sha256": "4bae0580a11fe1bacb548e9cc9d59bb9c1a9d7b180d20c6d57ad511e2fac5b06"
     },
     {
-      "id": "resource-01281437e06fdc431f09ac9b",
-      "title": "compare-prints.c — Use two separate results when comparing photographs from one guide.",
+      "id": "resource-cedb0472151272028d8e9a9d",
+      "title": "ordinal-day.c — Calculate elapsed calendar days without time zones or clock arithmetic.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/compare-prints.c",
+      "path": "content/labs/native/score-series/ordinal-day.c",
       "kind": "example",
-      "sha256": "81efa23ee721b6a3249a63fdee08fbff7e0e598ac7da1e0265d7eb008f97ebea"
+      "sha256": "fe5b032af7629b771160f4a45da3f0700b8e600b2aa0ae85f9ebd1c586919696"
     },
     {
-      "id": "resource-0ba3a24aa720b15c98dd5592",
-      "title": "count-midnights.c — Distinguish a difference in calendar days from a count that includes both dates.",
+      "id": "resource-b65f68cd1bf82433e081f4b1",
+      "title": "trace-ordinal.c — Trace the day number of 19 April 2024 through the preceding months.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/count-midnights.c",
+      "path": "content/labs/native/score-series/trace-ordinal.c",
       "kind": "example",
-      "sha256": "e1adef6e3347924ee500b24b32062eac7afaace4c59b8145c0d0cb523493c2b2"
+      "sha256": "016e195a85ef6bbd2ad21b3db98cd1ee607be8c2a2830f63a388115c53f84e67"
     },
     {
-      "id": "resource-02a2b75ee963aa6b44240e68",
-      "title": "days-since-january.c — Add the lengths of the finished months before adding the day of the current month.",
+      "id": "resource-1dd9d838168e2dc3bb7cdb54",
+      "title": "span-years.c — Explain the published difference between July 2024 and February 2026.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/days-since-january.c",
+      "path": "content/labs/native/score-series/span-years.c",
       "kind": "example",
-      "sha256": "df99beb6498274b399a810fd8810c6f3b2bbc8321827887f1b135928cfa5e91a"
+      "sha256": "f8b9a1c5d66fcc00bbcf8531e6486cce7183cdd8eae052746e141ac67fab4d07"
     },
     {
-      "id": "resource-78fae8bebe4fce27440fcc94",
-      "title": "across-new-year.c — Count completed years once so the day numbers continue across January.",
+      "id": "resource-97663344bf5a99e6a032cd70",
+      "title": "check-day-span.c — Check equal dates, year boundaries, reversed inputs and the full interval.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/across-new-year.c",
+      "path": "content/labs/native/score-series/check-day-span.c",
       "kind": "example",
-      "sha256": "c097dc40ec4dedcf84c863285f6605fcfa75aa7f966604ab94fb283ac4624430"
+      "sha256": "a52e4b02796811f18df29c7071b666de10dd601c9e36c8042ddce72b62c29457"
     },
     {
-      "id": "resource-235898bd572edd62c84f5ca0",
-      "title": "check-the-gap.c — Compare signed day differences with values you worked out on paper.",
+      "id": "resource-f1ea0bb7f330dadab082446a",
+      "title": "choose-two-dates.c — Parse two command-line dates before calculating their signed difference.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/check-the-gap.c",
+      "path": "content/labs/native/score-series/choose-two-dates.c",
       "kind": "example",
-      "sha256": "514ef9f556cacbc7a32109cd102c9451d5ecb4b56d520fb5c21cb1e9cee0a02b"
+      "sha256": "9ba7986e492c9b37a2537e4584a2a1c544cd6f7d7885d90f88ec270d62c05ac6"
     },
     {
-      "id": "resource-aa07db347b0cc5872d2766ad",
-      "title": "choose-a-pair.c — Report how many pictures can actually be compared before offering a pair.",
+      "id": "resource-432b64bad2afc063d99af3da",
+      "title": "audit-ordinals.c — Detect a plausible but incorrect day number in an otherwise valid file.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/choose-a-pair.c",
+      "path": "content/labs/native/score-series/audit-ordinals.c",
       "kind": "example",
-      "sha256": "d27268f2bd2964afb7f21f4690d4be939b680ee252911af252ceef17db135aa5"
+      "sha256": "71d201e3abcc6ad569251f791cc6e87f9cbdcd34b15d1e05471c4e653924e578"
     },
     {
-      "id": "resource-7679b470838e7be3b5b8b633",
-      "title": "proof-the-pair.c — Use a known pair of prints to check the order and the gap.",
+      "id": "resource-8ffe29337be1ff3e1c017566",
+      "title": "calendar-report.c — Verify saved day numbers and report the interval between two selected dates.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/proof-the-pair.c",
+      "path": "content/labs/native/score-series/calendar-report.c",
       "kind": "example",
-      "sha256": "50c50ddaa200780d01555298f2ed3a6b5e87f1fa0235cf802cfe45cdc4f855c8"
+      "sha256": "e650ebbb200f3b1598209b04a1ea14c9e715f8a306371ec6f9e9319be71a7169"
     },
     {
-      "id": "resource-5176f8bf076133cc29de12e7",
-      "title": "entrance-proof.c — Read a caption and present a dated comparison only when the two pictures are identified.",
+      "id": "resource-dcbe08a79858ddc27c7981ff",
+      "title": "calendar-checks.txt — four calendar checks",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/entrance-proof.c",
+      "path": "content/labs/native/score-series/calendar-checks.txt",
       "kind": "example",
-      "sha256": "92499d021094e101e4546e606dea011783d1b0387bf3da550c557cb251f6d394"
+      "sha256": "f6a8abe7bda9fcd37a0e5c7ba1b20d9049a4a5ab18a3c209595a7bac34a97921"
     },
     {
-      "id": "resource-9735461105580c9e7c1b53ad",
-      "title": "row.h — Picture record reader",
+      "id": "resource-d06bfc567a4f1060523620e1",
+      "title": "calendar-repeat.txt — a repeated date",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/row.h",
+      "path": "content/labs/native/score-series/calendar-repeat.txt",
       "kind": "example",
-      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
+      "sha256": "370f0960dcc0d4f79f513dc64ea3bfb0c7d6130eb52111163e7720b1a2f8ff89"
     },
     {
-      "id": "resource-36235d0a672f6d9d019d0f7a",
-      "title": "row.c — Picture record reader",
+      "id": "resource-8d1e00e40909d9186098309a",
+      "title": "calendar-invalid.txt — an impossible date",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/row.c",
+      "path": "content/labs/native/score-series/calendar-invalid.txt",
       "kind": "example",
-      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
+      "sha256": "16314ec2f2e15cb959a1b5b73faed44b12d88bd995feda8a1e6001b8e7fcfc2b"
     },
     {
-      "id": "resource-dd810d8527b1c1edfa51bc0c",
-      "title": "mark-number.h — Picture record reader",
+      "id": "resource-8c9f1ffffa31fc174ecf82d3",
+      "title": "calendar-wrong.txt — one incorrect day number",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/mark-number.h",
+      "path": "content/labs/native/score-series/calendar-wrong.txt",
       "kind": "example",
-      "sha256": "4e7b2c602b2dedbb9d5ec47640270887b1f8fb863b1af9d1a1e1f34154a88429"
+      "sha256": "6db12822c7a589c55c378ea935dc43c6cabf536e1fd2a7a2e9e633cd7d81955c"
     },
     {
-      "id": "resource-f6f309a60fee55b3f8622a44",
-      "title": "mark-number.c — Picture record reader",
+      "id": "resource-72d143526daffc0034ab4d6c",
+      "title": "bounded.h — Describe a complete line, a rejected line, end of input and a read error.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/mark-number.c",
+      "path": "content/labs/native/score-series/bounded.h",
       "kind": "example",
-      "sha256": "0266d80ba8a4b2ca81f76d5673c7c06e02ef5f07f41f6055c41fea056fe867ec"
+      "sha256": "c5858d650abfad31f21d41896ccdeed3086dbf6320165e3bcfbd28a5ea50b416"
     },
     {
-      "id": "resource-da50e153aac459d411d84628",
-      "title": "record.h — Picture record reader",
+      "id": "resource-4aa8e00a81202771a792050a",
+      "title": "bounded.c — Consume a complete LF or CRLF line before returning a rejection to the caller.",
       "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/record.h",
+      "path": "content/labs/native/score-series/bounded.c",
       "kind": "example",
-      "sha256": "58ae72c8847130d38b59ef21a677dd69131884c46243fdf32cd6b1df3f96a8fb"
-    },
-    {
-      "id": "resource-7212ac9e589f1829ef4b3785",
-      "title": "record.c — Picture record reader",
-      "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/record.c",
-      "kind": "example",
-      "sha256": "4cad8baeba3618c24614b2ca466939333f7afdf7d0a3c867941e4a098b4daa4f"
-    },
-    {
-      "id": "resource-6eb73527e5b4df9cf49da6da",
-      "title": "csv-picture.h — Picture record reader",
-      "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/csv-picture.h",
-      "kind": "example",
-      "sha256": "18ab0fa0fd7bcc5db19d05d2c8eef5ed8eba3c8577afdeabb901e82638446d4e"
-    },
-    {
-      "id": "resource-495cc51087c8af0e25877243",
-      "title": "csv-picture.c — Picture record reader",
-      "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/csv-picture.c",
-      "kind": "example",
-      "sha256": "a53f1989c57b69f1d60f1d38fbfaa80b0edc450e809952f04e7f8ac4518e16a4"
-    },
-    {
-      "id": "resource-65fddf3613a8450dc52e00b7",
-      "title": "album.h — Picture record reader",
-      "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/album.h",
-      "kind": "example",
-      "sha256": "57ea8f163756e5939413173720fa0a1037d9bb7e68ce268de7c8fcd7367a9709"
-    },
-    {
-      "id": "resource-6a55b6a7b16aa23f79962880",
-      "title": "album.c — Picture record reader",
-      "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/album.c",
-      "kind": "example",
-      "sha256": "19331554d8e514d61b1eeb0d84d4b9b81b714378f7a0f68f0bffc0caeb6c334c"
-    },
-    {
-      "id": "resource-5ea785f97bf844b8a6750ec2",
-      "title": "album-file.h — Picture record reader",
-      "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/album-file.h",
-      "kind": "example",
-      "sha256": "bcf01c48b0cd572d96167ee7b0a42461f968047d1a4c290fd6508738a1668aab"
-    },
-    {
-      "id": "resource-48798e4cd44988f1a61ebb57",
-      "title": "album-file.c — Picture record reader",
-      "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/album-file.c",
-      "kind": "example",
-      "sha256": "bcf7980c9664c4a39dc3daec95e913e6e638dbd8b3d10f0aa8e4c08e2b17fd44"
-    },
-    {
-      "id": "resource-eb4df3a42b9b3bcd47c570a1",
-      "title": "photo-mark.h — Picture record reader",
-      "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/photo-mark.h",
-      "kind": "example",
-      "sha256": "07abe0d92127c7b373832c15f6b649cd033153d8d0c5439cb8008838217da086"
-    },
-    {
-      "id": "resource-ec830f151551471431169dc9",
-      "title": "photo-mark.c — Picture record reader",
-      "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/photo-mark.c",
-      "kind": "example",
-      "sha256": "28f1dd78052b2231706cec9b024fbfd4203c7e140a30ee0dc343926eed8d9bf4"
-    },
-    {
-      "id": "resource-b1c63cf69276be7d0a81b8f3",
-      "title": "revised.csv — Original photograph list",
-      "topic": "computer-to-c-photo-dates",
-      "path": "labs/native/picture-records/revised.csv",
-      "kind": "example",
-      "sha256": "6aa34d02566ad672586272003bbf0ca01334cd3c12d4c68557754ba89f668a7a"
+      "sha256": "083f376fb165882cbb449e22075792fc714291dc5ffb02bdda71d5fb908abe42"
     }
   ]
 }

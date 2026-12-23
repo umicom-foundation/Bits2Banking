@@ -29,11 +29,15 @@ The address operator produces a pointer. Each parameter receives a copy of an ad
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/swap_values/step-5.svg)
 
+**Does C stop passing by value when we use pointers?**
+
+C still passes values. This time the values are addresses. The function can use each copied address to reach an integer that belongs to main.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `swap(&x, &y);` in `swap_values.c`.
-3. Predict the result of this experiment. Draw arrows from a to x and from b to y in a fresh diagram.
+3. Draw arrows from a to x and from b to y in a fresh diagram.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -124,4 +128,8 @@ In the replacement order, change `Sam Li` back to `Sam Lee`. Keep the 5. Recompi
 
 [Previous](04-note-position.md) · [Next](06-note-lost.md) · [Course contents](index.md) · [Office conversation 745](../../videos/scripts/meet-umicom/745-note-spelling.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Draw arrows from a to x and from b to y in a fresh diagram.
 -->

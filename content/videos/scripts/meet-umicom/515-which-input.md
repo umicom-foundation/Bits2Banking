@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/515-which-input.md
 
 PURPOSE:
-Stage the office conversation “Which file couldn’t you read?”
+Demonstrate the lesson with outline-read-limit.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where does reading resume after a rejected line?
+
+**Episode 515** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Measure the first two lines
+
+*Adam and Sammy look at `outline-read-limit.c` on the office monitor.*
+
+**Adam** “Earlier I saw two letters left over after the second read. With space for sixteen bytes, should I get those same two letters next?”
+
+**Sammy** “Good question. Check which function we're calling. When we used f gets directly, it stopped as soon as the space for text ran out. This time we're using our complete line reader. What does it do with a line that won't fit?”
+
+## 0:25–1:15 · Reserve one byte for zero
+
+*Show [Reserve one byte for zero](../../../assets/illustrations/c-workshop/score-series/text-rows-15-trace.svg) on @image1. Count the whole numbered entry, including every space.*
+
+**Adam** “It marks the line as bad. But if it stopped reading straight away we'd be halfway through that line again.”
+
+**Sammy** “Follow the loop in the reader. It stops putting characters into the array, but it keeps reading to the line ending. That's why the next call can start at the beginning of lesson forty-two.”
+
+**Adam** “The first line in the second file fits. Is that because the lesson number is shorter?”
+
+## 1:15–2:20 · Read again after rejection
+
+*Show [Read again after rejection](../../../assets/illustrations/c-workshop/score-series/text-rows-15-result.svg) on @image1. Point to 42 at the start of the second read.*
+
+**Sammy** “Count the digits. Both numbers take two bytes. Look at the title instead. The word for has three letters. The word while has five. That difference is enough to put one title exactly on the limit and the other over it.”
+
+**Adam** “Then eighteen positions for text plus one for the end should make them both fit. I'll change the array to nineteen.”
+
+**Sammy** “Compile again with that one change. Check the first and second lines of each file. You should now see both second titles in full.”
+
+[Follow the written steps](../../../start/computer-to-c/compare-lines/15-which-input.md) · [Previous episode](514-out-of-step.md) · [Next episode](516-compare-lines.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which file couldn’t you read?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which file couldn’t you read?
 
 **Episode 515** · Target 2:09 · Umicom office
@@ -88,3 +131,5 @@ Load [line-which-input-result.png](../../../assets/illustrations/office-video/li
 **Sammy.** Yes. We kept the reply beside the name we used. Try changing the order and see which name comes up.
 
 [Work through the example](../../../start/computer-to-c/compare-lines/15-which-input.md) · [Previous episode](514-out-of-step.md) · [Next episode](516-compare-lines.md) · [Opening series](index.md)
+
+-->

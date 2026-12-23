@@ -29,11 +29,15 @@ The precision in the format controls the displayed digits. The underlying calcul
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/toggle_mean/step-7.svg)
 
+**Will changing the format change the calculation?**
+
+Look just after the format string. The same expression supplies the quotient in both builds. The precision tells the formatting function how many places to show after the decimal point.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `g_snprintf(line, sizeof line, "Mean: %.2f", sum / n);` in `toggle_mean.c`.
-3. Predict the result of this experiment. Replace %.2f with %.3f. Rebuild and select Show mean.
+3. Replace %.2f with %.3f. Rebuild and select Show mean.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -225,4 +229,8 @@ Restore 2 for Nura and reopen the program. Choose Review and Check again without
 
 [Previous](06-review-reread.md) · [Next](08-window-proof.md) · [Course contents](index.md) · [Office conversation 771](../../videos/scripts/meet-umicom/771-review-again.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Replace %.2f with %.3f. Rebuild and select Show mean.
 -->

@@ -29,11 +29,15 @@ The increment belongs to the loop header. The next visit to the body uses a new 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/trace_sum/step-6.svg)
 
+**Is the second addition always exactly two debugger commands away?**
+
+The stops depend on how the source lines map to the compiled instructions. Follow the displayed line until you reach the addition again. Confirm the new index before reading the element.
+
 ## Try it
 
 1. Start from the debugger position shown in the previous step. For the first step, start GDB with the compiled program.
 2. Find `for (size_t i = 0; i < length; ++i) {` in `trace_sum.c`.
-3. Predict the result of this experiment. Step to the second addition. Inspect i and values[i] again.
+3. Step to the second addition. Inspect i and values[i] again.
 4. Keep GDB open between steps.
 
 ## Check your reasoning
@@ -129,4 +133,8 @@ Quit. In a new session replace the condition with `requested == 3`. Type `run`, 
 
 [Previous](05-queue-caller.md) · [Next](07-queue-watch.md) · [Course contents](index.md) · [Office conversation 810](../../videos/scripts/meet-umicom/810-queue-condition.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Step to the second addition. Inspect i and values[i] again.
 -->

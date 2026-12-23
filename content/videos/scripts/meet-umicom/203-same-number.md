@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/203-same-number.md
 
 PURPOSE:
-Stage the office conversation “Why does it say the sheet is full when I’ve sent the same picture twice?”
+Show how to check for a repeated position with duplicate-first.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can an array be full and already contain my record?
+
+**Episode 203** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Choose which condition to check first
+
+*Sara and Sammy look at `duplicate-first.c` on the office monitor.*
+
+**Sara** “Sammy, I'm asking to add position one and the program says the array's full. But look, position one's already in there. I don't need another place for it.”
+
+**Sammy** “You're right. Let's think about what would be useful to know here. If I gave you a bigger array, would that solve the problem with position one?”
+
+## 0:25–1:15 · Follow the two requests
+
+*Show [Follow the two requests](../../../assets/illustrations/c-workshop/score-series/grow-03-trace.svg) on @image1. Point to the stored position and its array index.*
+
+**Sara** “No. I'd still have two records with the same position. I'd like to know whether it's already there before I try to make room.”
+
+**Sammy** “Let's put that question first. We'll go through the records we're using. Stop me as soon as the position on the screen matches the number you asked for.”
+
+**Sara** “Three, then one. Stop there. That's the one with 72. So we can give an answer without looking at the capacity at all.”
+
+## 1:15–2:20 · Check both answers
+
+*Show [Check both answers](../../../assets/illustrations/c-workshop/score-series/grow-03-result.svg) on @image1. Compare the two answers for the same array.*
+
+**Sammy** “Exactly. Now ask for position four. This time we go through all three records and don't find it. What do we still have to check?”
+
+**Sara** “Whether we've got room to add it. We haven't. So now it makes sense to tell me the array's full.”
+
+**Sammy** “Let's run both requests. Same three records, same amount of space and two different answers. Try giving it room for four. Tell me which of those two answers you expect to change.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/03-same-number.md) · [Previous episode](202-last-place.md) · [Next episode](204-accept-photo.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why does it say the sheet is full when I’ve sent the same picture twice?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why does it say the sheet is full when I’ve sent the same picture twice?
 
 **Episode 203** · Target 2:23 · Umicom office
@@ -96,3 +139,5 @@ Load [album-same-number-result.png](../../../assets/illustrations/office-video/a
 **Sammy.** You can. I’ll get on with finding a place for the ramp.
 
 [Work through the example](../../../start/computer-to-c/growing/03-same-number.md) · [Previous episode](202-last-place.md) · [Next episode](204-accept-photo.md) · [Opening series](index.md)
+
+-->

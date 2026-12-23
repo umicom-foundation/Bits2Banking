@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “The first yes moves from index 1 to index 2 when the question changes.”
+**Adam** “Does the predicate return the position of the score?”
+
+**Sammy** “The comparison returns a truth value. The surrounding loop owns the position. Read the return inside that loop to see how a true answer becomes an index.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the comparisons for the key 73 in the order the loop sees them.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the key and selected comparison above the array. Stop the trace at the first true result or at the end of the array.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “72 differs. The second score is equal.”
 
-**Sammy** “Here’s a question for the next step. Does the boundary count?”
+*Next question on @image1 · Does the boundary count?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/02-reply-number.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-receipts-c/02-reply-number.md) on screen.*
+
+[Work through the example](../../../start/visitor-receipts-c/02-reply-number.md) · [Previous episode](837-reply-silence.md) · [Next episode](839-reply-lookup.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -114,4 +118,14 @@ Stage the office conversation “What makes this a new order?”
 
 [Work through the example](../../../start/visitor-receipts-c/02-reply-number.md) · [Previous episode](837-reply-silence.md) · [Next episode](839-reply-lookup.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first yes moves from index 1 to index 2 when the question changes.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/02-reply-number.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does the boundary count?”
 -->

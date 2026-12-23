@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/513-a-line-ends.md
 
 PURPOSE:
-Stage the office conversation “What can I print when one line runs out?”
+Demonstrate the lesson with outline-prefix.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which characters differ when one string is a prefix?
+
+**Episode 513** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Stop at the shorter title
+
+*Islam and Sammy look at `outline-prefix.c` on the office monitor.*
+
+**Islam** “Every letter in the shorter title matches. How can the program give me a different column if I've run out of letters?”
+
+**Sammy** “Let's stop just after the r in for. On the first line, what's between that letter and the capital L in Loop?”
+
+## 0:25–1:15 · Look just after the shared prefix
+
+*Show [Look just after the shared prefix](../../../assets/illustrations/c-workshop/score-series/text-rows-13-trace.svg) on @image1. Pause after the r in both strings before uncovering the labels.*
+
+**Islam** “A space. On the other side I can't see anything. That's where I stopped typing.”
+
+**Sammy** “Now think about the shorter string in memory. C needs to know where it finishes. Right after the r there's a byte with the value zero. When the loop compares the space with that zero, it has found the first difference.”
+
+**Islam** “So column twelve is a position I can examine in both arrays. But I mustn't keep going to see if the letters after it agree.”
+
+## 1:15–2:20 · Display the two different bytes
+
+*Show [Display the two different bytes](../../../assets/illustrations/c-workshop/score-series/text-rows-13-result.svg) on @image1. Read the byte column and then show the zero in memory.*
+
+**Sammy** “That's right. We have no reason to read beyond the terminator. Look at the small function called show. If we asked the terminal to print a zero byte directly, we wouldn't get a useful letter on the screen. What does the function do instead?”
+
+**Islam** “It prints end in brackets. On the other side it prints space. Does that mean there was a zero in the file?”
+
+**Sammy** “No. We're looking at strings in memory. The line reader supplies the terminating zero. The words in brackets are there to help us see what stopped the comparison.”
+
+[Follow the written steps](../../../start/computer-to-c/compare-lines/13-a-line-ends.md) · [Previous episode](512-a-space-apart.md) · [Next episode](514-out-of-step.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What can I print when one line runs out?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What can I print when one line runs out?
 
 **Episode 513** · Target 2:11 · Umicom office
@@ -92,3 +135,5 @@ Load [line-a-line-ends-result.png](../../../assets/illustrations/office-video/li
 **Sara.** One place further along.
 
 [Work through the example](../../../start/computer-to-c/compare-lines/13-a-line-ends.md) · [Previous episode](512-a-space-apart.md) · [Next episode](514-out-of-step.md) · [Opening series](index.md)
+
+-->

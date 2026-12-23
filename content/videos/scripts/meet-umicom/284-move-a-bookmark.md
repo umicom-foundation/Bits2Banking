@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/284-move-a-bookmark.md
 
 PURPOSE:
-Stage the office conversation “What if I only wrote down the page number?”
+Show how to move a bookmark between two versions with move-selection.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why can't I just add one to every saved number?
+
+**Episode 284** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Give the original number
+
+*Sara and Sammy look at `move-selection.c` on the office monitor.*
+
+**Sara** “Sammy, we know you've put one blank line into the program. Why don't we just add one to all the numbers we've saved?”
+
+**Sammy** “Try it on the input check. Put your finger on line seven in the first listing and move straight across to the other one. Where's the same check?”
+
+## 0:25–1:15 · Trace the effect of one edit
+
+*Show [Trace the effect of one edit](../../../assets/illustrations/c-workshop/score-series/mark-12-trace.svg) on @image1. Leave the first two line numbers fixed while inserting the blank line.*
+
+**Sara** “Still on seven. Oh, the blank line comes after it. Adding one would point to the return underneath. Can we try the same thing with the division?”
+
+**Sammy** “Yes. Start with ten in the first version. We keep the text of that line, then look for it in the second version. Which line has the division now?”
+
+**Sara** “Eleven. So when I run it with seven, I should get seven back. When I run it with ten, I should get eleven. What about the blank line at two?”
+
+## 1:15–2:20 · Compare both sides of the edit
+
+*Show [Compare both sides of the edit](../../../assets/illustrations/c-workshop/score-series/mark-12-result.svg) on @image1. Compare the first two results before trying the empty source line.*
+
+**Sammy** “Let's look at that one. You can ask the editor to show you an empty row. But if we use empty text as our bookmark, what else could we find in the new listing?”
+
+**Sara** “The other blank line you added. There's nothing in either of them to tell them apart. So this program won't save an empty line.”
+
+**Sammy** “Exactly. Check the three replies in that order. Next we'll close the program altogether and see what we have to write to a file to find that division again.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/12-move-a-bookmark.md) · [Previous episode](283-saved-order.md) · [Next episode](285-save-one-mark.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if I only wrote down the page number?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if I only wrote down the page number?
 
 **Episode 284** · Target 2:19 · Umicom office
@@ -90,3 +133,5 @@ Load [bookmark-move-a-bookmark-result.png](../../../assets/illustrations/office-
 [Work through the example](../../../start/computer-to-c/bookmarks/12-move-a-bookmark.md) · [Previous episode](283-saved-order.md) · [Opening series](index.md)
 
 [Next episode · What will be left when I close the program?](285-save-one-mark.md)
+
+-->

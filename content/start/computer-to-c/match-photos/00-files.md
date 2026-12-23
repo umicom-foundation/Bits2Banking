@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/match-photos/00-files.md
 
 PURPOSE:
-Set up the practice folder and supply the practice times and support code used here.
+Prepare the compiler, first program and input files for the chapter.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,141 @@ LICENCE:
 MIT
 -->
 
+# Prepare the lookup exercises
+
+Lesson 50 is the fourth entry in this extract. Why would an array index of 50 take you outside it? Follow a lesson number from the printed outline into a C structure, then find it in a file.
+
+## 1. Open a terminal
+
+On Windows press the Windows key, type PowerShell and open PowerShell 7. The older screenshot highlights Windows PowerShell, a separate version. On Linux open a terminal running Bash. Start in a folder where you can create files.
+
+![Find PowerShell using Windows Search](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg)
+
+Type `gcc --version` and press Enter. Look for the compiler version on the first line. If you see a message saying GCC is not recognised, [check the compiler location in PowerShell](../../first-workspace/02-find-gcc.md). On Linux check that the GCC package is installed. Use the same terminal for the next step.
+
+## 2. Make a folder
+
+If a folder with this name exists, choose another name and change it in both commands.
+
+**PowerShell on Windows**
+
+```powershell
+New-Item -ItemType Directory -Name c-lesson-lookup
+Set-Location -LiteralPath c-lesson-lookup
+```
+
+**Bash on Linux**
+
+```bash
+mkdir c-lesson-lookup
+cd c-lesson-lookup
+```
+
+## 3. Save and run the first example
+
+1. Open a blank document in your editor. The screenshots come from the average exercise. For this lesson use the filename `topic-key.c`.
+2. Open [Read a lesson number from the C outline](01-number-on-the-back.md). Copy the C program from the include line to the last closing brace, or save the linked file below.
+3. Choose **Save As** and select the folder you created. If your editor offers a file type, choose **All files**. Confirm that the name ends in `.c` without an extra `.txt`.
+
+![An empty C document in Visual Studio Code](../../../assets/screenshots/c-average-empty-editor.png)
+
+Main program · [topic-key.c](../../../labs/native/score-series/topic-key.c)
+
+Use the Open command to check the file. Keep the editor open beside the terminal.
+
+![Use the Open command in the editor](../../../assets/screenshots/c-average-open-command.png)
+
+Run the first command in the terminal you chose. If the compiler reports an error, check the first line it mentions and try again. When compilation succeeds, use the next command to run the program. The last command prints its exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra topic-key.c -o topic-key.exe
+.\topic-key.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra topic-key.c -o topic-key
+./topic-key
+echo $?
+```
+
+```text
+Lesson 41
+The while Loop
+```
+
+The last command should print zero. This is the exit status. It appears after the lines printed by the program. If the output is different, check the program name after `-o` and the name you typed to run it.
+
+## 4. Read the example
+
+The examples use the original numbers and titles from the C course. The four-entry extract contains 41. The while Loop, 42. The for Loop, 43. Nested loops and 50. The switch Statement. Keep the capital letters as shown. A valid number can be outside this extract.
+
+## 5. Add supporting files
+
+Save each linked file beside your main program. A header ending in `.h` declares functions and types. Its partner ending in `.c` contains the function definitions. Use the compiler command for your lesson. Compiling every C file at once would include several different main functions.
+
+If you see a missing header diagnostic, check the folder and spelling. For an undefined reference check the supporting C filenames in the compiler command. The [file and compiler reference](../../../wiki/match-photos.md) lists each command.
+
+## 6. Save the input files
+
+Save each file for your lesson as plain text in UTF-8 without a byte order mark. Keep each entry on its own line. Several files contain a deliberate error so you can check what the program reports. Leave those entries as shown.
+
+### loop-outline.txt
+
+[loop-outline.txt](../../../labs/native/score-series/loop-outline.txt) · four entries from the C outline
+
+```text
+41. The while Loop
+42. The for Loop
+43. Nested loops
+50. The switch Statement
+```
+
+### loop-repeat.txt
+
+[loop-repeat.txt](../../../labs/native/score-series/loop-repeat.txt) · lesson 41 repeated
+
+```text
+41. The while Loop
+42. The for Loop
+41. The while Loop
+```
+
+### loop-order.txt
+
+[loop-order.txt](../../../labs/native/score-series/loop-order.txt) · the first two entries exchanged
+
+```text
+42. The for Loop
+41. The while Loop
+43. Nested loops
+50. The switch Statement
+```
+
+### loop-swapped.txt
+
+[loop-swapped.txt](../../../labs/native/score-series/loop-swapped.txt) · two titles assigned to the wrong numbers
+
+```text
+41. The for Loop
+42. The while Loop
+43. Nested loops
+50. The switch Statement
+```
+
+[Previous](index.md) · [Next](01-number-on-the-back.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up the practice folder and supply the practice times and support code used here.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Set up the photo guide
 
 If you have the course files, copy the contents of `labs/native/picture-records` into a new practice folder. In the recording kit these files are in `source`. Keep the originals separate so you can repeat an exercise. If you are typing along, the first program needs just one file. The remaining listings below are here for later.
@@ -1096,3 +1231,5 @@ const char *check_prints(const char *path, const struct PrintTray *tray)
 ```
 
 [Open the first program](01-number-on-the-back.md)
+
+-->

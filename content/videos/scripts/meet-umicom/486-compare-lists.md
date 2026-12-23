@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/486-compare-lists.md
 
 PURPOSE:
-Stage the office conversation “Do different rows mean different photographs?”
+Demonstrate the lesson with position-count.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does exchanging two rows count as one change or two?
+
+**Episode 486** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Compare one row at a time
+
+*Islam and Sammy look at `position-count.c` on the office monitor.*
+
+**Islam** “I only made one exchange in the file, but the result says there are two differences. I'm trying to understand what we're actually counting.”
+
+**Sammy** “In loop-order.txt the first two entries have exchanged places. Draw a tick beside each position where the number agrees with the original. Count the positions without ticks. Leave the titles aside for this exercise.”
+
+## 0:25–1:15 · Compare the two positions
+
+*Show [Compare the two positions](../../../assets/illustrations/c-workshop/score-series/outline-compare-02-trace.svg) on @image1. Point to the two positions involved in one exchange.*
+
+**Islam** “I have two positions without ticks. I moved one entry down and the other one up. It's one exchange but it affects two places.”
+
+**Sammy** “The program first requires equal lengths. Then it compares the numbers at each index. A mismatch increases the counter once for that position. The loop continues to the end even after it has found the first difference.”
+
+**Islam** “Could I divide the number of differences by two to find out how many exchanges somebody made?”
+
+## 1:15–2:20 · Count the affected rows
+
+*Show [Count the affected rows](../../../assets/illustrations/c-workshop/score-series/outline-compare-02-result.svg) on @image1. Check the total against the number of printed rows.*
+
+**Sammy** “Try exchanging the same two rows twice. The second exchange puts the file back into its original order. What would our program tell you then?”
+
+**Islam** “It would tell me there are no differences. It can compare the two files I have now, but it can't tell me how many edits happened in between.”
+
+**Sammy** “Change the second filename to loop-outline.txt. Predict the number of messages before the total. If the files have different lengths this example returns one before the comparison. Why is that check there?”
+
+[Follow the written steps](../../../start/computer-to-c/photo-approvals/02-compare-lists.md) · [Previous episode](485-read-the-note.md) · [Next episode](487-check-the-words.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Do different rows mean different photographs?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Do different rows mean different photographs?
 
 **Episode 486** · Target 2:10 · Umicom office
@@ -92,3 +135,5 @@ Load [approval-compare-lists-result.png](../../../assets/illustrations/office-vi
 **Sammy.** Let’s do that next. We know which number we want. We can look for it anywhere on their sheet.
 
 [Work through the example](../../../start/computer-to-c/photo-approvals/02-compare-lists.md) · [Previous episode](485-read-the-note.md) · [Next episode](487-check-the-words.md) · [Opening series](index.md)
+
+-->

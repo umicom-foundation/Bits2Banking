@@ -29,11 +29,15 @@ int main(int argc, char **argv)
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_arguments/step-1.svg)
 
+**Where are the words I typed stored?**
+
+The argument count tells us how many entries we can inspect. Each entry points to a string. In this terminal invocation the first one identifies the program.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int main(int argc, char **argv)` in `show_arguments.c`.
-3. Predict the result of this experiment. Run without any words after the program name. Check the first line.
+3. Run without any words after the program name. Check the first line.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -115,4 +119,8 @@ Run the program again with just `later.txt` after its name. Guess the count befo
 
 [Previous](00-practice.md) · [Next](02-desk-space.md) · [Course contents](index.md) · [Office conversation 781](../../videos/scripts/meet-umicom/781-desk-words.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Run without any words after the program name. Check the first line.
 -->

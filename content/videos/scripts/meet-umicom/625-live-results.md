@@ -37,21 +37,25 @@ MIT
     GtkWidget *label = gtk_label_new(text);
 ~~~
 
-**Sammy** “The visible number comes from the integer used by the formatter.”
+**Adam** “Why is the size passed before the format?”
+
+**Sammy** “It gives the capacity of the destination array in bytes, including room for the zero at the end. The format decides how to write the score into that space.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Locate the capacity and format arguments.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the source and the finished window side by side. Trace the label back to its text and the window back to its application.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The buffer holds 32 bytes including room for the terminator.”
 
-**Sammy** “Here’s a question for the next step. Which widget shows the text?”
+*Next question on @image1 · Which widget shows the text?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-window-c/05-live-results.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-window-c/05-live-results.md) on screen.*
+
+[Work through the example](../../../start/visitor-window-c/05-live-results.md) · [Previous episode](624-query-change.md) · [Next episode](626-choose-name.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “What should a search show when it finds nothing
 
 [Work through the example](../../../start/visitor-window-c/05-live-results.md) · [Previous episode](624-query-change.md) · [Next episode](626-choose-name.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The visible number comes from the integer used by the formatter.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-window-c/05-live-results.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which widget shows the text?”
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/lookup/14-compare-editions.md
 
 PURPOSE:
-Set out two print editions and a rejected proof for a page-by-page comparison.
+Distinguish C keywords, identifiers and library names before comparing two standard editions.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,33 @@ LICENCE:
 MIT
 -->
 
+# Identify keywords before comparing two editions
+
+Read this line from the [average program](../growing/33-reception.md). Which spellings have a meaning defined by the C language?
+
+```c
+int main(void)
+```
+
+1. Underline `int`. It gives the return type of the function.
+2. Circle `main`. It is the function name and has a special role as the entry point here.
+3. Underline `void`. In this parameter list it says that the function accepts no arguments.
+
+## Read the two tables
+
+Open [c-words.c](../../../labs/native/score-series/c-words.c). The two lists follow section 6.4.1 of the C99 and C11 committee drafts, WG14 N1256 and N1570. We have placed the words in ASCII order to make the comparison easier to follow. These are historical editions. A keyword list alone cannot tell you whether your compiler supports every feature.
+
+Look for both underlined words. Find `printf` as well. If you cannot find it, look at the header included by the average program. A library declaration and a keyword have different jobs.
+
+[Previous](13-count-results.md) · [Next](15-count-editions.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set out two print editions and a rejected proof for a page-by-page comparison.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did the photographs change?
 
 Place the two editions of the reception guide side by side. A caller has given you a page number. Which edition are they reading? Start by looking up a photograph in both copies.
@@ -63,3 +90,5 @@ id,title
 Write down the picture numbers under Lift in each guide. For this search, Lift and lift belong together. North lift and Lift lobby have their own headings. How many picture numbers do both lists have in common?
 
 [Compare your lists](15-count-editions.md) · [Previous](13-count-results.md) · [Course contents](index.md)
+
+-->

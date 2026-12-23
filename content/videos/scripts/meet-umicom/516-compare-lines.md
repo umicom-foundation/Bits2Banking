@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/516-compare-lines.md
 
 PURPOSE:
-Stage the office conversation “Can I check the next copy without changing the program?”
+Demonstrate the lesson with outline-compare-text.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I change the input files without compiling again?
+
+**Episode 516** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Choose two paths
+
+*Islam and Sammy look at `outline-compare-text.c` on the office monitor.*
+
+**Islam** “Do I have to keep opening the source and changing the filenames every time I want to compare two copies?”
+
+**Sammy** “No, Islam. Let's compile this once. Look at the next command in the lesson. After the program name, type the name of the original file, a space and the name of the copy with the shorter title.”
+
+## 0:25–1:15 · Predict the first difference
+
+*Show [Predict the first difference](../../../assets/illustrations/c-workshop/score-series/text-rows-16-trace.svg) on @image1. Point at the two filenames in the run command and at the matching arrays.*
+
+**Islam** “I see three arguments in the program. I've only supplied two filenames. What's the third one?”
+
+**Sammy** “The first entry is for the program itself. The two filenames follow it. We'll open them in the order you typed them. Before you press Enter, look at line two. Which byte should be different?”
+
+**Islam** “The space just after for. I counted twelve. The other string ends there, so I expect line two and column twelve.”
+
+## 1:15–2:20 · Read the line, column and status
+
+*Show [Read the line, column and status](../../../assets/illustrations/c-workshop/score-series/text-rows-16-result.svg) on @image1. Change the second argument only and repeat the run command.*
+
+**Sammy** “Run it and check the two lines in brackets. Now read the exit status. One tells us we found a difference. Keep the first filename and type that same name a second time. What do you expect?”
+
+**Islam** “Four lines of matching text and zero. I didn't have to compile again. What if I forget the second name altogether?”
+
+**Sammy** “Try it. The program asks for two filenames and gives status two. We can now tell a difference in the text from a comparison that couldn't be completed.”
+
+[Follow the written steps](../../../start/computer-to-c/compare-lines/16-compare-lines.md) · [Previous episode](515-which-input.md) · [Next episode](517-beyond-sixteen.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I check the next copy without changing the program?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I check the next copy without changing the program?
 
 **Episode 516** · Target 2:10 · Umicom office
@@ -88,3 +131,5 @@ Load [line-compare-lines-result.png](../../../assets/illustrations/office-video/
 [Work through the example](../../../start/computer-to-c/compare-lines/16-compare-lines.md) · [Previous episode](515-which-input.md) · [Opening series](index.md)
 
 [Next episode · Why did the comparison stop at the entrance?](517-beyond-sixteen.md)
+
+-->

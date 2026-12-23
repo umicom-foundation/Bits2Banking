@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/356-nothing-typed.md
 
 PURPOSE:
-Stage the office conversation “Why did every name come up?”
+Demonstrate the lesson with empty-prefix.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can no letters match a name?
+
+**Episode 356** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Separate the two decisions
+
+*Islam and Sammy look at `empty-prefix.c` on the office monitor.*
+
+**Islam** “Sammy, I pressed Enter without typing a name. Why would a comparison say that an empty search matched sum?”
+
+**Sammy** “Before we look at the answer, count the letters you asked the program to compare. Write that number beside the call to strncmp. How many different letters could it possibly find in that many positions?”
+
+## 0:25–1:15 · An empty string
+
+*Show [An empty string](../../../assets/illustrations/c-workshop/score-series/fragment-04-trace.svg) on @image1. Hold on the empty quotation marks.*
+
+**Islam** “None. There aren't even two letters to disagree with one another. Is that why the test for equality comes out true?”
+
+**Sammy** “A limit of zero means the function compares no characters and returns zero. Our program needs a separate rule for the person at the keyboard. In this exercise we ask for at least one letter before offering a result.”
+
+**Islam** “Could we show every name instead? Sometimes I do want to see the whole list before I choose.”
+
+## 1:15–2:20 · Read both decisions
+
+*Show [Read both decisions](../../../assets/illustrations/c-workshop/score-series/fragment-04-result.svg) on @image1. Read the last two lines together.*
+
+**Sammy** “Yes, a program can offer that. Here the empty entry might have been accidental. Look at which branch runs when the length is zero.”
+
+**Islam** “It asks me to type something. The comparison still works the same way, but the program decides when to use the answer.”
+
+**Sammy** “Put s between the quotation marks and run the program again. You should see a length of one and the name sum. Try x next. The comparison fails, but you did supply a letter.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/04-nothing-typed.md) · [Previous episode](355-shorter-label.md) · [Next episode](357-keep-looking.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did every name come up?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did every name come up?
 
 **Episode 356** · Target 2:08 · Umicom office
@@ -84,3 +127,5 @@ Load [find-nothing-typed-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Good. Let’s see what happens when the same letters fit more than one name.
 
 [Work through the example](../../../start/computer-to-c/partial-names/04-nothing-typed.md) · [Previous episode](355-shorter-label.md) · [Next episode](357-keep-looking.md) · [Opening series](index.md)
+
+-->

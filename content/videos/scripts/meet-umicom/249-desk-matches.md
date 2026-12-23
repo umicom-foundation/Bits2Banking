@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/249-desk-matches.md
 
 PURPOSE:
-Stage the office conversation “Can we read the original caption back?”
+Show how to look up one standard I/O function with lookup-io.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# If I ask for printf, should fprintf be in the answer?
+
+**Episode 249** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read the argument
+
+*Sara and Sammy look at `lookup-io.c` on the office monitor.*
+
+**Sara** “Sammy, I searched for printf. I can see the same letters in fprintf and sprintf. Why did I only get one answer?”
+
+**Sammy** “Let me ask you something first. If you type printf into your C program, which function are you asking the compiler to use?”
+
+## 0:25–1:15 · Compare the whole name
+
+*Show [Compare the whole name](../../../assets/illustrations/c-workshop/score-series/lookup-06-trace.svg) on @image1. Highlight the first letter that prevents an exact match.*
+
+**Sara** “The one called printf. I wouldn't want it picking one of the others. Are we doing that same kind of check here?”
+
+**Sammy** “Yes. For this lookup, once we've converted your request to lowercase, the whole name has to agree. Look at the first letter in fprintf. Where does your search word start?”
+
+**Sara** “One place in from the beginning. It's got an extra f. If I ask for fprintf itself, I should find that one instead.”
+
+## 1:15–2:20 · Read an exact result
+
+*Show [Read an exact result](../../../assets/illustrations/c-workshop/score-series/lookup-06-result.svg) on @image1. Read the output for the shorter word and check the exit status.*
+
+**Sammy** “Try it. Then leave off the last letter of printf and just type print. What do you think the count will be in our list?”
+
+**Sara** “Zero. There's nothing called just print in those nine names. The program still gave me an exit status of zero. I expected an error.”
+
+**Sammy** “You asked a question and got an answer. Now run it without supplying a search word at all. That's a different problem. Look at the exit status this time and see which check produced it.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/06-desk-matches.md) · [Previous episode](248-sort-the-keys.md) · [Next episode](250-desk-repeats.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we read the original caption back?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we read the original caption back?
 
 **Episode 249** · Target 2:12 · Umicom office
@@ -88,3 +131,5 @@ Load [desk-desk-matches-result.png](../../../assets/illustrations/office-video/d
 **Islam.** Let me check the paper copy first. I’d like to know whether we agree.
 
 [Work through the example](../../../start/computer-to-c/lookup/06-desk-matches.md) · [Previous episode](248-sort-the-keys.md) · [Next episode](250-desk-repeats.md) · [Opening series](index.md)
+
+-->

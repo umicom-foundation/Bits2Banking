@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/466-conflicting-cards.md
 
 PURPOSE:
-Stage the office conversation “What if two different pictures both say forty four?”
+Demonstrate the lesson with repeat-topic.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do we keep one entry per number?
+
+**Episode 466** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Predict the second addition
+
+*Islam and Sammy look at `repeat-topic.c` on the office monitor.*
+
+**Islam** “If the search gives me the first match, I'd prefer to catch a repeated lesson number when we add the entry. Can we do that before we change the list?”
+
+**Sammy** “Begin with a list containing no entries. Add lesson 41 once. Record the count. Now ask to add the same entry again. What should the count be if every number is allowed to occur only once?”
+
+## 0:25–1:15 · Check before storing
+
+*Show [Check before storing](../../../assets/illustrations/c-workshop/score-series/outline-key-06-trace.svg) on @image1. Keep the existing number visible during the second search.*
+
+**Islam** “It should stay at one. Even if the title is identical I don't want two possible positions for the same lesson number.”
+
+**Sammy** “The append function checks capacity, the number, the title and the existing entries. If it finds that number, it returns zero before writing a row. A successful call stores the entire structure and increases the count once.”
+
+**Islam** “Would it be all right to increase the count first and reduce it again if we find a problem?”
+
+## 1:15–2:20 · Compare return values and size
+
+*Show [Compare return values and size](../../../assets/illustrations/c-workshop/score-series/outline-key-06-result.svg) on @image1. Point at the returned zero and then the unchanged count.*
+
+**Sammy** “Think about a search that uses the count to decide which entries it can read. What would it see in the extra position before we had stored a valid record there?”
+
+**Islam** “It might search an entry that doesn't belong to the list yet. Checking first keeps the count consistent with the number of records we can actually use.”
+
+**Sammy** “Use the second entry in the outline for the second call. The number is now 42. Check that both calls succeed and the count reaches two. Then give the second title the first number and predict what should happen.”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/06-conflicting-cards.md) · [Previous episode](465-both-entrances.md) · [Next episode](467-borrow-a-card.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if two different pictures both say forty four?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if two different pictures both say forty four?
 
 **Episode 466** · Target 2:13 · Umicom office
@@ -98,3 +141,5 @@ Load [match-conflicting-cards-result.png](../../../assets/illustrations/office-v
 **Adam.** Side ramp. I’ll keep the two requests together so we remember to check both after a correction.
 
 [Work through the example](../../../start/computer-to-c/match-photos/06-conflicting-cards.md) · [Previous episode](465-both-entrances.md) · [Next episode](467-borrow-a-card.md) · [Opening series](index.md)
+
+-->

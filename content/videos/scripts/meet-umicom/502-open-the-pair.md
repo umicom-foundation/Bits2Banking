@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/502-open-the-pair.md
 
 PURPOSE:
-Stage the office conversation “Can we read both files without touching the originals?”
+Demonstrate the lesson with outline-streams.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What happens if only the first file opens?
+
+**Episode 502** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Check the two filenames
+
+*Adam and Sammy look at `outline-streams.c` on the office monitor.*
+
+**Adam** “Do I need to finish reading the first file before I can open the other one?”
+
+**Sammy** “No, Adam. Open the two files in the editor first. The names are almost the same as the ones in our C program. Check the endings. I want to be sure we can find both in the folder where we'll run it.”
+
+## 0:25–1:15 · Follow the two open calls
+
+*Show [Follow the two open calls](../../../assets/illustrations/c-workshop/score-series/text-rows-02-trace.svg) on @image1. Point at the return path after the second open fails.*
+
+**Adam** “I see left and right in the code. Does left contain all the text from the first file?”
+
+**Sammy** “It holds a pointer to a stream. Imagine where the next read will start. At the moment we're at the beginning of each file. Reading a line on the left will move us forward in that file. The position on the right won't change.”
+
+**Adam** “Suppose I leave the extension off the second name. Will it close the first one for me?”
+
+## 1:15–2:20 · Check both closes
+
+*Show [Check both closes](../../../assets/illustrations/c-workshop/score-series/text-rows-02-result.svg) on @image1. Follow both close calls in the source.*
+
+**Sammy** “Look at the second check. If the file didn't open, we show which name caused the trouble. We still have the first stream open. Find where we close it before returning. Now follow the path when both names are correct.”
+
+**Adam** “I get two messages. The first one tells me both opened. The second comes after the two calls to close them.”
+
+**Sammy** “That's it. Try the missing extension in the program and run it again. Read the filename in the error. Correct the spelling before going any further.”
+
+[Follow the written steps](../../../start/computer-to-c/compare-lines/02-open-the-pair.md) · [Previous episode](501-which-line.md) · [Next episode](503-read-the-heading.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we read both files without touching the originals?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we read both files without touching the originals?
 
 **Episode 502** · Target 2:11 · Umicom office
@@ -92,3 +135,5 @@ Load [line-open-the-pair-result.png](../../../assets/illustrations/office-video/
 **Sara.** The heading. Let’s start with that.
 
 [Work through the example](../../../start/computer-to-c/compare-lines/02-open-the-pair.md) · [Previous episode](501-which-line.md) · [Next episode](503-read-the-heading.md) · [Opening series](index.md)
+
+-->

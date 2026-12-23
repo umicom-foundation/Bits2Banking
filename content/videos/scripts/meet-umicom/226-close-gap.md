@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/226-close-gap.md
 
 PURPOSE:
-Stage the office conversation “Why did the lift disappear instead of the loading bay?”
+Show how to close a gap in the middle of an array with close-result-gap.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which records have to move when I take out the middle one?
+
+**Episode 226** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count the tail
+
+*Adam and Sammy look at `close-result-gap.c` on the office monitor.*
+
+**Adam** “Sammy, taking the last one out was easy. What do I do if the one I want is right in the middle? I don't want to leave an empty line there.”
+
+**Sammy** “Let's put the five records back in front of us. We're going to take out the one at index two. What's actually stored there?”
+
+## 0:25–1:15 · Count the rows to move
+
+*Show [Count the rows to move](../../../assets/illustrations/c-workshop/score-series/grow-28-trace.svg) on @image1. Trace positions 4 and 5 into the gap.*
+
+**Adam** “Position two, score 73. I'll keep those two numbers somewhere first. To the right I've got position four and position five.”
+
+**Sammy** “Good. How many records need to move to close that space? Start with five. Take away the two before it and the one we've just saved.”
+
+**Adam** “That leaves two. So I need the fourth and fifth records to come across one place. Part of that space overlaps, doesn't it?”
+
+## 1:15–2:20 · Inspect the saved row
+
+*Show [Inspect the saved row](../../../assets/illustrations/c-workshop/score-series/grow-28-result.svg) on @image1. Compare both saved fields with the earlier record.*
+
+**Sammy** “It does. Remember the function we used to move overlapping records? We'll use it here. Give it the address of the gap, the address of the next record and the size of those two records together.”
+
+**Adam** “I can see the saved 73 at the top. Then the positions read three, one, four, five. What if I picked the last one instead?”
+
+**Sammy** “Then the number following it is zero. We can skip the move completely and just shorten the list. Try that next and check the position that comes back.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/28-close-gap.md) · [Previous episode](225-shorter-list.md) · [Next episode](227-select-picture.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did the lift disappear instead of the loading bay?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did the lift disappear instead of the loading bay?
 
 **Episode 226** · Target 2:18 · Umicom office
@@ -96,3 +139,5 @@ Load [album-close-gap-result.png](../../../assets/illustrations/office-video/alb
 **Sammy.** Good spot. On that copy my check stops us straight away. The second place holds the west door. Do we really need the designer to tell us which page it’s on when we’ve got the photograph number?
 
 [Work through the example](../../../start/computer-to-c/growing/28-close-gap.md) · [Previous episode](225-shorter-list.md) · [Next episode](227-select-picture.md) · [Opening series](index.md)
+
+-->

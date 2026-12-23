@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/247-same-key.md
 
 PURPOSE:
-Stage the office conversation “Can I type LIFT in capitals?”
+Show how to make a separate lowercase search key with lower-key.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can a search accept PrInTf and still show me what I typed?
+
+**Episode 247** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Leave room for the terminator
+
+*Islam and Sammy look at `lower-key.c` on the office monitor.*
+
+**Islam** “Sammy, I can see why the function name has to be spelt correctly in the program. But if I'm just looking it up, do I have to get all the capitals right?”
+
+**Sammy** “We can make that a little easier. Type printf with a mixture of capitals and small letters. Now imagine you want to show exactly what you entered after the search.”
+
+## 0:25–1:15 · Keep the input
+
+*Show [Keep the input](../../../assets/illustrations/c-workshop/score-series/lookup-04-trace.svg) on @image1. Count the last byte even though it has no visible letter.*
+
+**Islam** “Then I can't just change the letters in the original. I need somewhere else to put the lowercase version.”
+
+**Sammy** “Exactly. We've got a second array here. Count the letters for me. How much space do you think I need if I want to store that word as a C string?”
+
+**Islam** “There are six letters. I nearly said six bytes, but there's that zero at the end. We'll need seven.”
+
+## 1:15–2:20 · Check both spellings
+
+*Show [Check both spellings](../../../assets/illustrations/c-workshop/score-series/lookup-04-result.svg) on @image1. Compare the two strings before trying the six-byte array.*
+
+**Sammy** “Let's see what happens with six. We measure the text before we write anything. If the letters alone would fill the array, the function stops there.”
+
+**Islam** “So it won't print a shorter version of the name and leave me wondering why it didn't match. Can we try it again with seven?”
+
+**Sammy** “Go ahead. Compare the input with the key underneath it. You should still see every capital you typed in the first line. Now we can search using the second one.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/04-same-key.md) · [Previous episode](246-capital-letter.md) · [Next episode](248-sort-the-keys.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I type LIFT in capitals?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I type LIFT in capitals?
 
 **Episode 247** · Target 2:10 · Umicom office
@@ -90,3 +133,5 @@ Load [desk-same-key-result.png](../../../assets/illustrations/office-video/desk-
 **Sammy.** Exactly. That’s a useful distinction when you’re trying to find out why a search came back empty.
 
 [Work through the example](../../../start/computer-to-c/lookup/04-same-key.md) · [Previous episode](246-capital-letter.md) · [Next episode](248-sort-the-keys.md) · [Opening series](index.md)
+
+-->

@@ -29,11 +29,15 @@ A single element is both first and last. A loop skipping the last element never 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/last_item/step-7.svg)
 
+**Would an array with just one item tell us anything new?**
+
+The first position and the last position are now the same. A condition that skips the last comparison would skip this entire search. Test it with the key that is actually there.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int first = contains(a, n, 20);` in `last_item.c`.
-3. Predict the result of this experiment. Pass length 1 for the first call. Compare both loop conditions for this call.
+3. Pass length 1 for the first call. Compare both loop conditions for this call.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -135,4 +139,8 @@ In a copy of this exercise change only the last prediction from 1 to 0. Compile 
 
 [Previous](06-limits-pairs.md) · [Next](08-limits-sweep.md) · [Course contents](index.md) · [Office conversation 803](../../videos/scripts/meet-umicom/803-limits-named.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Pass length 1 for the first call. Compare both loop conditions for this call.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/292-locate-a-bad-stop.md
 
 PURPOSE:
-Stage the office conversation “Do you mean stop three or line three?”
+Show how to report the row with the invalid request with request-error.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does row two mean line two in the C program?
+
+**Episode 292** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count rows in the input file
+
+*Adam and Sammy look at `request-error.c` on the office monitor.*
+
+**Adam** “Sammy, the message says row two. I've opened the C file at line two and there's absolutely nothing on it. Where am I supposed to look?”
+
+**Sammy** “Read the first word of the message again. It says Request. Open the short file you passed on the command line and tell me what's on its first row.”
+
+## 0:25–1:15 · Locate the error
+
+*Show [Locate the error](../../../assets/illustrations/c-workshop/score-series/mark-21-trace.svg) on @image1. Point to the x in the second row of the request file.*
+
+**Adam** “Nine. That's the line where we add the three numbers. On the second row I've got ten with an x stuck on the end. Is that what it's picked up?”
+
+**Sammy** “Yes. There are two numbers we need to keep apart. One tells us where we are in the request file. The other tells us which source line we'd like to see.”
+
+**Adam** “So we can report the second row even though we haven't managed to get a valid line number out of it. Does it carry on and accept eleven?”
+
+## 1:15–2:20 · Compare two requests
+
+*Show [Compare two requests](../../../assets/illustrations/c-workshop/score-series/mark-21-result.svg) on @image1. Replace only the filename and read the accepted count.*
+
+**Sammy** “This reader stops at the first bad request. Check the exit code while that result is still on the screen. Now give it the other file, the one called calculation.”
+
+**Adam** “The middle row there is just ten. Now I've got three requests. So I didn't need to change a single line of the program I was reading.”
+
+**Sammy** “Exactly. When you get a message like this, start with the file named in the command. Count down to the row in the message and check the whole entry.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/21-locate-a-bad-stop.md) · [Previous episode](291-read-the-walk.md) · [Next episode](293-eight-stops.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Do you mean stop three or line three?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Do you mean stop three or line three?
 
 **Episode 292** · Target 2:16 · Umicom office
@@ -84,3 +127,5 @@ Load [saved-locate-a-bad-stop-result.png](../../../assets/illustrations/office-v
 **Sara.** The name of the file, line four, and the number exactly as I found it. I’ll check the right number with the photographer before I change it.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/21-locate-a-bad-stop.md) · [Previous episode](291-read-the-walk.md) · [Next episode](293-eight-stops.md) · [Opening series](index.md)
+
+-->

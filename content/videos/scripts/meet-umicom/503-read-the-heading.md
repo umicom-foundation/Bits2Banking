@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/503-read-the-heading.md
 
 PURPOSE:
-Stage the office conversation “Why is there a gap after the heading?”
+Demonstrate the lesson with outline-first.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does the first line look a byte longer than its title?
+
+**Episode 503** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Count before you run
+
+*Sara and Sammy look at `outline-first.c` on the office monitor.*
+
+**Sara** “I counted eighteen, Sammy. When I printed the length just after the read, I got nineteen. Where did the other character come from?”
+
+**Sammy** “Let's count it together. Two digits, a full stop and a space. Then the word The, another space, while, a space and Loop. That gives us eighteen. Now put the cursor just after the last letter and press the right arrow. Where does it go?”
+
+## 0:25–1:15 · Locate the line ending
+
+*Show [Locate the line ending](../../../assets/illustrations/c-workshop/score-series/text-rows-03-trace.svg) on @image1. Count the spaces, then point to the newline outside the title.*
+
+**Sara** “The start of the next line. So there's a character between the two lines even though I can't see a letter.”
+
+**Sammy** “Yes. Our call to f gets has room to pick up the newline too. We search for it in the buffer. Some text files have a carriage return before that newline, and some systems translate the pair while reading. We allow for both here.”
+
+**Sara** “But doesn't C add a zero at the end as well? Why haven't we counted that?”
+
+## 1:15–2:20 · Measure the content
+
+*Show [Measure the content](../../../assets/illustrations/c-workshop/score-series/text-rows-03-result.svg) on @image1. Highlight where the zero ends the string.*
+
+**Sammy** “The string length function stops when it reaches that zero. Watch what happens when we put a zero where the line ending begins. Ask for the length again. We haven't written a single byte to the original file.”
+
+**Sara** “It's eighteen. We shortened the string in memory. The file still has the line ending.”
+
+**Sammy** “Precisely. Try printing both lengths in one run. If the first one is twenty, check whether you read two ending bytes.”
+
+[Follow the written steps](../../../start/computer-to-c/compare-lines/03-read-the-heading.md) · [Previous episode](502-open-the-pair.md) · [Next episode](504-half-a-heading.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why is there a gap after the heading?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why is there a gap after the heading?
 
 **Episode 503** · Target 2:14 · Umicom office
@@ -92,3 +135,5 @@ Load [line-read-the-heading-result.png](../../../assets/illustrations/office-vid
 **Sammy.** Precisely. We’ll decide what to do with them.
 
 [Work through the example](../../../start/computer-to-c/compare-lines/03-read-the-heading.md) · [Previous episode](502-open-the-pair.md) · [Next episode](504-half-a-heading.md) · [Opening series](index.md)
+
+-->

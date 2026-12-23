@@ -37,21 +37,25 @@ MIT
         const char *s = argv[i];
 ~~~
 
-**Sammy** “If the shell interprets punctuation, copy the straight single quotes around the arguments.”
+**Sara** “Will I see the full path if I start the loop at zero?”
+
+**Sammy** “Read what this invocation supplied in its first entry. It may be a short name or include a path. You shouldn’t assume it always gives an absolute path.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change the initial index to zero and repeat the original command.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the exact command before pressing Enter. Match each argument to one printed row and keep spaces inside the brackets visible.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The extra line at position zero depends on the path used to start the program.”
 
-**Sammy** “Here’s a question for the next step. Why stop before argc?”
+*Next question on @image1 · Why stop before argc?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/03-desk-usage.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-command-c/03-desk-usage.md) on screen.*
+
+[Work through the example](../../../start/visitor-command-c/03-desk-usage.md) · [Previous episode](782-desk-space.md) · [Next episode](784-desk-read.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “What if I forget the file name?”
 
 [Work through the example](../../../start/visitor-command-c/03-desk-usage.md) · [Previous episode](782-desk-space.md) · [Next episode](784-desk-read.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the shell interprets punctuation, copy the straight single quotes around the arguments.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/03-desk-usage.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why stop before argc?”
 -->

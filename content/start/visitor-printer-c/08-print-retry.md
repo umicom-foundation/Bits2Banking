@@ -29,11 +29,15 @@ Only the caller knows when all fields are complete. It writes one newline after 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/visit_scores/step-8.svg)
 
+**Why can changing the callback leave an extra blank line?**
+
+The row callback already ends each result with a newline. The separate character write in main still runs after the second visit. Count that final newline as well.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `putchar('\n');` in `visit_scores.c`.
-3. Predict the result of this experiment. Restore the length and replace the second field argument with row. Count the line breaks.
+3. Restore the length and replace the second field argument with row. Count the line breaks.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -159,4 +163,8 @@ Cover the first slip and work with the second. What would you like to ask the qu
 
 [Compare two reasons for a quiet screen](../visitor-receipts-c/01-reply-silence.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the length and replace the second field argument with row. Count the line breaks.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/259-compare-piles.md
 
 PURPOSE:
-Stage the office conversation “Which picture numbers stayed on the list?”
+Show how to identify the seven C11 additions with new-keywords.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can we find the new words without searching from the top every time?
+
+**Episode 259** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Move the correct index
+
+*Islam and Sammy look at `new-keywords.c` on the office monitor.*
+
+**Islam** “Sammy, are we going to take every word from the new table and go all the way through the older table looking for it?”
+
+**Sammy** “We could. But we've already checked that both lists are in order. Put your finger on the first word in each list. What's at the top?”
+
+## 0:25–1:15 · Keep the first C99 word in place
+
+*Show [Keep the first C99 word in place](../../../assets/illustrations/c-workshop/score-series/lookup-18-trace.svg) on @image1. Leave the left index fixed until the first equal pair.*
+
+**Islam** “The older one starts with underscore Bool. The new one starts with underscore Alignas. So Alignas comes first.”
+
+**Sammy** “Right. If it comes before the very first word in the older list, could it be hiding further down that list?”
+
+**Islam** “No. Everything further down comes later. I can write that one down as new. Do I move both fingers now?”
+
+## 1:15–2:20 · Read the seven additions
+
+*Show [Read the seven additions](../../../assets/illustrations/c-workshop/score-series/lookup-18-result.svg) on @image1. Count the seven names, preserving capital letters and underscores.*
+
+**Sammy** “Keep the older one where it is. Move down the new list one place at a time until you get to Bool. How many names did you write down before you got there?”
+
+**Islam** “Three. Now I'm pointing to the same word on both sides, so this time I can move both fingers. I see why you've got two different counters.”
+
+**Sammy** “Follow them to the end and check that we've accounted for every older word. Now count the names we printed. We can tell exactly which seven words were added between these two lists.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/18-compare-piles.md) · [Previous episode](258-order-the-ids.md) · [Next episode](260-change-edition.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which picture numbers stayed on the list?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which picture numbers stayed on the list?
 
 **Episode 259** · Target 2:12 · Umicom office
@@ -92,3 +135,5 @@ Load [edition-compare-piles-result.png](../../../assets/illustrations/office-vid
 **Islam.** I’ll put both edition names beside it as well. Then we’ll know which way round we’ve done the comparison.
 
 [Work through the example](../../../start/computer-to-c/lookup/18-compare-piles.md) · [Previous episode](258-order-the-ids.md) · [Next episode](260-change-edition.md) · [Opening series](index.md)
+
+-->

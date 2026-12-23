@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/198-place-photo.md
 
 PURPOSE:
-Stage the office conversation “Can you put the lift on page two?”
+Show how to move a chosen row in either direction with place-row.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What stays in place if I move row three to row two?
+
+**Episode 198** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Find the interval
+
+*Islam and Sammy look at `place-row.c` on the office monitor.*
+
+**Islam** “Sammy, we've moved the last row to the beginning and the first one to the end. What if I just want the last row to go up one place?”
+
+**Sammy** “Let's start with the row you don't want to touch. Can you point to it for me?”
+
+## 0:25–1:15 · Mark the rows involved
+
+*Show [Mark the rows involved](../../../assets/illustrations/c-workshop/score-series/edit-37-trace.svg) on @image1. Keep the first row outside the highlighted interval.*
+
+**Islam** “The first one. I want position one to stay exactly where it is. It's only the second and third rows I want to change.”
+
+**Sammy** “Good. So our function needs two row numbers. We're moving from row three to row two. Save the record from row three. Which record needs to move out of the way?”
+
+**Islam** “Just the one in row two. It moves down to the third row, and the saved record goes into the second. I can see the first one hasn't moved.”
+
+## 1:15–2:20 · Check the unchanged row
+
+*Show [Check the unchanged row](../../../assets/illustrations/c-workshop/score-series/edit-37-result.svg) on @image1. Compare the first row with the original input.*
+
+**Sammy** “Exactly. Now look at the difference between the two indexes. That tells us how many records have to shift. What would that difference be if we went from the first row to the last?”
+
+**Islam** “Two. And we'd shift them the other way. What happens if I give it the same row number twice?”
+
+**Sammy** “Try it. It's a valid request and there's nothing to move. Then ask for row four. This time look at the status. The function should refuse that request before it touches the array.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/37-place-photo.md) · [Previous episode](197-move-back.md) · [Next episode](199-page-cases.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can you put the lift on page two?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can you put the lift on page two?
 
 **Episode 198** · Target 2:36 · Umicom office
@@ -100,3 +143,5 @@ Load [caption-place-photo-result.png](../../../assets/illustrations/office-video
 **Sammy.** With four photographs? We can do the lot before that printer calls back.
 
 [Work through the example](../../../start/computer-to-c/editing/37-place-photo.md) · [Previous episode](197-move-back.md) · [Next episode](199-page-cases.md) · [Opening series](index.md)
+
+-->

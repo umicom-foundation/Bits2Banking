@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/290-check-replies.md
 
 PURPOSE:
-Stage the office conversation “Can a program give the right warning and still be wrong?”
+Show how to check the reply and the destination with check-destination.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can a failed search leave a valid number on screen?
+
+**Episode 290** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Distinguish a result from a previous value
+
+*Sara and Sammy look at `check-destination.c` on the office monitor.*
+
+**Sara** “Sammy, I've just got a seven back. That's a perfectly good line in this file. Why are you saying the search failed?”
+
+**Sammy** “Have a look at the value we put there before calling the function. We started on the input check. What number did we give it?”
+
+## 0:25–1:15 · Keep two measurements
+
+*Show [Keep two measurements](../../../assets/illustrations/c-workshop/score-series/mark-19-trace.svg) on @image1. Read the column titles before discussing either number.*
+
+**Sara** “Seven. So if the search never touched that number I'd still see seven. How do I find out whether it actually gave me a new answer?”
+
+**Sammy** “Follow the return value as well. This function tells us whether it found a unique match. It only writes to the destination when it has one. Read the first result from the left.”
+
+**Sara** “Other, zero at seven. The name didn't agree, so the zero tells me I can't use seven as the answer to this search.”
+
+## 1:15–2:20 · Check both replies
+
+*Show [Check both replies](../../../assets/illustrations/c-workshop/score-series/mark-19-result.svg) on @image1. Point to the unchanged seven and then the successful eleven.*
+
+**Sammy** “Now try the label that belongs to the average program. We're using the revised listing and looking for the division. Which number should appear beside the reply this time?”
+
+**Sara** “Eleven. And there's a one in front of it. Would it still say one if I looked for the input check and it stayed on seven?”
+
+**Sammy** “Yes, provided that statement had one match. A successful search can take you straight back to where you were. That's why comparing the old and new numbers alone wouldn't answer your question.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/19-check-replies.md) · [Previous episode](289-reopen-photo.md) · [Next episode](291-read-the-walk.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can a program give the right warning and still be wrong?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can a program give the right warning and still be wrong?
 
 **Episode 290** · Target 2:12 · Umicom office
@@ -92,3 +135,5 @@ Load [saved-check-replies-result.png](../../../assets/illustrations/office-video
 **Adam.** No differences. I’ll do that. Then can we finish early?
 
 [Work through the example](../../../start/computer-to-c/bookmarks/19-check-replies.md) · [Previous episode](289-reopen-photo.md) · [Next episode](291-read-the-walk.md) · [Opening series](index.md)
+
+-->

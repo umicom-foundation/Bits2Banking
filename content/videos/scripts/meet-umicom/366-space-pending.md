@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/366-space-pending.md
 
 PURPOSE:
-Stage the office conversation “How did two spaces get in there?”
+Demonstrate the lesson with trim-query.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Should in put become input?
+
+**Episode 366** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Mark the part to keep
+
+*Adam and Sammy look at `trim-query.c` on the office monitor.*
+
+**Adam** “If a space slips in at the beginning, I'd like to ignore it. But what about a space in the middle? Wouldn't that join two words?”
+
+**Sammy** “Look at the two spaces before in, the space between in and put, and the space and tab at the end. Mark the first letter and the position just after the last letter.”
+
+## 0:25–1:15 · Mark the half-open range
+
+*Show [Mark the half-open range](../../../assets/illustrations/c-workshop/score-series/fragment-14-trace.svg) on @image1. Point to the first included byte and the first excluded byte.*
+
+**Adam** “I marked two and eight. The t itself is at seven. Why did you ask me to mark the position after it?”
+
+**Sammy** “strspn counts the initial spaces and tabs. We move the right boundary back while the preceding character is a space or tab. Checking end is greater than first before looking at end minus one keeps the index in range.”
+
+**Adam** “So eight minus two gives six bytes. I count only five letters. The other byte must be the space after the n.”
+
+## 1:15–2:20 · Inspect the inner space
+
+*Show [Inspect the inner space](../../../assets/illustrations/c-workshop/score-series/fragment-14-result.svg) on @image1. Count the six bytes between the brackets.*
+
+**Sammy** “Exactly. Keeping that space lets the next step decide whether the entry is valid. If we silently joined the words, what name would we end up searching for?”
+
+**Adam** “Input, even though that's different from what I entered. I'd rather have the program ask me to check the spelling.”
+
+**Sammy** “Try an input containing only spaces. The two boundaries should meet and the brackets should be empty. If you see input for the original example, check whether you removed characters from the middle.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/14-space-pending.md) · [Previous episode](365-cases-on-paper.md) · [Next episode](367-search-spelling.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How did two spaces get in there?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How did two spaces get in there?
 
 **Episode 366** · Target 2:08 · Umicom office
@@ -84,3 +127,5 @@ Load [find-space-pending-result.png](../../../assets/illustrations/office-video/
 **Islam.** Empty brackets. I think you’ll have to ask me to type a name.
 
 [Work through the example](../../../start/computer-to-c/partial-names/14-space-pending.md) · [Previous episode](365-cases-on-paper.md) · [Next episode](367-search-spelling.md) · [Opening series](index.md)
+
+-->

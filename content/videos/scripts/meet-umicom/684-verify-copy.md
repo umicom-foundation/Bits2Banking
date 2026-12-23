@@ -37,13 +37,15 @@ MIT
 }
 ~~~
 
-**Sammy** “The last line contains 2 followed by 33.”
+**Adam** “Why does a true value give the system a zero?”
+
+**Sammy** “The variable records whether the work succeeded. The return expression translates that answer into the program’s exit convention. Read the message first, then check the status before starting another command.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Compare the message and exit code for a fresh file.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the working folder and the terminal together. Keep the first file intact. Use a fresh folder whenever the exercise calls for a new file.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If creation fails, keep the old file and try a fresh folder.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/08-verify-copy.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-save-c/08-verify-copy.md) on screen.*
+
+[Work through the example](../../../start/visitor-save-c/08-verify-copy.md) · [Previous episode](683-confirm-copy.md) · [Next episode](685-copy-step.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,12 @@ Stage the office conversation “How do we know only Alison’s order changed?�
 
 [Next episode · If I click twice, how many will I get?](685-copy-step.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The last line contains 2 followed by 33.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/08-verify-copy.md) on screen.*
 -->

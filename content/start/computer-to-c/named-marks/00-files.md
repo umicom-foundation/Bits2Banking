@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/named-marks/00-files.md
 
 PURPOSE:
-Set up the practice folder and supply all photograph data and support code used here.
+Prepare a compiler, two source listings and nine short files for named line exercises.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,223 @@ LICENCE:
 MIT
 -->
 
+# Prepare the C files for named bookmarks
+
+The first six programs need a C compiler and a plain text editor. Later examples also use the text of the three-number average program. You can save the files as you come to them.
+
+## 1. Open a terminal
+
+On Windows press the Windows key, type PowerShell and open PowerShell 7. The older screenshot highlights Windows PowerShell, a separate version. On Linux open a terminal running Bash. Start in a folder where you can create files.
+
+![Find PowerShell using Windows Search](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg)
+
+Type `gcc --version` and press Enter. Look for the compiler version on the first line. If you see a message saying GCC is not recognised, [check the compiler location in PowerShell](../../first-workspace/02-find-gcc.md). On Linux check that the GCC package is installed. Use the same terminal for the next step.
+
+## 2. Make a folder
+
+If a folder with this name exists, choose another name and change it in both commands.
+
+**PowerShell on Windows**
+
+```powershell
+New-Item -ItemType Directory -Name c-names
+Set-Location -LiteralPath c-names
+```
+
+**Bash on Linux**
+
+```bash
+mkdir c-names
+cd c-names
+```
+
+## 3. Save and run the first example
+
+1. Open a blank document in your editor. The screenshots come from the average exercise. For this lesson use the filename `statement-pair.c`.
+2. Open [Give two statements a name and a line number](01-two-names.md). Copy the C program from the include line to the last closing brace, or save the linked file below.
+3. Choose **Save As** and select the folder you created. If your editor offers a file type, choose **All files**. Confirm that the name ends in `.c` without an extra `.txt`.
+
+![An empty C document in Visual Studio Code](../../../assets/screenshots/c-average-empty-editor.png)
+
+Main program · [statement-pair.c](../../../labs/native/score-series/statement-pair.c)
+
+Use the Open command to check the file. Keep the editor open beside the terminal.
+
+![Use the Open command in the editor](../../../assets/screenshots/c-average-open-command.png)
+
+Run the first command in the terminal you chose. If the compiler reports an error, check the first line it mentions and try again. When compilation succeeds, use the next command to run the program. The last command prints its exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra statement-pair.c -o statement-pair.exe
+.\statement-pair.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra statement-pair.c -o statement-pair
+./statement-pair
+echo $?
+```
+
+```text
+sum -> 9
+average -> 10
+```
+
+The exit status should be zero. The two numbers in the output come from the original source below. If you see the wrong program, check the filename after `-o` in your compiler command.
+
+## 4. Read the original program
+
+Save [average-before.txt](../../../labs/native/score-series/average-before.txt) for lessons that ask for the original source. Leave line 2 empty. These exercises read it as text. Use the [numbered version](../lookup/28-printed-index.md) to check your copy.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    float a, b, c, d, average;
+    printf("Enter three numbers: ");
+    if (scanf("%f %f %f", &a, &b, &c) != 3)
+        return 1;
+    d = a + b + c;
+    average = d / 3.0;
+    printf("The average is %f\n", average);
+    return 0;
+}
+```
+
+Find both calls to `printf`. The first displays a prompt on line 6. The second prints the result on line 11. The assignments on lines 9 and 10 add the inputs and divide their sum by three.
+
+In lesson 32 you will also need [without-prompt.txt](../../../labs/native/score-series/without-prompt.txt). Compare the next listing with the original. Which statement is now on line 6?
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    float a, b, c, d, average;
+    if (scanf("%f %f %f", &a, &b, &c) != 3)
+        return 1;
+    d = a + b + c;
+    average = d / 3.0;
+    printf("The average is %f\n", average);
+    return 0;
+}
+```
+
+## 5. Add supporting files
+
+From lesson 7 onwards, save the linked support files beside your main program. A header ending in `.h` declares the functions and types. Its partner ending in `.c` contains the function definitions. Use the compiler command for your lesson. Compiling every C file at once would include several different main functions.
+
+If you see a missing header diagnostic, check the folder and spelling. For an undefined reference check the supporting C filenames in the compiler command. The [file and compiler reference](../../../wiki/named-marks.md) lists all forty commands.
+
+## 6. Prepare the saved lists
+
+These files are used from lesson 25 onwards. Each lesson links the ones it needs. Keep the header and the entries on separate lines. Choose plain text without a byte order mark. A final line ending is fine. Adding another blank row would give the reader an empty request. Some inputs are deliberately incorrect.
+
+### base-names.txt
+
+[base-names.txt](../../../labs/native/score-series/base-names.txt) · sum and average
+
+```text
+average-before.txt
+sum=9
+average=10
+```
+
+### wrong-listing.txt
+
+[wrong-listing.txt](../../../labs/native/score-series/wrong-listing.txt) · a header for a different version
+
+```text
+average-after.txt
+sum=9
+average=10
+```
+
+### bad-binding.txt
+
+[bad-binding.txt](../../../labs/native/score-series/bad-binding.txt) · an extra letter on row 3
+
+```text
+average-before.txt
+sum=9
+average=10x
+```
+
+### empty-names.txt
+
+[empty-names.txt](../../../labs/native/score-series/empty-names.txt) · a valid header with no entries
+
+```text
+average-before.txt
+```
+
+### long-name.txt
+
+[long-name.txt](../../../labs/native/score-series/long-name.txt) · eight letters and a two-digit line
+
+```text
+average-before.txt
+division=10
+```
+
+### output-names.txt
+
+[output-names.txt](../../../labs/native/score-series/output-names.txt) · one shared name and one new name
+
+```text
+average-before.txt
+average=10
+output=11
+```
+
+### clash-names.txt
+
+[clash-names.txt](../../../labs/native/score-series/clash-names.txt) · a conflict on the last row
+
+```text
+average-before.txt
+output=11
+average=9
+```
+
+### input-names.txt
+
+[input-names.txt](../../../labs/native/score-series/input-names.txt) · the prompt and input check
+
+```text
+average-before.txt
+prompt=6
+input=7
+```
+
+### no-room.txt
+
+[no-room.txt](../../../labs/native/score-series/no-room.txt) · three additional names
+
+```text
+average-before.txt
+prompt=6
+input=7
+output=11
+```
+
+Use a fresh folder when repeating a save exercise. The writer requests a new file each time. If it reports an error, check the status before opening an earlier file with the same name.
+
+[Previous](index.md) · [Next](01-two-names.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up the practice folder and supply all photograph data and support code used here.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Set up the bookmark examples
 
 If you have the course files, copy the contents of `labs/native/picture-records` into a new practice folder. In the recording kit these files are in `source`. Keep the originals separate so you can repeat an exercise. If you are typing along, the first program needs just one file. The remaining listings below are here for later.
@@ -1394,3 +1611,5 @@ struct Combination combine_marks(struct Shelf *current, const struct Shelf *inco
 Keep existing names in order and accept all new cards together only when each request fits.
 
 [Compare the first pair](37-compare-a-pair.md)
+
+-->

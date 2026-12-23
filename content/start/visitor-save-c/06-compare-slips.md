@@ -29,11 +29,15 @@ A negative return sets the failure flag before leaving the loop.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/write_table/step-6.svg)
 
+**Why leave the loop instead of returning immediately?**
+
+There’s still an open stream. We mark the operation as unsuccessful, stop writing further rows and reach the close call. The file may contain only part of the intended result.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `break;` in `write_table.c`.
-3. Predict the result of this experiment. Trace the next statement after the break.
+3. Trace the next statement after the break.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -130,4 +134,8 @@ After changing the quantity, add `other.used = 2;`. Compile again. Now you shoul
 
 [Previous](05-refuse-pair.md) · [Next](07-confirm-copy.md) · [Course contents](index.md) · [Office conversation 682](../../videos/scripts/meet-umicom/682-compare-slips.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the next statement after the break.
 -->

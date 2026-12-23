@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “If the second line of output starts with a comma, check how the callback handles index zero.”
+**Sara** “Why is an empty string one of the alternatives?”
+
+**Sammy** “At position zero there’s no previous field to separate. For every later position the other string contributes a comma and a space immediately before the number.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Evaluate the two string alternatives for indices zero and one.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, point from the last argument to the selected function. Trace each printed character, including separators and line breaks.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The first prefix is empty. The next one separates 72 from 73.”
 
-**Sammy** “Here’s a question for the next step. Does the second pass remember the first index?”
+*Next question on @image1 · Does the second pass remember the first index?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/06-print-decline.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-printer-c/06-print-decline.md) on screen.*
+
+[Work through the example](../../../start/visitor-printer-c/06-print-decline.md) · [Previous episode](833-print-block.md) · [Next episode](835-print-snapshot.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “How can we practise with a full printer queue?�
 
 [Work through the example](../../../start/visitor-printer-c/06-print-decline.md) · [Previous episode](833-print-block.md) · [Next episode](835-print-snapshot.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the second line of output starts with a comma, check how the callback handles index zero.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/06-print-decline.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does the second pass remember the first index?”
 -->

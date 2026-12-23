@@ -62,6 +62,8 @@ Start here to practise printing, variables, keyboard input, decisions, `for` and
 2. [Compare integer and floating-point division](../../start/visitor-revision-c/01-revise-orders.md). Work through the decisions, loops and arrays in order.
 3. [Save the scores and read them back](../../start/visitor-revision-c/07-revise-reopen.md). Check the count, the order and the mean independently.
 4. [Supply values on the command line](../../start/visitor-snapshot-c/index.md). Compare a missing argument with a file that has too few scores.
+5. [Use a header and build two programs](../../start/visitor-revision-c/09-mean-header.md). Compile the files separately, then automate the build with Make and create a library with CMake.
+6. [Work with C types](../../start/visitor-revision-c/17-score-types.md). Give a score a type name, distinguish an empty input from zero and return a structure from a function.
 
 ## C practice: build, read input and check results
 

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/437-clock-desk.md
 
 PURPOSE:
-Stage the office conversation “Where did my last good time go?”
+Demonstrate the lesson with enter-reading.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What happens to the saved time if I mistype the new one?
+
+**Episode 437** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Keep the existing value
+
+*Adam and Sammy look at `enter-reading.c` on the office monitor.*
+
+**Adam** “I already have nine oh five saved. I want to type another time. If I make a mistake halfway through, do I have to enter the first one again?”
+
+**Sammy** “Find saved in the program. Follow the first call to read_minute with 09:05. Write down what it stores. Leave that number on paper while you check the new entry from the keyboard.”
+
+## 0:25–1:15 · Follow the two separate values
+
+*Show [Follow the two separate values](../../../assets/illustrations/c-workshop/score-series/minute-dial-05-trace.svg) on @image1. Leave the saved value visible while checking the input.*
+
+**Adam** “It stores five hundred and forty-five. The new text is in a different place. I can't see any reason to clear the old number just because I've started typing.”
+
+**Sammy** “The input array holds five characters and a terminating zero. The line reader checks the length. The time reader then checks the spelling and both limits. It writes through out only after every check succeeds.”
+
+**Adam** “If it only stores one number, why do I need six places for the text?”
+
+## 1:15–2:20 · Read the replacement
+
+*Show [Read the replacement](../../../assets/illustrations/c-workshop/score-series/minute-dial-05-result.svg) on @image1. Match the typed reading to the last line.*
+
+**Sammy** “Count the characters in thirteen fifty-five. The colon takes a place as well. C also needs a zero byte at the end so the string functions know where to stop.”
+
+**Adam** “That gives me six. Once I've checked the text I can keep just the minute count. I don't have to save the colon with it.”
+
+**Sammy** “Run the program again and enter 09:60. Expect Check the time, the earlier reading 09:05 and status one. Start another run and try 09:05x. Find the check that rejects the extra character before it reaches the time reader.”
+
+[Follow the written steps](../../../start/computer-to-c/camera-clock/05-clock-desk.md) · [Previous episode](436-clock-writing.md) · [Next episode](438-same-minute.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where did my last good time go?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where did my last good time go?
 
 **Episode 437** · Target 2:15 · Umicom office
@@ -88,3 +131,5 @@ Load [clock-clock-desk-result.png](../../../assets/illustrations/office-video/cl
 **Sammy.** Right. That’s why I gave you a spare label.
 
 [Work through the example](../../../start/computer-to-c/camera-clock/05-clock-desk.md) · [Previous episode](436-clock-writing.md) · [Next episode](438-same-minute.md) · [Opening series](index.md)
+
+-->

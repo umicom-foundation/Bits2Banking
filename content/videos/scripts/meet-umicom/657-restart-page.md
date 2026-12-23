@@ -37,21 +37,25 @@ MIT
     if (count > width) count = width;
 ~~~
 
-**Sammy** “The bracket covers the values 5, 100 and 1.”
+**Adam** “Why do we subtract before deciding how much to print?”
+
+**Sammy** “The start has already been checked. Subtract it from the length to find the available positions. Comparing that result with the width avoids adding two potentially large unsigned numbers.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use start 5 and width 3.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the start under the complete array. Show the requested width and the available count separately before marking the printed positions.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Only indices 5 and 6 remain.”
 
-**Sammy** “Here’s a question for the next step. Which limit wins?”
+*Next question on @image1 · Which limit wins?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/05-restart-page.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pages-c/05-restart-page.md) on screen.*
+
+[Work through the example](../../../start/visitor-pages-c/05-restart-page.md) · [Previous episode](656-previous-position.md) · [Next episode](658-page-ticket.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -126,4 +130,14 @@ Stage the office conversation “Why did the names disappear when I typed anothe
 
 [Work through the example](../../../start/visitor-pages-c/05-restart-page.md) · [Previous episode](656-previous-position.md) · [Next episode](658-page-ticket.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The bracket covers the values 5, 100 and 1.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/05-restart-page.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which limit wins?”
 -->

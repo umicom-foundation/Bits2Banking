@@ -37,13 +37,15 @@ MIT
     return status;
 ~~~
 
-**Sammy** “Each group gives one assignment. The next attempt reaches the end of the stream.”
+**Adam** “Is seeing all three numbers enough to declare success?”
+
+**Sammy** “Look beyond the print statements. The loop must finish normally and the stream must close successfully. Follow the return paths for a bad field and for a failed close.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Compare the exit status for the original input and a string starting with x.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the unread part of the stream. Display the conversion result separately from the value assigned, and count only successful assignments.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the first attempt reaches the end straight away, look at the file position.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/08-slip-counter.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-register-c/08-slip-counter.md) on screen.*
+
+[Work through the example](../../../start/visitor-register-c/08-slip-counter.md) · [Previous episode](731-retain-list.md) · [Next episode](733-compare-top-slips.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,12 @@ Stage the office conversation “I saved a change. Why does the desk still say t
 
 [Next episode · Did somebody order three more badges?](733-compare-top-slips.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Each group gives one assignment. The next attempt reaches the end of the stream.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/08-slip-counter.md) on screen.*
 -->

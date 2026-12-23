@@ -69,6 +69,10 @@ Run the program again with the three numbers you chose in the [calculation lesso
 
 You entered a C program, saved its source, compiled it and ran the executable. You can now follow each number from the keyboard to a variable, through two calculations and back to the screen.
 
+**Which can change without another build, the numbers or the message in the source?**
+
+Run the same executable again to enter different numbers. To change the text in `printf`, save the source and build again. Check the compiler result before you launch it.
+
 [Previous](07-recover-copy.md) · [Contents](index.md) · [Next](check-saved-books.md) · [Video script 884](../../videos/scripts/meet-umicom/884-recover-close.md)
 
 <!-- The original description is retained with the earlier lesson below.

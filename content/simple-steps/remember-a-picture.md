@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/simple-steps/remember-a-picture.md
 
 PURPOSE:
-Follow one selection across two catalogues and look up the command inputs for the CSV lessons.
+Practise the checks taught in restore-selection.c with the same input and terminal commands.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,55 @@ LICENCE:
 MIT
 -->
 
+# Keep a selection when equal scores change places
+
+Both files contain two scores of 72. Choose the one at position 3. You will need a value that survives the change in row order.
+
+## 1. Open both lists
+
+Main program · [restore-selection.c](../labs/native/score-series/restore-selection.c)
+
+Save these supporting files in the same folder. [bounded.h](../labs/native/score-series/bounded.h) and [bounded.c](../labs/native/score-series/bounded.c) · [results.h](../labs/native/score-series/results.h) and [results.c](../labs/native/score-series/results.c) · [columns.h](../labs/native/score-series/columns.h) and [columns.c](../labs/native/score-series/columns.c) · [csvfile.h](../labs/native/score-series/csvfile.h) and [csvfile.c](../labs/native/score-series/csvfile.c)
+
+Input for this exercise · [ties.csv](../labs/native/score-series/ties.csv) · [reordered.csv](../labs/native/score-series/reordered.csv)
+
+Compare the first column. In `ties.csv` position 3 is last. In `reordered.csv` it is first.
+
+## 2. Change the order of the arguments
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra restore-selection.c bounded.c results.c columns.c csvfile.c -o restore-selection.exe
+.\restore-selection.exe ties.csv reordered.csv
+.\restore-selection.exe reordered.csv ties.csv
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra restore-selection.c bounded.c results.c columns.c csvfile.c -o restore-selection
+./restore-selection ties.csv reordered.csv
+./restore-selection reordered.csv ties.csv
+```
+
+## 3. Check the starting row of each run
+
+![Find the saved position again](../assets/illustrations/c-workshop/score-series/record-48-result.svg)
+
+The program always starts from the third data row of the first file. In the first run it remembers position 3 and finds it on row 1. In the second it remembers position 2 and finds it on row 2. The second score is 73.
+
+In a practice copy, change `selected` from 2 to 0 and compile again. For the original argument order you should now follow position 1 from row 1 to row 2. The score is still 72, which is why the score itself could not identify your selection.
+
+[Worked lesson](../start/computer-to-c/records/48-remember-id.md) · [Episode 164](../videos/scripts/meet-umicom/164-remember-my-picture.md) · [Record lessons](../start/computer-to-c/records/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Follow one selection across two catalogues and look up the command inputs for the CSV lessons.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Keep a photograph selected after a change
 
 Imagine you’re preparing a catalogue. The photographer sends two views of the same location and the designer changes the cover. You need a way to tell which photograph you’re looking at after each change.
@@ -95,3 +144,5 @@ The second photograph was also called Bay 2, but its ID was 15. The updated list
 The program found the same title in both editions. Why didn’t it pick number 5 automatically? Only one of the two views survived the edit. Changing your choice without asking could put the wrong photograph into the catalogue.
 
 [Review the search modes](search-picture-list.md) · [Course contents](../start/computer-to-c/records/index.md)
+
+-->

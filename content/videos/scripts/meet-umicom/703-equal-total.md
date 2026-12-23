@@ -37,21 +37,25 @@ MIT
     int *first = &copy.value[0];
 ~~~
 
-**Sammy** “If the two leading values become identical, check which row supplies the second assignment.”
+**Sara** “Would the same thing happen with a pointer member?”
+
+**Sammy** “A pointer member would copy an address. This declaration puts the actual array inside the structure, so initialising the second structure copies the integer values into its own storage.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Draw a second box after the assignment. Write the values in both boxes before you follow the next line.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the original and the copy side by side. Draw the pointer only to the selected member and pause after each write.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Both start with 72, 73 and 33. A member containing a pointer would copy the pointer value instead.”
 
-**Sammy** “Here’s a question for the next step. What does the pointer refer to?”
+*Next question on @image1 · What does the pointer refer to?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/03-equal-total.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-amend-c/03-equal-total.md) on screen.*
+
+[Work through the example](../../../start/visitor-amend-c/03-equal-total.md) · [Previous episode](702-target-copies.md) · [Next episode](704-propose-count.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “How can two different orders both be right for 
 
 [Work through the example](../../../start/visitor-amend-c/03-equal-total.md) · [Previous episode](702-target-copies.md) · [Next episode](704-propose-count.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the two leading values become identical, check which row supplies the second assignment.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/03-equal-total.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does the pointer refer to?”
 -->

@@ -29,11 +29,15 @@ The relative name places the file in the current directory.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/write_table/step-1.svg)
 
+**Is the file saved beside the source code?**
+
+The name contains no folder. The program opens it relative to its working directory. Look at the terminal’s current folder before you run the program and check that same folder afterwards.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `FILE *f = fopen("table.txt", "wx");` in `write_table.c`.
-3. Predict the result of this experiment. Check the working directory before starting.
+3. Check the working directory before starting.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -114,4 +118,8 @@ Change `Alison` to `Ali Hassan`. Compile and run again. Both words should fit on
 
 [Previous](00-practice.md) · [Next](02-new-slip.md) · [Course contents](index.md) · [Office conversation 677](../../videos/scripts/meet-umicom/677-two-lines.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Check the working directory before starting.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/records/37-csv-content.md
 
 PURPOSE:
-Match a plain picture sheet against a CSV file by number and exact title.
+Compare two complete CSV tables by original position rather than row order.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,83 @@ LICENCE:
 MIT
 -->
 
+# Compare CSV records by position
+
+In `moved.csv` the third position appears first. To check the saved scores, look up each original position in the other table. Ignore the order for this comparison.
+
+## 1. Match each pair
+
+Find the row for position 1 in the first table. Then find it in the second. Its score is 72 both times. Repeat for positions 2 and 3. Because both files passed the complete-table checks, each position occurs exactly once in each.
+
+![Compare the values by key. 1              72            72](../../../assets/illustrations/c-workshop/score-series/record-37-trace.svg)
+
+## 2. Read `by-position.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) and [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) and [columns.c](../../../labs/native/score-series/columns.c) · [csvfile.h](../../../labs/native/score-series/csvfile.h) and [csvfile.c](../../../labs/native/score-series/csvfile.c)
+
+Input for this exercise · [scores.csv](../../../labs/native/score-series/scores.csv) · [moved.csv](../../../labs/native/score-series/moved.csv) · [ties.csv](../../../labs/native/score-series/ties.csv)
+
+Save [by-position.c](../../../labs/native/score-series/by-position.c) in the [practice folder](index.md), or type the program below and use that filename.
+
+```c
+#include "csvfile.h"
+
+int main(int argc, char **argv)
+{
+    struct table a, b;
+    if (argc != 3 || load_csv(argv[1], &a) || load_csv(argv[2], &b)) {
+        puts("Check both input files");
+        return 2;
+    }
+    for (int i = 0; i < a.count; ++i) {
+        int j = index_of(&b, a.rows[i].position);
+        if (j < 0 || b.rows[j].score != a.rows[i].score) {
+            puts("Different records");
+            return 1;
+        }
+    }
+    puts("Same records");
+    return 0;
+}
+```
+
+Each loop iteration calls `index_of` for the position from the first file. C checks `j < 0` before reading the matching score. If a score differs, the program stops with status 1.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `by-position.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra by-position.c bounded.c results.c columns.c csvfile.c -o by-position.exe
+.\by-position.exe scores.csv moved.csv
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra by-position.c bounded.c results.c columns.c csvfile.c -o by-position
+./by-position scores.csv moved.csv
+echo $?
+```
+
+![Change only the second input. Different records](../../../assets/illustrations/c-workshop/score-series/record-37-result.svg)
+
+Run once with `scores.csv` and `moved.csv`. Next replace the second filename with `ties.csv`. Both inputs are still complete. The last score has changed, so the second comparison should report a difference.
+
+[Practice guide](../../../simple-steps/proof-an-export.md) · [File and compiler reference](../../../wiki/picture-records.md)
+
+[Previous](36-csv-load.md) · [Episode 153](../../../videos/scripts/meet-umicom/153-different-files.md) · [Next](38-csv-order.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Match a plain picture sheet against a CSV file by number and exact title.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Compare the pictures in two file formats
 
 The text editor shows three lines in one file and four in the other. One has more quotation marks too. Before declaring a mismatch, decide what you need to compare.
@@ -102,3 +179,5 @@ Save a copy of the CSV file and change `Bay 2` to `Bay 3`. Try the copy. Expect 
 [Previous](36-csv-load.md) · [Next · Why is the wrong picture on the cover?](38-csv-order.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 153](../../../videos/scripts/meet-umicom/153-different-files.md) · [Picture record reference](../../../wiki/picture-records.md)
+
+-->

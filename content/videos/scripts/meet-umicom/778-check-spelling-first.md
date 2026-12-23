@@ -37,21 +37,25 @@ MIT
     printf("Three %d, one %d, empty %d\n", three, one, empty);
 ~~~
 
-**Sammy** “A failed empty case can also mean the previous call left the wrong value in x.”
+**Sara** “Why is the previous value part of this check?”
+
+**Sammy** “Look at the order of the calls. The one-element case leaves a known result in the output. The empty case should refuse the request without altering that result.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the divisor. Trace x through the final two calls.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the function status beside the output value for each call. Keep the previous value visible when the empty input is rejected.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “After averaging one value x is 72. The empty call preserves it.”
 
-**Sammy** “Here’s a question for the next step. Can I see every failure in one run?”
+*Next question on @image1 · Can I see every failure in one run?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-tests-c/06-check-spelling-first.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-tests-c/06-check-spelling-first.md) on screen.*
+
+[Work through the example](../../../start/visitor-tests-c/06-check-spelling-first.md) · [Previous episode](777-check-limits.md) · [Next episode](779-check-key.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Which should we check first, the name or the to
 
 [Work through the example](../../../start/visitor-tests-c/06-check-spelling-first.md) · [Previous episode](777-check-limits.md) · [Next episode](779-check-key.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A failed empty case can also mean the previous call left the wrong value in x.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-tests-c/06-check-spelling-first.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can I see every failure in one run?”
 -->

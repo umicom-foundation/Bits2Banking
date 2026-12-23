@@ -29,16 +29,28 @@ The number of characters that fit in a buffer and the numeric range are differen
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-12.svg)
 
+**Why clear the error indicator before this call?**
+
+An earlier operation could have left a value there. Start with zero and check for a range error after conversion. A number may be too large for the type even though its text fits in the buffer.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (line == end || *end != '\0' || errno == ERANGE ||` in `read_scores.c`.
-3. Predict the result of this experiment. Use 40 nines on a system with a 64-bit long.
+3. Use 40 nines on a system with a 64-bit long.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
 
 The line fits, but the number is too large to represent. The same prompt returns.
+
+**Would the line itself be too long in that case?**
+
+Forty digits, a newline and a zero need 42 cells. That fits in 64. On a system with a 64-bit `long`, this number is too large for the conversion even though the read was complete.
+
+~~~text
+Text fits     42 of 64 bytes      Conversion reports ERANGE
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 568](../../videos/scripts/meet-umicom/568-revise-badge.md)
 
@@ -130,4 +142,8 @@ Try the sequence `2x` followed by a blank line. The final count should be 2. Com
 
 [Previous](11-confirm-badge.md) · [Next](13-answer-checks.md) · [Course contents](index.md) · [Office conversation 568](../../videos/scripts/meet-umicom/568-revise-badge.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use 40 nines on a system with a 64-bit long.
 -->

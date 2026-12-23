@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/236-desk-index.md
 
 PURPOSE:
-Stage the office conversation “What happens to the index when we add the ramp?”
+Show how to read the source order beside its index with show-index.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Did sorting the names change the program?
+
+**Episode 236** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Compare the arrays
+
+*Sara and Sammy look at `show-index.c` on the office monitor.*
+
+**Sara** “Sammy, if we put both printf calls together, won't the computer try to display the average before I've even entered the numbers?”
+
+**Sammy** “Good question. Let's put both lists on the screen. Follow the left column first. What do the three numbers tell you?”
+
+## 0:25–1:15 · Trace the second printf
+
+*Show [Trace the second printf](../../../assets/illustrations/c-workshop/score-series/grow-39-trace.svg) on @image1. Trace the number across columns without moving the original line.*
+
+**Sara** “One, two, three. That's how we wrote the program. The right column goes one, three, two. I thought that was going to change the order.”
+
+**Sammy** “Look at the two arrays in the code. We give index_calls the original list and a different place to put the result. Which one does qsort work on?”
+
+**Sara** “It works on the copy. So if I read across the middle line, I'm looking at two different entries. They just happen to be next to each other on the screen.”
+
+## 1:15–2:20 · Compare both columns
+
+*Show [Compare both columns](../../../assets/illustrations/c-workshop/score-series/grow-39-result.svg) on @image1. Read each column vertically before comparing across the middle row.*
+
+**Sammy** “That's it. Now let's use the right column. Suppose you want to check where we read the numbers. Find scanf and tell me which call you need.”
+
+**Sara** “It's at the bottom on the right, but it says two. If I go to call two on the left, there's scanf.”
+
+**Sammy** “And that's how you use an index. You look up a name in one order and follow its number back to the original. Try doing that for the statement that displays the answer.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/39-desk-index.md) · [Previous episode](235-refresh-slips.md) · [Next episode](237-every-lift.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What happens to the index when we add the ramp?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What happens to the index when we add the ramp?
 
 **Episode 236** · Target 2:13 · Umicom office
@@ -98,3 +141,5 @@ Load [album-desk-index-result.png](../../../assets/illustrations/office-video/al
 [Work through the example](../../../start/computer-to-c/growing/39-desk-index.md) · [Previous episode](235-refresh-slips.md) · [Opening series](index.md)
 
 [Next episode · Why did you only send me one photograph?](237-every-lift.md)
+
+-->

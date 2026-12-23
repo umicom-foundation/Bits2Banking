@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “Draw two rows of three cells. Leave the receiving row at zero while you check each line. Move the values only after the final read confirms the end.”
+**Islam** “Why subtract the character zero rather than the number zero?”
+
+**Sammy** “The characters for decimal digits have consecutive values in C. Subtracting the character zero gives each digit’s numerical value. Multiply the first by ten and add the second.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the arithmetic for 73. Group the tens and units on paper.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate rows for the temporary and destination arrays. Leave the destination alone until the final check succeeds.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Seven tens and three units give 73. This format accepts exactly two decimal digits.”
 
-**Sammy** “Here’s a question for the next step. Can a fourth line slip through?”
+*Next question on @image1 · Can a fourth line slip through?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/07-restore-end.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-restore-c/07-restore-end.md) on screen.*
+
+[Work through the example](../../../start/visitor-restore-c/07-restore-end.md) · [Previous episode](866-restore-lines.md) · [Next episode](868-restore-again.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “But it says END right there”
 
 [Work through the example](../../../start/visitor-restore-c/07-restore-end.md) · [Previous episode](866-restore-lines.md) · [Next episode](868-restore-again.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Draw two rows of three cells. Leave the receiving row at zero while you check each line. Move the values only after the final read confirms the end.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/07-restore-end.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can a fourth line slip through?”
 -->

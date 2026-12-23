@@ -55,13 +55,15 @@ MIT
 
 ![PowerShell shows .\filename.exe three scores.txt and the output Supply one filename.](../../../assets/illustrations/c-arguments/filename-second.png)
 
+*Keep the filename unchanged. Mark each argument boundary above the unquoted command before revealing the message.*
+
 **Sara.** It’s asking me to supply one filename. I did supply one.
 
 **Sammy.** You can read it as one filename. The shell separated it at the space. Now the program receives three entries. It sees the program name, the word three, and then scores dot txt.
 
 **Sara.** So it hasn’t tried to open a file called three?
 
-**Sammy.** Correct. It stopped at the argument count. Put the quotation marks back and try again. The program can display the name even if the file doesn’t exist.
+**Sammy.** It hasn’t tried to open anything. Look at the listing. We only display the name. Put the quotes back around both words and check how many arguments the program receives.
 
 **Sara.** That’s useful. If I get an error, I need to check whether the program received the name I meant before looking for the file.
 
@@ -134,4 +136,8 @@ Stage the office conversation “Sam Lee’s on the list twice”
 
 [Work through the example](../../../start/visitor-snapshot-c/02-desk-show.md) · [Previous episode](869-desk-begin.md) · [Next episode](871-desk-number.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** Correct. It stopped at the argument count. Put the quotation marks back and try again. The program can display the name even if the file doesn’t exist.
 -->

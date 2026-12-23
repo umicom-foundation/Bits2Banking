@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/294-keep-the-walk.md
 
 PURPOSE:
-Stage the office conversation “How much of the old tour did we lose?”
+Show how to keep all earlier requests after a bad row with keep-sequence.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Did the first valid line get through before the error?
+
+**Episode 294** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Inspect the destination after the error
+
+*Islam and Sammy look at `keep-sequence.c` on the office monitor.*
+
+**Islam** “Sammy, I can see why you've stopped on the second row. I'm more interested in the first one. Did that nine replace the seven we had before?”
+
+**Sammy** “Let's put the old numbers on the screen first. Seven, eight and twelve. That's the input check and the two returns. What would you see if we'd changed just the first number?”
+
+## 0:25–1:15 · Trace the first row
+
+*Show [Trace the first row](../../../assets/illustrations/c-workshop/score-series/mark-23-trace.svg) on @image1. Trace the first nine into the temporary list only.*
+
+**Islam** “Nine, eight and twelve. We'd be looking at the addition followed by two returns. And we'd still have three numbers, so checking the count wouldn't help.”
+
+**Sammy** “Exactly. Watch where the reader puts that first nine. There's a second structure here for the proposed list. Which one contains the seven at this point?”
+
+**Islam** “The original. Now we get to ten followed by an x. We can't accept that as a line number. Do we need to put the seven back?”
+
+## 1:15–2:20 · Check all three numbers
+
+*Show [Check all three numbers](../../../assets/illustrations/c-workshop/score-series/mark-23-result.svg) on @image1. Repeat with the deliberately altered expectation in a copy.*
+
+**Sammy** “We never wrote over it. We only assign the new list after the whole request file has been read successfully. Let's see how we checked the result.”
+
+**Islam** “Bad row two, unchanged one. Does unchanged mean you've actually looked at all three places as well as the count?”
+
+**Sammy** “Yes. Check them against the copy we took before the read. Try moving the error to the last row in a practice file. This time there are two good requests before the error. All three original numbers should still be there.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/23-keep-the-walk.md) · [Previous episode](293-eight-stops.md) · [Next episode](295-print-the-itinerary.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How much of the old tour did we lose?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How much of the old tour did we lose?
 
 **Episode 294** · Target 2:14 · Umicom office
@@ -86,3 +129,5 @@ Load [saved-keep-the-walk-result.png](../../../assets/illustrations/office-video
 **Sammy.** I’ll put the date on the one you’ve approved. We can keep yesterday’s copy here in case anyone asks what changed.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/23-keep-the-walk.md) · [Previous episode](293-eight-stops.md) · [Next episode](295-print-the-itinerary.md) · [Opening series](index.md)
+
+-->

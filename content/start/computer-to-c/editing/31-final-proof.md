@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/editing/31-final-proof.md
 
 PURPOSE:
-Reconcile two editions, show the complete print order and verify the newly created file.
+Write a new file only after all three versions have been checked.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,101 @@ LICENCE:
 MIT
 -->
 
+# Write a combined file after checking every position
+
+The original comes from `ties.csv`. The current file is the first argument. The incoming file is `scores.csv`. Use an unused name for the second argument. That name is where the result will go.
+
+## 1. Locate the first possible write
+
+Find `save_checked` below the loop. Each earlier return skips that call. In `competing.csv` position 3 holds 73 while the original is 72 and the incoming value is 33. All three are different.
+
+![Trace the first position. competing.csv          72          73        33        CHECK](../../../assets/illustrations/c-workshop/score-series/edit-31-trace.svg)
+
+## 2. Read `merge-to-file.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) and [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) and [columns.c](../../../labs/native/score-series/columns.c) · [csvfile.h](../../../labs/native/score-series/csvfile.h) and [csvfile.c](../../../labs/native/score-series/csvfile.c) · [resolve-score.h](../../../labs/native/score-series/resolve-score.h) and [resolve-score.c](../../../labs/native/score-series/resolve-score.c) · [score-output.h](../../../labs/native/score-series/score-output.h) and [score-output.c](../../../labs/native/score-series/score-output.c)
+
+Input for this exercise · [ties.csv](../../../labs/native/score-series/ties.csv) · [reordered.csv](../../../labs/native/score-series/reordered.csv) · [scores.csv](../../../labs/native/score-series/scores.csv) · [competing.csv](../../../labs/native/score-series/competing.csv)
+
+Save [merge-to-file.c](../../../labs/native/score-series/merge-to-file.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "csvfile.h"
+#include "resolve-score.h"
+#include "score-output.h"
+
+int main(int argc, char **argv)
+{
+    if (argc != 3)
+        return 2;
+    struct table base, current, incoming;
+    int status = load_csv("ties.csv", &base);
+    if (!status)
+        status = load_csv(argv[1], &current);
+    if (!status)
+        status = load_csv("scores.csv", &incoming);
+    if (status)
+        return status;
+    struct table draft = current;
+    for (int i = 0; i < current.count; ++i) {
+        int key = current.rows[i].position;
+        int b = index_of(&base, key);
+        int n = index_of(&incoming, key);
+        if (b < 0 || n < 0)
+            return 1;
+        enum action act = decide(base.rows[b].score,
+                                 current.rows[i].score, incoming.rows[n].score);
+        if (act == CHECK) {
+            printf("Review position %d\n", key);
+            return 1;
+        }
+        if (act == TAKE)
+            draft.rows[i] = incoming.rows[n];
+    }
+    status = save_checked(&draft, argv[2]);
+    if (!status)
+        printf("Checked %s\n", argv[2]);
+    return status;
+}
+```
+
+Try the reordered file first. The incoming score 33 replaces 72 at position 3. The current order stays intact. The saved result should have the same records in the same order as `moved.csv` in the earlier exercise.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `merge-to-file.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra merge-to-file.c bounded.c results.c columns.c csvfile.c resolve-score.c score-output.c -o merge-to-file.exe
+.\merge-to-file.exe reordered.csv combined.csv
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra merge-to-file.c bounded.c results.c columns.c csvfile.c resolve-score.c score-output.c -o merge-to-file
+./merge-to-file reordered.csv combined.csv
+echo $?
+```
+
+![Compare the two runs. Review position 3](../../../assets/illustrations/c-workshop/score-series/edit-31-result.svg)
+
+Run again with `competing.csv` and a different unused name, `pending.csv`. Expect `Review position 3`, status 1 and no new file. Status 2 indicates a file or argument problem. Check that the input files exist and the chosen output is unused.
+
+[Practice guide](../../../simple-steps/check-an-edition.md) · [File and compiler reference](../../../wiki/caption-editor.md)
+
+[Previous](30-review-cases.md) · [Episode 193](../../../videos/scripts/meet-umicom/193-final-proof.md) · [Next](32-print-order.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Reconcile two editions, show the complete print order and verify the newly created file.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Deliver a checked edition after a second review
 
 The office has confirmed West door and Loading bay. A new photograph of the lift is now part of the exhibition. Check the whole list before creating another file. You’ll keep the original, the later catalogue and the requests as separate inputs.
@@ -127,3 +222,5 @@ Run again with `second-proof.csv` as the latest input and `third-proof.csv` as a
 [Previous](30-review-cases.md) · [Next](../../../simple-steps/check-an-edition.md) · [Course contents](index.md) · [Office conversation 193](../../../videos/scripts/meet-umicom/193-final-proof.md)
 
 [Next project · Rearrange the pages for reception](32-print-order.md)
+
+-->

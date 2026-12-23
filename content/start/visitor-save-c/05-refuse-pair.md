@@ -29,11 +29,15 @@ The first conversion writes the index. The second writes the score.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/write_table/step-5.svg)
 
+**Why does the middle line start with one?**
+
+Read the arguments after the format string in order. The first is a zero-based array index. The second reads the score stored there. The space in the format keeps the two fields apart.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `if (fprintf(f, "%zu %d\n", i, scores[i]) < 0) {` in `write_table.c`.
-3. Predict the result of this experiment. Open the file as plain text and inspect the middle line.
+3. Open the file as plain text and inspect the middle line.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -119,4 +123,8 @@ Replace the second row with `{"Sara Noor", 6}`. Compile and run again. The same 
 
 [Previous](04-save-pair.md) · [Next](06-compare-slips.md) · [Course contents](index.md) · [Office conversation 681](../../videos/scripts/meet-umicom/681-refuse-pair.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Open the file as plain text and inspect the middle line.
 -->

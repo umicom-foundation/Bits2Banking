@@ -29,11 +29,15 @@ An absent key should produce zero. Negating that result makes a correct absence 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/last_item/step-8.svg)
 
+**If the search correctly reports a match, why could a check fail?**
+
+We chose the last key because we expected it to be absent. The flag records what the search found. The exclamation mark turns that result into the condition expected by the test.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `return first && last && !absent ? 0 : 1;` in `last_item.c`.
-3. Predict the result of this experiment. Restore the program. Try 10 in place of 33 in the final call.
+3. Restore the program. Try 10 in place of 33 in the final call.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -148,4 +152,8 @@ Both mistakes give six. Swap the groups on paper. The first calculation now give
 
 [Follow the calculation in GDB](../visitor-debug-c/index.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the program. Try 10 in place of 33 in the final call.
 -->

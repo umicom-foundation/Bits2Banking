@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/241-left-edge.md
 
 PURPOSE:
-Stage the office conversation “We found Lift. Why are you still looking?”
+Show how to find the first possible match with first-call.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What makes this search stop at the first printf?
+
+**Episode 241** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Keep the left part on equality
+
+*Adam and Sammy look at `first-call.c` on the office monitor.*
+
+**Adam** “Sammy, we've landed on the second printf again. How do we get back to the first one without starting the whole search from scratch?”
+
+**Sammy** “Watch the two ends of the search. We start at zero and the far end is three. The middle index is one. What can we say about that entry?”
+
+## 0:25–1:15 · Follow the left boundary
+
+*Show [Follow the left boundary](../../../assets/illustrations/c-workshop/score-series/grow-45-trace.svg) on @image1. Point to the equal middle element and continue to the left.*
+
+**Adam** “It's a match. There could be another one before it. We don't need to look at anything after it if we want the first one.”
+
+**Sammy** “Right. Set the upper boundary to one. That's still a possible answer. We're checking whether an earlier position will do. Which entry do we compare next?”
+
+**Adam** “The one at zero. That's printf as well, so the upper boundary comes down to zero. Now both ends have met. Is that the answer?”
+
+## 1:15–2:20 · Check the first occurrence
+
+*Show [Check the first occurrence](../../../assets/illustrations/c-workshop/score-series/grow-45-result.svg) on @image1. Compare an actual match with a possible insertion point.*
+
+**Sammy** “It's the first place the name could go. Let's try a different word. Where would puts fit in this list if we wanted to insert it?”
+
+**Adam** “After the two printf entries and before scanf, so that would be index two. But if I read index two, it says scanf.”
+
+**Sammy** “That's why we check the name as well as the position. And if the position equals the length of the list, stop there. We can't read an element beyond the last one.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/45-left-edge.md) · [Previous episode](240-one-answer.md) · [Next episode](242-both-edges.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “We found Lift. Why are you still looking?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # We found Lift. Why are you still looking?
 
 **Episode 241** · Target 2:14 · Umicom office
@@ -100,3 +143,5 @@ Load [album-left-edge-result.png](../../../assets/illustrations/office-video/alb
 **Sammy.** They will. That’s why we read the word before handing anyone a page number.
 
 [Work through the example](../../../start/computer-to-c/growing/45-left-edge.md) · [Previous episode](240-one-answer.md) · [Next episode](242-both-edges.md) · [Opening series](index.md)
+
+-->

@@ -36,21 +36,25 @@ MIT
     gtk_window_set_child(GTK_WINDOW(win), box);
 ~~~
 
-**Sammy** “Read the value 72 in the source. Follow it into the text buffer and then into the label on the window.”
+**Islam** “Couldn’t the label go straight into this window?”
+
+**Sammy** “It could be the window’s single child. We use a box as that child so the next example can arrange a button and a label together. Trace the two parent connections.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the label into the box and the box into the window.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the source and the finished window side by side. Trace the label back to its text and the window back to its application.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The label is visible through this parent chain.”
 
-**Sammy** “Here’s a question for the next step. When is the window shown?”
+*Next question on @image1 · When is the window shown?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-window-c/07-check-display.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-window-c/07-check-display.md) on screen.*
+
+[Work through the example](../../../start/visitor-window-c/07-check-display.md) · [Previous episode](626-choose-name.md) · [Next episode](628-file-window.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -113,4 +117,14 @@ Stage the office conversation “Can GTK display every name in the file?”
 
 [Work through the example](../../../start/visitor-window-c/07-check-display.md) · [Previous episode](626-choose-name.md) · [Next episode](628-file-window.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Read the value 72 in the source. Follow it into the text buffer and then into the label on the window.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-window-c/07-check-display.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. When is the window shown?”
 -->

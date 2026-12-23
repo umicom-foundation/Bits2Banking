@@ -19,7 +19,7 @@ MIT
 
 ## Step 6 of 8
 
-The number you type or assign is a position in the result list. First use it to look up the original index. Then read that character in the text.
+The number assigned to choice selects an entry in the result list. First use it to look up the original index. Then read that character in the text.
 
 ~~~c
 
@@ -29,11 +29,15 @@ The number you type or assign is a position in the result list. First use it to 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/occurrences/step-6.svg)
 
+**Why do I subtract one when I’ve already chosen the third match?**
+
+Choice three selects slot two in the results. Read that slot once to get the actual character position. The position is already zero-based, so leave it alone.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `size_t choice = 2;` in `occurrences.c`.
-3. Predict the result of this experiment. Change choice to 3. Predict both the index and the character in the last line.
+3. Change choice to 3. Predict both the index and the character in the last line.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -126,4 +130,10 @@ In the second call, deliberately use `"2"` instead of `"5"`. The labels in the o
 
 [Previous](05-allowed-ticket.md) · [Next](07-selection-cases.md) · [Course contents](index.md) · [Office conversation 698](../../videos/scripts/meet-umicom/698-same-details.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change choice to 3. Predict both the index and the character in the last line.
+
+The number you type or assign is a position in the result list.
 -->

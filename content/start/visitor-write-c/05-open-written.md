@@ -29,11 +29,15 @@ Each loop iteration writes exactly the byte it read. A write failure stops the c
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_bytes/step-5.svg)
 
+**How does the loop know whether to read the next byte?**
+
+Each successful read leads to a write. If the write reports failure, the function returns immediately. Only after a successful write do we go back to ask for another byte.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (fputc(ch, dst) == EOF) return 0;` in `copy_bytes.c`.
-3. Predict the result of this experiment. Restore the offset. Write down ch during the first three iterations.
+3. Restore the offset. Write down ch during the first three iterations.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -126,4 +130,8 @@ Leave the saved file alone. In the program change the expected quantity for Nura
 
 [Previous](04-copy-whole-list.md) · [Next](06-copy-order.md) · [Course contents](index.md) · [Office conversation 761](../../videos/scripts/meet-umicom/761-open-written.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the offset. Write down ch during the first three iterations.
 -->

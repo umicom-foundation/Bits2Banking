@@ -29,11 +29,15 @@ Writing leaves the position after the last byte. The seek takes the next read ba
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_bytes/step-3.svg)
 
+**Will moving the source change the destination position too?**
+
+They are independent. Changing the starting offset affects the first byte the reader sees. The destination still receives its first byte at the beginning.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `fseek(src, 0L, SEEK_SET) == 0 &&` in `copy_bytes.c`.
-3. Predict the result of this experiment. Change just the source offset to 1L on the temporary binary stream.
+3. Change just the source offset to 1L on the temporary binary stream.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -119,4 +123,8 @@ Open the text file after the second attempt. You should still see the original t
 
 [Previous](02-slip-boundary.md) · [Next](04-copy-whole-list.md) · [Course contents](index.md) · [Office conversation 759](../../videos/scripts/meet-umicom/759-one-slip-copy.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change just the source offset to 1L on the temporary binary stream.
 -->

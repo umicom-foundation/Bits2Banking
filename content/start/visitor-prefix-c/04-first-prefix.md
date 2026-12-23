@@ -29,11 +29,15 @@ A second equal probe brings the boundary nearer the beginning.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/lower_bound/step-4.svg)
 
+**What if the second comparison is equal too?**
+
+Use the same rule again. Move the upper bound to the new middle. Each repetition shortens the interval and checks whether the group can begin further left.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `size_t mid = lo + (hi - lo) / 2;` in `lower_bound.c`.
-3. Predict the result of this experiment. Use lo zero and hi two.
+3. Use lo zero and hi two.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -132,4 +136,8 @@ Replace `"Ali"` with `"B"`. The position should be 4, just before Islam Ali. Why
 
 [Previous](03-scan-prefix.md) · [Next](05-end-prefix.md) · [Course contents](index.md) · [Office conversation 648](../../videos/scripts/meet-umicom/648-first-prefix.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use lo zero and hi two.
 -->

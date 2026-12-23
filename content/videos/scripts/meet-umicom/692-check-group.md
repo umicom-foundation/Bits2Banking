@@ -37,13 +37,15 @@ static void display(GtkSpinButton *spin, gpointer data)
 {
 ~~~
 
-**Sammy** “The value and label move together through 72, 73 and 72.”
+**Adam** “How do I separate a limit from a failed update?”
+
+**Sammy** “Start one step inside the range. Watch the control and the label change together on the first step. At the limit another step in the same direction should leave both unchanged.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Set 1, decrease twice, then set 99 and increase twice. Write down each displayed value.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the number control and the result label visible together. Point to the signal connection before changing the control.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ static void display(GtkSpinButton *spin, gpointer data)
 
 **Sammy** “Check that the label is connected before the initial value is set.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/08-check-group.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-review-c/08-check-group.md) on screen.*
+
+[Work through the example](../../../start/visitor-review-c/08-check-group.md) · [Previous episode](691-save-group.md) · [Next episode](693-same-name.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,12 @@ Stage the office conversation “What exactly did Save and check verify?”
 
 [Next episode · Which Sam Lee made the request?](693-same-name.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The value and label move together through 72, 73 and 72.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/08-check-group.md) on screen.*
 -->

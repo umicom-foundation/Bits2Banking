@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/305-protect-forward.md
 
 PURPOSE:
-Stage the office conversation “Can I still go forward after a typing mistake?”
+Show how to keep Forward after a refused jump with keep-forward.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does a bad request lose the line I just came from?
+
+**Episode 305** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Refuse before changing the count
+
+*Sara and Sammy look at `keep-forward.c` on the office monitor.*
+
+**Sara** “Sammy, I went back to ten and asked for fourteen by mistake. I'm still on ten, but have I lost the eleven I wanted to go back to?”
+
+**Sammy** “Let's check. Start again with ten and eleven. Go back once. Before we type the bad number, point to the entry we should reach if we go forward.”
+
+## 0:25–1:15 · Protect the forward entry
+
+*Show [Protect the forward entry](../../../assets/illustrations/c-workshop/score-series/mark-35-trace.svg) on @image1. Cover line 11 and ask whether it will still be available.*
+
+**Sara** “Eleven. We know fourteen is outside the listing. But when I chose seven earlier, it replaced eleven. At what point do you decide to replace it?”
+
+**Sammy** “We check the new number first. Only a request we can accept should change the entries ahead of us. What's the first reply on the screen?”
+
+**Sara** “Accepted zero. Then current ten. That tells me I haven't moved. It still doesn't tell me if the other number's there.”
+
+## 1:15–2:20 · Check the movement
+
+*Show [Check the movement](../../../assets/illustrations/c-workshop/score-series/mark-35-result.svg) on @image1. Check that Forward reaches 11 after the refusal.*
+
+**Sammy** “Exactly. Suppose I'd shortened the list before checking the number. You'd get those same two replies. What could you do that would tell the difference?”
+
+**Sara** “Actually try Forward. If I've still got eleven it should take me there. Otherwise I'd be stuck at the end of a shorter list.”
+
+**Sammy** “There you are, eleven. That's the useful check here. Whenever you try a request that should fail, think about the very next thing you'd expect to be able to do afterwards.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/35-protect-forward.md) · [Previous episode](304-open-a-visit.md) · [Next episode](306-resume-the-strip.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I still go forward after a typing mistake?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I still go forward after a typing mistake?
 
 **Episode 305** · Target 2:09 · Umicom office
@@ -86,3 +129,5 @@ Load [trail-protect-forward-result.png](../../../assets/illustrations/office-vid
 **Sara.** I get twelve. My new choice changed what comes after the door. It didn’t change how I got there in the first place.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/35-protect-forward.md) · [Previous episode](304-open-a-visit.md) · [Next episode](306-resume-the-strip.md) · [Opening series](index.md)
+
+-->

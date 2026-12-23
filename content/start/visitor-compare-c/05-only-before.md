@@ -29,11 +29,15 @@ A single index locates the difference. Printing both operands shows exactly what
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_arrays/step-5.svg)
 
+**If I exchange the arguments, will the first differing position change?**
+
+Line up the two rows in either order. The first unequal pair is in the same column. The two values appear in the order of the argument pairs.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Index %zu: %d and %d\n", i, a[i], b[i]);` in `compare_arrays.c`.
-3. Predict the result of this experiment. Restore the call and swap the two argument pairs.
+3. Restore the call and swap the two argument pairs.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ In `later.txt` temporarily replace the middle reference `R-0801` with `R-0780`. 
 
 [Previous](04-moved-slip-details.md) · [Next](06-only-after.md) · [Course contents](index.md) · [Office conversation 737](../../videos/scripts/meet-umicom/737-only-before.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the call and swap the two argument pairs.
 -->

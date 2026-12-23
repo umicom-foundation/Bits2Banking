@@ -37,21 +37,25 @@ MIT
     char c[] = "BYE!";
 ~~~
 
-**Sammy** “After the edit, the first characters are still equal. The entire strings differ.”
+**Adam** “If both initialisers are identical, how can the strings change independently?”
+
+**Sammy** “Each declaration creates its own writable array. Copy the same starting characters into two rows. When you reach the assignment, change only the row named on its left.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Label the two rows a and b. Identify which row the later assignment names.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw separate arrays including the zero bytes. Mark the first differing position before revealing the comparison result.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Only the second row will be edited.”
 
-**Sammy** “Here’s a question for the next step. How much space does the string use?”
+*Next question on @image1 · How much space does the string use?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/02-field-prefix.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-fields-c/02-field-prefix.md) on screen.*
+
+[Work through the example](../../../start/visitor-fields-c/02-field-prefix.md) · [Previous episode](813-field-answer.md) · [Next episode](815-field-space.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -114,4 +118,14 @@ Stage the office conversation “What happened to the x after the five?”
 
 [Work through the example](../../../start/visitor-fields-c/02-field-prefix.md) · [Previous episode](813-field-answer.md) · [Next episode](815-field-space.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “After the edit, the first characters are still equal. The entire strings differ.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/02-field-prefix.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How much space does the string use?”
 -->

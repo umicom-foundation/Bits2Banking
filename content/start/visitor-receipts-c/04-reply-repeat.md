@@ -29,11 +29,15 @@ The traversal code is shared. The function pointer determines which comparison r
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/stop_visit/step-4.svg)
 
+**Why does the same key give a different index in the second call?**
+
+Look at the last argument to each call. One function asks whether the score equals the key. The other can succeed on an earlier score simply because it is smaller.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (test(a[i], key)) return i;` in `stop_visit.c`.
-3. Predict the result of this experiment. Use the key 73 for the second call too. Keep below.
+3. Use the key 73 for the second call too. Keep below.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -114,4 +118,8 @@ Change the number on only the second call to 42. Predict the new decision and ro
 
 [Previous](03-reply-lookup.md) · [Next](05-reply-conflict.md) · [Course contents](index.md) · [Office conversation 840](../../videos/scripts/meet-umicom/840-reply-repeat.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use the key 73 for the second call too. Keep below.
 -->

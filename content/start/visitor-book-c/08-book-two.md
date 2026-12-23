@@ -29,11 +29,15 @@ The last conversion should have no more input. An I/O error can also prevent a c
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_array/step-8.svg)
 
+**If that last conversion reports the end marker, what else could have happened?**
+
+An input error can also prevent the conversion. Check the stream’s error indicator separately. Only a clean end and the earlier successful comparisons support the final message.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `if (fscanf(in, " %c", &extra) != EOF || ferror(in)) ok = 0;` in `save_array.c`.
-3. Predict the result of this experiment. Restore the original code and follow both conditions after the final row.
+3. Restore the original code and follow both conditions after the final row.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -137,4 +141,8 @@ We’ll make separate test files so you can keep your two working copies. Before
 
 [Is an empty file an empty receipt book?](../visitor-restore-c/01-restore-empty.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the original code and follow both conditions after the final row.
 -->

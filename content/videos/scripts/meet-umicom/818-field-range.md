@@ -37,21 +37,25 @@ MIT
     printf("After change: %s %s\n", a, b);
 ~~~
 
-**Sammy** “If both arrays change in your version, check whether both names point into the same storage.”
+**Sara** “Which character is at subscript one?”
+
+**Sammy** “Start counting at zero under H. Move one step to the right. Replacing that character changes the contents of the second array while leaving its terminator where it was.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Predict both strings after the assignment.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw separate arrays including the zero bytes. Mark the first differing position before revealing the comparison result.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The first string remains HI! and the second becomes H!!.”
 
-**Sammy** “Here’s a question for the next step. Can a write change the visible length?”
+*Next question on @image1 · Can a write change the visible length?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/06-field-range.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-fields-c/06-field-range.md) on screen.*
+
+[Work through the example](../../../start/visitor-fields-c/06-field-range.md) · [Previous episode](817-field-empty.md) · [Next episode](819-field-retain.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “How big is too big for C to read?”
 
 [Work through the example](../../../start/visitor-fields-c/06-field-range.md) · [Previous episode](817-field-empty.md) · [Next episode](819-field-retain.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If both arrays change in your version, check whether both names point into the same storage.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/06-field-range.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can a write change the visible length?”
 -->

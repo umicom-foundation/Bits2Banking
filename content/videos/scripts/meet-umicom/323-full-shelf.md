@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/323-full-shelf.md
 
 PURPOSE:
-Stage the office conversation “What should I do when all four places are taken?”
+Show how to check capacity before adding another entry with label-capacity.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why is line 11 refused when it exists in the source?
+
+**Episode 323** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Separate the two limits
+
+*Adam and Sammy look at `label-capacity.c` on the office monitor.*
+
+**Adam** “Sammy, line eleven is right there on my screen. I can read the statement. Why won't this program let me save it?”
+
+**Sammy** “Show me the four requests just before that one. Let's put an index beside each name the program has already accepted.”
+
+## 0:25–1:15 · Count the occupied entries
+
+*Show [Count the occupied entries](../../../assets/illustrations/c-workshop/score-series/named-11-trace.svg) on @image1. Point to the four available indexes before revealing the fifth request.*
+
+**Adam** “Prompt at zero, input at one, sum at two and average at three. I've got four entries. Oh, that's the size we gave the table.”
+
+**Sammy** “Exactly. There's a limit on the number of lines you can ask for in the listing, and another on how many names you can keep. Which one did we reach?”
+
+**Adam** “The number of names. I was looking at the thirteen lines in the C program and thinking I had plenty of room left.”
+
+## 1:15–2:20 · Read the count after each request
+
+*Show [Read the count after each request](../../../assets/illustrations/c-workshop/score-series/named-11-result.svg) on @image1. Compare the last two counts and the two acceptance flags.*
+
+**Sammy** “Look at the last two rows in the terminal. The count was four after we added average. What's happened to it after the request for output?”
+
+**Adam** “It's still four. Could I put output in before average and see whether the program accepts it then? That would tell me if there's a problem with that name.”
+
+**Sammy** “That's a useful comparison. Swap just those two requests. Watch which one gets refused. Our final check still expects output to be missing, so think about the reply you'll get from that check as well.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/11-full-shelf.md) · [Previous episode](322-one-photo.md) · [Next episode](324-find-by-label.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What should I do when all four places are taken?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What should I do when all four places are taken?
 
 **Episode 323** · Target 2:14 · Umicom office
@@ -86,3 +129,5 @@ Load [names-full-shelf-result.png](../../../assets/illustrations/office-video/na
 **Adam.** Ask for it before we fill the shelf. Let me swap those two requests.
 
 [Work through the example](../../../start/computer-to-c/named-marks/11-full-shelf.md) · [Previous episode](322-one-photo.md) · [Next episode](324-find-by-label.md) · [Opening series](index.md)
+
+-->

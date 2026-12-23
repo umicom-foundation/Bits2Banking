@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/simple-steps/check-a-visitor-list.md
 
 PURPOSE:
-Check the visitor list.
+Practise the checks taught in locate-outline-line.c with the same input and terminal commands.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,64 @@ LICENCE:
 MIT
 -->
 
+# Use two files to locate an extra lesson
+
+## 1. Put the shorter extract first
+
+[Prepare the exercise folder](../start/computer-to-c/align-lines/00-files.md). Save the following files beside one another.
+
+Main program · [locate-outline-line.c](../labs/native/score-series/locate-outline-line.c)
+
+Save these supporting files in the same folder. [bounded.h](../labs/native/score-series/bounded.h) and [bounded.c](../labs/native/score-series/bounded.c) · [outline-lines.h](../labs/native/score-series/outline-lines.h) and [outline-lines.c](../labs/native/score-series/outline-lines.c) · [outline-insert.h](../labs/native/score-series/outline-insert.h) and [outline-insert.c](../labs/native/score-series/outline-insert.c)
+
+Input for this exercise · [loop-base.txt](../labs/native/score-series/loop-base.txt) · [loop-outline.txt](../labs/native/score-series/loop-outline.txt) · [loop-double.txt](../labs/native/score-series/loop-double.txt) · [loop-revised.txt](../labs/native/score-series/loop-revised.txt)
+
+Open `loop-base.txt` and `loop-outline.txt` in the editor. Mark the matching entries 41 and 42 at the start. Read backwards from the last line to find the matching entry 50. The only remaining entry is 43.
+
+## 2. Run the comparison
+
+Choose one terminal. Compile before running the program. The [file and compiler reference](../wiki/align-lines.md) lists the supporting files if you need to check a spelling.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra locate-outline-line.c bounded.c outline-lines.c outline-insert.c -o locate-outline-line.exe
+.\locate-outline-line.exe loop-base.txt loop-outline.txt
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra locate-outline-line.c bounded.c outline-lines.c outline-insert.c -o locate-outline-line
+./locate-outline-line loop-base.txt loop-outline.txt
+echo $?
+```
+
+![Read the unique result](../assets/illustrations/c-workshop/score-series/extra-row-08-result.svg)
+
+Row 3 contains lesson 43. Neither file changes.
+
+## 3. Try a repeated title and an impossible match
+
+Keep the same executable. Replace the two filenames in the run command with each pair below. Check the exit status immediately after each run.
+
+| First | Second | Result | Status |
+| --- | --- | --- | --- |
+| `loop-outline.txt` | `loop-double.txt` | Possible rows 2 through 3 | 0 |
+| `loop-base.txt` | `loop-revised.txt` | No single extra line explains the change | 1 |
+
+A status of 2 means the program could not check the pair. Check that both filenames are present and that the inputs are plain text with at most eight lines and 63 text bytes per line. Use the [longer title exercises](../start/computer-to-c/long-lines/index.md) for a larger buffer.
+
+[Worked lesson](../start/computer-to-c/align-lines/08-locate-gap.md) · [Episode 548](../videos/scripts/meet-umicom/548-locate-gap.md) · [Chapter contents](../start/computer-to-c/align-lines/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Check the visitor list.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Check the visitor list before ordering a new sign
 
 Start with [the five lists](../start/computer-to-c/align-lines/00-files.md). Follow [the terminal lesson](../start/computer-to-c/align-lines/08-locate-gap.md) to compile `locate-gap`. Open the original and the proof in your editor. Keep line numbers visible.
@@ -55,3 +113,5 @@ Now put `walk-with-desk.txt` first and `walk-original.txt` second. The program s
 If you see status 2, check both names and the reported line. Use no more than 32 lines of 16 printable ASCII characters each. For a longer guide, the [long-line comparison](../start/computer-to-c/long-lines/12-review-lines.md) can report positions but does not align inserted lines.
 
 [Understand the possible positions](../wiki/align-lines.md) · [All eight lessons](../start/computer-to-c/align-lines/index.md)
+
+-->

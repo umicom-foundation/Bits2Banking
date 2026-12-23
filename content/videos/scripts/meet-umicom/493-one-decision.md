@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/493-one-decision.md
 
 PURPOSE:
-Stage the office conversation “How do I test a C function on its own?”
+Demonstrate the lesson with check-unchanged.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do I turn a result I can see into a test?
+
+**Episode 493** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Write the expected answer first
+
+*Adam and Sammy look at `check-unchanged.c` on the office monitor.*
+
+**Adam** “I can run the program and read the number it prints. I'd like the program to tell me when the answer is wrong. Where do I start?”
+
+**Sammy** “Take the three counts for two identical extracts. There are no missing entries, no extra entries and no changed titles. Write down what the function should say about their content before you call it.”
+
+## 0:25–1:15 · Start with a known case
+
+*Show [Start with a known case](../../../assets/illustrations/c-workshop/score-series/outline-test-01-trace.svg) on @image1. Write the expected answer before revealing the call.*
+
+**Adam** “The lists agree, so I expect one. If I write that down first, I can see whether the function gives me what I predicted.”
+
+**Sammy** “The test stores the expected answer separately from the value returned by the function. The final comparison is true when the two answers differ. That gives the program an exit status of one for a failed check and zero for agreement.”
+
+**Adam** “Wouldn't it be easier to assign the result of the function to both variables? They'd always agree.”
+
+## 1:15–2:20 · Check the decision and the status
+
+*Show [Check the decision and the status](../../../assets/illustrations/c-workshop/score-series/outline-test-01-result.svg) on @image1. Read the two ones before checking the status.*
+
+**Sammy** “Exactly. Now imagine the function accidentally started returning zero every time. Which of your two variables would still contain the answer you knew was right?”
+
+**Adam** “Neither of them. I'd only be checking that the function agreed with itself. I need an answer that came from the rule we wrote down.”
+
+**Sammy** “Change the expected answer to zero without changing the function. Recompile. The printed answers should differ and the exit status should be one. Restore the original expectation and run the check again.”
+
+[Follow the written steps](../../../start/computer-to-c/caption-tests/01-one-decision.md) · [Previous episode](492-verify-export.md) · [Next episode](494-a-good-refusal.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do I test a C function on its own?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do I test a C function on its own?
 
 **Episode 493** · Target 2:12 · Umicom office
@@ -88,3 +131,5 @@ Load [test-one-decision-result.png](../../../assets/illustrations/office-video/t
 **Islam.** Would it still say yes if a photograph was missing?
 
 [Work through the example](../../../start/computer-to-c/caption-tests/01-one-decision.md) · [Previous episode](492-verify-export.md) · [Next episode](494-a-good-refusal.md) · [Opening series](index.md)
+
+-->

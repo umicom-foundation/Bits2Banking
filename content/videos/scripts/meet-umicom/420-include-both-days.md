@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/420-include-both-days.md
 
 PURPOSE:
-Stage the office conversation “Does Friday count as well?”
+Demonstrate the lesson with inclusive-days.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Do the dates at both ends count?
+
+**Episode 420** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · State the rule before coding
+
+*Islam and Sammy look at `inclusive-days.c` on the office monitor.*
+
+**Islam** “I'd like to list the saved dates from the twenty-ninth of February through the fourth of July. Should the first and last ones appear as well?”
+
+**Sammy** “Mark 29 February and 4 July 2024 as the two boundaries. Write 19 April between them. We're including both boundaries. Where would you put 27 February 2026 on this line?”
+
+## 0:25–1:15 · Include the two boundary dates
+
+*Show [Include the two boundary dates](../../../assets/illustrations/c-workshop/score-series/calendar-20-trace.svg) on @image1. Draw a closed mark at each boundary.*
+
+**Islam** “The 2026 date is well beyond the end. I expected February to come out first, though. Why do I see July at the top?”
+
+**Sammy** “A date qualifies when it is on or after the start and on or before the end. day_order returns zero for equality. Including equality in both comparisons lets us keep the first and last dates.”
+
+**Islam** “Have we accidentally put the comparisons the wrong way round?”
+
+## 1:15–2:20 · Keep the order of the file
+
+*Show [Keep the order of the file](../../../assets/illustrations/c-workshop/score-series/calendar-20-result.svg) on @image1. Compare the first printed row with the end of the range.*
+
+**Sammy** “Look at the first line of the input file. We test every row where we find it. Which part of the program asks for the results to be sorted?”
+
+**Islam** “None of it. We've selected the right dates and kept the order in which the file supplied them.”
+
+**Sammy** “Set the start and end to 19 April 2024. Expect one result. Then put the later date first and the earlier date last. The guard returns one before the loop when the interval is reversed.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/20-include-both-days.md) · [Previous episode](419-one-visit.md) · [Next episode](421-latest-visit.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Does Friday count as well?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Does Friday count as well?
 
 **Episode 420** · Target 2:11 · Umicom office
@@ -88,3 +131,5 @@ Load [date-include-both-days-result.png](../../../assets/illustrations/office-vi
 **Sammy.** Exactly. I’ll put both in the envelope for you.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/20-include-both-days.md) · [Previous episode](419-one-visit.md) · [Next episode](421-latest-visit.md) · [Opening series](index.md)
+
+-->

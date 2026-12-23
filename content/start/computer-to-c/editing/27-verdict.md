@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/editing/27-verdict.md
 
 PURPOSE:
-Read all the requests and give a separate reason for each outcome.
+Use a switch to explain each comparison result.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,84 @@ LICENCE:
 MIT
 -->
 
+# Explain a decision with switch
+
+Read the four calls to `decide`. Cover the output and predict the action for each one. The final call gives three different numbers.
+
+## 1. Match the case label
+
+A `switch` selects a branch using the value in parentheses. Each `case` names an action. Here each branch returns a string immediately, so execution leaves the function without reaching another branch.
+
+![Read the three values in order. 72            73             33       CHECK](../../../assets/illustrations/c-workshop/score-series/edit-27-trace.svg)
+
+## 2. Read `explain-action.c`
+
+Save these supporting files in the same folder. [resolve-score.h](../../../labs/native/score-series/resolve-score.h) and [resolve-score.c](../../../labs/native/score-series/resolve-score.c)
+
+Save [explain-action.c](../../../labs/native/score-series/explain-action.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "resolve-score.h"
+#include <stdio.h>
+
+static const char *explain(enum action a)
+{
+    switch (a) {
+    case AGREE: return "Agree";
+    case KEEP:  return "Keep current";
+    case TAKE:  return "Take incoming";
+    case CHECK: return "Review both";
+    }
+    return "Unknown decision";
+}
+
+int main(void)
+{
+    puts(explain(decide(72, 33, 33)));
+    puts(explain(decide(72, 73, 72)));
+    puts(explain(decide(72, 72, 33)));
+    puts(explain(decide(72, 73, 33)));
+    return 0;
+}
+```
+
+The function returns a pointer to a string literal. The text remains available after the function returns. The caller passes the pointer to `puts`. The last return gives an explicit fallback for unexpected values.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `explain-action.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra explain-action.c resolve-score.c -o explain-action.exe
+.\explain-action.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra explain-action.c resolve-score.c -o explain-action
+./explain-action
+echo $?
+```
+
+![Display the decision. Review both](../../../assets/illustrations/c-workshop/score-series/edit-27-result.svg)
+
+In the last call change the incoming value from 33 to 73. Expect `Agree` on the last line. If you still see the earlier result, save the file, check the compiler output and run the newly built program.
+
+[Practice guide](../../../simple-steps/check-an-edition.md) · [File and compiler reference](../../../wiki/caption-editor.md)
+
+[Previous](26-missing-id.md) · [Episode 189](../../../videos/scripts/meet-umicom/189-verdict.md) · [Next](28-combine.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Read all the requests and give a separate reason for each outcome.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Explain each correction before applying it
 
 The latest list contains a new picture of the lift. Islam has renamed the door and already corrected the loading bay. Before deciding anything, Sara wants a short report covering every request.
@@ -93,3 +171,5 @@ The first note needs a decision. The second asks for the name already in use. Th
 Use `moved.csv` as the latest copy. All three original titles are still in place even though the order changed. Expect three Ready lines and `Questions: 0`. Now return to `later.csv` to see why we keep it separate from the original.
 
 [Previous](26-missing-id.md) · [Next](28-combine.md) · [Course contents](index.md) · [Office conversation 189](../../../videos/scripts/meet-umicom/189-verdict.md)
+
+-->

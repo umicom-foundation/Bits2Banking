@@ -55,6 +55,10 @@ Find `d` on the left of the equals sign. That’s where the program saves the su
 
 Which variable would you examine if the three inputs looked right but the total seemed wrong? Check `d` just after the addition. At that point `average` hasn’t received its value yet.
 
+**What can I safely read after three successful input conversions?**
+
+At that moment `a`, `b` and `c` hold the inputs. Wait for the addition before reading `d` and for the division before reading `average`. Work down the file in that order.
+
 [Previous](03-recover-where.md) · [Contents](index.md) · [Next](05-recover-count.md) · [Video script 880](../../videos/scripts/meet-umicom/880-recover-paper.md)
 
 <!-- The original description is retained with the earlier lesson below.

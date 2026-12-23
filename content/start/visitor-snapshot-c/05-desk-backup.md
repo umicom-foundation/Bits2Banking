@@ -121,6 +121,10 @@ Supply one score from 0 to 100.
 
 Compare `0`, `-1`, `100` and `101`. Only zero and one hundred should pass. If zero fails, check the difference between the score and the return value of the function.
 
+**Does the program reject `101` because converting it failed?**
+
+Conversion produces a valid integer. The separate comparison with 100 rejects the score. You can trace the lower limit in the same way using `0` and `-1`.
+
 [Previous](04-desk-summary.md) · [Contents](index.md) · [Video script 873](../../videos/scripts/meet-umicom/873-desk-backup.md) · [Next · How do I average three command-line values?](06-desk-extend.md)
 
 <!-- The original description is retained with the earlier lesson below.

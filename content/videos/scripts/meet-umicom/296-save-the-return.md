@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/296-save-the-return.md
 
 PURPOSE:
-Stage the office conversation “How can we tell which way round the walk was saved?”
+Show how to save and reopen a reversed sequence with reverse-requests.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why start the loop at the count if that index is outside the array?
+
+**Episode 296** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Subtract before reading
+
+*Sara and Sammy look at `reverse-requests.c` on the office monitor.*
+
+**Sara** “Sammy, I want to go through the calculation backwards, starting with what we print. Why does your loop start at three when the last index is two?”
+
+**Sammy** “Look just inside the brackets. Before we use the value of i, what do we take away from it?”
+
+## 0:25–1:15 · Trace the loop
+
+*Show [Trace the loop](../../../assets/illustrations/c-workshop/score-series/mark-25-trace.svg) on @image1. Stop before calculating an index for zero.*
+
+**Sara** “One. So the first time round we're really asking for index two. That's eleven, the line that displays the average. Then we move down to index one.”
+
+**Sammy** “Exactly. Say the next two line numbers out loud while I write them into the new file. What should come after eleven?”
+
+**Sara** “Ten for the division, then nine for the addition. But now the counter goes down to zero. Do we end up subtracting one from zero?”
+
+## 1:15–2:20 · Read the saved order
+
+*Show [Read the saved order](../../../assets/illustrations/c-workshop/score-series/mark-25-result.svg) on @image1. Open the new file and compare the first and last numbers with the original.*
+
+**Sammy** “Read the condition at the top of the loop. As soon as the counter reaches zero we stop. We only do the subtraction inside the loop. Now let's close the file and open it again.”
+
+**Sara** “The terminal shows eleven, ten and nine. Can I check the file itself as well? I'd like to make sure I haven't reversed the original.”
+
+**Sammy** “Open the two files side by side. The original still begins with nine. The new one starts with eleven. If you repeat the exercise, choose a fresh folder so you can keep the first result.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/25-save-the-return.md) · [Previous episode](295-print-the-itinerary.md) · [Next episode](297-last-view.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How can we tell which way round the walk was saved?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How can we tell which way round the walk was saved?
 
 **Episode 296** · Target 2:11 · Umicom office
@@ -90,3 +133,5 @@ Load [saved-save-the-return-result.png](../../../assets/illustrations/office-vid
 [Work through the example](../../../start/computer-to-c/bookmarks/25-save-the-return.md) · [Previous episode](295-print-the-itinerary.md) · [Opening series](index.md)
 
 [Next episode · Why did Back skip seven pages?](297-last-view.md)
+
+-->

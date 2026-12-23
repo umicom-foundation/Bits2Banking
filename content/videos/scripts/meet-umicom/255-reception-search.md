@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/255-reception-search.md
 
 PURPOSE:
-Stage the office conversation “Can I ask a second question without reopening the guide?”
+Show how to compare three ways to look up a name with search-io.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does print give us zero, one and four matches?
+
+**Episode 255** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read the three choices
+
+*Sara and Sammy look at `search-io.c` on the office monitor.*
+
+**Sara** “Sammy, I typed print once. I've got three answers here. The first says zero, the next says one and the last one says four. Which one do I use?”
+
+**Sammy** “Let's look at the question above each answer. If you wanted the name of a function spelt exactly p, r, i, n, t, what did we find?”
+
+## 0:25–1:15 · Compare the rules
+
+*Show [Compare the rules](../../../assets/illustrations/c-workshop/score-series/lookup-12-trace.svg) on @image1. Underline print at different offsets in the four names.*
+
+**Sara** “Nothing in this list. I suppose if I were trying to remember the rest of the name, I'd want everything that starts with print.”
+
+**Sammy** “Have a look at the second section. There's printf. Now what if you remembered those five letters but couldn't remember how the name started?”
+
+**Sara** “Then I could have fprintf as well. I can see snprintf and sprintf in the last section too. That makes four including printf.”
+
+## 1:15–2:20 · Read the counts in order
+
+*Show [Read the counts in order](../../../assets/illustrations/c-workshop/score-series/lookup-12-result.svg) on @image1. Show the full terminal output before displaying the count summary.*
+
+**Sammy** “Exactly. The list didn't change and we only read your word once. Look at the three choices in the switch statement. Which one lets the word occur anywhere?”
+
+**Sara** “The one that calls strstr. Can I try the same thing with scan? I think there's one starting with it and two others that have it in the middle.”
+
+**Sammy** “Try it in capitals this time. Check the lowercase key first and then read the three counts in order. See if they agree with your prediction.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/12-reception-search.md) · [Previous episode](254-try-another.md) · [Next episode](256-count-editions.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I ask a second question without reopening the guide?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I ask a second question without reopening the guide?
 
 **Episode 255** · Target 2:14 · Umicom office
@@ -90,3 +133,5 @@ Load [desk-reception-search-result.png](../../../assets/illustrations/office-vid
 [Work through the example](../../../start/computer-to-c/lookup/12-reception-search.md) · [Previous episode](254-try-another.md) · [Opening series](index.md)
 
 [Next episode · Can the list change while the total stays the same?](256-count-editions.md)
+
+-->

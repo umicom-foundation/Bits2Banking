@@ -29,11 +29,15 @@ Entering the body proves that one value was stored. A failed conversion cannot i
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/scan_stream/step-5.svg)
 
+**If the first read fails, will we count it as an attempt?**
+
+We’re counting successful conversions. The condition runs before the body, so the increment can happen only when the call has assigned a new integer.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `++count;` in `scan_stream.c`.
-3. Predict the result of this experiment. Use an empty string as the input. Predict how many times the body runs.
+3. Use an empty string as the input. Predict how many times the body runs.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -134,4 +138,8 @@ Now try line 7. You should find two complete requests before it. This calculatio
 
 [Previous](04-absent-count.md) · [Next](06-file-reference.md) · [Course contents](index.md) · [Office conversation 729](../../videos/scripts/meet-umicom/729-two-line-numbers.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use an empty string as the input. Predict how many times the body runs.
 -->

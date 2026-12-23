@@ -37,21 +37,36 @@ MIT
             puts(ferror(stdin) ? "Read error" : "Incomplete input");
 ~~~
 
-**Sammy** “Enter 72 on the first line. Keep 73 and 33 ready for the next two prompts. Give each value its own line so we can follow it from the keyboard into memory.”
+**Islam** “I pressed two keys for the number. Why are there four cells?”
+
+**Sammy** “Follow the input in order. The first two characters are digits. Enter supplies a newline in this text stream. The reader adds one more byte, a zero that marks the end of the string.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Type 72 and press Enter. Draw the contents of the first four buffer cells.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the input buffer. Show each digit, the newline and the terminating zero in separate cells. Pause before changing any byte.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The characters are 7, 2, newline and the terminating zero.”
 
-**Sammy** “Here’s a question for the next step. Why give the reader a size?”
+**Islam** “Are those two digits already the number seventy-two?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/04-greeting-line.md) on screen.*
+**Sammy** “At this stage each digit occupies a separate place in line. The program still has to call strtol to obtain the integer.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+Index          0       1       2       3
+Character     '7'     '2'     '\n'    '\0'
+~~~
+
+*Next question on @image1 · Why give the reader a size?*
+
+*Leave the [written exercise](../../../start/reading-input-c/04-greeting-line.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/04-greeting-line.md) · [Previous episode](559-badge-word.md) · [Next episode](561-name-edges.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +139,14 @@ Stage the office conversation “Why is the exclamation mark on its own?”
 
 [Work through the example](../../../start/reading-input-c/04-greeting-line.md) · [Previous episode](559-badge-word.md) · [Next episode](561-name-edges.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Enter 72 on the first line. Keep 73 and 33 ready for the next two prompts. Give each value its own line so we can follow it from the keyboard into memory.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/04-greeting-line.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why give the reader a size?”
 -->

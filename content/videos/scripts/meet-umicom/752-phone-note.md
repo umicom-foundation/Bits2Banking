@@ -37,21 +37,25 @@ MIT
         puts("Expected a decimal integer");
 ~~~
 
-**Sammy** “Run the program with 1. Draw three boxes with indices 0, 1 and 2. Mark the box selected by the converted number.”
+**Islam** “Is a plus sign treated the same way as a trailing letter?”
+
+**Sammy** “An optional sign can appear before the decimal digits. A letter after them is left unconsumed. Check the character at the stopping position before using the number.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Try 1x and then +1. Trace the stopping point in each string.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the exact command line visible. Trace the argument through conversion and bounds checks before highlighting any array element.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The x is left over. A leading plus is accepted by strtol.”
 
-**Sammy** “Here’s a question for the next step. Why clear the error indicator?”
+*Next question on @image1 · Why clear the error indicator?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/04-phone-note.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-confirm-c/04-phone-note.md) on screen.*
+
+[Work through the example](../../../start/visitor-confirm-c/04-phone-note.md) · [Previous episode](751-count-reply.md) · [Next episode](753-later-slip.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -128,4 +132,14 @@ Stage the office conversation “Which question should I ask first?”
 
 [Work through the example](../../../start/visitor-confirm-c/04-phone-note.md) · [Previous episode](751-count-reply.md) · [Next episode](753-later-slip.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Run the program with 1. Draw three boxes with indices 0, 1 and 2. Mark the box selected by the converted number.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/04-phone-note.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why clear the error indicator?”
 -->

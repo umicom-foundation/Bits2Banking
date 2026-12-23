@@ -57,6 +57,8 @@ MIT
 
 ![PowerShell shows .\open_scores.exe "three scores.txt" and the output Cannot open the file.](../../../assets/illustrations/c-arguments/open-scores-second.png)
 
+*Show the current folder before the second command. Keep the quotes visible around the two words.*
+
 **Sammy.** Yes. We also check whether a read error caused the loop to stop. Now use the longer filename from our quotation exercise. We never created that file in this folder.
 
 **Adam.** It says it can’t open the file. I’ve put the quotation marks in the right place.
@@ -65,7 +67,7 @@ MIT
 
 **Adam.** So this tells me where the program stopped. It doesn’t tell me exactly why.
 
-**Sammy.** That’s right.
+**Sammy.** Read the folder first, then compare the name, including the extension. If they agree, check whether you can read the file. The message on its own doesn’t identify the cause.
 
 [Work through the example](../../../start/visitor-snapshot-c/07-desk-changes.md) · [Previous episode](874-desk-extend.md) · [Next episode](876-desk-query.md) · [Opening series](index.md)
 
@@ -140,4 +142,8 @@ Stage the office conversation “What happens if I change the order of the rows?
 
 [Work through the example](../../../start/visitor-snapshot-c/07-desk-changes.md) · [Previous episode](874-desk-extend.md) · [Next episode](876-desk-query.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** That’s right.
 -->

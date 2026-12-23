@@ -29,11 +29,15 @@ The original second row is still available in saved.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_rows/step-8.svg)
 
+**Where should the restoration go if I want to see it?**
+
+Put it after the edit and before the first print in the loop. The copy still holds the original values. An assignment after the loop would come too late to change the lines already printed.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Saved: %d\n", saved.value);` in `score_rows.c`.
-3. Predict the result of this experiment. Before the loop add a[1] = saved; in your copy.
+3. Before the loop add a[1] = saved; in your copy.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -143,4 +147,8 @@ In the last call, add `\n` just after `3` inside the string. Run again. Expect `
 
 [Previous](07-ticket-edit.md) · [Course contents](index.md) · [Office conversation 580](../../videos/scripts/meet-umicom/580-broken-pair.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Before the loop add a[1] = saved; in your copy.
 -->

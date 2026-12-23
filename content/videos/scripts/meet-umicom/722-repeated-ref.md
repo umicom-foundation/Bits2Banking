@@ -37,21 +37,25 @@ MIT
     return (a->index > b->index) - (a->index < b->index);
 ~~~
 
-**Sammy** “If the indices appear as 0, 1, 2, check whether you printed the loop counter.”
+**Sara** “Do we need to return the difference between the scores?”
+
+**Sammy** “Only the sign of the comparison result matters. A positive result orders the first row after the second. Comparing the integers directly also avoids overflow from subtracting large scores.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Reverse the two scores in the comparison by hand. Trace the first two if statements.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep each score beside its original index when moving the rows. Show the saved index and the current position in different columns.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “72 follows 33. The second if returns 1.”
 
-**Sammy** “Here’s a question for the next step. What happens when scores tie?”
+*Next question on @image1 · What happens when scores tie?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/06-repeated-ref.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-reference-c/06-repeated-ref.md) on screen.*
+
+[Work through the example](../../../start/visitor-reference-c/06-repeated-ref.md) · [Previous episode](721-find-after-move.md) · [Next episode](723-check-register.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “What if both slips say R-0137?”
 
 [Work through the example](../../../start/visitor-reference-c/06-repeated-ref.md) · [Previous episode](721-find-after-move.md) · [Next episode](723-check-register.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the indices appear as 0, 1, 2, check whether you printed the loop counter.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/06-repeated-ref.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What happens when scores tie?”
 -->

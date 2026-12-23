@@ -29,11 +29,15 @@ The connection passes state to advance when the button is activated.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/step_array/step-4.svg)
 
+**Is the last argument copied into the button label?**
+
+The connection keeps the pointer to our state. When the signal arrives, GTK passes that pointer as the callback’s data argument. The callback decides what text to display.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `g_signal_connect(button, "clicked", G_CALLBACK(advance), state);` in `step_array.c`.
-3. Predict the result of this experiment. Follow the last connection argument into data.
+3. Follow the last connection argument into data.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -169,4 +173,8 @@ Open Alison, then choose Previous without touching another name. Expect `Choose 
 
 [Previous](03-page-labels.md) · [Next](05-page-question.md) · [Course contents](index.md) · [Office conversation 664](../../videos/scripts/meet-umicom/664-row-on-page.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Follow the last connection argument into data.
 -->

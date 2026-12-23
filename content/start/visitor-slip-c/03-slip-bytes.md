@@ -29,11 +29,15 @@ The decimal format produces printable digits. A newline terminates the line.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_score/step-3.svg)
 
+**Will the editor show the bytes of an integer?**
+
+The conversion writes the number as decimal text. You can read the two digits directly in a text editor. The format also writes a newline after them.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `int written = fprintf(out, "%d\n", 72);` in `save_score.c`.
-3. Predict the result of this experiment. In a fresh directory, run the program and open the text file in an editor.
+3. In a fresh directory, run the program and open the text file in an editor.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -127,4 +131,8 @@ The name Sam Lee takes seven bytes in this example. If you wrote that name inste
 
 [Previous](02-slip-open.md) · [Next](04-slip-exact.md) · [Course contents](index.md) · [Office conversation 847](../../videos/scripts/meet-umicom/847-slip-bytes.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. In a fresh directory, run the program and open the text file in an editor.
 -->

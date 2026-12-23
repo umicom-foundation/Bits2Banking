@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/growing/09-resize-copy.md
 
 PURPOSE:
-Grow a separately allocated copy through a temporary pointer and preserve its original records.
+Use a temporary pointer so a failed growth request leaves the original accessible.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,87 @@ LICENCE:
 MIT
 -->
 
+# Resize an allocated array
+
+Start with storage for three records. Ask for space for four while preserving those first three. Trace what each pointer holds if the request fails.
+
+## 1. Keep the original pointer until success
+
+For a nonzero request, failure returns a null pointer and leaves the original allocation available. Store the result in `larger`. If it is null, this example frees the original allocation before leaving.
+
+![Trace a positive size request. Success       use larger, then fill index 3](../../../assets/illustrations/c-workshop/score-series/grow-09-trace.svg)
+
+## 2. Read `resize-three.c`
+
+Save these supporting files in the same folder. [score-pair.h](../../../labs/native/score-series/score-pair.h) and [score-pair.c](../../../labs/native/score-series/score-pair.c)
+
+Save [resize-three.c](../../../labs/native/score-series/resize-three.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "score-pair.h"
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void)
+{
+    struct result *rows = malloc(3 * sizeof *rows);
+    if (!rows)
+        return 1;
+    rows[0] = (struct result){3, 33};
+    rows[1] = (struct result){1, 72};
+    rows[2] = (struct result){2, 73};
+
+    struct result *larger = realloc(rows, 4 * sizeof *rows);
+    if (!larger) {
+        free(rows);
+        return 1;
+    }
+    rows = larger;
+    rows[3] = (struct result){4, 100};
+    for (size_t i = 0; i < 4; ++i)
+        printf("%d,%d\n", rows[i].position, rows[i].score);
+    free(rows);
+    return 0;
+}
+```
+
+On success the original allocation’s lifetime ends. Use the returned pointer from now on, even if its address looks familiar. The first three records were preserved. Assign the fourth before printing it. The call takes a pointer returned by the allocation functions, never an ordinary local array.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `resize-three.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra resize-three.c score-pair.c -o resize-three.exe
+.\resize-three.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra resize-three.c score-pair.c -o resize-three
+./resize-three
+echo $?
+```
+
+![Check the retained values. 4,100](../../../assets/illustrations/c-workshop/score-series/grow-09-result.svg)
+
+Change the fourth score to 0. Check that only the last line changes. If you cannot explain which pointer goes to `free` on each branch, mark the two calls on paper before changing the program.
+
+[Practice guide](../../../simple-steps/add-a-fifth-picture.md) · [File and compiler reference](../../../wiki/growing-album.md)
+
+[Previous](08-measure-room.md) · [Episode 209](../../../videos/scripts/meet-umicom/209-resize-copy.md) · [Next](10-plan-space.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Grow a separately allocated copy through a temporary pointer and preserve its original records.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Resize an allocated copy with realloc
 
 Imagine your program has already copied four pictures into memory obtained from `malloc`. Now picture 21 arrives. We’ll ask `realloc` to make room for one more record.
@@ -95,3 +176,5 @@ The input reader supplies at most four records, so adding one is safe. For a non
 Print `copy[used - 1].title` immediately after `copy = larger;` and before adding the ramp. Expect Lift. At that moment the block has grown but the count is still four. Don’t inspect the new slot until you have assigned to it.
 
 [Previous](08-measure-room.md) · [Next](10-plan-space.md) · [Course contents](index.md) · [Office conversation 209](../../../videos/scripts/meet-umicom/209-resize-copy.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/335-ask-by-name.md
 
 PURPOSE:
-Stage the office conversation “Can I go back after opening a bookmark?”
+Show how to open a name and go back to the input check with return-from-name.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I return to scanf after looking up average?
+
+**Episode 335** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Follow the two lookups
+
+*Adam and Sammy look at `return-from-name.c` on the office monitor.*
+
+**Adam** “Sammy, I'm halfway through reading the input check. Can I go and look at the average and get straight back here without making up a name for every line?”
+
+**Sammy** “Let's try. First read the line number beside scanf. That's where we'll start this time.”
+
+## 0:25–1:15 · Connect the name and history
+
+*Show [Connect the name and history](../../../assets/illustrations/c-workshop/score-series/named-23-trace.svg) on @image1. Point to the separate jobs of the name table and history.*
+
+**Adam** “Seven. I've only saved one name, average, for line ten. Does the program have to put seven in the same list of names?”
+
+**Sammy** “We've got two places to keep information. The name table tells us where to go when you ask for average. What's the other one we've used to remember where we've been?”
+
+**Adam** “The history. So we put seven there first. Then we look up average and add ten to the history. Now Back has somewhere to take me.”
+
+## 1:15–2:20 · Check both destinations
+
+*Show [Check both destinations](../../../assets/illustrations/c-workshop/score-series/named-23-result.svg) on @image1. Match the expression and the return line to the original source.*
+
+**Sammy** “Run the command. Read the statement after the ten. Are we looking at the line that calculates the answer or the one that displays it?”
+
+**Adam** “The calculation. And the next reply says back to seven. We didn't have to look up the word input. What happens if I ask for sum instead?”
+
+**Sammy** “Check which names we put into this particular program. It's only got average. Try sum and look at the exit code. The program stops before it can use a missing entry as a destination.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/23-ask-by-name.md) · [Previous episode](334-name-the-view.md) · [Next episode](336-two-requests.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I go back after opening a bookmark?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I go back after opening a bookmark?
 
 **Episode 335** · Target 2:12 · Umicom office
@@ -82,3 +125,5 @@ Load [names-ask-by-name-result.png](../../../assets/illustrations/office-video/n
 **Sara.** I’ll write the visit numbers under each picture. That way I can see which one I’m looking at.
 
 [Work through the example](../../../start/computer-to-c/named-marks/23-ask-by-name.md) · [Previous episode](334-name-the-view.md) · [Next episode](336-two-requests.md) · [Opening series](index.md)
+
+-->

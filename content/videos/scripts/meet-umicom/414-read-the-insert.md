@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/414-read-the-insert.md
 
 PURPOSE:
-Stage the office conversation “How do we read the dates from the file?”
+Demonstrate the lesson with load-ordinals.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where does each line go when I open the file?
+
+**Episode 414** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Follow the rows into memory
+
+*Islam and Sammy look at `load-ordinals.c` on the office monitor.*
+
+**Islam** “I've put the four checks into a text file. I want to know which row went into which position before I start searching or sorting.”
+
+**Sammy** “Open calendar-checks.txt. Read the first and last dates. Number the lines from one on paper, then write the array positions beside them starting with zero. Leave the dates in the order you found them.”
+
+## 0:25–1:15 · Open calendar-checks.txt
+
+*Show [Open calendar-checks.txt](../../../assets/illustrations/c-workshop/score-series/calendar-14-trace.svg) on @image1. Draw a line between each date and its expected number.*
+
+**Islam** “July is first at index zero. April is last at index three. That isn't calendar order. Is the program supposed to change the order when it loads them?”
+
+**Sammy** “read_days reads one complete line, checks both fields and adds the row to a temporary list. After a successful read and close it gives that list to the caller. The display loop visits only the occupied positions.”
+
+**Islam** “Where does the loop stop? I can see the structure has space for eight records and we've only written four.”
+
+## 1:15–2:20 · Compare the order after reading
+
+*Show [Compare the order after reading](../../../assets/illustrations/c-workshop/score-series/calendar-14-result.svg) on @image1. Read the first and last records before checking the count.*
+
+**Sammy** “Space for eight tells us how many the exercise can hold. The count tells us how many were accepted. Which one do we use when we print the records?”
+
+**Islam** “The count. The other four places don't correspond to any lines in the file.”
+
+**Sammy** “Swap the first and last lines in a separate copy. Change the filename in the call and run the program again. The count should still be four. If nothing prints, check the exit status and the folder containing the file.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/14-read-the-insert.md) · [Previous episode](413-one-note-per-print.md) · [Next episode](415-refuse-the-copy.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do we read the dates from the file?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do we read the dates from the file?
 
 **Episode 414** · Target 2:07 · Umicom office
@@ -86,3 +129,5 @@ Load [date-read-the-insert-result.png](../../../assets/illustrations/office-vide
 **Sammy.** Yes, please. Leave the good list where it is. We might need it again.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/14-read-the-insert.md) · [Previous episode](413-one-note-per-print.md) · [Next episode](415-refuse-the-copy.md) · [Opening series](index.md)
+
+-->

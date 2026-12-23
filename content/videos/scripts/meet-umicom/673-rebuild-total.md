@@ -37,21 +37,25 @@ MIT
         ++frequency[value];
 ~~~
 
-**Sammy** “The total of the three counters is four. The score 72 occurs twice.”
+**Adam** “Couldn’t we check the range after we increment?”
+
+**Sammy** “The increment already reads and writes an array element. If the score lies outside the allowed interval, that access would already be invalid. Check before using the score as an index.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Replace the last input with 101.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, put the input row above the counter array. Use separate pointers for the input position and the counter selected by that value.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The program exits with status 1 before displaying the table.”
 
-**Sammy** “Here’s a question for the next step. What happens on the second occurrence?”
+*Next question on @image1 · What happens on the second occurrence?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/05-rebuild-total.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-counts-c/05-rebuild-total.md) on screen.*
+
+[Work through the example](../../../start/visitor-counts-c/05-rebuild-total.md) · [Previous episode](672-request-bars.md) · [Next episode](674-mean-badges.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Can we work out the total from the chart alone?
 
 [Work through the example](../../../start/visitor-counts-c/05-rebuild-total.md) · [Previous episode](672-request-bars.md) · [Next episode](674-mean-badges.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The total of the three counters is four. The score 72 occurs twice.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/05-rebuild-total.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What happens on the second occurrence?”
 -->

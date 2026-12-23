@@ -37,21 +37,25 @@ MIT
         size_t n = strcspn(s, separators);
 ~~~
 
-**Sammy** “Mark the comma and space in hello, world. Count the letters between the start and the first mark. Start again after the second mark.”
+**Islam** “Haven’t we already checked for the end of the string?”
+
+**Sammy** “That first check came before the skip. If every remaining character is a separator, the skip takes us all the way to the terminator. Check again before measuring a word.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Try an input containing only a comma and spaces.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the current pointer. Underline the next group of separators or letters and move the pointer only by the measured length.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The break prevents an empty word comparison.”
 
-**Sammy** “Here’s a question for the next step. How long is the next word?”
+*Next question on @image1 · How long is the next word?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/04-same-word.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-words-c/04-same-word.md) on screen.*
+
+[Work through the example](../../../start/visitor-words-c/04-same-word.md) · [Previous episode](607-each-word.md) · [Next episode](609-case-choice.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “If the first three letters match, why keep look
 
 [Work through the example](../../../start/visitor-words-c/04-same-word.md) · [Previous episode](607-each-word.md) · [Next episode](609-case-choice.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Mark the comma and space in hello, world. Count the letters between the start and the first mark. Start again after the second mark.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/04-same-word.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How long is the next word?”
 -->

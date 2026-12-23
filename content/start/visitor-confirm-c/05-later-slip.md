@@ -29,11 +29,15 @@ A successful conversion need not clear an older error. Setting it to zero makes 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/validate_index/step-5.svg)
 
+**Can I rely on the returned number alone to detect overflow?**
+
+A value at the limit of the type may be a valid result. Clear the indicator just before conversion, then check it for a range error before using the result.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `errno = 0;` in `validate_index.c`.
-3. Predict the result of this experiment. Read the order of the reset, the call and the ERANGE check. Try a string of 50 nines on a 64-bit long system.
+3. Read the order of the reset, the call and the ERANGE check. Try a string of 50 nines on a 64-bit long system.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -133,4 +137,8 @@ In a practice copy of `later.txt`, set line 3 to 5. Use that copy as the later f
 
 [Previous](04-phone-note.md) · [Next](06-read-conflict.md) · [Course contents](index.md) · [Office conversation 753](../../videos/scripts/meet-umicom/753-later-slip.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Read the order of the reset, the call and the ERANGE check. Try a string of 50 nines on a 64-bit long system.
 -->

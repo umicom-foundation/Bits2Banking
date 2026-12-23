@@ -29,11 +29,15 @@ The counter is the number of matching elements so far. It also names the next po
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_arrays/step-3.svg)
 
+**Does the counter include the first pair that doesn’t match?**
+
+Only equality advances the counter. When the very first pair differs, no increment has occurred. That leaves the counter pointing at the position we need to report.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `size_t i = 0;` in `compare_arrays.c`.
-3. Predict the result of this experiment. Put 33 at the start of b. Predict the counter when the loop stops.
+3. Put 33 at the start of b. Predict the counter when the loop stops.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -130,4 +134,8 @@ Change the last quantity in `later.txt` to 2. Run again. Both lines should now c
 
 [Previous](02-paired-rows.md) · [Next](04-moved-slip-details.md) · [Course contents](index.md) · [Office conversation 735](../../videos/scripts/meet-umicom/735-order-fields.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Put 33 at the start of b. Predict the counter when the loop stops.
 -->

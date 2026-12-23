@@ -29,11 +29,15 @@ A return ends the entire call. The rest of the array is skipped as soon as the p
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/stop_visit/step-5.svg)
 
+**If two scores match, how do I know which one will be reported?**
+
+Follow the loop from zero. The return inside the condition ends the function on the first successful comparison. No later match can replace that result.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (test(a[i], key)) return i;` in `stop_visit.c`.
-3. Predict the result of this experiment. Restore both calls. Change the last score to 73.
+3. Restore both calls. Change the last score to 73.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -122,4 +126,8 @@ Try changing the case of one letter in Dana’s name on the second attempt, leav
 
 [Previous](04-reply-repeat.md) · [Next](06-reply-full.md) · [Course contents](index.md) · [Office conversation 841](../../videos/scripts/meet-umicom/841-reply-conflict.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore both calls. Change the last score to 73.
 -->

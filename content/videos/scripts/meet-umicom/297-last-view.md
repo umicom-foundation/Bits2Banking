@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/297-last-view.md
 
 PURPOSE:
-Stage the office conversation “Why did Back skip seven pages?”
+Show how to go back to the previous source line with back-one.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# When I go back, do I have to search the file again?
+
+**Episode 297** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Move the cursor
+
+*Islam and Sammy look at `back-one.c` on the office monitor.*
+
+**Islam** “Sammy, I was looking at the addition, then I went to the division. Can I get back to the addition without looking for it all over again?”
+
+**Sammy** “Yes. Tell me the two line numbers in the order you opened them. I'll write each one down as we go.”
+
+## 0:25–1:15 · Read the cursor
+
+*Show [Read the cursor](../../../assets/illustrations/c-workshop/score-series/mark-27-trace.svg) on @image1. Keep both stored numbers visible and move only the cursor.*
+
+**Islam** “Nine followed by ten. But I could just take one away from ten. Why do we need to remember both?”
+
+**Sammy** “Suppose you'd gone straight from the input check to the division. Take one away from ten. Where would you be, and where were you expecting to go?”
+
+**Islam** “I'd be on the addition. I wanted to go back to seven. So it's the previous place I visited, which could be anywhere in the program.”
+
+## 1:15–2:20 · Move back one entry
+
+*Show [Move back one entry](../../../assets/illustrations/c-workshop/score-series/mark-27-result.svg) on @image1. Change the earlier destination to 7 and ask where Back should go.*
+
+**Sammy** “Exactly. We keep the numbers in the order you visited them. The little arrow shows which entry we're looking at. We call that position the cursor. Move it one place to the left.”
+
+**Islam** “I'm back on nine. I can still see ten beside it. Did you leave that there so I could go forward again?”
+
+**Sammy** “That's right. We moved the cursor without changing either entry. Try seven and ten in your copy and predict what the second line of output should say before you run it.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/27-last-view.md) · [Previous episode](296-save-the-return.md) · [Next episode](298-empty-view.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did Back skip seven pages?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did Back skip seven pages?
 
 **Episode 297** · Target 2:16 · Umicom office
@@ -90,3 +133,5 @@ Load [trail-last-view-result.png](../../../assets/illustrations/office-video/tra
 **Sara.** No. I’d go straight back to the door. It follows my visits.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/27-last-view.md) · [Previous episode](296-save-the-return.md) · [Next episode](298-empty-view.md) · [Opening series](index.md)
+
+-->

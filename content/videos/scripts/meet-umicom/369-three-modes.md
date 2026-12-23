@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/369-three-modes.md
 
 PURPOSE:
-Stage the office conversation “Which search should I use?”
+Demonstrate the lesson with three-searches.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# When should put find two names?
+
+**Episode 369** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Draw three columns
+
+*Adam and Sammy look at `three-searches.c` on the office monitor.*
+
+**Adam** “I get a different answer for the same letters depending on which function I use. Could we put the results next to one another?”
+
+**Sammy** “Write input and output above the table. Give the first column to whole names, the second to beginnings and the third to fragments anywhere. Start with input and put a count in each column.”
+
+## 0:25–1:15 · Decide which rule applies
+
+*Show [Decide which rule applies](../../../assets/illustrations/c-workshop/score-series/fragment-17-trace.svg) on @image1. Trace input in all three columns before moving down.*
+
+**Adam** “Input is a whole name. It also begins with input and contains input. That's one in each column. With just in I lose the first match.”
+
+**Sammy** “The switch in search_labels chooses one comparison for each record. WHOLE uses strcmp, PREFIX uses strncmp and INSIDE uses strstr. Each successful comparison adds one record to the results. The counts come from those records.”
+
+**Adam** “If I enter put, neither name starts that way. Could the last column still be two?”
+
+## 1:15–2:20 · Read the counts in order
+
+*Show [Read the counts in order](../../../assets/illustrations/c-workshop/score-series/fragment-17-result.svg) on @image1. Ask for all three counts before uncovering the final row.*
+
+**Sammy** “Read each stored name from the right. Where do you see those three letters? Now read out the row as three separate answers.”
+
+**Adam** “Zero whole names, zero beginnings and two matches anywhere. I need to say what kind of search I mean when I give someone a result.”
+
+**Sammy** “Add out to the array of requests. You should get zero, one and one. If you get two in the last column, check which three letters both names actually share.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/17-three-modes.md) · [Previous episode](368-saved-starts.md) · [Next episode](370-two-labels-one-photo.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which search should I use?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which search should I use?
 
 **Episode 369** · Target 2:07 · Umicom office
@@ -86,3 +129,5 @@ Load [find-three-modes-result.png](../../../assets/illustrations/office-video/fi
 **Sara.** I’ll cover the replies while you change the requests.
 
 [Work through the example](../../../start/computer-to-c/partial-names/17-three-modes.md) · [Previous episode](368-saved-starts.md) · [Next episode](370-two-labels-one-photo.md) · [Opening series](index.md)
+
+-->

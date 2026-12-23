@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/544-between-the-matches.md
 
 PURPOSE:
-Stage the office conversation “Can one extra stop explain the whole report?”
+Demonstrate the lesson with outline-single-extra.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which row lies between the matching ends?
+
+**Episode 544** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check the rows on either side
+
+*Sara and Sammy look at `outline-single-extra.c` on the office monitor.*
+
+**Sara** “Sammy, I can see the extra row when I cover it up. How do we get the program to give us that same answer?”
+
+**Sammy** “Let's work from what we've already measured. Two titles agree at the beginning. Could we skip a row after the third one and still have an exact match?”
+
+## 0:25–1:15 · Find the inclusive limits
+
+*Show [Find the inclusive limits](../../../assets/illustrations/c-workshop/score-series/extra-row-04-trace.svg) on @image1. Hide the third row and compare the other three in order.*
+
+**Sara** “No. We'd have to keep the third pair and we know those titles differ. So the latest row we could skip is three.”
+
+**Sammy** “Good. Now look from the other end. Only one title agrees at the back. We need to keep three titles in total. How many have to come before the row we leave out?”
+
+**Sara** “At least two. So the earliest place I can leave one out is after the second title. That gives row three as well.”
+
+## 1:15–2:20 · Read the one possible title
+
+*Show [Read the one possible title](../../../assets/illustrations/c-workshop/score-series/extra-row-04-result.svg) on @image1. Trace row three to index two of the longer array.*
+
+**Sammy** “There we are. Both limits give the same answer. Now we can read the title from the longer array. Notice how we take one away from the row number before using it as an index.”
+
+**Sara** “It prints lesson forty-three, Nested loops. If I change the spelling of the last title as well, the match at the back will disappear.”
+
+**Sammy** “Try that. With the spelling changed, leaving out one row can't restore the other list. The program should stop without naming a title.”
+
+[Follow the written steps](../../../start/computer-to-c/align-lines/04-between-the-matches.md) · [Previous episode](543-back-agreement.md) · [Next episode](545-which-lift.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can one extra stop explain the whole report?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can one extra stop explain the whole report?
 
 **Episode 544** · Target 2:11 · Umicom office
@@ -90,3 +133,5 @@ Load [walk-between-the-matches-result.png](../../../assets/illustrations/office-
 **Sammy.** Exactly. We’ve done more than find the first word that’s different. We’ve checked the rest as well.
 
 [Work through the example](../../../start/computer-to-c/align-lines/04-between-the-matches.md) · [Previous episode](543-back-agreement.md) · [Next episode](545-which-lift.md) · [Opening series](index.md)
+
+-->

@@ -29,11 +29,15 @@ The input function returns an unsigned byte converted to int or the special EOF 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_bytes/step-4.svg)
 
+**Do the parentheses around the assignment matter?**
+
+They let us save the character-reading function’s full integer result before comparing it with the end marker. Otherwise the comparison could produce just a true or false value for the assignment.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int ch;` in `copy_bytes.c`.
-3. Predict the result of this experiment. Locate the assignment and comparison. Follow the parentheses in order.
+3. Locate the assignment and comparison. Follow the parentheses in order.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -122,4 +126,8 @@ In a separate practice copy change the proposed output name to an unused `two-sl
 
 [Previous](03-one-slip-copy.md) · [Next](05-open-written.md) · [Course contents](index.md) · [Office conversation 760](../../videos/scripts/meet-umicom/760-copy-whole-list.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Locate the assignment and comparison. Follow the parentheses in order.
 -->

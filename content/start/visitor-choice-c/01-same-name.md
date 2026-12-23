@@ -29,11 +29,15 @@ Look at the first four letters of hello. The first letter has index zero. That p
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/occurrences/step-1.svg)
 
+**Do I count every letter or just the ones I’m looking for?**
+
+Number every character, including the space and punctuation. Then mark the positions of the matching letters. Those positions are different from the number of matches.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const char text[] = "hello, world";` in `occurrences.c`.
-3. Predict the result of this experiment. Write the index under each character, including the comma and space. Find the last l without running the program.
+3. Write the index under each character, including the comma and space. Find the last l without running the program.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ Change the last number in slip `b` from `3` to `1`. Compile and run again. Both 
 
 [Previous](00-practice.md) · [Next](02-list-every-sam.md) · [Course contents](index.md) · [Office conversation 693](../../videos/scripts/meet-umicom/693-same-name.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Write the index under each character, including the comma and space. Find the last l without running the program.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/547-check-gap-positions.md
 
 PURPOSE:
-Stage the office conversation “How do we test a gap at the very beginning?”
+Demonstrate the lesson with check-extra-line.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What if the extra title is the very first line?
+
+**Episode 547** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Walk through the boundary cases
+
+*Sara and Sammy look at `check-extra-line.c` on the office monitor.*
+
+**Sara** “I've checked the example in the middle. If the extra title is right at the top, there won't be a matching beginning. Does that cause a problem?”
+
+**Sammy** “Let's try it on paper. Our short list contains forty-one and forty-three. Put forty-two in front. You have no match at the beginning, but how many titles can you match from the end?”
+
+## 0:25–1:15 · Predict the interval
+
+*Show [Predict the interval](../../../assets/illustrations/c-workshop/score-series/extra-row-07-trace.svg) on @image1. Mark the unchanged order of 41 and 43 in the first three rows.*
+
+**Sara** “Both. That leaves the first row. If I put forty-two at the end, it's the other way round. I match both at the start and none at the back.”
+
+**Sammy** “Good. Those are two useful boundaries. Look at the empty case as well. We've given the function a count of zero for the shorter list and a single title for the longer one. Which row can we leave out?”
+
+**Sara** “The only row there is. So the answer is one at both ends. Why is the last case marked pass when it says No match?”
+
+## 1:15–2:20 · Check both limits
+
+*Show [Check both limits](../../../assets/illustrations/c-workshop/score-series/extra-row-07-result.svg) on @image1. Cover the second limit of Repeat and show what would be missed.*
+
+**Sammy** “Try leaving out each title in turn. Can you get forty-one followed by forty-three? The order has been reversed. We're expecting the function to tell us there isn't a solution.”
+
+**Sara** “I see. We check both zeros in that case. In the repeated case we need two different limits.”
+
+**Sammy** “Change just the last limit of the repeated case. Run it and check which name appears next to FAIL. Then put the correct limit back.”
+
+[Follow the written steps](../../../start/computer-to-c/align-lines/07-check-gap-positions.md) · [Previous episode](546-load-the-walk.md) · [Next episode](548-locate-gap.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do we test a gap at the very beginning?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do we test a gap at the very beginning?
 
 **Episode 547** · Target 2:12 · Umicom office
@@ -88,3 +131,5 @@ Load [walk-check-gap-positions-result.png](../../../assets/illustrations/office-
 **Sammy.** I am. It’s the one that tells me whether I’ve tried to read a line before I know there’s a line to read.
 
 [Work through the example](../../../start/computer-to-c/align-lines/07-check-gap-positions.md) · [Previous episode](546-load-the-walk.md) · [Next episode](548-locate-gap.md) · [Opening series](index.md)
+
+-->

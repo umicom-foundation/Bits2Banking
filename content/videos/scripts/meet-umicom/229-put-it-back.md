@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/229-put-it-back.md
 
 PURPOSE:
-Stage the office conversation “How did you know where to put it back?”
+Show how to restore a removed row at its earlier index with restore-result.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is putting the score back enough to undo the change?
+
+**Episode 229** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Keep the index and the value
+
+*Adam and Sammy look at `restore-result.c` on the office monitor.*
+
+**Adam** “Sammy, I've put the record back. There are five again, but the check says it hasn't been restored. What am I missing?”
+
+**Sammy** “Read out the original positions in the order they were in before you started. Then we'll compare them with what you've got now.”
+
+## 0:25–1:15 · Compare two ways to put it back
+
+*Show [Compare two ways to put it back](../../../assets/illustrations/c-workshop/score-series/grow-31-trace.svg) on @image1. Highlight the saved value and its earlier index separately.*
+
+**Adam** “Three, one, two, four, five. And now I've got three, one, four, five, two. Ah, the two's gone on the end.”
+
+**Sammy** “That's it. You remembered which record came out. What else do you need to remember if you want to put everything back the way it was?”
+
+**Adam** “The index where I found it. I used the count because that's how we added one at the end before.”
+
+## 1:15–2:20 · Check the original order
+
+*Show [Check the original order](../../../assets/illustrations/c-workshop/score-series/grow-31-result.svg) on @image1. Compare the result when the saved row is appended.*
+
+**Sammy** “Exactly. Let's use the earlier index instead. That opens a space between positions one and four. Put the saved record there. Now follow the comparison from the first row to the last.”
+
+**Adam** “The positions agree this time and the score of 73's back in the middle. Would that saved index still work if I'd made other changes in between?”
+
+**Sammy** “You'd have to check. Here we're undoing the removal straight away. If the order had changed in the meantime, the saved index might lead somewhere else. For this example, keep the two operations together.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/31-put-it-back.md) · [Previous episode](228-space-for-ramp.md) · [Next episode](230-check-positions.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How did you know where to put it back?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How did you know where to put it back?
 
 **Episode 229** · Target 2:12 · Umicom office
@@ -90,3 +133,5 @@ Load [album-put-it-back-result.png](../../../assets/illustrations/office-video/a
 **Sammy.** I wouldn’t rely on it. This is an immediate undo. Try it with the last picture and watch how many moves it takes.
 
 [Work through the example](../../../start/computer-to-c/growing/31-put-it-back.md) · [Previous episode](228-space-for-ramp.md) · [Next episode](230-check-positions.md) · [Opening series](index.md)
+
+-->

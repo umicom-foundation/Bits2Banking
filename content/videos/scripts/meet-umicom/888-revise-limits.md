@@ -57,6 +57,8 @@ MIT
 
 ![PowerShell displays the three scores in order.](../../../assets/illustrations/c-average/scores-scores-after.png)
 
+*Cover the output labels. Trace each subscript back to a position in the declaration.*
+
 **Sara.** That takes me to seventy-three. So the second value is scores, open square bracket, one, close square bracket.
 
 **Sammy.** Right. Read the last line of output. Which index did I use?
@@ -71,7 +73,7 @@ MIT
 
 **Sara.** But you wrote three in the declaration.
 
-**Sammy.** That tells C how many places to provide. In an expression the index tells us which one to read. Three places give us zero, one and two. Stop there.
+**Sammy.** Look at the second line. We’ve printed the middle score with subscript one. The number in the declaration tells us how many places we have altogether.
 
 [Work through the example](../../../start/visitor-revision-c/04-revise-limits.md) · [Previous episode](887-revise-agree.md) · [Next episode](889-revise-show.md) · [Series](index.md)
 
@@ -146,4 +148,8 @@ Stage the office conversation “Does zero mean cancel?”
 
 [Work through the example](../../../start/visitor-revision-c/04-revise-limits.md) · [Previous episode](887-revise-agree.md) · [Next episode](889-revise-show.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** That tells C how many places to provide. In an expression the index tells us which one to read. Three places give us zero, one and two. Stop there.
 -->

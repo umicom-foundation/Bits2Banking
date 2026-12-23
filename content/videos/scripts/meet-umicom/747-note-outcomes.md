@@ -37,21 +37,25 @@ MIT
     *b = tmp;
 ~~~
 
-**Sammy** “Write x and y beside 1 and 2. Now add a separate row for the function parameters. Draw an arrow only when you see an address being passed.”
+**Islam** “Which side of the assignment do I read first when tracing it?”
+
+**Sammy** “Work out the value we need from the right. Then locate the destination on the left. At this pause the two caller variables hold the same number. Check what’s still in the temporary.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Pause after the first write and record x, y and tmp.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the caller’s variables separately from the parameters. Use arrows for pointers and record the saved integer before each exchange.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “For one step both integers contain 2. The temporary still holds 1.”
 
-**Sammy** “Here’s a question for the next step. Can we undo the exchange?”
+*Next question on @image1 · Can we undo the exchange?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/07-note-outcomes.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-recheck-c/07-note-outcomes.md) on screen.*
+
+[Work through the example](../../../start/visitor-recheck-c/07-note-outcomes.md) · [Previous episode](746-note-lost.md) · [Next episode](748-note-draft.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -126,4 +130,14 @@ Stage the office conversation “When should the program leave the order alone?�
 
 [Work through the example](../../../start/visitor-recheck-c/07-note-outcomes.md) · [Previous episode](746-note-lost.md) · [Next episode](748-note-draft.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Write x and y beside 1 and 2. Now add a separate row for the function parameters. Draw an arrow only when you see an address being passed.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/07-note-outcomes.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can we undo the exchange?”
 -->

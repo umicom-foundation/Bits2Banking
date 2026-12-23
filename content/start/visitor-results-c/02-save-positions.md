@@ -29,11 +29,15 @@ Place a zero under h. Each character uses one byte in this example. The comma an
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_positions/step-2.svg)
 
+**How far apart are the two letters?**
+
+Put zero under h. Between the two o characters you pass a comma, a space and w. Count the moves from the first o until you land on the second one.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const char text[] = "hello, world";` in `text_positions.c`.
-3. Predict the result of this experiment. Write the positions of both lowercase o characters before reading the output.
+3. Write the positions of both lowercase o characters before reading the output.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -142,4 +146,8 @@ Save the original index to open the request. Keep the position within the text i
 
 [Previous](01-row-ticket.md) · [Next](03-choose-row.md) · [Course contents](index.md) · [Office conversation 614](../../videos/scripts/meet-umicom/614-save-positions.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Write the positions of both lowercase o characters before reading the output.
 -->

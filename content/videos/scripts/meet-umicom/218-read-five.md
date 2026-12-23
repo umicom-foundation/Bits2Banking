@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/218-read-five.md
 
 PURPOSE:
-Stage the office conversation “Why does the old reader stop at the lift?”
+Show how to read five scores from a CSV file with read-five.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why are there six lines but only five results?
+
+**Episode 218** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read the header separately
+
+*Sara and Sammy look at `read-five.c` on the office monitor.*
+
+**Sara** “Sammy, I was looking at the file you've just opened. I can see six lines of text, but I thought you said we were starting with five results.”
+
+**Sammy** “Let's count them together. Start at the top and tell me the position and score on that very first line.”
+
+## 0:25–1:15 · Separate the header
+
+*Show [Separate the header](../../../assets/illustrations/c-workshop/score-series/grow-18-trace.svg) on @image1. Count the data lines starting below the header.*
+
+**Sara** “It actually says position and score. There aren't any numbers there. So the first record's the next one down, three and 33.”
+
+**Sammy** “That's right. We read that first line separately to check we're looking at the right columns. From there on we expect a number, a comma and another number. What's the last pair?”
+
+**Sara** “Five and zero. I remember the reader we used earlier wanted exactly three scores. Would that one have accepted this file?”
+
+## 1:15–2:20 · Read the last record
+
+*Show [Read the last record](../../../assets/illustrations/c-workshop/score-series/grow-18-result.svg) on @image1. Check the last stored position and its zero score.*
+
+**Sammy** “No. We gave that exercise a particular size. This time the list grows as we accept the records. Watch what the program prints when it gets to the end of the file.”
+
+**Sara** “Five rows and the last one's five, zero. Can I try changing the order of the words at the top without moving the numbers?”
+
+**Sammy** “Try it in a copy. If the heading says score first, we could easily give the numbers the wrong meaning. That's why we check the column names before we start filling the list.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/18-read-five.md) · [Previous episode](217-ask-photo.md) · [Next episode](219-keep-open.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why does the old reader stop at the lift?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why does the old reader stop at the lift?
 
 **Episode 218** · Target 2:18 · Umicom office
@@ -90,3 +133,5 @@ Load [album-read-five-result.png](../../../assets/illustrations/office-video/alb
 **Sammy.** Try that file now. Same number of rows. There’s a mistake in the last one. Let’s see if you can spot it.
 
 [Work through the example](../../../start/computer-to-c/growing/18-read-five.md) · [Previous episode](217-ask-photo.md) · [Next episode](219-keep-open.md) · [Opening series](index.md)
+
+-->

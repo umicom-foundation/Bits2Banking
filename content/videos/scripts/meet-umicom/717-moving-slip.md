@@ -36,21 +36,25 @@ MIT
 struct entry { int score, index; };
 ~~~
 
-**Sammy** “A structure keeps two fields together. The second tells us where the score was before sorting.”
+**Islam** “Why store the original position before sorting?”
+
+**Sammy** “Once a row moves, its current position changes. A second field travels with the score and records where it came from. That lets us put the results back in the original order.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Write the pair for the last element. Predict its new position.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep each score beside its original index when moving the rows. Show the saved index and the current position in different columns.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The pair 33 and 2 moves to the front.”
 
-**Sammy** “Here’s a question for the next step. Why is the first index zero?”
+*Next question on @image1 · Why is the first index zero?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/01-moving-slip.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-reference-c/01-moving-slip.md) on screen.*
+
+[Work through the example](../../../start/visitor-reference-c/01-moving-slip.md) · [Previous episode](716-save-selected.md) · [Next episode](718-printed-ref.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -117,4 +121,14 @@ Stage the office conversation “Whose order is on the second line now?”
 
 [Work through the example](../../../start/visitor-reference-c/01-moving-slip.md) · [Previous episode](716-save-selected.md) · [Next episode](718-printed-ref.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A structure keeps two fields together. The second tells us where the score was before sorting.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/01-moving-slip.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why is the first index zero?”
 -->

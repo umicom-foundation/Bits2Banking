@@ -37,21 +37,25 @@ MIT
     GtkWidget *label = gtk_label_new("Mean hidden");
 ~~~
 
-**Sammy** “The button stores a yes or no state. Its label describes the option.”
+**Islam** “Is the mean already visible as soon as the program starts?”
+
+**Sammy** “Read the two strings in the setup. One describes the choice you can make. The other tells you what you’ll see before the check button has been activated.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Open the window and compare the unchecked option with the text below it.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, hold the unchecked and checked views in sequence. Trace the return on the unchecked path separately from the division on the checked path.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The initial message is Mean hidden.”
 
-**Sammy** “Here’s a question for the next step. Why is the result below the button?”
+*Next question on @image1 · Why is the result below the button?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-approval-c/01-review-labels.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-approval-c/01-review-labels.md) on screen.*
+
+[Work through the example](../../../start/visitor-approval-c/01-review-labels.md) · [Previous episode](764-checked-copy.md) · [Next episode](766-review-click.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “What do four and five mean?”
 
 [Work through the example](../../../start/visitor-approval-c/01-review-labels.md) · [Previous episode](764-checked-copy.md) · [Next episode](766-review-click.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The button stores a yes or no state. Its label describes the option.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-approval-c/01-review-labels.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why is the result below the button?”
 -->

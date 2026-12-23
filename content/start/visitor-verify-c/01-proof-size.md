@@ -29,11 +29,15 @@ The result must be in order and contain exactly the original values. Each proper
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/verify_order/step-1.svg)
 
+**Could I pass the ordering check with the wrong numbers?**
+
+An output can be in order and still omit an input or repeat another one. Match each occurrence once, then check neighbouring values separately.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int output[] = {1, 5, 10, 20, 50, 100, 500};` in `verify_order.c`.
-3. Predict the result of this experiment. Cross out each input once against the candidate output.
+3. Cross out each input once against the candidate output.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -128,4 +132,8 @@ Save the first six lines of the morning file, with the line ending after 2, as a
 
 [Previous](00-practice.md) · [Next](02-proof-absent.md) · [Course contents](index.md) · [Office conversation 789](../../videos/scripts/meet-umicom/789-proof-size.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Cross out each input once against the candidate output.
 -->

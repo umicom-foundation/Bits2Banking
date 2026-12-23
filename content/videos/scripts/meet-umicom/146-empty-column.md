@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/146-empty-column.md
 
 PURPOSE:
-Stage the office conversation “Where did the empty caption go?”
+Show how to keep empty CSV fields visible with empty-field.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does a comma at the end mean the score is zero?
+
+**Episode 146** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count both sides
+
+*Adam and Sammy look at `empty-field.c` on the office monitor.*
+
+**Adam** “Sammy, I’ve found a line with a one followed by a comma. There’s nothing after it. Should I put a zero there?”
+
+**Sammy** “Before you do that, let’s write the two possibilities on separate lines. Look at the one where I’ve actually typed a zero. How many characters can you see after the comma?”
+
+## 0:25–1:15 · Count characters in each field
+
+*Show [Count characters in each field](../../../assets/illustrations/c-workshop/score-series/record-30-trace.svg) on @image1. Point to the digit zero and then to the empty space after the comma.*
+
+**Adam** “One. On the other line there aren’t any. So I know the score on the first one. On the second one I don’t know what it was.”
+
+**Sammy** “Exactly. Let’s see whether the program can tell them apart. Point to the comma. The distance from the beginning tells us how many characters are on the left. Where do I start counting for the right?”
+
+**Adam** “Immediately after it. If that’s already the end of the string, the right side has length zero.”
+
+## 1:15–2:20 · Keep the empty field
+
+*Show [Keep the empty field](../../../assets/illustrations/c-workshop/score-series/record-30-result.svg) on @image1. Compare the lengths of the two incomplete rows.*
+
+**Sammy** “Good. Now take the one off the front as well. If the comma is all I’ve got, how many fields am I looking at?”
+
+**Adam** “I nearly said none. But there’s a place on each side of the comma. They’re both empty.”
+
+**Sammy** “That’s it. We’ll keep those two places separate and let the next check decide what can go in them. Now put the digit zero back and watch just the right length change.”
+
+[Follow the written steps](../../../start/computer-to-c/records/30-csv-empty.md) · [Previous episode](145-caption-columns.md) · [Next episode](147-title-comma.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where did the empty caption go?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where did the empty caption go?
 
 **Episode 146** · Target 2:27 · Umicom office
@@ -94,3 +137,5 @@ Load [csv-count.png](../../../assets/illustrations/office-video/csv-count.png) a
 **Adam.** I think I’ll need those quotation marks.
 
 [Work through the example](../../../start/computer-to-c/records/30-csv-empty.md) · [Previous episode](145-caption-columns.md) · [Next episode](147-title-comma.md) · [Opening series](index.md)
+
+-->

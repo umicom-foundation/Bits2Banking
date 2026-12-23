@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “Write three empty cells for the running total. Pause at each addition. Before you step over it, say what you expect the total to become.”
+**Islam** “How do I separate the position from the number at that position?”
+
+**Sammy** “Print the loop variable first. Then print the array element selected by it. Keep the two answers side by side so you can see which number will be added to the total.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Pause at the first addition. Enter print i and print values[i] separately.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the debugger prompt and the current source line together. Enter one command at a time and distinguish the next instruction from the last completed one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The index is zero. Its element is 72.”
 
-**Sammy** “Here’s a question for the next step. What changes after a single step?”
+*Next question on @image1 · What changes after a single step?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/04-queue-step.md) on screen.*
+*Keep the current debugger session for the next command. Leave the [written exercise](../../../start/visitor-debug-c/04-queue-step.md) on screen.*
+
+[Work through the example](../../../start/visitor-debug-c/04-queue-step.md) · [Previous episode](807-queue-next.md) · [Next episode](809-queue-caller.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “How do I get inside that function?”
 
 [Work through the example](../../../start/visitor-debug-c/04-queue-step.md) · [Previous episode](807-queue-next.md) · [Next episode](809-queue-caller.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Write three empty cells for the running total. Pause at each addition. Before you step over it, say what you expect the total to become.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/04-queue-step.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What changes after a single step?”
 -->

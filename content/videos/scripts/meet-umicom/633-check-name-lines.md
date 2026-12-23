@@ -37,21 +37,25 @@ static void show(GtkButton *button, gpointer data)
 {
 ~~~
 
-**Sammy** “The message changes from Ready to Score followed by 72.”
+**Adam** “Why accept a parameter and then ignore it?”
+
+**Sammy** “GTK supplies the button that emitted the signal. Our function needs only the label. The cast to void documents the unused parameter while keeping the expected function signature.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Locate the first parameter and the cast to void.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the initial label before touching the button. Follow the connection into the callback and return to the same window for the result.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The callback accepts the button but does not read it.”
 
-**Sammy** “Here’s a question for the next step. How does the function reach the result?”
+*Next question on @image1 · How does the function reach the result?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/05-check-name-lines.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-refresh-c/05-check-name-lines.md) on screen.*
+
+[Work through the example](../../../start/visitor-refresh-c/05-check-name-lines.md) · [Previous episode](632-try-refresh.md) · [Next episode](634-count-again.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “How did the third name end up on line five?”
 
 [Work through the example](../../../start/visitor-refresh-c/05-check-name-lines.md) · [Previous episode](632-try-refresh.md) · [Next episode](634-count-again.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The message changes from Ready to Score followed by 72.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/05-check-name-lines.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How does the function reach the result?”
 -->

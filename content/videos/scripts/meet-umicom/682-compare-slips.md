@@ -37,21 +37,25 @@ MIT
         }
 ~~~
 
-**Sammy** “If creation fails, keep the old file and try a fresh folder.”
+**Sara** “Why leave the loop instead of returning immediately?”
+
+**Sammy** “There’s still an open stream. We mark the operation as unsuccessful, stop writing further rows and reach the close call. The file may contain only part of the intended result.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the next statement after the break.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the working folder and the terminal together. Keep the first file intact. Use a fresh folder whenever the exercise calls for a new file.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The program still attempts to close the file.”
 
-**Sammy** “Here’s a question for the next step. Can closing change the outcome?”
+*Next question on @image1 · Can closing change the outcome?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/06-compare-slips.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-save-c/06-compare-slips.md) on screen.*
+
+[Work through the example](../../../start/visitor-save-c/06-compare-slips.md) · [Previous episode](681-refuse-pair.md) · [Next episode](683-confirm-copy.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Can two lists of the same length disagree?”
 
 [Work through the example](../../../start/visitor-save-c/06-compare-slips.md) · [Previous episode](681-refuse-pair.md) · [Next episode](683-confirm-copy.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If creation fails, keep the old file and try a fresh folder.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/06-compare-slips.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can closing change the outcome?”
 -->

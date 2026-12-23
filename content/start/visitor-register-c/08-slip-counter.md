@@ -29,11 +29,15 @@ The program starts with failure status. It clears that status only on normal com
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/scan_stream/step-8.svg)
 
+**Is seeing all three numbers enough to declare success?**
+
+Look beyond the print statements. The loop must finish normally and the stream must close successfully. Follow the return paths for a bad field and for a failed close.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (fclose(in) != 0) return 1;` in `scan_stream.c`.
-3. Predict the result of this experiment. Compare the exit status for the original input and a string starting with x.
+3. Compare the exit status for the original input and a string starting with x.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -167,4 +171,8 @@ Circle the printed reference on both pages. If the two numbers agree, you have a
 
 [Check two lists side by side](../visitor-compare-c/01-compare-top-slips.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Compare the exit status for the original input and a string starting with x.
 -->

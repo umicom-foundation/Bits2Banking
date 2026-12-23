@@ -37,21 +37,25 @@ MIT
             printf("%d\n", n);
 ~~~
 
-**Sammy** “Underline the three groups of digits in the input. Next to each group write the return value of the conversion that reads it.”
+**Islam** “Is one the value of the score?”
+
+**Sammy** “The return value counts successful assignments. The score goes into the integer whose address we passed. Check for one assignment before reading that integer.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Replace 73 with a question mark in the string. Keep the other fields.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the unread part of the stream. Display the conversion result separately from the value assigned, and count only successful assignments.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Only 72 prints before Invalid field. Use small representable values for this exercise.”
 
-**Sammy** “Here’s a question for the next step. Why count inside the loop?”
+*Next question on @image1 · Why count inside the loop?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/04-absent-count.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-register-c/04-absent-count.md) on screen.*
+
+[Work through the example](../../../start/visitor-register-c/04-absent-count.md) · [Previous episode](727-end-between.md) · [Next episode](729-two-line-numbers.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Can the last request go to the printer?”
 
 [Work through the example](../../../start/visitor-register-c/04-absent-count.md) · [Previous episode](727-end-between.md) · [Next episode](729-two-line-numbers.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Underline the three groups of digits in the input. Next to each group write the return value of the conversion that reads it.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/04-absent-count.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why count inside the loop?”
 -->

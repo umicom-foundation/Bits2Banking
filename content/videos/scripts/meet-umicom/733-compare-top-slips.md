@@ -37,21 +37,25 @@ MIT
     size_t m = sizeof a / sizeof a[0];
 ~~~
 
-**Sammy** “Addition loses the order of its inputs. Comparing positions preserves it.”
+**Islam** “Why do I need to compare each column if the sums agree?”
+
+**Sammy** “The same three scores can appear in a different order. Adding them loses that information. Place the rows underneath one another and read down each column until a pair differs.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Add both rows on paper. Circle the first differing pair.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, line up the arrays by position. Mark the end of each row and stop at the first mismatch or exhausted input.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Both totals are 178. The second entries differ.”
 
-**Sammy** “Here’s a question for the next step. Why pass two lengths?”
+*Next question on @image1 · Why pass two lengths?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/01-compare-top-slips.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-compare-c/01-compare-top-slips.md) on screen.*
+
+[Work through the example](../../../start/visitor-compare-c/01-compare-top-slips.md) · [Previous episode](732-slip-counter.md) · [Next episode](734-paired-rows.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Did somebody order three more badges?”
 
 [Work through the example](../../../start/visitor-compare-c/01-compare-top-slips.md) · [Previous episode](732-slip-counter.md) · [Next episode](734-paired-rows.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Addition loses the order of its inputs. Comparing positions preserves it.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/01-compare-top-slips.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why pass two lengths?”
 -->

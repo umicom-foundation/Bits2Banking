@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/370-two-labels-one-photo.md
 
 PURPOSE:
-Stage the office conversation “Why do both answers say seventeen?”
+Demonstrate the lesson with shared-target.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Are these really two different results?
+
+**Episode 370** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check what each field means
+
+*Sara and Sammy look at `shared-target.c` on the office monitor.*
+
+**Sara** “Sammy, I see the number seven twice. We've been careful about duplicate names. Should I remove one of these results?”
+
+**Sammy** “Look up line seven in the average program. One label describes the job, input. Another gives the function name, scanf. Find the letter n in both labels before you look at their numbers.”
+
+## 0:25–1:15 · One line with two labels
+
+*Show [One line with two labels](../../../assets/illustrations/c-workshop/score-series/fragment-18-trace.svg) on @image1. Point to the call and read both labels for it.*
+
+**Sara** “There's an n in input and there's one in scanf. I'd probably type input if I couldn't remember the name of the C function.”
+
+**Sammy** “Each entry has a name and a target line. The name identifies the entry. Two different names can refer to the same statement. A search through the names can return both even though reading either target shows the same code.”
+
+**Sara** “If I made the program skip every number it had already printed, would I still see both spellings?”
+
+## 1:15–2:20 · Read both saved names
+
+*Show [Read both saved names](../../../assets/illustrations/c-workshop/score-series/fragment-18-result.svg) on @image1. Keep the two sevens aligned.*
+
+**Sammy** “No. Think about the heading above the results. If it says matching names, how many rows do you expect? What would change if it said different lines of source code?”
+
+**Sara** “Two names and one line of code. The heading tells me which of those two totals is useful.”
+
+**Sammy** “Try sc instead of n. Only scanf should appear. Then try in. You should see just input. Compare the number beside each result before deciding what you would count.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/18-two-labels-one-photo.md) · [Previous episode](369-three-modes.md) · [Next episode](371-ask-the-list.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why do both answers say seventeen?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why do both answers say seventeen?
 
 **Episode 370** · Target 2:09 · Umicom office
@@ -86,3 +129,5 @@ Load [find-two-labels-one-photo-result.png](../../../assets/illustrations/office
 **Islam.** And if you’re sending me the file, just send me one copy of seventeen. I can keep both names here.
 
 [Work through the example](../../../start/computer-to-c/partial-names/18-two-labels-one-photo.md) · [Previous episode](369-three-modes.md) · [Next episode](371-ask-the-list.md) · [Opening series](index.md)
+
+-->

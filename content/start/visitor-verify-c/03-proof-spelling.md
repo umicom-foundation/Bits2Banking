@@ -29,11 +29,15 @@ A nondecreasing sequence permits equality. Only a smaller next element violates 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/verify_order/step-3.svg)
 
+**Does repeating a value always mean the order is wrong?**
+
+The order check rejects a drop. Equality isn’t a drop. The separate frequency check decides whether we had the right number of copies to begin with.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (a[i] < a[i - 1]) return 0;` in `verify_order.c`.
-3. Predict the result of this experiment. Restore the output and change 5 to 1 in that array only.
+3. Restore the output and change 5 to 1 in that array only.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -136,4 +140,8 @@ Make a copy of the morning list and add one space after Lee on line 2. Run the c
 
 [Previous](02-proof-absent.md) · [Next](04-proof-totals.md) · [Course contents](index.md) · [Office conversation 791](../../videos/scripts/meet-umicom/791-proof-spelling.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the output and change 5 to 1 in that array only.
 -->

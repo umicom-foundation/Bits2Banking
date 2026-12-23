@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/221-proof-values.md
 
 PURPOSE:
-Stage the office conversation “These two files look different. Are the pictures the same?”
+Show how to compare two lists after reading them back with compare-six.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How could six rows still be the wrong answer?
+
+**Episode 221** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check both fields in order
+
+*Sara and Sammy look at `compare-six.c` on the office monitor.*
+
+**Sara** “Sammy, these files have the same number of rows. The headings match and the positions are all in the right order. There's still something different, isn't there?”
+
+**Sammy** “I'll give you a moment to find it. Start at the bottom of the two files. Read the last pair on the left and then the one on the right.”
+
+## 0:25–1:15 · Find a single changed field
+
+*Show [Find a single changed field](../../../assets/illustrations/c-workshop/score-series/grow-21-trace.svg) on @image1. Cover the last score and compare everything else first.*
+
+**Sara** “Six, 72. Six, 73. Just that last digit. I could quite easily have missed that looking at the two files on the screen.”
+
+**Sammy** “That's why I want the program to look at each score as well as each position. We can rule out a match straight away if the counts differ. What can we say if the counts agree?”
+
+**Sara** “Only that we've got the same number of records to compare. We still have to look inside them. Let me run it with both filenames.”
+
+## 1:15–2:20 · Check the mismatch
+
+*Show [Check the mismatch](../../../assets/illustrations/c-workshop/score-series/grow-21-result.svg) on @image1. Run again using the same input twice.*
+
+**Sammy** “Go ahead. The first line tells us six and six. Now look at the next line. The comparison says zero. What would be a quick way to give it two inputs we know should match?”
+
+**Sara** “I could give it the same filename twice. That should give me a one. Then I could try the file I saved in the last exercise against the six results here.”
+
+**Sammy** “Exactly. Check the status as well. If the files couldn't be opened, we wouldn't have a comparison to report.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/21-proof-values.md) · [Previous episode](220-save-six.md) · [Next episode](222-independent-draft.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “These two files look different. Are the pictures the same?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # These two files look different. Are the pictures the same?
 
 **Episode 221** · Target 2:11 · Umicom office
@@ -94,3 +137,5 @@ Load [album-proof-values-result.png](../../../assets/illustrations/office-video/
 **Sara.** That I can do.
 
 [Work through the example](../../../start/computer-to-c/growing/21-proof-values.md) · [Previous episode](220-save-six.md) · [Next episode](222-independent-draft.md) · [Opening series](index.md)
+
+-->

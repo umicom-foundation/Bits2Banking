@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/200-visitor-proof.md
 
 PURPOSE:
-Stage the office conversation “Which copy did the printer open?”
+Show how to save the reordered scores and check the file with save-order.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do we know we saved the order we asked for?
+
+**Episode 200** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Check two different questions
+
+*Islam and Sammy look at `save-order.c` on the office monitor.*
+
+**Islam** “Sammy, I want to be sure about something before we finish. We've opened the file again and it matches the array. What if we put the array in the wrong order in the first place?”
+
+**Sammy** “That's exactly the question to ask. Let's put the order we wanted on screen before we run the program. Where do you want position three?”
+
+## 0:25–1:15 · Follow both comparisons
+
+*Show [Follow both comparisons](../../../assets/illustrations/c-workshop/score-series/edit-39-trace.svg) on @image1. Point to the expected table before showing the output name.*
+
+**Islam** “At the top, followed by one and two. I've got that written down separately in the second file. We could check the result against that before we save it.”
+
+**Sammy** “Let's do that. Here's the call that moves the row. The next comparison checks the answer against your file. Only then do we go ahead and write the new one.”
+
+**Islam** “So the first comparison tells us whether we did the move I asked for. The second one tells us whether the writer saved what we gave it.”
+
+## 1:15–2:20 · Read the new file
+
+*Show [Read the new file](../../../assets/illustrations/c-workshop/score-series/edit-39-result.svg) on @image1. Read the first and last data rows from the new file.*
+
+**Sammy** “Exactly. Open the new file and read the first and last rows for me. Check the scores alongside the positions as well.”
+
+**Islam** “Three, 33 at the top. Two, 73 at the bottom. I'll try asking the program to move the row to the middle instead, without changing my expected answer.”
+
+**Sammy** “Use a fresh folder for that one. You should see Unexpected order. Now check the folder. The program should have stopped before it created a new file.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/39-visitor-proof.md) · [Previous episode](199-page-cases.md) · [Next episode](201-four-places.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which copy did the printer open?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which copy did the printer open?
 
 **Episode 200** · Target 2:36 · Umicom office
@@ -112,3 +155,5 @@ Load [caption-visitor-proof-result.png](../../../assets/illustrations/office-vid
 [Work through the example](../../../start/computer-to-c/editing/39-visitor-proof.md) · [Previous episode](199-page-cases.md) · [Opening series](index.md)
 
 [Next episode · Where do I put the fifth photograph?](201-four-places.md)
+
+-->

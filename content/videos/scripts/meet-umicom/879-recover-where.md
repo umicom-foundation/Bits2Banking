@@ -49,6 +49,8 @@ MIT
 
 ![An outer pair encloses main. The inner pair encloses the early return.](../../../assets/illustrations/c-average/average-main-after.png)
 
+*Trace the inner braces first, then trace the outer pair. Keep the return statement inside the correct pair.*
+
 **Sara.** There’s an opening brace, and then there’s another one before the first one closes.
 
 **Sammy.** Look at the closing brace right at the bottom of the file. That belongs to main. The little pair inside belongs to the input check.
@@ -63,7 +65,7 @@ MIT
 
 **Sara.** And void means we don’t give main any numbers here?
 
-**Sammy.** That’s right. The program will ask us for them once it’s running.
+**Sammy.** Yes. This version of main takes no arguments. We ask for the numbers while the program is running. Look for the first printf inside the outer braces.
 
 [Work through the example](../../../start/visitor-recovery-c/03-recover-where.md) · [Previous episode](878-recover-list.md) · [Next episode](880-recover-paper.md) · [Series](index.md)
 
@@ -134,4 +136,8 @@ Stage the office conversation “Which quantity is missing?”
 
 [Work through the example](../../../start/visitor-recovery-c/03-recover-where.md) · [Previous episode](878-recover-list.md) · [Next episode](880-recover-paper.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** That’s right. The program will ask us for them once it’s running.
 -->

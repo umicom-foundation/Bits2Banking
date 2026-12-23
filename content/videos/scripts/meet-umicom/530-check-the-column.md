@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/530-check-the-column.md
 
 PURPOSE:
-Stage the office conversation “What if the program points at the wrong letter?”
+Demonstrate the lesson with check-loop-column.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Would the test notice a wrong position?
+
+**Episode 530** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Mark the letter on paper
+
+*Adam and Sammy look at `check-loop-column.c` on the office monitor.*
+
+**Adam** “What if the function told me the change was at column two? The last test would still say it found something.”
+
+**Sammy** “You're right, Adam. It would. Let's make the question more precise. Keep the two strings as they were and find the first different letter yourself. Start with the number and the punctuation.”
+
+## 0:25–1:15 · Count the prefix
+
+*Show [Count the prefix](../../../assets/illustrations/c-workshop/score-series/reader-check-02-trace.svg) on @image1. Ask for the column before running the code.*
+
+**Adam** “Four places before the word Nested. The six letters take me to ten. Then there's another space. So I get twelve for the l.”
+
+**Sammy** “Write twelve in expected. Now look at the second assignment. We're calling the function once and keeping its answer in actual. Why didn't I just call the same function to fill in expected as well?”
+
+**Adam** “If it gave the wrong answer twice, those two numbers could still agree. We'd be checking it against itself.”
+
+## 1:15–2:20 · Compare the two numbers
+
+*Show [Compare the two numbers](../../../assets/illustrations/c-workshop/score-series/reader-check-02-result.svg) on @image1. Change only the expectation, then repeat the command.*
+
+**Sammy** “Exactly. Run the program and compare the two numbers on the same line. Now change the expectation to eleven for one run. Leave the input and the comparison function alone. Which number should move?”
+
+**Adam** “Only the first one. I should still get twelve for actual. I can check the exit status to see whether the test noticed.”
+
+**Sammy** “Try it. Look at column eleven in the original title. It's the space just before the l. That makes it fairly easy to explain where a counting error could have come from.”
+
+[Follow the written steps](../../../start/computer-to-c/line-tests/02-check-the-column.md) · [Previous episode](529-expected-change.md) · [Next episode](531-blank-against-empty.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if the program points at the wrong letter?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if the program points at the wrong letter?
 
 **Episode 530** · Target 2:10 · Umicom office
@@ -92,3 +135,5 @@ Load [checks-check-the-column-result.png](../../../assets/illustrations/office-v
 **Sara.** E then i. We asked for i then e. So no, it shouldn’t.
 
 [Work through the example](../../../start/computer-to-c/line-tests/02-check-the-column.md) · [Previous episode](529-expected-change.md) · [Next episode](531-blank-against-empty.md) · [Opening series](index.md)
+
+-->

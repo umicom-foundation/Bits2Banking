@@ -25,7 +25,7 @@ MIT
 
 ## 0:00–0:32 · Open the source
 
-*Sammy (@image2) and Islam (@image3) at the terminal. Use the original PowerShell and editor pictures from the lesson during the opening instructions.*
+*Sammy (@image2) and Islam (@image3) compare the [PowerShell command](../../../assets/screenshots/c-average-open-command.png) with the [new editor tab](../../../assets/screenshots/c-average-empty-editor.png). Use @image1 for both before showing the two source and file checks.*
 
 **Sammy.** Assuming you have Visual Studio Code installed, open a terminal in your practice folder. Type code, leave a space, then type average dot c and press Enter.
 
@@ -51,6 +51,8 @@ MIT
 
 ![PowerShell finds average.c and reads its first line.](../../../assets/illustrations/c-average/average-editor-after.png)
 
+*Show the editor tab and terminal together. Highlight the first line PowerShell read from disk.*
+
 **Islam.** How can I be sure it’s saved in the right folder?
 
 **Sammy.** Read the file from the terminal you used to open it. There’s the name. Now look at the first line. Does it agree with the first line in your editor?
@@ -61,7 +63,7 @@ MIT
 
 *Sammy points at the final c in the filename.*
 
-**Sammy.** Have a look at the end of the filename as well. If it says dot c dot txt, use Save As and check the full name. We’re going to give the compiler this exact filename.
+**Sammy.** Read right to the end of the filename. If it ends in dot c dot txt, choose All files in Save As. Then read the saved file again in the terminal.
 
 [Work through the example](../../../start/visitor-recovery-c/02-recover-list.md) · [Previous episode](877-recover-set.md) · [Next episode](879-recover-where.md) · [Series](index.md)
 
@@ -132,4 +134,10 @@ Stage the office conversation “If the first file fails, do we stop?”
 
 [Work through the example](../../../start/visitor-recovery-c/02-recover-list.md) · [Previous episode](877-recover-set.md) · [Next episode](879-recover-where.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** Have a look at the end of the filename as well. If it says dot c dot txt, use Save As and check the full name. We’re going to give the compiler this exact filename.
+
+*Sammy (@image2) and Islam (@image3) at the terminal. Use the original PowerShell and editor pictures from the lesson during the opening instructions.*
 -->

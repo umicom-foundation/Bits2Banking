@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/314-read-the-list.md
 
 PURPOSE:
-Stage the office conversation “Do I need a new print statement for every bookmark?”
+Show how to list the entries you have filled with list-statements.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# If there are four places, why do I see three lines?
+
+**Episode 314** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count the occupied entries
+
+*Adam and Sammy look at `list-statements.c` on the office monitor.*
+
+**Adam** “Sammy, I've added the line that prints the answer as well. Am I going to need another printf every time I want to show another name?”
+
+**Sammy** “Let's see if one will do. I've put your three entries in an array. Read across the first row. What two things do you want me to print?”
+
+## 0:25–1:15 · Trace the loop
+
+*Show [Trace the loop](../../../assets/illustrations/c-workshop/score-series/named-02-trace.svg) on @image1. Follow the first three indexes. Stop before the unused place.*
+
+**Adam** “The name sum and the number nine. And on the next row I want the name average and the number ten. So it's really the same instruction each time.”
+
+**Sammy** “Exactly. Look at what's inside the square brackets. The loop changes that index for us. Start at zero and follow it down until you've read everything you put in.”
+
+**Adam** “Zero, one, two. There's a space for a fourth entry. I thought the loop was going to print something for that one as well.”
+
+## 1:15–2:20 · Read the three occupied entries
+
+*Show [Read the three occupied entries](../../../assets/illustrations/c-workshop/score-series/named-02-result.svg) on @image1. Compare the last printed index with the number of printed rows.*
+
+**Sammy** “Which number are we comparing the index with? We've made room for four, but you told the program you'd used three. Watch what happens as the index reaches three.”
+
+**Adam** “The comparison fails. So the last number on the left of the screen is two. On the right it's eleven, the line that prints the result.”
+
+**Sammy** “Try changing the count to two. Before running it, cover the last row on the screen. See whether what you've left showing agrees with the new result.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/02-read-the-list.md) · [Previous episode](313-two-names.md) · [Next episode](315-match-a-name.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Do I need a new print statement for every bookmark?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Do I need a new print statement for every bookmark?
 
 **Episode 314** · Target 2:15 · Umicom office
@@ -86,3 +129,5 @@ Load [names-read-the-list-result.png](../../../assets/illustrations/office-video
 **Islam.** I’ll check it by covering the fourth card. With three names showing I should only get three lines.
 
 [Work through the example](../../../start/computer-to-c/named-marks/02-read-the-list.md) · [Previous episode](313-two-names.md) · [Next episode](315-match-a-name.md) · [Opening series](index.md)
+
+-->

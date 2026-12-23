@@ -37,21 +37,25 @@ MIT
             printf("Other: %c\n", text[i]);
 ~~~
 
-**Sammy** “Point to each character in HI! as the loop advances. Draw a tick only when a switch label matches that character.”
+**Islam** “How do I know which character reached the default label?”
+
+**Sammy** “Look for the character conversion in the output statement. It prints the element at the current position. Read those lines in order and you can trace the two letters through the same branch.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace H and I through the branch.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, follow each character to its case label. Write the running count beside the switch and point to the instruction reached after each break.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Each prints after Other.”
 
-**Sammy** “Here’s a question for the next step. Why is there no statement after the first label?”
+*Next question on @image1 · Why is there no statement after the first label?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/04-prompt-context.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-menu-c/04-prompt-context.md) on screen.*
+
+[Work through the example](../../../start/visitor-menu-c/04-prompt-context.md) · [Previous episode](591-menu-choice.md) · [Next episode](593-ticket-number.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Did I just quit or did I type a name?”
 
 [Work through the example](../../../start/visitor-menu-c/04-prompt-context.md) · [Previous episode](591-menu-choice.md) · [Next episode](593-ticket-number.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Point to each character in HI! as the loop advances. Draw a tick only when a switch label matches that character.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/04-prompt-context.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why is there no statement after the first label?”
 -->

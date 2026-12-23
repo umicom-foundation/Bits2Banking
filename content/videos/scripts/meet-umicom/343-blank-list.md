@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/343-blank-list.md
 
 PURPOSE:
-Stage the office conversation “Why is the first line still there?”
+Show how to open a list with no entries with no-labels.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is an empty list the same as a missing file?
+
+**Episode 343** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Check the status before the count
+
+*Islam and Sammy look at `no-labels.c` on the office monitor.*
+
+**Islam** “Sammy, I opened the file you called empty. There's a line of text in it. How can it be empty if I can read something at the top?”
+
+**Sammy** “Read that line for me. Does it give you a name you can use to jump to a statement, or does it tell you something about the whole list?”
+
+## 0:25–1:15 · Compare three different inputs
+
+*Show [Compare three different inputs](../../../assets/illustrations/c-workshop/score-series/named-31-trace.svg) on @image1. Point to the header that makes an empty list readable.*
+
+**Islam** “It tells me which version of the average program we're using. There's nothing underneath it. So there are no entries, but we do have a heading.”
+
+**Sammy** “Exactly. The reader can check the heading and then reach the end of the file. What count would you expect to see in that case?”
+
+**Islam** “Zero. But if I haven't got the file at all, I still haven't got any names. Would you show me zero then as well?”
+
+## 1:15–2:20 · Read the count only after success
+
+*Show [Read the count only after success](../../../assets/illustrations/c-workshop/score-series/named-31-result.svg) on @image1. Check that absent.txt does not exist before showing the second command.*
+
+**Sammy** “Let's try it. Check first that the second filename isn't in the folder. Now run the command. Read the message that comes back.”
+
+**Islam** “File error. I can see the difference. You can't tell me how many entries there are if you can't open the file. What about a file with absolutely nothing in it?”
+
+**Sammy** “Make a separate one and try it. This time we can open it, but there's no first line to check. See whether the message tells you which row the reader needed.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/31-blank-list.md) · [Previous episode](342-read-it-back.md) · [Next episode](344-check-the-edition.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why is the first line still there?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why is the first line still there?
 
 **Episode 343** · Target 2:09 · Umicom office
@@ -86,3 +129,5 @@ Load [names-blank-list-result.png](../../../assets/illustrations/office-video/na
 **Islam.** It’s the second one. I can see the difference now. The first time I finished the heading. The second time I gave you an empty card.
 
 [Work through the example](../../../start/computer-to-c/named-marks/31-blank-list.md) · [Previous episode](342-read-it-back.md) · [Next episode](344-check-the-edition.md) · [Opening series](index.md)
+
+-->

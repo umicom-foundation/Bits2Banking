@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/377-missing-from-pocket.md
 
 PURPOSE:
-Stage the office conversation “How can you find a name and still have no picture?”
+Demonstrate the lesson with missing-statement.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can a valid name lead to a missing line?
+
+**Episode 377** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Inspect the two counts
+
+*Adam and Sammy look at `missing-statement.c` on the office monitor.*
+
+**Adam** “The name average is still there and the number is still ten. How can the program say that the line is unavailable?”
+
+**Sammy** “Look at the initial values of the two structures. The table contains one pair. The source listing is empty. Before reading any text, decide which question each structure can answer on its own.”
+
+## 0:25–1:15 · Inspect the two structures
+
+*Show [Inspect the two structures](../../../assets/illustrations/c-workshop/score-series/fragment-25-trace.svg) on @image1. Point to the two different counts.*
+
+**Adam** “The table tells me where the statement should be. I can't see any text in the other structure. Did we forget to load the file?”
+
+**Sammy** “still_listed checks the name and number in the table. The function line_at checks the source listing separately. With zero lines available, the request for line ten returns a null pointer. We can report the problem without reading through it.”
+
+**Adam** “If the name check succeeds, why can't we use the number directly as an index?”
+
+## 1:15–2:20 · Check both conditions
+
+*Show [Check both conditions](../../../assets/illustrations/c-workshop/score-series/fragment-25-result.svg) on @image1. Read both messages before explaining the second one.*
+
+**Sammy** “We deliberately left the listing empty so you could see the two checks independently. What does the number ten establish about how many lines we have actually read?”
+
+**Adam** “Nothing. It's a saved reference. We still have to open the file, read it and check that the requested line exists.”
+
+**Sammy** “Replace the empty listing with the loading step from lesson 24. Check the return value before continuing. With the original file loaded, the warning about line ten should disappear.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/25-missing-from-pocket.md) · [Previous episode](376-open-the-answer.md) · [Next episode](378-search-and-back.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How can you find a name and still have no picture?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How can you find a name and still have no picture?
 
 **Episode 377** · Target 2:08 · Umicom office
@@ -86,3 +129,5 @@ Load [find-missing-from-pocket-result.png](../../../assets/illustrations/office-
 **Adam.** Forty four on the screen and two visits. That’s the one we were looking for.
 
 [Work through the example](../../../start/computer-to-c/partial-names/25-missing-from-pocket.md) · [Previous episode](376-open-the-answer.md) · [Next episode](378-search-and-back.md) · [Opening series](index.md)
+
+-->

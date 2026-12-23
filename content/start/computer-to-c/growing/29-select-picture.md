@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/growing/29-select-picture.md
 
 PURPOSE:
-Find a record by ID and close the gap with memmove.
+Search for a position before removing its current row.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,80 @@ LICENCE:
 MIT
 -->
 
+# Find a position before taking out a row
+
+Look for original position 1 in our reordered list. The first record has position 3. Work out the correct index before calling `take_out`.
+
+## 1. Use the result of the search
+
+The function `locate` returns the current index when it finds the position. When it cannot find it, the function returns the count. The removal function checks the index before saving or moving anything.
+
+![Find the position field. Score         33    72    73   100     0](../../../assets/illustrations/c-workshop/score-series/grow-29-trace.svg)
+
+## 2. Read `take-position.c`
+
+Save these supporting files in the same folder. [score-pair.h](../../../labs/native/score-series/score-pair.h) and [score-pair.c](../../../labs/native/score-series/score-pair.c) · [result-list.h](../../../labs/native/score-series/result-list.h) and [result-list.c](../../../labs/native/score-series/result-list.c) · [sample-list.h](../../../labs/native/score-series/sample-list.h) and [sample-list.c](../../../labs/native/score-series/sample-list.c) · [list-remove.h](../../../labs/native/score-series/list-remove.h) and [list-remove.c](../../../labs/native/score-series/list-remove.c)
+
+Save [take-position.c](../../../labs/native/score-series/take-position.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "sample-list.h"
+#include "list-remove.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct list list = {0};
+    if (!sample(&list, 5))
+        return 1;
+    size_t index = locate(&list, 1);
+    struct result removed;
+    int ok = take_out(&list, index, &removed);
+    if (ok)
+        printf("Removed position %d at index %zu\n", removed.position, index);
+    printf("Count: %zu\n", list.count);
+    release(&list);
+    return !ok;
+}
+```
+
+In the original order used here, position 1 is at index 1. Those two values agree by coincidence. Inspect the next experiment to see why the search is still needed.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `take-position.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra take-position.c score-pair.c result-list.c sample-list.c list-remove.c -o take-position.exe
+.\take-position.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra take-position.c score-pair.c result-list.c sample-list.c list-remove.c -o take-position
+./take-position
+echo $?
+```
+
+![Check the count after removal. Removed position 1 at index 1](../../../assets/illustrations/c-workshop/score-series/grow-29-result.svg)
+
+Request position 3. Expect index 0. Then request position 9. There is no such position, so only the count of five should appear. If the wrong record disappears, check that you passed the search result.
+
+[Practice guide](../../../simple-steps/reuse-a-place.md) · [File and compiler reference](../../../wiki/growing-album.md)
+
+[Previous](28-close-gap.md) · [Episode 227](../../../videos/scripts/meet-umicom/227-select-picture.md) · [Next](30-space-for-ramp.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Find a record by ID and close the gap with memmove.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Choose a picture by its number
 
 “Please leave out the door.” There are two doors in this guide. The photographer checks the number on her original and replies, “Picture 12, West door.”
@@ -87,3 +161,5 @@ The helper found the picture at index 0. Three records moved one place left. The
 Change 12 to 42 in the call and rebuild. You should see the message about keeping the proof and all four entries. Which branch prevents the program from reading an unfilled `saved`?
 
 [Previous](28-close-gap.md) · [Next](30-space-for-ramp.md) · [Course contents](index.md) · [Office conversation 227](../../../videos/scripts/meet-umicom/227-select-picture.md)
+
+-->

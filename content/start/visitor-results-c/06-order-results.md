@@ -29,11 +29,15 @@ The %s conversion starts at the supplied address and continues until the string 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_positions/step-6.svg)
 
+**What changes when I add a star in front of found?**
+
+The star reads one character at the address. Pair that character with the character conversion. For the string conversion, pass the address so printing can continue to the end of the string.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("From here: %s\n", found);` in `text_positions.c`.
-3. Predict the result of this experiment. Replace the second printf conversion with %c and its argument with \*found. Run it again.
+3. Replace the second printf conversion with %c and its argument with \*found. Run it again.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -157,4 +161,8 @@ Find `<= 0` in the loop. The equality part is what lets us stop at the earlier A
 
 [Previous](05-same-spelling.md) · [Next](07-check-rows.md) · [Course contents](index.md) · [Office conversation 618](../../videos/scripts/meet-umicom/618-order-results.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Replace the second printf conversion with %c and its argument with \*found. Run it again.
 -->

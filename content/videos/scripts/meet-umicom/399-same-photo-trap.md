@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/399-same-photo-trap.md
 
 PURPOSE:
-Stage the office conversation “Is the same photograph enough?”
+Demonstrate the lesson with both-on-one-line.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Could two lines accidentally give one answer?
+
+**Episode 399** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Predict four results
+
+*Adam and Sammy look at `both-on-one-line.c` on the office monitor.*
+
+**Adam** “We've fixed the word boundaries. How can we check that finding one word in the first message doesn't help the next message pass?”
+
+**Sammy** “Draw one column for the prompt and one for the result. Check three average, numbers three, age is and is average. Both complete words must occur in a single message. Their order can change.”
+
+## 0:25–1:15 · Keep the flags local
+
+*Show [Keep the flags local](../../../assets/illustrations/c-workshop/score-series/prompt-words-07-trace.svg) on @image1. Circle three and average on different lines.*
+
+**Adam** “The first request should fail twice. The second should match the prompt even though the words are the other way round.”
+
+**Sammy** “Every call to contains_both starts with two zero flags. It reads a complete word, compares it with both requested words and remembers successful comparisons. At the end both flags must be set in this call.”
+
+**Adam** “Those last two searches both contain is. How does changing the other word affect the result?”
+
+## 1:15–2:20 · Read prompt then result
+
+*Show [Read prompt then result](../../../assets/illustrations/c-workshop/score-series/prompt-words-07-result.svg) on @image1. Compare the last two rows one word at a time.*
+
+**Sammy** “Point to the letters a, g and e in the result. Now move left until you reach the beginning of that word. What spelling does the scanner give us?”
+
+**Adam** “It gives us average. That's why age fails and is average works.”
+
+**Sammy** “Try three Enter. The first column should be one and the second zero. If age is succeeds, check whether you compared whole words or matched the last three letters of average.”
+
+[Follow the written steps](../../../start/computer-to-c/two-words/07-same-photo-trap.md) · [Previous episode](398-first-word-box.md) · [Next episode](400-find-the-sign.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Is the same photograph enough?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Is the same photograph enough?
 
 **Episode 399** · Target 2:09 · Umicom office
@@ -88,3 +131,5 @@ Load [pair-same-photo-trap-result.png](../../../assets/illustrations/office-vide
 **Sammy.** Please do. I don’t fancy having this conversation again when we get downstairs.
 
 [Work through the example](../../../start/computer-to-c/two-words/07-same-photo-trap.md) · [Previous episode](398-first-word-box.md) · [Next episode](400-find-the-sign.md) · [Opening series](index.md)
+
+-->

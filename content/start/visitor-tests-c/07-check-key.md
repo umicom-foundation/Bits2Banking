@@ -29,11 +29,15 @@ Each check is evaluated before the print call. An earlier failure cannot prevent
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_mean/step-7.svg)
 
+**Will a failure in the first check stop the other checks?**
+
+The three results are calculated in separate statements. Each gets its own chance to run. Read all three printed values before looking at the combined status.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Three %d, one %d, empty %d\n", three, one, empty);` in `check_mean.c`.
-3. Predict the result of this experiment. Change the first expected numerator and the single-value expectation. Leave the final expectation alone.
+3. Change the first expected numerator and the single-value expectation. Leave the final expectation alone.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -133,4 +137,8 @@ Now imagine changing Dana’s reference on the right to `R-0780`. That leaves on
 
 [Previous](06-check-spelling-first.md) · [Next](08-check-suite.md) · [Course contents](index.md) · [Office conversation 779](../../videos/scripts/meet-umicom/779-check-key.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change the first expected numerator and the single-value expectation. Leave the final expectation alone.
 -->

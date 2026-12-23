@@ -37,21 +37,25 @@ MIT
     if (end == argv[1] || *end != '\0') {
 ~~~
 
-**Sammy** “The number 1 selects the middle value, 73.”
+**Adam** “Does a leading zero change which element we select?”
+
+**Sammy** “Read the final argument of the conversion call. It specifies decimal notation. The two digits zero and one represent one, so you look at the second element.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Supply 01 as the index. Identify the selected score.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the exact command line visible. Trace the argument through conversion and bounds checks before highlighting any array element.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Leading zeroes do not change the base. The score is 73.”
 
-**Sammy** “Here’s a question for the next step. How do we tell zero from a failed conversion?”
+*Next question on @image1 · How do we tell zero from a failed conversion?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/02-key-reply.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-confirm-c/02-key-reply.md) on screen.*
+
+[Work through the example](../../../start/visitor-confirm-c/02-key-reply.md) · [Previous episode](749-morning-slip.md) · [Next episode](751-count-reply.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Do I have to change the program for every calle
 
 [Work through the example](../../../start/visitor-confirm-c/02-key-reply.md) · [Previous episode](749-morning-slip.md) · [Next episode](751-count-reply.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The number 1 selects the middle value, 73.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/02-key-reply.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do we tell zero from a failed conversion?”
 -->

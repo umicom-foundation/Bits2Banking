@@ -29,16 +29,28 @@ The comparisons reject a number below zero or above one hundred. The endpoints t
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-13.svg)
 
+**Where does the condition reject a hundred?**
+
+Read each comparison aloud. A hundred is neither less than zero nor greater than a hundred. The branch rejects values outside the interval. Equality at either end is allowed.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `value < 0 || value > 100) {` in `read_scores.c`.
-3. Predict the result of this experiment. Try -1, 0, 101 and 100 in that order.
+3. Try -1, 0, 101 and 100 in that order.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
 
 Only zero and one hundred use positions. The program still needs one more score.
+
+**How many actual scores have we entered after those four attempts?**
+
+Keep the two accepted values in their original order. After the four attempts the program still needs a third score, so it prompts you again.
+
+~~~text
+Input     -1    0    101    100       Accepted     0    100
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 569](../../videos/scripts/meet-umicom/569-answer-checks.md)
 
@@ -165,4 +177,8 @@ On a separate practice copy, change the fourth expected answer from `"X"` to `"Y
 
 [Previous](12-revise-badge.md) · [Next](14-copies-left.md) · [Course contents](index.md) · [Office conversation 569](../../videos/scripts/meet-umicom/569-answer-checks.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Try -1, 0, 101 and 100 in that order.
 -->

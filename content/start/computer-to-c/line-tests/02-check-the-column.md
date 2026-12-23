@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/line-tests/02-check-the-column.md
 
 PURPOSE:
-Catch an answer that names a real change but points to the wrong position.
+Check the exact position of the changed letter instead of accepting any difference.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,76 @@ LICENCE:
 MIT
 -->
 
+# Check the exact byte column
+
+**Would the test notice a wrong position?**
+
+## 1. Mark the letter on paper
+
+Start at the digit 4 in `43. Nested loops`. Number the bytes from one. The digits, full stop and first space take four positions. `Nested` takes six more. Count the following space before marking the first `l`.
+
+![Count the prefix. Next letter   column                 12](../../../assets/illustrations/c-workshop/score-series/reader-check-02-trace.svg)
+
+## 2. Read `check-loop-column.c`
+
+Save these supporting files in the same folder. [outline-column.h](../../../labs/native/score-series/outline-column.h) and [outline-column.c](../../../labs/native/score-series/outline-column.c)
+
+Save [check-loop-column.c](../../../labs/native/score-series/check-loop-column.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "outline-column.h"
+#include <stdio.h>
+
+int main(void)
+{
+    size_t expected = 12;
+    size_t actual = changed_column("43. Nested loops", "43. Nested Loops");
+    printf("Expected %zu  Actual %zu\n", expected, actual);
+    return actual != expected;
+}
+```
+
+The expected column comes from the count on paper. The actual column comes from the function. Keeping the two calculations independent helps expose a mistake in the implementation. A wrong nonzero answer could pass the previous check.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `check-loop-column.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra check-loop-column.c outline-column.c -o check-loop-column.exe
+.\check-loop-column.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra check-loop-column.c outline-column.c -o check-loop-column
+./check-loop-column
+echo $?
+```
+
+**Expected result**
+
+![Compare the two numbers. Expected 12  Actual 12](../../../assets/illustrations/c-workshop/score-series/reader-check-02-result.svg)
+
+The program returns zero when the two numbers agree. The spaces count as bytes too.
+
+**Try it yourself.** Change only `expected` to 11 and rebuild. The first number should change while the second stays at 12. Check for status 1. Restore the expected value to 12.
+
+[Practice guide](../../../simple-steps/add-a-proof-check.md) · [File and compiler reference](../../../wiki/line-tests.md)
+
+[Previous](01-expected-change.md) · [Episode 530](../../../videos/scripts/meet-umicom/530-check-the-column.md) · [Next](03-blank-against-empty.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Catch an answer that names a real change but points to the wrong position.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Check the column as well as the reply
 
 On the proof, draw a box round the i in Lift. How far along the line did you have to move? A program that returns the right kind of answer can still send someone to the wrong place.
@@ -96,3 +166,5 @@ PASS
 Set `wanted` to 4 in a practice copy and compile again. You should see both numbers and `FAIL`. Is 4 the array index or the printed column?
 
 [Previous](01-expected-change.md) · [Next](03-blank-against-empty.md) · [Course contents](index.md) · [Office conversation 530](../../../videos/scripts/meet-umicom/530-check-the-column.md)
+
+-->

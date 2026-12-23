@@ -29,11 +29,15 @@ For one small integer, success means one assignment. The address of n tells the 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/scan_stream/step-4.svg)
 
+**Is one the value of the score?**
+
+The return value counts successful assignments. The score goes into the integer whose address we passed. Check for one assignment before reading that integer.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `while ((rc = fscanf(in, "%d", &n)) == 1) {` in `scan_stream.c`.
-3. Predict the result of this experiment. Replace 73 with a question mark in the string. Keep the other fields.
+3. Replace 73 with a question mark in the string. Keep the other fields.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -132,4 +136,8 @@ A message that names a field tells you where to look. It doesn't give you the ri
 
 [Previous](03-end-between.md) · [Next](05-two-line-numbers.md) · [Course contents](index.md) · [Office conversation 728](../../videos/scripts/meet-umicom/728-absent-count.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Replace 73 with a question mark in the string. Keep the other fields.
 -->

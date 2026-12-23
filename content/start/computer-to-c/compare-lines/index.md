@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/compare-lines/index.md
 
 PURPOSE:
-Find the first changed line in two copies of a photo list.
+Teach line comparison exercises in C with worked examples and annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,79 @@ LICENCE:
 MIT
 -->
 
+# Compare two text files line by line in C
+
+Open an entry from the [C course outline](../caption-tests/index.md). A lesson number identifies a topic. A line number tells you where to find it in a file. Here you will use both to locate a changed title.
+
+**Start here** · [Prepare the line comparison exercises](00-files.md) · [Compare two complete lines](01-which-line.md)
+
+## Lessons and practice
+
+### Read a complete line
+
+Compare two strings, open the inputs and see what happens when a line is longer than the buffer.
+
+| Lesson | Video script |
+| --- | --- |
+| [01. Compare two complete lines](01-which-line.md) | [Episode 501](../../../videos/scripts/meet-umicom/501-which-line.md) |
+| [02. Open two files for reading](02-open-the-pair.md) | [Episode 502](../../../videos/scripts/meet-umicom/502-open-the-pair.md) |
+| [03. Read the first line with fgets](03-read-the-heading.md) | [Episode 503](../../../videos/scripts/meet-umicom/503-read-the-heading.md) |
+| [04. Read a line in two pieces](04-half-a-heading.md) | [Episode 504](../../../videos/scripts/meet-umicom/504-half-a-heading.md) |
+| [05. Count complete lines](05-count-whole-lines.md) | [Episode 505](../../../videos/scripts/meet-umicom/505-count-whole-lines.md) |
+
+
+
+### Read the files together
+
+Keep both results, handle a shorter file and distinguish an empty line from the end.
+
+| Lesson | Video script |
+| --- | --- |
+| [06. Read a pair of lines](06-read-in-pairs.md) | [Episode 506](../../../videos/scripts/meet-umicom/506-read-in-pairs.md) |
+| [07. Stop at the first changed line](07-first-changed-line.md) | [Episode 507](../../../videos/scripts/meet-umicom/507-first-changed-line.md) |
+| [08. Find the shorter file](08-a-shorter-copy.md) | [Episode 508](../../../videos/scripts/meet-umicom/508-a-shorter-copy.md) |
+| [09. Distinguish a blank line from the end](09-an-empty-line.md) | [Episode 509](../../../videos/scripts/meet-umicom/509-an-empty-line.md) |
+| [10. Check both read results](10-paired-read-results.md) | [Episode 510](../../../videos/scripts/meet-umicom/510-paired-read-results.md) |
+
+
+
+### Identify the first different byte
+
+Number the columns, show an extra space and check where a shorter string ends.
+
+| Lesson | Video script |
+| --- | --- |
+| [11. Find the first different byte](11-point-to-the-column.md) | [Episode 511](../../../videos/scripts/meet-umicom/511-point-to-the-column.md) |
+| [12. Make an extra space visible](12-a-space-apart.md) | [Episode 512](../../../videos/scripts/meet-umicom/512-a-space-apart.md) |
+| [13. Show where a shorter line ends](13-a-line-ends.md) | [Episode 513](../../../videos/scripts/meet-umicom/513-a-line-ends.md) |
+
+
+
+### Report what changed
+
+Trace an inserted line, diagnose a rejected read and compare two paths from the terminal.
+
+| Lesson | Video script |
+| --- | --- |
+| [14. Trace a shift after a blank line](14-out-of-step.md) | [Episode 514](../../../videos/scripts/meet-umicom/514-out-of-step.md) |
+| [15. Locate a line that exceeds the limit](15-which-input.md) | [Episode 515](../../../videos/scripts/meet-umicom/515-which-input.md) |
+| [16. Compare two files from the terminal](16-compare-lines.md) | [Episode 516](../../../videos/scripts/meet-umicom/516-compare-lines.md) |
+
+[Locate the first difference between two copies](../../../simple-steps/compare-two-copies.md)
+
+## Check your understanding
+
+If you insert an empty line, how many later pairs will still agree at the same line number?
+
+[File and compiler reference](../../../wiki/compare-lines.md) · [Continue with long lines](../long-lines/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Find the first changed line in two copies of a photo list.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Comparing files line by line in C
 
 “Which line do you want me to change?” asks the printer. Islam has the number on the back of the photograph. The printer has a list of captions. They need two different numbers.
@@ -76,3 +149,5 @@ Follow a shortened caption and a missing row. Put both filenames on the command 
 ## What if a caption is longer than sixteen characters?
 
 [Comparing long lines in C](../long-lines/index.md).
+
+-->

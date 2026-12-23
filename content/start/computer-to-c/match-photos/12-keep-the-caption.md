@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/match-photos/12-keep-the-caption.md
 
 PURPOSE:
-Copy the result before releasing the album.
+Compare a saved structure with a pointer to a row after the list changes.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,79 @@ LICENCE:
 MIT
 -->
 
+# Compare a copy with a pointer to a row
+
+**Why did only one of the printed titles change?**
+
+## 1. Trace the two assignments
+
+Start with a working copy of the outline. Draw one box for its first row and another for `saved`. Draw an arrow from `view` to the first box. Which box changes when the second row replaces the first?
+
+![Follow the address. view       still points to the first row](../../../assets/illustrations/c-workshop/score-series/outline-key-12-trace.svg)
+
+## 2. Read `copy-topic.c`
+
+Save these supporting files in the same folder. [topic-list.h](../../../labs/native/score-series/topic-list.h) and [topic-list.c](../../../labs/native/score-series/topic-list.c)
+
+Save [copy-topic.c](../../../labs/native/score-series/copy-topic.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "topic-list.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct topics list = outline;
+    const struct topic *view = &list.rows[0];
+    struct topic saved = *view;
+    list.rows[0] = list.rows[1];
+    printf("Saved %d. %s\n", saved.number, saved.title);
+    printf("View  %d. %s\n", view->number, view->title);
+    return 0;
+}
+```
+
+Assigning a structure copies its members, including the character array inside it. The pointer still refers to the first position of the working list. Replacing the contents of that position affects what we read through the pointer.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `copy-topic.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra copy-topic.c topic-list.c -o copy-topic.exe
+.\copy-topic.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra copy-topic.c topic-list.c -o copy-topic
+./copy-topic
+echo $?
+```
+
+**Expected result**
+
+![Compare the two titles. View  42. The for Loop](../../../assets/illustrations/c-workshop/score-series/outline-key-12-result.svg)
+
+The saved entry remains 41. The pointer reads 42 at the same address where the first entry used to be.
+
+**Try it yourself.** Use the entry at index two as the replacement. Predict both printed numbers. The saved copy should still say 41. Check that the pointer now leads to 43. Leave the original outline unchanged.
+
+[Practice guide](../../../simple-steps/match-the-sleeves.md) · [File and compiler reference](../../../wiki/match-photos.md)
+
+[Previous](11-ask-for-a-print.md) · [Episode 472](../../../videos/scripts/meet-umicom/472-keep-the-caption.md) · [Next](13-trace-the-print.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Copy the result before releasing the album.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Keep the page and caption together
 
 The phone rings. Someone needs the page for photo 44. You find the caption and close the guide. How much information will you need when you call back?
@@ -90,3 +163,5 @@ Photo 44  Page 5  Lift lobby
 Change the request to 55. Look at line 8 in the file. Check that your program gives page 7 and the caption East entry. Then try 99. Why must the program leave the note alone in that case?
 
 [Previous](11-ask-for-a-print.md) · [Next](13-trace-the-print.md) · [Course contents](index.md) · [Office conversation 472](../../../videos/scripts/meet-umicom/472-keep-the-caption.md)
+
+-->

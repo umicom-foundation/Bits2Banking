@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/237-every-lift.md
 
 PURPOSE:
-Stage the office conversation “Why did you only send me one photograph?”
+Show how to find every call with the same name with find-output.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did the search miss the line that prints the average?
+
+**Episode 237** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read the loop to the end
+
+*Islam and Sammy look at `find-output.c` on the office monitor.*
+
+**Islam** “Sammy, I looked for printf and found the line that asks for the numbers. I actually wanted the line that prints the average. Why did the search stop?”
+
+**Sammy** “Let's trace it. Run the program with printf after the filename. We take that word and compare it with the first name in the original list. What do you get?”
+
+## 0:25–1:15 · Trace the direct search
+
+*Show [Trace the direct search](../../../assets/illustrations/c-workshop/score-series/grow-41-trace.svg) on @image1. Pause after the first match and follow the loop into the third row.*
+
+**Islam** “They're the same. I printed the call number and put a return straight afterwards. Oh, I've finished the whole program at that point, haven't I?”
+
+**Sammy** “You have. For this search we want to carry on. Print the number, add one to the count and let the loop go round again. Which name comes next?”
+
+**Islam** “It's scanf. We don't want it, but we still need to go round once more. That's where we find the second printf.”
+
+## 1:15–2:20 · Check both matches
+
+*Show [Check both matches](../../../assets/illustrations/c-workshop/score-series/grow-41-result.svg) on @image1. Read the two call numbers and their total.*
+
+**Sammy** “Exactly. Now look at the placement of the last printf in the search program itself. Why have I put the total down there?”
+
+**Islam** “It's outside the loop. Now I'll get one total after we've looked at everything. If the name isn't there at all, will it still print something?”
+
+**Sammy** “Try puts as your search word. We've got no call to puts in the three entries. You should see a count of zero. Compare that with the result for scanf.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/41-every-lift.md) · [Previous episode](236-desk-index.md) · [Next episode](238-neighbouring-slips.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did you only send me one photograph?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did you only send me one photograph?
 
 **Episode 237** · Target 2:09 · Umicom office
@@ -92,3 +135,5 @@ Load [album-every-lift-result.png](../../../assets/illustrations/office-video/al
 **Sammy.** Try it. Leave the file exactly as it is and change that one letter in the question. I think the answer might surprise you.
 
 [Work through the example](../../../start/computer-to-c/growing/41-every-lift.md) · [Previous episode](236-desk-index.md) · [Next episode](238-neighbouring-slips.md) · [Opening series](index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/542-front-agreement.md
 
 PURPOSE:
-Stage the office conversation “How much of the old walk can we keep at the start?”
+Demonstrate the lesson with outline-front.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where do the two outlines first disagree?
+
+**Episode 542** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Mark the matching rows
+
+*Adam and Sammy look at `outline-front.c` on the office monitor.*
+
+**Adam** “I've marked the first two rows. Is it safe to say the next row is the one we should leave out?”
+
+**Sammy** “It's the first place to investigate. We still have to check the rest of the numbers. Let's work out exactly what we know so far. Where does our counter start?”
+
+## 0:25–1:15 · Keep a running count
+
+*Show [Keep a running count](../../../assets/illustrations/c-workshop/score-series/extra-row-02-trace.svg) on @image1. Point to the bounds checks before either array access.*
+
+**Adam** “At zero. The first pair agrees, so it goes to one. The next pair agrees and it goes to two. The next numbers are different.”
+
+**Sammy** “Good. Two tells us how many rows agreed at the beginning. It also gives us the index where the comparison stopped. If you were showing that position to someone reading the file, what row would you point at?”
+
+**Adam** “Row three. Why did we have to check both lengths again before we printed the two numbers?”
+
+## 1:15–2:20 · Read the next pair
+
+*Show [Read the next pair](../../../assets/illustrations/c-workshop/score-series/extra-row-02-result.svg) on @image1. Show index two beside row three.*
+
+**Sammy** “Try moving the extra lesson to the very end. Now we can match all three entries of the shorter list. What happens when we try to find the next pair?”
+
+**Adam** “There's a fourth number on the right, but there's nothing at index three on the left. We'd be looking outside the array.”
+
+**Sammy** “Exactly. We can safely report the number of matches. We only print the next pair if both numbers are there. Keep that example in mind when we start working backwards.”
+
+[Follow the written steps](../../../start/computer-to-c/align-lines/02-front-agreement.md) · [Previous episode](541-one-extra-stop.md) · [Next episode](543-back-agreement.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How much of the old walk can we keep at the start?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How much of the old walk can we keep at the start?
 
 **Episode 542** · Target 2:11 · Umicom office
@@ -90,3 +133,5 @@ Load [walk-front-agreement-result.png](../../../assets/illustrations/office-vide
 **Sammy.** Then I think we’d better have a look from the other end.
 
 [Work through the example](../../../start/computer-to-c/align-lines/02-front-agreement.md) · [Previous episode](541-one-extra-stop.md) · [Next episode](543-back-agreement.md) · [Opening series](index.md)
+
+-->

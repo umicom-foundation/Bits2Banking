@@ -37,21 +37,25 @@ MIT
         }
 ~~~
 
-**Sammy** “Each group gives one assignment. The next attempt reaches the end of the stream.”
+**Adam** “If the first read fails, will we count it as an attempt?”
+
+**Sammy** “We’re counting successful conversions. The condition runs before the body, so the increment can happen only when the call has assigned a new integer.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use an empty string as the input. Predict how many times the body runs.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the unread part of the stream. Display the conversion result separately from the value assigned, and count only successful assignments.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The first read reaches the end. The program reports zero scores.”
 
-**Sammy** “Here’s a question for the next step. Can I just retry the failed conversion?”
+*Next question on @image1 · Can I just retry the failed conversion?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/05-two-line-numbers.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-register-c/05-two-line-numbers.md) on screen.*
+
+[Work through the example](../../../start/visitor-register-c/05-two-line-numbers.md) · [Previous episode](728-absent-count.md) · [Next episode](730-file-reference.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Why give me two line numbers for one mistake?�
 
 [Work through the example](../../../start/visitor-register-c/05-two-line-numbers.md) · [Previous episode](728-absent-count.md) · [Next episode](730-file-reference.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Each group gives one assignment. The next attempt reaches the end of the stream.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/05-two-line-numbers.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can I just retry the failed conversion?”
 -->

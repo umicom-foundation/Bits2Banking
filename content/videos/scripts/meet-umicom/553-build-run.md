@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/553-build-run.md
 
 PURPOSE:
-Stage the office conversation “I saved the new greeting. Why am I seeing the old one?”
+Demonstrate Compile and run Hello, World! with the same commands and screen details as the written steps.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,56 @@ LICENCE:
 MIT
 -->
 
+# I saved hello.c. Why hasn’t the output changed?
+
+**Episode 553** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Start with the command
+
+**Adam** “Sammy, I’ve changed the punctuation in hello dot c. I’ve checked the saved file. How come the program still prints an exclamation mark?”
+
+**Sammy** “Show me the last command you ran. Look at the end of the filename. Does it end in dot c or dot exe?”
+
+## 0:25–1:15 · Identify the file Windows runs
+
+*Show [The first successful build](../../../assets/illustrations/first-programs/compiled-hello.png) on @image1. Show the input and output filenames. Run the program and pause on the exclamation mark.*
+
+**Adam** “Dot exe. I thought that was just how you started the C file.”
+
+**Sammy** “Let’s look at the command that made it. Here’s hello dot c, the file GCC reads. Over here, after the hyphen and the letter o, is the name of the program GCC creates. You made that program while the greeting still had an exclamation mark.”
+
+~~~powershell
+gcc -std=c17 -Wall -Wextra .\hello.c -o .\hello.exe
+~~~
+
+## 1:15–2:20 · Keep both builds
+
+*Show [Two programs built from hello.c](../../../assets/illustrations/first-programs/two-hello-programs.svg) on @image1. Run each successful build once. Freeze the two output lines together.*
+
+**Adam** “Can we keep that one and make another one with the full stop?”
+
+**Sammy** “Yes. Check the saved line first. There’s the full stop. Bring back the compiler command and change only the output name. Make sure that name is free. Check that GCC finished successfully before running the new program.”
+
+~~~powershell
+gcc -std=c17 -Wall -Wextra .\hello.c -o .\hello-period.exe
+$LASTEXITCODE
+~~~
+
+**Adam** “That’s zero. I’ll run hello dot exe first. Exclamation mark. Now hello hyphen period dot exe. Full stop. So I can still run either version?”
+
+**Sammy** “Exactly. Both came from the same source file, at different times. When you next see an old result, check the saved line, then compare the name after the o with the name you’re actually running.”
+
+[Work through the example](../../../start/first-workspace/05-build-run.md) · [Previous episode](552-save-hello.md) · [Next episode](554-compiler-messages.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “I saved the new greeting. Why am I seeing the old one?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # I saved the new greeting. Why am I seeing the old one?
 
 **Episode 553** · Target 2:08 · Umicom office
@@ -80,3 +130,5 @@ MIT
 **Sammy.** I’ll leave the next change to you.
 
 [Work through the example](../../../start/first-workspace/05-build-run.md) · [Previous episode](552-save-hello.md) · [Next episode](554-compiler-messages.md) · [Opening series](index.md)
+
+-->

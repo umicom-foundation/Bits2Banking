@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/410-calendar-cases.md
 
 PURPOSE:
-Stage the office conversation “How would we catch a mistake that only happens in February?”
+Demonstrate the lesson with verify-calendar.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can I check the reader without typing every date again?
+
+**Episode 410** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Make an answer column
+
+*Adam and Sammy look at `verify-calendar.c` on the office monitor.*
+
+**Adam** “I've tried a leap day and it works. If I change the reader tomorrow, how can I check all those other dates again?”
+
+**Sammy** “Write down the six inputs from the program. Put a one beside each date you expect to accept and a zero beside the rest. Decide those answers from the calendar before reading the function.”
+
+## 0:25–1:15 · Predict the reader response
+
+*Show [Predict the reader response](../../../assets/illustrations/c-workshop/score-series/calendar-10-trace.svg) on @image1. Ask what changes between the two leap-day requests.*
+
+**Adam** “I accepted the first two. February the twenty-ninth is fine in 2024 but I crossed it out in 2025. I also rejected the zero month.”
+
+**Sammy** “Each structure pairs a string with an expected result. The loop calls parse_day once for each row and prints the input only when the two answers differ. The counter records how many cases need attention.”
+
+**Adam** “Why is the screen so short? I was expecting a line for every date we checked.”
+
+## 1:15–2:20 · Read the failure count
+
+*Show [Read the failure count](../../../assets/illustrations/c-workshop/score-series/calendar-10-result.svg) on @image1. Explain why none of the six dates is printed.*
+
+**Sammy** “Look at the condition immediately above the print call. When the expected answer matches the actual one there's nothing to report for that row. What does the final zero tell us?”
+
+**Adam** “All six checks agreed. It doesn't tell us that every possible input has been covered.”
+
+**Sammy** “Change the expected value for 2025-02-29 to one. The program should print that date and report one failure. Restore the zero after checking that the test can actually report a disagreement.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/10-calendar-cases.md) · [Previous episode](409-keep-the-good-date.md) · [Next episode](411-which-print-first.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How would we catch a mistake that only happens in February?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How would we catch a mistake that only happens in February?
 
 **Episode 410** · Target 2:08 · Umicom office
@@ -88,3 +131,5 @@ Load [date-calendar-cases-result.png](../../../assets/illustrations/office-video
 **Adam.** Good. I’ve just thought of another one for you. What happens on the last day of the year?
 
 [Work through the example](../../../start/computer-to-c/photo-dates/10-calendar-cases.md) · [Previous episode](409-keep-the-good-date.md) · [Next episode](411-which-print-first.md) · [Opening series](index.md)
+
+-->

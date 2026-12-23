@@ -29,11 +29,15 @@ With seven items the final position is six. Testing i + 1 \< n rejects that posi
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/last_item/step-3.svg)
 
+**Why does adding one make the loop stop a step earlier?**
+
+On the last valid pass the index is one less than the length. Add one before comparing and those two numbers become equal. A strict less-than comparison now fails.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `for (size_t i = 0; i < n; ++i) {` in `last_item.c`.
-3. Predict the result of this experiment. Compare 6 + 1 \< 7 and 6 \< 7 on paper.
+3. Compare 6 + 1 \< 7 and 6 \< 7 on paper.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -119,4 +123,8 @@ In this trace change `copies` to 4, then rebuild and run. Expect 1 on all three 
 
 [Previous](02-five-neighbours.md) · [Next](04-five-included.md) · [Course contents](index.md) · [Office conversation 799](../../videos/scripts/meet-umicom/799-trace-five.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Compare 6 + 1 \< 7 and 6 \< 7 on paper.
 -->

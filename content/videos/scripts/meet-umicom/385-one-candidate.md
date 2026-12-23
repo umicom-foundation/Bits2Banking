@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/385-one-candidate.md
 
 PURPOSE:
-Stage the office conversation “There’s only one answer. Shall I open it?”
+Demonstrate the lesson with unique-choice.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# When is it safe to skip the menu?
+
+**Episode 385** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · List the possible counts
+
+*Sara and Sammy look at `unique-choice.c` on the office monitor.*
+
+**Sara** “If there's only one answer, do I have to select row one every time? I'd like to go straight to the line when there's no other choice.”
+
+**Sammy** “Use the two names prompt and printf. Try the prefixes av, pr and pro on paper. This time write down the action you want the program to take beside each count.”
+
+## 0:25–1:15 · Choose an action
+
+*Show [Choose an action](../../../assets/illustrations/c-workshop/score-series/fragment-33-trace.svg) on @image1. Ask for a decision before displaying each action.*
+
+**Sara** “For av I'd show a message. For pr I'd ask which name. For pro I know there's only prompt, so I can show line six straight away.”
+
+**Sammy** “A switch on the result count separates three cases. With zero results there's nothing to open. With one result we can use the first item. The default branch covers every count above one and asks us to choose.”
+
+**Sara** “Could we just check whether the first item exists? That would be a shorter condition.”
+
+## 1:15–2:20 · Read the three branches
+
+*Show [Read the three branches](../../../assets/illustrations/c-workshop/score-series/fragment-33-result.svg) on @image1. Compare the single match with the two-name request.*
+
+**Sammy** “Think about the middle request. Both names start with those two letters. Does the first result exist? And would its existence tell you that there isn't another one?”
+
+**Sara** “It exists, but so does the second one. Checking the count tells me whether I have a choice to make.”
+
+**Sammy** “Add pri to the requests. It should select line eleven. Now shorten it to p. If the program still opens a line, check where the switch reads the current result count.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/33-one-candidate.md) · [Previous episode](384-only-this-guide.md) · [Next episode](386-request-mark.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “There’s only one answer. Shall I open it?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # There’s only one answer. Shall I open it?
 
 **Episode 385** · Target 2:11 · Umicom office
@@ -90,3 +133,5 @@ Load [find-one-candidate-result.png](../../../assets/illustrations/office-video/
 **Islam.** I’ll know as soon as I see the door.
 
 [Work through the example](../../../start/computer-to-c/partial-names/33-one-candidate.md) · [Previous episode](384-only-this-guide.md) · [Next episode](386-request-mark.md) · [Opening series](index.md)
+
+-->

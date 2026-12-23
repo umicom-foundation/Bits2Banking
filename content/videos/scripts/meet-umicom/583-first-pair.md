@@ -37,21 +37,25 @@ MIT
     char text[16];
 ~~~
 
-**Sammy** “A nonzero exit can mean a line failed the newline check.”
+**Sara** “Why go back to the beginning if the file is already open?”
+
+**Sammy** “Writing left the position at the end of the data. A successful seek moves it back and lets us change from writing to reading on the same stream. Now the next read starts at H.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the first character after the seek.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the temporary stream above the text array. Mark the current stream position and the terminator in the array separately.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The first read starts with H.”
 
-**Sammy** “Here’s a question for the next step. How long can a complete line be?”
+*Next question on @image1 · How long can a complete line be?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/03-first-pair.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-files-c/03-first-pair.md) on screen.*
+
+[Work through the example](../../../start/visitor-files-c/03-first-pair.md) · [Previous episode](582-number-list.md) · [Next episode](584-file-queue.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “How does the program know where the next name s
 
 [Work through the example](../../../start/visitor-files-c/03-first-pair.md) · [Previous episode](582-number-list.md) · [Next episode](584-file-queue.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A nonzero exit can mean a line failed the newline check.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/03-first-pair.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How long can a complete line be?”
 -->

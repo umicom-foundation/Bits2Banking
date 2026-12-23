@@ -37,21 +37,25 @@ MIT
     if (a->score < b->score) return -1;
 ~~~
 
-**Sammy** “Read the bottom row from left to right. It should be 2, 0, 1.”
+**Adam** “How do we know what kind of pointer to use here?”
+
+**Sammy** “Go back to the array passed to the sort. Each argument points to one element of that array. Our local pointer type lets us read the members of that element without changing them.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Read a-\>score aloud as the score in the row pointed to by a. Compare 33 with 72.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep each score beside its original index when moving the rows. Show the saved index and the current position in different columns.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The first comparison returns a negative result.”
 
-**Sammy** “Here’s a question for the next step. What does a positive result mean?”
+*Next question on @image1 · What does a positive result mean?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/05-find-after-move.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-reference-c/05-find-after-move.md) on screen.*
+
+[Work through the example](../../../start/visitor-reference-c/05-find-after-move.md) · [Previous episode](720-ref-lookup.md) · [Next episode](722-repeated-ref.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Did the order move or did the quantity change?�
 
 [Work through the example](../../../start/visitor-reference-c/05-find-after-move.md) · [Previous episode](720-ref-lookup.md) · [Next episode](722-repeated-ref.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Read the bottom row from left to right. It should be 2, 0, 1.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/05-find-after-move.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does a positive result mean?”
 -->

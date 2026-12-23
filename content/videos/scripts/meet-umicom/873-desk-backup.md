@@ -55,13 +55,15 @@ MIT
 
 ![PowerShell shows .\score.exe 101 and the output Supply one score from 0 to 100.](../../../assets/illustrations/c-arguments/score-second.png)
 
+*Hold the upper limit beside the value from each run. Mark the comparison that changes its answer.*
+
 **Sara.** I’ve noticed there’s a zero in the return statement when something goes wrong. What if my score really is zero?
 
 **Sammy.** Look at the two ways this function gives us information. The return value tells us whether the check succeeded. The actual score goes into the variable whose address we passed to the function.
 
 **Sara.** So a valid score of zero gives me a one for success, with zero stored as the score.
 
-**Sammy.** Exactly. Try zero, then try minus one. Check both ends of a range. It’s easy to reject one of the values you meant to allow.
+**Sammy.** Try zero and then minus one. The conversion accepts both integers. Which one gets past the check on the score?
 
 [Work through the example](../../../start/visitor-snapshot-c/05-desk-backup.md) · [Previous episode](872-desk-summary.md) · [Next episode](874-desk-extend.md) · [Opening series](index.md)
 
@@ -138,4 +140,8 @@ Stage the office conversation “Have you actually opened the copy?”
 
 [Work through the example](../../../start/visitor-snapshot-c/05-desk-backup.md) · [Previous episode](872-desk-summary.md) · [Next episode](874-desk-extend.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** Exactly. Try zero, then try minus one. Check both ends of a range. It’s easy to reject one of the values you meant to allow.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/208-measure-room.md
 
 PURPOSE:
-Stage the office conversation “Does sizeof know how many pictures I asked for?”
+Show how to check the number of bytes before multiplying with result-bytes.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does sizeof tell me how many records I asked for?
+
+**Episode 208** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Divide the limit first
+
+*Adam and Sammy look at `result-bytes.c` on the office monitor.*
+
+**Adam** “Sammy, if I write sizeof rows, will that tell me how much memory I asked for when I called malloc?”
+
+**Sammy** “Have a look at the declaration this time. Rows is a pointer. Asking for its size tells you how much space the pointer takes. What do we actually want to measure?”
+
+## 0:25–1:15 · Calculate a safe count
+
+*Show [Calculate a safe count](../../../assets/illustrations/c-workshop/score-series/grow-08-trace.svg) on @image1. Underline the division before showing the multiplication.*
+
+**Adam** “One complete record. Then I can multiply that by four. But you've got a division in your program before the multiplication. What's that for?”
+
+**Sammy** “Let's say I give you the largest number this size type can hold. If you know how many bytes one record takes, how would you find the largest number of whole records that fits within that limit?”
+
+**Adam** “I'd divide the limit by the size of one record. Then I can check the number of records before I multiply anything.”
+
+## 1:15–2:20 · Read one possible result
+
+*Show [Read one possible result](../../../assets/illustrations/c-workshop/score-series/grow-08-result.svg) on @image1. Compare the two sizes and identify the request that was refused.*
+
+**Sammy** “Exactly. Look at this example. If one record takes eight bytes, four take 32. Your computer can tell you the actual size it uses. Now look at the second request.”
+
+**Adam** “You've asked for as many records as the biggest size value. Even two bytes each would be too much. Are we really trying to get all that memory?”
+
+**Sammy** “No. We're only checking the arithmetic. Even when a calculation fits, the computer may not be able to give us the memory. That's why we still check the allocation separately.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/08-measure-room.md) · [Previous episode](207-request-space.md) · [Next episode](209-resize-copy.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Does sizeof know how many pictures I asked for?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Does sizeof know how many pictures I asked for?
 
 **Episode 208** · Target 2:19 · Umicom office
@@ -90,3 +133,5 @@ Load [album-measure-room-result.png](../../../assets/illustrations/office-video/
 **Sammy.** It certainly could.
 
 [Work through the example](../../../start/computer-to-c/growing/08-measure-room.md) · [Previous episode](207-request-space.md) · [Next episode](209-resize-copy.md) · [Opening series](index.md)
+
+-->

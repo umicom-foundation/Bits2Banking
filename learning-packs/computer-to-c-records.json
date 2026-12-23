@@ -5,7 +5,7 @@
   "title": "Reading and validating records in C",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 7,
+  "revision": 9,
   "compatibility": {
     "minimum": [
       0,
@@ -25,7 +25,7 @@
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/index.md",
       "kind": "guide",
-      "sha256": "5284733963ce15e83d87248fcc9fa5c1eef3856474c961eb0a842d82cd428047"
+      "sha256": "dad58cebdb72708a32c12e577c7bcfe45268b8cece4f47e238de0ca4b54da777"
     },
     {
       "id": "resource-b9c057dcb212e616ec4130aa",
@@ -77,147 +77,147 @@
     },
     {
       "id": "resource-37a66655e4baf47a5d441615",
-      "title": "Read one short line at a time",
+      "title": "Read and display one line at a time",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/07-fgets.md",
       "kind": "lesson",
-      "sha256": "952836096993fc0b5c9da015e9a84d8289fa4f0236ba507a3058fb1df0e4ccf0"
+      "sha256": "9ea3005705f0875d6dfbe3c0b635daacea22711a3aa5826e72f7c9ee43498dca"
     },
     {
       "id": "resource-af443b5c8b5af61790c0cde9",
-      "title": "See how one line can arrive in pieces",
+      "title": "Recognise a fragment of a line",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/08-fragments.md",
       "kind": "lesson",
-      "sha256": "146ff15761d41b860f751cea8cd665aa1b083524302afe00ff206e8215db7634"
+      "sha256": "53da842df025d84ad52f71b2c0de6de935e1ba7305c7db2cd0cf4f41089b702e"
     },
     {
       "id": "resource-84b73a603cfbf045612366c5",
-      "title": "Count the last line without an Enter key",
+      "title": "Count a final line without a newline",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/09-ending.md",
       "kind": "lesson",
-      "sha256": "479f8a2cbcb39720792253bdc7f0ccd3526e96e776f3b8a95ffeae36e05c488b"
+      "sha256": "39ae2a5ca4e4747afcbd1d2514e5d73d4b8486093ab502065dcca37387d4f7fb"
     },
     {
       "id": "resource-bf74319942767eaad4fb78cc",
-      "title": "Spot a zero byte inside a line",
+      "title": "Find a zero byte inside a record",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/10-bytes.md",
       "kind": "lesson",
-      "sha256": "731f2445d1e67268b729e1add5ba23c14c1162eb608423a654a11647a265a873"
+      "sha256": "bde8bb512ff8ec7240a632e93fbea05b2ea6e5f20d784707f30b07b80f14da0e"
     },
     {
       "id": "resource-9a28819e0b71aed900c965f6",
-      "title": "Recognise LF and CRLF line endings",
+      "title": "Recognise LF and CRLF endings",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/11-line-break.md",
       "kind": "lesson",
-      "sha256": "c4ec54234428e11cf8b17b87166c1c3b1200684af61dbd990ba175f22c9a5fc7"
+      "sha256": "9c7218d4cd59da31628dd596ef00b259ae9dc87872ba13e59d03f6349f30aad2"
     },
     {
       "id": "resource-7d2b85e9ed50428f9c51c674",
-      "title": "Recover after a line exceeds the buffer",
+      "title": "Resume after a rejected line",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/12-reader.md",
       "kind": "lesson",
-      "sha256": "68fc8d1baa75bd7a444ae1f0b5a4da120aa0d6de3d3d8735978fc2450ae3e3ef"
+      "sha256": "6eb8a7c368740c7dc31fc2d28ebe03dcac183726268080156007350d553fff4c"
     },
     {
       "id": "resource-a534dcbb40c3dec76eab43e8",
-      "title": "Report an error on the right line",
+      "title": "Report the line that needs attention",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/13-report.md",
       "kind": "lesson",
-      "sha256": "6a20f4951f1cc97d71d424df53dbc26d51d4b059d11af76cd02d7eee1094f736"
+      "sha256": "2f861e8078e7834179719f7bf55d2e159ebac9fa64837b3ea97ee98df8531dd5"
     },
     {
       "id": "resource-ca1b1eff1ada20137782d64e",
-      "title": "Keep a separate copy of each picture",
+      "title": "Save a record before reusing a buffer",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/14-store.md",
       "kind": "lesson",
-      "sha256": "7ce2b4448c553f280aabe516744de5abdf396b6881d6aa176e03e0f2c0446b43"
+      "sha256": "c392f389d3f2796145ac9c15499cf5d651fdcd72ba1021cf27690ce039a64797"
     },
     {
       "id": "resource-529bd63d433fe173f7f45e17",
-      "title": "Locate the first occurrence of a repeated ID",
+      "title": "Identify a repeated position",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/15-duplicates.md",
       "kind": "lesson",
-      "sha256": "bdd89b1f891ec764b78a280e96a7a00c738815e8fdc29fa553d560f1c02bf1cb"
+      "sha256": "23dd69d7425fe66f733f7892df441958ba3e0969b2ebc6a204770e244b9d81cc"
     },
     {
       "id": "resource-e24e3fa4fad43a4ae50dbd5a",
-      "title": "Check capacity before storing a record",
+      "title": "Keep track of available array space",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/16-capacity.md",
       "kind": "lesson",
-      "sha256": "a8fc2c1948a956fdff85796de259efaf8ee9af7f35b4a719babe7b6ff41a3ba2"
+      "sha256": "d91f8ed366fbcf6e1c42c1078ec1fd286084f6fcd75ac3bcebe59d82358277d0"
     },
     {
       "id": "resource-01e8f70367a9cd18c29dc802",
-      "title": "Check a pair before updating the display",
+      "title": "Validate the whole set before replacing it",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/17-batch.md",
       "kind": "lesson",
-      "sha256": "262eaf755bcee594937daac86bd6acf1b83e903a0afc26c86f4ff6b06946de39"
+      "sha256": "6b2bd1be6854360d1175b47adcbe2273494ac82fef831289194b033478a0edbb"
     },
     {
       "id": "resource-f366f9e29fa378496088275a",
-      "title": "Load a complete picture sheet",
+      "title": "Read a complete file before calculating the mean",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/18-import.md",
       "kind": "lesson",
-      "sha256": "edc8a876d4ffe6f81052f36c02d8cbbcd18b4693c608808fff43ad7bf63ffc9e"
+      "sha256": "00fd2af30819ac26188ba449b44b92b1673d73d51a519d5ee66dd0e8d5e34ba7"
     },
     {
       "id": "resource-5cef2c9f4276b2bcdaef457b",
-      "title": "Check both sides of a limit",
+      "title": "Check both sides of each limit",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/19-boundaries.md",
       "kind": "lesson",
-      "sha256": "72ebb6c6f74428f8e2a22cd906fc5e3c95163c5891fd8f318048b4fe73239c3e"
+      "sha256": "6e9df2ce7091bea60d1677dff6df66bbb229528e8b278c3f3d511d6cfc3fe62a"
     },
     {
       "id": "resource-e7d6b9956b6e10b720dfcb75",
-      "title": "Check a reader with a temporary file",
+      "title": "Test the reader using a temporary file",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/20-stream-cases.md",
       "kind": "lesson",
-      "sha256": "0f60da3bc2a3efb7ffe97ab20f5ba7ccaf5430fb902445fd969ebbccd876d9f1"
+      "sha256": "b72e1ce2c5315b57fa222bea68d503cd1b57570a1cf4d1e060b6164c8cddf579"
     },
     {
       "id": "resource-ec1caf76f02ef3a544a0958a",
-      "title": "Match pictures after the rows move",
+      "title": "Find a score after the rows move",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/21-find.md",
       "kind": "lesson",
-      "sha256": "bf8ba93f6f1a8e880a8d9e913b39e8c89a3d62132ca079aa76f114811f91a9c7"
+      "sha256": "2d02c90ac5b5fdbba9947e6e4f529c972a51bc322bcbac7a2bda8a5f6bf060df"
     },
     {
       "id": "resource-cd2ab007399f69aa7243d8c9",
-      "title": "Find an edited caption",
+      "title": "Compare matching scores",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/22-diff.md",
       "kind": "lesson",
-      "sha256": "692515eb5d780f95b7cc1a5998317ad906e5807813a0c9f9f4bba69ebd02f6fa"
+      "sha256": "ea882d965a6301a873b53b19ff4de2b04a38920db3b723ba14b86b4cb68647ad"
     },
     {
       "id": "resource-15223fb305b7aa46188ce920",
-      "title": "Find additions and removals",
+      "title": "Find missing and added positions",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/23-delta.md",
       "kind": "lesson",
-      "sha256": "a5bf260299e637245088a08390a4a5a5d964fd773aece75ea4d76705bcfeb95e"
+      "sha256": "73b8525a25c55e46d6436f9944dcfa304984a90bd25a33467591665ee71a2383"
     },
     {
       "id": "resource-1b12a477a38a33f2adf02782",
-      "title": "Compare two files after checking both",
+      "title": "Compare two complete score files",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/24-reconcile.md",
       "kind": "lesson",
-      "sha256": "66fe5587705480409f5c54c6bfa4c1b79c77ab10273dcc5a713a5a5bf75250b3"
+      "sha256": "76c4325ff5d259b1bf02d39381f6e558bc3ee2b92d81ee06fb27684dcefaca1e"
     },
     {
       "id": "resource-cfa50ec676287fddd186c555",
@@ -233,183 +233,183 @@
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/26-compare-breaks.md",
       "kind": "lesson",
-      "sha256": "c8ff2909afa90fe9053d3b51cc485ff0ac0f49550e957868fed32796e0df1f83"
+      "sha256": "470ab8ff2896e34b567599a42e988ef992bd7065ccbf73493ca631790cdac55e"
     },
     {
       "id": "resource-3a92ac770e01141f403f12fd",
-      "title": "Find the earlier line of a duplicate ID",
+      "title": "Locate a repeated position in five languages",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/27-compare-duplicates.md",
       "kind": "lesson",
-      "sha256": "cec8492b5db61be26c1c40c36dcbf5a878079667493f60a23e5e80657fc7267c"
+      "sha256": "d541e639cc83855fe6b428d895e63eab90197f310ef509a4b094ac9ff1a9c358"
     },
     {
       "id": "resource-3b413feaeb0b5c0ed96607f3",
-      "title": "Can the lengths rule out a match?",
+      "title": "Can the record lengths rule out identical text?",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/28-compare-pairs.md",
       "kind": "lesson",
-      "sha256": "a7edc322615dddf718d20de7c209dd0b3f9c84be9ec1eaa9e6d441dfab37d214"
+      "sha256": "11857ca1d89cc60a9713ad4c12683a25b9f3e56510b8a899d461142586627316"
     },
     {
       "id": "resource-0f9ad04183bf03cae755674c",
-      "title": "Start with the column headings",
+      "title": "Check the CSV header",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/29-csv-header.md",
       "kind": "lesson",
-      "sha256": "a24b2833c9711f4cd6c6332fa426cf2708e093c292c99c16d32cbfd3831b66e7"
+      "sha256": "a8a68793d51c5dca9dc85948a16aaed6ff339b2bb2803afdbe71d93f36b84566"
     },
     {
       "id": "resource-4888a182d262a8509c82d936",
-      "title": "Keep the place of an empty field",
+      "title": "Keep empty CSV fields visible",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/30-csv-empty.md",
       "kind": "lesson",
-      "sha256": "ae7b4bc5f619ade24aab25ac4ef04874b071ee9cffa5b7c747b4e7fad09625b1"
+      "sha256": "1873aec151e246a3f1185f9bb7bd84ee7dcec5250cd94ed091d41b60205e9c54"
     },
     {
       "id": "resource-4a91927b26e780e561df0601",
-      "title": "Keep a comma inside a title",
+      "title": "Distinguish a quoted comma from a separator",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/31-csv-comma.md",
       "kind": "lesson",
-      "sha256": "d5494c7951e8020a941208f5514242d2de6a42b8da681a3cc2e04158e803cca8"
+      "sha256": "96775b0c74a3fc3dc98f33ee47130b861cdc8841ca80a73338b16897d38c0659"
     },
     {
       "id": "resource-7090f28421e2531a17f8fd97",
-      "title": "Read quotation marks inside a quoted title",
+      "title": "Read a quotation mark inside a quoted field",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/32-csv-quote.md",
       "kind": "lesson",
-      "sha256": "9c56c5737a6306692c7ad7427a4d9c66460d21703ae1d6a06f2ea5b54a625da8"
+      "sha256": "e2876e9d2e2589cb52d6b84a2c21454587e74594acbd842dedcbd92cc17dece7"
     },
     {
       "id": "resource-5a1b56d2bdaaf85edc208644",
-      "title": "Read a two-column picture export",
+      "title": "Read a score from two CSV fields",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/33-csv-picture.md",
       "kind": "lesson",
-      "sha256": "bd90c544bba3c389ee81e48454ce970926b618aa6451fee972a6dfeae0bc7c0d"
+      "sha256": "867012b65731ab165e0d0031cf15fd3e0559d7a21b275a1952ee969df4a1b27e"
     },
     {
       "id": "resource-21eb158133d4b08548fb237f",
-      "title": "Check a caption after writing and reading it",
+      "title": "Read a record back after formatting it",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/34-csv-return.md",
       "kind": "lesson",
-      "sha256": "3b07933660a959d9ab224c95903810503c9ce5d13e36e622f1b8bf9890018781"
+      "sha256": "b1fd6d6bd092d5798b4d044fedda4d86a69ea0a065a18cf267dab9e0ce1d1bf9"
     },
     {
       "id": "resource-829262cabfa9dffc58495ef6",
-      "title": "Check the mistakes a writer would never make",
+      "title": "Test malformed CSV records",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/35-csv-reject.md",
       "kind": "lesson",
-      "sha256": "7c6ac8f2b4c6a3aef949feb7cda5eb0c00e0dff01994ea983c2fd45624d53a55"
+      "sha256": "91198ff9510dbd9971b2d3b6a0100c4b0799195abb8e194c028efe562d05ccd1"
     },
     {
       "id": "resource-ef547f40e3d9177cacd66aa9",
-      "title": "Check the whole CSV list before displaying it",
+      "title": "Check a complete CSV file",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/36-csv-load.md",
       "kind": "lesson",
-      "sha256": "aceba56cb695d2d83e2010ab98aba53f6b589b6514130ef9af3b8158315909b4"
+      "sha256": "fe3c09f2eb6e25968516e74dbfd18c01b319481adc812df98fbb87fdbb764cb3"
     },
     {
       "id": "resource-7eabe00cdd2a7beff8fa752b",
-      "title": "Compare the pictures in two file formats",
+      "title": "Compare CSV records by position",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/37-csv-content.md",
       "kind": "lesson",
-      "sha256": "d87867d7b98008f503b23bf3ec67be9acd96d37a0160f8897d85a0cf95974b24"
+      "sha256": "4fee83008ea1f741ddfc3a0013b0698dfeb270591b18e7629c8ee520db53fc5e"
     },
     {
       "id": "resource-c83256488648001e24a944cf",
-      "title": "Check which photograph comes first",
+      "title": "Find the first change in row order",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/38-csv-order.md",
       "kind": "lesson",
-      "sha256": "3fda87d94e4e5f2605e2af569f1f62a748b5734c71fb55ed14d6718e1168632d"
+      "sha256": "fb06b5bc55fcbd94df690511bc9d2b5af3610a784d3425cb6fabf1b5dcf4a1ac"
     },
     {
       "id": "resource-6727889a0dde6b51761a24d3",
-      "title": "Check the writer against a hand-written answer",
+      "title": "Check the exact bytes written to a CSV file",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/39-csv-bytes.md",
       "kind": "lesson",
-      "sha256": "be11a2c4028d5815686848ce1cf7604c83df4e7f1ae3f86394cbae2000c0a17a"
+      "sha256": "c6f3fdb6397d751bd031e7225e982d4b2afcc0d829114dbee78b52eb3b744ad1"
     },
     {
       "id": "resource-eb6f2e7ca53bb0978a12db85",
-      "title": "Check a complete export before printing",
+      "title": "Convert a score file and verify the saved result",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/40-csv-sheet.md",
       "kind": "lesson",
-      "sha256": "63bef6bc9718ec3ce985134161360cf89f9bd21587cf70a6b2b75b5b7f17a20e"
+      "sha256": "cb3cb28c62696729b47cecee42e3fbbd36ff739734020b125e232a7a9625d7ba"
     },
     {
       "id": "resource-0f83e194d1d0016bb8e4fb86",
-      "title": "Pass a title to a program",
+      "title": "Read a file name containing a space",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/41-command.md",
       "kind": "lesson",
-      "sha256": "8a1d4a60a750178bba7e9f21b7eb4c22fd0956aa9b0df76a97a4b4110fc3d0bf"
+      "sha256": "f2c3d3edd3bfc8f2d7a2c9be48abce018580f4da2bfb9305f0c89d8b78b4c881"
     },
     {
       "id": "resource-458f3ff130d67b144ea7f665",
-      "title": "Check every digit in a search request",
+      "title": "Reject an incomplete position argument",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/42-command-id.md",
       "kind": "lesson",
-      "sha256": "9a644686cf0dc067139d14a6d161c493ab57fb6c24f08185d55c9494ae1d520c"
+      "sha256": "bc3b06abfee8cd59d0f98a6ee493a689087825933607eb1ebd8f279b93a48ed8"
     },
     {
       "id": "resource-083c713a422ed5a6dabd2f91",
-      "title": "Find part of a title",
+      "title": "Find part of a printed score",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/43-title-search.md",
       "kind": "lesson",
-      "sha256": "4c90e6c0b1c32a0667131fc10f7062fdb37b26dc1ee6ae89894747c4ccb86791"
+      "sha256": "a336497cba7f5a5b71440a54c4539f67362934e55485cec3111dd54415b09109"
     },
     {
       "id": "resource-58c01269764f9dff6bf90135",
-      "title": "Find a title regardless of capital letters",
+      "title": "Compare a column name without changing the file",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/44-case-search.md",
       "kind": "lesson",
-      "sha256": "d22a4876ed2e56389b4813152fb2015492115bb9685b62bae72573ab1ee871e3"
+      "sha256": "a24ace0621b394dfc29aad810381f89431784c0f88c5528f32da27e660d0be17"
     },
     {
       "id": "resource-3018e765f838183d08e7c8ec",
-      "title": "Build the catalogue search command",
+      "title": "Look up a position in a CSV file",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/45-catalogue.md",
       "kind": "lesson",
-      "sha256": "bf8543ddea55347c076117cb17368484d601bd3446204c08afa7b6f7ed3e3ce1"
+      "sha256": "298f95065510e5b5741c4a241e586518d5931198a7d19567722a7ca61838d62f"
     },
     {
       "id": "resource-edeb8af0d191c633f13eea21",
-      "title": "Tell an empty result from a failed search",
+      "title": "Distinguish no match from a failed search",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/46-result.md",
       "kind": "lesson",
-      "sha256": "622f3cb7442cd261579cddaf9cf0dfe13e8214339154ca6f9c7cd9d2e43110ed"
+      "sha256": "e61e897eabbae3df9df0e220d1a55f5d4cb07475f60fab931d11e43cbd8550ba"
     },
     {
       "id": "resource-1762d9c2e600902919fe937f",
-      "title": "Show every picture with the same title",
+      "title": "Return every position with the same score",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/47-same-title.md",
       "kind": "lesson",
-      "sha256": "628d925a3a77815618552b12314b489b87b1d8825e3767a935707eb0644a4973"
+      "sha256": "ceb391f392e979e21847b38059c0abf45acdbe8fef6b988b375cb1ed78b275b7"
     },
     {
       "id": "resource-bbc1b2f3f144eecd9e8a9bd3",
-      "title": "Remember a picture after the list moves",
+      "title": "Restore the selected record after a reorder",
       "topic": "computer-to-c-records",
       "path": "content/start/computer-to-c/records/48-remember-id.md",
       "kind": "lesson",
-      "sha256": "4461f01acadebc89e1b6cd8d6a84d933fb7a9422200c8cd175eea3317cc20f0c"
+      "sha256": "edb3608684f18f00f0fe9d5970f72b126bb78a2cf3100897d02475eb556a2d68"
     },
     {
       "id": "resource-8981f1df5942b4fb3a82f340",
@@ -508,292 +508,292 @@
       "sha256": "18148eeeef3b841198e2356466793236b260b82d317c19b14f8be481427ae779"
     },
     {
-      "id": "resource-6ba8549f1f973032ec00ecb4",
-      "title": "Why are there gaps?",
+      "id": "resource-920b275772523efca271cd44",
+      "title": "One line in memory",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/row-double.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-07-trace.svg",
       "kind": "image",
-      "sha256": "37cdf5e679996f0a8656ab2a7f195df1e1d63fe79669bb3473d934fe53e121d4"
+      "sha256": "09733390f6ebcfac43a76ab0f656c215fc68de110e99ef25d1aaec315f2b208a"
     },
     {
-      "id": "resource-719e9ca3baadc52bb9ae47bb",
-      "title": "One line ending per picture",
+      "id": "resource-932f2a0784afe15bb4eba2db",
+      "title": "Compare the same input",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/row-single.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-07-result.svg",
       "kind": "image",
-      "sha256": "476cf9660553bfee9678016d77b4a697a33402d45f3e7d4d448195e84342122b"
+      "sha256": "bf7956a70cdf38705c2e854afb80b02d6ea56b25efdec404465757d6ccf65d18"
     },
     {
-      "id": "resource-767fe9970b49dec7e61842ce",
-      "title": "How much fits in six bytes?",
+      "id": "resource-050cd8bcf244faedcec42da8",
+      "title": "Five places in the array",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/row-frags.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-08-trace.svg",
       "kind": "image",
-      "sha256": "14682fa3924c52ffe67a8be4af3cd653c20abdd0aded64d38b6755a2fd635dfa"
+      "sha256": "68c4b83ea0a6c24bb54bf69dccdc1a6320cf80dd0e04f4c6c9814d2e219c0706"
     },
     {
-      "id": "resource-ad10881c3db437870d3144f4",
-      "title": "One row, two reads",
+      "id": "resource-670caa9e9f2e9604bd18ad96",
+      "title": "Two reads of one record",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/row-chunks.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-08-result.svg",
       "kind": "image",
-      "sha256": "db1bb520e983f70b898e37e171ec123701c9064054b797aa329746f64464261d"
+      "sha256": "40a2c679c5732b7a958227fcffda02c5a4aeccc8d0db148e681bbad070277081"
     },
     {
-      "id": "resource-ffe1e6ca78ad57d51a1ae288",
-      "title": "Did the writer press Enter?",
+      "id": "resource-0b8f3f5e2ce45ba473a3b180",
+      "title": "Read the last three bytes",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/row-tail.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-09-trace.svg",
       "kind": "image",
-      "sha256": "e18e5d88345512e7500522ff3e32e6b0d0f158c4e572b7d3833a68473e4ccd7a"
+      "sha256": "4f49bbf196b390c69cace0e819f36e4524452a34cf746641cd5a7165cc881447"
     },
     {
-      "id": "resource-36da132be1a7fc75d87ae7d8",
-      "title": "A blank row and an empty file",
+      "id": "resource-25d8b7d5d758abb4f90508ed",
+      "title": "Add the pending line",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/row-empty.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-09-result.svg",
       "kind": "image",
-      "sha256": "6eea7ddacf2f236459ffd90ff5759b17cbc9220df10ee1895b00013d70645f77"
+      "sha256": "a4104c48336205663e2659a2db31340fd6e4f209423a319c944c1364c622f6c0"
     },
     {
-      "id": "resource-642df013d8a402df80ee7f4c",
-      "title": "A zero inside the data",
+      "id": "resource-8452f0a5b5b90c6663941f65",
+      "title": "Seven bytes in storage",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/row-hidden.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-10-trace.svg",
       "kind": "image",
-      "sha256": "6ae65d6a4e55051ee29b08450d4983cc976c1680d07314df7e3fe21a070089c7"
+      "sha256": "be9e48ee30b28fbff82b0a912a061b7ed759d1aa69a7c3b064c7f7e173da192f"
     },
     {
-      "id": "resource-54a48ab92aeadfb5ac148d04",
-      "title": "Count what arrived",
+      "id": "resource-e83313c123e68af09fcf8d37",
+      "title": "Measure two different lengths",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/row-counted.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-10-result.svg",
       "kind": "image",
-      "sha256": "ccd24bcee560c65e576165b737a00d0c3e0933ace195a6797d495075be6b1f99"
+      "sha256": "cc737291075b0fd1c6e801aad3fb68a30563e04e5aa7716ac187c3d1c95538d6"
     },
     {
-      "id": "resource-0e5b4ecff0cd558d8b8531b1",
-      "title": "Two ways to end the same row",
+      "id": "resource-4f0a14c216255e9c90f8f37a",
+      "title": "Keep the five data bytes",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/row-breaks.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-11-trace.svg",
       "kind": "image",
-      "sha256": "a5a2ab120b762f171cfdb3d62e3392f84a348509701f474006b0cb13f7f0a9b6"
+      "sha256": "68934643729f484da4087bc46830709554e4debeed8c8876605da8a98e0d8c21"
     },
     {
-      "id": "resource-1e41123e28488c74ffc74012",
-      "title": "A carriage return in the middle",
+      "id": "resource-1e99ba2b9a9b609cdc9cbe42",
+      "title": "Measure each suffix",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/row-bare.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-11-result.svg",
       "kind": "image",
-      "sha256": "5fc950e973de964625b3eae447ebafb79ec747aa283ef2933ee741b5d3291c52"
+      "sha256": "a3e7a90ef47f690d71bc4699fdeecbf57c25a86a437f970aa0d8e3a77112652c"
     },
     {
-      "id": "resource-27bb56d24c781198e6daf4fd",
-      "title": "Where does the extra byte go?",
+      "id": "resource-453d4acbf796ee1b68cfc4f4",
+      "title": "Stop storing and keep reading",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/row-limit.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-12-trace.svg",
       "kind": "image",
-      "sha256": "543b74986556d20464c0b9ca47cc59d9708cce2f931d9023fad8a50b42de3094"
+      "sha256": "8c3fac9d40cded0467fdf5797529a83cbc573fd1454fd3bf39ce5b7c99e74ae8"
     },
     {
-      "id": "resource-2fa9015e6a48cefded487b34",
-      "title": "Resume at the next line",
+      "id": "resource-27af21ec57456fc5c22c3faa",
+      "title": "Recover the third row",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/row-recover.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-12-result.svg",
       "kind": "image",
-      "sha256": "634228fa31486a397d30298b56adde6b7abeed9f644fffd9a51c02de8df39f41"
+      "sha256": "d14cb596fbd467812aca48b127e76a35eac50e5225ee2930a8d46e87fb1add03"
     },
     {
-      "id": "resource-3c12c3e61a22618f93d09684",
-      "title": "Which line needs attention?",
+      "id": "resource-5d503c0f9e0fd2a4de41ed71",
+      "title": "Count every input line",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/inspect-marks.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-13-trace.svg",
       "kind": "image",
-      "sha256": "19893bcb97c1f6e032b39d0b14b8213e1de76d14410f1db5f89f9475bb1d28a2"
+      "sha256": "de3d189272fb323158410fd09c1b267ea362507ca51875f5d5d6bdb327b6ab74"
     },
     {
-      "id": "resource-f3127ba92d0c8a23e6029450",
-      "title": "Read the whole report",
+      "id": "resource-0181839c0aef34762937da00",
+      "title": "Find the failing input",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/inspect-terminal.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-13-result.svg",
       "kind": "image",
-      "sha256": "686e585d9d60fd9fe58999e5ec9a942852774b8a23403ac2457dd25b47b2a4a1"
+      "sha256": "3e59195f743fa2e6f3a26f78d76197d64b84ac7f75fd1d28ba5fff44758cb823"
     },
     {
-      "id": "resource-8a10a2a9a49711737e0cd7a4",
-      "title": "What does each pointer refer to?",
+      "id": "resource-55136a7c176993261c11e189",
+      "title": "One buffer and two records",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/store-reuse.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-14-trace.svg",
       "kind": "image",
-      "sha256": "0c62b15920b35657e7d3ea0cfd2b4c14bef8ac2228820e99175d34a70637ccee"
+      "sha256": "ffa8eb4ff57e561568cb641ca026c6c6bc82386e44cf3951c5f8de21633c0f82"
     },
     {
-      "id": "resource-7a3c06615d8346296e149efb",
-      "title": "Keep the whole picture",
+      "id": "resource-3c7b91b26a51474afcb439cf",
+      "title": "Follow the pointer twice",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/store-copy.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-14-result.svg",
       "kind": "image",
-      "sha256": "755f676c6ad31125930e9dc01a0bfdbb6f8e188ca8170e5ff24c3cdf94b6fe40"
+      "sha256": "44ac33680f01e1b805486e6c4e80aa77564b748856f877a22a8225a663705e74"
     },
     {
-      "id": "resource-414441aa08921f5f69288585",
-      "title": "Two captions claim the same number",
+      "id": "resource-7dd404785f0d128a89f05387",
+      "title": "Which field has to be unique?",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/identity-two.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-15-trace.svg",
       "kind": "image",
-      "sha256": "f85a27574420fecf30039d0c5fe36e02072910dbfaf36711433e104bb25d30be"
+      "sha256": "38b59fb026772e162fd072b7da41f12787d0a7c851e1cf82bc118067c315ae83"
     },
     {
-      "id": "resource-d1b955e2df135751a5344a6f",
-      "title": "Give the editor both locations",
+      "id": "resource-d810356e70f0b67b75d6744b",
+      "title": "A match at index zero",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/identity-report.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-15-result.svg",
       "kind": "image",
-      "sha256": "34977c5214a3287de7de71ebbe422b26c1749da34d1362e0fa92b75a046a0203"
+      "sha256": "6afde7111c4a91501803641920249e84a2ccba9e97dac849ff883f2ad362be47"
     },
     {
-      "id": "resource-a1f5299c956f6490c557fec0",
-      "title": "How many pictures have we kept?",
+      "id": "resource-d2dc192caef44dc03a0ad4e9",
+      "title": "Trace the second attempt",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/shelf-free.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-16-trace.svg",
       "kind": "image",
-      "sha256": "e37d875b0f6e93caa887818f44e960125aa92bf14710361132a222d0fec8b9a1"
+      "sha256": "b77d1b08ac968e90ed00e7789206ff8b6dc72385b4718173e89e891cc5bb0898"
     },
     {
-      "id": "resource-168b762dce12d8693ab61000",
-      "title": "Stop before the next write",
+      "id": "resource-9b23799fb3014d7dfd6401ad",
+      "title": "Count successful writes",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/shelf-limit.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-16-result.svg",
       "kind": "image",
-      "sha256": "85116b6fe53bc9fe4d13e6405fc06c3d554738bc249f1cdcdffc92bb5370b2de"
+      "sha256": "67e1e7b0f91500b92f60dc6b255dd965f894bd1ab746497e49b580f9f20a226e"
     },
     {
-      "id": "resource-18fa7fd6f446b6b909a2647d",
-      "title": "Would you replace the first picture?",
+      "id": "resource-abedb0c7faca000d94e115ff",
+      "title": "Stop before the assignment",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/stage-candidate.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-17-trace.svg",
       "kind": "image",
-      "sha256": "4f8ef53257787c2dcc87878fdd63c2f50033d448c62a9b725e229f232ad25b3a"
+      "sha256": "156f5af4040e3e1c8d9fe6d2b2299d931e169cc02d74805faf9fd25228c961d1"
     },
     {
-      "id": "resource-9b09bbc1bad9032ea39f16e0",
-      "title": "Two attempts at a replacement",
+      "id": "resource-c6cd5be3b33e83006940b884",
+      "title": "Check the first score afterwards",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/stage-retain.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-17-result.svg",
       "kind": "image",
-      "sha256": "92872013a361acb83cab50ed556e2aacf90a43c0390ca7a87ec55b1b3f76ceb2"
+      "sha256": "d5dc05a82dccc7a184c262ba221938e7b3c5e6025be3e5ddddc9f3cf17b2e6f1"
     },
     {
-      "id": "resource-46cb506ef6278ede231248aa",
-      "title": "Check an entire file",
+      "id": "resource-2d11974449a1737641b9781c",
+      "title": "Trace the three accepted scores",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/load-decision.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-18-trace.svg",
       "kind": "image",
-      "sha256": "53baffef58226156e9fb22f353bacc93ef8ed3f836d8db9c0090e275b3768e9d"
+      "sha256": "8c9a41144765cd148ccf6943a68a1eafbc7b9af619f4d7c0883f5ff5dbfc3427"
     },
     {
-      "id": "resource-476c8e1b4938551d12f7c10c",
-      "title": "Which sheet is on display?",
+      "id": "resource-a33fa856c3611cfbfb825906",
+      "title": "Calculate after validation",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/load-close.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-18-result.svg",
       "kind": "image",
-      "sha256": "2e7bc67991a40a84e5e705be56bdcae16980bb92c4d9d1c2398be87d5cf5251a"
+      "sha256": "4ab7640dc40f288855085f3d863368cc00d6a862ed30e8bed683ca2480242320"
     },
     {
-      "id": "resource-034ddc4ed1d9e61a74e43e56",
-      "title": "Test either side of the boundary",
+      "id": "resource-7033b2d446c6beac9b2a1b90",
+      "title": "Choose the boundary cases",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/test-near.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-19-trace.svg",
       "kind": "image",
-      "sha256": "eba1af2a757e35ea51bd452b9858246e8c5717e6ff8721b561038be23b183e51"
+      "sha256": "ddd2650e5a26568a3c10640bba50eb445e5c4f29e10cde35ba472cf1826cc163"
     },
     {
-      "id": "resource-e33c70902f9789db0b78a421",
-      "title": "Check more than the message",
+      "id": "resource-730cc0293a3b42438d3c0c2e",
+      "title": "Change one expectation",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/test-keep.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-19-result.svg",
       "kind": "image",
-      "sha256": "6080939a3b126caca20e14de8b9a7b201207371d967c221b4aae9daa081871b5"
+      "sha256": "869d528aa6119246a736734a5f57fbdf6a9e97ed7ba5642c9b8ff03db857e5ff"
     },
     {
-      "id": "resource-732cc7f1844196161af26f27",
-      "title": "Prepare a temporary file",
+      "id": "resource-39d34836fb9e0b3f2e3ab082",
+      "title": "Two rows in the temporary stream",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/test-octets.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-20-trace.svg",
       "kind": "image",
-      "sha256": "365f9abeb307c9a1dfcc6150cfd5fb01afc34c4096feb5aa95d63590e0af6b2f"
+      "sha256": "08ccb9a0196482d34e1a30e8ba4d4f85673b921649926ffe1ba4d011006385dd"
     },
     {
-      "id": "resource-d4415fea06578e4133120512",
-      "title": "Count calls to the reader",
+      "id": "resource-d65c036042b78277a033b27f",
+      "title": "Check the next successful read",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/test-read.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-20-result.svg",
       "kind": "image",
-      "sha256": "43c2a7f1a5b84dd2716ea3f4b2541c5b62a350a0e5212df56bce513c9a6eff99"
+      "sha256": "5b23c3e301b7d34e303e7ff36b8a7033c3d33d341abdbb1337325647c11e2d9b"
     },
     {
-      "id": "resource-267a2379bddb42d914cdaf6c",
-      "title": "The third row changed",
+      "id": "resource-4e8d221d78dd8a35d090f7d1",
+      "title": "Find position one",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/compare-index.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-21-trace.svg",
       "kind": "image",
-      "sha256": "8bcf2925e305ec733e8553dbc51dfc9cb7fecdadfa80af29d5183f75f1eb0da3"
+      "sha256": "305d69fd221d3f0301d264fa04bbe84622d3a1ff1255ba63efdf03a885cd3078"
     },
     {
-      "id": "resource-992ec0c1f8edde9ad5667745",
-      "title": "Find the matching ID",
+      "id": "resource-060db1030454d63df5c42fac",
+      "title": "Read the matching element",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/compare-id.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-21-result.svg",
       "kind": "image",
-      "sha256": "f05c45964fc3ec8dd721bc6fdbf06a8eee92341926d257c336397656f0dd1c89"
+      "sha256": "38008205897c36a718743c90790995cee99482cf59fb4288b851dc7fe747784f"
     },
     {
-      "id": "resource-db9fdbb6c7e67f9362855688",
-      "title": "Equal length, different text",
+      "id": "resource-1b5953463f7635f25382fa71",
+      "title": "Pair records by position",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/compare-title.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-22-trace.svg",
       "kind": "image",
-      "sha256": "f53205e6849b4ba3afee68f5fa10873cf44f2d7eae06646ceec241c925c44148"
+      "sha256": "d43d317bd672c735dd627a8f15dcae00c1f666eae906f090f92d2d04e21b6255"
     },
     {
-      "id": "resource-589c2fe40163f6c68af43ff9",
-      "title": "Compare only matched pictures",
+      "id": "resource-9176557e1934520df3ba6268",
+      "title": "Report the changed value",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/compare-diff.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-22-result.svg",
       "kind": "image",
-      "sha256": "5a84afa9ac2255500076ee11b0fb207e88284ddcee6a2b63438d316596df9aa1"
+      "sha256": "c05d5251ad370f9fbe6627b77b2a25932d6cece1f86408a8d84ef45988a4ebf0"
     },
     {
-      "id": "resource-32b263a2db2efe27fce54a68",
-      "title": "Which ID is missing?",
+      "id": "resource-4e8260f6e2d58aff12e569ba",
+      "title": "Reverse the search",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/compare-two.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-23-trace.svg",
       "kind": "image",
-      "sha256": "4c3508365bdd6c76b0580dbac9c616479e8d14579ccdbeafae437f1831a9f98e"
+      "sha256": "81f35f680d145a22c8184a7aeee0a43292a4d40f7483561fab0b5af7b77bb7d6"
     },
     {
-      "id": "resource-f51d098ad089d203fad1ddaa",
-      "title": "Two searches, two answers",
+      "id": "resource-df122c3e98d773e8283ea7f2",
+      "title": "Check both directions",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/compare-both.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-23-result.svg",
       "kind": "image",
-      "sha256": "0a674148af35cd508462807a4686bb33786b5ad5169fe9cae3135d557a0ab150"
+      "sha256": "64dc82f7d7e01a313955aaf30e3ee8f9b570d2f1d406d910c7cf5043d5d8c62a"
     },
     {
-      "id": "resource-24b7c5a8cfb082974ab2f5d4",
-      "title": "Before announcing a removal",
+      "id": "resource-94024c6bcc2b52bbc08dfa24",
+      "title": "Follow each position",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/compare-gate.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-24-trace.svg",
       "kind": "image",
-      "sha256": "04742ebf49736c0c09c8318650cd7a517293ec6a8a5bf5dd0496192ea95e3ca3"
+      "sha256": "e23ba51ae4493e68ef57266ecb00c9f414b16d2eb35bb73127c38e8dcab9e68a"
     },
     {
-      "id": "resource-58611125e0021e0b46d0b172",
-      "title": "Compare two complete sheets",
+      "id": "resource-67ba77d1cda9a13159556b28",
+      "title": "Count moves independently",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/compare-report.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-24-result.svg",
       "kind": "image",
-      "sha256": "a8abb65f2c25a0324bc9412086d1c644c18bd871174de234465bf1fc2bd3c4fb"
+      "sha256": "dae2ecc2a7581b875b2bda6c0c5640eaa137c6fc497d26fbbdcd86bc8965aceb"
     },
     {
       "id": "resource-a3230ef4ba1faf00ad21fded",
@@ -845,179 +845,179 @@
     },
     {
       "id": "resource-e31708f1a6438e475cc24acd",
-      "title": "Office conversation 127 — Why is there a blank line after every picture?",
+      "title": "Why is there a blank line after every score?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/127-first-line-back.md",
       "kind": "guide",
-      "sha256": "4905b9872fd7edda1310dd286d05dc36f7a6bc9cb7de223ffbdf7c74b3dbbc94"
+      "sha256": "94be6dd9eeb2fdd092a4952fc51073b679ecd51f381d8af35697b3e6ee0ae526"
     },
     {
       "id": "resource-56fc545466a5d1de176d421c",
-      "title": "Office conversation 128 — How did one long line become two pictures?",
+      "title": "Did the program read two records or one?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/128-extra-picture.md",
       "kind": "guide",
-      "sha256": "8c62c6f5add6f6e454017ae7937955408476038f0871153dc0e090fac52ca0d6"
+      "sha256": "e2b573e0db190e42f9794d3b68b728b29fb3f90b0ff045c355225ebc552b1d69"
     },
     {
       "id": "resource-092aa25928e5de640ff4f89a",
-      "title": "Office conversation 129 — Have we lost the last picture?",
+      "title": "Can a file end just after the last digit?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/129-no-final-enter.md",
       "kind": "guide",
-      "sha256": "bd2d0883f031efb724bfd942ab5b6eeaf26befd2713ae1a9646760dab92a9985"
+      "sha256": "790a7a60c5b81093ffe2d18cfe63e959eeb29e519106a5f0ead467156f9b2431"
     },
     {
       "id": "resource-7c82e084f3811bec3f80da84",
-      "title": "Office conversation 130 — Why did the caption stop halfway across the screen?",
+      "title": "Why did the string stop before the last digit?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/130-hidden-zero.md",
       "kind": "guide",
-      "sha256": "ecb9f166baf49d7c69de207a1ca75a757c750fe1be4dc5f0bc682ba07defe771"
+      "sha256": "0f62285435fab8263e57e98b10706b0b855bfdd780b753f48ca0a78140a92afc"
     },
     {
       "id": "resource-48ed5c629eaacf245b669fd3",
-      "title": "Office conversation 131 — Why is there an extra byte at the end of this line?",
+      "title": "Why does the same score sometimes use an extra byte?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/131-two-line-endings.md",
       "kind": "guide",
-      "sha256": "15e0193d852f7cec8fd2d8f14590bd22f7733df9aec0e6d51195ece4c18fe37a"
+      "sha256": "5899a27cd463c8bf3ae98373e4f0c96b46643344a88618d56e1d95e1de3dd358"
     },
     {
       "id": "resource-75b38e7ba361b177167da6fd",
-      "title": "Office conversation 132 — Can we recover after a line is too long?",
+      "title": "Can we still read the next score after a long line?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/132-next-good-row.md",
       "kind": "guide",
-      "sha256": "e7c8dd3039e05a9cc70db39c03ea0819e2905f476ee2d5fc6206c482fb71140f"
+      "sha256": "86ca22552a2cf42f31f517f5f1cb6237d20da6b4ec08f18df3a45823f34060bd"
     },
     {
       "id": "resource-1ac37c3fae7a7f4299f1d29c",
-      "title": "Office conversation 133 — Which line should I correct?",
+      "title": "Is line two missing or was it rejected?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/133-which-line.md",
       "kind": "guide",
-      "sha256": "68c271d38c541d67e8577f0bf4f3b52773b531657a07f100c8e1a0b5fab6886f"
+      "sha256": "4b3cd81422dead04593f8b8a8982123d8eb5cddd06a1c23d59ced2629c133c81"
     },
     {
       "id": "resource-af2443ade1ab97cfe936e0ac",
-      "title": "Office conversation 134 — Why did all the pictures get the last caption?",
+      "title": "Why did the first line seem to change?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/134-hold-one-row.md",
       "kind": "guide",
-      "sha256": "52bae2fdcbf794a6226eaeae10d18bd6945b0713e3434f55059920fe023f9c7e"
+      "sha256": "e6ac019a1c420d75fb44388ab5aeba965f2942ac52ccea279e1ced6438f2cd70"
     },
     {
       "id": "resource-0f1e251a1871ba2bb89d01be",
-      "title": "Office conversation 135 — What if two pictures have the same ID?",
+      "title": "Can two records use the same position?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/135-number-twice.md",
       "kind": "guide",
-      "sha256": "bd60b13bb1c13f6658c9ef776760937b702d8770e5fa459cf6e09f8637e87015"
+      "sha256": "49e2e2774982264a7f57e29ee05b2d0fb6441d3bfe3dc5fade02898fc5c56de6"
     },
     {
       "id": "resource-4822581e17146cabdac54565",
-      "title": "Office conversation 136 — Does a rejected picture take up a place?",
+      "title": "Does a rejected row use a place in the array?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/136-last-empty-slot.md",
       "kind": "guide",
-      "sha256": "d5d5d577c4d54cdef67ac07aaf6ad0ee56a29e28cc8cf51fe0ecbfe81bf9b3bb"
+      "sha256": "ffcd0a1f477bb5b0a722d34628e8ad174f48f8d724b7ffcdcde4932ba98f7347"
     },
     {
       "id": "resource-dc37c77fc2018c40c27b89bb",
-      "title": "Office conversation 137 — Should we replace the old sheet when one row fails?",
+      "title": "What if only the last score fails?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/137-replace-the-sheet.md",
       "kind": "guide",
-      "sha256": "6ca9e6333f24f5d2562df5be99feaac81b7ac9812b191d7509fe9e83b5c23172"
+      "sha256": "a8759ac8868fe8effedb046a915a508e2cef9fc7515fcda5efe20b4365ac0686"
     },
     {
       "id": "resource-9688fd4e47430d7ec7b777f0",
-      "title": "Office conversation 138 — How do we check a whole file before accepting it?",
+      "title": "When is it safe to divide the total by three?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/138-check-a-file.md",
       "kind": "guide",
-      "sha256": "b51f3a65bf9efc50973645323261949c4a1a1f9a9fd8b22a22860590a259c80e"
+      "sha256": "ec6d95cae1a5ba660a7aba49d619989708774a9fdbe49b83377b3df856b7f19a"
     },
     {
       "id": "resource-45913c8005d35aaf7fb0e286",
-      "title": "Office conversation 139 — How do we check both sides of a limit?",
+      "title": "How can we tell if a boundary check is wrong?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/139-exactly-enough.md",
       "kind": "guide",
-      "sha256": "7e0f3c01ea87c660a35ef5fe5214f9fd98574043749d5cc25e7ee41a7e83d82e"
+      "sha256": "2117176229f24fe93225c1918b276a24c5fb9b3cea4174475e0762a0d96815db"
     },
     {
       "id": "resource-39ef3386a29a0b8ee0dc9e17",
-      "title": "Office conversation 140 — Can we check a broken file without damaging our own?",
+      "title": "How can we test a zero byte without editing the score file?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/140-test-the-reader.md",
       "kind": "guide",
-      "sha256": "ebddde04e7be4b0de3cd7452deafc5a3e665f08b087824f7b5dabac9f1bf4769"
+      "sha256": "1a172345e9309dc2afb47c0808c268a8d96202cdf0c8c27e9b8c33406f626944"
     },
     {
       "id": "resource-bd713c3a8f467e9780e11c03",
-      "title": "Office conversation 141 — Did the picture change or did it move?",
+      "title": "Is the first row still position one?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/141-row-moved.md",
       "kind": "guide",
-      "sha256": "5fe9beeaf77ec23cc4fd57c359fee97abfa731556c87edb8bbdaf0a4f028a41b"
+      "sha256": "4b281c83491e2e45480dde0844c481153ce46338821bdccd9c7e97b35e33e64e"
     },
     {
       "id": "resource-28238daac177d84273e2a65b",
-      "title": "Office conversation 142 — Which title actually changed?",
+      "title": "Did a score change or just move?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/142-caption-changed.md",
       "kind": "guide",
-      "sha256": "2111629bf0f2f7000f59f4406ed5db8d7de66b167dd96ff4b9cc5a35a78faa54"
+      "sha256": "7d80216ccc49e4d99c9e3bbd96916549c88a15799078a34a28b1deb6f529e2cd"
     },
     {
       "id": "resource-a28bf26bf052fda665f16c33",
-      "title": "Office conversation 143 — How many pictures arrived and how many went missing?",
+      "title": "Can both lists have two rows and still have different entries?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/143-missing-and-new.md",
       "kind": "guide",
-      "sha256": "4112b631415b0e55bda08b051ac0e48e64ac975adbc61291658c04655518ecbf"
+      "sha256": "5e3767ed532c9261abcfba5edf388c964e36fc02a0ae87a3317e878c6edcb78b"
     },
     {
       "id": "resource-7607d8a7450a0c8babfbf670",
-      "title": "Office conversation 144 — Can we trust the differences between these two sheets?",
+      "title": "Can one row move and change at the same time?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/144-review-two-files.md",
       "kind": "guide",
-      "sha256": "30b26c03e39849e05616ee52d73c92d9c76e1561963dbdbbfc72df2587986896"
+      "sha256": "65b5b0cb9979cb97103adfbe9c838537a84b67a835b8b9d61c7139841cb87a0d"
     },
     {
       "id": "resource-5a0521182ae0c33e393eb854",
-      "title": "Find the typing mistake in a picture list",
+      "title": "Compare files with and without a final newline",
       "topic": "computer-to-c-records",
       "path": "content/simple-steps/try-records.md",
       "kind": "guide",
-      "sha256": "dac75ae33e83b32bd7e44b83793fed04d5350e4cc9a79322216992f769028f5a"
+      "sha256": "10a0ad8dc3325a136dbc20a8a95cf298a3b775fe35e002326772889a9bfc5d18"
     },
     {
       "id": "resource-c021109698c69afd9a655723",
-      "title": "Which limit did this picture reach?",
+      "title": "Check rejection and recovery separately",
       "topic": "computer-to-c-records",
       "path": "content/simple-steps/check-record-limits.md",
       "kind": "guide",
-      "sha256": "83420c8fb975d3ab2548b20c993334e050325520fa84b0905c7104b0259f8ac8"
+      "sha256": "8b47c5cb60f2e795b2016c24c8d23290d2b986eb9e8cc1baa4ebe001827e8f15"
     },
     {
       "id": "resource-c8fe288aee4dcb5bebe626e3",
-      "title": "Compare two editions of a picture list",
+      "title": "Check moves and score changes independently",
       "topic": "computer-to-c-records",
       "path": "content/simple-steps/compare-picture-files.md",
       "kind": "guide",
-      "sha256": "a259ba2ed08961ddb13953c2deb12e1e14df647d09e25f4b7add6f1c259770f5"
+      "sha256": "877a983819b8991d8032e226cf72b7bb9fb4606699b38667476824a01d67a06f"
     },
     {
       "id": "resource-bcf3f837978fb5555ccd3939",
-      "title": "Picture record reference",
+      "title": "Which files do I need to build the score programs?",
       "topic": "computer-to-c-records",
       "path": "content/wiki/picture-records.md",
       "kind": "guide",
-      "sha256": "d5d0217fe60aa615e25541f6293524644b7a5c6544bbdb3430a10b8a2b871a38"
+      "sha256": "b27e6f67f4e061dbc0463a16ef029a5a9d5e3f3073770d86dbdaedb21ed32194"
     },
     {
       "id": "resource-01e031e61692161ba591f09d",
@@ -1068,1004 +1068,1004 @@
       "sha256": "55439e1eb14340a01f9d0f9157dbfeefbc1fe450aee1a3cd692e7d7a8952b5d9"
     },
     {
-      "id": "resource-6b7dbe53b96997d64c628f38",
-      "title": "lines.c — Read short text lines and account for the newline kept by fgets.",
+      "id": "resource-66021bb5ab3e6a85d1cb54f8",
+      "title": "show-lines.c — Compare two ways to display the same line without changing the saved file.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/lines.c",
+      "path": "content/labs/native/score-series/show-lines.c",
       "kind": "example",
-      "sha256": "6e64a05f0164d3c5e1d9e102dfb2155b54b1bd2b3bbc89f6ae55393a767cd799"
+      "sha256": "6ae00df3ba8ac865f8dd139896b97fcf1ca9877f2332fc95f583212297ef47ea"
     },
     {
-      "id": "resource-4538145ef5dc37f432955d61",
-      "title": "pieces.c — Track the fragments returned when a line exceeds a small buffer.",
+      "id": "resource-c8d36a3c90604c8e15e2e36c",
+      "title": "fragments.c — Trace the characters consumed by successive calls with a small buffer.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/pieces.c",
+      "path": "content/labs/native/score-series/fragments.c",
       "kind": "example",
-      "sha256": "1437e0e1920be44892c13b68ea8637260aa032443e40e93fa07ed5417fd8e887"
+      "sha256": "55007fc04e7b4fca794760475637efce914598f4fc28eada53687f80fe53dbdd"
     },
     {
-      "id": "resource-e7e496e4522abcbcd07c8db6",
-      "title": "ending.c — Distinguish a final line without a newline from a file with no data.",
+      "id": "resource-dc6557f2a8cbaf427a4eaf04",
+      "title": "last-line.c — Count a final unterminated line only when it contains data.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/ending.c",
+      "path": "content/labs/native/score-series/last-line.c",
       "kind": "example",
-      "sha256": "7a649a30f4704c3982c4a16a291e3e80899c00510a8a0eb71a085d8d06db0856"
+      "sha256": "5a5590cd3fdfb76f356bc3bbfc9d6cac692929925d82afb436be94e6b3fa299f"
     },
     {
-      "id": "resource-3382c8aa1b4412b5951166be",
-      "title": "hidden.c — Compare a counted byte sequence with the first string it contains.",
+      "id": "resource-d0e43baa63b369b71f838bab",
+      "title": "zero-byte.c — Distinguish a stored zero byte from the printable digit and the physical length.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/hidden.c",
+      "path": "content/labs/native/score-series/zero-byte.c",
       "kind": "example",
-      "sha256": "24596eced6f1b61313c58e39a8b57bf2dab879986ec8d9858c1db860e26ff4c6"
+      "sha256": "575d2da20bfc0dc032b38533539174778dc63c037dde24196725b203b932d983"
     },
     {
-      "id": "resource-a3ee05a2b7e7a97114fce55f",
-      "title": "breaks.c — Distinguish LF, CRLF and a carriage return inside a record.",
+      "id": "resource-ecfe8deb9bb6eb4b45d5f87f",
+      "title": "line-end.c — Recognise LF and CRLF while preserving all other input bytes.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/breaks.c",
+      "path": "content/labs/native/score-series/line-end.c",
       "kind": "example",
-      "sha256": "3b84103397aef74be0b0ee8ae7dea8d4047615d6ec561fddf5b4ed40e7a72e2f"
+      "sha256": "9c6b46f099c73fc30e2394d912646be4068d00ad3440e9a143599988358fd829"
     },
     {
-      "id": "resource-2ff049f2f1996f254671dc71",
-      "title": "read-rows.c — Read a bounded row and consume all rejected bytes through its boundary.",
+      "id": "resource-c115e466b8376a4b4bfea511",
+      "title": "resume-line.c — Reject an invalid or oversized row and start the next read at a line boundary.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/read-rows.c",
+      "path": "content/labs/native/score-series/resume-line.c",
       "kind": "example",
-      "sha256": "c99c84b5ca60c19bb19555ce29cb41af3387fe738308c56d498564e47da5093c"
+      "sha256": "3366494432247f4bcf60219cb78d0dcf2c608cfc1c460a02b0ac8af1a35d1df1"
     },
     {
-      "id": "resource-93cdf6d4e4f97a17a6ed4924",
-      "title": "inspect.c — Connect the row reader to the record parser and report source line numbers.",
+      "id": "resource-72d143526daffc0034ab4d6c",
+      "title": "bounded.h — Describe a complete line, a rejected line, end of input and a read error.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/inspect.c",
+      "path": "content/labs/native/score-series/bounded.h",
       "kind": "example",
-      "sha256": "5e2bad5c1a8c9ab43089b6b33658de0223a52e79c3e9f6da25d9a8b793b16131"
+      "sha256": "c5858d650abfad31f21d41896ccdeed3086dbf6320165e3bcfbd28a5ea50b416"
     },
     {
-      "id": "resource-937518b1a77aac939b5d28d7",
-      "title": "copies.c — Store a complete record before reusing the input buffer.",
+      "id": "resource-4aa8e00a81202771a792050a",
+      "title": "bounded.c — Consume a complete LF or CRLF line before returning a rejection to the caller.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/copies.c",
+      "path": "content/labs/native/score-series/bounded.c",
       "kind": "example",
-      "sha256": "519e9a2d03c775b06a9126900a96731002e9c7592728f51df39f1c54211c10fc"
+      "sha256": "083f376fb165882cbb449e22075792fc714291dc5ffb02bdda71d5fb908abe42"
     },
     {
-      "id": "resource-af2335e6a693075aa19f9780",
-      "title": "duplicate-id.c — Find an earlier occurrence by ID and retain its source line.",
+      "id": "resource-a6887d39dc856a1c61ad7d0d",
+      "title": "diagnose.c — Report the physical line number even when validation fails.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/duplicate-id.c",
+      "path": "content/labs/native/score-series/diagnose.c",
       "kind": "example",
-      "sha256": "9575ead928e38c1077448448987ec461e5a33b1d57bfa6db5e4858c9b160f9d3"
+      "sha256": "0f9dbc694a275d7662437eefbcfb14a4c4ee90b4239ef64ec8da38099a4b00b7"
     },
     {
-      "id": "resource-903c03c265a97a64c5ebc2ef",
-      "title": "capacity.c — Separate the number of accepted records from the number of lines read.",
+      "id": "resource-921bfbfeaf50ae57933a545c",
+      "title": "results.h — Declare the score record and the shared checks used by the collection exercises.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/capacity.c",
+      "path": "content/labs/native/score-series/results.h",
       "kind": "example",
-      "sha256": "c6eb0abe7b2430293a189db52d2ed98165c177460acb0e53fa70a1e1f1df8787"
+      "sha256": "91241a62e723236d395f1614c8f70260f12cd962cec0e666ab88f2b8f01137eb"
     },
     {
-      "id": "resource-a9c2231cdee5fa4ef1f83ce2",
-      "title": "stage.c — Check an entire list in temporary storage and keep the previous list on failure.",
+      "id": "resource-b0683211de39cc0108fa84c0",
+      "title": "results.c — Reuse the two field checks and reject duplicate positions before changing the collection.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/stage.c",
+      "path": "content/labs/native/score-series/results.c",
       "kind": "example",
-      "sha256": "6e95d7258730e2d998021dc3b5da78205f0206690f4c3b0af49eb9979f0a7e10"
+      "sha256": "e5722a63e303d62e7861363bebefd561c9d643e6518dba28310e0d4aebd63e21"
     },
     {
-      "id": "resource-3665f1766075e33333141d5b",
-      "title": "import-sheet.c — Combine input, field checks, duplicate detection and a final close check.",
+      "id": "resource-74d8b3b334b872f08812eda2",
+      "title": "retain.c — Compare a reused input buffer with separately stored records.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/import-sheet.c",
+      "path": "content/labs/native/score-series/retain.c",
       "kind": "example",
-      "sha256": "0883177cf7c2879f6580a9c803e7fa7d04a2e551b0d7610651f3f579e09fc0c6"
+      "sha256": "dbc7d72074f07fd0e50496814a6b44cc54a74ec65c549057334e01507cba1900"
     },
     {
-      "id": "resource-93aab7e999bb05a4df29eec8",
-      "title": "check-fields.c — Check a table of valid and invalid records and the destination after rejection.",
+      "id": "resource-1e79ec380d92e95434ad4fc3",
+      "title": "repeated.c — Find an earlier position before accepting an incoming record.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/check-fields.c",
+      "path": "content/labs/native/score-series/repeated.c",
       "kind": "example",
-      "sha256": "c1182c28937887465977c2c9ca82a40f13a1da01acce1ef54e78ffa40b187ab1"
+      "sha256": "84648890cc6ad09848dd85108c452f30c426e3ceb8aaafd72a7ae1b74c435080"
     },
     {
-      "id": "resource-6fcd5475528bf2ef9810ddbd",
-      "title": "check-lines.c — Use a temporary binary stream for controlled end-of-line and error cases.",
+      "id": "resource-be204edf5343edd2e4640ec1",
+      "title": "available.c — Keep rejected rows out of the occupied count and stop at the array limit.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/check-lines.c",
+      "path": "content/labs/native/score-series/available.c",
       "kind": "example",
-      "sha256": "c1b78afb6503b3735d8b5db59f2275337549f8c7cf7aa21c484ff3a948176458"
+      "sha256": "9666929c3d43f8bfde75a9c0d20750f3863979270ed4414eccee3e0736debdc1"
     },
     {
-      "id": "resource-7c57763d3fcc1c3251d0fc78",
-      "title": "match.c — Match records across two sheets by picture ID instead of position.",
+      "id": "resource-3197f05e66503e09be1455ec",
+      "title": "proposed.c — Replace a table only when every required field has passed its check.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/match.c",
+      "path": "content/labs/native/score-series/proposed.c",
       "kind": "example",
-      "sha256": "ae16a1a704983079541f329c7ce40855c375ed46282b0a0e5de324b16647282a"
+      "sha256": "7acdd03cd198c97db6c5dc2efcc7119a999d652984d4167cb8be4ad6a793b0ea"
     },
     {
-      "id": "resource-299b6b6eba1b3f275fde203c",
-      "title": "changes.c — Compare exact captions only after matching picture identifiers.",
+      "id": "resource-579ef0f7343c31447e7505d3",
+      "title": "mean-file.c — Average three scores only after the complete file has been accepted.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/changes.c",
+      "path": "content/labs/native/score-series/mean-file.c",
       "kind": "example",
-      "sha256": "707eaee3b8f72af494af1c3608246a63d845aa98f03f29d1c5d2a33999283f64"
+      "sha256": "c7ccff9e51897eba4b5318601f1d54d393197964728c90e8812e02f81138ab19"
     },
     {
-      "id": "resource-0d7e636b41202d4765ff8527",
-      "title": "membership.c — Look in both directions to distinguish added and removed pictures.",
+      "id": "resource-1ae775c6aa068175b8bb55ae",
+      "title": "dataset.h — Define when a score file may replace a previously accepted table.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/membership.c",
+      "path": "content/labs/native/score-series/dataset.h",
       "kind": "example",
-      "sha256": "750c4a9ee1a5ee309cf271aa93a21acb9e9b0af23c9097949b7b352a38cf19a6"
+      "sha256": "6b99b7b97673db181f06f2847e7772be3c5111b43277ec9614464f0df369eafe"
     },
     {
-      "id": "resource-2e7b1b6eb92d814727f91b7e",
-      "title": "reconcile.c — Validate two files before printing a report of additions, removals and changes.",
+      "id": "resource-7565cad0ef95566a12c36a67",
+      "title": "dataset.c — Keep candidate rows private until the input ends and the file closes successfully.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/reconcile.c",
+      "path": "content/labs/native/score-series/dataset.c",
       "kind": "example",
-      "sha256": "1759d0ab527a745f4f09f7aff3680b0bae4c1659c71af50f25c6f5649447a62a"
+      "sha256": "5631a2fa6dc5bcb84f75414460d6f59c30c87ff55af6f2930b0e79292c6d1865"
     },
     {
-      "id": "resource-da50e153aac459d411d84628",
-      "title": "record.h — Declare a checked picture value and the outcomes of reading its fields.",
+      "id": "resource-4605d30928d0e17c1ca7bf19",
+      "title": "limits.c — Check the expected result and the stored value on both sides of each limit.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/record.h",
+      "path": "content/labs/native/score-series/limits.c",
       "kind": "example",
-      "sha256": "58ae72c8847130d38b59ef21a677dd69131884c46243fdf32cd6b1df3f96a8fb"
+      "sha256": "c57fe8dd6113586cbef5c4281e2964758e82bffbadf78594620cfbcd06e2d007"
     },
     {
-      "id": "resource-7212ac9e589f1829ef4b3785",
-      "title": "record.c — Parse an ASCII picture record without publishing a partial result.",
+      "id": "resource-d2e46cfe40d15c8724c2954a",
+      "title": "scratch.c — Write a zero byte and a second valid row to a temporary binary stream.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/record.c",
+      "path": "content/labs/native/score-series/scratch.c",
       "kind": "example",
-      "sha256": "4cad8baeba3618c24614b2ca466939333f7afdf7d0a3c867941e4a098b4daa4f"
+      "sha256": "ae34902970e34c74a4c220eca6bd6c5849393faa683af6eafa7858fad08658c1"
     },
     {
-      "id": "resource-9735461105580c9e7c1b53ad",
-      "title": "row.h — Describe one bounded row and the results a caller must distinguish.",
+      "id": "resource-acc34bc773aef350bca66561",
+      "title": "original-position.c — Look up the original position after the records have moved.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/row.h",
+      "path": "content/labs/native/score-series/original-position.c",
       "kind": "example",
-      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
+      "sha256": "128802cb0408f2e7b11ec703ba94d338128ad3acc88972f217b94c077a7f0606"
     },
     {
-      "id": "resource-36235d0a672f6d9d019d0f7a",
-      "title": "row.c — Separate complete rows from overflow, embedded zero, input failure and the end of a stream.",
+      "id": "resource-ba46612fee2a120554bbf267",
+      "title": "changed-score.c — Compare values only after matching their original positions.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/row.c",
+      "path": "content/labs/native/score-series/changed-score.c",
       "kind": "example",
-      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
+      "sha256": "6399ad6dd111707cfa6d7ee6c7f6a2a042fb6bf49be4f3908e43698b1167655a"
     },
     {
-      "id": "resource-9e2874a9b62719b0e596c70c",
-      "title": "sheet.h — Describe a four-picture sheet and its transactional load operation.",
+      "id": "resource-a5d1a3097890d53faeaa4ab3",
+      "title": "membership.c — Check missing and added positions separately in two partial lists.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/sheet.h",
+      "path": "content/labs/native/score-series/membership.c",
       "kind": "example",
-      "sha256": "73a99f63bc8c344dd93cb6c7c24e909f4f45c07704d81036b619775d2e10b201"
+      "sha256": "fc757a2fc3b24483912da0d99f2eee0e3857a195eb5856da61649c36914dd9d5"
     },
     {
-      "id": "resource-c1694ba0656be3d69181a821",
-      "title": "sheet.c — Read an entire sheet into temporary storage and diagnose the first failure.",
+      "id": "resource-d155d1bf365aad144fcc4409",
+      "title": "compare-files.c — Validate both complete inputs before reporting moved or changed scores.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/sheet.c",
+      "path": "content/labs/native/score-series/compare-files.c",
       "kind": "example",
-      "sha256": "38644bbf807f19c84d9a619c4010211268a1db4b10f7a91e0ad0fbb16fae3fde"
+      "sha256": "27d5cb175634d5e6a34c097c14ea72607c22704dc8b125c34cd3ccd1afaf2559"
     },
     {
-      "id": "resource-a77e1d3dd74b61a3b6508df3",
-      "title": "original.txt — Provide the three reviewed pictures for comparison.",
+      "id": "resource-303bfbd577915ed7bb476d80",
+      "title": "header-order.c — Check the expected CSV column names and their order before reading values.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/original.txt",
+      "path": "content/labs/native/score-series/header-order.c",
       "kind": "example",
-      "sha256": "d064926a58a2aa3dae03304bce15f6ea6286ffefde77f58e7e849dc8baced50b"
+      "sha256": "e76b06e30c7ef92ce5bbecbb514bbf71f96dc09802038bd09106752d934fc2de"
     },
     {
-      "id": "resource-35986bb64f8e80d0412296f5",
-      "title": "revised.txt — Exercise reordering, a replacement caption, a new picture and a missing ID.",
+      "id": "resource-af35f49b5a02d04c4a3dc5c4",
+      "title": "empty-field.c — Measure both unquoted fields without discarding empty fields.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/revised.txt",
+      "path": "content/labs/native/score-series/empty-field.c",
       "kind": "example",
-      "sha256": "529a789ab4887f04e669c90e14292480866fa7adbb4d0c291ac0cb9c51b68022"
+      "sha256": "9b3c3a80c45f8502435a6885d975ac1543c1b8c3516c525dfb33b4abac2009df"
     },
     {
-      "id": "resource-d9e1038ee06bb6b609bb7536",
-      "title": "invalid.txt — Reproduce a nondecimal ID while leaving the other two rows valid.",
+      "id": "resource-c3baf96f3fac85493f1817ac",
+      "title": "quoted-comma.c — Trace delimiters and commas inside a correctly quoted greeting.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/invalid.txt",
+      "path": "content/labs/native/score-series/quoted-comma.c",
       "kind": "example",
-      "sha256": "27d11b630aabb0e4faadb009c495d2df57062b99c8e8461b8f2701be823887c4"
+      "sha256": "2f0b307fa7840b2095fa051f4b0e5dcbc3adc2e8ec740c862558e3278dfb5fa3"
     },
     {
-      "id": "resource-0ad94c659271057bb76eeef3",
-      "title": "repeated.txt — Demonstrate a conflicting title for an existing picture ID.",
+      "id": "resource-148dc5dd2db0347230c39fec",
+      "title": "quoted-text.c — Decode a pair of doubled quotation marks inside one quoted CSV field.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/repeated.txt",
+      "path": "content/labs/native/score-series/quoted-text.c",
       "kind": "example",
-      "sha256": "f9895a12530170cf6f820353df93bf0a70351f3ba77ed95677dc2c689cf3df32"
+      "sha256": "505d3e34f584fc3c0e1acb993db0508866952838aff45f441dc71421d39fd561"
     },
     {
-      "id": "resource-1b250ffa80523dba0807548a",
-      "title": "recovery.txt — Put a valid record after an overlong row so recovery is visible.",
+      "id": "resource-420d8d78b0411376c46d3fa2",
+      "title": "decode-score.c — Decode exactly two CSV fields and validate the resulting record.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/recovery.txt",
+      "path": "content/labs/native/score-series/decode-score.c",
       "kind": "example",
-      "sha256": "97093f0c5eebd293ac12617a832cb32f5a389c00a3fa362bbfd8c1ede0eb3381"
+      "sha256": "5569bf0f7fbae2738799597792da650d1af04c55f9f41e41b4ee9da56038690f"
     },
     {
-      "id": "resource-42b25cf872c6789f8bff52f6",
-      "title": "Which column comes first?",
+      "id": "resource-9b05796c2107ee4457cd25a3",
+      "title": "Two interpretations of one row",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-order.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-29-trace.svg",
       "kind": "image",
-      "sha256": "4646db18f479685f4ac6c18facb5310c362bccc1fb00600e1d800e1e24114aef"
+      "sha256": "98ef86368683fe5fc8cd96543555b0179d2cb940eb1c16d95946cf3df560baf8"
     },
     {
-      "id": "resource-2cbebc947fc53aaf8885fc6a",
-      "title": "Check the first line",
+      "id": "resource-00531ba069981aad1b6368f5",
+      "title": "Compare the whole header",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-heading.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-29-result.svg",
       "kind": "image",
-      "sha256": "77b76a31a0f22e2bff9096e31dd878ca566b59cc6c4dd2e75a86d190746fac1e"
+      "sha256": "6993fe138096f9a8ec3a36a2f117654105602843fdaef05693820424ae286e6d"
     },
     {
-      "id": "resource-8093bc8636eaace4db3efbee",
-      "title": "Mark both sides of the comma",
+      "id": "resource-363315e10feb1d6507b7fa4c",
+      "title": "Count characters in each field",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-empty.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-30-trace.svg",
       "kind": "image",
-      "sha256": "980db0d12123e6f47eff7ea6cb09296a81e484f78f0ee7009137e17b769dbdfa"
+      "sha256": "af9276385a4c7317e217070cfa5841a5d4d087a4672a0575d3c9b721fb026ef3"
     },
     {
-      "id": "resource-54a94e8bebc21fb06c15ac79",
-      "title": "Keep empty places visible",
+      "id": "resource-db1fdd3b002c55c889d11c6f",
+      "title": "Keep the empty field",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-count.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-30-result.svg",
       "kind": "image",
-      "sha256": "e7f9db66c8f46e07ddae9ce5f2798a7ddd5dcf1cefc132ebe29ca0cac7a71d76"
+      "sha256": "84235e2e4034f793a6c6845793b09cb8e47928aeac5ea844f79bc4dce4df4107"
     },
     {
-      "id": "resource-e7dd06eba8bbdee177bfad77",
-      "title": "A comma inside the caption",
+      "id": "resource-a3d799cffc1b1467f4a582db",
+      "title": "Trace the two commas",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-quoted.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-31-trace.svg",
       "kind": "image",
-      "sha256": "2a1d9d0ad3b34163801f8df2af461cd9f8583e0c8db9d5174e744038a26b956c"
+      "sha256": "fd49bc94e158a9f79fed569e3cb09480e7dacb93e0410644d933e7651ba55c34"
     },
     {
-      "id": "resource-4c67a3834fc7647f721381c3",
-      "title": "Which commas divide the row?",
+      "id": "resource-53bdaafa30ff06d752fb0b8d",
+      "title": "Read the two decisions",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-scan.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-31-result.svg",
       "kind": "image",
-      "sha256": "975cf97d67f0292b8fdae94449342e0cfda132398ee3300f9dd1df12af6676be"
+      "sha256": "23fb11161388727b517ddb09e159f0d9cbf7884c04304bb737db0e3ce5bf5815"
     },
     {
-      "id": "resource-0f8db6b57e1f0ed132cbe486",
-      "title": "The letter A is part of the sign",
+      "id": "resource-670305b3916423a886834fc5",
+      "title": "Read the stored CSV characters",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-door.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-32-trace.svg",
       "kind": "image",
-      "sha256": "ee48c981c84ef42c69264d4c609ac76250369bf82b5cd1c6094e0eb6a278ec51"
+      "sha256": "6a1880f449ed6679074b5c7fe423623c7143ed95999f8aa67136fc5cbeaa824d"
     },
     {
-      "id": "resource-eb6fcc219765b758561c4354",
-      "title": "Read to the end of the field",
+      "id": "resource-dc8c7170c3e9d36e335e6f7b",
+      "title": "Print the decoded field",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-close.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-32-result.svg",
       "kind": "image",
-      "sha256": "4e64dc1d4916e13e7cee7ccfabf7744349768d97f69f59edd4bd5c02e3d55fc1"
+      "sha256": "8c3617f0f52ccd4f97708656d594e7ceee95feb1a9ccdf8dc1dc31394a594190"
     },
     {
-      "id": "resource-2061574e0aad0eda064d1f5c",
-      "title": "Reuse the picture rules",
+      "id": "resource-45e6ecaa6e8e7d63b5cce625",
+      "title": "Two separate checks",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-field.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-33-trace.svg",
       "kind": "image",
-      "sha256": "72ac2d1e27d55e0b8b222ca83dc06e2586a520f1bee2cdcd28635b36c246c0f2"
+      "sha256": "b01869588e2d087945ac58e2e06c7c5b86230bc821a7f4b749734775edc687d4"
     },
     {
-      "id": "resource-34783e1b472d9f6ee7fc6895",
-      "title": "Inspect two different files",
+      "id": "resource-58f4aaab9762f8764090fa88",
+      "title": "Only valid records are displayed",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-checked.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-33-result.svg",
       "kind": "image",
-      "sha256": "e2b129e568b28cb78d09c1f2bd193b764227607e7e89bfe527f3ba7f2f6c929a"
+      "sha256": "da403a9195b24a1f36ee78f263938e354037b488636f6f07773d0df521a3bc74"
     },
     {
-      "id": "resource-ad05f0d11c2b873013510f7e",
-      "title": "Write and read one picture",
+      "id": "resource-f814261a5201553afa9d9eb5",
+      "title": "Follow the two integer values",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-out.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-34-trace.svg",
       "kind": "image",
-      "sha256": "1e353f9a6c866e90bc9b627c99986bae16e362b2ab2f16213dabd391bb20fa18"
+      "sha256": "04ac34e9525b5f569de3751e868e960a86dd28eaea666171d83c6252b073e83d"
     },
     {
-      "id": "resource-fb3a198d8869fc3680d091c5",
-      "title": "What did we verify?",
+      "id": "resource-be24a9af43b373ce2605644a",
+      "title": "Check the round trip",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-back.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-34-result.svg",
       "kind": "image",
-      "sha256": "dc66a7c917cbc10fc85722b671440ff266627b15e20e4f510d46e34e7cf86ae0"
+      "sha256": "c720a923a165dd31f44b055a854a873bd5f6f59992847911e126a0951c56e2f6"
     },
     {
       "id": "resource-da95d9b1f997c7f6e97208fa",
-      "title": "Office conversation 145 — Why did the editor swap my columns?",
+      "title": "If both columns contain numbers, which one is the score?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/145-caption-columns.md",
       "kind": "guide",
-      "sha256": "adcf8db742ed4e89b90997fa748d7f23a44113bea39e7d54cdfdd8581d117248"
+      "sha256": "8d2777658d781b67068a1230a15c1517c81efaefd3dc573ed2f5a87b766266c5"
     },
     {
       "id": "resource-90375fdb3c068ab9e1b45e4f",
-      "title": "Office conversation 146 — Where did the empty caption go?",
+      "title": "Does a comma at the end mean the score is zero?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/146-empty-column.md",
       "kind": "guide",
-      "sha256": "420bdd5c5471f69e7b2cc1e577837d6e953943afca028a6558daf4d8c3501ea8"
+      "sha256": "56b1e796b5f1bbe5edc6270c106c24ae41ad0a004c95523f8f08adaf7a529003"
     },
     {
       "id": "resource-e56da78c8b2219535e2f5077",
-      "title": "Office conversation 147 — Does this comma start another column?",
+      "title": "Why are there two commas but only two fields?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/147-title-comma.md",
       "kind": "guide",
-      "sha256": "c8a9e57fe34cdf71758110f30a74543e3ef7f574719c8b567bbeb6b8ec71c4e4"
+      "sha256": "a137444305c5f17786ed2740168391188d5e368b1e9017377c82f58e1c4789f3"
     },
     {
       "id": "resource-ef6675a3992cef83ff011de1",
-      "title": "Office conversation 148 — Why are there three quotation marks after the A?",
+      "title": "Why are the quotation marks doubled?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/148-two-quote-marks.md",
       "kind": "guide",
-      "sha256": "4891f48db5278f0f7938f973f16b0970c46341e33d8d8847dcf6c76d46f84a29"
+      "sha256": "298e2c11b9cb6643cf3b629d029f4770151782cde11426478e085b1f9daec8e8"
     },
     {
       "id": "resource-d7922b86da111bb078c843eb",
-      "title": "Office conversation 149 — Can we read the editor’s picture list?",
+      "title": "If a field is quoted, does that make it a valid score?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/149-read-export.md",
       "kind": "guide",
-      "sha256": "9e4e2e3ab2fbf75ac43971f50ff78f06ebf182a33a611458732b7ca6703c1962"
+      "sha256": "e5deffaa6d9d0847a9e320af5b4950d4b1e2d58bd6e294abbffd60bceff5663e"
     },
     {
       "id": "resource-a70e60f27e5dc2fdb20a7cfb",
-      "title": "Office conversation 150 — Did the caption survive the trip back?",
+      "title": "Can the spelling change while the number stays the same?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/150-caption-round-trip.md",
       "kind": "guide",
-      "sha256": "d1667d16a69ccbfbefceefb16ba454ad61b9c87702ef02a9581a5d28464dff78"
+      "sha256": "4fbbac690fa783f68c6f98f3354e14e28751fbe86fa103e06fd240d30cfa1aca"
     },
     {
       "id": "resource-d8830e4d96f39f03374f1537",
-      "title": "Check the captions in a CSV export",
+      "title": "Read a CSV file with quoted numeric fields",
       "topic": "computer-to-c-records",
       "path": "content/simple-steps/check-csv-captions.md",
       "kind": "guide",
-      "sha256": "804bf6f9b39fed7c90468c9e5cefad997e713319e2f2e6c9db1c98814f31f4c2"
+      "sha256": "cc8984a42f4509485860ddd7a60e4ee88ea7b7c48d30d73d2e65981f3c104793"
     },
     {
-      "id": "resource-5292af4c184bba0fe5ec227a",
-      "title": "heading.c — Check the two column names and their order before reading a picture.",
+      "id": "resource-045fcfaa159b48b76faee369",
+      "title": "columns.h — Declare the two-column CSV reader and the writer for valid score records.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/heading.c",
+      "path": "content/labs/native/score-series/columns.h",
       "kind": "example",
-      "sha256": "6c8832fd6b8e4b0d5281744d0278e93a9358a8ac631b0d37e7595ba797501893"
+      "sha256": "d1b1d4fe8bd2ad1b6b3a7234ebf79340cb3c613af85ba1dbc639440e1c8fe42f"
     },
     {
-      "id": "resource-088de86ede0d202d379a26ec",
-      "title": "plain-fields.c — Count empty fields in a plain row without losing their positions.",
+      "id": "resource-bf5cfb0fa91d6da354710877",
+      "title": "columns.c — Parse two single-line fields and write a consistent CSV representation.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/plain-fields.c",
+      "path": "content/labs/native/score-series/columns.c",
       "kind": "example",
-      "sha256": "0ce6fd752ad8f1d3f6b23d7a13886f78334d2dad0e01dd9b4f13b1be91fdd9fd"
+      "sha256": "171c2f2d1c810ffd4843c5b1d44da67d78ea210692bc49ca8315e1785958d730"
     },
     {
-      "id": "resource-31a86d14d329fbf212c43a6a",
-      "title": "commas.c — Follow a comma inside a quoted title without splitting it.",
+      "id": "resource-253892376df8f43dc9003501",
+      "title": "encode-score.c — Check that a change in text spelling preserves the stored field values.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/commas.c",
+      "path": "content/labs/native/score-series/encode-score.c",
       "kind": "example",
-      "sha256": "d1ee952d60aee1287105063a2b8c990651a4290f5861b65b3b71a5ffce5d4fb7"
+      "sha256": "92cbacd0690e6647aa477ee9f4e4366ff7938d0852b7eb34e2c0a3903de3deb2"
     },
     {
-      "id": "resource-bf201ecd5b5d951a013325f5",
-      "title": "quotes.c — Decode paired quotation marks and recognise a missing closing mark.",
+      "id": "resource-e1b7820e115575601c78bd1c",
+      "title": "malformed.c — Reject malformed CSV while keeping both fields intact on failure.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/quotes.c",
+      "path": "content/labs/native/score-series/malformed.c",
       "kind": "example",
-      "sha256": "3d2504497d9c6a18e55eef2227e3779d535b903e8e5dfd2e252aeace4860c5fd"
+      "sha256": "042d92235d424131e3fe86ffc9f02ca59f83b45351f8714f40ac4a923c7994fc"
     },
     {
-      "id": "resource-1a3ce2a60a95475d58dcff5c",
-      "title": "read-export.c — Check the column order, decode a single-line caption and validate both fields.",
+      "id": "resource-91acb95922113464add83bb0",
+      "title": "load-csv.c — Check the header and the full set of positions before accepting a CSV file.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/read-export.c",
+      "path": "content/labs/native/score-series/load-csv.c",
       "kind": "example",
-      "sha256": "30acc3f0828a59318d904461155a5ea3811adf5777c70e5aea0e51c7ad70a7ce"
+      "sha256": "1ba6fd3898195bebc541a3eedfabdee3fc90d6707f705e6115e1c872925e5493"
     },
     {
-      "id": "resource-fd457e514e6d95802381b4cd",
-      "title": "round-trip.c — Write a picture as CSV, read it back and compare the actual fields.",
+      "id": "resource-b43d3c50616d857c57db11e2",
+      "title": "csvfile.h — Describe complete CSV file validation with distinct data and file errors.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/round-trip.c",
+      "path": "content/labs/native/score-series/csvfile.h",
       "kind": "example",
-      "sha256": "23c543bcf7213f91b5436fe9f7555689e911012433a73ea7eddf2ccd2d36615a"
+      "sha256": "eb613d2b961491e344665718a66dcb8ae96cb745e60ab60b92f175220feab03f"
     },
     {
-      "id": "resource-6eb73527e5b4df9cf49da6da",
-      "title": "csv-picture.h — Describe the supported single-line CSV input and output contract.",
+      "id": "resource-85cf38b1db927067e105b05c",
+      "title": "csvfile.c — Commit complete CSV tables only after a checked read and close.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/csv-picture.h",
+      "path": "content/labs/native/score-series/csvfile.c",
       "kind": "example",
-      "sha256": "18ab0fa0fd7bcc5db19d05d2c8eef5ed8eba3c8577afdeabb901e82638446d4e"
+      "sha256": "59eaf918e106c7ecdc40a4fd8fb1d43a3e2b6f39996e0d6e4d877318ec122725"
     },
     {
-      "id": "resource-495cc51087c8af0e25877243",
-      "title": "csv-picture.c — Decode and encode a two-column photograph without losing caption punctuation.",
+      "id": "resource-179fe55c48169e1eec9800fd",
+      "title": "by-position.c — Compare two complete CSV tables by original position rather than row order.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/csv-picture.c",
+      "path": "content/labs/native/score-series/by-position.c",
       "kind": "example",
-      "sha256": "a53f1989c57b69f1d60f1d38fbfaa80b0edc450e809952f04e7f8ac4518e16a4"
+      "sha256": "a367098e26ac3c5606c2c8e9fef5e3414e98699b7b9a33df37749dec1fef344d"
     },
     {
-      "id": "resource-e9757593b01bf9e6c00ba938",
-      "title": "exhibit.csv — Supply three example captions including a quoted comma and a double quote.",
+      "id": "resource-5e94eb533c6ae4e3dcfd051f",
+      "title": "by-order.c — Report the first change in the sequence of original positions.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/exhibit.csv",
+      "path": "content/labs/native/score-series/by-order.c",
       "kind": "example",
-      "sha256": "eec84b439d1d80fc36aec3c429f67f3b45ae8128bc49cd2c2c1447ebc0826710"
+      "sha256": "2340be19f470da428c749f1aceb70986619b2621db2f3a265d753f913c280238"
     },
     {
-      "id": "resource-89fda0d517686696cb1715a8",
-      "title": "misquoted.csv — Reproduce an unclosed caption after a valid first record.",
+      "id": "resource-dbb9f6e4fa5f0a3380f530cd",
+      "title": "writer-check.c — Compare the CSV writer with an independently specified byte sequence.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/misquoted.csv",
+      "path": "content/labs/native/score-series/writer-check.c",
       "kind": "example",
-      "sha256": "bbbcbeb2e841e58073e92fca3c9648fc99d09fbb5d309143652d5eaa24d76c4a"
+      "sha256": "f6c5feb4e4fcdc8c2c98cc741d30a565e82374f4b20367a692f5670897d4c6d1"
     },
     {
-      "id": "resource-0422db7e19c4afbeaeac08fb",
-      "title": "Can you spot the extra field?",
+      "id": "resource-525dc909f0bdd6964f3e316d",
+      "title": "Test rejection and acceptance",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/reject-fields.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-35-trace.svg",
       "kind": "image",
-      "sha256": "d84014146589cf3e1fd2bade690a7276a8e969038e0781b5e9d4eee11679967f"
+      "sha256": "628fe529ee5490551f5ba3829e3225837b37c58afd7f5e13cc348b9b5b4028dd"
     },
     {
-      "id": "resource-0103839ed7d776775a25fe14",
-      "title": "Which picture should remain?",
+      "id": "resource-9299bf01cab1525191e8d2e4",
+      "title": "Check the test itself",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/reject-proof.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-35-result.svg",
       "kind": "image",
-      "sha256": "77f306d088dc04ffbf7efd5a53a23e76ccfbf4cb3a89c3b0985a9cf015e0ba28"
+      "sha256": "64b9274c2e73886dde43fa4d67d43eda2903333a388b09cbf9642716dbf8df80"
     },
     {
-      "id": "resource-8fb0ebdbb9887f8848720592",
-      "title": "Every row looks reasonable",
+      "id": "resource-928ed6965cc34ba938298f0a",
+      "title": "Compare the position columns",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-repeat.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-36-trace.svg",
       "kind": "image",
-      "sha256": "ce6387cf2a7ca098c998c9bf83e39dce34d10a4dd0dc63055c98c7d14e00e2f9"
+      "sha256": "dee0d75bb29edf638e9d518f6ac36e3e4ff7cb75070aeee67fa3bc41aa0a4582"
     },
     {
-      "id": "resource-c015f9b87dba543705d7c134",
-      "title": "Inspect or replace?",
+      "id": "resource-bf2b5545b972339f6a017fe0",
+      "title": "Read the complete result",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/csv-import.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-36-result.svg",
       "kind": "image",
-      "sha256": "1972cd3380d5ad447a84d36e985f9dc2e19f584c81266434e904bf9ede0d33f3"
+      "sha256": "5283d4e7d0c288d96697fa9c587920edd9db67829b62894df42d2d902bbfb8c3"
     },
     {
-      "id": "resource-8390157873a65cea6b4eeb41",
-      "title": "A title in two file formats",
+      "id": "resource-9a57feb4eba478afb3ff748b",
+      "title": "Compare the values by key",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/content-files.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-37-trace.svg",
       "kind": "image",
-      "sha256": "86b4e2d477d264dfb78b98c8b357f3ef47078a6867b65a424f92d8cc01caedfd"
+      "sha256": "c434bc3d7ad9cc025a885955e9be7f815ae5b135305297749df2a7ecdab1b030"
     },
     {
-      "id": "resource-30b47d132cc83a05a1d6f052",
-      "title": "Match the decoded titles",
+      "id": "resource-b53fd9a288349918d97da810",
+      "title": "Change only the second input",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/content-match.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-37-result.svg",
       "kind": "image",
-      "sha256": "6428e76cb907385b207cce916a2bdd7f12a7d447e58453dcd7b556c3cac6eda1"
+      "sha256": "2688aa70c7f5ee45072e6fb8d2fa8052c89443d481c6f10d93c3f2b449b97b67"
     },
     {
-      "id": "resource-c127d6c4ef007402de69b8dd",
-      "title": "Choose the cover photograph",
+      "id": "resource-efa64b05113aa4ad1a67abe4",
+      "title": "Compare row one with row one",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/cover-files.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-38-trace.svg",
       "kind": "image",
-      "sha256": "29a546cef865fd1590f5a3a95ecb667a4b2865cf37f10dacaa43f84b094414a4"
+      "sha256": "71fcfa46d1fd6019075b4c7186319a89a21a7b223a57c173ac7a00666ee25677"
     },
     {
-      "id": "resource-a366e4fdc01449dbf26bbdc5",
-      "title": "Ask two different questions",
+      "id": "resource-f4d5ff27bab55c9b7c42bc21",
+      "title": "Report the first mismatch",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/cover-compare.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-38-result.svg",
       "kind": "image",
-      "sha256": "836a194561eccb6fd1dbabeda5393d16c21bfbcae2beaf3f5b31cfe2aa4cc99a"
+      "sha256": "91739b6df4f9e194ebd7353a3638ddf8fd5d7e3ca4cfdd4f03eb9e53df44b0f0"
     },
     {
-      "id": "resource-0ac1bcb67ad74c4ebc051301",
-      "title": "Predict the bytes on paper",
+      "id": "resource-29b85e7bebb4dc17f0577514",
+      "title": "Count the line endings",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/golden-line.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-39-trace.svg",
       "kind": "image",
-      "sha256": "dcc9d9050465e6fba293aac32fe1b1bfc63adc5bbb83cdd87a36a83ebd789c2b"
+      "sha256": "1f029943eee929913bdda3236d156d4e9ea7e39ab0cb7f14afaea0625c3b7bb5"
     },
     {
-      "id": "resource-3f716a669bd924814741f9ad",
-      "title": "What comes after the title?",
+      "id": "resource-b4438dde75f14b30d798958c",
+      "title": "Keep the length and change a digit",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/golden-count.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-39-result.svg",
       "kind": "image",
-      "sha256": "ce1e427e1fcdd4cf26551db17c06c29decc7db64edc7f1c1d2cdb6c77501a520"
+      "sha256": "76986f99997c9d9acf6e5984b26f6bf3a22171077c81280d5fa779dce7d27514"
     },
     {
-      "id": "resource-2e46d9808841516a6d9d397a",
-      "title": "Check a complete export",
+      "id": "resource-21d88ec1e3398ca0ab375b8e",
+      "title": "Read the new file after closing",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/proof-path.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-40-trace.svg",
       "kind": "image",
-      "sha256": "d319ddc9c54e00513562ef2bce5faa5288e213a0716c27ea168def14640812b7"
+      "sha256": "7dfb0ad25f8e5656d6fe7614fa7b38be233802dcad303422ebff2055cb62cf6a"
     },
     {
-      "id": "resource-5fa1bf72e40bc563ab44dfe7",
-      "title": "Two possible results",
+      "id": "resource-f18c97c60c2a9d17eba65c04",
+      "title": "Verify before reporting success",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/proof-sheet.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-40-result.svg",
       "kind": "image",
-      "sha256": "db7cc1954771fd5220a7797f4b83f26ea930a33c3cceb19a2e2c66b068f62143"
+      "sha256": "ab26aa46e8bd46b6bf11dd1ca1b8ee0bca992da8164c3810e2ad3bf6a2fbecf5"
     },
     {
       "id": "resource-118161446e5f3dbc1d5c9f3e",
-      "title": "Office conversation 151 — Would our reader notice a damaged caption?",
+      "title": "Could a reader reject every row and still pass our test?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/151-damaged-caption.md",
       "kind": "guide",
-      "sha256": "718126f31985083beb4f9a4de1c1ae33c44e0b1b42095c18f364938543f152d2"
+      "sha256": "6a5d29ccca9e15f2cedfb5054f4c0c6a3866adfe88a0e02eec569170e254af38"
     },
     {
       "id": "resource-8b32d187afbf4de209dfb63a",
-      "title": "Office conversation 152 — Why did every line pass but the whole list fail?",
+      "title": "Why did three valid rows fail as a group?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/152-file-or-row.md",
       "kind": "guide",
-      "sha256": "316c7ecc33af494ea9f1ce4727f5693627abdf27cd91d48260c255b3d86b705c"
+      "sha256": "294dd4120a0994575e9347c2f440768774a93731d8fe6b5be8b2996393996a32"
     },
     {
       "id": "resource-8f173e959e45754aa509b9f7",
-      "title": "Office conversation 153 — Can two different files describe the same photographs?",
+      "title": "Can the rows move and still describe the same values?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/153-different-files.md",
       "kind": "guide",
-      "sha256": "3c8377e3b13869d86cbeb6387756c0025c4388aa8869a2cde6033ee73d1694b3"
+      "sha256": "e2d4d6564f7a0ee2611b726c9aee0080c5a4b242c6bdb7184328a9be26bc94d3"
     },
     {
       "id": "resource-cbbb38b256d265846d4a9236",
-      "title": "Office conversation 154 — Why is the wrong picture on the cover?",
+      "title": "Which row moved first?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/154-cover-moved.md",
       "kind": "guide",
-      "sha256": "f2fb082d5cd553a1d565c5fc09a46b7066175c370423771897e82dc0b1723793"
+      "sha256": "ba3a36bbf08b95ad66ed79728e6ae92b75f9310dba35d29dcabe5b4afb42ac3b"
     },
     {
       "id": "resource-69430af100144db7fdc8d20a",
-      "title": "Office conversation 155 — How can we check the writer without trusting the reader?",
+      "title": "What if the reader and writer make the same mistake?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/155-check-the-writer.md",
       "kind": "guide",
-      "sha256": "ce2b288af6d470b560ff8ce96dfb933d200ad4c69e3609da19f211664f61af4d"
+      "sha256": "a0b3e8309f99cb28a6e469a8577c425429f1933f726316b0208a28f8131ea95f"
     },
     {
       "id": "resource-5fa00d50099afeda5a2a7f6b",
-      "title": "Office conversation 156 — Is the whole picture list ready to print?",
+      "title": "How do we know the new CSV file can be read back?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/156-proof-before-printing.md",
       "kind": "guide",
-      "sha256": "f38bbb970a8efccc5f4271135f3a0084f26ef84e668fa55f6061ea04db080be1"
+      "sha256": "0245fbbb51e44cf7566b7f84cfe6ae0e2f3b51b64fba2a8188589564df9d7d32"
     },
     {
       "id": "resource-210e1b8402486a4705caa31f",
-      "title": "Proof a picture export before printing",
+      "title": "Verify an exported file without replacing an earlier one",
       "topic": "computer-to-c-records",
       "path": "content/simple-steps/proof-an-export.md",
       "kind": "guide",
-      "sha256": "7eceb193cf34679fb68166aec67c86af69333f3d413afd88ebcfda5b562de02f"
+      "sha256": "31c77f419a3ded2e9e920683a761d0586aa3e74010c75dad7187c6574caf6c72"
     },
     {
-      "id": "resource-5ab57394cacc6935b68af2a5",
-      "title": "csv-cases.c — Check a hand-written table of valid and invalid CSV rows and the retained picture.",
+      "id": "resource-29e54f5032e145334dd7bf14",
+      "title": "convert-file.c — Write a new CSV file and check every value and position after reopening it.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/csv-cases.c",
+      "path": "content/labs/native/score-series/convert-file.c",
       "kind": "example",
-      "sha256": "cae717e374a14b30a9c497465e684052a83aad43bc2b506a83b967ae572b69bb"
+      "sha256": "2cbd6bb2b849c339ecfd63a4116a2bc9a5a0c8036fa75d9462633c1e15e10aa9"
     },
     {
-      "id": "resource-a33810d5e0a633699d0b0465",
-      "title": "load-export.c — Read an entire CSV sheet and keep the previous one after a failed load.",
+      "id": "resource-5309fb0812c9018bf8363dc3",
+      "title": "arguments.c — Inspect each command argument before indexing it.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/load-export.c",
+      "path": "content/labs/native/score-series/arguments.c",
       "kind": "example",
-      "sha256": "21d12344de637cfeedb1601b1bd831add3193a1e5052e76f277c4961e131f2e9"
+      "sha256": "eab6edb0f55f88b9c16b5aaa68561f60057b14a2ce43069992bd0bc18cf3837b"
     },
     {
-      "id": "resource-bdc46be6f27d533bfc0e2a47",
-      "title": "same-pictures.c — Match a plain picture sheet against a CSV file by number and exact title.",
+      "id": "resource-68e2b1d26e6dfd5478151760",
+      "title": "choose-position.c — Accept precisely one digit between one and three on the command line.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/same-pictures.c",
+      "path": "content/labs/native/score-series/choose-position.c",
       "kind": "example",
-      "sha256": "c70036be4a9e6565bf76711ca7a83fa72e4c258d4f89bf67087e191c52781c8c"
+      "sha256": "304df335a6eb8db0bb1dc26403eb89896a9e7843d194dccab5e29b60951140de"
     },
     {
-      "id": "resource-adc658a939e40b3f034f7f2d",
-      "title": "first-move.c — Find the first position where two otherwise equivalent picture lists differ.",
+      "id": "resource-6e50447d12a0f6095280df64",
+      "title": "contains.c — Use substring search to locate all matching score strings.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/first-move.c",
+      "path": "content/labs/native/score-series/contains.c",
       "kind": "example",
-      "sha256": "68d78ddd6e14f211ae55c413b675a7c348fd5a7fd6e1b047f1c1379a7649fdba"
+      "sha256": "f0ff7a95b5db82398abe52aaf991346cbef1314718482eeb2836eca6865c7128"
     },
     {
-      "id": "resource-f1a25128a5c7322a3a2a3fe9",
-      "title": "check-output.c — Check every emitted byte against an independently written CSV example.",
+      "id": "resource-99586ee9b0eafdcf4210100a",
+      "title": "column-name.c — Compare a typed column name in the C locale without changing the saved header.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/check-output.c",
+      "path": "content/labs/native/score-series/column-name.c",
       "kind": "example",
-      "sha256": "7c216f21a04725dff495291b380597714b88215c9676615e5f8bf52f30a461cb"
+      "sha256": "e309009358d125ef9359ae7a1ff3e2d92de37bbc92128c42b235d63ace53009b"
     },
     {
-      "id": "resource-83761825b9eed6b3e8f0ba17",
-      "title": "proof.c — Write a complete CSV heading and rows, read them back and check both order and contents.",
+      "id": "resource-a3ef3a2fa28ee24b5106a1cd",
+      "title": "query-score.c — Look up the selected position in a validated CSV file.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/proof.c",
+      "path": "content/labs/native/score-series/query-score.c",
       "kind": "example",
-      "sha256": "d1f25182a58f04d84e302cf0777cd25bf1833375eb2a651c16ca3ce4c282f54b"
+      "sha256": "47ab29c76526f5b9c163f01da777d701d488545ef71825418169ae681f8080d0"
     },
     {
-      "id": "resource-af12b17b32f6d909f07cdb5d",
-      "title": "csv-sheet.h — Declare the stream and file operations for a complete picture sheet.",
+      "id": "resource-974c117b567815688e58e3f5",
+      "title": "find-score.c — Use separate exit statuses for a match, no match and a failed search.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/csv-sheet.h",
+      "path": "content/labs/native/score-series/find-score.c",
       "kind": "example",
-      "sha256": "874d94444a3eb6443cd93426d87d4663f01af62f3fd260806e3d58a0cddf7bc6"
+      "sha256": "7e88bb8d83933d64dd772c47347a1d534170c33ec5f58611eb294a67fc276543"
     },
     {
-      "id": "resource-2c1c3cdb2f21ed284d9da075",
-      "title": "csv-sheet.c — Validate headings, unique numbers and capacity before replacing the displayed sheet.",
+      "id": "resource-39ab177c61c0ac535143ceca",
+      "title": "all-matches.c — Keep all positions when more than one score is equal.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/csv-sheet.c",
+      "path": "content/labs/native/score-series/all-matches.c",
       "kind": "example",
-      "sha256": "9cd22840fae12363076c9c1bd5a782b066179088207e3fc3c2a2427720de6545"
+      "sha256": "f5df08328124be94a8396b502169ab1e2e2eb4f694d94e21fcce7be57679f795"
     },
     {
-      "id": "resource-8b03182a79962d2c4b0d69a3",
-      "title": "captions.txt — Represent the exhibition pictures in the original colon-separated format.",
+      "id": "resource-5a424cbbc2c0329e2b44802b",
+      "title": "restore-selection.c — Find the selected record again by its original position after a reorder.",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/captions.txt",
+      "path": "content/labs/native/score-series/restore-selection.c",
       "kind": "example",
-      "sha256": "73f352be1b671b6c6c0b87363c8ec386a8fb079e3b66a8eb55bd9c1bc1d140aa"
+      "sha256": "824c8e0ab88e595433f5a620d4effaafdfa68f4e78915038b759c2a059aa94ce"
     },
     {
-      "id": "resource-4f578cf30990f4c65495c2c1",
-      "title": "moved.csv — Move the cover picture without changing the three IDs or captions.",
+      "id": "resource-14387bb2b82fe2f36fad9f2c",
+      "title": "scores.txt — three valid positions",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/moved.csv",
+      "path": "content/labs/native/score-series/scores.txt",
       "kind": "example",
-      "sha256": "60ec4f77252cd6d5ea5967e005e23548298d6875d25ea2d91d7166a5efa9565f"
+      "sha256": "a85c5b15343c5d4e363fec4f93a7a9f3b487540adb439db24031c4f9c7d7b044"
     },
     {
-      "id": "resource-f3d99f27f37f16b8f0025ee7",
-      "title": "conflict.csv — Show how two individually valid rows can reuse an identifier.",
+      "id": "resource-6b499775e93412ec07e9529c",
+      "title": "revised.txt — three moves and one edit",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/conflict.csv",
+      "path": "content/labs/native/score-series/revised.txt",
       "kind": "example",
-      "sha256": "6aad5aaf9dcc9e70984ed1b4f9fcaa70beaa824776465e6938d197aeb0871f54"
+      "sha256": "1607eb43dd6c02e92e8f0ee71c83415603e9abf23b8e2c38528b7b1f91288fdf"
     },
     {
-      "id": "resource-39173b7bc7287968fc4096a8",
-      "title": "Two words reach the program",
+      "id": "resource-d0e713a74264d10b62df3003",
+      "title": "Group the words",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/args-split.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-41-trace.svg",
       "kind": "image",
-      "sha256": "3e6b0d0ec3b839bf4548c894f4b7df631da26639a3125968596293b6fb0fac83"
+      "sha256": "3376e092b9b248fe44f6d382b78a94445443b90087534cbc59a9abe8cc82aa9d"
     },
     {
-      "id": "resource-2fb700260d7d0b940047d66a",
-      "title": "Keep the words together",
+      "id": "resource-9a98aefcd4aef765983f049d",
+      "title": "Remove the quotation marks",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/args-one.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-41-result.svg",
       "kind": "image",
-      "sha256": "a007ebb2f1f0e73e0491202a3f7117ce04fbc2928ee9f6f65a0de668c791f6ef"
+      "sha256": "90af2a2b7d8573a67a6c12e1c963bce841d9aa9f6f5c7900dcaf9ffbc29190b7"
     },
     {
-      "id": "resource-4b1b421f35bb84f8ac799414",
-      "title": "Read the complete request",
+      "id": "resource-82c1e4fe7842b896a770ebe8",
+      "title": "Check the whole argument",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/typed-input.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-42-trace.svg",
       "kind": "image",
-      "sha256": "869ef061e3f581c53cb3beeeb14e4ba697dc42d2b831ad69108b74979c5c578c"
+      "sha256": "f69ddccd7cdd1bb894426a4df571120eafcfee4dbe43bf0e9e8e4188a88b52fe"
     },
     {
-      "id": "resource-392deb7dbce044b1c9e17929",
-      "title": "Build picture number 125",
+      "id": "resource-c6d95fff2573b3c32bfbf14b",
+      "title": "Try the same first digit",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/typed-test.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-42-result.svg",
       "kind": "image",
-      "sha256": "940b3c4047c54f6cc2a736fea910d656bcc76d821cf4c22e7277715c6f1f0f06"
+      "sha256": "d470cf12eb5cc7b35f91dc95e98a869d7992ea87c0f25139a56bc792ce823bdd"
     },
     {
-      "id": "resource-49ea8e0d0f40ecf8dfdbebdc",
-      "title": "Where does the word begin?",
+      "id": "resource-a5cc7553e14c61c289d03c91",
+      "title": "Find a sequence inside a string",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/title-whole.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-43-trace.svg",
       "kind": "image",
-      "sha256": "2e1ec10cea0cc202b3f184ca0e62ee5997e5e5780bdd4582400e97cf2b233eb7"
+      "sha256": "1b3061efb887c9628b05b19a2c440445632b01743ae280e6fa50e7095bcf0a54"
     },
     {
-      "id": "resource-7642d22d9039d14e6083c650",
-      "title": "Two questions about a title",
+      "id": "resource-7b0163d88f941afb5ded5220",
+      "title": "Count records once",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/title-part.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-43-result.svg",
       "kind": "image",
-      "sha256": "422705e5462afceb2d9a7ce2c48f96445f3bf9340e451d8b8bdfada9c820e02c"
+      "sha256": "269fdf48fc2eb75051892b38958c4013fdbfe16dd15ed5f26f9c7f6ea9404435"
     },
     {
-      "id": "resource-6c5f177e259b0b97ec11c80c",
-      "title": "Which labels contain door?",
+      "id": "resource-e5c9edb962178dc5cb923a9b",
+      "title": "Compare letters and length",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/search-case.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-44-trace.svg",
       "kind": "image",
-      "sha256": "b3414bb8ee8740338939e6f4417d3764970d4e2d2c5cffc8a63f450fed6dd216"
+      "sha256": "072424a4a4b147f6e40cbb78ab4fd3aea2295e98a3347b2333b4c9fbe1a30cb7"
     },
     {
-      "id": "resource-5d6bd9c0b179922cb16a9d94",
-      "title": "Compare letters in memory",
+      "id": "resource-859c4ca7b8cf3e1d2b644abe",
+      "title": "Compare two rules",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/search-walk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-44-result.svg",
       "kind": "image",
-      "sha256": "d428e8a40a681dea18eb1068ec70b120b54ae4aea1359f29a6106ec9a481288c"
+      "sha256": "3967843436c6b3cc4267e98c8fd32edb62fb0ab28cf5b60344f317e106e689dd"
     },
     {
-      "id": "resource-55df8ab63d7ad40903c5678a",
-      "title": "Choose a kind of search",
+      "id": "resource-ec2358e82046544e2ee16842",
+      "title": "Search by the saved position",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/query-help.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-45-trace.svg",
       "kind": "image",
-      "sha256": "be320792afcd1384c2fa15b9fe7d4fb3169660e134ea6509040b0c29aaf34182"
+      "sha256": "92acb6d8680ddaae9300a11b2da15edc52a2b48e76f95faeadc365a4dd747dc0"
     },
     {
-      "id": "resource-a951d24996507123990976f6",
-      "title": "The search keeps the sheet in order",
+      "id": "resource-8be51605243d354082f5e0aa",
+      "title": "Read all three numbers",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/query-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-45-result.svg",
       "kind": "image",
-      "sha256": "10ea618debccc6a79ddffedb9f8230be7231344aa20a5c4fbd863925d9353bdc"
+      "sha256": "b5784cd098c536a0b06cdd3e44e140b557c3b729fe574448d72bec02437bc3af"
     },
     {
-      "id": "resource-5077f9e954f5d1c993170542",
-      "title": "What happened to the search?",
+      "id": "resource-45e437c9d7b2216d40bbbcfc",
+      "title": "Choose the right answer",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/query-states.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-46-trace.svg",
       "kind": "image",
-      "sha256": "bae947577062cfd137e44f6b2b0b161a1a6fd46c4116f244295d71d0411d552d"
+      "sha256": "f62037917fd7066d9ec70e086ae34c6f3e27ba4b59ce2a90d36795075e21a3a7"
     },
     {
-      "id": "resource-5a5a677db69d5f4a9f6028c6",
-      "title": "Check the result immediately",
+      "id": "resource-1e050bf7d3dea1e3f0db656c",
+      "title": "Read the message and the status",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/query-exit.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-46-result.svg",
       "kind": "image",
-      "sha256": "aa2aa78713b39c705c3b3477594650a03b2d8fde275dd3ca193f166310281a87"
+      "sha256": "1ff948f6061081d257a1570701a15572cececa57f8d946500eb419a989302b19"
     },
     {
       "id": "resource-2fe4406f5cf9f76a4553b317",
-      "title": "Office conversation 157 — Why did my title arrive in two pieces?",
+      "title": "Why did the terminal give my program three arguments?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/157-two-words.md",
       "kind": "guide",
-      "sha256": "5899f433e5cdfc002dd76a9929f6af1c3339a581f9ee09cc5e07e1e141a46705"
+      "sha256": "7e2c9fb3420f3cfc75ab9dc3ed7ce8a73b5618e1145d8de44caa5790e270096b"
     },
     {
       "id": "resource-f3858a2c1d15eb72826a8065",
-      "title": "Office conversation 158 — Did the reader ask for picture 8 or picture 8x?",
+      "title": "Should the program accept 2x as position two?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/158-typed-number.md",
       "kind": "guide",
-      "sha256": "2e601b5eb66106d60ed59f8114ab83922d84b5ae7c2bd7db4c5f016c5db60bf6"
+      "sha256": "d441ad6ac8923c39dd2b84e6422192f08dd519ba27634df4411dfcb3dd437487"
     },
     {
       "id": "resource-0f358fc17a27cc654f6b3ca5",
-      "title": "Office conversation 159 — What if I only remember one word of the title?",
+      "title": "Which scores contain the digit 7?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/159-title-fragment.md",
       "kind": "guide",
-      "sha256": "8b2dc587e1e2cfffe295c2bde624e248126dde64ed026d92fadcf0860d4b0aea"
+      "sha256": "485bc96f86821e717b7fca85cbeb664af8cb8d530953b279f446c69a6bdfaf44"
     },
     {
       "id": "resource-d68ad4d361088449af7425b2",
-      "title": "Office conversation 160 — Does a capital D make a difference?",
+      "title": "Should Score and score find the same column?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/160-capital-door.md",
       "kind": "guide",
-      "sha256": "60aaeb9a1e1ea6e7a45ff5d19fb141e4e40679b068fc773c1d01df85358c80cd"
+      "sha256": "7935ceaf56108b6c9962cc4234993551b20ea9c4c7836063a7e3e09576c6d40b"
     },
     {
       "id": "resource-5d941269b7162f6732a4c575",
-      "title": "Office conversation 161 — Can I search the picture list from my terminal?",
+      "title": "Where is position one after the file is sorted?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/161-search-the-file.md",
       "kind": "guide",
-      "sha256": "c2b65124d8655996c42403a6e58352211cfaabfbbcf930faf39017427add020d"
+      "sha256": "7bd7173a34a961f9ede407eeae0fc3f6bb45bb580228fa077c9d676d1a2b52e8"
     },
     {
       "id": "resource-376191612521a53e46e580e9",
-      "title": "Office conversation 162 — Did the search fail or did it find nothing?",
+      "title": "Did the program look at all three scores?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/162-nothing-found.md",
       "kind": "guide",
-      "sha256": "f9bdde9d735661b9b00c19cf3b63d1301fb725802a3046bcb1db1bc7fb3f72f1"
+      "sha256": "f443be7dbba7cda7d2b463c9a5e0f0e709d04fc0e7de76eb59c5087335fd6914"
     },
     {
       "id": "resource-8821ea99c6ed8a1a7f7ac305",
-      "title": "Search a picture list from the terminal",
+      "title": "Distinguish a missing value from a failed search",
       "topic": "computer-to-c-records",
       "path": "content/simple-steps/search-picture-list.md",
       "kind": "guide",
-      "sha256": "8fdc58a331eecc1b7e1332f9e977ed7721e79dec0694abd78bc8812fb7cf2f39"
+      "sha256": "ab90bd122a5f748465dc53eb1ff072518a207464aec7fefee1b86998b6b0c279"
     },
     {
-      "id": "resource-1dd992e5d34e682704564d84",
-      "title": "arguments.c — Inspect the arguments the terminal gives to a program before searching.",
+      "id": "resource-2fb5677647fdf39fb56e795a",
+      "title": "invalid.txt — out-of-range score",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/arguments.c",
+      "path": "content/labs/native/score-series/invalid.txt",
       "kind": "example",
-      "sha256": "66abf57687bfcecf58de03041af73c5babfc691d57aace0ac4ab138c1c3a4b4e"
+      "sha256": "c203cdbdfd9a6c55eb439a674175ab7e7ccf20b00778716f8cc20c2d816f39a2"
     },
     {
-      "id": "resource-973e268f0f8b16971656d619",
-      "title": "typed-id.c — Separate a complete picture number from text that only begins with a number.",
+      "id": "resource-cece8235066392b597317b7a",
+      "title": "repeated.txt — duplicate position",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/typed-id.c",
+      "path": "content/labs/native/score-series/repeated.txt",
       "kind": "example",
-      "sha256": "1c03ea63efbd037ade70f2eecdb64aecb6cf9e994b2744ace29fd408e8a9655d"
+      "sha256": "cf7d3a14a33e84ea3290dfa571016387c2bc2160a5c51001349b7a148c20020e"
     },
     {
-      "id": "resource-ab56068bb7b74be41bb18c61",
-      "title": "fragment.c — Compare the entire caption with a search for a few consecutive characters.",
+      "id": "resource-bed702b07ed419b6c42f969a",
+      "title": "recovery.txt — oversized line",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/fragment.c",
+      "path": "content/labs/native/score-series/recovery.txt",
       "kind": "example",
-      "sha256": "6592e01eca35ea1a34638fdf6ddabe425160c14c3db16180fb197eb7f4dcbbbb"
+      "sha256": "0715a729c949169a6d56076b6490c49efbd0667ae8515ff9543ca0d0a4918ac6"
     },
     {
-      "id": "resource-6624b057e483cb9464c57f46",
-      "title": "case-search.c — Compare plain ASCII letters without changing the displayed caption.",
+      "id": "resource-a4f93f7492a02abd79828fb3",
+      "title": "scores.csv — three accepted rows",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/case-search.c",
+      "path": "content/labs/native/score-series/scores.csv",
       "kind": "example",
-      "sha256": "2115299da3caf5670d4648ff6cc4be67617538cf6bfdea601182b6d40af8564c"
+      "sha256": "baedf1481cf16303cf012eb356c9609554175c91b43cf016f30b6b7675fd0bf8"
     },
     {
-      "id": "resource-dbd3ba2c21e7c0ff33524834",
-      "title": "catalogue.c — Validate a search request and the whole catalogue before printing matches.",
+      "id": "resource-c31858e7fb70e2ed54f8bfb9",
+      "title": "conflict.csv — duplicate in CSV",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/catalogue.c",
+      "path": "content/labs/native/score-series/conflict.csv",
       "kind": "example",
-      "sha256": "49c09c72c6a0b7f08c1bafdaa4a04e3e5645b7d6fd4ec412c6bcde849099b746"
+      "sha256": "572c50989e3910b09bae29b21d9e33d28ff769c3a2df1830240132713f6fe188"
     },
     {
-      "id": "resource-5640d0f40bd6219fc442057f",
-      "title": "check-query.c — Use result codes to distinguish no match, bad input and an unreadable catalogue.",
+      "id": "resource-1c363979fd47883824309284",
+      "title": "moved.csv — same rows in a new order",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/check-query.c",
+      "path": "content/labs/native/score-series/moved.csv",
       "kind": "example",
-      "sha256": "ecfe0867363819c5d71a06bb3d8cc776576772f50117c59d03ff7cd1e14e577a"
+      "sha256": "cd3c1e1e556311fed035d2530402b2d612b32cc0632f9f86db34ba79c94121b7"
     },
     {
-      "id": "resource-474f66c648ef48d33fff2526",
-      "title": "query.h — Define a search request and a result containing matching positions.",
+      "id": "resource-4f141f55c6ba372e8217f786",
+      "title": "ties.csv — two scores of 72",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/query.h",
+      "path": "content/labs/native/score-series/ties.csv",
       "kind": "example",
-      "sha256": "4d28d0f73eda35432ff4d2deddd497709b6efff1a723389592fe7c249fe745b2"
+      "sha256": "8e937d8f7acc8edf2051f8a70fc97544800d06d6f3c90bd33a1225f5a15186fa"
     },
     {
-      "id": "resource-a433b8398f5d78e2085bc040",
-      "title": "query.c — Check a search request and select matching pictures without changing the sheet.",
+      "id": "resource-d7b20d5d05adbf7571c913f7",
+      "title": "reordered.csv — the two equal scores moved",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/query.c",
+      "path": "content/labs/native/score-series/reordered.csv",
       "kind": "example",
-      "sha256": "ed8e92d9d41bf5cb9e074c49203fdba2fb4697cf73dc5a57e02bd50866272562"
+      "sha256": "83ffdfb538cae95d8fbf154024c14c9d385bc1dea92d48fe28c1f29a4f6d2207"
     },
     {
-      "id": "resource-7273067dfdf6ac7a71f61ac4",
-      "title": "Two photographs of Bay 2",
+      "id": "resource-3e1df8ab57332d3a35e9337a",
+      "title": "Keep both matching positions",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/pick-pair.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-47-trace.svg",
       "kind": "image",
-      "sha256": "56936dede14b0bd8a0d9892c38759c36ee4fd833e9fda9597372fd6bc04fd958"
+      "sha256": "d628cd5e7dd7a22488d83662c78df4672e151b2c82098cc300661f1962d918ae"
     },
     {
-      "id": "resource-ce4fbebdeef8503b311bbd5a",
-      "title": "One match or a choice?",
+      "id": "resource-deca04ac71b8d20c1908823c",
+      "title": "Finish the entire search",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/pick-title.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-47-result.svg",
       "kind": "image",
-      "sha256": "0182e59cb497f372b69a7441ce697c0bcd6f34a0bce6aef8a84c953063fa3285"
+      "sha256": "6c09cce2c125fb42095e4a170ddacf53db3b313b59bf93abe626157573185e61"
     },
     {
-      "id": "resource-1720ec6e3d7c86cc9271e401",
-      "title": "Remember picture 12",
+      "id": "resource-3d00b79a3b8523b49a186d17",
+      "title": "Track position three",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/pick-shift.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-48-trace.svg",
       "kind": "image",
-      "sha256": "53d77fd53569fe2ace0424bb22d3f0b05326f688318ada32dab8573c1ef9ebf5"
+      "sha256": "d7bbeca19ad0d1e17216173d7355533b195a65a1fa9afb691241ca19ac9be642"
     },
     {
-      "id": "resource-9e87c6bebb8ae7ea0d233052",
-      "title": "When the new list arrives",
+      "id": "resource-84c5f5251c9a0f97b58d48f7",
+      "title": "Find the saved position again",
       "topic": "computer-to-c-records",
-      "path": "content/assets/illustrations/office-video/pick-gone.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/record-48-result.svg",
       "kind": "image",
-      "sha256": "70d785ca61c6bee43f569317ec9d38b86623b1991f85fd7ff55b5b4fd860f6de"
+      "sha256": "64fabe04d0d36ba2c9b404e5ae483e86f6bbeee732d133465963843749b7d3af"
     },
     {
       "id": "resource-b0b5b30d34332400ef7dae4c",
-      "title": "Office conversation 163 — What if two pictures have the same title?",
+      "title": "Which 72 did we find?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/163-two-matches.md",
       "kind": "guide",
-      "sha256": "3516785bfe4b05a4ca1444f0c19b43449703007b43e8c54100b567e5ab883c8c"
+      "sha256": "30fb12bde938bf86d8a296c7932a2e41025d9b896d0b2d69d160cef3bcf67809"
     },
     {
       "id": "resource-8502f0fad9f4e94bc8aff141",
-      "title": "Office conversation 164 — How do I keep the right picture selected?",
+      "title": "How can we find the same 72 after the rows move?",
       "topic": "computer-to-c-records",
       "path": "content/videos/scripts/meet-umicom/164-remember-my-picture.md",
       "kind": "guide",
-      "sha256": "a572932ea041774e0c69aaa0f36aa60ba742ac8a704e15d4c99650522cd6a67b"
+      "sha256": "18a0153b7b8382d1bbfd4515d4aa38e310467cca44cc833b3056b331e0ee08bd"
     },
     {
       "id": "resource-9dd34c19c7c078682c8e80af",
-      "title": "Keep a photograph selected after a change",
+      "title": "Keep a selection when equal scores change places",
       "topic": "computer-to-c-records",
       "path": "content/simple-steps/remember-a-picture.md",
       "kind": "guide",
-      "sha256": "e5c717039192595f60290a5dac8d2680d120bb06e0d0d5bd59c63bdfdbae4156"
+      "sha256": "6cc5a2ac3a406f8ae8436aa12633af6c5eaf59fc00a688ec0de32e173e6a53ff"
     },
     {
-      "id": "resource-cc389391d49bd586379896e3",
-      "title": "same-title.c — Offer all exact matches and leave the choice with the person who knows the photograph.",
+      "id": "resource-c84499b785deefa985ac9904",
+      "title": "maximum.csv — one score of 100",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/same-title.c",
+      "path": "content/labs/native/score-series/maximum.csv",
       "kind": "example",
-      "sha256": "42c5ac67542bfa0684ed13b9a90533117fa3c6a5d87f766a0191cea8a3b79689"
+      "sha256": "fa649f90b30f65ce5e1700b3b428d1762d74210cf5497b77638281e075872fd3"
     },
     {
-      "id": "resource-bf968efd4ce847b5ed806d08",
-      "title": "remember.c — Keep a selected picture number across a reorder and handle its absence explicitly.",
+      "id": "resource-d5892f827818f0256570c1ea",
+      "title": "quoted.csv — quoted decimal fields",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/remember.c",
+      "path": "content/labs/native/score-series/quoted.csv",
       "kind": "example",
-      "sha256": "611b9167f18b213cfe6f889ea109494482d4a056d7b04820ebe6dd1bc0a4c66b"
+      "sha256": "3b9faceedc9ec0b05b5cb74f90a49d78e81e1c8fc609c474a535d5d4f8d5dd80"
     },
     {
-      "id": "resource-f4f2674a24312bf5891157ed",
-      "title": "two-views.csv — Show two photographs with identical titles and distinct identifiers.",
+      "id": "resource-63a054f759d548b2100cdfda",
+      "title": "incomplete.csv — empty score field",
       "topic": "computer-to-c-records",
-      "path": "labs/native/picture-records/two-views.csv",
+      "path": "content/labs/native/score-series/incomplete.csv",
       "kind": "example",
-      "sha256": "b304714e4b6861c1e354a56b84f80a2fb9a0818288fed8e7ff5a79636b85760b"
+      "sha256": "17e9fd7a0480c2a6da0b2d9277fc8b3d3e99486812b7e4b39fe16c25666ba284"
     }
   ]
 }

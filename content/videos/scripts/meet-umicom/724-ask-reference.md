@@ -37,13 +37,15 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “Read the bottom row from left to right. It should be 2, 0, 1.”
+**Adam** “Can I put each value back without sorting a second time?”
+
+**Sammy** “Use the saved index as the destination in a separate array. Each original position occurs once in this example. Check all three destinations before reading back the sequence.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Place each printed score in an empty three-cell array using the printed index. Use the original data.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep each score beside its original index when moving the rows. Show the saved index and the current position in different columns.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the indices appear as 0, 1, 2, check whether you printed the loop counter.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/08-ask-reference.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-reference-c/08-ask-reference.md) on screen.*
+
+[Work through the example](../../../start/visitor-reference-c/08-ask-reference.md) · [Previous episode](723-check-register.md) · [Next episode](725-read-slip.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,12 @@ Stage the office conversation “Why does the desk ask for my reference again?�
 
 [Next episode · How do I read yesterday’s requests?](725-read-slip.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Read the bottom row from left to right. It should be 2, 0, 1.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/08-ask-reference.md) on screen.*
 -->

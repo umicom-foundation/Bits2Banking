@@ -29,11 +29,15 @@ The condition is false at index zero. Later calls print a comma and space before
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/visit_scores/step-6.svg)
 
+**Why is an empty string one of the alternatives?**
+
+At position zero there’s no previous field to separate. For every later position the other string contributes a comma and a space immediately before the number.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("%s%d", i ? ", " : "", value);` in `visit_scores.c`.
-3. Predict the result of this experiment. Evaluate the two string alternatives for indices zero and one.
+3. Evaluate the two string alternatives for indices zero and one.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -119,4 +123,8 @@ Replace `"Dana"` with an empty string in a copy. Predict whether the first messa
 
 [Previous](05-print-block.md) · [Next](07-print-snapshot.md) · [Course contents](index.md) · [Office conversation 834](../../videos/scripts/meet-umicom/834-print-decline.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Evaluate the two string alternatives for indices zero and one.
 -->

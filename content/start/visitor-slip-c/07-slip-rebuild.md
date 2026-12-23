@@ -29,11 +29,15 @@ One assignment proves an integer was read. It does not prove its value was the e
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_score/step-7.svg)
 
+**Does one successful assignment prove I got the right score?**
+
+It proves an integer was assigned. The value might still be different from the one we expected. Follow the final comparison after the stream has been checked and closed.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `if (fclose(in) != 0 || error || read_count != 1) return 1;` in `save_score.c`.
-3. Predict the result of this experiment. Write 73 in a fresh run. Keep the final comparison unchanged.
+3. Write 73 in a fresh run. Keep the final comparison unchanged.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -133,4 +137,8 @@ Trace a quantity of `0` on paper. Conversion succeeds, but the desk still refuse
 
 [Previous](06-slip-digits.md) · [Next](08-slip-ask.md) · [Course contents](index.md) · [Office conversation 851](../../videos/scripts/meet-umicom/851-slip-rebuild.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Write 73 in a fresh run. Keep the final comparison unchanged.
 -->

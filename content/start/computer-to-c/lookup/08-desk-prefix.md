@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/lookup/08-desk-prefix.md
 
 PURPOSE:
-Start at the lower bound and include every consecutive title with a matching prefix.
+Use the length of the requested prefix in a bounded comparison.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,73 @@ LICENCE:
 MIT
 -->
 
+# Find names that begin with the same letters
+
+Use a prefix, the opening part of a word. Type `s` first. Then type `sn`. Work out which names remain after the extra letter.
+
+## 1. Compare the requested length
+
+In `matches`, the prefix branch calls `strncmp`. For `sn` the length is two. The comparison succeeds if the first two characters match, regardless of the following letters.
+
+![Narrow the prefix. sn              snprintf](../../../assets/illustrations/c-workshop/score-series/lookup-08-trace.svg)
+
+## 2. Read `starts-with.c`
+
+Save these supporting files in the same folder. [io-names.h](../../../labs/native/score-series/io-names.h) and [io-names.c](../../../labs/native/score-series/io-names.c)
+
+Save [starts-with.c](../../../labs/native/score-series/starts-with.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "io-names.h"
+#include <stdio.h>
+
+int main(int argc, char **argv)
+{
+    if (argc != 2 || !*argv[1])
+        return 2;
+    size_t found = show_names(argv[1], PREFIX);
+    printf("Matches: %zu\n", found);
+    return 0;
+}
+```
+
+The request length determines how many characters matter. A length of zero would make a zero-length comparison equal for every name. This program rejects the empty argument before searching.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `starts-with.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra starts-with.c io-names.c -o starts-with.exe
+.\starts-with.exe sn
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra starts-with.c io-names.c -o starts-with
+./starts-with sn
+echo $?
+```
+
+![Check two letters. snprintf](../../../assets/illustrations/c-workshop/score-series/lookup-08-result.svg)
+
+Try `s` and expect four names. Try `sn` and expect only `snprintf`. Try `SN`. This program uses the text directly, so the uppercase spelling gives zero matches. Compare that with the earlier lowercase-key program.
+
+[Practice guide](../../../simple-steps/three-caption-requests.md) · [File and compiler reference](../../../wiki/caption-lookup.md)
+
+[Previous](07-desk-repeats.md) · [Episode 251](../../../videos/scripts/meet-umicom/251-desk-prefix.md) · [Next](09-part-of-caption.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Start at the lower bound and include every consecutive title with a matching prefix.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Find titles that begin with a word
 
 A visitor remembers the sign started with Lift but cannot recall the rest. An exact search would miss Lift lobby. We can compare the first few letters instead.
@@ -93,3 +160,5 @@ The start position from `caption_range` still helps when there is no whole title
 Run again with `"Lift l"`. The quotes keep the space in the argument. No full title equals this request. The first position still leads to Lift lobby on page 7. Try `Y` as well. The list ends before any heading starting with y.
 
 [Previous](07-desk-repeats.md) · [Next](09-part-of-caption.md) · [Course contents](index.md) · [Office conversation 251](../../../videos/scripts/meet-umicom/251-desk-prefix.md)
+
+-->

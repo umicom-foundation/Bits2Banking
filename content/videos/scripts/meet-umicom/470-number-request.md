@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/470-number-request.md
 
 PURPOSE:
-Stage the office conversation “What’s wrong with typing 44A?”
+Demonstrate the lesson with check-topic-key.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is 49 invalid or just absent from the list?
+
+**Episode 470** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Decide which question comes first
+
+*Sara and Sammy look at `check-topic-key.c` on the office monitor.*
+
+**Sara** “I've typed forty-nine and I've typed a hundred and twenty-one. Neither is in our extract. Would you give me the same message for both?”
+
+**Sammy** “Look at the first and last numbers in the full C outline. They are 1 and 120. Our exercise accepts plain decimal numbers in that range with no leading zero. Only then do we search the four selected entries.”
+
+## 0:25–1:15 · Separate validity from membership
+
+*Show [Separate validity from membership](../../../assets/illustrations/c-workshop/score-series/outline-key-10-trace.svg) on @image1. Trace 49 through both checks.*
+
+**Sara** “Forty-nine is the break statement. I can find it in the full course. A hundred and twenty-one is past the end of the outline we're using.”
+
+**Sammy** “The converter rejects an empty string, too many characters, a leading zero or a character outside the decimal digits. It checks the upper limit before storing the number. The second function answers a different question about membership.”
+
+**Sara** “Why reject zero four one? I can still work out what number that means.”
+
+## 1:15–2:20 · Read the seven classifications
+
+*Show [Read the seven classifications](../../../assets/illustrations/c-workshop/score-series/outline-key-10-result.svg) on @image1. Compare the last accepted number with the next integer.*
+
+**Sammy** “You can. The file format here uses one spelling for each number. If you did decide to allow extra zeros, when should you check whether two entries have the same number?”
+
+**Sara** “After conversion. Otherwise the two spellings could appear different even though they describe the same lesson.”
+
+**Sammy** “Replace 041 with 1 and 42x with 42. Predict which one will be listed. Keep the tests for 120 and 121 together so that you can check the upper boundary.”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/10-number-request.md) · [Previous episode](469-read-the-guide.md) · [Next episode](471-ask-for-a-print.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What’s wrong with typing 44A?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What’s wrong with typing 44A?
 
 **Episode 470** · Target 2:08 · Umicom office
@@ -88,3 +131,5 @@ Load [match-number-request-result.png](../../../assets/illustrations/office-vide
 **Islam.** And now I’ll open the book and see whether we’ve actually got the picture.
 
 [Work through the example](../../../start/computer-to-c/match-photos/10-number-request.md) · [Previous episode](469-read-the-guide.md) · [Next episode](471-ask-for-a-print.md) · [Opening series](index.md)
+
+-->

@@ -37,21 +37,25 @@ struct score {
     int value;
 ~~~
 
-**Sammy** “After the edit two scores agree, but the original middle value is still available.”
+**Adam** “Why do I see a two beside the seventy-three?”
+
+**Sammy** “Read the declaration from the top. The first member is the number we print to identify the record. The second member holds the score. The array position is a separate number.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Locate the label paired with 73.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the number and value columns. Keep the saved row separate and mark the assignment before updating any displayed value.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The second pair starts with 2.”
 
-**Sammy** “Here’s a question for the next step. What do the inner braces mean?”
+*Next question on @image1 · What do the inner braces mean?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/02-separate-names.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-rows-c/02-separate-names.md) on screen.*
+
+[Work through the example](../../../start/visitor-rows-c/02-separate-names.md) · [Previous episode](573-shared-line.md) · [Next episode](575-badge-fields.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Can we keep the first name this time?”
 
 [Work through the example](../../../start/visitor-rows-c/02-separate-names.md) · [Previous episode](573-shared-line.md) · [Next episode](575-badge-fields.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “After the edit two scores agree, but the original middle value is still available.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/02-separate-names.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What do the inner braces mean?”
 -->

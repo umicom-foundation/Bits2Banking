@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/460-verified-report.md
 
 PURPOSE:
-Stage the office conversation “Can I take this copy to the meeting?”
+Demonstrate the lesson with save-times.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# When is it safe to say the saved lines match?
+
+**Episode 460** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Trace the three calls
+
+*Islam and Sammy look at `save-times.c` on the office monitor.*
+
+**Islam** “I used to take the message saying the file was saved as the end of the exercise. What would we have to check before saying the contents match as well?”
+
+**Sammy** “Open utc-input.txt and choose an unused output name. Find the calls that load, create and check the report. At each call, put your finger on the filename. Which file is opened a second time?”
+
+## 0:25–1:15 · Follow the filenames
+
+*Show [Follow the filenames](../../../assets/illustrations/c-workshop/score-series/time-file-08-trace.svg) on @image1. Point to the two uses of the same output path.*
+
+**Islam** “The output file. First it's opened for writing, then it's opened for reading. I can see the original input stays separate the whole time.”
+
+**Sammy** “The program reads all the input first. The writer opens a new file, writes the rows and closes it. The checker reopens that path for reading. A failure at any stage stops the next stage from reporting success.”
+
+**Islam** “If the check fails after the file was created, can I assume the program has removed the file?”
+
+## 1:15–2:20 · Check the final confirmation
+
+*Show [Check the final confirmation](../../../assets/illustrations/c-workshop/score-series/time-file-08-result.svg) on @image1. Keep the confirmation and the status together.*
+
+**Sammy** “Look through the error paths. There is a message and a return value. There's no removal step. How would you make another attempt without losing the first result?”
+
+**Islam** “I'd keep the first file for inspection and choose a different name. Then I could compare the two after I found the problem.”
+
+**Sammy** “Try utc-invalid.txt with an unused output name. Expect Check input and no new report. Then use valid input with the name of the file you already saved. What prevents that file from being overwritten?”
+
+[Follow the written steps](../../../start/computer-to-c/print-report/08-verified-report.md) · [Previous episode](459-inspect-the-copy.md) · [Next episode](461-number-on-the-back.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I take this copy to the meeting?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I take this copy to the meeting?
 
 **Episode 460** · Target 2:21 · Umicom office
@@ -94,3 +137,5 @@ Load [report-verified-report-result.png](../../../assets/illustrations/office-vi
 [Work through the example](../../../start/computer-to-c/print-report/08-verified-report.md) · [Previous episode](459-inspect-the-copy.md) · [Opening series](index.md)
 
 [Next episode · Which ten o’clock picture shows the entrance?](461-number-on-the-back.md)
+
+-->

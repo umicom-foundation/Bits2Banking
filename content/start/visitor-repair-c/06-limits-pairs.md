@@ -29,11 +29,15 @@ A negative result requires exhausting the complete search range. A premature ret
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/last_item/step-6.svg)
 
+**Could I put the return for a missing key inside the loop?**
+
+One unequal element rules out just that position. The next one might match. Follow the closing brace to find the point where every available position has been considered.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `return 0;` in `last_item.c`.
-3. Predict the result of this experiment. Trace the original search for 33. Count how many comparisons fail.
+3. Trace the original search for 33. Count how many comparisons fail.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -131,4 +135,8 @@ Insert `{5, 1},` between the two rows. Rebuild and look for the line beginning `
 
 [Previous](05-limits-again.md) · [Next](07-limits-named.md) · [Course contents](index.md) · [Office conversation 802](../../videos/scripts/meet-umicom/802-limits-pairs.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the original search for 33. Count how many comparisons fail.
 -->

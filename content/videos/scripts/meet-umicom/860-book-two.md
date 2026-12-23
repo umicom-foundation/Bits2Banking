@@ -37,13 +37,15 @@ MIT
     if (fclose(in) != 0) ok = 0;
 ~~~
 
-**Sammy** “Line 3 is checked against element 2. The reader then checks for extra text.”
+**Adam** “If that last conversion reports the end marker, what else could have happened?”
+
+**Sammy** “An input error can also prevent the conversion. Check the stream’s error indicator separately. Only a clean end and the earlier successful comparisons support the final message.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the original code and follow both conditions after the final row.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, line up the expected elements with the converted fields. Keep the final check for extra input visible after the loop.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the values print but verification fails, look for additional characters after the expected fields.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-book-c/08-book-two.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-book-c/08-book-two.md) on screen.*
+
+[Work through the example](../../../start/visitor-book-c/08-book-two.md) · [Previous episode](859-book-add.md) · [Next episode](861-restore-empty.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -128,4 +132,12 @@ Stage the office conversation “All I did was add one order. Can you check?”
 
 [Next episode · Does a blank page mean nobody came in?](861-restore-empty.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Line 3 is checked against element 2. The reader then checks for extra text.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-book-c/08-book-two.md) on screen.*
 -->

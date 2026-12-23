@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/bookmarks/13-saved-files.md
 
 PURPOSE:
-Set up the bookmark and route files and follow the two readers line by line.
+Introduce a two-line source mark, the role of indentation and the conditions for accepting a file.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,34 @@ LICENCE:
 MIT
 -->
 
+# Read the two fields of a saved bookmark
+
+The line editor `ed` lets you mark a line so you can return to it later. Here we will try a related exercise in C. We want to close the program, open a revised listing and find a statement again. Our small file format has two lines.
+
+```text
+average.c
+    average = d / 3.0;
+```
+
+1. Open [division-mark.txt](../../../labs/native/score-series/division-mark.txt). Compare the first line with the name of the program. It identifies the source shared by both listings.
+2. Compare the second line with line 10 in [average-before.txt](../../../labs/native/score-series/average-before.txt). Put the cursor before the first letter. Count the four spaces.
+3. Find the same text in [average-after.txt](../../../labs/native/score-series/average-after.txt). Where did the line number change?
+
+## Prepare three checks
+
+Keep [prompt-mark.txt](../../../labs/native/score-series/prompt-mark.txt) beside the first file. It marks a different statement in the same source. Now inspect [wrong-source.txt](../../../labs/native/score-series/wrong-source.txt). The statement agrees, but the label differs. Finally open [extra-mark.txt](../../../labs/native/score-series/extra-mark.txt). A third line would make it unclear which statement to restore.
+
+In the next exercise we will use `wx` to ask the C library to create a new file. Use a fresh practice folder if `division-new.txt` already exists. Keep the supplied inputs for comparison.
+
+[Previous](12-move-a-bookmark.md) · [Next](14-save-one-mark.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up the bookmark and route files and follow the two readers line by line.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Save a place and come back to it
 
 You have closed the program. When you start it again, how will you find the photograph of the lift with the window? The program can read a short note you left on disk. You will write that note in the first lesson.
@@ -295,3 +323,5 @@ const char *route_message(enum RouteRead result)
 The caller supplies space for a route and a line number. On success the assignment copies the complete structure. If the reader finds a bad stop it gives you its file line instead. Look at `torn-route.txt`. After accepting two numbers it will point to line 4.
 
 [Start by saving one photograph](14-save-one-mark.md) · [Previous](12-move-a-bookmark.md) · [Course contents](index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/321-same-name.md
 
 PURPOSE:
-Stage the office conversation “Which photograph wins if we both call it entrance?”
+Show how to refuse a second line for an existing name with duplicate-label.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# There are two calls to printf. Which one should the name open?
+
+**Episode 321** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Keep the first association
+
+*Sara and Sammy look at `duplicate-label.c` on the office monitor.*
+
+**Sara** “Sammy, I've got a problem with printf. You said we could keep the name of the function and the line number. I've got the same function on two different lines.”
+
+**Sammy** “Read what each one displays. If I asked you to open printf now, would you know which of those two statements I wanted?”
+
+## 0:25–1:15 · Read both output calls
+
+*Show [Read both output calls](../../../assets/illustrations/c-workshop/score-series/named-09-trace.svg) on @image1. Compare the text inside the two sets of quotation marks.*
+
+**Sara** “One asks me for the numbers. The other shows me the answer. I'd have to ask you which one. Can we see what happens if I save both with the same name?”
+
+**Sammy** “Let's keep the first one at six. Now make a second request for eleven. Before I show you the last line, tell me what you've learnt from the first two replies.”
+
+**Sara** “It says the second request wasn't accepted. There's still only one entry. Does that prove it's the one we put there first?”
+
+## 1:15–2:20 · Check the value after refusal
+
+*Show [Check the value after refusal](../../../assets/illustrations/c-workshop/score-series/named-09-result.svg) on @image1. Read the stored number last to check that the first entry survived.*
+
+**Sammy** “Suppose I'd written eleven over the six by mistake. I'd still have one entry. What would you like to see before you're happy we've kept the original?”
+
+**Sara** “The number beside printf. It's six. I'd probably call that one prompt and the other one output. Then I could ask for either of them.”
+
+**Sammy** “Try that. With two different names we expect two entries. Remember to change the check at the end once you've seen why the old check complains.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/09-same-name.md) · [Previous episode](320-add-a-card.md) · [Next episode](322-one-photo.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which photograph wins if we both call it entrance?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which photograph wins if we both call it entrance?
 
 **Episode 321** · Target 2:12 · Umicom office
@@ -90,3 +133,5 @@ Load [names-same-name-result.png](../../../assets/illustrations/office-video/nam
 **Sara.** And I can still ask for entrance.
 
 [Work through the example](../../../start/computer-to-c/named-marks/09-same-name.md) · [Previous episode](320-add-a-card.md) · [Next episode](322-one-photo.md) · [Opening series](index.md)
+
+-->

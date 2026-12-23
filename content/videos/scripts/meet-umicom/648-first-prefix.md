@@ -37,21 +37,25 @@ MIT
         if (a[mid] < key) lo = mid + 1;
 ~~~
 
-**Sammy** “Circle both copies of 72. Point to the first one and compare it with the middle element of the four-element array.”
+**Islam** “What if the second comparison is equal too?”
+
+**Sammy** “Use the same rule again. Move the upper bound to the new middle. Each repetition shortens the interval and checks whether the group can begin further left.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use lo zero and hi two.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep both equal entries visible. After each probe move one boundary and distinguish the final position from the test for equality.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Index 1 is equal and hi becomes 1.”
 
-**Sammy** “Here’s a question for the next step. What eliminates a smaller value?”
+*Next question on @image1 · What eliminates a smaller value?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/04-first-prefix.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-prefix-c/04-first-prefix.md) on screen.*
+
+[Work through the example](../../../start/visitor-prefix-c/04-first-prefix.md) · [Previous episode](647-scan-prefix.md) · [Next episode](649-end-prefix.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “I found Alison. Why are we going backwards?”
 
 [Work through the example](../../../start/visitor-prefix-c/04-first-prefix.md) · [Previous episode](647-scan-prefix.md) · [Next episode](649-end-prefix.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Circle both copies of 72. Point to the first one and compare it with the middle element of the four-element array.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/04-first-prefix.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What eliminates a smaller value?”
 -->

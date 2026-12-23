@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/148-two-quote-marks.md
 
 PURPOSE:
-Stage the office conversation “Why are there three quotation marks after the A?”
+Show how to read a quotation mark inside a quoted field with quoted-text.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why are the quotation marks doubled?
+
+**Episode 148** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read the CSV text before the C spelling
+
+*Islam and Sammy look at `quoted-text.c` on the office monitor.*
+
+**Islam** “Sammy, I can see why you put quotes around the greeting. But now you’re showing me the actual printf statement. Where did all those extra quotation marks come from?”
+
+**Sammy** “Let’s start with the line we want to get back. We’ve got printf, an opening parenthesis and then a quotation mark. Do you want that quotation mark to appear in the result?”
+
+## 0:25–1:15 · Read the stored CSV characters
+
+*Show [Read the stored CSV characters](../../../assets/illustrations/c-workshop/score-series/record-32-trace.svg) on @image1. Cover the outer quotes and mark the two pairs inside.*
+
+**Islam** “Yes. I want to see the expression exactly as I’d type it. I need another quote after world as well.”
+
+**Sammy** “Good. Now look at the stored field. Cover the very first quote and the very last one. They mark the outside of the field. What do you see just before hello?”
+
+**Islam** “Two quotation marks together. So that pair gives me one quote in the result. There’s another pair after world. I can read it now. What about the backslashes in the source?”
+
+## 1:15–2:20 · Print the decoded field
+
+*Show [Print the decoded field](../../../assets/illustrations/c-workshop/score-series/record-32-result.svg) on @image1. Count the displayed quotes around the greeting.*
+
+**Sammy** “That’s a separate step. In our C string the backslash tells the compiler that the next quotation mark is part of the text. Let’s see what the program actually displays.”
+
+**Islam** “I’ve got one quote on each side of the greeting and no backslashes. Just the expression we started with.”
+
+**Sammy** “Exactly. Whenever you’re unsure, write the saved field on one line and the text you want underneath it. Read each pair once.”
+
+[Follow the written steps](../../../start/computer-to-c/records/32-csv-quote.md) · [Previous episode](147-title-comma.md) · [Next episode](149-read-export.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why are there three quotation marks after the A?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why are there three quotation marks after the A?
 
 **Episode 148** · Target 2:27 · Umicom office
@@ -90,3 +133,5 @@ Load [csv-close.png](../../../assets/illustrations/office-video/csv-close.png) a
 **Sammy.** Lovely. Now we know enough to try a whole file. Keep that sign with you.
 
 [Work through the example](../../../start/computer-to-c/records/32-csv-quote.md) · [Previous episode](147-title-comma.md) · [Next episode](149-read-export.md) · [Opening series](index.md)
+
+-->

@@ -37,21 +37,25 @@ MIT
     char line[32];
 ~~~
 
-**Sammy** “If the first click repeats 72, check when the index advances.”
+**Sara** “Why does adding one sometimes give us zero?”
+
+**Sammy** “First add one to the last index. Now divide by the number of elements and keep the remainder. A whole multiple of the length leaves a remainder of zero.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Calculate the new index after position 2.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the index beside the visible label. Advance one click at a time and pause on the last index before the wrap to zero.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Three divided by three leaves remainder zero.”
 
-**Sammy** “Here’s a question for the next step. Why fetch after moving the position?”
+*Next question on @image1 · Why fetch after moving the position?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/06-page-search.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-controls-c/06-page-search.md) on screen.*
+
+[Work through the example](../../../start/visitor-controls-c/06-page-search.md) · [Previous episode](665-page-question.md) · [Next episode](667-one-suggestion.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “How do I know I opened the right request?”
 
 [Work through the example](../../../start/visitor-controls-c/06-page-search.md) · [Previous episode](665-page-question.md) · [Next episode](667-one-suggestion.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the first click repeats 72, check when the index advances.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/06-page-search.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why fetch after moving the position?”
 -->

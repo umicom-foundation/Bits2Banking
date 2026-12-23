@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/two-words/06-first-word-box.md
 
 PURPOSE:
-Read the same answer after reversing the order of the search words.
+Check the longest word and the terminating byte before accepting a request.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,81 @@ LICENCE:
 MIT
 -->
 
+# Leave space for the terminating zero
+
+**Why do seven letters need eight bytes?**
+
+## 1. Count the occupied bytes
+
+Write one letter of `average` in each box, starting at index zero. After the last e, mark the position where C needs the terminating zero. Count the boxes again, including that position.
+
+![Count the eight bytes. Stored     a v e r a g e 0](../../../assets/illustrations/c-workshop/score-series/prompt-words-06-trace.svg)
+
+## 2. Read `word-capacity.c`
+
+Save these supporting files in the same folder. [message-words.h](../../../labs/native/score-series/message-words.h) and [message-words.c](../../../labs/native/score-series/message-words.c)
+
+Save [word-capacity.c](../../../labs/native/score-series/word-capacity.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "message-words.h"
+#include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+    struct request q;
+    if (!read_words("average is", &q))
+        return 1;
+    printf("Letters: %zu\n", strlen(q.first));
+    printf("Space: %zu\n", sizeof q.first);
+    printf("Accepted: %d\n", read_words("averages is", &q));
+    printf("Kept: %s\n", q.first);
+    return 0;
+}
+```
+
+`strlen` counts the bytes before the terminator. Here `sizeof q.first` gives the capacity of an actual array. The scanner rejects a word that would leave no room for its ending zero. It checks a temporary record before changing the result.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `word-capacity.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra word-capacity.c message-words.c -o word-capacity.exe
+.\word-capacity.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra word-capacity.c message-words.c -o word-capacity
+./word-capacity
+echo $?
+```
+
+**Expected result**
+
+![Keep the last valid request. Kept: average](../../../assets/illustrations/c-workshop/score-series/prompt-words-06-result.svg)
+
+The old word `average` remains available. Seven letters and the final zero fill all eight positions.
+
+**Try it yourself.** Replace `averages is` with `numbers three`. The first word now fits. Expect a successful read and `numbers` in the last line. If you see the earlier word, check which call returned zero.
+
+[Practice guide](../../../simple-steps/search-the-envelope.md) · [File and compiler reference](../../../wiki/two-words.md)
+
+[Previous](05-two-different-words.md) · [Episode 398](../../../videos/scripts/meet-umicom/398-first-word-box.md) · [Next](07-same-photo-trap.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Read the same answer after reversing the order of the search words.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Keep the first clue with its position
 
 A name can contain both words in either order. The viewer puts one pair of brackets around the first word you typed. Try reversing the words without changing the label.
@@ -86,3 +161,5 @@ Both lookups find the same bookmark. The first list tells the program which lett
 Change the two requests to `"sign inside"` and `"inside sign"`. Both should find photo 44. The second highlight should start at 5. Why is it safe to read row zero here?
 
 [Previous](05-two-different-words.md) · [Next](07-same-photo-trap.md) · [Course contents](index.md) · [Office conversation 398](../../../videos/scripts/meet-umicom/398-first-word-box.md)
+
+-->

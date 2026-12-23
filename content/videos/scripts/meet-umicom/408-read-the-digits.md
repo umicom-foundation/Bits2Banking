@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/408-read-the-digits.md
 
 PURPOSE:
-Stage the office conversation “How do the two digits become thirty one?”
+Demonstrate the lesson with calendar-digits.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do the characters zero and seven become 7?
+
+**Episode 408** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Separate tens and units
+
+*Islam and Sammy look at `calendar-digits.c` on the office monitor.*
+
+**Islam** “I can see the two digits in the month field. Can I just add the values of the two digits together?”
+
+**Sammy** “Use the month 07 first. Write zero under tens and seven under units. Then try the day 27. Multiply the first digit by ten before adding the second. Why does that step matter?”
+
+## 0:25–1:15 · Convert two positions
+
+*Show [Convert two positions](../../../assets/illustrations/c-workshop/score-series/calendar-08-trace.svg) on @image1. Compare the first digit in each pair.*
+
+**Islam** “With zero and seven it didn't seem to matter. With two and seven, ordinary addition would give me nine. The two is worth twenty.”
+
+**Sammy** “Subtracting the character '0' from a decimal digit gives its value. The function checks both characters before doing that subtraction. A return value of minus one tells the caller that the pair contained an invalid character.”
+
+**Islam** “Why do we start at five for the month and eight for the day? I counted four digits in the year.”
+
+## 1:15–2:20 · Read two fields and an invalid pair
+
+*Show [Read two fields and an invalid pair](../../../assets/illustrations/c-workshop/score-series/calendar-08-result.svg) on @image1. Point to the two starting positions in the original date.*
+
+**Sammy** “Count the first hyphen as well. The four year digits occupy indexes zero through three. The first separator is at four. Which digit follows it?”
+
+**Islam** “The zero at five. The month takes two places, the second hyphen takes one and the day starts at eight.”
+
+**Sammy** “Pass "27" to the function in the last print call and change the label to Day. You should get twenty-seven. Then try "2x". Check that the invalid pair gives minus one instead of a partial result.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/08-read-the-digits.md) · [Previous episode](407-ten-characters.md) · [Next episode](409-keep-the-good-date.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do the two digits become thirty one?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do the two digits become thirty one?
 
 **Episode 408** · Target 2:08 · Umicom office
@@ -88,3 +131,5 @@ Load [date-read-the-digits-result.png](../../../assets/illustrations/office-vide
 **Sammy.** Good. Now you can put those three numbers on the card and check the day against April.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/08-read-the-digits.md) · [Previous episode](407-ten-characters.md) · [Next episode](409-keep-the-good-date.md) · [Opening series](index.md)
+
+-->

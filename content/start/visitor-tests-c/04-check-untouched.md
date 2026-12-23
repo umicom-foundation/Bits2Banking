@@ -29,11 +29,15 @@ A small tolerance allows for rounding. The absolute value treats differences on 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_mean/step-4.svg)
 
+**Would a large negative error pass a test for a small difference?**
+
+It could if we compared the signed difference with a positive limit. Taking its absolute value measures the distance in either direction. A wrong expected total should fail that comparison.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int three = mean(a, 3, &x) && fabs(x - 178.0 / 3) < 1e-9;` in `check_mean.c`.
-3. Predict the result of this experiment. Change 178.0 to 177.0 in the check only.
+3. Change 178.0 to 177.0 in the check only.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -148,4 +152,8 @@ If both checks pass, make sure you changed `draft` after the call and left the e
 
 [Previous](03-check-draft.md) · [Next](05-check-limits.md) · [Course contents](index.md) · [Office conversation 776](../../videos/scripts/meet-umicom/776-check-untouched.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change 178.0 to 177.0 in the check only.
 -->

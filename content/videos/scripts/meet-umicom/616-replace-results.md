@@ -37,21 +37,25 @@ MIT
         puts("No match");
 ~~~
 
-**Sammy** “Put your finger on the h in hello, world. Call that position zero. Move right one character at a time and include the space after the comma.”
+**Islam** “What happens to the print statements further down?”
+
+**Sammy** “Follow the return inside the branch. A failed search ends this run before either subtraction. Change both searches together so they continue to look for the same character.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change both search characters to uppercase O and rebuild. Check where execution ends.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show a single row of characters with zero-based positions. Keep the first and last matches on that same row and leave absent matches unmarked.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Only No match appears. The return statement prevents all four later print calls.”
 
-**Sammy** “Here’s a question for the next step. How can two addresses give an index?”
+*Next question on @image1 · How can two addresses give an index?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-results-c/04-replace-results.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-results-c/04-replace-results.md) on screen.*
+
+[Work through the example](../../../start/visitor-results-c/04-replace-results.md) · [Previous episode](615-choose-row.md) · [Next episode](617-same-spelling.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Where did the second result go?”
 
 [Work through the example](../../../start/visitor-results-c/04-replace-results.md) · [Previous episode](615-choose-row.md) · [Next episode](617-same-spelling.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Put your finger on the h in hello, world. Call that position zero. Move right one character at a time and include the space after the comma.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-results-c/04-replace-results.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How can two addresses give an index?”
 -->

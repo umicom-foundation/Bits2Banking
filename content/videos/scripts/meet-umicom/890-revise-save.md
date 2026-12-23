@@ -55,6 +55,8 @@ MIT
 
 ![The function sums three scores, divides by their count and returns the mean to main.](../../../assets/illustrations/c-average/scores-mean-after.png)
 
+*Point to the length calculation in the caller, then to the count received by the function.*
+
 **Adam.** I can see the loop again. But you’ve taken printf out of it.
 
 **Sammy.** I want this function to calculate the mean. Follow the return statement. Where does that answer go?
@@ -71,7 +73,7 @@ MIT
 
 **Adam.** Then you’d be dividing by zero.
 
-**Sammy.** Exactly. We need at least one score and we must never tell the function there are more scores than it can read.
+**Sammy.** Exactly. The caller has the array. It must pass the number of elements we can actually read, and this function needs at least one because it divides by that count.
 
 [Work through the example](../../../start/visitor-revision-c/06-revise-save.md) · [Previous episode](889-revise-show.md) · [Next episode](891-revise-reopen.md) · [Series](index.md)
 
@@ -144,4 +146,8 @@ Stage the office conversation “I ran it. Where’s the new file?”
 
 [Work through the example](../../../start/visitor-revision-c/06-revise-save.md) · [Previous episode](889-revise-show.md) · [Next episode](891-revise-reopen.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** Exactly. We need at least one score and we must never tell the function there are more scores than it can read.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/263-remember-a-line.md
 
 PURPOSE:
-Stage the office conversation “How do I find the first eight without scrolling back?”
+Show how to report both occurrences of a repeated word with repeated-word.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which line did the second _Alignof repeat?
+
+**Episode 263** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Recover the earlier line
+
+*Adam and Sammy look at `repeated-word.c` on the office monitor.*
+
+**Adam** “Sammy, I can see the same word twice in this file. If there were a lot more lines, how would I find the first one without going back through them myself?”
+
+**Sammy** “Have a look at what we've kept in memory by the time we get to line six. How many words have we already accepted?”
+
+## 0:25–1:15 · Trace the repeated spelling
+
+*Show [Trace the repeated spelling](../../../assets/illustrations/c-workshop/score-series/lookup-23-trace.svg) on @image1. Keep the second line visible while moving to the sixth.*
+
+**Adam** “Five. The one we're looking at now is Alignof. I can see the same spelling on line two. Is that where its number comes from?”
+
+**Sammy** “Let's check. We look up the word in the C11 table. Then we look for that table index among the entries we've already accepted. Where do we find it?”
+
+**Adam** “At index one in the list we just made. You add one to that and get line two. Would that still work if we skipped a blank line?”
+
+## 1:15–2:20 · Read the pair
+
+*Show [Read the pair](../../../assets/illustrations/c-workshop/score-series/lookup-23-result.svg) on @image1. Identify which number came from the stored index.*
+
+**Sammy** “Good question. It depends on every earlier line contributing exactly one entry. This reader stops at a bad line. If we wanted to skip lines, we'd need to keep their original numbers separately.”
+
+**Adam** “So the six is the line we're reading now. The two is the one we worked out from the earlier entry. Can I make it find a different pair?”
+
+**Sammy** “In a copy, put the first word on line three as well. Run it again. It should stop there, before it ever gets to line six.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/23-remember-a-line.md) · [Previous episode](262-read-the-refusal.md) · [Next episode](264-check-the-labels.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do I find the first eight without scrolling back?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do I find the first eight without scrolling back?
 
 **Episode 263** · Target 2:11 · Umicom office
@@ -92,3 +135,5 @@ Load [proof-remember-a-line-result.png](../../../assets/illustrations/office-vid
 **Adam.** I’ll give the editor both line numbers in the meantime. At least she can see which pictures we’re talking about.
 
 [Work through the example](../../../start/computer-to-c/lookup/23-remember-a-line.md) · [Previous episode](262-read-the-refusal.md) · [Next episode](264-check-the-labels.md) · [Opening series](index.md)
+
+-->

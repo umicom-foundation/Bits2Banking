@@ -29,11 +29,15 @@ The scan found no mismatch and both lengths are equal. Every position was compar
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_arrays/step-7.svg)
 
+**What has to be true before that final message appears?**
+
+We didn’t find a differing pair while both rows had elements. We also failed to find a difference in length. Together those two facts cover every position.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `puts("Equal");` in `compare_arrays.c`.
-3. Predict the result of this experiment. Use the original a for both arguments and pass m both times.
+3. Use the original a for both arguments and pass m both times.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -146,4 +150,8 @@ Restore the spelling Sam Lee for `R-0042` in `later.txt` and save. Only the chan
 
 [Previous](06-only-after.md) · [Next](08-request-report.md) · [Course contents](index.md) · [Office conversation 739](../../videos/scripts/meet-umicom/739-account-for-all.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use the original a for both arguments and pass m both times.
 -->

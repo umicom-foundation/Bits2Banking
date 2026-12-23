@@ -37,21 +37,25 @@ MIT
     while (*s) {
 ~~~
 
-**Sammy** “This program treats a comma or a space as a separator.”
+**Islam** “Are we looking for a comma followed by a space?”
+
+**Sammy** “Read the separator string as a set. Either character ends a word here. You can have several separators together and the next word can still start immediately after them.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Underline both separators in the input.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the current pointer. Underline the next group of separators or letters and move the pointer only by the measured length.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The comma comes immediately before the space.”
 
-**Sammy** “Here’s a question for the next step. When does the scan finish?”
+*Next question on @image1 · When does the scan finish?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/01-name-edges-check.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-words-c/01-name-edges-check.md) on screen.*
+
+[Work through the example](../../../start/visitor-words-c/01-name-edges-check.md) · [Previous episode](604-desk-search.md) · [Next episode](606-scan-spaces.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “How do I find Ali without picking up Alina?”
 
 [Work through the example](../../../start/visitor-words-c/01-name-edges-check.md) · [Previous episode](604-desk-search.md) · [Next episode](606-scan-spaces.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “This program treats a comma or a space as a separator.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/01-name-edges-check.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. When does the scan finish?”
 -->

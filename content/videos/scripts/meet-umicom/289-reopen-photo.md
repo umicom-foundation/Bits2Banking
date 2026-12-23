@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/289-reopen-photo.md
 
 PURPOSE:
-Stage the office conversation “Where did my page number come from this morning?”
+Show how to open one saved statement in two versions with open-division.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I use the same bookmark after adding a blank line?
+
+**Episode 289** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Read the arguments in order
+
+*Adam and Sammy look at `open-division.c` on the office monitor.*
+
+**Adam** “Sammy, I've got the two versions of the average program and I've only got one bookmark. Which version does the bookmark belong to?”
+
+**Sammy** “Let's use it with both. First, read the command from left to right. There's the program we're running. Which file have we given it immediately after that?”
+
+## 0:25–1:15 · Keep the mark fixed
+
+*Show [Keep the mark fixed](../../../assets/illustrations/c-workshop/score-series/mark-18-trace.svg) on @image1. Hold the statement still and change the listing underneath it.*
+
+**Adam** “The listing from before the edit. Then there's the little file with the name and the division. How does C know which is which?”
+
+**Sammy** “Look at the two numbers in square brackets next to argv. The first argument after the program name tells us which listing to load. The next one tells us where to read the bookmark.”
+
+**Adam** “So if I want to try the revised listing, all I change is before to after. I leave the last part of the command alone.”
+
+## 1:15–2:20 · Open the same mark twice
+
+*Show [Open the same mark twice](../../../assets/illustrations/c-workshop/score-series/mark-18-result.svg) on @image1. Underline the first argument of each command.*
+
+**Sammy** “Exactly. Run those two commands one under the other. Put your finger over the numbers in the replies for a moment. Has anything changed in the calculation?”
+
+**Adam** “No. They're both dividing d by three. Now I can see ten on the first line and eleven on the second. That's what we saw in the editor.”
+
+**Sammy** “And that tells us why we kept the text. If your two replies both say ten, check the first argument in each command. It's easy to run the original twice.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/18-reopen-photo.md) · [Previous episode](288-validate-the-note.md) · [Next episode](290-check-replies.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where did my page number come from this morning?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where did my page number come from this morning?
 
 **Episode 289** · Target 2:12 · Umicom office
@@ -88,3 +131,5 @@ Load [saved-reopen-photo-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Exactly. That’s why I asked you which guide you were holding.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/18-reopen-photo.md) · [Previous episode](288-validate-the-note.md) · [Next episode](290-check-replies.md) · [Opening series](index.md)
+
+-->

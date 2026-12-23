@@ -29,11 +29,15 @@ The entry at argc is a null pointer. It does not point to a string for strlen.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_arguments/step-4.svg)
 
+**What would I find at the position equal to the count?**
+
+C supplies a null pointer there. It marks the end of the pointer array. It doesn’t point to a string that you can pass to the string conversion.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `for (int i = 1; i < argc; ++i) {` in `show_arguments.c`.
-3. Predict the result of this experiment. Restore the initial index. Write the legal indices for the original command.
+3. Restore the initial index. Write the legal indices for the original command.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -123,4 +127,8 @@ Use **Save As** to make a separate practice copy of `register.txt` called `Morni
 
 [Previous](03-desk-usage.md) · [Next](05-desk-lines.md) · [Course contents](index.md) · [Office conversation 784](../../videos/scripts/meet-umicom/784-desk-read.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the initial index. Write the legal indices for the original command.
 -->

@@ -53,9 +53,11 @@ MIT
 
 ![The editor opens average.c. PowerShell can run the compiled average.exe.](../../../assets/illustrations/c-average/average-source-after.png)
 
+*Keep the two filenames in view. Follow the saved source through the build and stop at the executable.*
+
 **Islam.** And which one do I run?
 
-**Sammy.** On this Windows computer, the one on the right. We’ll use a compiler to translate our instructions. The assembler leaves us an object file. The linker connects that file with the libraries we use to make the executable.
+**Sammy.** On this Windows computer, the one on the right. We’ll use a compiler to translate our instructions. The assembler produces an object file. The linker combines it with the other code the program needs. When you build in one command, you may only see the source and the finished program.
 
 **Islam.** So if I want to change the calculation, I go back to the file on the left?
 
@@ -65,9 +67,9 @@ MIT
 
 *Sammy brings the terminal to the front.*
 
-**Sammy.** Before we write anything, let’s check that we can find the compiler. Type gcc, a space, two hyphens and the word version. Press Enter. If you see the compiler details, keep this window open.
+**Sammy.** Use the terminal where you’ll build the program. Type gcc, a space, two hyphens and version. If you see the compiler details, keep this window open.
 
-[Work through the example](../../../start/visitor-recovery-c/01-recover-set.md) · [Next episode](878-recover-list.md) · [Series](index.md)
+[Work through the example](../../../start/visitor-recovery-c/01-recover-set.md) · [Previous episode](876-desk-query.md) · [Next episode](878-recover-list.md) · [Series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -136,4 +138,12 @@ Stage the office conversation “Please don’t save over that file”
 
 [Work through the example](../../../start/visitor-recovery-c/01-recover-set.md) · [Previous episode](876-desk-query.md) · [Next episode](878-recover-list.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+The assembler leaves us an object file. The linker connects that file with the libraries we use to make the executable.
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** Before we write anything, let’s check that we can find the compiler. Type gcc, a space, two hyphens and the word version. Press Enter. If you see the compiler details, keep this window open.
 -->

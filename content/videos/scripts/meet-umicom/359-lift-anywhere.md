@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/359-lift-anywhere.md
 
 PURPOSE:
-Stage the office conversation “What if I remember the last word?”
+Demonstrate the lesson with inside-name.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What do input and output have in common?
+
+**Episode 359** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Find three consecutive letters
+
+*Islam and Sammy look at `inside-name.c` on the office monitor.*
+
+**Islam** “I typed put and got no results. I can see those three letters in both names. Do I have to know how the name begins?”
+
+**Sammy** “Start with input. Move your finger across the letters until you reach p. Check the next two letters. Now try output and prompt. Keep the letters in the same order and together.”
+
+## 0:25–1:15 · Look beyond the first letter
+
+*Show [Look beyond the first letter](../../../assets/illustrations/c-workshop/score-series/fragment-07-trace.svg) on @image1. Underline put at the ends of the first two names.*
+
+**Islam** “In input I pass two letters and in output I pass three. In prompt I can find a p and a t, but there's no u.”
+
+**Sammy** “A substring is a continuous part of a string. strstr returns a pointer to the start of the first occurrence. If the letters don't occur together, it returns NULL. Here we only need to know whether it found them.”
+
+**Islam** “If the function returns a pointer, how does the program decide whether to print the name?”
+
+## 1:15–2:20 · Only matching names appear
+
+*Show [Only matching names appear](../../../assets/illustrations/c-workshop/score-series/fragment-07-result.svg) on @image1. Pause before revealing that prompt is absent.*
+
+**Sammy** “Look at the condition. We compare the pointer with the null pointer. When we have a match, we print the original name. Read both answers back.”
+
+**Islam** “Input and output. I was expecting to see just put, but we've asked it to print each complete name.”
+
+**Sammy** “Try out and then pt. The first should find output. The second should find prompt because its last two letters are p and t. Which of these searches would work as a prefix?”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/07-lift-anywhere.md) · [Previous episode](358-which-card.md) · [Next episode](360-where-it-starts.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if I remember the last word?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if I remember the last word?
 
 **Episode 359** · Target 2:10 · Umicom office
@@ -90,3 +133,5 @@ Load [find-lift-anywhere-result.png](../../../assets/illustrations/office-video/
 **Islam.** That would have saved me a phone call this morning.
 
 [Work through the example](../../../start/computer-to-c/partial-names/07-lift-anywhere.md) · [Previous episode](358-which-card.md) · [Next episode](360-where-it-starts.md) · [Opening series](index.md)
+
+-->

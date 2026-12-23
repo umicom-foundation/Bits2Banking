@@ -37,21 +37,25 @@ MIT
         int n, rc;
 ~~~
 
-**Sammy** “If the first attempt reaches the end straight away, look at the file position.”
+**Sara** “How can we tell what the first read will see?”
+
+**Sammy** “Count from the beginning of the temporary binary stream. Each digit takes one byte and so does the newline in this example. The offset tells us how many of those bytes to pass over.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “For this temporary binary stream set the offset to 3L. Count the bytes skipped.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the unread part of the stream. Display the conversion result separately from the value assigned, and count only successful assignments.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The first two digits and newline are skipped. The first value read is 73.”
 
-**Sammy** “Here’s a question for the next step. What does the conversion return?”
+*Next question on @image1 · What does the conversion return?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/03-end-between.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-register-c/03-end-between.md) on screen.*
+
+[Work through the example](../../../start/visitor-register-c/03-end-between.md) · [Previous episode](726-three-lines.md) · [Next episode](728-absent-count.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Why look at line ten when we wrote nine lines?�
 
 [Work through the example](../../../start/visitor-register-c/03-end-between.md) · [Previous episode](726-three-lines.md) · [Next episode](728-absent-count.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the first attempt reaches the end straight away, look at the file position.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/03-end-between.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does the conversion return?”
 -->

@@ -37,21 +37,35 @@ MIT
         if (fflush(stdout) != 0) return 1;
 ~~~
 
-**Sammy** “The sum is 178. The mean is about 59.33.”
+**Adam** “Will adding one move me to the next space?”
+
+**Sammy** “Read the expression again. It supplies a value to printf. There’s no assignment to count here. After the call, count is still zero and the next free position is still zero.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Compare the first prompt with the initial count.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, label the three spaces 0, 1 and 2. Keep the prompt number above the row and mark the next free space below it.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The screen says Score 1 while the count is zero.”
 
-**Sammy** “Here’s a question for the next step. How can I see the question before typing?”
+**Adam** “And when I see Score 2, which space should I be looking at?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/02-read-keys.md) on screen.*
+**Sammy** “One answer has been accepted. The next free position is scores[1]. Only the displayed question adds one to that count.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+count = 1      prompt = Score 2      next = scores[1]
+~~~
+
+*Next question on @image1 · How can I see the question before typing?*
+
+*Leave the [written exercise](../../../start/reading-input-c/02-read-keys.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/02-read-keys.md) · [Previous episode](557-name-preview.md) · [Next episode](559-badge-word.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -128,4 +142,14 @@ Stage the office conversation “How did you get two answers out of one key?”
 
 [Work through the example](../../../start/reading-input-c/02-read-keys.md) · [Previous episode](557-name-preview.md) · [Next episode](559-badge-word.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The sum is 178. The mean is about 59.33.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/02-read-keys.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How can I see the question before typing?”
 -->

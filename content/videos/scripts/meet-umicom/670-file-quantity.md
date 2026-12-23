@@ -37,21 +37,25 @@ MIT
     for (size_t i = 0; i < sizeof scores / sizeof scores[0]; ++i) {
 ~~~
 
-**Sammy** “The total of the three counters is four. The score 72 occurs twice.”
+**Adam** “Why isn’t an array of a hundred elements enough?”
+
+**Sammy** “With a hundred elements the largest legal index is ninety-nine. We want the score itself to select a counter, including a score of a hundred. Leave space for zero as well.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Mark the first and last index.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, put the input row above the counter array. Use separate pointers for the input position and the counter selected by that value.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The valid positions run from 0 to 100.”
 
-**Sammy** “Here’s a question for the next step. Which counters begin at zero?”
+*Next question on @image1 · Which counters begin at zero?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/02-file-quantity.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-counts-c/02-file-quantity.md) on screen.*
+
+[Work through the example](../../../start/visitor-counts-c/02-file-quantity.md) · [Previous episode](669-count-copies.md) · [Next episode](671-quantity-groups.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Which request took us into double figures?”
 
 [Work through the example](../../../start/visitor-counts-c/02-file-quantity.md) · [Previous episode](669-count-copies.md) · [Next episode](671-quantity-groups.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The total of the three counters is four. The score 72 occurs twice.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/02-file-quantity.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which counters begin at zero?”
 -->

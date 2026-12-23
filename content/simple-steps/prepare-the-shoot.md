@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/simple-steps/prepare-the-shoot.md
 
 PURPOSE:
-Use the two practice files to check the print list, an unknown camera and a full tray.
+Practise the checks taught in utc-arguments.c with the same input and terminal commands.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,55 @@ LICENCE:
 MIT
 -->
 
+# Compare three readings in UTC
+
+Start with the two conversions from RFC 3339. Use the same starting day for all three rows. These exercises compare whole minutes. They leave out seconds and do not look up time zones.
+
+## 1. Predict the result
+
+1. Read `18:50-04:00` as a local time with an offset of minus four hours. Take the signed offset away from the local time. That gives 22:50 UTC.
+2. Repeat the calculation for `16:39-08:00`. Adding eight hours crosses midnight. Write down 00:39 and a day change of plus one.
+3. The known offset in `22:50+00:00` is zero. Which other input gives this result?
+
+## 2. Run the program
+
+[Prepare the folder](../start/computer-to-c/two-cameras/00-files.md). Save the following files together.
+
+Main program · [utc-arguments.c](../labs/native/score-series/utc-arguments.c)
+
+Save these supporting files in the same folder. [minute-dial.h](../labs/native/score-series/minute-dial.h) and [minute-dial.c](../labs/native/score-series/minute-dial.c) · [utc-minute.h](../labs/native/score-series/utc-minute.h) and [utc-minute.c](../labs/native/score-series/utc-minute.c)
+
+Compile first. If GCC reports an error, check the [list of files](../wiki/two-cameras.md). Enter the second command as a single line. Spaces separate readings, and the signs belong inside each reading.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra utc-arguments.c minute-dial.c utc-minute.c -o utc-arguments.exe
+.\utc-arguments.exe 18:50-04:00 16:39-08:00 22:50+00:00
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra utc-arguments.c minute-dial.c utc-minute.c -o utc-arguments
+./utc-arguments 18:50-04:00 16:39-08:00 22:50+00:00
+```
+
+![Compare the three converted readings](../assets/illustrations/c-workshop/score-series/offsets-08-result.svg)
+
+## 3. Check one error
+
+Replace the minute field in the second offset with 60. The program should say `Check reading 2` before displaying any converted times. Put the two zeros back. If it asks for three readings, check for a space before a sign.
+
+[Worked lesson](../start/computer-to-c/two-cameras/08-morning-proof.md) · [Episode 452](../videos/scripts/meet-umicom/452-morning-proof.md) · [Chapter contents](../start/computer-to-c/two-cameras/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Use the two practice files to check the print list, an unknown camera and a full tray.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Check the list before you hand over the prints
 
 Use a scratch folder with [both lists and the shared files](../start/computer-to-c/two-cameras/00-files.md). Follow [the print program](../start/computer-to-c/two-cameras/08-morning-proof.md) to compile it. Leave the terminal open in the same folder.
@@ -55,3 +104,5 @@ The program reads one file and displays a proof. It does not write to a printer 
 [Help with replies](../wiki/two-cameras.md) · [Course](../start/computer-to-c/two-cameras/index.md)
 
 [Save the checked list](../start/computer-to-c/print-report/index.md) in a new file.
+
+-->

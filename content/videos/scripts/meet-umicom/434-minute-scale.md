@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/434-minute-scale.md
 
 PURPOSE:
-Stage the office conversation “Why can’t I just take 958 away from 1003?”
+Demonstrate the lesson with minute-index.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why is 09:05 minute 545?
+
+**Episode 434** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Choose one unit
+
+*Adam and Sammy look at `minute-index.c` on the office monitor.*
+
+**Adam** “I thought nine oh five would be nine hundred and five. Why have you written five hundred and forty-five underneath it?”
+
+**Sammy** “Set midnight to zero. At one in the morning, one complete hour has gone by. Mark the number of minutes beside it. Now move the clock forward another eight complete hours and stop at exactly nine.”
+
+## 0:25–1:15 · Count the complete hours
+
+*Show [Count the complete hours](../../../assets/illustrations/c-workshop/score-series/minute-dial-02-trace.svg) on @image1. Trace the increase from midnight to one o'clock.*
+
+**Adam** “At one I have sixty, so at nine I have nine lots of sixty. That comes to five hundred and forty before I add anything else.”
+
+**Sammy** “Every hour contributes 60 minutes. The expression hour * 60 converts all nine complete hours to minutes. We can now add the five minutes after nine because both quantities use the same unit.”
+
+**Adam** “What would happen if I left the hour alone and changed just the minute to zero?”
+
+## 1:15–2:20 · Compare the two counts
+
+*Show [Compare the two counts](../../../assets/illustrations/c-workshop/score-series/minute-dial-02-result.svg) on @image1. Show where the last five minutes enter the calculation.*
+
+**Sammy** “Look at the first line. Does the variable called complete use minute anywhere? Now look at the addition on the next line. Which result would move?”
+
+**Adam** “Only the second one. At nine exactly, both lines would give me five hundred and forty. I can check the formula without having to read the whole program again.”
+
+**Sammy** “Work out the count for 13:55. Write the multiplication first, then the addition. Change the initial values in the program and check for 780 minutes on the first line and 835 on the second.”
+
+[Follow the written steps](../../../start/computer-to-c/camera-clock/02-minute-scale.md) · [Previous episode](433-camera-label.md) · [Next episode](435-clock-face.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why can’t I just take 958 away from 1003?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why can’t I just take 958 away from 1003?
 
 **Episode 434** · Target 2:10 · Umicom office
@@ -96,3 +139,5 @@ Load [clock-minute-scale-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Leave those big numbers on the board. Let’s see if Sara can put the clock back together.
 
 [Work through the example](../../../start/computer-to-c/camera-clock/02-minute-scale.md) · [Previous episode](433-camera-label.md) · [Next episode](435-clock-face.md) · [Opening series](index.md)
+
+-->

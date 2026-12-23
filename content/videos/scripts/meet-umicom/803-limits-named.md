@@ -37,21 +37,25 @@ MIT
     int last = contains(a, n, 50);
 ~~~
 
-**Sammy** “Place a mark above index 6. The last element is 50. Consider what happens if the loop stops just before it reaches that mark.”
+**Islam** “Would an array with just one item tell us anything new?”
+
+**Sammy** “The first position and the last position are now the same. A condition that skips the last comparison would skip this entire search. Test it with the key that is actually there.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Pass length 1 for the first call. Compare both loop conditions for this call.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the legal indices above the array. Mark each visited position and hold on the final index before revealing the three flags.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The original loop finds 20. The shortened loop never enters.”
 
-**Sammy** “Here’s a question for the next step. Why negate the last flag?”
+*Next question on @image1 · Why negate the last flag?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/07-limits-named.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-repair-c/07-limits-named.md) on screen.*
+
+[Work through the example](../../../start/visitor-repair-c/07-limits-named.md) · [Previous episode](802-limits-pairs.md) · [Next episode](804-limits-sweep.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Can the program be right when a test fails?”
 
 [Work through the example](../../../start/visitor-repair-c/07-limits-named.md) · [Previous episode](802-limits-pairs.md) · [Next episode](804-limits-sweep.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Place a mark above index 6. The last element is 50. Consider what happens if the loop stops just before it reaches that mark.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/07-limits-named.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why negate the last flag?”
 -->

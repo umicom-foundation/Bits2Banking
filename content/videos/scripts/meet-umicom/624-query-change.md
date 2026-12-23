@@ -37,21 +37,25 @@ MIT
     char text[32];
 ~~~
 
-**Sammy** “Read the value 72 in the source. Follow it into the text buffer and then into the label on the window.”
+**Islam** “If I change this integer, do I have to edit the label too?”
+
+**Sammy** “Trace the value forward. The formatting call reads the integer each time the window is created. Save, rebuild and start the new program to see the changed number.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change 72 to 73.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the source and the finished window side by side. Trace the label back to its text and the window back to its application.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The next build shows 73.”
 
-**Sammy** “Here’s a question for the next step. How do we display the integer?”
+*Next question on @image1 · How do we display the integer?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-window-c/04-query-change.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-window-c/04-query-change.md) on screen.*
+
+[Work through the example](../../../start/visitor-window-c/04-query-change.md) · [Previous episode](623-row-details.md) · [Next episode](625-live-results.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Can the program read my typing before I press E
 
 [Work through the example](../../../start/visitor-window-c/04-query-change.md) · [Previous episode](623-row-details.md) · [Next episode](625-live-results.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Read the value 72 in the source. Follow it into the text buffer and then into the label on the window.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-window-c/04-query-change.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do we display the integer?”
 -->

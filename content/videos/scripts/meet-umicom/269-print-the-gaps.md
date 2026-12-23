@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/269-print-the-gaps.md
 
 PURPOSE:
-Stage the office conversation “Where do I put the last comma?”
+Show how to group the lines for each keyword with keyword-index.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do I put a comma between the numbers without leaving one at the end?
+
+**Episode 269** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Print the separator before the next number
+
+*Adam and Sammy look at `keyword-index.c` on the office monitor.*
+
+**Adam** “Sammy, I've got the two line numbers for return. I keep getting a comma after the twelve. How do you know when you're printing the last one?”
+
+**Sammy** “Let me turn that round. When you get to the eight, do you need a comma in front of it?”
+
+## 0:25–1:15 · Build the fourth row
+
+*Show [Build the fourth row](../../../assets/illustrations/c-workshop/score-series/lookup-30-trace.svg) on @image1. Read the comma as the beginning of the second number.*
+
+**Adam** “No. I've just printed the word return and a space. The eight is the first number on that line.”
+
+**Sammy** “Right. Now you've got to the twelve. Look at the word beside it and the word beside the previous number. Are they the same?”
+
+**Adam** “They're both return. I see what you're doing. I could print the comma just before I print the twelve. Then I wouldn't have to look ahead.”
+
+## 1:15–2:20 · Check the punctuation
+
+*Show [Check the punctuation](../../../assets/illustrations/c-workshop/score-series/lookup-30-result.svg) on @image1. Check the first and last rows for extra punctuation.*
+
+**Sammy** “Exactly. Let's carry on to the next entry. This one says void. Do you need to put another comma in at that point?”
+
+**Adam** “No. I need to go to a new line, print void and then the three. What stops it putting a blank line right at the top?”
+
+**Sammy** “Have a look at the check on the index before we write the newline. On the first entry that index is zero. Trace the first two names and then come back to return. You'll see where each bit of punctuation comes from.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/30-print-the-gaps.md) · [Previous episode](268-choose-a-heading.md) · [Next episode](270-consecutive-pages.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where do I put the last comma?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where do I put the last comma?
 
 **Episode 269** · Target 2:10 · Umicom office
@@ -96,3 +139,5 @@ Load [print-print-the-gaps-result.png](../../../assets/illustrations/office-vide
 **Adam.** Let me have the booklet. If page three is East entry, I don’t want to send somebody there looking for a lift.
 
 [Work through the example](../../../start/computer-to-c/lookup/30-print-the-gaps.md) · [Previous episode](268-choose-a-heading.md) · [Next episode](270-consecutive-pages.md) · [Opening series](index.md)
+
+-->

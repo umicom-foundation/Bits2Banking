@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/183-read-back.md
 
 PURPOSE:
-Stage the office conversation “What if all the names are right but the cover is wrong?”
+Show how to compare the saved rows in order with read-saved.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can two valid files contain different answers?
+
+**Episode 183** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Check both fields at each index
+
+*Islam and Sammy look at `read-saved.c` on the office monitor.*
+
+**Islam** “Sammy, both files opened. I've checked every position and every score. They're all there. So why does one give me a one and the other a zero?”
+
+**Sammy** “I believe you. Let's put both files side by side and try a slightly different question. What's the first score you see under the heading on the left?”
+
+## 0:25–1:15 · Check one index at a time
+
+*Show [Check one index at a time](../../../assets/illustrations/c-workshop/score-series/edit-19-trace.svg) on @image1. Compare only index zero first.*
+
+**Islam** “Position one, 72. On the right it's position three, 33. But if I go down one line on the right, there's the 72.”
+
+**Sammy** “Exactly. If I asked whether position one still had the same score, you'd be right to go looking for it. This time I asked for the rows in a particular order.”
+
+**Islam** “So I need to compare the first row with the first row, then the second with the second. The first comparison's already enough to tell us they're different.”
+
+## 1:15–2:20 · Distinguish a mismatch from a read error
+
+*Show [Distinguish a mismatch from a read error](../../../assets/illustrations/c-workshop/score-series/edit-19-result.svg) on @image1. Read the two answers and then the second process status.*
+
+**Sammy** “That's right. Now run it with the original file first. The comparison says one. Try the other file. This time the comparison says zero. Look underneath at the program status.”
+
+**Islam** “That's a one. I keep having to remind myself which of those two answers I'm looking at.”
+
+**Sammy** “Read the words alongside the first one. Same rows in order? No. Then look at the status. The program is reporting that mismatch. Try the file you saved in the last exercise as well.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/19-read-back.md) · [Previous episode](182-new-copy.md) · [Next episode](184-editor.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if all the names are right but the cover is wrong?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if all the names are right but the cover is wrong?
 
 **Episode 183** · Target 2:35 · Umicom office
@@ -94,3 +137,5 @@ Load [caption-read-back-result.png](../../../assets/illustrations/office-video/c
 **Sammy.** I’ve done that myself. Best way of getting a perfect answer to the wrong question.
 
 [Work through the example](../../../start/computer-to-c/editing/19-read-back.md) · [Previous episode](182-new-copy.md) · [Next episode](184-editor.md) · [Opening series](index.md)
+
+-->

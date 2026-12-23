@@ -29,11 +29,15 @@ The new stream opens the existing file for reading. Its initial position is the 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_score/step-5.svg)
 
+**Does the read continue from the position reached by the writer?**
+
+The writer has been closed. A new read stream starts at the beginning of this file. Both calls use the same path, but each successful open creates its own stream.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `FILE *in = fopen(path, "r");` in `save_score.c`.
-3. Predict the result of this experiment. Follow the file name used by each call to fopen.
+3. Follow the file name used by each call to fopen.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -123,4 +127,8 @@ Change `name[32]` to `name[4]` and rebuild. Can four letters and a final zero fi
 
 [Previous](04-slip-exact.md) · [Next](06-slip-digits.md) · [Course contents](index.md) · [Office conversation 849](../../videos/scripts/meet-umicom/849-slip-fields.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Follow the file name used by each call to fopen.
 -->

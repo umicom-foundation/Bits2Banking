@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/317-keep-a-copy.md
 
 PURPOSE:
-Stage the office conversation “How did both labels change at once?”
+Show how to keep a name when the input changes with keep-label.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did the first name change when I typed another one?
+
+**Episode 317** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Follow the address and the copy
+
+*Adam and Sammy look at `keep-label.c` on the office monitor.*
+
+**Adam** “Sammy, I saved the word sum. Then I typed average in the same place. Now both names say average. I only changed one of them.”
+
+**Sammy** “Show me how you saved the first one. Ah, you kept a pointer. If I follow that pointer now, where does it take me?”
+
+## 0:25–1:15 · Follow the two storage locations
+
+*Show [Follow the two storage locations](../../../assets/illustrations/c-workshop/score-series/named-05-trace.svg) on @image1. Trace the pointer back to the same array after the second write.*
+
+**Adam** “To the start of the array I used for typing. I thought that meant I'd kept what was there when I set the pointer.”
+
+**Sammy** “Let's try two ways of remembering the word. Keep your pointer. Alongside it, make a second array and copy the letters into it. How many bytes should we copy for sum?”
+
+**Adam** “Three letters, and we need the zero at the end. That's four. Now can I put the next word into the first array?”
+
+## 1:15–2:20 · Compare the two strings
+
+*Show [Compare the two strings](../../../assets/illustrations/c-workshop/score-series/named-05-result.svg) on @image1. Read the two strings and identify which one has independent storage.*
+
+**Sammy** “Yes. This little example puts average there for us so we can repeat the change. Look at the first line of output. Follow the pointer back to the letters it's reading now.”
+
+**Adam** “It's reading average. The next line still says sum. I can see why the copy works. Those four bytes are somewhere else.”
+
+**Sammy** “Exactly. The pointer hasn't moved. The contents of the array have changed. Try the word division next. Before copying it, check how many places you've got in that first array.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/05-keep-a-copy.md) · [Previous episode](316-missing-name.md) · [Next episode](318-name-space.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How did both labels change at once?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How did both labels change at once?
 
 **Episode 317** · Target 2:12 · Umicom office
@@ -84,3 +127,5 @@ Load [names-keep-a-copy-result.png](../../../assets/illustrations/office-video/n
 **Islam.** Arrival. Please don’t rub it out this time.
 
 [Work through the example](../../../start/computer-to-c/named-marks/05-keep-a-copy.md) · [Previous episode](316-missing-name.md) · [Next episode](318-name-space.md) · [Opening series](index.md)
+
+-->

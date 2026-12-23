@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/simple-steps/compare-print-editions.md
 
 PURPOSE:
-Rehearse a request from a caller with an older printed guide and isolate a fault in a replacement.
+Practise the checks taught in new-keywords.c with the same input and terminal commands.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,55 @@ LICENCE:
 MIT
 -->
 
+# Find which C keywords were added between C99 and C11
+
+Put the two tables in `c-words.c` side by side. They contain the C99 and C11 keywords in ASCII order. We want every spelling that appears only in the second table.
+
+## 1. Mark the first word in each table
+
+Main program · [new-keywords.c](../labs/native/score-series/new-keywords.c)
+
+Save these supporting files in the same folder. [c-words.h](../labs/native/score-series/c-words.h) and [c-words.c](../labs/native/score-series/c-words.c)
+
+Compare `_Bool` and `_Alignas`. Read down the second table until you come to `_Bool`. Write down the three names that you passed. Move down one entry on both sides when the words agree.
+
+## 2. Complete the comparison
+
+Compile in the folder containing the three files. If the compiler reports an error, correct it before running the commands below.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra new-keywords.c c-words.c -o new-keywords.exe
+.\new-keywords.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra new-keywords.c c-words.c -o new-keywords
+./new-keywords
+echo $?
+```
+
+![Read the seven additions](../assets/illustrations/c-workshop/score-series/lookup-18-result.svg)
+
+The first three lines should agree with your list. Find the other four additions in the C11 table and check that each is absent from the C99 table.
+
+## 3. Interpret an unexpected status
+
+Status 2 means the ordering check failed. Review the spelling and order of each neighbouring pair. Status 1 means an earlier keyword was not accounted for. A status of 0 with seven printed entries is the expected result for the supplied tables.
+
+[Worked lesson](../start/computer-to-c/lookup/18-compare-piles.md) · [Episode 259](../videos/scripts/meet-umicom/259-compare-piles.md) · [String and keyword lessons](../start/computer-to-c/lookup/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Rehearse a request from a caller with an older printed guide and isolate a fault in a replacement.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Help a caller with an older guide
 
 “I’m on page five, looking at the lift. My colleague says page five shows the lobby. Which of us has the right page?”
@@ -45,3 +94,5 @@ Find picture 44 on page 5 of the revised guide. What page should a reader of the
 [Back to the guide comparison](../start/computer-to-c/lookup/14-compare-editions.md) · [Search desk lessons](../start/computer-to-c/lookup/index.md)
 
 [Next exercise · Find the two conflicting lines](../start/computer-to-c/lookup/21-print-check.md)
+
+-->

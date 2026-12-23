@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/339-keep-my-list.md
 
 PURPOSE:
-Stage the office conversation “Did you just replace my good list with half a file?”
+Show how to keep the working list after a failed read with protect-table.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Did the first valid line replace one of my names?
+
+**Episode 339** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Keep an independent copy
+
+*Sara and Sammy look at `protect-table.c` on the office monitor.*
+
+**Sara** “Sammy, I know the last row is wrong. What I want to know is what happened when it read the first one. Have I lost the names I already had?”
+
+**Sammy** “Let's write down what you had before the read. Prompt on six and input on seven. Now open the file you're trying to load. What's the first name after the header?”
+
+## 0:25–1:15 · Inspect the partial read
+
+*Show [Inspect the partial read](../../../assets/illustrations/c-workshop/score-series/named-27-trace.svg) on @image1. Follow sum into the temporary table and stop before replacing the original.*
+
+**Sara** “Sum, line nine. That one's fine. If the reader puts it straight into my table, it's going to take the place of prompt.”
+
+**Sammy** “Follow the variable where the reader puts sum. We've given it a separate table to work with. It gets as far as the second request and then finds the x.”
+
+**Sara** “So it can stop there without ever touching the original. Can I check both names? If you just tell me I've got two entries, that's what I had before anyway.”
+
+## 1:15–2:20 · Check both retained entries
+
+*Show [Check both retained entries](../../../assets/illustrations/c-workshop/score-series/named-27-result.svg) on @image1. Read both names, including the first one that could have changed.*
+
+**Sammy** “Look at the two lines under the comparison. Read the name and the number on each. Compare those with what you wrote down at the beginning.”
+
+**Sara** “Prompt six and input seven. There's no sum in there. If the error was on the first row of entries, would we still get the same names?”
+
+**Sammy** “Yes. Move the error in a practice copy. You should get a different row in the message, but exactly the same two earlier entries.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/27-keep-my-list.md) · [Previous episode](338-problem-line.md) · [Next episode](340-longest-line.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did you just replace my good list with half a file?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did you just replace my good list with half a file?
 
 **Episode 339** · Target 2:16 · Umicom office
@@ -84,3 +127,5 @@ Load [names-keep-my-list-result.png](../../../assets/illustrations/office-video/
 **Sammy.** I’m glad we checked. If I’d gone by the first sheet, I’d be looking under a name we don’t use any more.
 
 [Work through the example](../../../start/computer-to-c/named-marks/27-keep-my-list.md) · [Previous episode](338-problem-line.md) · [Next episode](340-longest-line.md) · [Opening series](index.md)
+
+-->

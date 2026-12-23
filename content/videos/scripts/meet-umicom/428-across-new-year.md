@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/428-across-new-year.md
 
 PURPOSE:
-Stage the office conversation “How far is New Year’s Day from the night before?”
+Demonstrate the lesson with span-years.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How many days separate July 2024 and February 2026?
+
+**Episode 428** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Break the interval into three parts
+
+*Adam and Sammy look at `span-years.c` on the office monitor.*
+
+**Adam** “I can't subtract the two day numbers because the years are different. How do we account for the whole year in between them?”
+
+**Sammy** “Start on 4 July 2024 and finish on 27 February 2026. Mark the end of 2024 and the end of 2025. We'll count the part left in the first year, the whole middle year and the part used in the last year.”
+
+## 0:25–1:15 · Divide the interval at year ends
+
+*Show [Divide the interval at year ends](../../../assets/illustrations/c-workshop/score-series/calendar-28-trace.svg) on @image1. Put a marker at each year boundary.*
+
+**Adam** “The first part starts after the fourth of July. The whole middle year is 2025. For the last part I need January and twenty-seven days of February.”
+
+**Sammy** “The first year has 366 days. Subtract day 186 to get 180 remaining. The whole of 2025 adds 365. The first 58 days of 2026 take us through 27 February. The result has type long, printed with %ld.”
+
+**Adam** “Why do we use all fifty-eight days in the last part when we left the starting day out of the first part?”
+
+## 1:15–2:20 · Check the three contributions
+
+*Show [Check the three contributions](../../../assets/illustrations/c-workshop/score-series/calendar-28-result.svg) on @image1. Add the three parts before revealing the final line.*
+
+**Sammy** “The first part ends on the last day of 2024. The next step is the first of January. The same thing happens at the next year boundary. Where would we lose a day if we subtracted one again?”
+
+**Adam** “We'd leave out the first step into the final year. The three parts already fit together.”
+
+**Sammy** “Reverse the arguments to day_difference in the last print call only. The first three lines still describe the original direction. The final result should be minus 603. Which branch reverses the order and changes the sign?”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/28-across-new-year.md) · [Previous episode](427-days-since-january.md) · [Next episode](429-check-the-gap.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How far is New Year’s Day from the night before?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How far is New Year’s Day from the night before?
 
 **Episode 428** · Target 2:08 · Umicom office
@@ -88,3 +131,5 @@ Load [date-across-new-year-result.png](../../../assets/illustrations/office-vide
 **Adam.** I’ll mark the pages.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/28-across-new-year.md) · [Previous episode](427-days-since-january.md) · [Next episode](429-check-the-gap.md) · [Opening series](index.md)
+
+-->

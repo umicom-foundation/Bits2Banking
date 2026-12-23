@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/386-request-mark.md
 
 PURPOSE:
-Stage the office conversation “Can I tell it where to look?”
+Demonstrate the lesson with slash-query.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is the slash part of the name?
+
+**Episode 386** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read the first character
+
+*Islam and Sammy look at `slash-query.c` on the office monitor.*
+
+**Islam** “I want to type a number to see a source line or type a word to look for a name. Why have you put a slash before the word?”
+
+**Sammy** “Look at /Av. Cover the slash. What's left is the text we want to search for. The slash is a command we've chosen for this exercise. C doesn't add it to the request.”
+
+## 0:25–1:15 · Separate command and term
+
+*Show [Separate command and term](../../../assets/illustrations/c-workshop/score-series/fragment-34-trace.svg) on @image1. Cover just the slash while keeping the A visible.*
+
+**Islam** “I can see the A and the v. They're still in the same array. We just start reading from the second character.”
+
+**Sammy** “The expression checks the first character first. The right side of the logical AND operator runs only when that character is a slash. In that case s plus one points to the rest of the same string, ready for search_key.”
+
+**Islam** “What if I enter only the slash? Moving forward one position sounds as if we might go too far.”
+
+## 1:15–2:20 · Read four command forms
+
+*Show [Read four command forms](../../../assets/illustrations/c-workshop/score-series/fragment-34-result.svg) on @image1. Compare the first three commands one character at a time.*
+
+**Sammy** “Point to the byte after the slash in a one-character string. That's the terminating zero. The validator receives an empty string. What did we decide to do with an empty search?”
+
+**Islam** “Reject it. And if I forget the slash altogether, the second part of the condition doesn't even run.”
+
+**Sammy** “Add /OUT and / pr  to the requests. Expect out and pr. If the first letter disappears, check that the pointer advances only once. The validator already deals with spaces at the ends.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/34-request-mark.md) · [Previous episode](385-one-candidate.md) · [Next episode](387-number-or-row.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I tell it where to look?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I tell it where to look?
 
 **Episode 386** · Target 2:12 · Umicom office
@@ -94,3 +137,5 @@ Load [find-request-mark-result.png](../../../assets/illustrations/office-video/f
 **Sammy.** Yes. They’ve found the photograph. Now they want to know what number to type.
 
 [Work through the example](../../../start/computer-to-c/partial-names/34-request-mark.md) · [Previous episode](385-one-candidate.md) · [Next episode](387-number-or-row.md) · [Opening series](index.md)
+
+-->

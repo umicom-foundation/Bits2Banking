@@ -29,11 +29,15 @@ struct Scores {
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_array/step-1.svg)
 
+**Is the array stored separately from the structure?**
+
+Here the three integers are members of an array inside the object. Draw them inside the outline of the structure. That detail matters when we copy the object.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `struct Scores {` in `copy_array.c`.
-3. Predict the result of this experiment. Draw a box marked original. Inside it, label the three cells value[0], value[1] and value[2]. Fill in the scores.
+3. Draw a box marked original. Inside it, label the three cells value[0], value[1] and value[2]. Fill in the scores.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -119,4 +123,8 @@ Change `draft.rows[4].copies` to `5` and recompile. Does the original still show
 
 [Previous](00-practice.md) · [Next](02-target-copies.md) · [Course contents](index.md) · [Office conversation 701](../../videos/scripts/meet-umicom/701-copy-request.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Draw a box marked original. Inside it, label the three cells value[0], value[1] and value[2]. Fill in the scores.
 -->

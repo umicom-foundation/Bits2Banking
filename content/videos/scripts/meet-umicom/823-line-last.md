@@ -37,21 +37,25 @@ MIT
         if (line[n] == '\n') {
 ~~~
 
-**Sammy** “If you see two blank lines, check which function is adding each newline.”
+**Sara** “What if the count takes me all the way to the end of the string?”
+
+**Sammy** “Inspect the byte at that position. It can be a newline or the string’s terminating zero. Only the first means this read actually brought in the separator.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the function on each buffer. Assume the supplied text contains no embedded zero bytes.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the five buffer cells. Keep any separate lookahead byte outside those cells and mark where the string ends.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The first count is 3. The second is 4.”
 
-**Sammy** “Here’s a question for the next step. Why replace the newline?”
+*Next question on @image1 · Why replace the newline?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-lines-c/03-line-last.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-lines-c/03-line-last.md) on screen.*
+
+[Work through the example](../../../start/visitor-lines-c/03-line-last.md) · [Previous episode](822-line-blank.md) · [Next episode](824-line-capacity.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Why was the last line unfinished?”
 
 [Work through the example](../../../start/visitor-lines-c/03-line-last.md) · [Previous episode](822-line-blank.md) · [Next episode](824-line-capacity.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If you see two blank lines, check which function is adding each newline.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-lines-c/03-line-last.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why replace the newline?”
 -->

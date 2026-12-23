@@ -37,21 +37,25 @@ MIT
         printf("Try %zu\n", mid);
 ~~~
 
-**Sammy** “A different path may mean you used an inclusive upper bound.”
+**Sara** “Which part of the expression measures the distance?”
+
+**Sammy** “Subtract the lower bound from the upper one. Integer division halves that distance and drops the fraction. Add the result to the lower bound to land inside the current interval.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Calculate the first middle index.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use one row for the sorted array and another for the indices. Mark the excluded upper bound just beyond the remaining candidates.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Index 3 contains 20.”
 
-**Sammy** “Here’s a question for the next step. Why add one to the midpoint?”
+*Next question on @image1 · Why add one to the midpoint?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/03-halve-list.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-index-c/03-halve-list.md) on screen.*
+
+[Work through the example](../../../start/visitor-index-c/03-halve-list.md) · [Previous episode](638-check-order.md) · [Next episode](640-missing-place.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -126,4 +130,14 @@ Stage the office conversation “Can we find Sara in three comparisons?”
 
 [Work through the example](../../../start/visitor-index-c/03-halve-list.md) · [Previous episode](638-check-order.md) · [Next episode](640-missing-place.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A different path may mean you used an inclusive upper bound.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/03-halve-list.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why add one to the midpoint?”
 -->

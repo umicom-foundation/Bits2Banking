@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/long-lines/05-column-on-demand.md
 
 PURPOSE:
-Track a position with two counters while reading a file.
+Use a checked one-based column to inspect one byte of a complete title.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,96 @@ LICENCE:
 MIT
 -->
 
+# Inspect one byte by column
+
+**Is the last byte in the array part of the title?**
+
+## 1. Find the end of lesson 11
+
+The last word is `Ranges`. Its six letters occupy columns 74 through 79. Write down what you expect at columns 74, 79 and 80 before looking at the result.
+
+![Number the last word. Index      73 74 75 76 77 78](../../../assets/illustrations/c-workshop/score-series/wide-text-05-trace.svg)
+
+## 2. Read `title-mark.c`
+
+Save these supporting files in the same folder. [course-line.h](../../../labs/native/score-series/course-line.h) and [course-line.c](../../../labs/native/score-series/course-line.c)
+
+Input for this exercise · [wide-reference.txt](../../../labs/native/score-series/wide-reference.txt)
+
+Save [title-mark.c](../../../labs/native/score-series/title-mark.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "course-line.h"
+#include <stdlib.h>
+
+static void locate(const struct course_line *row, size_t col)
+{
+    if (!col || col > row->size) {
+        printf("Column %zu outside text\n", col);
+        return;
+    }
+    printf("Column %zu [%c]\n", col, row->text[col - 1]);
+}
+
+int main(void)
+{
+    FILE *in = fopen("wide-reference.txt", "rb");
+    if (!in)
+        return 2;
+    struct course_line row = {0};
+    int ready = read_course_line(in, &row) == COURSE_TEXT &&
+                read_course_line(in, &row) == COURSE_TEXT;
+    if (ready) {
+        locate(&row, 74);
+        locate(&row, 79);
+        locate(&row, 80);
+    }
+    free(row.text);
+    return fclose(in) || !ready ? 2 : 0;
+}
+```
+
+The helper accepts a one-based column. Check for zero and for a value beyond the current text length before subtracting one. Spare capacity is irrelevant to this check. Column 80 would point at the terminator even though the allocated block is larger.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `title-mark.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra title-mark.c course-line.c -o title-mark.exe
+.\title-mark.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra title-mark.c course-line.c -o title-mark
+./title-mark
+echo $?
+```
+
+**Expected result**
+
+![Check both ends of the word. Column 80 outside text](../../../assets/illustrations/c-workshop/score-series/wide-text-05-result.svg)
+
+Column 80 fails the text check. The program never treats the terminating zero as another letter.
+
+**Try it yourself.** Add `locate(&row, 0);` before the other calls. Recompile. Expect a message that column zero is outside the text. Why is the check necessary when the parameter has an unsigned type?
+
+[Practice guide](../../../simple-steps/check-a-long-proof.md) · [File and compiler reference](../../../wiki/long-lines.md)
+
+[Previous](04-widest-print.md) · [Episode 521](../../../videos/scripts/meet-umicom/521-column-on-demand.md) · [Next](06-two-long-captions.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Track a position with two counters while reading a file.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Stop at a chosen line and column
 
 The printer is on the phone. You need to read back one letter on line 2. Follow the cursor down to that line and along to column 17.
@@ -109,3 +199,5 @@ Only count columns on the line you want. Brackets let you recognise a space. Bec
 Try column 16, then 22. Expect a space between the brackets on the first run and `No such column` on the second. Try line 6 to see `No such line`.
 
 [Previous](04-widest-print.md) · [Next](06-two-long-captions.md) · [Course contents](index.md) · [Office conversation 521](../../../videos/scripts/meet-umicom/521-column-on-demand.md)
+
+-->

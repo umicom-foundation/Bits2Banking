@@ -29,11 +29,15 @@ At the first match the count is zero. That is exactly the index of the first fre
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/occurrences/step-4.svg)
 
+**How can I keep the two counters straight?**
+
+Point to the character being inspected with one finger. Point to the next empty result slot with another. Every character moves the first finger. Only a match moves the second.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `positions[count] = i;` in `occurrences.c`.
-3. Predict the result of this experiment. Trace the first two matches. Put the value of i beside the value of count immediately before each assignment.
+3. Trace the first two matches. Put the value of i beside the value of count immediately before each assignment.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -134,4 +138,8 @@ Add `"5 "` with a space before the last quotation mark. Run the program again. T
 
 [Previous](03-match-positions.md) · [Next](05-allowed-ticket.md) · [Course contents](index.md) · [Office conversation 696](../../videos/scripts/meet-umicom/696-digit-ticket.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the first two matches. Put the value of i beside the value of count immediately before each assignment.
 -->

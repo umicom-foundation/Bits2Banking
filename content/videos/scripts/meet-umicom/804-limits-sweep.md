@@ -37,13 +37,15 @@ MIT
 }
 ~~~
 
-**Sammy** “The first and absent cases cannot reveal that particular skipped match. The last case can.”
+**Adam** “If the search correctly reports a match, why could a check fail?”
+
+**Sammy** “We chose the last key because we expected it to be absent. The flag records what the search found. The exclamation mark turns that result into the condition expected by the test.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the program. Try 10 in place of 33 in the final call.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the legal indices above the array. Mark each visited position and hold on the final index before revealing the three flags.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If an edit appears to do nothing, check for a compile error before running the executable again.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/08-limits-sweep.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-repair-c/08-limits-sweep.md) on screen.*
+
+[Work through the example](../../../start/visitor-repair-c/08-limits-sweep.md) · [Previous episode](803-limits-named.md) · [Next episode](805-queue-count.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,12 @@ Stage the office conversation “How much does zero failures tell us?”
 
 [Next episode · Why is the printer making one extra badge?](805-queue-count.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first and absent cases cannot reveal that particular skipped match. The last case can.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/08-limits-sweep.md) on screen.*
 -->

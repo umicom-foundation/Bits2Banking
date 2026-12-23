@@ -29,11 +29,15 @@ The selected property records the current position. GTK notifies listeners when 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/select_index/step-4.svg)
 
+**What if I open the menu and close it without choosing a different item?**
+
+The connection watches the selected property. Simply opening the list gives us no new position. Choose a different item so you can see the change in the label.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `g_signal_connect(menu, "notify::selected", G_CALLBACK(changed), label);` in `select_index.c`.
-3. Predict the result of this experiment. Select the second score and then the first. Read the index after each change.
+3. Select the second score and then the first. Read the index after each change.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -164,4 +168,8 @@ Change line 10 of the sample file from three to four. Reopen the program without
 
 [Previous](03-clear-slip.md) · [Next](05-reverse-slips.md) · [Course contents](index.md) · [Office conversation 712](../../videos/scripts/meet-umicom/712-file-shortlist.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Select the second score and then the first. Read the index after each change.
 -->

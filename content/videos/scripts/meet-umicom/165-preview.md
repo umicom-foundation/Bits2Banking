@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/165-preview.md
 
 PURPOSE:
-Stage the office conversation “Can I see the change before you make it?”
+Show how to make a separate copy of a score with copy-result.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I see the change before I accept it?
+
+**Episode 165** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Draw the two fields
+
+*Islam and Sammy look at `copy-result.c` on the office monitor.*
+
+**Islam** “Sammy, I want to put 33 back against position three. Can I see it alongside the 72 before I decide? Every time I change the number, I lose the one I was looking at.”
+
+**Sammy** “Of course. Let's leave the 72 exactly where it is. Have a look at those two lines under main. What have we called the first record?”
+
+## 0:25–1:15 · Copy both fields
+
+*Show [Copy both fields](../../../assets/illustrations/c-workshop/score-series/edit-01-trace.svg) on @image1. Underline the field after the dot. Pause before showing the second screen.*
+
+**Islam** “Current. I've got a three and a 72 in there. And the next one's called draft. Have you typed both numbers again?”
+
+**Sammy** “No, that's the nice thing about this. We've given the draft the value of the whole record. Follow each number across with me. What position have we got in the draft?”
+
+**Islam** “Three again. So if I'm changing the score, all I need to type is draft, a dot, score, equals 33. Is that right?”
+
+## 1:15–2:20 · Read the two structures
+
+*Show [Read the two structures](../../../assets/illustrations/c-workshop/score-series/edit-01-result.svg) on @image1. Read both positions aloud, then compare the scores.*
+
+**Sammy** “That's right. Now, before we run it, tell me what you're expecting on the first line. Watch which of the two names we've used in that first print statement.”
+
+**Islam** “Current, so I should still see 72. There we are. Underneath I've got 33. I can see them both now.”
+
+**Sammy** “And check the number on the left. Both say three. We've made a second copy of the same record. Next, let's see what happens if I only copy its address.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/01-preview.md) · [Previous episode](164-remember-my-picture.md) · [Next episode](166-alias.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I see the change before you make it?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I see the change before you make it?
 
 **Episode 165** · Target 2:42 · Umicom office
@@ -106,3 +149,5 @@ Load [caption-preview-result.png](../../../assets/illustrations/office-video/cap
 **Sammy.** Exactly. I can put this draft in the bin. Now, if I’d just given the original another name, would that have worked? Let me show you.
 
 [Work through the example](../../../start/computer-to-c/editing/01-preview.md) · [Previous episode](164-remember-my-picture.md) · [Next episode](166-alias.md) · [Opening series](index.md)
+
+-->

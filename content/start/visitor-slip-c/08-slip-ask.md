@@ -29,11 +29,15 @@ The last condition compares the value read back with the intended value. It is a
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_score/step-8.svg)
 
+**Could I get a failure status even after seeing a number on screen?**
+
+The print statement comes before the equality check. You can see the value that was read even when the comparison will fail. Read both the printed number and the exit status.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `return score == 72 ? 0 : 1;` in `save_score.c`.
-3. Predict the result of this experiment. Restore 72 and use a new directory. Check the exit status before another command.
+3. Restore 72 and use a new directory. Check the exit status before another command.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -152,4 +156,8 @@ Now write the number 2 above them. Even if the bottom of the paper is missing, y
 
 [How will the reader know how many orders to expect?](../visitor-book-c/01-book-plan.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore 72 and use a new directory. Check the exit status before another command.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/254-try-another.md
 
 PURPOSE:
-Stage the office conversation “Why did the next search start halfway through my last question?”
+Show how to ask again after an unsuccessful search with retry-io.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I correct the spelling without restarting the program?
+
+**Episode 254** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Follow the loop exits
+
+*Adam and Sammy look at `retry-io.c` on the office monitor.*
+
+**Adam** “Sammy, every time I leave a letter off the end of printf I have to start the program again. Can it just ask me for the name again?”
+
+**Sammy** “Let's try it. Type print, leave off the f and press Enter. Before you do anything else, read the very next two lines.”
+
+## 0:25–1:15 · Decide whether to ask again
+
+*Show [Decide whether to ask again](../../../assets/illustrations/c-workshop/score-series/lookup-11-trace.svg) on @image1. Trace the no-match branch back to the prompt.*
+
+**Adam** “It says no match and then asks for the name again. I didn't have to go back to the command prompt. How did we get back up there?”
+
+**Sammy** “Follow the loop down to the last message. There's no return on that line. When we get to the closing brace, the next trip round the loop starts.”
+
+**Adam** “What if I keep typing and go past the end of the space you allowed? Are all those extra letters going to come through as another search?”
+
+## 1:15–2:20 · Correct the search
+
+*Show [Correct the search](../../../assets/illustrations/c-workshop/score-series/lookup-11-result.svg) on @image1. Distinguish the typed word from the matching name printed below.*
+
+**Sammy** “That's worth checking. Type a line with more than thirty-one letters. Press Enter, then type puts on a separate line. How many times does it complain?”
+
+**Adam** “Just once. It's taken the whole of the first line and asked me again. This time I can see puts, and I'm back at the command prompt.”
+
+**Sammy** “Exactly. The reader finished that first line before returning the error. Run it again and press Enter straight away. See which condition lets you finish without searching.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/11-try-another.md) · [Previous episode](253-read-caption.md) · [Next episode](255-reception-search.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did the next search start halfway through my last question?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did the next search start halfway through my last question?
 
 **Episode 254** · Target 2:18 · Umicom office
@@ -90,3 +133,5 @@ Load [desk-try-another-result.png](../../../assets/illustrations/office-video/de
 **Sammy.** Try it once more with the longest heading that fits. That’s the one I’d want to check before you go.
 
 [Work through the example](../../../start/computer-to-c/lookup/11-try-another.md) · [Previous episode](253-read-caption.md) · [Next episode](255-reception-search.md) · [Opening series](index.md)
+
+-->

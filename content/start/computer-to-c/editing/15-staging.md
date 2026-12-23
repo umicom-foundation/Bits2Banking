@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/editing/15-staging.md
 
 PURPOSE:
-Make all requested changes to a working copy before exposing any of them.
+Keep the first score when the second change has no destination.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,73 @@ LICENCE:
 MIT
 -->
 
+# Apply a group of edits together
+
+For this exercise the current table deliberately contains only positions 1 and 2. Request changes to positions 1 and 3. The first lookup succeeds. The second cannot.
+
+## 1. Trace the temporary table
+
+The function `revise` copies the current table, including its array. It tries the edits on that copy. The first score in the draft becomes 33. A missing position returns control to the caller before the copy can replace the original.
+
+![Follow the first score. Position 3 missing         72         discarded](../../../assets/illustrations/c-workshop/score-series/edit-15-trace.svg)
+
+## 2. Read `stage-changes.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) and [results.c](../../../labs/native/score-series/results.c) · [amend.h](../../../labs/native/score-series/amend.h) and [amend.c](../../../labs/native/score-series/amend.c)
+
+Save [stage-changes.c](../../../labs/native/score-series/stage-changes.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "amend.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct table t = {2, {{1, 72}, {2, 73}}};
+    struct table notes = {2, {{1, 33}, {3, 72}}};
+    int ok = revise(&t, &notes);
+    printf("Applied: %d\nFirst score: %d\n", ok, t.rows[0].score);
+    return ok || t.rows[0].score != 72;
+}
+```
+
+The argument `&t` gives the function access to the actual table. Find `*current = draft;` in `amend.c`. It comes after the loop. Moving that line into the loop would expose a partial result.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `stage-changes.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra stage-changes.c bounded.c results.c amend.c -o stage-changes.exe
+.\stage-changes.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra stage-changes.c bounded.c results.c amend.c -o stage-changes
+./stage-changes
+echo $?
+```
+
+![Check the caller’s table. First score: 72](../../../assets/illustrations/c-workshop/score-series/edit-15-result.svg)
+
+In the requests, replace `{3, 72}` with `{2, 72}`. Expect an applied result of 1 and a first score of 33. The check in the example expects failure. Use `return !ok || t.rows[0].score != 33;` to check this successful variation.
+
+[Practice guide](../../../simple-steps/review-a-caption.md) · [File and compiler reference](../../../wiki/caption-editor.md)
+
+[Previous](14-plan.md) · [Episode 179](../../../videos/scripts/meet-umicom/179-staging.md) · [Next](16-difference.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Make all requested changes to a working copy before exposing any of them.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Keep a set of corrections together
 
 One page of corrections belongs together. If a number is missing, Islam wants the complete original back while she checks the notes. We’ll arrange for the problem to occur after a good first change.
@@ -89,3 +156,5 @@ This deliberate refusal returns 1. The first request changed the private draft. 
 Run with `notes.txt` instead. Expect `5: Loading bay`, `8: East, door` and `12: West door` in that order. A single structure assignment here makes the function easy to follow. Other threads or programs would need their own coordination.
 
 [Previous](14-plan.md) · [Next](16-difference.md) · [Course contents](index.md) · [Office conversation 179](../../../videos/scripts/meet-umicom/179-staging.md)
+
+-->

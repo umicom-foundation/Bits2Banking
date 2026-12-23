@@ -37,21 +37,25 @@ int main(int argc, char **argv)
 {
 ~~~
 
-**Sammy** “The shell passes arguments when it starts the program. The two parameters give the count and the list.”
+**Islam** “Where are the words I typed stored?”
+
+**Sammy** “The argument count tells us how many entries we can inspect. Each entry points to a string. In this terminal invocation the first one identifies the program.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Run without any words after the program name. Check the first line.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the exact command before pressing Enter. Match each argument to one printed row and keep spaces inside the brackets visible.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “On the shells used here the program receives its own name and reports zero extra arguments.”
 
-**Sammy** “Here’s a question for the next step. Why subtract one?”
+*Next question on @image1 · Why subtract one?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/01-desk-words.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-command-c/01-desk-words.md) on screen.*
+
+[Work through the example](../../../start/visitor-command-c/01-desk-words.md) · [Previous episode](780-check-suite.md) · [Next episode](782-desk-space.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Why does the program say three when I typed two
 
 [Work through the example](../../../start/visitor-command-c/01-desk-words.md) · [Previous episode](780-check-suite.md) · [Next episode](782-desk-space.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The shell passes arguments when it starts the program. The two parameters give the count and the list.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/01-desk-words.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why subtract one?”
 -->

@@ -37,13 +37,15 @@ MIT
     printf("Selected: text[%zu] = %c\n", index, text[index]);
 ~~~
 
-**Sammy** “The second match is at character index 3. The last is at index 10.”
+**Adam** “What keeps the program from reading an unfilled slot?”
+
+**Sammy** “The result count is zero. Every positive choice exceeds that count, so control leaves before the selection line. Trace the guard immediately above it in the complete program.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change target to uppercase 'L'. Leave choice at 2. Compare the output with the lowercase search.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the characters from zero. Make a separate list of matching indices and number the choices from one.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the second choice gives 10, check where the choice becomes an array index.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/08-ask-ticket.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-choice-c/08-ask-ticket.md) on screen.*
+
+[Work through the example](../../../start/visitor-choice-c/08-ask-ticket.md) · [Previous episode](699-selection-cases.md) · [Next episode](701-copy-request.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,12 @@ Stage the office conversation “Should I type two or five?”
 
 [Next episode · If I change the copy, what happens to the original?](701-copy-request.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The second match is at character index 3. The last is at index 10.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/08-ask-ticket.md) on screen.*
 -->

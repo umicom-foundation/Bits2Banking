@@ -37,13 +37,15 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “o appears at 4 and 8. The difference is four positions.”
+**Adam** “Can both pointers refer to the very same byte?”
+
+**Sammy** “Yes. Look for a character that occurs once. The first and last searches must agree on its position. Subtracting those two valid pointers gives zero.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use w in both searches. Compare the two printed indices and the distance.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show a single row of characters with zero-based positions. Keep the first and last matches on that same row and leave absent matches unmarked.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the first search fails, stop before subtracting pointers.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-results-c/08-open-result.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-results-c/08-open-result.md) on screen.*
+
+[Work through the example](../../../start/visitor-results-c/08-open-result.md) · [Previous episode](619-check-rows.md) · [Next episode](621-visitor-list.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,12 @@ Stage the office conversation “Can you show me exactly which request I’ve op
 
 [Next episode · Can I see the names in a window?](621-visitor-list.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “o appears at 4 and 8. The difference is four positions.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-results-c/08-open-result.md) on screen.*
 -->

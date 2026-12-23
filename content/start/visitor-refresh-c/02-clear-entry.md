@@ -29,11 +29,15 @@ The label is initialised before any click.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/refresh_score/step-2.svg)
 
+**Why doesn’t the score appear straight away?**
+
+The label starts with the text chosen in the window setup. The instruction that writes the score is inside a different function. That function waits for the button signal.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `GtkWidget *label = gtk_label_new("Ready");` in `refresh_score.c`.
-3. Predict the result of this experiment. Compare the two strings in the widget constructors.
+3. Compare the two strings in the widget constructors.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -146,4 +150,8 @@ Type a single space. It looks empty but the program should say `Text entered.` A
 
 [Previous](01-ask-button.md) · [Next](03-enable-clear.md) · [Course contents](index.md) · [Office conversation 630](../../videos/scripts/meet-umicom/630-clear-entry.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Compare the two strings in the widget constructors.
 -->

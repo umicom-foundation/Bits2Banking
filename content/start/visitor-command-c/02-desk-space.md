@@ -29,11 +29,15 @@ The name used to launch the program occupies slot zero. We are counting the foll
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_arguments/step-2.svg)
 
+**Why does the number on screen differ from the value in main?**
+
+We’re reporting how many arguments the user supplied after the program name. Starting with the count passed into main, leave out the first entry in this invocation.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Arguments: %d\n", argc - 1);` in `show_arguments.c`.
-3. Predict the result of this experiment. Try just 'HI!' as the argument.
+3. Try just 'HI!' as the argument.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -111,4 +115,8 @@ Add `later.txt` after the closing quote with a space in between. Expect two line
 
 [Previous](01-desk-words.md) · [Next](03-desk-usage.md) · [Course contents](index.md) · [Office conversation 782](../../videos/scripts/meet-umicom/782-desk-space.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Try just 'HI!' as the argument.
 -->

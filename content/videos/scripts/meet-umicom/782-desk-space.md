@@ -37,21 +37,25 @@ MIT
     for (int i = 1; i < argc; ++i) {
 ~~~
 
-**Sammy** “HI! has three bytes and BYE! has four in ASCII.”
+**Adam** “Why does the number on screen differ from the value in main?”
+
+**Sammy** “We’re reporting how many arguments the user supplied after the program name. Starting with the count passed into main, leave out the first entry in this invocation.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Try just 'HI!' as the argument.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the exact command before pressing Enter. Match each argument to one printed row and keep spaces inside the brackets visible.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The count is one even though argc is two.”
 
-**Sammy** “Here’s a question for the next step. How can I see the program name?”
+*Next question on @image1 · How can I see the program name?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/02-desk-space.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-command-c/02-desk-space.md) on screen.*
+
+[Work through the example](../../../start/visitor-command-c/02-desk-space.md) · [Previous episode](781-desk-words.md) · [Next episode](783-desk-usage.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “How did one file name turn into two?”
 
 [Work through the example](../../../start/visitor-command-c/02-desk-space.md) · [Previous episode](781-desk-words.md) · [Next episode](783-desk-usage.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “HI! has three bytes and BYE! has four in ASCII.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/02-desk-space.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How can I see the program name?”
 -->

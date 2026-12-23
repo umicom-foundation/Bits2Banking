@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/188-missing-id.md
 
 PURPOSE:
-Stage the office conversation “Why can’t you find my photograph?”
+Show how to recognise a missing position before indexing with missing-position.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does a missing score mean zero?
+
+**Episode 188** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Check the search result
+
+*Adam and Sammy look at `missing-position.c` on the office monitor.*
+
+**Adam** “Sammy, why do you need a separate check for a missing score? Couldn't you just put a zero there until you find it?”
+
+**Sammy** “Let's look at position three in the second table. Can you tell me what score is actually stored against it?”
+
+## 0:25–1:15 · Compare presence before values
+
+*Show [Compare presence before values](../../../assets/illustrations/c-workshop/score-series/edit-26-trace.svg) on @image1. Contrast the missing index with the saved zero.*
+
+**Adam** “Zero. Oh, right. That one really is zero. But there's another zero in the middle column for position two. What's that one doing there?”
+
+**Sammy** “That column shows the result of the search. An index of zero means we found the record right at the beginning of the array. Look at the first table. Where's position three?”
+
+**Adam** “It isn't there at all. The search has given us minus one. We can't go and read the array at minus one, can we?”
+
+## 1:15–2:20 · Read the presence report
+
+*Show [Read the presence report](../../../assets/illustrations/c-workshop/score-series/edit-26-result.svg) on @image1. Read each message with the corresponding column.*
+
+**Sammy** “No. We check that answer first. If it's negative, we can report that the position is missing without trying to read a score. Let's compare the messages for positions one and three.”
+
+**Adam** “One is missing now. Three was missing before. Position two is in both of them. Would the messages change if I put a hundred in place of that zero score?”
+
+**Sammy** “Try it. You're changing a value inside an existing record. The positions in the two tables haven't changed. That should give you a good idea of what the search is actually checking.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/26-missing-id.md) · [Previous episode](187-old-note.md) · [Next episode](189-verdict.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why can’t you find my photograph?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why can’t you find my photograph?
 
 **Episode 188** · Target 2:33 · Umicom office
@@ -98,3 +141,5 @@ Load [caption-missing-id-result.png](../../../assets/illustrations/office-video/
 **Sammy.** So am I. We’ve been asked to correct words under photographs. Nobody’s asked us to choose extra photographs for the exhibition.
 
 [Work through the example](../../../start/computer-to-c/editing/26-missing-id.md) · [Previous episode](187-old-note.md) · [Next episode](189-verdict.md) · [Opening series](index.md)
+
+-->

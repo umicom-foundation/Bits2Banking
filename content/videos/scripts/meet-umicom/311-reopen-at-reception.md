@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/311-reopen-at-reception.md
 
 PURPOSE:
-Stage the office conversation “Can a bookmark be valid but unavailable here?”
+Show how to leave the cursor alone if a saved statement is absent with resume-check.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can a file be valid even when I can't open its bookmark?
+
+**Episode 311** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Separate two decisions
+
+*Sara and Sammy look at `resume-check.c` on the office monitor.*
+
+**Sara** “Sammy, I've opened the saved file. It's got the right name and the whole printf statement. Why won't it take me to the prompt?”
+
+**Sammy** “Let's see which version of the program we're looking at. Put the two listings side by side and read line six in the first one.”
+
+## 0:25–1:15 · Compare the sixth line
+
+*Show [Compare the sixth line](../../../assets/illustrations/c-workshop/score-series/mark-42-trace.svg) on @image1. Compare the two statements that occupied the same numbered line.*
+
+**Sara** “Enter three numbers. That's the prompt we saved. In the shorter version line six is already checking the result from scanf. Has the prompt moved somewhere else?”
+
+**Sammy** “Read through the shorter listing. We left the input check in place but took the prompt out. The bookmark can still be read. Which check should fail now?”
+
+**Sara** “Finding the statement. I wouldn't want you to take me to another printf just because it starts the same way. Where was the cursor before we asked?”
+
+## 1:15–2:20 · Check the current selection
+
+*Show [Check the current selection](../../../assets/illustrations/c-workshop/score-series/mark-42-result.svg) on @image1. Show the reply and the selection together before changing the source.*
+
+**Sammy** “On six in the shorter listing. Watch the two replies. The first says we didn't move. The second says where we are. Tell me which statement that actually is.”
+
+**Sara** “The input check. Seeing a six there nearly had me thinking we'd opened the original prompt. Can we tell that the file itself was read successfully?”
+
+**Sammy** “Look at the earlier return in the code. A read error would have stopped us before these two lines were printed. Here we got as far as searching for the saved text.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/42-reopen-at-reception.md) · [Previous episode](310-keep-the-door.md) · [Next episode](312-bookmark-viewer.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can a bookmark be valid but unavailable here?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can a bookmark be valid but unavailable here?
 
 **Episode 311** · Target 2:11 · Umicom office
@@ -86,3 +129,5 @@ Load [note-reopen-at-reception-result.png](../../../assets/illustrations/office-
 **Islam.** Page nine now. Same photograph, different page. I’ll write the edition beside the page number so I know which copy to hand over.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/42-reopen-at-reception.md) · [Previous episode](310-keep-the-door.md) · [Next episode](312-bookmark-viewer.md) · [Opening series](index.md)
+
+-->

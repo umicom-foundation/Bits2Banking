@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/caption-tests/08-caption-checks.md
 
 PURPOSE:
-Compare file results with independent predictions and report each mistake by name.
+Check five input files against explicit expectations for loading, content and order.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,116 @@ LICENCE:
 MIT
 -->
 
+# Run five course file checks together
+
+**Which check failed and which file should I open?**
+
+## 1. Read one test row
+
+Start with `loop-swapped.txt` in the table. The file should load, the two exchanged titles should count as two changes and the exact sequence should differ. Compare that prediction with the row for `loop-order.txt` before running the program.
+
+![Compare the five expectations. Swapped     two changed titles](../../../assets/illustrations/c-workshop/score-series/outline-test-08-trace.svg)
+
+## 2. Read `outline-suite.c`
+
+Save these supporting files in the same folder. [topic-list.h](../../../labs/native/score-series/topic-list.h) and [topic-list.c](../../../labs/native/score-series/topic-list.c) · [topic-text.h](../../../labs/native/score-series/topic-text.h) and [topic-text.c](../../../labs/native/score-series/topic-text.c) · [topic-file.h](../../../labs/native/score-series/topic-file.h) and [topic-file.c](../../../labs/native/score-series/topic-file.c) · [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [topic-diff.h](../../../labs/native/score-series/topic-diff.h) and [topic-diff.c](../../../labs/native/score-series/topic-diff.c)
+
+Input for this exercise · [loop-outline.txt](../../../labs/native/score-series/loop-outline.txt) · [loop-order.txt](../../../labs/native/score-series/loop-order.txt) · [loop-swapped.txt](../../../labs/native/score-series/loop-swapped.txt) · [loop-revised.txt](../../../labs/native/score-series/loop-revised.txt) · [loop-repeat.txt](../../../labs/native/score-series/loop-repeat.txt)
+
+Save [outline-suite.c](../../../labs/native/score-series/outline-suite.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "topic-file.h"
+#include "topic-diff.h"
+#include <stdio.h>
+
+struct test {
+    const char *path;
+    int status;
+    size_t bad;
+    struct changes expected;
+    int ordered;
+};
+
+static int check(const struct test *test)
+{
+    struct topics actual = outline;
+    size_t bad;
+    int status = load_topics(test->path, &actual, &bad);
+    if (status != test->status || bad != test->bad)
+        return 0;
+    if (status)
+        return same_sequence(&outline, &actual);
+    struct changes d = compare_topics(&outline, &actual);
+    return d.missing == test->expected.missing &&
+           d.extra == test->expected.extra &&
+           d.changed == test->expected.changed &&
+           same_sequence(&outline, &actual) == test->ordered;
+}
+
+int main(void)
+{
+    const struct test cases[] = {
+        {"loop-outline.txt", 0, 0, {0, 0, 0}, 1},
+        {"loop-order.txt",   0, 0, {0, 0, 0}, 0},
+        {"loop-swapped.txt", 0, 0, {0, 0, 2}, 0},
+        {"loop-revised.txt", 0, 0, {1, 1, 1}, 0},
+        /* A rejected file must leave the starting list intact. */
+        {"loop-repeat.txt",  1, 3, {0, 0, 0}, 1}
+    };
+    int failures = 0;
+    for (size_t i = 0; i < sizeof cases / sizeof cases[0]; ++i) {
+        int pass = check(&cases[i]);
+        printf("%s %s\n", cases[i].path, pass ? "pass" : "FAIL");
+        if (!pass)
+            ++failures;
+    }
+    printf("Failures %d\n", failures);
+    return failures != 0;
+}
+```
+
+Each case names a file and its expected result. The helper checks the loader first. For valid files it compares the counts and the sequence. For the rejected file it checks that the original entries survived. The loop prints the filename beside every decision.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `outline-suite.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra outline-suite.c topic-list.c topic-text.c topic-file.c bounded.c topic-diff.c -o outline-suite.exe
+.\outline-suite.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra outline-suite.c topic-list.c topic-text.c topic-file.c bounded.c topic-diff.c -o outline-suite
+./outline-suite
+echo $?
+```
+
+**Expected result**
+
+![Read the five decisions. loop-swapped.txt pass](../../../assets/illustrations/c-workshop/score-series/outline-test-08-result.svg)
+
+All five lines should end in `pass`. The last case checks a deliberate refusal. The total and the exit status should both be zero.
+
+**Try it yourself.** Change the expected title count for `loop-swapped.txt` from two to one. Compile again. Look for one line marked FAIL, four passes and an exit status of one. Restore the two and repeat the check.
+
+[Practice guide](../../../simple-steps/test-the-caption-checker.md) · [File and compiler reference](../../../wiki/caption-tests.md)
+
+[Previous](07-refuse-and-keep.md) · [Episode 500](../../../videos/scripts/meet-umicom/500-caption-checks.md) · [Next](../compare-lines/index.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Compare file results with independent predictions and report each mistake by name.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Run a set of caption checks from one program
 
 You now have a small collection of problems you can recognise. Give each reply a place in a table. One command will check them all and tell you which file to investigate.
@@ -142,3 +252,5 @@ In a copy of the program, predict zero extra photos for `extra-label.csv`. Recom
 [Previous](07-refuse-and-keep.md) · [Next](../../../simple-steps/test-the-caption-checker.md) · [Course contents](index.md) · [Office conversation 500](../../../videos/scripts/meet-umicom/500-caption-checks.md)
 
 [Next · Find the first changed line](../compare-lines/01-which-line.md)
+
+-->

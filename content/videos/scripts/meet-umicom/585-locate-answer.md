@@ -37,21 +37,25 @@ MIT
         char *end = strchr(text, '\n');
 ~~~
 
-**Sammy** “The first length is three and the second is four.”
+**Adam** “Do I have to clear the whole array between reads?”
+
+**Sammy** “Each successful call starts writing at the beginning of the same array and adds a new string terminator. Only read that new string on success. A failed call gives you no new line to process.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Sketch the array after each call.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the temporary stream above the text array. Mark the current stream position and the terminator in the array separately.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The second read replaces HI! with BYE! and its ending bytes.”
 
-**Sammy** “Here’s a question for the next step. What if the final newline is missing?”
+*Next question on @image1 · What if the final newline is missing?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/05-locate-answer.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-files-c/05-locate-answer.md) on screen.*
+
+[Work through the example](../../../start/visitor-files-c/05-locate-answer.md) · [Previous episode](584-file-queue.md) · [Next episode](586-choose-list.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Which line do you want me to check?”
 
 [Work through the example](../../../start/visitor-files-c/05-locate-answer.md) · [Previous episode](584-file-queue.md) · [Next episode](586-choose-list.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first length is three and the second is four.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/05-locate-answer.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What if the final newline is missing?”
 -->

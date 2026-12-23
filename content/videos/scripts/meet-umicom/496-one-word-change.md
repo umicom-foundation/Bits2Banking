@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/496-one-word-change.md
 
 PURPOSE:
-Stage the office conversation “Would one short caption count as two mistakes?”
+Demonstrate the lesson with check-title-edit.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is a changed title a missing lesson as well?
+
+**Episode 496** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Keep the number fixed
+
+*Adam and Sammy look at `check-title-edit.c` on the office monitor.*
+
+**Adam** “I've taken the word Loop off the end of the first title. I still have lesson forty-one. Should the program count that as a missing entry and a new one?”
+
+**Sammy** “Copy the original outline. In the copy change 41. The while Loop to 41. The while. Underline the number in both versions. Which field can the search still use to find the corresponding entry?”
+
+## 0:25–1:15 · Change one field
+
+*Show [Change one field](../../../assets/illustrations/c-workshop/score-series/outline-test-04-trace.svg) on @image1. Cover the titles and compare the two keys first.*
+
+**Adam** “Forty-one is there on both sides. I can find the row in each list. The only thing I can't match is the full title.”
+
+**Sammy** “The number identifies the lesson. Because the key is still present, neither list has an unmatched number. The title comparison finds the difference. The test checks all three counters so that an extra count in the wrong category would fail it.”
+
+**Adam** “If I already know there's one changed title, why do I need to check the other two counts?”
+
+## 1:15–2:20 · Check the classification
+
+*Show [Check the classification](../../../assets/illustrations/c-workshop/score-series/outline-test-04-result.svg) on @image1. Read every counter including the two zeros.*
+
+**Sammy** “Suppose the program mistakenly reported one change and one missing lesson for the same entry. Would a test that looked only at the changed count notice?”
+
+**Adam** “It wouldn't. The one would still be there. I need both zeros as part of my expected answer to rule out counting the same problem twice.”
+
+**Sammy** “Restore the complete title in the edited row but keep the test expecting one change. All three printed counts should now be zero and the exit status should be one. Restore the shortened title afterwards.”
+
+[Follow the written steps](../../../start/computer-to-c/caption-tests/04-one-word-change.md) · [Previous episode](495-decision-cases.md) · [Next episode](497-two-entrance-test.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Would one short caption count as two mistakes?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Would one short caption count as two mistakes?
 
 **Episode 496** · Target 2:11 · Umicom office
@@ -90,3 +133,5 @@ Load [test-one-word-change-result.png](../../../assets/illustrations/office-vide
 **Sammy.** Let’s write that one down separately.
 
 [Work through the example](../../../start/computer-to-c/caption-tests/04-one-word-change.md) · [Previous episode](495-decision-cases.md) · [Next episode](497-two-entrance-test.md) · [Opening series](index.md)
+
+-->

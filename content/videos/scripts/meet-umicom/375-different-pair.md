@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/375-different-pair.md
 
 PURPOSE:
-Stage the office conversation “What if somebody changed the photo?”
+Demonstrate the lesson with changed-label.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is the same name enough to reopen a result?
+
+**Episode 375** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Compare the two calls
+
+*Adam and Sammy look at `changed-label.c` on the office monitor.*
+
+**Adam** “You've kept the name printf, Sammy, but I think it's pointing to the other call now. Will checking the spelling catch that change?”
+
+**Sammy** “Open the original listing and read lines six and eleven. Both call printf. Save the name with six first. Now change the number in the current table to eleven and leave the saved result alone.”
+
+## 0:25–1:15 · Read the two calls
+
+*Show [Read the two calls](../../../assets/illustrations/c-workshop/score-series/fragment-23-trace.svg) on @image1. Read the prompt and the result aloud.*
+
+**Adam** “The first call asks me for the numbers. The other one prints the answer. I wouldn't want to jump from one to the other without knowing.”
+
+**Sammy** “The saved record still contains the original name and number. locate finds that name in the current table. The second check compares the two line numbers. Both checks must succeed before we can use the saved selection.”
+
+**Adam** “Does the program change my selection to eleven for me when it finds the new number?”
+
+## 1:15–2:20 · Refuse a changed target
+
+*Show [Refuse a changed target](../../../assets/illustrations/c-workshop/score-series/fragment-23-result.svg) on @image1. Point to the different numbers beside the same name.*
+
+**Sammy** “Read the message it prints. Imagine you had selected the prompt to change the wording. Which line would you be about to edit if the program followed the name alone?”
+
+**Adam** “I'd be changing the message that prints the result. I'd rather see both numbers and choose again.”
+
+**Sammy** “Change the assignment back to six. The request to search again should disappear. This check compares a pair of values. It cannot detect edits to the text on line six if the number stays the same.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/23-different-pair.md) · [Previous episode](374-card-moved.md) · [Next episode](376-open-the-answer.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if somebody changed the photo?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if somebody changed the photo?
 
 **Episode 375** · Target 2:09 · Umicom office
@@ -86,3 +129,5 @@ Load [find-different-pair-result.png](../../../assets/illustrations/office-video
 **Islam.** And if the name’s gone I’ll have a look at the current list before I make up my mind. I don’t want you guessing for me.
 
 [Work through the example](../../../start/computer-to-c/partial-names/23-different-pair.md) · [Previous episode](374-card-moved.md) · [Next episode](376-open-the-answer.md) · [Opening series](index.md)
+
+-->

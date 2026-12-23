@@ -37,21 +37,25 @@ static void show(const int a[], size_t n, size_t start, size_t width)
 {
 ~~~
 
-**Sammy** “The bracket covers the values 5, 100 and 1.”
+**Adam** “What does const protect in this declaration?”
+
+**Sammy** “Look at the type of an element as seen through this parameter. The function can read those integers. An attempt to assign to one through this parameter would require a diagnostic.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Call the same function twice.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the start under the complete array. Show the requested width and the available count separately before marking the printed positions.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The two groups are identical.”
 
-**Sammy** “Here’s a question for the next step. What if the first position is past the end?”
+*Next question on @image1 · What if the first position is past the end?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/02-page-count.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pages-c/02-page-count.md) on screen.*
+
+[Work through the example](../../../start/visitor-pages-c/02-page-count.md) · [Previous episode](653-two-rows.md) · [Next episode](655-next-position.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Why does the heading say there are only two pag
 
 [Work through the example](../../../start/visitor-pages-c/02-page-count.md) · [Previous episode](653-two-rows.md) · [Next episode](655-next-position.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The bracket covers the values 5, 100 and 1.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/02-page-count.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What if the first position is past the end?”
 -->

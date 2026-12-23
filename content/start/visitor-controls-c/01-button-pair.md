@@ -28,11 +28,15 @@ struct view { GtkWidget *label; size_t index; };
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/step_array/step-1.svg)
 
+**Does the program remember the number or its position?**
+
+The structure holds an index and a pointer to a label. The index tells us where to read next after we advance. The label is where we display the value.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `struct view { GtkWidget *label; size_t index; };` in `step_array.c`.
-3. Predict the result of this experiment. Name the field that changes on a click.
+3. Name the field that changes on a click.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -151,4 +155,8 @@ Change `"_Next"` in the label to `"_Forward"`. Leave the callback as it is. Clic
 
 [Previous](00-practice.md) · [Next](02-page-heading.md) · [Course contents](index.md) · [Office conversation 661](../../videos/scripts/meet-umicom/661-button-pair.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Name the field that changes on a click.
 -->

@@ -37,13 +37,15 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “The successive sums are 72, 145 and 178.”
+**Adam** “What’s the difference between continuing and quitting?”
+
+**Sammy** “Continuing lets the program finish its own work, including printing the total. Quitting leaves the debugger and may interrupt a program that’s still running. Wait for the message that the program exited.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “At the return line enter continue. Read the output before entering quit.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the debugger prompt and the current source line together. Enter one command at a time and distinguish the next instruction from the last completed one.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the debugger says there is no such variable, check which function and source line are active.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/08-queue-recheck.md) on screen.*
+*Finish the debugger session as shown. Leave the [written exercise](../../../start/visitor-debug-c/08-queue-recheck.md) on screen.*
+
+[Work through the example](../../../start/visitor-debug-c/08-queue-recheck.md) · [Previous episode](811-queue-watch.md) · [Next episode](813-field-answer.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,12 @@ Stage the office conversation “How did the old mistake pass a test?”
 
 [Next episode · Why did I ask for five and get one?](813-field-answer.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The successive sums are 72, 145 and 178.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/08-queue-recheck.md) on screen.*
 -->

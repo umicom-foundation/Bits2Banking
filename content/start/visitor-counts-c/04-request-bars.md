@@ -29,11 +29,15 @@ The loop counter selects a score. The score selects the counter to update.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_counts/step-4.svg)
 
+**Is the position I’m reading the position I’m counting at?**
+
+First use the loop index to pick an input. Now look at the value you just picked. After the range check, that value selects a different array, the counters.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int value = scores[i];` in `score_counts.c`.
-3. Predict the result of this experiment. Trace the final input position.
+3. Trace the final input position.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -128,4 +132,8 @@ Change `putchar('#')` to `putchar('*')`. Change the key on the heading line as w
 
 [Previous](03-quantity-groups.md) · [Next](05-rebuild-total.md) · [Course contents](index.md) · [Office conversation 672](../../videos/scripts/meet-umicom/672-request-bars.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the final input position.
 -->

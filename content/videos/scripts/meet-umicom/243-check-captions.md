@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/243-check-captions.md
 
 PURPOSE:
-Stage the office conversation “What if both lists say two and one is wrong?”
+Show how to check a binary search against a direct scan with check-call-search.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do we know we found the right two calls?
+
+**Episode 243** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Use two ways to find the answer
+
+*Islam and Sammy look at `check-call-search.c` on the office monitor.*
+
+**Islam** “Sammy, both searches say they found printf twice. Would you be happy to leave it at that, or is there something else we ought to check?”
+
+**Sammy** “Let's try something. Keep the count at two. Change the second call number in the index from three to one. Now read those two results again.”
+
+## 0:25–1:15 · Compare every result
+
+*Show [Compare every result](../../../assets/illustrations/c-workshop/score-series/grow-47-trace.svg) on @image1. Compare the second number in each answer.*
+
+**Islam** “The first search gives me one and three. The other gives me one and one. The total is right, but I've been sent back to the prompt twice.”
+
+**Sammy** “Exactly. Look at the loop that goes through the original calls. Every time it finds the name we asked for, we compare the number with the next answer from the index.”
+
+**Islam** “If the index runs out of answers too early, we stop. What if it's the other way round and there's an extra answer left over?”
+
+## 1:15–2:20 · Check the five requests
+
+*Show [Check the five requests](../../../assets/illustrations/c-workshop/score-series/grow-47-result.svg) on @image1. Repeat with the deliberately repeated call number and restore it.*
+
+**Sammy** “That's what the last comparison checks. By the time we've finished reading the source, we should be exactly at the end of the matching group.”
+
+**Islam** “I can see the difference now. When I put the correct number back, what do I look for with the other four requests?”
+
+**Sammy** “Look for agreement on each line. For scanf there's one call. For the other three names there are none. Run the original again and check the exit status as well as the printed lines.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/47-check-captions.md) · [Previous episode](242-both-edges.md) · [Next episode](244-missing-position.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if both lists say two and one is wrong?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if both lists say two and one is wrong?
 
 **Episode 243** · Target 2:08 · Umicom office
@@ -92,3 +135,5 @@ Load [album-check-captions-result.png](../../../assets/illustrations/office-vide
 [Work through the example](../../../start/computer-to-c/growing/47-check-captions.md) · [Previous episode](242-both-edges.md) · [Opening series](index.md)
 
 [Next episode · How can two empty answers be different?](244-missing-position.md)
+
+-->

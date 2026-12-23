@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/camera-clock/12-night-shift.md
 
 PURPOSE:
-Compare neighbouring readings and flag the exact line that needs attention.
+Display a duration for each valid pair and report the first invalid line.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,111 @@ LICENCE:
 MIT
 -->
 
+# Read a file of intervals and report an invalid row
+
+**How do I find the first incorrect time in a file?**
+
+## 1. Number the lines
+
+Open `minute-pairs.txt` in the editor. Number the lines from one. Calculate the first interval on the same day and the second across midnight. Remember that each line describes a separate interval shorter than twenty-four hours.
+
+![Check the source lines. 2      23:30 00:30](../../../assets/illustrations/c-workshop/score-series/minute-dial-12-trace.svg)
+
+## 2. Read `interval-file.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [minute-dial.h](../../../labs/native/score-series/minute-dial.h) and [minute-dial.c](../../../labs/native/score-series/minute-dial.c) · [minute-span.h](../../../labs/native/score-series/minute-span.h) and [minute-span.c](../../../labs/native/score-series/minute-span.c)
+
+Input for this exercise · [minute-pairs.txt](../../../labs/native/score-series/minute-pairs.txt) · [minute-error.txt](../../../labs/native/score-series/minute-error.txt)
+
+Save [interval-file.c](../../../labs/native/score-series/interval-file.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "bounded.h"
+#include "minute-span.h"
+#include <stdio.h>
+
+int main(int argc, char **argv)
+{
+    if (argc != 2) {
+        puts("Supply one input file");
+        return 1;
+    }
+    FILE *in = fopen(argv[1], "rb");
+    if (!in) {
+        puts("Cannot open input");
+        return 2;
+    }
+    char text[12];
+    size_t row = 0;
+    int status = 0;
+    for (;;) {
+        enum line_state state = read_line(in, text, sizeof text);
+        if (state == LINE_END)
+            break;
+        if (state == LINE_ERROR) {
+            status = 2;
+            break;
+        }
+        ++row;
+        struct interval pair;
+        if (state != LINE_OK || !read_interval(text, &pair)) {
+            printf("Check row %zu\n", row);
+            status = 1;
+            break;
+        }
+        printf("%zu  %s  %d min\n", row, text, forward_minutes(pair));
+    }
+    if (!row && !status) {
+        puts("No readings");
+        status = 1;
+    }
+    if (fclose(in))
+        return 2;
+    return status;
+}
+```
+
+We read one complete line, increase the row number and check the pair. A valid row produces one line of output. A bad row prints its number and stops the loop. The program closes the file before returning its status.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `interval-file.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra interval-file.c bounded.c minute-dial.c minute-span.c -o interval-file.exe
+.\interval-file.exe minute-pairs.txt
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra interval-file.c bounded.c minute-dial.c minute-span.c -o interval-file
+./interval-file minute-pairs.txt
+echo $?
+```
+
+**Expected result**
+
+![Read the interval report. 2  23:30 00:30  60 min](../../../assets/illustrations/c-workshop/score-series/minute-dial-12-result.svg)
+
+The three rows give 45, 60 and 0 minutes. A zero interval on line 3 is a valid result.
+
+**Try it yourself.** Run the same command with `minute-error.txt`. The first interval still prints. Look for `Check row 2` and status one. Compare the second lines in the two files. Which digit would you need to change to correct the minute?
+
+[Practice guide](../../../simple-steps/check-a-night.md) · [File and compiler reference](../../../wiki/camera-clock.md)
+
+[Previous](11-confirmed-slip.md) · [Episode 444](../../../videos/scripts/meet-umicom/444-night-shift.md) · [Next](../two-cameras/index.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Compare neighbouring readings and flag the exact line that needs attention.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Check a file of camera readings in order
 
 The photographer sends a short list in the order the prints will appear. Check each line against the line immediately above it. A tie deserves a note. A step backwards needs a second look. An unreadable label stops the check.
@@ -134,3 +239,5 @@ Change only the final minute in a working copy to `11`. Expect a difference of o
 [Previous](11-confirmed-slip.md) · [Next](../../../simple-steps/check-a-night.md) · [Course contents](index.md) · [Office conversation 444](../../../videos/scripts/meet-umicom/444-night-shift.md)
 
 [Next · Check both cameras against one clock](../two-cameras/01-clock-check.md)
+
+-->

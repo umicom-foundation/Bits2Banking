@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/535-tab-at-the-desk.md
 
 PURPOSE:
-Stage the office conversation “Why did the text line up in one editor and move in another?”
+Demonstrate the lesson with check-tab-byte.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why can equal lengths still give a different column?
+
+**Episode 535** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read the separator
+
+*Sara and Sammy look at `check-tab-byte.c` on the office monitor.*
+
+**Sara** “The two lines take up different amounts of room in the editor. How can the lengths both be sixteen?”
+
+**Sammy** “Let's take a closer look at that space after the full stop. On one line it's an ordinary space. In the other string I've typed a backslash followed by a t. What does that mean inside a C string?”
+
+## 0:25–1:15 · Compare bytes rather than screen width
+
+*Show [Compare bytes rather than screen width](../../../assets/illustrations/c-workshop/score-series/reader-check-07-trace.svg) on @image1. Show the backslash and t in the source and one byte in the diagram.*
+
+**Sara** “It's the escape for a tab. I typed two characters to write it, but the program gets one tab character.”
+
+**Sammy** “Exactly. How much room that takes up on your screen depends on where the next tab stop is. The length function counts the bytes in the string. It doesn't know anything about how you've set up your editor.”
+
+**Sara** “So when we get to byte four we're comparing a space with a tab. They both take one byte and they still differ.”
+
+## 1:15–2:20 · Read the lengths and the position
+
+*Show [Read the lengths and the position](../../../assets/illustrations/c-workshop/score-series/reader-check-07-result.svg) on @image1. Switch to two spaces and recount from the first digit.*
+
+**Sammy** “Run it. Now take out the escape and type two ordinary spaces in the second string. Go back to the full stop. What's the first character after it in each copy now?”
+
+**Sara** “A space in both. The next one is N in the original and another space in the other copy. That moves the first difference to five.”
+
+**Sammy** “Check the lengths as well. You've changed two of the things our test expects. Restore the tab when you've seen what the new output tells you.”
+
+[Follow the written steps](../../../start/computer-to-c/line-tests/07-tab-at-the-desk.md) · [Previous episode](534-reverse-the-proof.md) · [Next episode](536-inside-the-string.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did the text line up in one editor and move in another?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did the text line up in one editor and move in another?
 
 **Episode 535** · Target 2:12 · Umicom office
@@ -92,3 +135,5 @@ Load [checks-tab-at-the-desk-result.png](../../../assets/illustrations/office-vi
 **Adam.** A space. This time I’m looking at column eight.
 
 [Work through the example](../../../start/computer-to-c/line-tests/07-tab-at-the-desk.md) · [Previous episode](534-reverse-the-proof.md) · [Next episode](536-inside-the-string.md) · [Opening series](index.md)
+
+-->

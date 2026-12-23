@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/313-two-names.md
 
 PURPOSE:
-Stage the office conversation “Sammy, whose bookmark am I opening?”
+Show how to give two statements a name and a line number with statement-pair.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can I find the sum and the average without remembering both numbers?
+
+**Episode 313** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read one pair at a time
+
+*Islam and Sammy look at `statement-pair.c` on the office monitor.*
+
+**Islam** “Sammy, I want to go back to the line where we worked out the average. I can remember what we called it. I can't remember the number.”
+
+**Sammy** “Well, you've just told me what would make a useful bookmark. Let's open the program that calculates the average. Point to the line where we add the three numbers together.”
+
+## 0:25–1:15 · Read the original source
+
+*Show [Read the original source](../../../assets/illustrations/c-workshop/score-series/named-01-trace.svg) on @image1. Point to the two expressions, then match each name to its line.*
+
+**Islam** “There it is. We add a, b and c and put the answer in d. That's line nine. The division is on the next line.”
+
+**Sammy** “What would you say if you wanted me to show you the first of those two statements? Use one word if you can.”
+
+**Islam** “Sum. And I'd say average for the one underneath. Can I put those words next to the numbers in my C program?”
+
+## 1:15–2:20 · Check both records
+
+*Show [Check both records](../../../assets/illustrations/c-workshop/score-series/named-01-result.svg) on @image1. Read the two results. Underline the number that stays fixed when the label changes.*
+
+**Sammy** “Yes. Have a look at the two members of this structure. The first is a place for a short name. The second holds the line number. Now read the two pairs we've printed.”
+
+**Islam** “Sum takes me to nine. Average takes me to ten. If I prefer the word division, can I use that instead?”
+
+**Sammy** “Change just the word between the quotation marks and try it again. Keep the ten where it is. We're giving the same statement a different name in this copy of the program.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/01-two-names.md) · [Previous episode](312-bookmark-viewer.md) · [Next episode](314-read-the-list.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Sammy, whose bookmark am I opening?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Sammy, whose bookmark am I opening?
 
 **Episode 313** · Target 2:15 · Umicom office
@@ -90,3 +133,5 @@ Load [names-two-names-result.png](../../../assets/illustrations/office-video/nam
 **Sammy.** Tomorrow we can put a third slip beside them. Do you think I need a separate instruction to print every one of those names?
 
 [Work through the example](../../../start/computer-to-c/named-marks/01-two-names.md) · [Previous episode](312-bookmark-viewer.md) · [Next episode](314-read-the-list.md) · [Opening series](index.md)
+
+-->

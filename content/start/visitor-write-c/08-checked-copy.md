@@ -29,11 +29,15 @@ An output error can surface late. Separate checks ensure a failure closing one s
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_bytes/step-8.svg)
 
+**If the first close reports a problem, what happens to the second?**
+
+Each close has its own statement, so both are attempted. Follow the newline after them. It goes to standard output, separate from the contents of the temporary streams.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (fclose(dst) != 0) ok = 0;` in `copy_bytes.c`.
-3. Predict the result of this experiment. Find the final newline and mark which stream receives it.
+3. Find the final newline and mark which stream receives it.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -164,4 +168,8 @@ Draw a box on paper. Put the reference at the top. Write **On file** beside 4 an
 
 [Put the two quantities in a window](../visitor-approval-c/01-review-labels.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Find the final newline and mark which stream receives it.
 -->

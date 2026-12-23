@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/two-cameras/00-files.md
 
 PURPOSE:
-Set up the practice folder and supply the practice times and support code used here.
+Prepare the compiler, first program and input files for the chapter.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,95 @@ LICENCE:
 MIT
 -->
 
+# Prepare the offset exercises
+
+Why can two clocks show different hours at the same instant? Work through the examples in RFC 3339 using the [minute count from the previous chapter](../camera-clock/index.md). A signed offset tells you how far the local clock is ahead of or behind UTC.
+
+## 1. Open a terminal
+
+On Windows press the Windows key, type PowerShell and open PowerShell 7. The older screenshot highlights Windows PowerShell, a separate version. On Linux open a terminal running Bash. Start in a folder where you can create files.
+
+![Find PowerShell using Windows Search](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg)
+
+Type `gcc --version` and press Enter. Look for the compiler version on the first line. If you see a message saying GCC is not recognised, [check the compiler location in PowerShell](../../first-workspace/02-find-gcc.md). On Linux check that the GCC package is installed. Use the same terminal for the next step.
+
+## 2. Make a folder
+
+If a folder with this name exists, choose another name and change it in both commands.
+
+**PowerShell on Windows**
+
+```powershell
+New-Item -ItemType Directory -Name c-offsets
+Set-Location -LiteralPath c-offsets
+```
+
+**Bash on Linux**
+
+```bash
+mkdir c-offsets
+cd c-offsets
+```
+
+## 3. Save and run the first example
+
+1. Open a blank document in your editor. The screenshots come from the average exercise. For this lesson use the filename `offset-sign.c`.
+2. Open [Convert a local reading to UTC](01-clock-check.md). Copy the C program from the include line to the last closing brace, or save the linked file below.
+3. Choose **Save As** and select the folder you created. If your editor offers a file type, choose **All files**. Confirm that the name ends in `.c` without an extra `.txt`.
+
+![An empty C document in Visual Studio Code](../../../assets/screenshots/c-average-empty-editor.png)
+
+Main program · [offset-sign.c](../../../labs/native/score-series/offset-sign.c)
+
+Use the Open command to check the file. Keep the editor open beside the terminal.
+
+![Use the Open command in the editor](../../../assets/screenshots/c-average-open-command.png)
+
+Run the first command in the terminal you chose. If the compiler reports an error, check the first line it mentions and try again. When compilation succeeds, use the next command to run the program. The last command prints its exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra offset-sign.c -o offset-sign.exe
+.\offset-sign.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra offset-sign.c -o offset-sign
+./offset-sign
+echo $?
+```
+
+```text
+Local  1130
+Offset -240
+UTC    22:50
+```
+
+The last command should print zero. This is the exit status. It appears after the lines printed by the program. If the output is different, check the program name after `-o` and the name you typed to run it.
+
+## 4. Read the example
+
+Use the published readings to practise the arithmetic. The short form used in later programs contains a local hour and minute, a sign and an offset. It omits seconds and dates. These are exercises in minute arithmetic, not a complete timestamp parser.
+
+## 5. Add supporting files
+
+Save each linked file beside your main program. A header ending in `.h` declares functions and types. Its partner ending in `.c` contains the function definitions. Use the compiler command for your lesson. Compiling every C file at once would include several different main functions.
+
+If you see a missing header diagnostic, check the folder and spelling. For an undefined reference check the supporting C filenames in the compiler command. The [file and compiler reference](../../../wiki/two-cameras.md) lists each command.
+
+[Previous](index.md) · [Next](01-clock-check.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up the practice folder and supply the practice times and support code used here.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Set up the two camera examples
 
 If you have the course files, copy the contents of `labs/native/picture-records` into a new practice folder. In the recording kit these files are in `source`. Keep the originals separate so you can repeat an exercise. If you are typing along, the first program needs just one file. The remaining listings below are here for later.
@@ -320,3 +409,5 @@ const char *clock_reply(enum ClockReply reply)
 ```
 
 [Open the first program](01-clock-check.md)
+
+-->

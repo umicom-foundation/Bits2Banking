@@ -83,6 +83,10 @@ This example reads the small integers produced by `save.c`. It accepts spaces be
 
 Why do we wait for a successful read before updating the sum? After the last score, another read can fail without changing `score`. Adding it again would count the last number twice.
 
+**Would putting the three scores on one line change this reader’s answer?**
+
+The integer conversions skip leading whitespace. This program checks the number of conversions and how the stream ended. Compare the [one-score-per-line reader](../visitor-snapshot-c/08-desk-query.md) when line boundaries matter.
+
 [Previous](07-revise-reopen.md) · [Contents](index.md) · [Next](check-changes.md) · [Video script 892](../../videos/scripts/meet-umicom/892-revise-repeat.md)
 
 <!-- The original description is retained with the earlier lesson below.

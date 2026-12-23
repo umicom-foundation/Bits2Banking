@@ -29,11 +29,15 @@ The index is an int. The value returned by strlen is a size\_t and uses its own 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_arguments/step-8.svg)
 
+**Why are there two different number conversions on this line?**
+
+The loop index is an int. The length function returns size_t. Match each conversion to its own argument even when both numbers on the screen look small.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("%d [%s] %zu bytes\n", i, s, strlen(s));` in `show_arguments.c`.
-3. Predict the result of this experiment. Run with 'BYE!' first and 'HI!' second. Match each index to its length.
+3. Run with 'BYE!' first and 'HI!' second. Match each index to its length.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -144,4 +148,8 @@ You should still see three passes. Both the morning and the later file can be re
 
 [Check which requests arrived](../visitor-verify-c/01-proof-size.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Run with 'BYE!' first and 'HI!' second. Match each index to its length.
 -->

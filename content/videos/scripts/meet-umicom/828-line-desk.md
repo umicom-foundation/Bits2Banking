@@ -37,13 +37,15 @@ MIT
         size_t n = strcspn(line, "\n");
 ~~~
 
-**Sammy** “The first buffer holds the newline. The second buffer needs another read to determine where the line ends.”
+**Adam** “Won’t both cases print an empty string?”
+
+**Sammy** “An empty file provides no first read, so the loop body never runs. A newline by itself supplies a complete line. Removing its separator leaves a string of length zero to print.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Compare an empty string with a string containing one newline.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the five buffer cells. Keep any separate lookahead byte outside those cells and mark where the string ends.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If you see two blank lines, check which function is adding each newline.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-lines-c/08-line-desk.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-lines-c/08-line-desk.md) on screen.*
+
+[Work through the example](../../../start/visitor-lines-c/08-line-desk.md) · [Previous episode](827-line-priority.md) · [Next episode](829-print-preview.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,12 @@ Stage the office conversation “Did the line reader or the quantity check refus
 
 [Next episode · Can we check a print job without a printer?](829-print-preview.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first buffer holds the newline. The second buffer needs another read to determine where the line ends.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-lines-c/08-line-desk.md) on screen.*
 -->

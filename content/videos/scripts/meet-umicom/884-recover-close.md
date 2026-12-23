@@ -53,6 +53,8 @@ MIT
 
 ![PowerShell shows the three equal inputs and the result 3.000000.](../../../assets/illustrations/c-average/average-compile-after.png)
 
+*Show the build command once. Keep the program name visible when returning to the prompt for another run.*
+
 **Sammy.** That’s right. Press Enter. There’s the message you put in the first printf. Type three point zero three times, with a space in between. Press Enter again.
 
 **Islam.** Three, a decimal point and six zeros. Is that what you expected?
@@ -65,7 +67,7 @@ MIT
 
 **Islam.** Do I need to compile again to try my own numbers?
 
-**Sammy.** You haven’t changed the source, so just run the program again. Compare your calculation with the result. If you did change the program, remember to save and compile it again first.
+**Sammy.** You’ve changed the numbers you want to enter. Run the program again. If you change the calculation in the source, that’s when you save and build again.
 
 [Work through the example](../../../start/visitor-recovery-c/08-recover-close.md) · [Previous episode](883-recover-copy.md) · [Next episode](885-revise-orders.md) · [Series](index.md)
 
@@ -140,4 +142,8 @@ Stage the office conversation “Adam is back. Did we keep his order?”
 
 [Next episode · Adam has got two receipts](885-revise-orders.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** You haven’t changed the source, so just run the program again. Compare your calculation with the result. If you did change the program, remember to save and compile it again first.
 -->

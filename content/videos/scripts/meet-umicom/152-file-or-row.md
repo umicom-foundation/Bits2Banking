@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/152-file-or-row.md
 
 PURPOSE:
-Stage the office conversation “Why did every line pass but the whole list fail?”
+Show how to check a complete CSV file with load-csv.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did three valid rows fail as a group?
+
+**Episode 152** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Read past the header
+
+*Adam and Sammy look at `load-csv.c` on the office monitor.*
+
+**Adam** “Sammy, I’ve checked every line separately and they all work. As soon as I put the three together, the program says the table’s invalid.”
+
+**Sammy** “Let’s open both files. Leave the scores covered for a moment. Read me the first column in the file that worked.”
+
+## 0:25–1:15 · Compare the position columns
+
+*Show [Compare the position columns](../../../assets/illustrations/c-workshop/score-series/record-36-trace.svg) on @image1. Hide the score column and read the positions.*
+
+**Adam** “One, two, three. And in the other one I’ve got one, two, one. I missed that because I was looking at the last score. Thirty-three seemed all right to me.”
+
+**Sammy** “It is a perfectly good score. And position one is a perfectly good position on its own. At what point do we have enough information to see the problem?”
+
+**Adam** “When I try to put the last row in the table. I can see I’ve already used position one. There’s no entry for position three.”
+
+## 1:15–2:20 · Read the complete result
+
+*Show [Read the complete result](../../../assets/illustrations/c-workshop/score-series/record-36-result.svg) on @image1. Identify the one change needed to accept the second table.*
+
+**Sammy** “Exactly. That’s why we ask two questions. Can I make a record from this line? Can I add that record to the ones I’ve already got?”
+
+**Adam** “I’ll change the last position to three. If I leave everything else exactly as it is, the file should be accepted.”
+
+**Sammy** “Try it in a copy. Then take the last line out altogether. The two remaining rows are fine, but count the positions you’ve supplied. Are they all there?”
+
+[Follow the written steps](../../../start/computer-to-c/records/36-csv-load.md) · [Previous episode](151-damaged-caption.md) · [Next episode](153-different-files.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did every line pass but the whole list fail?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did every line pass but the whole list fail?
 
 **Episode 152** · Target 2:28 · Umicom office
@@ -96,3 +139,5 @@ Load [csv-import.png](../../../assets/illustrations/office-video/csv-import.png)
 **Sammy.** Lovely. Then we’ll see whether it agrees with the plain text version.
 
 [Work through the example](../../../start/computer-to-c/records/36-csv-load.md) · [Previous episode](151-damaged-caption.md) · [Next episode](153-different-files.md) · [Opening series](index.md)
+
+-->

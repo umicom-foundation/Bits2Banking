@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/photo-dates/24-visit-viewer.md
 
 PURPOSE:
-Combine the date reader, the notes and the guide in one keyboard program.
+Read repeated requests and distinguish a missing date from invalid input.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,102 @@ LICENCE:
 MIT
 -->
 
+# Look up several dates in one run
+
+**How do I try another date without reopening the file?**
+
+## 1. Separate loading from asking
+
+Read the call to `read_days` and find the start of the loop. The file is loaded before the loop begins. Try a saved date, a valid date missing from the file and an impossible date, in that order.
+
+![Prepare the three requests. 2024-02-30    impossible](../../../assets/illustrations/c-workshop/score-series/calendar-24-trace.svg)
+
+## 2. Read `calendar-query.c`
+
+Save these supporting files in the same folder. [civil-day.h](../../../labs/native/score-series/civil-day.h) and [civil-day.c](../../../labs/native/score-series/civil-day.c) · [parse-day.h](../../../labs/native/score-series/parse-day.h) and [parse-day.c](../../../labs/native/score-series/parse-day.c) · [ordinal-row.h](../../../labs/native/score-series/ordinal-row.h) and [ordinal-row.c](../../../labs/native/score-series/ordinal-row.c) · [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [day-file.h](../../../labs/native/score-series/day-file.h) and [day-file.c](../../../labs/native/score-series/day-file.c)
+
+Input for this exercise · [calendar-checks.txt](../../../labs/native/score-series/calendar-checks.txt)
+
+Save [calendar-query.c](../../../labs/native/score-series/calendar-query.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "bounded.h"
+#include "parse-day.h"
+#include "day-file.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct day_list list;
+    size_t bad;
+    int status = read_days("calendar-checks.txt", &list, &bad);
+    if (status)
+        return status;
+    char text[11];
+    puts("Enter dates. Blank line to finish.");
+    for (;;) {
+        enum line_state state = read_line(stdin, text, sizeof text);
+        if (state == LINE_END || (state == LINE_OK && !text[0]))
+            return 0;
+        if (state == LINE_ERROR)
+            return 2;
+        struct date key;
+        if (state != LINE_OK || !parse_day(text, &key)) {
+            puts("Invalid date");
+            continue;
+        }
+        size_t i = find_day(&list, key);
+        if (i == list.count)
+            puts("No saved check");
+        else
+            show_row(&list.rows[i]);
+    }
+}
+```
+
+Each pass reads a new line. A blank line ends the session. A bad date produces a message and `continue` starts the next pass. A valid date goes to the lookup, which can return a record or report that none was saved.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `calendar-query.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+Enter **2024-02-29**, **2024-01-31** and **2024-02-30**, pressing Enter after each. Press Enter once more on a blank line to finish. Read the exit status only after the terminal prompt returns.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra calendar-query.c civil-day.c parse-day.c ordinal-row.c bounded.c day-file.c -o calendar-query.exe
+.\calendar-query.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra calendar-query.c civil-day.c parse-day.c ordinal-row.c bounded.c day-file.c -o calendar-query
+./calendar-query
+echo $?
+```
+
+**Expected result**
+
+![Check the three replies. Invalid date](../../../assets/illustrations/c-workshop/score-series/calendar-24-result.svg)
+
+The first reply gives day 60, the second reports a missing entry and the third rejects an impossible date. A blank line ends the loop.
+
+**Try it yourself.** Enter `2024-04-19` after an invalid request. Check that the program can still find day 110. Press Enter on an empty line to finish. If a valid request ends the session, check the loop's return statements.
+
+[Practice guide](../../../simple-steps/print-a-visit.md) · [File and compiler reference](../../../wiki/photo-dates.md)
+
+[Previous](23-ask-for-a-day.md) · [Episode 424](../../../videos/scripts/meet-umicom/424-visit-viewer.md) · [Next](25-compare-prints.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Combine the date reader, the notes and the guide in one keyboard program.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Open the right guide pages from a date
 
 Someone at reception wants the pictures from 3 April 2024. She has the date and a printed guide. She wants page numbers and captions. Build a program that answers her next question too, without reloading the files.
@@ -132,3 +228,5 @@ The main loop checks the date before calling `pages`. That function counts match
 Use `loose-prints.txt` in place of `print-dates.txt`. Ask for `2024-04-02`. You should see `Photo 108 has no page`. Change back to the first insert and try [the reception exercise](../../../simple-steps/print-a-visit.md).
 
 [Previous](23-ask-for-a-day.md) · [Next](25-compare-prints.md) · [Course contents](index.md) · [Office conversation 424](../../../videos/scripts/meet-umicom/424-visit-viewer.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/bookmarks/06-read-the-changes.md
 
 PURPOSE:
-Make two independent decisions about an old bookmark and a new match.
+Refuse to select a line when the same sum appears twice.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,81 @@ LICENCE:
 MIT
 -->
 
+# Handle two identical statements
+
+Compare `two-sums.txt` with the original. The sum occurs on two consecutive lines in this input. This file is a search exercise. Leave it as plain text.
+
+## 1. Check for a second match
+
+Follow the search for the line from position 9. The first occurrence gives a possible answer. Finding it again means the text alone cannot tell us which line to select.
+
+![Read both matches. Revised         10    d = a + b + c;](../../../assets/illustrations/c-workshop/score-series/mark-06-trace.svg)
+
+## 2. Read `ambiguous-line.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [listing.h](../../../labs/native/score-series/listing.h) and [listing.c](../../../labs/native/score-series/listing.c)
+
+Input for this exercise · [average-before.txt](../../../labs/native/score-series/average-before.txt) · [two-sums.txt](../../../labs/native/score-series/two-sums.txt)
+
+Save [ambiguous-line.c](../../../labs/native/score-series/ambiguous-line.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "listing.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct listing before, revised;
+    if (!read_listing("average-before.txt", &before) ||
+        !read_listing("two-sums.txt", &revised))
+        return 2;
+    const char *key = line_at(&before, 9);
+    size_t number = 0;
+    if (!key)
+        return 1;
+    enum search_result r = find_text(&revised, key, &number);
+    printf("Ambiguous: %d\nDestination: %zu\n", r == AMBIGUOUS, number);
+    return r != AMBIGUOUS || number != 0;
+}
+```
+
+The result `AMBIGUOUS` tells the caller to ask for more information. The variable `number` started at zero and the search leaves it there. A printed zero is not a request to read line zero.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `ambiguous-line.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra ambiguous-line.c bounded.c listing.c -o ambiguous-line.exe
+.\ambiguous-line.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra ambiguous-line.c bounded.c listing.c -o ambiguous-line
+./ambiguous-line
+echo $?
+```
+
+![Check the unchanged number. Destination: 0](../../../assets/illustrations/c-workshop/score-series/mark-06-result.svg)
+
+Change the initial number to 7 and change the final check to expect 7 as well. The repeated statement should still leave that number alone. If a number from the file is returned, look for a premature return at the first match.
+
+[Practice guide](../../../simple-steps/recover-a-bookmark.md) · [File and compiler reference](../../../wiki/photo-bookmarks.md)
+
+[Previous](05-return-a-page.md) · [Episode 278](../../../videos/scripts/meet-umicom/278-read-the-changes.md) · [Next](07-missing-print.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Make two independent decisions about an old bookmark and a new match.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Check the page and the caption separately
 
 Sara has space for two pencil marks on her list. One means the page changed. The other means the caption changed. Some bookmarks need both marks.
@@ -100,3 +175,5 @@ The two decisions can both be true. `strcmp` returns zero for identical text. Th
 Add a call for 68 after the call for 17. The new photograph has no old entry, so expect Cannot compare. In a separate copy of the revised data, change Lift on page 2 to LIFT and predict the two messages for ID 30.
 
 [Previous](05-return-a-page.md) · [Next](07-missing-print.md) · [Course contents](index.md) · [Office conversation 278](../../../videos/scripts/meet-umicom/278-read-the-changes.md)
+
+-->

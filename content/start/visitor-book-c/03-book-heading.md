@@ -29,11 +29,15 @@ A separator keeps neighbouring numbers distinct and makes the text easy to inspe
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_array/step-3.svg)
 
+**Will a space between the numbers also pass this check?**
+
+Each integer conversion skips leading whitespace. A space can separate the numbers just as a newline can here. The original format uses newlines to make the file easier to read.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `if (fprintf(out, "%d\n", a[i]) < 0) { ok = 0; break; }` in `save_array.c`.
-3. Predict the result of this experiment. Restore the array. Use a space instead of the newline in a fresh run.
+3. Restore the array. Use a space instead of the newline in a fresh run.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -124,4 +128,8 @@ On paper try the headings `BOOK 2` followed by `2`, and `BOOK 1` followed by `4`
 
 [Previous](02-book-save.md) · [Next](04-book-step.md) · [Course contents](index.md) · [Office conversation 855](../../videos/scripts/meet-umicom/855-book-heading.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the array. Use a space instead of the newline in a fresh run.
 -->

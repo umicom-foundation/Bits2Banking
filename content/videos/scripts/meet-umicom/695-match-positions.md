@@ -37,21 +37,25 @@ MIT
     size_t count = 0;
 ~~~
 
-**Sammy** “If the second choice gives 10, check where the choice becomes an array index.”
+**Sara** “Why is the array size one larger than the visible text?”
+
+**Sammy** “The text array includes a final zero byte. The positions array has room for a match at every visible character and one extra slot. The count tells us how many were actually filled.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Count the visible characters. Compare that number with sizeof text by printing it with %zu.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the characters from zero. Make a separate list of matching indices and number the choices from one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “There are 12 visible characters and 13 bytes in the array. Only count tells us how many positions were filled.”
 
-**Sammy** “Here’s a question for the next step. Why store the position before increasing the count?”
+*Next question on @image1 · Why store the position before increasing the count?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/03-match-positions.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-choice-c/03-match-positions.md) on screen.*
+
+[Work through the example](../../../start/visitor-choice-c/03-match-positions.md) · [Previous episode](694-list-every-sam.md) · [Next episode](696-digit-ticket.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Did sorting the names change my ticket?”
 
 [Work through the example](../../../start/visitor-choice-c/03-match-positions.md) · [Previous episode](694-list-every-sam.md) · [Next episode](696-digit-ticket.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the second choice gives 10, check where the choice becomes an array index.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/03-match-positions.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why store the position before increasing the count?”
 -->

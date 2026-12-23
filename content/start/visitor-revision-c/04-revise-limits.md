@@ -59,6 +59,10 @@ In an expression, the number between the square brackets is an **index**. The fi
 
 Would `scores[3]` read the third value? No. The largest valid index is 2. Reading a fourth element here would have undefined behaviour. You cannot rely on the compiler or the operating system to warn you.
 
+**How can I recover the middle score without repeating the calculation?**
+
+Read `scores[1]`. The total alone would not tell you which value was entered second. The array preserves both the values and the order in which they appear.
+
 [Previous](03-revise-agree.md) · [Contents](index.md) · [Next](05-revise-show.md) · [Video script 888](../../videos/scripts/meet-umicom/888-revise-limits.md)
 
 <!-- The original description is retained with the earlier lesson below.

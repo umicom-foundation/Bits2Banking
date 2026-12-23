@@ -37,21 +37,25 @@ MIT
     FILE *out = fopen("scores.txt", "wx");
 ~~~
 
-**Sammy** “Line 3 is checked against element 2. The reader then checks for extra text.”
+**Adam** “Does the file begin with a count?”
+
+**Sammy** “Look at the expression for the length. Both sizes come from the array in memory. The write loop starts straight away with its first value. The reader already knows how many it expects.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Add 72 to the end of the array and try a fresh folder.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, line up the expected elements with the converted fields. Keep the final check for extra input visible after the loop.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Four fields are written and checked. No separate length line appears.”
 
-**Sammy** “Here’s a question for the next step. Why write a newline for every value?”
+*Next question on @image1 · Why write a newline for every value?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-book-c/02-book-save.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-book-c/02-book-save.md) on screen.*
+
+[Work through the example](../../../start/visitor-book-c/02-book-save.md) · [Previous episode](853-book-plan.md) · [Next episode](855-book-heading.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Why is there an empty space in my book?”
 
 [Work through the example](../../../start/visitor-book-c/02-book-save.md) · [Previous episode](853-book-plan.md) · [Next episode](855-book-heading.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Line 3 is checked against element 2. The reader then checks for extra text.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-book-c/02-book-save.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why write a newline for every value?”
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/476-two-sleeves.md
 
 PURPOSE:
-Stage the office conversation “Can the same camera take two photos in a minute?”
+Demonstrate the lesson with duplicate-topic.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does the reader report line three when line one has the same number?
+
+**Episode 476** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Follow the accepted entries
+
+*Sara and Sammy look at `duplicate-topic.c` on the office monitor.*
+
+**Sara** “There are two entries for lesson forty-one. The error says row three. The first one is on row one. How does the program decide which one to report?”
+
+**Sammy** “Open loop-repeat.txt. Read the first row and write down its number. Do the same for the second row. Just before reading the third, list the numbers that are already present.”
+
+## 0:25–1:15 · Check the next number
+
+*Show [Check the next number](../../../assets/illustrations/c-workshop/score-series/outline-key-16-trace.svg) on @image1. Mark the earlier number when you reach row three.*
+
+**Sara** “I have forty-one and forty-two. At the third line I can finally tell the file contains a repeat. There was no way to tell from the first line alone.”
+
+**Sammy** “The append function checks the new number against the accepted rows. The third row is the first one that repeats an existing number. The loader reports the count of accepted rows plus one. It leaves the earlier four-entry list intact.”
+
+**Sara** “Where do the four retained entries come from if the input file has only three lines?”
+
+## 1:15–2:20 · Separate reader status from program status
+
+*Show [Separate reader status from program status](../../../assets/illustrations/c-workshop/score-series/outline-key-16-result.svg) on @image1. Explain why the retained count is four and not two.*
+
+**Sammy** “Look at the initial value of current. We began with a complete copy of the outline. When the input failed, which list was left in place?”
+
+**Sara** “The original four entries. The two good rows we read were in a temporary list. They never replaced the original.”
+
+**Sammy** “In a separate copy, change the last line to 43. Nested loops and point the program at the copy. The loader should accept three entries. This check expects a duplicate, so the program itself should now return one.”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/16-two-sleeves.md) · [Previous episode](475-correct-a-sleeve.md) · [Next episode](477-original-sheet.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can the same camera take two photos in a minute?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can the same camera take two photos in a minute?
 
 **Episode 476** · Target 2:11 · Umicom office
@@ -84,3 +127,5 @@ Load [match-two-sleeves-result.png](../../../assets/illustrations/office-video/m
 **Sammy.** Yes, if it’s different for each photograph and we keep it on both lists. Then we could look at the clock whenever we wanted to know the time.
 
 [Work through the example](../../../start/computer-to-c/match-photos/16-two-sleeves.md) · [Previous episode](475-correct-a-sleeve.md) · [Next episode](477-original-sheet.md) · [Opening series](index.md)
+
+-->

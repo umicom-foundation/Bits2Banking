@@ -29,16 +29,28 @@ The range has been checked and the loop condition ensures the index is below thr
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-15.svg)
 
+**What keeps the third answer inside the array?**
+
+Before the third assignment the count is two. Store the value there, then increase the count. The next comparison ends the loop before another assignment can use position three.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `scores[count] = (int)value;` in `read_scores.c`.
-3. Predict the result of this experiment. Follow the last valid answer through the assignment and increment.
+3. Follow the last valid answer through the assignment and increment.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
 
 33 is stored at index 2. The count becomes 3 and the input loop ends.
+
+**Now the count is three. Why isn’t there a fourth question?**
+
+At the top of the loop, three is no longer less than three. The program leaves the loop and the next part reads only the stored elements at positions zero through two.
+
+~~~text
+Before 33     count = 2       After 33     scores[2] = 33, count = 3
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 571](../../videos/scripts/meet-umicom/571-desk-keys.md)
 
@@ -194,4 +206,8 @@ Try an empty box and then a box with several spaces. Expect the same reminder an
 
 [Previous](14-copies-left.md) · [Next](16-badge-preview.md) · [Course contents](index.md) · [Office conversation 571](../../videos/scripts/meet-umicom/571-desk-keys.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Follow the last valid answer through the assignment and increment.
 -->

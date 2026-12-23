@@ -29,11 +29,15 @@ The middle value is already known to be too small.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/search_interval/step-4.svg)
 
+**Why can I cross out the middle as well?**
+
+We’ve just read it and found it too small. Everything to its left is at most that value. The next possible answer starts one position to the right.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (a[mid] < key) lo = mid + 1;` in `search_interval.c`.
-3. Predict the result of this experiment. Cross out 20 and all smaller values.
+3. Cross out 20 and all smaller values.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -136,4 +140,8 @@ Add `place(names, count, "Aaron");` before the return in `main`. Then add `place
 
 [Previous](03-halve-list.md) · [Next](05-all-equal.md) · [Course contents](index.md) · [Office conversation 640](../../videos/scripts/meet-umicom/640-missing-place.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Cross out 20 and all smaller values.
 -->

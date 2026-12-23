@@ -51,6 +51,8 @@ MIT
 
 ![Three assignments allow the calculation. An incomplete result stops it.](../../../assets/illustrations/c-average/average-scanf-after.png)
 
+*Stop after the second successful conversion. Follow the failure branch without touching the sum.*
+
 **Islam.** I thought Enter meant I’d finished.
 
 **Sammy.** It finishes that line. Here, scanf can carry on waiting for the third number. You can enter it on the next line.
@@ -65,7 +67,7 @@ MIT
 
 **Islam.** If it hasn’t managed all three, we can’t do the addition.
 
-**Sammy.** Precisely. We leave the program before that statement. Otherwise we’d be using a number we hadn’t read.
+**Sammy.** Exactly. If the read stops after two numbers, we leave main before the addition. We can’t assume the third variable contains zero.
 
 [Work through the example](../../../start/visitor-recovery-c/06-recover-pick.md) · [Previous episode](881-recover-count.md) · [Next episode](883-recover-copy.md) · [Series](index.md)
 
@@ -136,4 +138,8 @@ Stage the office conversation “Which one would you put back on the desk?”
 
 [Work through the example](../../../start/visitor-recovery-c/06-recover-pick.md) · [Previous episode](881-recover-count.md) · [Next episode](883-recover-copy.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** Precisely. We leave the program before that statement. Otherwise we’d be using a number we hadn’t read.
 -->

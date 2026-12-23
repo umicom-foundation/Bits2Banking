@@ -37,21 +37,25 @@ MIT
     while (i < m && i < n && a[i] == b[i]) ++i;
 ~~~
 
-**Sammy** “If the program reports equality, check whether it compares every position or just the totals.”
+**Sara** “Does the counter include the first pair that doesn’t match?”
+
+**Sammy** “Only equality advances the counter. When the very first pair differs, no increment has occurred. That leaves the counter pointing at the position we need to report.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Put 33 at the start of b. Predict the counter when the loop stops.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, line up the arrays by position. Mark the end of each row and stop at the first mismatch or exhausted input.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “No pair matched. Index 0 is reported.”
 
-**Sammy** “Here’s a question for the next step. How does the loop avoid reading past the end?”
+*Next question on @image1 · How does the loop avoid reading past the end?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/03-order-fields.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-compare-c/03-order-fields.md) on screen.*
+
+[Work through the example](../../../start/visitor-compare-c/03-order-fields.md) · [Previous episode](734-paired-rows.md) · [Next episode](736-moved-slip-details.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Can the spelling and the quantity both change?�
 
 [Work through the example](../../../start/visitor-compare-c/03-order-fields.md) · [Previous episode](734-paired-rows.md) · [Next episode](736-moved-slip-details.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the program reports equality, check whether it compares every position or just the totals.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/03-order-fields.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How does the loop avoid reading past the end?”
 -->

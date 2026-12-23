@@ -29,11 +29,15 @@ The insertion position can be one past the last element.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/lower_bound/step-7.svg)
 
+**Why put the length check on the left of the two conditions?**
+
+When the returned position equals the length there’s no element to inspect. The first comparison fails, so C skips the array access on the right.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (lo < n && a[lo] == key) puts("Present");` in `lower_bound.c`.
-3. Predict the result of this experiment. Try 100.
+3. Try 100.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -156,4 +160,8 @@ In a copy of the program add `index.positions[1] = index.positions[0];` just aft
 
 [Previous](06-prefix-tickets.md) · [Next](08-ask-prefix.md) · [Course contents](index.md) · [Office conversation 651](../../videos/scripts/meet-umicom/651-verify-prefix.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Try 100.
 -->

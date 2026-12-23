@@ -29,11 +29,15 @@ The loop takes one iteration per element.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/write_table/step-4.svg)
 
+**Why don’t I see a heading at the top of the file?**
+
+Find the write call and count how often it runs. The loop writes one line per element and there’s no separate write for a heading. The terminal message goes elsewhere.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `for (size_t i = 0; i < sizeof scores / sizeof scores[0]; ++i) {` in `write_table.c`.
-3. Predict the result of this experiment. Count the data lines in the saved file.
+3. Count the data lines in the saved file.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -123,4 +127,8 @@ Run it again from the same directory. Check for `Cannot create pair.txt.` Then r
 
 [Previous](03-reopen-slip.md) · [Next](05-refuse-pair.md) · [Course contents](index.md) · [Office conversation 680](../../videos/scripts/meet-umicom/680-save-pair.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Count the data lines in the saved file.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/288-validate-the-note.md
 
 PURPOSE:
-Stage the office conversation “Which number do we keep if the new note is wrong?”
+Show how to keep the earlier mark when a read fails with protect-mark.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do we know the rejected file didn't replace the prompt?
+
+**Episode 288** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Keep an independent copy
+
+*Islam and Sammy look at `protect-mark.c` on the office monitor.*
+
+**Islam** “Sammy, it says the file was rejected. How can we tell whether it changed the bookmark we already had before it noticed the extra line?”
+
+**Sammy** “Let's start with something we can recognise. Read the second line of our first file. Which part of the average program does that take you to?”
+
+## 0:25–1:15 · Compare both fields
+
+*Show [Compare both fields](../../../assets/illustrations/c-workshop/score-series/mark-17-trace.svg) on @image1. Keep the repeated label visible and point to the changed second field.*
+
+**Islam** “The prompt where we ask for three numbers. The other file starts with the same name, but the next line is the division. I'd notice if that one slipped through.”
+
+**Sammy** “Before we try it, make a copy of the mark. The two character arrays sit inside the structure, so when we assign one structure to another we get separate copies of the characters.”
+
+**Islam** “So I've got a copy of the prompt that I can check afterwards. What happens when the new reader gets as far as the division?”
+
+## 1:15–2:20 · Check the original mark
+
+*Show [Check the original mark](../../../assets/illustrations/c-workshop/score-series/mark-17-result.svg) on @image1. Read the two checks independently before changing the input.*
+
+**Sammy** “It keeps that in a temporary structure. It asks for one more line and discovers there's too much in the file. Now read both answers on the terminal.”
+
+**Islam** “Rejected, one. Same fields, one. If we only checked the name of the program we'd have got the second answer even if we'd lost the prompt.”
+
+**Sammy** “Exactly. Compare the name and the text. Then try a valid replacement and predict which answers should change. That will tell you whether your check can actually spot a change.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/17-validate-the-note.md) · [Previous episode](287-one-more-read.md) · [Next episode](289-reopen-photo.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which number do we keep if the new note is wrong?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which number do we keep if the new note is wrong?
 
 **Episode 288** · Target 2:07 · Umicom office
@@ -84,3 +127,5 @@ Load [saved-validate-the-note-result.png](../../../assets/illustrations/office-v
 **Sammy.** You keep it. I’ll write the result next to each file so we know exactly which one changed the picture.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/17-validate-the-note.md) · [Previous episode](287-one-more-read.md) · [Next episode](289-reopen-photo.md) · [Opening series](index.md)
+
+-->

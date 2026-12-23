@@ -37,21 +37,25 @@ MIT
     gtk_box_append(GTK_BOX(box), button);
 ~~~
 
-**Sammy** “The message changes from Ready to Score followed by 72.”
+**Adam** “Why doesn’t the score appear straight away?”
+
+**Sammy** “The label starts with the text chosen in the window setup. The instruction that writes the score is inside a different function. That function waits for the button signal.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Compare the two strings in the widget constructors.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the initial label before touching the button. Follow the connection into the callback and return to the same window for the result.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Ready belongs to the separate label.”
 
-**Sammy** “Here’s a question for the next step. What controls the order of the widgets?”
+*Next question on @image1 · What controls the order of the widgets?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/02-clear-entry.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-refresh-c/02-clear-entry.md) on screen.*
+
+[Work through the example](../../../start/visitor-refresh-c/02-clear-entry.md) · [Previous episode](629-ask-button.md) · [Next episode](631-enable-clear.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Can I clear the whole name in one go?”
 
 [Work through the example](../../../start/visitor-refresh-c/02-clear-entry.md) · [Previous episode](629-ask-button.md) · [Next episode](631-enable-clear.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The message changes from Ready to Score followed by 72.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/02-clear-entry.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What controls the order of the widgets?”
 -->

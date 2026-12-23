@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/324-find-by-label.md
 
 PURPOSE:
-Stage the office conversation “What page is my bookmark on today?”
+Show how to open a source statement by its name with open-label.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can I check that average opens the division?
+
+**Episode 324** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Follow three different numbers
+
+*Sara and Sammy look at `open-label.c` on the office monitor.*
+
+**Sara** “Sammy, can we actually open a line now? I've seen the name and the number. I want to read the bit of C that works out the average.”
+
+**Sammy** “Let's do it. Put the original listing next to the terminal. Type the command up to the program name, leave a space and type average. Before you press Enter, follow the three numbers on the screen.”
+
+## 0:25–1:15 · Follow a name to its statement
+
+*Show [Follow a name to its statement](../../../assets/illustrations/c-workshop/score-series/named-12-trace.svg) on @image1. Move the pointer from the name to the entry and then to the source array.*
+
+**Sara** “One, ten and nine. I understand the ten. That's the line number. Which of the other two goes inside the square brackets?”
+
+**Sammy** “Which array are you reading? First we look through the names. Average is the second name, at index one. What do we find stored beside it?”
+
+**Sara** “Ten. Then we go to the array with the source lines. Its first row is line one, so for line ten we need index nine.”
+
+## 1:15–2:20 · Read the selected source
+
+*Show [Read the selected source](../../../assets/illustrations/c-workshop/score-series/named-12-result.svg) on @image1. Compare the printed division with the original file and try an absent name.*
+
+**Sammy** “Press Enter. Read the expression after the colon and compare it with the original. Would it be enough just to see a ten on the terminal?”
+
+**Sara** “No, we saw what happened when we put a blank line in. This one's the division. Can I use output as well?”
+
+**Sammy** “Try it. Look at the two entries we put into this particular table. Before you press Enter again, decide whether the program knows a name for line eleven.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/12-find-by-label.md) · [Previous episode](323-full-shelf.md) · [Next episode](325-new-label.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What page is my bookmark on today?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What page is my bookmark on today?
 
 **Episode 324** · Target 2:14 · Umicom office
@@ -88,3 +131,5 @@ Load [names-find-by-label-result.png](../../../assets/illustrations/office-video
 **Sara.** I’ll check the back of the photograph first.
 
 [Work through the example](../../../start/computer-to-c/named-marks/12-find-by-label.md) · [Previous episode](323-full-shelf.md) · [Next episode](325-new-label.md) · [Opening series](index.md)
+
+-->

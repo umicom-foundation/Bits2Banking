@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/179-staging.md
 
 PURPOSE:
-Stage the office conversation “What if the second picture is missing?”
+Show how to apply a group of edits together with stage-changes.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can the first score stay at 72 after an assignment?
+
+**Episode 179** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Trace the temporary table
+
+*Adam and Sammy look at `stage-changes.c` on the office monitor.*
+
+**Adam** “Sammy, stop there a minute. You've just put 33 in the first position. How can the answer at the bottom still say 72?”
+
+**Sammy** “Let's slow it down. I've got two columns here. Put your finger on the one that says current. Keep it there while I go through the first change.”
+
+## 0:25–1:15 · Follow the first score
+
+*Show [Follow the first score](../../../assets/illustrations/c-workshop/score-series/edit-15-trace.svg) on @image1. Keep the current table on screen as the draft changes.*
+
+**Adam** “All right. The 33 has gone into the column on the right. That's the draft. So the original on the left still says 72.”
+
+**Sammy** “Now we get to the second request. We're looking for position three. Have a look through this particular table and tell me where it is.”
+
+**Adam** “I can't find it. You've only put positions one and two in this example. So we can't finish the second change. Does it undo the first one now?”
+
+## 1:15–2:20 · Check the caller’s table
+
+*Show [Check the caller’s table](../../../assets/illustrations/c-workshop/score-series/edit-15-result.svg) on @image1. Read the first score after the failed second lookup.*
+
+**Sammy** “Have another look at your finger. The number under it is still 72. We haven't touched that table yet. All we have to do is leave the function without copying the draft back.”
+
+**Adam** “I see it. The line that copies the table is underneath the loop. If I put it inside the loop, the first change would already have gone through.”
+
+**Sammy** “Exactly. Leave it underneath. Now change the second request to position two and try it again. This time both lookups should succeed. Watch what happens to that first score.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/15-staging.md) · [Previous episode](178-plan.md) · [Next episode](180-difference.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if the second picture is missing?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if the second picture is missing?
 
 **Episode 179** · Target 2:33 · Umicom office
@@ -100,3 +143,5 @@ Load [caption-staging-result.png](../../../assets/illustrations/office-video/cap
 **Sammy.** Good. Before we print anything, let’s work out how many labels actually need replacing.
 
 [Work through the example](../../../start/computer-to-c/editing/15-staging.md) · [Previous episode](178-plan.md) · [Next episode](180-difference.md) · [Opening series](index.md)
+
+-->

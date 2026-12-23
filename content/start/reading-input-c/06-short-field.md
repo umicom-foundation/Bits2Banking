@@ -29,16 +29,28 @@ A null return means no usable new line was obtained. The stream records whether 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-6.svg)
 
+**How can the same read give us two different messages?**
+
+Look inside the parentheses following ferror. We’re checking the input stream after the read failed. An error takes the first message. An early end without that error takes the second.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `puts(ferror(stdin) ? "Read error" : "Incomplete input");` in `read_scores.c`.
-3. Predict the result of this experiment. Trace the branch taken if input ends after two complete answers.
+3. Trace the branch taken if input ends after two complete answers.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
 
 Incomplete input appears for a clean end. The program does not average a missing value.
+
+**What about the two answers I already entered?**
+
+On this path the program returns before the summing loop. It never uses the unfilled third element, so it cannot print a three-score mean.
+
+~~~text
+72 then 73 then clean end     count = 2     Incomplete input
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 562](../../videos/scripts/meet-umicom/562-short-field.md)
 
@@ -129,4 +141,8 @@ Try `Sammy` and an empty line. Both fit. Does an empty answer make a useful badg
 
 [Previous](05-name-edges.md) · [Next](07-fresh-answer.md) · [Course contents](index.md) · [Office conversation 562](../../videos/scripts/meet-umicom/562-short-field.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the branch taken if input ends after two complete answers.
 -->

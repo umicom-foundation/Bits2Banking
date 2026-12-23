@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/379-clear-old-answers.md
 
 PURPOSE:
-Stage the office conversation “Can the second answer still open after a failed search?”
+Demonstrate the lesson with fresh-results.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why can I still select an old result?
+
+**Episode 379** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Trace three requests in order
+
+*Sara and Sammy look at `fresh-results.c` on the office monitor.*
+
+**Sara** “My first search returned two names. Then I searched for sum and got nothing. Should the number two still open output?”
+
+**Sammy** “Write down put, sum and out. Use the same two names, input and output, for every search. Beside each request write the number of matches and whether a second row exists.”
+
+## 0:25–1:15 · Predict when row two exists
+
+*Show [Predict when row two exists](../../../assets/illustrations/c-workshop/score-series/fragment-27-trace.svg) on @image1. Ask when the second row should disappear.*
+
+**Sara** “I got two, zero and one. Put is the only one with a second row. I thought we had a bookmark for sum already.”
+
+**Sammy** “Each call starts with an empty result structure. The assignment to menu replaces the previous results even when the new count is zero. The call to choice uses the new count to decide whether row two exists.”
+
+**Sara** “So the fact that sum is a useful name in the course doesn't mean we've put it in this particular table?”
+
+## 1:15–2:20 · Read one search at a time
+
+*Show [Read one search at a time](../../../assets/illustrations/c-workshop/score-series/fragment-27-result.svg) on @image1. Look for the message after each count.*
+
+**Sammy** “Exactly. Read the initial value at the top of this program. If we only replaced the menu after finding something, what would happen on the middle request?”
+
+**Sara** “The first two names would stay on the screen. I'd be able to choose a result from a completely different search.”
+
+**Sammy** “Try two requests in the opposite order, sum followed by put. The message about row two should appear after the second request only. If old results survive, look for an assignment inside a success condition.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/27-clear-old-answers.md) · [Previous episode](378-search-and-back.md) · [Next episode](380-one-more-letter.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can the second answer still open after a failed search?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can the second answer still open after a failed search?
 
 **Episode 379** · Target 2:08 · Umicom office
@@ -84,3 +127,5 @@ Load [find-clear-old-answers-result.png](../../../assets/illustrations/office-vi
 **Sammy.** Good. You can keep the note for the name instead of the number.
 
 [Work through the example](../../../start/computer-to-c/partial-names/27-clear-old-answers.md) · [Previous episode](378-search-and-back.md) · [Next episode](380-one-more-letter.md) · [Opening series](index.md)
+
+-->

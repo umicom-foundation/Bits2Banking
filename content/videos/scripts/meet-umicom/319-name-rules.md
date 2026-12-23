@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/319-name-rules.md
 
 PURPOSE:
-Stage the office conversation “Why can I see two names that look exactly alike?”
+Show how to check the spelling before saving a name with label-rules.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does a space after sum matter?
+
+**Episode 319** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Follow the name check
+
+*Islam and Sammy look at `label-rules.c` on the office monitor.*
+
+**Islam** “Sammy, can you tell me what I've done wrong here? I've typed sum twice. The first one's been accepted and the second one's been refused.”
+
+**Sammy** “I couldn't tell from the word on its own. Let's put square brackets round each request when we print it. Have another look at the bracket on the right.”
+
+## 0:25–1:15 · Check the invisible difference
+
+*Show [Check the invisible difference](../../../assets/illustrations/c-workshop/score-series/named-07-trace.svg) on @image1. Point to the space before the second closing bracket.*
+
+**Islam** “It's a little further along on the second one. There's a space after the m. Does that count as part of the name?”
+
+**Sammy** “It's part of what you typed. For these short names we've agreed to accept the lowercase letters a through z. Look at the string inside the checking function. Can you see a space anywhere?”
+
+**Islam** “No. There aren't any capital letters either. Is there a reason C won't let me use a capital letter in a name?”
+
+## 1:15–2:20 · Read the six decisions
+
+*Show [Read the six decisions](../../../assets/illustrations/c-workshop/score-series/named-07-result.svg) on @image1. Compare the last two results with the byte limits from the previous lesson.*
+
+**Sammy** “C lets you use capital letters. We're choosing the rule for this particular exercise. Watch what happens when we try an empty name and then two longer words.”
+
+**Islam** “The empty one gives zero. Division gives one and calculate gives zero. That last one only has lowercase letters, but it's one letter too long.”
+
+**Sammy** “Exactly. Now try scanf with a space at the end. Read it between the brackets and see if you can point to the character that caused the refusal.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/07-name-rules.md) · [Previous episode](318-name-space.md) · [Next episode](320-add-a-card.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why can I see two names that look exactly alike?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why can I see two names that look exactly alike?
 
 **Episode 319** · Target 2:11 · Umicom office
@@ -86,3 +129,5 @@ Load [names-name-rules-result.png](../../../assets/illustrations/office-video/na
 **Islam.** So I’ll ask for gate two. And I’ll check the brackets before I tell you the photograph has gone missing.
 
 [Work through the example](../../../start/computer-to-c/named-marks/07-name-rules.md) · [Previous episode](318-name-space.md) · [Next episode](320-add-a-card.md) · [Opening series](index.md)
+
+-->

@@ -36,21 +36,25 @@ MIT
     copy.value[1] = original.value[0];
 ~~~
 
-**Sammy** “If the two leading values become identical, check which row supplies the second assignment.”
+**Sara** “Why read from the original again?”
+
+**Sammy** “The first element in the copy has already changed. Reading it now gives you the new value a second time. The corresponding element in the original still contains the value you need.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Replace original.value[0] on this line with copy.value[0] in a practice copy. Compare rows zero and one.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the original and the copy side by side. Draw the pointer only to the selected member and pause after each write.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Both become 73 in the edited copy. Restore the read from original to complete the exchange.”
 
-**Sammy** “Here’s a question for the next step. Do equal totals prove the rows are equal?”
+*Next question on @image1 · Do equal totals prove the rows are equal?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/06-read-proposal.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-amend-c/06-read-proposal.md) on screen.*
+
+[Work through the example](../../../start/visitor-amend-c/06-read-proposal.md) · [Previous episode](705-audit-change.md) · [Next episode](707-authorise-change.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -117,4 +121,14 @@ Stage the office conversation “If I need one more, do I enter one or four?”
 
 [Work through the example](../../../start/visitor-amend-c/06-read-proposal.md) · [Previous episode](705-audit-change.md) · [Next episode](707-authorise-change.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the two leading values become identical, check which row supplies the second assignment.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/06-read-proposal.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Do equal totals prove the rows are equal?”
 -->

@@ -37,13 +37,15 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “After the edit, the first characters are still equal. The entire strings differ.”
+**Adam** “Why did a limit of one give us equality?”
+
+**Sammy** “Only the first character was examined. Move the limit to two to include the position we changed. That result tells us about a longer prefix, still only up to the stated limit.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the original code. Change the comparison limit to two and adjust the printed label.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw separate arrays including the zero bytes. Mark the first differing position before revealing the comparison result.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If both arrays change in your version, check whether both names point into the same storage.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/08-field-cases.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-fields-c/08-field-cases.md) on screen.*
+
+[Work through the example](../../../start/visitor-fields-c/08-field-cases.md) · [Previous episode](819-field-retain.md) · [Next episode](821-line-first.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,12 @@ Stage the office conversation “What should I put in a test case?”
 
 [Next episode · Where did the second byte go?](821-line-first.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “After the edit, the first characters are still equal. The entire strings differ.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/08-field-cases.md) on screen.*
 -->

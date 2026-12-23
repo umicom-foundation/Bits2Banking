@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/bookmarks/43-bookmark-viewer.md
 
 PURPOSE:
-Connect the Save and Reopen commands to an interactive viewer and verify the result in a second session.
+Save a selected statement in one invocation and find it in another version in a later invocation.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,103 @@ LICENCE:
 MIT
 -->
 
+# Save a line and reopen it in a new run
+
+Use an unused folder for this exercise. The first command saves a line from `average-before.txt`. The next invocation looks it up in `average-after.txt`. Both runs use `session-new.txt`.
+
+## 1. Follow the two commands
+
+The save branch reads a decimal argument and checks the selected line before writing the two fields. The open branch starts with empty history and reads those fields back. Only an unambiguous match becomes the new selection.
+
+![Follow the file between runs. Run 2      revised line 11](../../../assets/illustrations/c-workshop/score-series/mark-43-trace.svg)
+
+## 2. Read `source-session.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [listing.h](../../../labs/native/score-series/listing.h) and [listing.c](../../../labs/native/score-series/listing.c) · [source-mark.h](../../../labs/native/score-series/source-mark.h) and [source-mark.c](../../../labs/native/score-series/source-mark.c) · [mark-file.h](../../../labs/native/score-series/mark-file.h) and [mark-file.c](../../../labs/native/score-series/mark-file.c) · [line-choice.h](../../../labs/native/score-series/line-choice.h) and [line-choice.c](../../../labs/native/score-series/line-choice.c) · [jump-list.h](../../../labs/native/score-series/jump-list.h) and [jump-list.c](../../../labs/native/score-series/jump-list.c)
+
+Input for this exercise · [average-before.txt](../../../labs/native/score-series/average-before.txt) · [average-after.txt](../../../labs/native/score-series/average-after.txt)
+
+Save [source-session.c](../../../labs/native/score-series/source-session.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "mark-file.h"
+#include "line-choice.h"
+#include "jump-list.h"
+#include <stdio.h>
+#include <string.h>
+
+int main(int argc, char **argv)
+{
+    struct listing src;
+    struct history h = {0};
+    struct mark mark;
+    size_t n;
+    if (argc == 3 && !strcmp(argv[1], "save")) {
+        if (!read_listing("average-before.txt", &src))
+            return 2;
+        if (!line_number(argv[2], src.count, &n) ||
+            !jump_to(&h, src.count, n) ||
+            !capture(&src, "average.c", selected(&h), &mark))
+            return 1;
+        int status = save_mark("session-new.txt", &mark);
+        if (!status)
+            printf("Saved line %zu\n", n);
+        return status;
+    }
+    if (argc == 2 && !strcmp(argv[1], "open")) {
+        if (!read_listing("average-after.txt", &src))
+            return 2;
+        int status = load_mark("session-new.txt", &mark);
+        if (status)
+            return status;
+        if (!resolve_mark(&src, "average.c", &mark, &n) ||
+            !jump_to(&h, src.count, n))
+            return 1;
+        printf("Opened %zu:%s\n", selected(&h), line_at(&src, n));
+        return 0;
+    }
+    puts("Use save LINE or open");
+    return 2;
+}
+```
+
+The number shown at save time belongs to the original file. The one shown on reopening belongs to the revision. Open the saved file in your editor. It contains the source name and the division, with no line number or cursor.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `source-session.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra source-session.c bounded.c listing.c source-mark.c mark-file.c line-choice.c jump-list.c -o source-session.exe
+.\source-session.exe save 10
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra source-session.c bounded.c listing.c source-mark.c mark-file.c line-choice.c jump-list.c -o source-session
+./source-session save 10
+echo $?
+```
+
+![Open the saved statement. Opened 11:    average = d / 3.0;](../../../assets/illustrations/c-workshop/score-series/mark-43-result.svg)
+
+After the save command succeeds, type `.\source-session.exe open` in PowerShell or `./source-session open` in Bash. Expect the division at line 11. If the save returns 2, check that the destination did not already exist. Never treat a file from an earlier run as the result of a failed save.
+
+[Practice guide](../../../simple-steps/keep-your-place.md) · [File and compiler reference](../../../wiki/photo-bookmarks.md)
+
+[Previous](42-reopen-at-reception.md) · [Episode 312](../../../videos/scripts/meet-umicom/312-bookmark-viewer.md) · [Next](../named-marks/index.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Connect the Save and Reopen commands to an interactive viewer and verify the result in a second session.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Save a photograph and return in a new session
 
 You will use `s` to save the current photograph and `r` to reopen it. The viewer uses one filename, `tomorrow.txt`. Use a fresh practice folder for this exercise. The program keeps the first note you create.
@@ -137,3 +234,5 @@ In the second session, open 17 and type `s`. The viewer should refuse the existi
 [Previous](42-reopen-at-reception.md) · [Next](../../../simple-steps/keep-your-place.md) · [Course contents](index.md) · [Office conversation 312](../../../videos/scripts/meet-umicom/312-bookmark-viewer.md)
 
 [Next · Save two names](../named-marks/01-two-names.md)
+
+-->

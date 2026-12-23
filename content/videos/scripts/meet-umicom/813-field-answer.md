@@ -37,21 +37,25 @@ MIT
     char b[] = "HI!";
 ~~~
 
-**Sammy** “The array initialiser stores one byte per ASCII character and adds a zero byte at the end.”
+**Islam** “Does the exclamation mark signal the end of the string?”
+
+**Sammy** “It’s ordinary text. The following byte, with value zero, marks the end. Count the visible characters first and then include that extra byte when drawing the array.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Draw the four cells of a. Mark the final byte.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw separate arrays including the zero bytes. Mark the first differing position before revealing the comparison result.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “H, I and ! occupy three cells. The fourth holds zero.”
 
-**Sammy** “Here’s a question for the next step. Do identical strings share an array?”
+*Next question on @image1 · Do identical strings share an array?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/01-field-answer.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-fields-c/01-field-answer.md) on screen.*
+
+[Work through the example](../../../start/visitor-fields-c/01-field-answer.md) · [Previous episode](812-queue-recheck.md) · [Next episode](814-field-prefix.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Why did I ask for five and get one?”
 
 [Work through the example](../../../start/visitor-fields-c/01-field-answer.md) · [Previous episode](812-queue-recheck.md) · [Next episode](814-field-prefix.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The array initialiser stores one byte per ASCII character and adds a zero byte at the end.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/01-field-answer.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Do identical strings share an array?”
 -->

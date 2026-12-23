@@ -28,11 +28,15 @@ A window accepts one main child. The box can contain several widgets.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_score/step-7.svg)
 
+**Couldn’t the label go straight into this window?**
+
+It could be the window’s single child. We use a box as that child so the next example can arrange a button and a label together. Trace the two parent connections.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `gtk_window_set_child(GTK_WINDOW(win), box);` in `show_score.c`.
-3. Predict the result of this experiment. Trace the label into the box and the box into the window.
+3. Trace the label into the box and the box into the window.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -138,4 +142,8 @@ In a separate practice copy change the name on the third request. Which line wou
 
 [Previous](06-choose-name.md) · [Next](08-file-window.md) · [Course contents](index.md) · [Office conversation 627](../../videos/scripts/meet-umicom/627-check-display.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the label into the box and the box into the window.
 -->

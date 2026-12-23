@@ -37,21 +37,25 @@ MIT
         size_t mid = lo + (hi - lo) / 2;
 ~~~
 
-**Sammy** “Write the seven values in increasing order and number them from zero. Keep the key 50 visible. Cross out only positions the comparison rules out.”
+**Islam** “Do I need to read one more element when the bounds meet?”
+
+**Sammy** “The distance between the bounds is now zero. There are no candidates left. Stop before computing another middle position or reading another element.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change the key to 33.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use one row for the sorted array and another for the indices. Mark the excluded upper bound just beyond the remaining candidates.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The bounds meet at 4. Missing appears.”
 
-**Sammy** “Here’s a question for the next step. Can we find both ends?”
+*Next question on @image1 · Can we find both ends?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/07-check-directory.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-index-c/07-check-directory.md) on screen.*
+
+[Work through the example](../../../start/visitor-index-c/07-check-directory.md) · [Previous episode](642-file-positions.md) · [Next episode](644-lookup-name.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Would our search notice if we printed the same 
 
 [Work through the example](../../../start/visitor-index-c/07-check-directory.md) · [Previous episode](642-file-positions.md) · [Next episode](644-lookup-name.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Write the seven values in increasing order and number them from zero. Keep the key 50 visible. Cross out only positions the comparison rules out.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/07-check-directory.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can we find both ends?”
 -->

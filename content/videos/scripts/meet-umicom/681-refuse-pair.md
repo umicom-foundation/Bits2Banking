@@ -37,21 +37,25 @@ MIT
             ok = 0;
 ~~~
 
-**Sammy** “The last line contains 2 followed by 33.”
+**Adam** “Why does the middle line start with one?”
+
+**Sammy** “Read the arguments after the format string in order. The first is a zero-based array index. The second reads the score stored there. The space in the format keeps the two fields apart.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Open the file as plain text and inspect the middle line.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the working folder and the terminal together. Keep the first file intact. Use a fresh folder whenever the exercise calls for a new file.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “It contains 1 followed by a space and 73.”
 
-**Sammy** “Here’s a question for the next step. What happens when a write fails?”
+*Next question on @image1 · What happens when a write fails?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/05-refuse-pair.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-save-c/05-refuse-pair.md) on screen.*
+
+[Work through the example](../../../start/visitor-save-c/05-refuse-pair.md) · [Previous episode](680-save-pair.md) · [Next episode](682-compare-slips.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -128,4 +132,14 @@ Stage the office conversation “What happens if I press Enter halfway through a
 
 [Work through the example](../../../start/visitor-save-c/05-refuse-pair.md) · [Previous episode](680-save-pair.md) · [Next episode](682-compare-slips.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The last line contains 2 followed by 33.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/05-refuse-pair.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What happens when a write fails?”
 -->

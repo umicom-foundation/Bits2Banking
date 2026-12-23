@@ -29,11 +29,15 @@ strlen measures bytes before the terminating zero. The terminator still occupies
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_arguments/step-7.svg)
 
+**Why do I need more storage than the length tells me?**
+
+The length counts the bytes before the zero that ends the string. If you want to copy the whole string, leave one extra byte for that final zero.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("%d [%s] %zu bytes\n", i, s, strlen(s));` in `show_arguments.c`.
-3. Predict the result of this experiment. Count the bytes in BYE! and add one for the terminator.
+3. Count the bytes in BYE! and add one for the terminator.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -122,4 +126,8 @@ Repeat the check using `register.txt`. This file is valid. Why does the check fa
 
 [Previous](06-desk-many.md) · [Next](08-desk-cases.md) · [Course contents](index.md) · [Office conversation 787](../../videos/scripts/meet-umicom/787-desk-predict.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Count the bytes in BYE! and add one for the terminator.
 -->

@@ -29,11 +29,15 @@ The presentation call comes after the widgets have been assembled.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_score/step-8.svg)
 
+**What would I miss if I stopped reading after setting the child?**
+
+You’d know how the window is arranged. Presentation is a separate step. Find the call after the child has been attached, then compare the running window with that arrangement.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `gtk_window_present(GTK_WINDOW(win));` in `show_score.c`.
-3. Predict the result of this experiment. Find the line that makes the completed window visible.
+3. Find the line that makes the completed window visible.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -157,4 +161,8 @@ In the file, the third name and its quantity occupy lines 5 and 6. With only one
 
 If we want to ask for a fresh copy without restarting, we need a way to tell the program when to read it. [Connect a button to a C function](../visitor-refresh-c/01-ask-button.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Find the line that makes the completed window visible.
 -->

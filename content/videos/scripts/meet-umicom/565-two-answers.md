@@ -37,21 +37,35 @@ MIT
         if (line == end || *end != '\0' || errno == ERANGE ||
 ~~~
 
-**Sammy** “If the prompt repeats, check for unwanted characters after the number.”
+**Sara** “Does the ten limit me to ten digits?”
+
+**Sammy** “Ten specifies the base. Every place is worth ten times the one to its right. With that base specified, a leading zero doesn’t change the way the remaining digits are read.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Enter 072. Compare the argument 10 with the number of characters you typed.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the entered text visible. Mark the first unconverted character and follow the checks in the order written.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The base is ten. The value is 72 even with the leading zero.”
 
-**Sammy** “Here’s a question for the next step. Does a blank line count as zero?”
+**Sara** “How many digits did the conversion actually use?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/09-two-answers.md) on screen.*
+**Sammy** “Count from the beginning of 072 to the position the end pointer reaches. Three digits were read, even though we normally write the value with just two.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+Text = 072     value = 72     end points to the terminator
+~~~
+
+*Next question on @image1 · Does a blank line count as zero?*
+
+*Leave the [written exercise](../../../start/reading-input-c/09-two-answers.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/09-two-answers.md) · [Previous episode](564-last-line.md) · [Next episode](566-copy-count.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +136,14 @@ Stage the office conversation “Why are you asking me for my name again?”
 
 [Work through the example](../../../start/reading-input-c/09-two-answers.md) · [Previous episode](564-last-line.md) · [Next episode](566-copy-count.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the prompt repeats, check for unwanted characters after the number.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/09-two-answers.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does a blank line count as zero?”
 -->

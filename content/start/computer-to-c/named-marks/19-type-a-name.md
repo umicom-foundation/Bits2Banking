@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/named-marks/19-type-a-name.md
 
 PURPOSE:
-Distinguish the end of an input line from a space inside a name.
+Read one whole label at a time and allow another attempt after invalid input.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,84 @@ LICENCE:
 MIT
 -->
 
+# Read a complete name at the keyboard
+
+Start the program and type `calculate`. Press Enter. When the program asks you to try again, type `division`. The first request has nine letters and the second has eight.
+
+## 1. Read to the end of each request
+
+The input array has room for eight letters and a terminating zero. `read_line` consumes the rest of a line that will not fit. The next call begins with the next request.
+
+![Find the end of the first request. Next input  d i v i s i o n Enter](../../../assets/illustrations/c-workshop/score-series/named-19-trace.svg)
+
+## 2. Read `read-label.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [line-names.h](../../../labs/native/score-series/line-names.h) and [line-names.c](../../../labs/native/score-series/line-names.c)
+
+Save [read-label.c](../../../labs/native/score-series/read-label.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "bounded.h"
+#include "line-names.h"
+
+int main(void)
+{
+    char input[NAME_BYTES];
+    puts("Type a name");
+    for (;;) {
+        enum line_state state = read_line(stdin, input, sizeof input);
+        if (state == LINE_ERROR)
+            return 2;
+        if (state == LINE_END)
+            return 1;
+        if (state == LINE_OK && valid_name(input)) {
+            printf("Accepted [%s]\n", input);
+            return 0;
+        }
+        puts("Try again");
+    }
+}
+```
+
+Only a complete line is passed to the spelling check. An empty line fails that check. End of input stops the program with status 1. An error on the stream gives status 2. The loop repeats only when another request can be read.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `read-label.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+When the program asks for a name, type calculate, press Enter, then type division and press Enter.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra read-label.c bounded.c line-names.c -o read-label.exe
+.\read-label.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra read-label.c bounded.c line-names.c -o read-label
+./read-label
+echo $?
+```
+
+![Try again in the same run. Accepted \[division\]](../../../assets/illustrations/c-workshop/score-series/named-19-result.svg)
+
+Type `sum ` with a space before Enter, followed by `sum` without the space. The second attempt should work. If a valid name is refused after a long one, check that the reader consumed the full earlier line.
+
+[Check the original listing](00-files.md#4-read-the-original-program) · [File and compiler reference](../../../wiki/named-marks.md)
+
+[Previous](18-undo-one-edit.md) · [Episode 331](../../../videos/scripts/meet-umicom/331-type-a-name.md) · [Next](20-find-an-equals.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Distinguish the end of an input line from a space inside a name.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Read a complete name at the keyboard
 
 A label may contain two words. If the program stops reading at the first space, west door would become west. Read the whole line before checking its spelling.
@@ -94,3 +172,5 @@ Only `ROW_OK` supplies a line you can inspect. Two words separated by a single s
 Type seventeen letters in one line and press Enter. Then type `east` and press Enter. You should see Check the line followed by an accepted name. The row reader finishes the long line before returning.
 
 [Previous](18-undo-one-edit.md) · [Next](20-find-an-equals.md) · [Course contents](index.md) · [Office conversation 331](../../../videos/scripts/meet-umicom/331-type-a-name.md)
+
+-->

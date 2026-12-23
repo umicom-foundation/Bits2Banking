@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/363-little-word.md
 
 PURPOSE:
-Stage the office conversation “Does a lift in forklift count?”
+Demonstrate the lesson with count-letters.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do I find the second a in average?
+
+**Episode 363** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Move the starting position
+
+*Adam and Sammy look at `count-letters.c` on the office monitor.*
+
+**Adam** “I tried searching twice for the letter a and I got the first one twice. How can I tell the function I've already seen that one?”
+
+**Sammy** “Underline both occurrences of a in average. After you find the first one, cover it and search the remaining letters. Keep your original offset numbers underneath the word. Where's the second a?”
+
+## 0:25–1:15 · Keep the original scale
+
+*Show [Keep the original scale](../../../assets/illustrations/c-workshop/score-series/fragment-11-trace.svg) on @image1. Cover the first a without moving the scale.*
+
+**Adam** “The second a is at four. If I count again from the v I get three. Which starting point does the program remember?”
+
+**Sammy** “strchr finds a single character. After a successful search, hit plus one points just beyond that occurrence. The next search starts there. We still subtract the original name pointer when reporting the position.”
+
+**Adam** “So we use two pointers for two jobs. What would happen if I left out the plus one?”
+
+## 1:15–2:20 · Read the two positions
+
+*Show [Read the two positions](../../../assets/illustrations/c-workshop/score-series/fragment-11-result.svg) on @image1. Point to the two offsets and trace the final search.*
+
+**Sammy** “Trace just the first two passes on paper. If the second search includes the letter we just found, which occurrence will it return? Would we ever reach the second a?”
+
+**Adam** “We'd keep finding the first a. The starting point has to move forward even when the match is right at the beginning.”
+
+**Sammy** “Search for e. Expect offsets two and six. After the last e the next search starts at the terminating zero and fails. Keep the search letter nonzero for this loop.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/11-little-word.md) · [Previous episode](362-frame-the-match.md) · [Next episode](364-one-row-per-name.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Does a lift in forklift count?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Does a lift in forklift count?
 
 **Episode 363** · Target 2:10 · Umicom office
@@ -90,3 +133,5 @@ Load [find-little-word-result.png](../../../assets/illustrations/office-video/fi
 **Sammy.** Exactly. That’s the one we’ll use. Now let’s get the passenger lift back on the screen.
 
 [Work through the example](../../../start/computer-to-c/partial-names/11-little-word.md) · [Previous episode](362-frame-the-match.md) · [Next episode](364-one-row-per-name.md) · [Opening series](index.md)
+
+-->

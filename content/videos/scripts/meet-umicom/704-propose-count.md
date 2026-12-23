@@ -36,21 +36,25 @@ MIT
     int *first = &copy.value[0];
 ~~~
 
-**Sammy** “Write the three scores twice in two rows. Draw an arrow to the first cell of the copy. Follow the two assignments in order.”
+**Islam** “Does first hold the score or the address?”
+
+**Sammy** “Start with the array member of the copy. The subscript selects one integer. The ampersand takes its address. That’s the value held in the pointer.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Follow the expression after the equals sign from copy to value and then to cell zero. Mark that cell with an arrow.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the original and the copy side by side. Draw the pointer only to the selected member and pause after each write.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Both \*first and copy.value[0] refer to the same place. Neither refers to original.value[0].”
 
-**Sammy** “Here’s a question for the next step. Which score changes first?”
+*Next question on @image1 · Which score changes first?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/04-propose-count.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-amend-c/04-propose-count.md) on screen.*
+
+[Work through the example](../../../start/visitor-amend-c/04-propose-count.md) · [Previous episode](703-equal-total.md) · [Next episode](705-audit-change.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -121,4 +125,14 @@ Stage the office conversation “What if the order already says three?”
 
 [Work through the example](../../../start/visitor-amend-c/04-propose-count.md) · [Previous episode](703-equal-total.md) · [Next episode](705-audit-change.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Write the three scores twice in two rows. Draw an arrow to the first cell of the copy. Follow the two assignments in order.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/04-propose-count.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which score changes first?”
 -->

@@ -29,11 +29,15 @@ The loop starts at one to skip the launch name. Starting at zero includes it.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_arguments/step-3.svg)
 
+**Will I see the full path if I start the loop at zero?**
+
+Read what this invocation supplied in its first entry. It may be a short name or include a path. You shouldn’t assume it always gives an absolute path.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `for (int i = 1; i < argc; ++i) {` in `show_arguments.c`.
-3. Predict the result of this experiment. Change the initial index to zero and repeat the original command.
+3. Change the initial index to zero and repeat the original command.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -116,4 +120,8 @@ Try `Morning desk.txt` without quotes. Why do you see the usage message? Repeat 
 
 [Previous](02-desk-space.md) · [Next](04-desk-read.md) · [Course contents](index.md) · [Office conversation 783](../../videos/scripts/meet-umicom/783-desk-usage.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change the initial index to zero and repeat the original command.
 -->

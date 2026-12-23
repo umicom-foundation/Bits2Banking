@@ -37,21 +37,25 @@ MIT
     int empty = !mean(a, 0, &x) && x == 72;
 ~~~
 
-**Sammy** “The three cases cover a fraction, a single value and no values at all.”
+**Adam** “How can a wrong divisor still pass the first check?”
+
+**Sammy** “The first input has exactly three values. A fixed divisor of three happens to work there. A single value forces the calculation to use a different divisor.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the check. Replace sum / n with sum / 3 temporarily.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the function status beside the output value for each call. Keep the previous value visible when the empty input is rejected.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The three-value test passes but the single-value test fails.”
 
-**Sammy** “Here’s a question for the next step. Why check x after a rejected request?”
+*Next question on @image1 · Why check x after a rejected request?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-tests-c/05-check-limits.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-tests-c/05-check-limits.md) on screen.*
+
+[Work through the example](../../../start/visitor-tests-c/05-check-limits.md) · [Previous episode](776-check-untouched.md) · [Next episode](778-check-spelling-first.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -126,4 +130,14 @@ Stage the office conversation “Why pick zero, one, five and six?”
 
 [Work through the example](../../../start/visitor-tests-c/05-check-limits.md) · [Previous episode](776-check-untouched.md) · [Next episode](778-check-spelling-first.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The three cases cover a fraction, a single value and no values at all.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-tests-c/05-check-limits.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why check x after a rejected request?”
 -->

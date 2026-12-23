@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/258-order-the-ids.md
 
 PURPOSE:
-Stage the office conversation “How do we compare two piles without moving the pages?”
+Show how to check that every keyword is in order with word-order.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why is equal a problem in a sorted list?
+
+**Episode 258** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check neighbouring entries
+
+*Sara and Sammy look at `word-order.c` on the office monitor.*
+
+**Sara** “Sammy, these words are in order. I've got if, int and int. Why is your program saying there's something wrong with them?”
+
+**Sammy** “You're quite right about the order. Have a look at the list we were sorting earlier with the two calls to printf. Did we want to keep both of those?”
+
+## 0:25–1:15 · Read the sign
+
+*Show [Read the sign](../../../assets/illustrations/c-workshop/score-series/lookup-17-trace.svg) on @image1. Show the two reasons a neighbouring pair can fail.*
+
+**Sara** “Yes. One was for the prompt and the other was for the answer. Here I'm listing the keywords themselves. I only need int once.”
+
+**Sammy** “Exactly. We're asking for each word to come strictly after the previous one. When we compare int with int, what does strcmp give us?”
+
+**Sara** “Zero. I can see the check for greater than or equal to zero. That's why it catches the second int. Would it also catch two words the wrong way round?”
+
+## 1:15–2:20 · Check both tables
+
+*Show [Check both tables](../../../assets/illustrations/c-workshop/score-series/lookup-17-result.svg) on @image1. Point to the short input responsible for the last line.*
+
+**Sammy** “Let's find out. Change the last int to long. First check the result with those three names in order. Then exchange the last two.”
+
+**Sara** “The first time I get one. When long comes before int I get zero. That's the same result I had for the repeated word.”
+
+**Sammy** “Right. The result tells you whether the table meets the rule. If you also needed the reason, keep the comparison result. Its sign lets you distinguish those two cases.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/17-order-the-ids.md) · [Previous episode](257-follow-the-id.md) · [Next episode](259-compare-piles.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do we compare two piles without moving the pages?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do we compare two piles without moving the pages?
 
 **Episode 258** · Target 2:14 · Umicom office
@@ -90,3 +133,5 @@ Load [edition-order-the-ids-result.png](../../../assets/illustrations/office-vid
 **Islam.** So I should expect eight first and a hundred last. I’ll leave the original slips right where they are.
 
 [Work through the example](../../../start/computer-to-c/lookup/17-order-the-ids.md) · [Previous episode](257-follow-the-id.md) · [Next episode](259-compare-piles.md) · [Opening series](index.md)
+
+-->

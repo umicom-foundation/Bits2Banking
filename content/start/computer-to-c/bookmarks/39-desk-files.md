@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/bookmarks/39-desk-files.md
 
 PURPOSE:
-Connect a saved reception note to the viewer and plan a second session.
+Prepare a comparison of the last entry, the cursor and the two fields written to a bookmark.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,34 @@ LICENCE:
 MIT
 -->
 
+# Decide what to save when you close the program
+
+Go to line 10, visit line 11 and then go back. Which line would you expect to see when you return?
+
+```text
+Last request        11     printf("The average is %f\n", average);
+Current line        10     average = d / 3.0;
+```
+
+## Save what you are reading
+
+1. Open [average-before.txt](../../../labs/native/score-series/average-before.txt) and locate both statements.
+2. Compare [division-mark.txt](../../../labs/native/score-series/division-mark.txt) with the current line. Only the name and that statement belong in the bookmark.
+3. Open [average-after.txt](../../../labs/native/score-series/average-after.txt). Find the division again. The new history will begin with this one selection.
+
+## Keep the results separate
+
+The first write exercise creates `first-new.txt` and tries to create it again. The last one creates `session-new.txt` and reads it in another run. Use a fresh folder if either name is already in use. If the first write fails, stop before reading anything back. An earlier file could otherwise look like a new result.
+
+[Previous](38-photo-console.md) · [Next](40-which-visit.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Connect a saved reception note to the viewer and plan a second session.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Give the viewer a Save button
 
 At the end of [the terminal session](38-photo-console.md) Sara asked what should happen if she tried to save before she had chosen a picture. Here you will give the viewer two new commands. Type `s` to save and `r` to reopen. Both work in the same folder as the guide.
@@ -117,3 +145,5 @@ const char *note_message(enum NoteResult result)
 4. The viewer uses one file in a trusted practice folder. It cannot replace the first note, store a collection of named notes or recover an interrupted save. Keep your answers on paper as you go.
 
 [Start the preview](40-which-visit.md) · [Previous](38-photo-console.md) · [Course contents](index.md)
+
+-->

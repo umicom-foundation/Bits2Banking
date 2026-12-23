@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/442-camera-slip.md
 
 PURPOSE:
-Stage the office conversation “Will a date and a time fit on one line?”
+Demonstrate the lesson with read-time-pair.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where does the second reading start?
+
+**Episode 442** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Count the characters
+
+*Sara and Sammy look at `read-time-pair.c` on the office monitor.*
+
+**Sara** “I have nine thirty and ten fifteen on the same line. I tried passing the whole line to our time reader and it refused it. Which part should I send?”
+
+**Sammy** “Write 09:30 10:15 with exactly one space in the middle. Number the characters starting at zero. Put a mark below the space. Count the five characters to its left and the five to its right.”
+
+## 0:25–1:15 · Locate the separator
+
+*Show [Locate the separator](../../../assets/illustrations/c-workshop/score-series/minute-dial-10-trace.svg) on @image1. Move the pointer from the space to the next digit.*
+
+**Sara** “The space is at five, so the first digit of the second hour is at six. Our reader wants five characters and I gave it eleven.”
+
+**Sammy** “The row has eleven characters. After checking its length and separator, we copy the first five into an array and add a terminating zero. The second time begins at position six and already ends at the original string terminator.”
+
+**Sara** “Why do we need to copy the first five? Couldn't I just give the function the address of the first character?”
+
+## 1:15–2:20 · Read the original and the two counts
+
+*Show [Read the original and the two counts](../../../assets/illustrations/c-workshop/score-series/minute-dial-10-result.svg) on @image1. Compare the first line with the unchanged input.*
+
+**Sammy** “Try following that address until you reach a zero byte. When you get to the space, will a string function stop or will it continue into the second time?”
+
+**Sara** “It would continue past the space. That's why the first part needs its own ending. The second part can use the one that's already there.”
+
+**Sammy** “Change just the space to a comma. The program should return one without printing a result. Restore the space, then replace the times with 23:30 00:30. Check that the elapsed time becomes sixty minutes.”
+
+[Follow the written steps](../../../start/computer-to-c/camera-clock/10-camera-slip.md) · [Previous episode](441-midnight-print.md) · [Next episode](443-confirmed-slip.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Will a date and a time fit on one line?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Will a date and a time fit on one line?
 
 **Episode 442** · Target 2:11 · Umicom office
@@ -92,3 +135,5 @@ Load [clock-camera-slip-result.png](../../../assets/illustrations/office-video/c
 **Sara.** Good. We’ve finally got rid of the loose slips.
 
 [Work through the example](../../../start/computer-to-c/camera-clock/10-camera-slip.md) · [Previous episode](441-midnight-print.md) · [Next episode](443-confirmed-slip.md) · [Opening series](index.md)
+
+-->

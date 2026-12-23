@@ -29,11 +29,15 @@ The same return value can signal end of input or a read failure. The error indic
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_bytes/step-6.svg)
 
+**Would copying nothing count as a successful copy?**
+
+It can. An empty source has no bytes to transfer. The read stops immediately. If the stream’s error indicator is clear, reaching the end is a normal result.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `return !ferror(src);` in `copy_bytes.c`.
-3. Predict the result of this experiment. Use an empty string. Decide whether the copy function should report success.
+3. Use an empty string. Decide whether the copy function should report success.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -126,4 +130,8 @@ Try the comparison immediately after `other = list`, before the swap, and print 
 
 [Previous](05-open-written.md) · [Next](07-copy-of-draft.md) · [Course contents](index.md) · [Office conversation 762](../../videos/scripts/meet-umicom/762-copy-order.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use an empty string. Decide whether the copy function should report success.
 -->

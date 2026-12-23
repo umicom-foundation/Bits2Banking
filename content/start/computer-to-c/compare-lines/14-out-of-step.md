@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/compare-lines/14-out-of-step.md
 
 PURPOSE:
-Report unequal positions without claiming that all later photographs changed.
+Count unequal positions after inserting one blank line in an outline.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,93 @@ LICENCE:
 MIT
 -->
 
+# Trace a shift after a blank line
+
+**Did three different pairs really need three edits?**
+
+## 1. Align by line number
+
+Write the four lesson numbers from the original in one column. Copy them into a second column and leave a blank row after 41. Compare each horizontal pair. Keep the final 50 on the right.
+
+![Compare by position. 2       42          \[blank\]](../../../assets/illustrations/c-workshop/score-series/text-rows-14-trace.svg)
+
+## 2. Read `outline-shift.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [outline-pair.h](../../../labs/native/score-series/outline-pair.h) and [outline-pair.c](../../../labs/native/score-series/outline-pair.c)
+
+Input for this exercise · [loop-outline.txt](../../../labs/native/score-series/loop-outline.txt) · [loop-gap.txt](../../../labs/native/score-series/loop-gap.txt)
+
+Save [outline-shift.c](../../../labs/native/score-series/outline-shift.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "outline-pair.h"
+#include <string.h>
+
+int main(void)
+{
+    struct streams files;
+    if (!open_pair(&files, "loop-outline.txt", "loop-gap.txt"))
+        return 2;
+    struct line_pair row;
+    size_t different = 0;
+    for (size_t n = 1; ; ++n) {
+        next_pair(&files, &row);
+        if (row.a != LINE_OK || row.b != LINE_OK)
+            break;
+        if (strcmp(row.left, row.right)) {
+            printf("Different at %zu\n", n);
+            ++different;
+        }
+    }
+    if (!close_pair(&files) || row.a != LINE_END || row.b != LINE_OK)
+        return 2;
+    printf("Different pairs %zu\n", different);
+    printf("First unpaired [%s]\n", row.right);
+    return 0;
+}
+```
+
+The loop counts unequal pairs at the same line number. It stops when either side runs out. This exercise expects a remaining line on the right and shows that first unpaired line separately. It does not calculate the smallest set of edits.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `outline-shift.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra outline-shift.c bounded.c outline-pair.c -o outline-shift.exe
+.\outline-shift.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra outline-shift.c bounded.c outline-pair.c -o outline-shift
+./outline-shift
+echo $?
+```
+
+**Expected result**
+
+![Count the pairs that disagree. Different pairs 3](../../../assets/illustrations/c-workshop/score-series/text-rows-14-result.svg)
+
+The unmatched final line is outside the three pairs. No title was rewritten in the copy.
+
+**Try it yourself.** Draw a line from 42 on the left to 42 on the right. Repeat for 43 and 50. Which row has no partner? Explain why the loop reports three changes even though a single blank line accounts for all of them.
+
+[Practice guide](../../../simple-steps/compare-two-copies.md) · [File and compiler reference](../../../wiki/compare-lines.md)
+
+[Previous](13-a-line-ends.md) · [Episode 514](../../../videos/scripts/meet-umicom/514-out-of-step.md) · [Next](15-which-input.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Report unequal positions without claiming that all later photographs changed.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Recognise when a line has been inserted
 
 An empty line appears before the lift. Compare the sheets without moving either one independently. Count how many pairs differ. Now count how many captions somebody actually rewrote.
@@ -94,3 +181,5 @@ The two files disagree at four positions. In this example, one inserted line exp
 Change the second filename to `missing-lobby.csv`. Predict lines 4 and 5. Draw a line between the two ramp captions. Which way does it slope this time?
 
 [Previous](13-a-line-ends.md) · [Next](15-which-input.md) · [Course contents](index.md) · [Office conversation 514](../../../videos/scripts/meet-umicom/514-out-of-step.md)
+
+-->

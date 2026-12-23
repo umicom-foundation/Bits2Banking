@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/521-column-on-demand.md
 
 PURPOSE:
-Stage the office conversation “Can you show me just column seventeen?”
+Demonstrate the lesson with title-mark.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is the last byte in the array part of the title?
+
+**Episode 521** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Find the end of lesson 11
+
+*Islam and Sammy look at `title-mark.c` on the office monitor.*
+
+**Islam** “I know we've got room for a hundred and twenty-eight bytes now. Why won't this function show me column eighty?”
+
+**Sammy** “Let's find the last word of the title. Read it backwards from the last letter if that's easier. The s is at seventy-nine. Count the letters back to the capital R. Which column is that?”
+
+## 0:25–1:15 · Number the last word
+
+*Show [Number the last word](../../../assets/illustrations/c-workshop/score-series/wide-text-05-trace.svg) on @image1. Follow the first and last letters down to their array indices.*
+
+**Islam** “Seventy-four. I can read both of those letters. At eighty I thought I'd see the zero that ends the string.”
+
+**Sammy** “That zero is in memory. But the question this function answers is which character of the title is at the column you supplied. The title ends at seventy-nine. Look at the comparison in the first line of the function.”
+
+**Islam** “We're using the size, not the capacity. I also see a check for zero. We said the parameter was unsigned. Doesn't that take care of it?”
+
+## 1:15–2:20 · Check both ends of the word
+
+*Show [Check both ends of the word](../../../assets/illustrations/c-workshop/score-series/wide-text-05-result.svg) on @image1. Show the length check before the subtraction.*
+
+**Sammy** “Unsigned still includes zero. If we subtracted one from zero before checking, we'd get a very large unsigned value. It wouldn't be a valid index. So we check first and only then subtract one.”
+
+**Islam** “I'll add a call with zero and leave the other three in place. That should give me two letters and two messages.”
+
+**Sammy** “Run it and check the order. The first message should be about zero, the last about eighty. Both checks protect the same array access.”
+
+[Follow the written steps](../../../start/computer-to-c/long-lines/05-column-on-demand.md) · [Previous episode](520-widest-print.md) · [Next episode](522-two-long-captions.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can you show me just column seventeen?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can you show me just column seventeen?
 
 **Episode 521** · Target 2:10 · Umicom office
@@ -94,3 +137,5 @@ Load [proofs-column-on-demand-result.png](../../../assets/illustrations/office-v
 **Sammy.** Notice how quickly he knew what to look at once you gave him both numbers.
 
 [Work through the example](../../../start/computer-to-c/long-lines/05-column-on-demand.md) · [Previous episode](520-widest-print.md) · [Next episode](522-two-long-captions.md) · [Opening series](index.md)
+
+-->

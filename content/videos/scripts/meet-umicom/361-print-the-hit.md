@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/361-print-the-hit.md
 
 PURPOSE:
-Stage the office conversation “I asked for lift. Why did I get the lobby as well?”
+Demonstrate the lesson with match-width.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does the program print verage?
+
+**Episode 361** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read from the pointer
+
+*Sara and Sammy look at `match-width.c` on the office monitor.*
+
+**Sara** “Sammy, I was looking for ver in average. It found the right place, but when I printed the answer I got three extra letters.”
+
+**Sammy** “Put your finger on the v in average. Read from there to the end of the string. Now start at exactly the same place and read just three letters. What changed between the two readings?”
+
+## 0:25–1:15 · Start both readings at v
+
+*Show [Start both readings at v](../../../assets/illustrations/c-workshop/score-series/fragment-09-trace.svg) on @image1. Cover the letters before v, then cover age.*
+
+**Sara** “I stopped earlier the second time. The pointer gives me the starting position, but it doesn't tell me when to stop.”
+
+**Sammy** “With %s, printing continues up to the terminating zero. In %.*s the star supplies a precision, the maximum number of bytes to print. That argument must be an int. We check the length against INT_MAX before converting it.”
+
+**Sara** “I see two arguments after the format on that second line. Which one goes with the star?”
+
+## 1:15–2:20 · Compare two formats
+
+*Show [Compare two formats](../../../assets/illustrations/c-workshop/score-series/fragment-09-result.svg) on @image1. Point out the dot and the star in the source.*
+
+**Sammy** “Read them in order. The converted length fills in the precision. The pointer tells the string conversion where to begin. Can you see any change to the original name?”
+
+**Sara** “No. We didn't put a zero after the r. We gave the print function a limit for this one call.”
+
+**Sammy** “Change ver to age. Both lines should now end in the same three letters. Try ave next. If you see the full name on both lines, check for the dot before the star.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/09-print-the-hit.md) · [Previous episode](360-where-it-starts.md) · [Next episode](362-frame-the-match.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “I asked for lift. Why did I get the lobby as well?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # I asked for lift. Why did I get the lobby as well?
 
 **Episode 361** · Target 2:08 · Umicom office
@@ -86,3 +129,5 @@ Load [find-print-the-hit-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Leave that with me. We already know where to start and how many letters to mark.
 
 [Work through the example](../../../start/computer-to-c/partial-names/09-print-the-hit.md) · [Previous episode](360-where-it-starts.md) · [Next episode](362-frame-the-match.md) · [Opening series](index.md)
+
+-->

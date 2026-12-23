@@ -29,11 +29,15 @@ This reader requires a newline in each successful read.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_fields/step-6.svg)
 
+**Could the last word still be in the buffer?**
+
+Yes. A read can succeed with text just before the end of the file. The separate search for a newline enforces the rule we chose for this exercise. C itself permits a shorter final read.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (!end) { ok = 0; break; }` in `text_fields.c`.
-3. Predict the result of this experiment. Remove the newline after BYE! only.
+3. Remove the newline after BYE! only.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -151,4 +155,8 @@ Try a quoted filename for a practice file that doesn't exist. Compare the system
 
 [Previous](05-locate-answer.md) · [Next](07-keep-list.md) · [Course contents](index.md) · [Office conversation 586](../../videos/scripts/meet-umicom/586-choose-list.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Remove the newline after BYE! only.
 -->

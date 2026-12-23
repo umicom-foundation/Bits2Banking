@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “If the values print but verification fails, look for additional characters after the expected fields.”
+**Sara** “Will a space between the numbers also pass this check?”
+
+**Sammy** “Each integer conversion skips leading whitespace. A space can separate the numbers just as a newline can here. The original format uses newlines to make the file easier to read.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the array. Use a space instead of the newline in a fresh run.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, line up the expected elements with the converted fields. Keep the final check for extra input visible after the loop.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The file has one row. The conversion still accepts all the fields.”
 
-**Sammy** “Here’s a question for the next step. Does a failed write skip the close?”
+*Next question on @image1 · Does a failed write skip the close?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-book-c/03-book-heading.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-book-c/03-book-heading.md) on screen.*
+
+[Work through the example](../../../start/visitor-book-c/03-book-heading.md) · [Previous episode](854-book-save.md) · [Next episode](856-book-step.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “The file says twenty. We only have room for thr
 
 [Work through the example](../../../start/visitor-book-c/03-book-heading.md) · [Previous episode](854-book-save.md) · [Next episode](856-book-step.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the values print but verification fails, look for additional characters after the expected fields.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-book-c/03-book-heading.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does a failed write skip the close?”
 -->

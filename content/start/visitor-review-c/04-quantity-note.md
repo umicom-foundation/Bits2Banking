@@ -29,11 +29,15 @@ Setting 72 changes the initial value of zero. The callback is already connected 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_range/step-4.svg)
 
+**Why would the number be visible but the label underneath be empty?**
+
+The label starts empty. If you connect after setting the initial value, the earlier change has already happened. The next change gives the callback its first chance to fill the label.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `gtk_spin_button_set_value(GTK_SPIN_BUTTON(spin), 72);` in `score_range.c`.
-3. Predict the result of this experiment. Move the initial value assignment just before the connection. Inspect the window before touching the control.
+3. Move the initial value assignment just before the connection. Inspect the window before touching the control.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -145,4 +149,8 @@ Change the proposed message to `Preview only.` and recompile just as before. Cli
 
 [Previous](03-limit-buttons.md) · [Next](05-group-total.md) · [Course contents](index.md) · [Office conversation 688](../../videos/scripts/meet-umicom/688-quantity-note.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Move the initial value assignment just before the connection. Inspect the window before touching the control.
 -->

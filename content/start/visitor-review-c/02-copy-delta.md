@@ -29,11 +29,15 @@ The box arranges its children vertically. The program adds the control first and
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_range/step-2.svg)
 
+**If I change their order, will the control still update the label?**
+
+The append calls determine placement in the vertical box. The signal connection still refers to the same two widgets, so changing their positions leaves that connection in place.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `gtk_box_append(GTK_BOX(box), spin);` in `score_range.c`.
-3. Predict the result of this experiment. Reverse the two append calls. Close the original window and run the rebuilt example.
+3. Reverse the two append calls. Close the original window and run the rebuilt example.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -164,4 +168,8 @@ Try to go below one. What does the button look like when clicking has no effect?
 
 [Previous](01-copy-step.md) · [Next](03-limit-buttons.md) · [Course contents](index.md) · [Office conversation 686](../../videos/scripts/meet-umicom/686-copy-delta.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Reverse the two append calls. Close the original window and run the rebuilt example.
 -->

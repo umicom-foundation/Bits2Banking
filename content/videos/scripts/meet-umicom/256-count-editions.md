@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/256-count-editions.md
 
 PURPOSE:
-Stage the office conversation “Can the list change while the total stays the same?”
+Show how to compare the C99 and C11 keyword lists with keyword-totals.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Did C11 add seven keywords or just seven more lines?
+
+**Episode 256** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Count the entries
+
+*Islam and Sammy look at `keyword-totals.c` on the office monitor.*
+
+**Islam** “Sammy, I was looking through the keyword tables. I've got thirty-seven words in one and forty-four in the other. Does that mean they added seven keywords?”
+
+**Sammy** “Let's work that out. Before we do, look at the first line of the main function. How many of those three words would you expect to find in the table?”
+
+## 0:25–1:15 · Read a declaration
+
+*Show [Read a declaration](../../../assets/illustrations/c-workshop/score-series/lookup-15-trace.svg) on @image1. Identify the two keywords in the declaration.*
+
+**Islam** “I'd expect int and void. I'm not sure about main. That's the name of the function, so I suppose it's in a different category.”
+
+**Sammy** “That's right. We can look up int and void in both tables. Now let's go back to your seven. What did you actually compare?”
+
+**Islam** “The lengths. I took thirty-seven away from forty-four. I haven't checked whether every word from the earlier table is still there.”
+
+## 1:15–2:20 · Compare table lengths
+
+*Show [Compare table lengths](../../../assets/illustrations/c-workshop/score-series/lookup-15-result.svg) on @image1. Explain why the difference in length still leaves a question.*
+
+**Sammy** “Exactly. If one earlier word had disappeared, how many new ones would we have needed to get from thirty-seven to forty-four?”
+
+**Islam** “Eight. So the difference tells me how much longer the list is. I'll have to look at the words themselves to be sure which ones were added.”
+
+**Sammy** “We'll do that. Keep the two counts on the screen. First let's pick a word we know appears in both lists and see if we can find it in the same place.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/15-count-editions.md) · [Previous episode](255-reception-search.md) · [Next episode](257-follow-the-id.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can the list change while the total stays the same?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can the list change while the total stays the same?
 
 **Episode 256** · Target 2:14 · Umicom office
@@ -92,3 +135,5 @@ Load [edition-count-editions-result.png](../../../assets/illustrations/office-vi
 **Sara.** Check the number on the back of the photograph as well. That’s the one I used when I sent you the file.
 
 [Work through the example](../../../start/computer-to-c/lookup/15-count-editions.md) · [Previous episode](255-reception-search.md) · [Next episode](257-follow-the-id.md) · [Opening series](index.md)
+
+-->

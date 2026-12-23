@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/194-page-number.md
 
 PURPOSE:
-Stage the office conversation “Which photograph is on page four?”
+Show how to convert a displayed row to an array index with display-row.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can row one hold position three?
+
+**Episode 194** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Label the columns
+
+*Adam and Sammy look at `display-row.c` on the office monitor.*
+
+**Adam** “Sammy, can I just check something? You've got a one, a zero and a three all pointing at the same score. Which number am I supposed to use?”
+
+**Sammy** “Tell me what you're trying to do. If I asked you to read the first row under the heading, which row would you pick?”
+
+## 0:25–1:15 · Distinguish three numbers
+
+*Show [Distinguish three numbers](../../../assets/illustrations/c-workshop/score-series/edit-33-trace.svg) on @image1. Point at the three different numbers for the first score.*
+
+**Adam** “The one at the top. I'd call that row one. But when I go to the array, the first one is at zero. I remember that part.”
+
+**Sammy** “Good. Now look inside that first record. Before we changed the order, where did the score of 33 come from?”
+
+**Adam** “Position three. So the three is part of the record. It came along with the score when we moved it. Why are you checking the row number before you subtract one?”
+
+## 1:15–2:20 · Check the first and last rows
+
+*Show [Check the first and last rows](../../../assets/illustrations/c-workshop/score-series/edit-33-result.svg) on @image1. Request the row just beyond the table.*
+
+**Sammy** “Let's try an example. Suppose I ask for row zero. What would happen if I went straight ahead, subtracted one and used the answer to read the array?”
+
+**Adam** “I'd be trying to read index minus one. That's outside the array. And row four would take me past the other end.”
+
+**Sammy** “Exactly. Let's run it with the first row, the last row and the one just beyond it. Now you try row zero. See if you get the same message you got for row four.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/33-page-number.md) · [Previous episode](193-final-proof.md) · [Next episode](195-swap-pages.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which photograph is on page four?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which photograph is on page four?
 
 **Episode 194** · Target 2:33 · Umicom office
@@ -98,3 +141,5 @@ Load [caption-page-number-result.png](../../../assets/illustrations/office-video
 **Sammy.** Let’s do that on the desk and have a look.
 
 [Work through the example](../../../start/computer-to-c/editing/33-page-number.md) · [Previous episode](193-final-proof.md) · [Next episode](195-swap-pages.md) · [Opening series](index.md)
+
+-->

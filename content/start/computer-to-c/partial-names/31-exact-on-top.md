@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/partial-names/31-exact-on-top.md
 
 PURPOSE:
-Promote an exact label without hiding other possible matches.
+Move the whole-name match ahead of longer completions.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,88 @@ LICENCE:
 MIT
 -->
 
+# Move a whole-name match to the front
+
+**Does print mean print or printf?**
+
+## 1. Choose the result to promote
+
+Write `printf` beside line six and `print` beside line eleven. Check the first five letters of both. Now compare each whole name with `print`. Which result passes both checks?
+
+![Find the complete name. print         yes              yes](../../../assets/illustrations/c-workshop/score-series/fragment-31-trace.svg)
+
+## 2. Read `exact-first.c`
+
+Save these supporting files in the same folder. [label-matches.h](../../../labs/native/score-series/label-matches.h) and [label-matches.c](../../../labs/native/score-series/label-matches.c) · [line-names.h](../../../labs/native/score-series/line-names.h) and [line-names.c](../../../labs/native/score-series/line-names.c)
+
+Save [exact-first.c](../../../labs/native/score-series/exact-first.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "label-matches.h"
+#include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+    struct table t = {{{"printf", 6}, {"print", 11}}, 2};
+    const char key[] = "print";
+    struct hits h = search_labels(&t, key, PREFIX);
+    for (size_t i = 0; i < h.count; ++i) {
+        if (strcmp(h.items[i].name, key) == 0) {
+            struct label exact = h.items[i];
+            for (size_t j = i; j > 0; --j)
+                h.items[j] = h.items[j - 1];
+            h.items[0] = exact;
+            break;
+        }
+    }
+    for (size_t i = 0; i < h.count; ++i)
+        printf("%s %zu\n", h.items[i].name, h.items[i].line);
+    return 0;
+}
+```
+
+The prefix search keeps both records. We save the exact match in a temporary structure before moving earlier rows one position to the right. The loop moves backwards so each row is copied before its old position is overwritten.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `exact-first.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra exact-first.c label-matches.c line-names.c -o exact-first.exe
+.\exact-first.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra exact-first.c label-matches.c line-names.c -o exact-first
+./exact-first
+echo $?
+```
+
+**Expected result**
+
+![Check the new first row. print 11](../../../assets/illustrations/c-workshop/score-series/fragment-31-result.svg)
+
+You should see `print 11` before `printf 6`. For this demonstration the two labels distinguish the two print calls. Only the first spelling equals the five-letter request.
+
+**Try it yourself.** Change the key to `pri`. Both entries still match the prefix but neither is an exact match. Expect the original order. Check that the program doesn't move a result simply because it appeared first.
+
+[Check the original listing](00-files.md#4-read-the-original-program) · [File and compiler reference](../../../wiki/partial-names.md)
+
+[Previous](30-sort-the-menu.md) · [Episode 383](../../../videos/scripts/meet-umicom/383-exact-on-top.md) · [Next](32-only-this-guide.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Promote an exact label without hiding other possible matches.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Put a complete match first
 
 Alphabetical order puts bay lift before lift. If you typed the complete name `lift`, seeing that exact label first could save you a second look. Keep the other results available.
@@ -83,3 +165,5 @@ Compare your terminal with this example.
 Search for `ift`. The same four labels match, but none is called ift. Check that bay lift stays at the top. Then use `LIFT`. Which version of the text does the helper compare?
 
 [Previous](30-sort-the-menu.md) · [Next](32-only-this-guide.md) · [Course contents](index.md) · [Office conversation 383](../../../videos/scripts/meet-umicom/383-exact-on-top.md)
+
+-->

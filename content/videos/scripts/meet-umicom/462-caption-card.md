@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/462-caption-card.md
 
 PURPOSE:
-Stage the office conversation “How do I keep the number and the words together?”
+Demonstrate the lesson with topic-pair.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can I pass the number and the title together?
+
+**Episode 462** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Name the members
+
+*Sara and Sammy look at `topic-pair.c` on the office monitor.*
+
+**Sara** “I changed the number to forty-two and forgot to change the title. Can we put both values into a single variable so I can work with the whole entry?”
+
+**Sammy** “Write 42. The for Loop and draw a line between the number and the title. Give each part a name. The number will be an integer. What do we need to store the words and the spaces between them?”
+
+## 0:25–1:15 · Identify the members
+
+*Show [Identify the members](../../../assets/illustrations/c-workshop/score-series/outline-key-02-trace.svg) on @image1. Follow the two initial values into their members.*
+
+**Sara** “An array of characters. The spaces count as well, and we need the zero byte at the end. Is the full stop part of the title too?”
+
+**Sammy** “The structure defines two members. One is an integer and the other is an array of characters. The variable item contains both. The dot selects one member at a time when we need to print them.”
+
+**Sara** “Where did the full stop come from when the program printed it?”
+
+## 1:15–2:20 · Compare with the outline
+
+*Show [Compare with the outline](../../../assets/illustrations/c-workshop/score-series/outline-key-02-result.svg) on @image1. Trace the full stop and space back to the format string.*
+
+**Sammy** “Find the format string and read the characters between the two percent signs. The punctuation belongs to the layout. Would changing it there affect the number stored in the structure?”
+
+**Sara** “No, it would just change how we show the entry. I can print the members separately and still keep them together in the program.”
+
+**Sammy** “Replace the whole initialiser with the entry for lesson 43, Nested loops. Compile and check the number and title together. Try printing just the title with a call to puts. Which member did that call leave out?”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/02-caption-card.md) · [Previous episode](461-number-on-the-back.md) · [Next episode](463-four-caption-cards.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do I keep the number and the words together?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do I keep the number and the words together?
 
 **Episode 462** · Target 2:12 · Umicom office
@@ -92,3 +135,5 @@ Load [match-caption-card-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Try it in the program. Change just the first letter and print both captions.
 
 [Work through the example](../../../start/computer-to-c/match-photos/02-caption-card.md) · [Previous episode](461-number-on-the-back.md) · [Next episode](463-four-caption-cards.md) · [Opening series](index.md)
+
+-->

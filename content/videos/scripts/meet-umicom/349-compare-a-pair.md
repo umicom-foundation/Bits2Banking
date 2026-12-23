@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/349-compare-a-pair.md
 
 PURPOSE:
-Stage the office conversation “Did we both save the same thing?”
+Show how to compare two name and number pairs with pair-difference.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# When do two entries actually disagree?
+
+**Episode 349** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Compare the names first
+
+*Islam and Sammy look at `pair-difference.c` on the office monitor.*
+
+**Islam** “Sammy, I've got average on both lists. Before I put them together, what do I have to compare?”
+
+**Sammy** “Leave the first entry on the screen. It says average equals ten. I'll change just the entry we're comparing it with. Read the first pair for me.”
+
+## 0:25–1:15 · Compare the fields
+
+*Show [Compare the fields](../../../assets/illustrations/c-workshop/score-series/named-37-trace.svg) on @image1. Keep the first entry fixed and change one field on the right.*
+
+**Islam** “Average equals ten on both sides. We can keep one copy. Now you've changed the ten to a nine on the right. That's a problem.”
+
+**Sammy** “Why? We've got two valid line numbers and the word average is spelt correctly both times. What question can't we answer any more?”
+
+**Islam** “If I ask you to open average, do you take me to nine or ten? I'd need to check which one I actually meant before combining them.”
+
+## 1:15–2:20 · Compare two valid requests
+
+*Show [Compare two valid requests](../../../assets/illustrations/c-workshop/score-series/named-37-result.svg) on @image1. Ask which number the shared name would open in the second example.*
+
+**Sammy** “Exactly. Now put the ten back and call the second one division. Tell me whether we'd have the same problem.”
+
+**Islam** “No. I'd know where to go with either name. We'd need two entries, but they'd both take us to the same statement. What does the program call the first case?”
+
+**Sammy** “It says Same binding. A binding is the association between that name and its value. Try sum equals nine against sum equals zero nine. Remember that we're comparing the numbers after we've read them. What do you expect?”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/37-compare-a-pair.md) · [Previous episode](348-named-viewer.md) · [Next episode](350-combine-two-lists.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did we both save the same thing?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did we both save the same thing?
 
 **Episode 349** · Target 2:09 · Umicom office
@@ -90,3 +133,5 @@ Load [names-compare-a-pair-result.png](../../../assets/illustrations/office-vide
 **Islam.** I’ll bring the list we agreed on this morning. You can tell me which names we still need.
 
 [Work through the example](../../../start/computer-to-c/named-marks/37-compare-a-pair.md) · [Previous episode](348-named-viewer.md) · [Next episode](350-combine-two-lists.md) · [Opening series](index.md)
+
+-->

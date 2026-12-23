@@ -29,16 +29,28 @@ The size limits how much text can enter the array, including its terminating zer
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-5.svg)
 
+**Can I type sixty-four digits in this array?**
+
+Reserve one space for the zero byte first. That leaves sixty-three characters. This program also needs to see the newline in the same read. Leave one more space for it.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (!fgets(line, sizeof line, stdin)) {` in `read_scores.c`.
-3. Predict the result of this experiment. Count the maximum digits that leave room for both newline and terminator.
-4. Compare your prediction with the relevant value or message.
+3. Count the maximum digits that leave room for both newline and terminator.
+4. Check your count by adding one for Enter and one for the end of the string. The result should equal the size of the buffer.
 
 ## Check your reasoning
 
 The 64 cells have room for 62 digits and both ending bytes. A score uses far fewer.
+
+**If I type sixty-three digits and press Enter, where’s the newline?**
+
+The read has room for 63 characters and the zero byte. The newline is still waiting in the input stream. This program detects its absence and stops.
+
+~~~text
+62 digits + 1 newline + 1 zero byte = 64
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 561](../../videos/scripts/meet-umicom/561-name-edges.md)
 
@@ -139,4 +151,10 @@ Press Enter after three spaces. Both boundaries now meet and the reminder appear
 
 [Previous](04-greeting-line.md) · [Next](06-short-field.md) · [Course contents](index.md) · [Office conversation 561](../../videos/scripts/meet-umicom/561-name-edges.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Count the maximum digits that leave room for both newline and terminator.
+
+4. Compare your prediction with the relevant value or message.
 -->

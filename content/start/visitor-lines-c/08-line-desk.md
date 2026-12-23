@@ -29,11 +29,15 @@ An empty file supplies no bytes. A blank line supplies a newline, so fgets succe
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/line_end/step-8.svg)
 
+**Won’t both cases print an empty string?**
+
+An empty file provides no first read, so the loop body never runs. A newline by itself supplies a complete line. Removing its separator leaves a string of length zero to print.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `while (ok && fgets(line, sizeof line, in)) {` in `line_end.c`.
-3. Predict the result of this experiment. Compare an empty string with a string containing one newline.
+3. Compare an empty string with a string containing one newline.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -159,4 +163,8 @@ Imagine sending the last request twice. The final quantity on screen could still
 
 [Preview the details without printing anything](../visitor-printer-c/01-print-preview.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Compare an empty string with a string containing one newline.
 -->

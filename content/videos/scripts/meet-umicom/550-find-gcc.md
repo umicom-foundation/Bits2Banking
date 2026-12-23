@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/550-find-gcc.md
 
 PURPOSE:
-Stage the office conversation “I installed GCC yesterday. Where has it gone?”
+Demonstrate PowerShell cannot find GCC with the same commands and screen details as the written steps.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,57 @@ LICENCE:
 MIT
 -->
 
+# Does this message mean GCC is missing?
+
+**Episode 550** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Read the error
+
+**Adam** “Sammy, I’ve got all this red writing. Do I have to install the compiler again?”
+
+**Sammy** “Let’s read the first line together. It says PowerShell doesn’t recognise the word gcc. There are two things I’d like you to check before you install anything.”
+
+## 0:25–1:15 · Look for the file
+
+*Show [PowerShell cannot find gcc](../../../assets/screenshots/windows-gcc-not-found.png) on @image1. Underline the first red line. Type the file check in the same window and pause for the result.*
+
+**Adam** “I can see a list at the bottom. Is one of those the command I need?”
+
+**Sammy** “Those are suggestions for other commands. We’re looking for a file called gcc dot exe. If you used the standard MSYS2 folder, enter this line. If you installed it somewhere else, use that folder instead.”
+
+~~~powershell
+Test-Path -LiteralPath 'C:\msys64\ucrt64\bin\gcc.exe' -PathType Leaf
+~~~
+
+## 1:15–2:20 · Find it by name
+
+*Show [The UCRT64 compiler and its version](../../../assets/screenshots/windows-gcc-found.png) on @image1. Trace the folder in Path to the Source column and then to GCC’s own version line.*
+
+**Adam** “It says True. So why couldn’t I start it?”
+
+**Sammy** “You gave that last command the whole address. When you type just gcc, PowerShell needs to find the program by name. Add the folder containing it to the front of the list in this window. Now use Get-Command. Read the path under Source.”
+
+~~~powershell
+$env:Path = 'C:\msys64\ucrt64\bin;' + $env:Path
+Get-Command gcc -CommandType Application
+gcc --version
+~~~
+
+**Adam** “That’s our file. But the version says zero, zero, zero, zero!”
+
+**Sammy** “That’s the information Windows shows for the file. Ask the compiler itself. Type gcc, a space, two hyphens and version. There’s the version on the first line. If your file check came back False, check the folder first. We’ll cover installation next.”
+
+[Work through the example](../../../start/first-workspace/02-find-gcc.md) · [Previous episode](549-open-powershell.md) · [Next episode](551-install-gcc.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “I installed GCC yesterday. Where has it gone?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # I installed GCC yesterday. Where has it gone?
 
 **Episode 550** · Target 2:13 · Umicom office
@@ -72,3 +123,5 @@ MIT
 **Adam.** Right. I’ll save the command in my notes. We can leave the installer alone.
 
 [Work through the example](../../../start/first-workspace/02-find-gcc.md) · [Previous episode](549-open-powershell.md) · [Next episode](551-install-gcc.md) · [Opening series](index.md)
+
+-->

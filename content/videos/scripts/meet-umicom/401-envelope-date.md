@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/401-envelope-date.md
 
 PURPOSE:
-Stage the office conversation “Sammy, is that March or April?”
+Demonstrate the lesson with calendar-parts.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does 07 mean the month or the day?
+
+**Episode 401** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read the field names
+
+*Islam and Sammy look at `calendar-parts.c` on the office monitor.*
+
+**Islam** “Sammy, I can see a seven and a four. Before I enter this date, how can I tell whether I'm looking at July or April?”
+
+**Sammy** “Begin with 4 July 2024 written out in full. Write the year first, the month next and the day last. Compare your numbers with 2024-07-04. Which part tells you the month?”
+
+## 0:25–1:15 · Read from left to right
+
+*Show [Read from left to right](../../../assets/illustrations/c-workshop/score-series/calendar-01-trace.svg) on @image1. Underline July and then the middle field.*
+
+**Islam** “The middle one. I know July is the seventh month. The four at the end tells me which day of July it is.”
+
+**Sammy** “Each number goes into a separate int variable. The names year, month and day describe what the numbers mean. The three calls to printf show the value beside its field name so you can check the order.”
+
+**Islam** “Why doesn't the program print the zero in front of the seven? I can see one in the written date.”
+
+## 1:15–2:20 · Check the three values
+
+*Show [Check the three values](../../../assets/illustrations/c-workshop/score-series/calendar-01-result.svg) on @image1. Read each number with its printed label.*
+
+**Sammy** “We're printing an ordinary integer. The number seven has the same value either way. When we want a date with two places for the month, we can ask for that in the format.”
+
+**Islam** “So I can check the three values first and decide how to display them afterwards.”
+
+**Sammy** “Use 27 February 2026 for the second run. Change the three initial values, save and compile again. Check for year 2026, month 2 and day 27. Would swapping the last two fields make a valid date?”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/01-envelope-date.md) · [Previous episode](400-find-the-sign.md) · [Next episode](402-photo-fields.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Sammy, is that March or April?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Sammy, is that March or April?
 
 **Episode 401** · Target 2:07 · Umicom office
@@ -92,3 +135,5 @@ Load [date-envelope-date-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Leave it blank for the moment. We’ll ask the person who took it. I’d rather have an empty space than a beautifully written guess.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/01-envelope-date.md) · [Previous episode](400-find-the-sign.md) · [Next episode](402-photo-fields.md) · [Opening series](index.md)
+
+-->

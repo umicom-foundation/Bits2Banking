@@ -132,7 +132,11 @@ Check score 2.
 
 *The second score ends with a letter. No average is printed.*
 
-The second conversion failed, so `return 1` ends the program before it prints a mean. Try two valid scores on their own. The argument count now stops the program before it even starts the loop.
+The second conversion read the digits but left the letter `x` behind. The input check rejected that argument, so `return 1` ends the program before it prints a mean. Try two valid scores on their own. The argument count now stops the program before it even starts the loop.
+
+**Does `Check score 2.` refer to the index of the last digit?**
+
+The loop starts at `argv[1]`. It reports the argument number, so inspect the complete second score, `73x`. Reading the digits alone would hide the trailing letter.
 
 [Previous](05-desk-backup.md) · [Contents](index.md) · [Video script 874](../../videos/scripts/meet-umicom/874-desk-extend.md) · [Next · How can the same program open a different file?](07-desk-changes.md)
 
@@ -209,4 +213,8 @@ Run the same example with `later.txt` as the input and an unused output name. Tr
 
 [Previous](05-desk-backup.md) · [Next](07-desk-changes.md) · [Course contents](index.md) · [Office conversation 874](../../videos/scripts/meet-umicom/874-desk-extend.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+The second conversion failed,
 -->

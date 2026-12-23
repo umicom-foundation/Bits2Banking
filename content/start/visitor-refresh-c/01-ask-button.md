@@ -29,11 +29,15 @@ The button has a caption describing the action.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/refresh_score/step-1.svg)
 
+**Why are there two pieces of text on the screen?**
+
+Read the argument in the button constructor first. It names the action. The label is a separate widget below the button and holds the result of that action.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `GtkWidget *button = gtk_button_new_with_label("Show score");` in `refresh_score.c`.
-3. Predict the result of this experiment. Find Show score before clicking.
+3. Find Show score before clicking.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -140,4 +144,8 @@ Change just the last word in the new reply. Save the C file, close the previous 
 
 [Previous](00-practice.md) · [Next](02-clear-entry.md) · [Course contents](index.md) · [Office conversation 629](../../videos/scripts/meet-umicom/629-ask-button.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Find Show score before clicking.
 -->

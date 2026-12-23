@@ -290,483 +290,483 @@ nav:
               - "Check the original position": start/computer-to-c/records/04-id.md
               - "Validate all the digits of a score": start/computer-to-c/records/05-title.md
               - "Keep the previous record when a check fails": start/computer-to-c/records/06-commit.md
-              - "Read one short line at a time": start/computer-to-c/records/07-fgets.md
-              - "See how one line can arrive in pieces": start/computer-to-c/records/08-fragments.md
-              - "Count the last line without an Enter key": start/computer-to-c/records/09-ending.md
-              - "Spot a zero byte inside a line": start/computer-to-c/records/10-bytes.md
-              - "Recognise LF and CRLF line endings": start/computer-to-c/records/11-line-break.md
-              - "Recover after a line exceeds the buffer": start/computer-to-c/records/12-reader.md
-              - "Report an error on the right line": start/computer-to-c/records/13-report.md
-              - "Keep a separate copy of each picture": start/computer-to-c/records/14-store.md
-              - "Locate the first occurrence of a repeated ID": start/computer-to-c/records/15-duplicates.md
-              - "Check capacity before storing a record": start/computer-to-c/records/16-capacity.md
-              - "Check a pair before updating the display": start/computer-to-c/records/17-batch.md
-              - "Load a complete picture sheet": start/computer-to-c/records/18-import.md
-              - "Check both sides of a limit": start/computer-to-c/records/19-boundaries.md
-              - "Check a reader with a temporary file": start/computer-to-c/records/20-stream-cases.md
-              - "Match pictures after the rows move": start/computer-to-c/records/21-find.md
-              - "Find an edited caption": start/computer-to-c/records/22-diff.md
-              - "Find additions and removals": start/computer-to-c/records/23-delta.md
-              - "Compare two files after checking both": start/computer-to-c/records/24-reconcile.md
+              - "Read and display one line at a time": start/computer-to-c/records/07-fgets.md
+              - "Recognise a fragment of a line": start/computer-to-c/records/08-fragments.md
+              - "Count a final line without a newline": start/computer-to-c/records/09-ending.md
+              - "Find a zero byte inside a record": start/computer-to-c/records/10-bytes.md
+              - "Recognise LF and CRLF endings": start/computer-to-c/records/11-line-break.md
+              - "Resume after a rejected line": start/computer-to-c/records/12-reader.md
+              - "Report the line that needs attention": start/computer-to-c/records/13-report.md
+              - "Save a record before reusing a buffer": start/computer-to-c/records/14-store.md
+              - "Identify a repeated position": start/computer-to-c/records/15-duplicates.md
+              - "Keep track of available array space": start/computer-to-c/records/16-capacity.md
+              - "Validate the whole set before replacing it": start/computer-to-c/records/17-batch.md
+              - "Read a complete file before calculating the mean": start/computer-to-c/records/18-import.md
+              - "Check both sides of each limit": start/computer-to-c/records/19-boundaries.md
+              - "Test the reader using a temporary file": start/computer-to-c/records/20-stream-cases.md
+              - "Find a score after the rows move": start/computer-to-c/records/21-find.md
+              - "Compare matching scores": start/computer-to-c/records/22-diff.md
+              - "Find missing and added positions": start/computer-to-c/records/23-delta.md
+              - "Compare two complete score files": start/computer-to-c/records/24-reconcile.md
               - "Check the position digit in five languages": start/computer-to-c/records/25-compare-digits.md
               - "Count a final line in five languages": start/computer-to-c/records/26-compare-breaks.md
-              - "Find the earlier line of a duplicate ID": start/computer-to-c/records/27-compare-duplicates.md
-              - "Can the lengths rule out a match?": start/computer-to-c/records/28-compare-pairs.md
-              - "Start with the column headings": start/computer-to-c/records/29-csv-header.md
-              - "Keep the place of an empty field": start/computer-to-c/records/30-csv-empty.md
-              - "Keep a comma inside a title": start/computer-to-c/records/31-csv-comma.md
-              - "Read quotation marks inside a quoted title": start/computer-to-c/records/32-csv-quote.md
-              - "Read a two-column picture export": start/computer-to-c/records/33-csv-picture.md
-              - "Check a caption after writing and reading it": start/computer-to-c/records/34-csv-return.md
-              - "Check the mistakes a writer would never make": start/computer-to-c/records/35-csv-reject.md
-              - "Check the whole CSV list before displaying it": start/computer-to-c/records/36-csv-load.md
-              - "Compare the pictures in two file formats": start/computer-to-c/records/37-csv-content.md
-              - "Check which photograph comes first": start/computer-to-c/records/38-csv-order.md
-              - "Check the writer against a hand-written answer": start/computer-to-c/records/39-csv-bytes.md
-              - "Check a complete export before printing": start/computer-to-c/records/40-csv-sheet.md
-              - "Pass a title to a program": start/computer-to-c/records/41-command.md
-              - "Check every digit in a search request": start/computer-to-c/records/42-command-id.md
-              - "Find part of a title": start/computer-to-c/records/43-title-search.md
-              - "Find a title regardless of capital letters": start/computer-to-c/records/44-case-search.md
-              - "Build the catalogue search command": start/computer-to-c/records/45-catalogue.md
-              - "Tell an empty result from a failed search": start/computer-to-c/records/46-result.md
-              - "Show every picture with the same title": start/computer-to-c/records/47-same-title.md
-              - "Remember a picture after the list moves": start/computer-to-c/records/48-remember-id.md
+              - "Locate a repeated position in five languages": start/computer-to-c/records/27-compare-duplicates.md
+              - "Can the record lengths rule out identical text?": start/computer-to-c/records/28-compare-pairs.md
+              - "Check the CSV header": start/computer-to-c/records/29-csv-header.md
+              - "Keep empty CSV fields visible": start/computer-to-c/records/30-csv-empty.md
+              - "Distinguish a quoted comma from a separator": start/computer-to-c/records/31-csv-comma.md
+              - "Read a quotation mark inside a quoted field": start/computer-to-c/records/32-csv-quote.md
+              - "Read a score from two CSV fields": start/computer-to-c/records/33-csv-picture.md
+              - "Read a record back after formatting it": start/computer-to-c/records/34-csv-return.md
+              - "Test malformed CSV records": start/computer-to-c/records/35-csv-reject.md
+              - "Check a complete CSV file": start/computer-to-c/records/36-csv-load.md
+              - "Compare CSV records by position": start/computer-to-c/records/37-csv-content.md
+              - "Find the first change in row order": start/computer-to-c/records/38-csv-order.md
+              - "Check the exact bytes written to a CSV file": start/computer-to-c/records/39-csv-bytes.md
+              - "Convert a score file and verify the saved result": start/computer-to-c/records/40-csv-sheet.md
+              - "Read a file name containing a space": start/computer-to-c/records/41-command.md
+              - "Reject an incomplete position argument": start/computer-to-c/records/42-command-id.md
+              - "Find part of a printed score": start/computer-to-c/records/43-title-search.md
+              - "Compare a column name without changing the file": start/computer-to-c/records/44-case-search.md
+              - "Look up a position in a CSV file": start/computer-to-c/records/45-catalogue.md
+              - "Distinguish no match from a failed search": start/computer-to-c/records/46-result.md
+              - "Return every position with the same score": start/computer-to-c/records/47-same-title.md
+              - "Restore the selected record after a reorder": start/computer-to-c/records/48-remember-id.md
           - "Editing picture records":
               - "Editing records in C": start/computer-to-c/editing/index.md
-              - "Set up the caption editor": start/computer-to-c/editing/00-files.md
-              - "Make a private copy of a caption": start/computer-to-c/editing/01-preview.md
-              - "Follow a pointer to the original picture": start/computer-to-c/editing/02-alias.md
-              - "Mark the end of a shorter title": start/computer-to-c/editing/03-shorter.md
-              - "Check a title before accepting it": start/computer-to-c/editing/04-fit.md
-              - "Check whether anything changed": start/computer-to-c/editing/05-same.md
-              - "Preview a change and cancel it": start/computer-to-c/editing/06-decision.md
-              - "Apply the edit after a change of order": start/computer-to-c/editing/07-moved-edit.md
-              - "Stop when the original has changed": start/computer-to-c/editing/08-conflict.md
-              - "Undo one accepted edit": start/computer-to-c/editing/09-undo.md
+              - "Set up the C editing examples": start/computer-to-c/editing/00-files.md
+              - "Make a separate copy of a score": start/computer-to-c/editing/01-preview.md
+              - "Follow a pointer to a score": start/computer-to-c/editing/02-alias.md
+              - "End a shorter string in the right place": start/computer-to-c/editing/03-shorter.md
+              - "Check the space for a formatted number": start/computer-to-c/editing/04-fit.md
+              - "Compare both fields before an edit": start/computer-to-c/editing/05-same.md
+              - "Apply or cancel a proposed score": start/computer-to-c/editing/06-decision.md
+              - "Edit a score after the rows move": start/computer-to-c/editing/07-moved-edit.md
+              - "Check the original value before writing": start/computer-to-c/editing/08-conflict.md
+              - "Undo one accepted change": start/computer-to-c/editing/09-undo.md
               - "Keep one step of Undo and Redo": start/computer-to-c/editing/10-history.md
-              - "Read a title with spaces at the keyboard": start/computer-to-c/editing/11-typing.md
-              - "Ask for a decision after the preview": start/computer-to-c/editing/12-confirm.md
-              - "Choose and edit a picture at the terminal": start/computer-to-c/editing/13-desk.md
-              - "Read a list of requested corrections": start/computer-to-c/editing/14-plan.md
-              - "Keep a set of corrections together": start/computer-to-c/editing/15-staging.md
-              - "Print only the captions that changed": start/computer-to-c/editing/16-difference.md
-              - "Rehearse the export in a temporary file": start/computer-to-c/editing/17-proof-copy.md
-              - "Save under a fresh file name": start/computer-to-c/editing/18-new-copy.md
-              - "Check the file the printer will receive": start/computer-to-c/editing/19-read-back.md
-              - "Review the changes and save a checked copy": start/computer-to-c/editing/20-editor.md
+              - "Read a whole line from the keyboard": start/computer-to-c/editing/11-typing.md
+              - "Compare the complete decision word": start/computer-to-c/editing/12-confirm.md
+              - "Review a typed edit before applying it": start/computer-to-c/editing/13-desk.md
+              - "Read a list of changes into a separate table": start/computer-to-c/editing/14-plan.md
+              - "Apply a group of edits together": start/computer-to-c/editing/15-staging.md
+              - "Print only the scores that changed": start/computer-to-c/editing/16-difference.md
+              - "Read back a temporary CSV stream": start/computer-to-c/editing/17-proof-copy.md
+              - "Create a new file without replacing an earlier one": start/computer-to-c/editing/18-new-copy.md
+              - "Compare the saved rows in order": start/computer-to-c/editing/19-read-back.md
+              - "Save a checked copy after editing": start/computer-to-c/editing/20-editor.md
               - "Compare the decision to accept an edit": start/computer-to-c/editing/21-decisions.md
-              - "When two people edit a picture list": start/computer-to-c/editing/22-two-editors.md
-              - "Put three versions of a caption side by side": start/computer-to-c/editing/23-three-copies.md
-              - "Recognise an edit that is already there": start/computer-to-c/editing/24-agreement.md
-              - "Keep a correction made after the notes were written": start/computer-to-c/editing/25-old-note.md
-              - "Distinguish two missing pictures": start/computer-to-c/editing/26-missing-id.md
-              - "Explain each correction before applying it": start/computer-to-c/editing/27-verdict.md
-              - "Keep the new cover and the extra photograph": start/computer-to-c/editing/28-combine.md
-              - "Record a decision without hiding another conflict": start/computer-to-c/editing/29-resolution.md
-              - "Check every reply with small examples": start/computer-to-c/editing/30-review-cases.md
-              - "Deliver a checked edition after a second review": start/computer-to-c/editing/31-final-proof.md
-              - "A second booklet for reception": start/computer-to-c/editing/32-print-order.md
-              - "Match a page to an array element": start/computer-to-c/editing/33-page-number.md
-              - "Exchange two photographs and check the brief": start/computer-to-c/editing/34-swap-pages.md
-              - "Make room at the front of the array": start/computer-to-c/editing/35-move-cover.md
-              - "Move the first picture to the back with memmove": start/computer-to-c/editing/36-move-back.md
-              - "Place a photograph on a chosen page": start/computer-to-c/editing/37-place-photo.md
-              - "Check every move on the four-page sheet": start/computer-to-c/editing/38-page-cases.md
-              - "Save a visitor guide and check the order": start/computer-to-c/editing/39-visitor-proof.md
-              - "Adding records in C": start/computer-to-c/growing/index.md
-              - "Set up the photograph files": start/computer-to-c/growing/00-files.md
-              - "Count the places on a full sheet": start/computer-to-c/growing/01-four-places.md
-              - "Add a record in the last free place": start/computer-to-c/growing/02-last-place.md
-              - "Recognise a repeated picture number": start/computer-to-c/growing/03-same-number.md
-              - "Read a proposed record before changing the sheet": start/computer-to-c/growing/04-accept-photo.md
-              - "Keep a fifth record separately": start/computer-to-c/growing/05-loose-print.md
-              - "Copy the four records into a larger array": start/computer-to-c/growing/06-larger-proof.md
-              - "Ask for space while the program runs": start/computer-to-c/growing/07-request-space.md
-              - "Check the byte count before multiplying": start/computer-to-c/growing/08-measure-room.md
-              - "Resize an allocated copy with realloc": start/computer-to-c/growing/09-resize-copy.md
-              - "Decide when to ask for more places": start/computer-to-c/growing/10-plan-space.md
-              - "Reserve space without adding a picture": start/computer-to-c/growing/11-reserve-only.md
-              - "Add the fifth picture to a growing album": start/computer-to-c/growing/12-add-fifth.md
-              - "Insert a photograph between two pages": start/computer-to-c/growing/13-insert-before.md
-              - "Find a record again after the album changes": start/computer-to-c/growing/14-borrow-again.md
-              - "Check a refusal without using up memory": start/computer-to-c/growing/15-refuse-space.md
-              - "Check what a refused request left behind": start/computer-to-c/growing/16-unchanged-book.md
-              - "Add a record from the terminal": start/computer-to-c/growing/17-ask-photo.md
-              - "Open a CSV file with five pictures": start/computer-to-c/growing/18-read-five.md
-              - "Keep the open album when a new file fails": start/computer-to-c/growing/19-keep-open.md
-              - "Write a separate proof with six records": start/computer-to-c/growing/20-save-six.md
-              - "Compare the pictures after reading them back": start/computer-to-c/growing/21-proof-values.md
-              - "Make a draft that owns its own records": start/computer-to-c/growing/22-independent-draft.md
-              - "Accept two new photographs together": start/computer-to-c/growing/23-two-arrivals.md
-              - "Deliver a checked seven-picture guide": start/computer-to-c/growing/24-handover-guide.md
-              - "Can this sheet take one more record?": start/computer-to-c/growing/25-compare-space.md
-              - "Make a shorter proof": start/computer-to-c/growing/26-short-proof.md
-              - "Leave the last row out of a working copy": start/computer-to-c/growing/27-shorter-list.md
-              - "Close a gap in the middle of a sheet": start/computer-to-c/growing/28-close-gap.md
-              - "Choose a picture by its number": start/computer-to-c/growing/29-select-picture.md
-              - "Put a new picture in the free place": start/computer-to-c/growing/30-space-for-ramp.md
-              - "Undo the last cut": start/computer-to-c/growing/31-put-it-back.md
-              - "Check the edges of the list": start/computer-to-c/growing/32-check-positions.md
-              - "Give reception a title index": start/computer-to-c/growing/33-reception.md
-              - "Which caption comes first?": start/computer-to-c/growing/34-compare-captions.md
-              - "Keep the page number with the title": start/computer-to-c/growing/35-page-slips.md
-              - "Insert each slip into a sorted list": start/computer-to-c/growing/36-file-the-slips.md
-              - "Sort equal titles by page": start/computer-to-c/growing/37-two-lifts.md
-              - "Rebuild the index when a page moves": start/computer-to-c/growing/38-refresh-slips.md
-              - "Print an index for the five-picture guide": start/computer-to-c/growing/39-desk-index.md
-              - "When two photographs have the same caption": start/computer-to-c/growing/40-find-captions.md
-              - "Find both photographs called Lift": start/computer-to-c/growing/41-every-lift.md
-              - "Spot a repeated title in the index": start/computer-to-c/growing/42-neighbouring-slips.md
-              - "Count a repeated caption once": start/computer-to-c/growing/43-caption-groups.md
-              - "What a single search can tell you": start/computer-to-c/growing/44-one-answer.md
+              - "Prepare three versions of a score table": start/computer-to-c/editing/22-two-editors.md
+              - "Compare three readings of one score": start/computer-to-c/editing/23-three-copies.md
+              - "Recognise a change already present": start/computer-to-c/editing/24-agreement.md
+              - "Find which version changed": start/computer-to-c/editing/25-old-note.md
+              - "Recognise a missing position before indexing": start/computer-to-c/editing/26-missing-id.md
+              - "Explain a decision with switch": start/computer-to-c/editing/27-verdict.md
+              - "Combine changes at different positions": start/computer-to-c/editing/28-combine.md
+              - "Keep track of unresolved decisions": start/computer-to-c/editing/29-resolution.md
+              - "Check every pattern of agreement": start/computer-to-c/editing/30-review-cases.md
+              - "Write a combined file after checking every position": start/computer-to-c/editing/31-final-proof.md
+              - "Plan a move in a three-row array": start/computer-to-c/editing/32-print-order.md
+              - "Convert a displayed row to an array index": start/computer-to-c/editing/33-page-number.md
+              - "Exchange two complete records": start/computer-to-c/editing/34-swap-pages.md
+              - "Shift rows to make room at the front": start/computer-to-c/editing/35-move-cover.md
+              - "Shift overlapping rows with memmove": start/computer-to-c/editing/36-move-back.md
+              - "Move a chosen row in either direction": start/computer-to-c/editing/37-place-photo.md
+              - "Check all nine moves in a three-row array": start/computer-to-c/editing/38-page-cases.md
+              - "Save the reordered scores and check the file": start/computer-to-c/editing/39-visitor-proof.md
+              - "Growing arrays and finding function calls in C": start/computer-to-c/growing/index.md
+              - "Prepare a folder for the C array exercises": start/computer-to-c/growing/00-files.md
+              - "Check whether an array is full": start/computer-to-c/growing/01-four-places.md
+              - "Write the last available element": start/computer-to-c/growing/02-last-place.md
+              - "Check for a repeated position": start/computer-to-c/growing/03-same-number.md
+              - "Validate a new position and score": start/computer-to-c/growing/04-accept-photo.md
+              - "Keep a proposed result separate": start/computer-to-c/growing/05-loose-print.md
+              - "Copy the records into a larger array": start/computer-to-c/growing/06-larger-proof.md
+              - "Request space while the program runs": start/computer-to-c/growing/07-request-space.md
+              - "Check the number of bytes before multiplying": start/computer-to-c/growing/08-measure-room.md
+              - "Resize an allocated array": start/computer-to-c/growing/09-resize-copy.md
+              - "Plan the next capacity": start/computer-to-c/growing/10-plan-space.md
+              - "Reserve space without adding a score": start/computer-to-c/growing/11-reserve-only.md
+              - "Add a fifth score to the list": start/computer-to-c/growing/12-add-fifth.md
+              - "Insert a record between two rows": start/computer-to-c/growing/13-insert-before.md
+              - "Find the same position after a change": start/computer-to-c/growing/14-borrow-again.md
+              - "Try a request outside the permitted range": start/computer-to-c/growing/15-refuse-space.md
+              - "Check the contents after a refusal": start/computer-to-c/growing/16-unchanged-book.md
+              - "Add a result from the keyboard": start/computer-to-c/growing/17-ask-photo.md
+              - "Read five scores from a CSV file": start/computer-to-c/growing/18-read-five.md
+              - "Keep the open list when a file fails": start/computer-to-c/growing/19-keep-open.md
+              - "Write a sixth result to a new file": start/computer-to-c/growing/20-save-six.md
+              - "Compare two lists after reading them back": start/computer-to-c/growing/21-proof-values.md
+              - "Give a draft its own array": start/computer-to-c/growing/22-independent-draft.md
+              - "Accept two additions together": start/computer-to-c/growing/23-two-arrivals.md
+              - "Calculate the mean from the current count": start/computer-to-c/growing/24-handover-guide.md
+              - "Can the array take one more result?": start/computer-to-c/growing/25-compare-space.md
+              - "Plan a removal before moving the records": start/computer-to-c/growing/26-short-proof.md
+              - "Shorten the active part of the list": start/computer-to-c/growing/27-shorter-list.md
+              - "Close a gap in the middle of an array": start/computer-to-c/growing/28-close-gap.md
+              - "Find a position before taking out a row": start/computer-to-c/growing/29-select-picture.md
+              - "Reuse space after a removal": start/computer-to-c/growing/30-space-for-ramp.md
+              - "Restore a removed row at its earlier index": start/computer-to-c/growing/31-put-it-back.md
+              - "Check every removal position": start/computer-to-c/growing/32-check-positions.md
+              - "Identify the three calls in the average program": start/computer-to-c/growing/33-reception.md
+              - "Compare two C function names": start/computer-to-c/growing/34-compare-captions.md
+              - "Give each call its own number": start/computer-to-c/growing/35-page-slips.md
+              - "Insert names into a sorted array": start/computer-to-c/growing/36-file-the-slips.md
+              - "Give equal names a predictable order": start/computer-to-c/growing/37-two-lifts.md
+              - "Rebuild the index after a source change": start/computer-to-c/growing/38-refresh-slips.md
+              - "Read the source order beside its index": start/computer-to-c/growing/39-desk-index.md
+              - "Decide whether you need one call or every call": start/computer-to-c/growing/40-find-captions.md
+              - "Find every call with the same name": start/computer-to-c/growing/41-every-lift.md
+              - "Find repeated names in adjacent rows": start/computer-to-c/growing/42-neighbouring-slips.md
+              - "Count each distinct name once": start/computer-to-c/growing/43-caption-groups.md
+              - "Ask bsearch for one matching call": start/computer-to-c/growing/44-one-answer.md
               - "Find the first possible match": start/computer-to-c/growing/45-left-edge.md
-              - "Return every matching page": start/computer-to-c/growing/46-both-edges.md
-              - "Check the answer against the original guide": start/computer-to-c/growing/47-check-captions.md
-              - "Finding photographs by caption in C": start/computer-to-c/lookup/index.md
-              - "Prepare your search desk": start/computer-to-c/lookup/00-files.md
-              - "Where would the missing caption go?": start/computer-to-c/lookup/01-missing-position.md
-              - "Search empty, single and identical lists": start/computer-to-c/lookup/02-empty-guide.md
-              - "Does a capital letter change a match?": start/computer-to-c/lookup/03-capital-letter.md
-              - "Give the request and caption the same key": start/computer-to-c/lookup/04-same-key.md
-              - "Sort the keys before searching": start/computer-to-c/lookup/05-sort-the-keys.md
-              - "Find all three photographs in a longer guide": start/computer-to-c/lookup/06-desk-matches.md
-              - "List all the repeated headings": start/computer-to-c/lookup/07-desk-repeats.md
-              - "Find titles that begin with a word": start/computer-to-c/lookup/08-desk-prefix.md
-              - "Look for letters anywhere in a title": start/computer-to-c/lookup/09-part-of-caption.md
-              - "Read one complete request from the keyboard": start/computer-to-c/lookup/10-read-caption.md
-              - "Recover from a mistyped caption": start/computer-to-c/lookup/11-try-another.md
-              - "Build a search desk for the visitor guide": start/computer-to-c/lookup/12-reception-search.md
-              - "How many slips are between two marks?": start/computer-to-c/lookup/13-count-results.md
-              - "Did the photographs change?": start/computer-to-c/lookup/14-compare-editions.md
-              - "Compare the two editions side by side": start/computer-to-c/lookup/15-count-editions.md
-              - "Find a photograph after its caption changes": start/computer-to-c/lookup/16-follow-the-id.md
-              - "Compare picture numbers in the same order": start/computer-to-c/lookup/17-order-the-ids.md
-              - "Walk through two ordered lists": start/computer-to-c/lookup/18-compare-piles.md
-              - "Look up the same picture after a reload": start/computer-to-c/lookup/19-change-edition.md
-              - "Keep the current guide when a replacement fails": start/computer-to-c/lookup/20-keep-working-guide.md
-              - "Check a print proof": start/computer-to-c/lookup/21-print-check.md
-              - "Read the reason and line number": start/computer-to-c/lookup/22-read-the-refusal.md
-              - "Find both lines with the same ID": start/computer-to-c/lookup/23-remember-a-line.md
-              - "Check a correction against the original prints": start/computer-to-c/lookup/24-check-the-labels.md
-              - "Sort picture numbers without losing the pages": start/computer-to-c/lookup/25-keep-id-and-page.md
-              - "Match pages in the old and new guides": start/computer-to-c/lookup/26-pair-the-pages.md
-              - "Compare a heading from the command line": start/computer-to-c/lookup/27-answer-the-printer.md
-              - "Make an index for the back of the guide": start/computer-to-c/lookup/28-printed-index.md
-              - "Choose the printed spelling of a heading": start/computer-to-c/lookup/29-choose-a-heading.md
-              - "Print a comma between page numbers": start/computer-to-c/lookup/30-print-the-gaps.md
-              - "Turn consecutive pages into a range": start/computer-to-c/lookup/31-consecutive-pages.md
-              - "Save a new copy of the index": start/computer-to-c/lookup/32-save-an-index.md
-              - "Check every line of the saved index": start/computer-to-c/lookup/33-check-an-index.md
-              - "Finding bookmarked photographs in C": start/computer-to-c/bookmarks/index.md
-              - "Set up the photograph guides": start/computer-to-c/bookmarks/00-files.md
-              - "Check the photograph on a bookmarked page": start/computer-to-c/bookmarks/01-wrong-bookmark.md
-              - "Check a page before using it": start/computer-to-c/bookmarks/02-page-before-index.md
-              - "Save the details while the book is open": start/computer-to-c/bookmarks/03-read-a-mark.md
-              - "Find the saved number in a new guide": start/computer-to-c/bookmarks/04-find-the-print.md
-              - "Give the reader the correct page": start/computer-to-c/bookmarks/05-return-a-page.md
-              - "Check the page and the caption separately": start/computer-to-c/bookmarks/06-read-the-changes.md
-              - "Tell an absent photo from an unreadable guide": start/computer-to-c/bookmarks/07-missing-print.md
-              - "Keep the guide name with the bookmark": start/computer-to-c/bookmarks/08-which-guide.md
-              - "Read the whole number on a bookmark": start/computer-to-c/bookmarks/09-whole-number.md
-              - "Ask for a photograph at the keyboard": start/computer-to-c/bookmarks/10-ask-for-photo.md
-              - "Read a list of bookmarks in the order saved": start/computer-to-c/bookmarks/11-saved-order.md
-              - "Move a bookmark using the old guide": start/computer-to-c/bookmarks/12-move-a-bookmark.md
-              - "Save a place and come back to it": start/computer-to-c/bookmarks/13-saved-files.md
-              - "Save a bookmark before closing the program": start/computer-to-c/bookmarks/14-save-one-mark.md
-              - "Read the two saved lines": start/computer-to-c/bookmarks/15-read-one-mark.md
+              - "Return the whole range of matches": start/computer-to-c/growing/46-both-edges.md
+              - "Check a binary search against a direct scan": start/computer-to-c/growing/47-check-captions.md
+              - "Searching function names and C keywords": start/computer-to-c/lookup/index.md
+              - "Prepare the files for the lookup exercises": start/computer-to-c/lookup/00-files.md
+              - "Find where a missing name belongs": start/computer-to-c/lookup/01-missing-position.md
+              - "Check empty and single-element searches": start/computer-to-c/lookup/02-empty-guide.md
+              - "Compare uppercase and lowercase letters": start/computer-to-c/lookup/03-capital-letter.md
+              - "Make a separate lowercase search key": start/computer-to-c/lookup/04-same-key.md
+              - "Sort names using the comparison key": start/computer-to-c/lookup/05-sort-the-keys.md
+              - "Look up one standard I/O function": start/computer-to-c/lookup/06-desk-matches.md
+              - "Count names and calls separately": start/computer-to-c/lookup/07-desk-repeats.md
+              - "Find names that begin with the same letters": start/computer-to-c/lookup/08-desk-prefix.md
+              - "Find text anywhere in a function name": start/computer-to-c/lookup/09-part-of-caption.md
+              - "Read one search term from the keyboard": start/computer-to-c/lookup/10-read-caption.md
+              - "Ask again after an unsuccessful search": start/computer-to-c/lookup/11-try-another.md
+              - "Compare three ways to look up a name": start/computer-to-c/lookup/12-reception-search.md
+              - "Count the elements between two search boundaries": start/computer-to-c/lookup/13-count-results.md
+              - "Identify keywords before comparing two editions": start/computer-to-c/lookup/14-compare-editions.md
+              - "Compare the C99 and C11 keyword lists": start/computer-to-c/lookup/15-count-editions.md
+              - "Look up the same keyword in two editions": start/computer-to-c/lookup/16-follow-the-id.md
+              - "Check that every keyword is in order": start/computer-to-c/lookup/17-order-the-ids.md
+              - "Identify the seven C11 additions": start/computer-to-c/lookup/18-compare-piles.md
+              - "Choose a keyword at the command line": start/computer-to-c/lookup/19-change-edition.md
+              - "Keep the complete list after a short read": start/computer-to-c/lookup/20-keep-working-guide.md
+              - "Check the seven additions before using a file": start/computer-to-c/lookup/21-print-check.md
+              - "Report the first incorrect line": start/computer-to-c/lookup/22-read-the-refusal.md
+              - "Report both occurrences of a repeated word": start/computer-to-c/lookup/23-remember-a-line.md
+              - "Check a correction against the reference list": start/computer-to-c/lookup/24-check-the-labels.md
+              - "Keep the line number when sorting words": start/computer-to-c/lookup/25-keep-id-and-page.md
+              - "Compare line numbers in two files": start/computer-to-c/lookup/26-pair-the-pages.md
+              - "Choose a file and keyword when running the program": start/computer-to-c/lookup/27-answer-the-printer.md
+              - "Mark the keywords in the three-number average": start/computer-to-c/lookup/28-printed-index.md
+              - "Mark the keywords in the average program": start/computer-to-c/lookup/29-choose-a-heading.md
+              - "Group the lines for each keyword": start/computer-to-c/lookup/30-print-the-gaps.md
+              - "Combine consecutive line numbers": start/computer-to-c/lookup/31-consecutive-pages.md
+              - "Write the keyword index to a new file": start/computer-to-c/lookup/32-save-an-index.md
+              - "Compare the saved index with the expected lines": start/computer-to-c/lookup/33-check-an-index.md
+              - "Finding your place in a C program": start/computer-to-c/bookmarks/index.md
+              - "Set up a folder for the source bookmark exercises": start/computer-to-c/bookmarks/00-files.md
+              - "Find the division after inserting a blank line": start/computer-to-c/bookmarks/01-wrong-bookmark.md
+              - "Convert a line number to an array index": start/computer-to-c/bookmarks/02-page-before-index.md
+              - "Copy the text before reading another file": start/computer-to-c/bookmarks/03-read-a-mark.md
+              - "Find the saved statement in a revised program": start/computer-to-c/bookmarks/04-find-the-print.md
+              - "Display the line you actually found": start/computer-to-c/bookmarks/05-return-a-page.md
+              - "Handle two identical statements": start/computer-to-c/bookmarks/06-read-the-changes.md
+              - "Distinguish a missing statement from a file error": start/computer-to-c/bookmarks/07-missing-print.md
+              - "Keep the source name with the statement": start/computer-to-c/bookmarks/08-which-guide.md
+              - "Read a complete decimal line number": start/computer-to-c/bookmarks/09-whole-number.md
+              - "Choose a source line at the keyboard": start/computer-to-c/bookmarks/10-ask-for-photo.md
+              - "Read selected lines in a specified order": start/computer-to-c/bookmarks/11-saved-order.md
+              - "Move a bookmark between two versions": start/computer-to-c/bookmarks/12-move-a-bookmark.md
+              - "Read the two fields of a saved bookmark": start/computer-to-c/bookmarks/13-saved-files.md
+              - "Save a source bookmark as two lines": start/computer-to-c/bookmarks/14-save-one-mark.md
+              - "Read the saved label and text": start/computer-to-c/bookmarks/15-read-one-mark.md
               - "Check for an unexpected third line": start/computer-to-c/bookmarks/16-one-more-read.md
-              - "Protect a bookmark while checking a new one": start/computer-to-c/bookmarks/17-validate-the-note.md
-              - "Open the right page after a restart": start/computer-to-c/bookmarks/18-reopen-photo.md
-              - "Check the reply and the number left behind": start/computer-to-c/bookmarks/19-check-replies.md
-              - "Read a route in visiting order": start/computer-to-c/bookmarks/20-read-the-walk.md
-              - "Find the line that needs attention": start/computer-to-c/bookmarks/21-locate-a-bad-stop.md
-              - "Allow the last place in an array": start/computer-to-c/bookmarks/22-eight-stops.md
-              - "Keep the whole walk when a change fails": start/computer-to-c/bookmarks/23-keep-the-walk.md
-              - "Print the walk for two editions": start/computer-to-c/bookmarks/24-print-the-itinerary.md
-              - "Save the return walk and read it back": start/computer-to-c/bookmarks/25-save-the-return.md
-              - "Make a viewer for the photographs in the guide": start/computer-to-c/bookmarks/26-viewer-files.md
-              - "Go back to the last photograph you saw": start/computer-to-c/bookmarks/27-last-view.md
-              - "Tell an empty history from the first visit": start/computer-to-c/bookmarks/28-empty-view.md
-              - "Decide when to offer Back and Forward": start/computer-to-c/bookmarks/29-edge-buttons.md
-              - "Recognise a second visit to the same picture": start/computer-to-c/bookmarks/30-same-again.md
-              - "Make a new choice after going back": start/computer-to-c/bookmarks/31-new-direction.md
-              - "Keep the four most recent visits": start/computer-to-c/bookmarks/32-recent-four.md
-              - "Give a second viewer its own history": start/computer-to-c/bookmarks/33-second-desk.md
-              - "Turn a typed request into a visit": start/computer-to-c/bookmarks/34-open-a-visit.md
-              - "Keep Forward available after a failed search": start/computer-to-c/bookmarks/35-protect-forward.md
-              - "Reopen a saved bookmark in the viewer": start/computer-to-c/bookmarks/36-resume-the-strip.md
-              - "Replay a saved walk one visit at a time": start/computer-to-c/bookmarks/37-replay-the-walk.md
-              - "Build a small photograph viewer for the terminal": start/computer-to-c/bookmarks/38-photo-console.md
-              - "Give the viewer a Save button": start/computer-to-c/bookmarks/39-desk-files.md
-              - "Choose the photograph to save": start/computer-to-c/bookmarks/40-which-visit.md
-              - "Save the current photograph once": start/computer-to-c/bookmarks/41-keep-the-door.md
-              - "Check a saved request before moving": start/computer-to-c/bookmarks/42-reopen-at-reception.md
-              - "Save a photograph and return in a new session": start/computer-to-c/bookmarks/43-bookmark-viewer.md
-              - "Managing named bookmarks in C": start/computer-to-c/named-marks/index.md
-              - "Set up the bookmark examples": start/computer-to-c/named-marks/00-files.md
-              - "Give two bookmarks different names": start/computer-to-c/named-marks/01-two-names.md
-              - "List the occupied places in order": start/computer-to-c/named-marks/02-read-the-list.md
-              - "Compare the whole bookmark name": start/computer-to-c/named-marks/03-match-a-name.md
-              - "Handle a name that nobody saved": start/computer-to-c/named-marks/04-missing-name.md
-              - "Copy a label before typing another one": start/computer-to-c/named-marks/05-keep-a-copy.md
-              - "Leave space for the end of a name": start/computer-to-c/named-marks/06-name-space.md
-              - "Check spaces and letters in a name": start/computer-to-c/named-marks/07-name-rules.md
-              - "Put a new name in the next free place": start/computer-to-c/named-marks/08-add-a-card.md
-              - "Keep an existing name when another request arrives": start/computer-to-c/named-marks/09-same-name.md
-              - "Find all names for one photograph": start/computer-to-c/named-marks/10-one-photo.md
-              - "Check the limit before adding a card": start/computer-to-c/named-marks/11-full-shelf.md
-              - "Open a named photograph in the current guide": start/computer-to-c/named-marks/12-find-by-label.md
-              - "Rename one bookmark in place": start/computer-to-c/named-marks/13-new-label.md
-              - "Distinguish an unchanged name from a clash": start/computer-to-c/named-marks/14-rename-decisions.md
-              - "Point one name at another photograph": start/computer-to-c/named-marks/15-move-one-mark.md
-              - "Close a gap without losing the order": start/computer-to-c/named-marks/16-close-the-gap.md
-              - "Find the name again after an edit": start/computer-to-c/named-marks/17-look-again.md
-              - "Keep one previous list for Undo": start/computer-to-c/named-marks/18-undo-one-edit.md
+              - "Keep the earlier mark when a read fails": start/computer-to-c/bookmarks/17-validate-the-note.md
+              - "Open one saved statement in two versions": start/computer-to-c/bookmarks/18-reopen-photo.md
+              - "Check the reply and the destination": start/computer-to-c/bookmarks/19-check-replies.md
+              - "Read the two exits from the average program": start/computer-to-c/bookmarks/20-read-the-walk.md
+              - "Report the row with the invalid request": start/computer-to-c/bookmarks/21-locate-a-bad-stop.md
+              - "Use the last place in a request array": start/computer-to-c/bookmarks/22-eight-stops.md
+              - "Keep all earlier requests after a bad row": start/computer-to-c/bookmarks/23-keep-the-walk.md
+              - "Match several statements after one edit": start/computer-to-c/bookmarks/24-print-the-itinerary.md
+              - "Save and reopen a reversed sequence": start/computer-to-c/bookmarks/25-save-the-return.md
+              - "Plan Back and Forward on paper": start/computer-to-c/bookmarks/26-viewer-files.md
+              - "Go back to the previous source line": start/computer-to-c/bookmarks/27-last-view.md
+              - "Recognise an empty history": start/computer-to-c/bookmarks/28-empty-view.md
+              - "Decide when Back and Forward are available": start/computer-to-c/bookmarks/29-edge-buttons.md
+              - "Avoid an immediate duplicate in the history": start/computer-to-c/bookmarks/30-same-again.md
+              - "Choose a new line after going back": start/computer-to-c/bookmarks/31-new-direction.md
+              - "Keep the four most recent selections": start/computer-to-c/bookmarks/32-recent-four.md
+              - "Keep separate histories for two versions": start/computer-to-c/bookmarks/33-second-desk.md
+              - "Jump to a line typed at the terminal": start/computer-to-c/bookmarks/34-open-a-visit.md
+              - "Keep Forward after a refused jump": start/computer-to-c/bookmarks/35-protect-forward.md
+              - "Start a new history at a saved statement": start/computer-to-c/bookmarks/36-resume-the-strip.md
+              - "Replay a list of selections": start/computer-to-c/bookmarks/37-replay-the-walk.md
+              - "Navigate the source from a terminal": start/computer-to-c/bookmarks/38-photo-console.md
+              - "Decide what to save when you close the program": start/computer-to-c/bookmarks/39-desk-files.md
+              - "Save the current selection after Back": start/computer-to-c/bookmarks/40-which-visit.md
+              - "Check that a second save leaves the first file intact": start/computer-to-c/bookmarks/41-keep-the-door.md
+              - "Leave the cursor alone if a saved statement is absent": start/computer-to-c/bookmarks/42-reopen-at-reception.md
+              - "Save a line and reopen it in a new run": start/computer-to-c/bookmarks/43-bookmark-viewer.md
+              - "Finding C statements by name": start/computer-to-c/named-marks/index.md
+              - "Prepare the C files for named bookmarks": start/computer-to-c/named-marks/00-files.md
+              - "Give two statements a name and a line number": start/computer-to-c/named-marks/01-two-names.md
+              - "List the entries you have filled": start/computer-to-c/named-marks/02-read-the-list.md
+              - "Compare the full spelling of a name": start/computer-to-c/named-marks/03-match-a-name.md
+              - "Distinguish a missing name from the first entry": start/computer-to-c/named-marks/04-missing-name.md
+              - "Keep a name when the input changes": start/computer-to-c/named-marks/05-keep-a-copy.md
+              - "Allow room for the string terminator": start/computer-to-c/named-marks/06-name-space.md
+              - "Check the spelling before saving a name": start/computer-to-c/named-marks/07-name-rules.md
+              - "Put a new name in the first free position": start/computer-to-c/named-marks/08-add-a-card.md
+              - "Refuse a second line for an existing name": start/computer-to-c/named-marks/09-same-name.md
+              - "Find every name for a line": start/computer-to-c/named-marks/10-one-photo.md
+              - "Check capacity before adding another entry": start/computer-to-c/named-marks/11-full-shelf.md
+              - "Open a source statement by its name": start/computer-to-c/named-marks/12-find-by-label.md
+              - "Rename a bookmark without moving it": start/computer-to-c/named-marks/13-new-label.md
+              - "Tell a repeated request from a name conflict": start/computer-to-c/named-marks/14-rename-decisions.md
+              - "Change the line a name opens": start/computer-to-c/named-marks/15-move-one-mark.md
+              - "Close the gap after removing a name": start/computer-to-c/named-marks/16-close-the-gap.md
+              - "Look up the name again after a removal": start/computer-to-c/named-marks/17-look-again.md
+              - "Undo one change to an array of structures": start/computer-to-c/named-marks/18-undo-one-edit.md
               - "Read a complete name at the keyboard": start/computer-to-c/named-marks/19-type-a-name.md
-              - "Separate a name from a number": start/computer-to-c/named-marks/20-find-an-equals.md
-              - "Accept a complete name and number together": start/computer-to-c/named-marks/21-type-one-card.md
-              - "Save the current visit under a typed name": start/computer-to-c/named-marks/22-name-the-view.md
-              - "Reopen a label and return to the previous picture": start/computer-to-c/named-marks/23-ask-by-name.md
-              - "List the names before asking for one": start/computer-to-c/named-marks/24-two-requests.md
-              - "Read the collection name before the first card": start/computer-to-c/named-marks/25-read-the-header.md
-              - "Report the first card that needs attention": start/computer-to-c/named-marks/26-problem-line.md
-              - "Keep the working list when a file fails": start/computer-to-c/named-marks/27-keep-my-list.md
-              - "Check the longest bookmark line": start/computer-to-c/named-marks/28-longest-line.md
-              - "Create a new bookmark file": start/computer-to-c/named-marks/29-write-a-list.md
-              - "Check every saved name and number": start/computer-to-c/named-marks/30-read-it-back.md
-              - "Tell an empty list from an unreadable one": start/computer-to-c/named-marks/31-blank-list.md
-              - "Check all the names against a shorter guide": start/computer-to-c/named-marks/32-check-the-edition.md
-              - "Separate a name from a command": start/computer-to-c/named-marks/33-open-by-prefix.md
-              - "Put a name on the current picture": start/computer-to-c/named-marks/34-name-on-screen.md
-              - "Browse, name and reopen photos at the keyboard": start/computer-to-c/named-marks/35-desk-requests.md
-              - "Save a list and use it in a second session": start/computer-to-c/named-marks/36-named-viewer.md
-              - "Compare two bookmarks before combining lists": start/computer-to-c/named-marks/37-compare-a-pair.md
-              - "Combine lists that share a bookmark": start/computer-to-c/named-marks/38-combine-two-lists.md
-              - "Keep both lists when the last name clashes": start/computer-to-c/named-marks/39-stop-at-a-clash.md
-              - "Save the combined list and read it back": start/computer-to-c/named-marks/40-third-copy.md
-              - "Finding bookmarks by part of a name in C": start/computer-to-c/partial-names/index.md
-              - "Set up the partial name search examples": start/computer-to-c/partial-names/00-files.md
-              - "Find a bookmark from the first few letters": start/computer-to-c/partial-names/01-remember-east.md
-              - "Let the search word set the length": start/computer-to-c/partial-names/02-use-typed-length.md
-              - "Recognise the end of a shorter name": start/computer-to-c/partial-names/03-shorter-label.md
-              - "Handle an empty search deliberately": start/computer-to-c/partial-names/04-nothing-typed.md
-              - "Continue after the first match": start/computer-to-c/partial-names/05-keep-looking.md
-              - "Use the result number to find the original card": start/computer-to-c/partial-names/06-which-card.md
-              - "Find a piece of text anywhere in a label": start/computer-to-c/partial-names/07-lift-anywhere.md
-              - "Locate the start of the match": start/computer-to-c/partial-names/08-where-it-starts.md
-              - "Print only the letters that matched": start/computer-to-c/partial-names/09-print-the-hit.md
-              - "Mark the match without changing the name": start/computer-to-c/partial-names/10-frame-the-match.md
-              - "Look for a whole word in a label": start/computer-to-c/partial-names/11-little-word.md
-              - "Count matching names separately from occurrences": start/computer-to-c/partial-names/12-one-row-per-name.md
-              - "Make a lowercase copy of the search text": start/computer-to-c/partial-names/13-cases-on-paper.md
-              - "Keep a gap between words": start/computer-to-c/partial-names/14-space-pending.md
-              - "Check the request before searching": start/computer-to-c/partial-names/15-search-spelling.md
-              - "Read the original list and find the matches": start/computer-to-c/partial-names/16-saved-starts.md
-              - "Choose a start, a fragment or a word": start/computer-to-c/partial-names/17-three-modes.md
-              - "Separate matching names from distinct photos": start/computer-to-c/partial-names/18-two-labels-one-photo.md
-              - "Read a new search at the keyboard": start/computer-to-c/partial-names/19-ask-the-list.md
-              - "Read a choice as a complete number": start/computer-to-c/partial-names/20-choose-a-line.md
-              - "Turn a choice into a name and number": start/computer-to-c/partial-names/21-read-my-choice.md
-              - "Find the same pair after the list moves": start/computer-to-c/partial-names/22-card-moved.md
-              - "Detect a changed name or photograph": start/computer-to-c/partial-names/23-different-pair.md
-              - "Open the chosen photo in the guide": start/computer-to-c/partial-names/24-open-the-answer.md
-              - "Keep your place when an edition omits the photo": start/computer-to-c/partial-names/25-missing-from-pocket.md
-              - "Keep searches out of the visit history": start/computer-to-c/partial-names/26-search-and-back.md
-              - "Clear old choices when a new request fails": start/computer-to-c/partial-names/27-clear-old-answers.md
-              - "Refine a search and broaden it again": start/computer-to-c/partial-names/28-one-more-letter.md
-              - "Find the beginning shared by every result": start/computer-to-c/partial-names/29-finish-the-start.md
-              - "Sort the results and keep the guide in its original order": start/computer-to-c/partial-names/30-sort-the-menu.md
-              - "Put a complete match first": start/computer-to-c/partial-names/31-exact-on-top.md
-              - "Keep results available in the current edition": start/computer-to-c/partial-names/32-only-this-guide.md
-              - "Check a short list before opening a photo": start/computer-to-c/partial-names/33-one-candidate.md
-              - "Read the first character of a request": start/computer-to-c/partial-names/34-request-mark.md
-              - "Keep a row number separate from a photo number": start/computer-to-c/partial-names/35-number-or-row.md
-              - "Recover after a long line of input": start/computer-to-c/partial-names/36-unfinished-line.md
-              - "Turn a sheet of predictions into a C check": start/computer-to-c/partial-names/37-count-the-replies.md
-              - "Check the photo and the highlight after sorting": start/computer-to-c/partial-names/38-verify-highlights.md
-              - "Keep two readers’ search results separate": start/computer-to-c/partial-names/39-two-readers.md
-              - "Use the photo viewer from the keyboard": start/computer-to-c/partial-names/40-search-the-guide.md
-              - "Finding two words on one bookmark in C": start/computer-to-c/two-words/index.md
-              - "Set up the two-word examples": start/computer-to-c/two-words/00-files.md
-              - "Look for two clues in the same name": start/computer-to-c/two-words/01-word-order.md
-              - "Tell a complete word from part of a word": start/computer-to-c/two-words/02-sign-or-design.md
-              - "Compare the names on two short lists": start/computer-to-c/two-words/03-one-label.md
-              - "Split a writable copy at a space": start/computer-to-c/two-words/04-split-a-copy.md
-              - "Accept two different words": start/computer-to-c/two-words/05-two-different-words.md
-              - "Keep the first clue with its position": start/computer-to-c/two-words/06-first-word-box.md
-              - "Check the name even when the numbers agree": start/computer-to-c/two-words/07-same-photo-trap.md
-              - "Search for two words and open a page": start/computer-to-c/two-words/08-find-the-sign.md
-              - "Finding photographs by date in C": start/computer-to-c/photo-dates/index.md
-              - "Set up the photograph date examples": start/computer-to-c/photo-dates/00-files.md
-              - "Read a date on a photograph": start/computer-to-c/photo-dates/01-envelope-date.md
-              - "Keep a photo number with its date": start/computer-to-c/photo-dates/02-photo-fields.md
-              - "Print a month and a day in two places": start/computer-to-c/photo-dates/03-date-width.md
-              - "Compare dates written as text": start/computer-to-c/photo-dates/04-october-first.md
-              - "Look up the last day of a month": start/computer-to-c/photo-dates/05-last-day.md
-              - "Decide whether February has an extra day": start/computer-to-c/photo-dates/06-leap-day.md
-              - "Check the outline of a date": start/computer-to-c/photo-dates/07-ten-characters.md
-              - "Read a small decimal field": start/computer-to-c/photo-dates/08-read-the-digits.md
-              - "Keep the last date until a correction is valid": start/computer-to-c/photo-dates/09-keep-the-good-date.md
-              - "Check the boundaries of a calendar": start/computer-to-c/photo-dates/10-calendar-cases.md
-              - "Compare the year, month and day in order": start/computer-to-c/photo-dates/11-which-print-first.md
-              - "Separate the photo number from its date": start/computer-to-c/photo-dates/12-separate-the-number.md
-              - "Tell a repeated number from a shared date": start/computer-to-c/photo-dates/13-one-note-per-print.md
-              - "Load a page of photo dates": start/computer-to-c/photo-dates/14-read-the-insert.md
-              - "Find a bad line without losing the current list": start/computer-to-c/photo-dates/15-refuse-the-copy.md
-              - "Look up the date of each picture with a shared caption": start/computer-to-c/photo-dates/16-dates-beside-names.md
-              - "List photographs that still need dates": start/computer-to-c/photo-dates/17-dates-missing.md
-              - "Find a date note that has no page": start/computer-to-c/photo-dates/18-no-such-page.md
-              - "Find every picture from one day": start/computer-to-c/photo-dates/19-one-visit.md
-              - "Include both ends of a date range": start/computer-to-c/photo-dates/20-include-both-days.md
-              - "Return every picture on the latest date": start/computer-to-c/photo-dates/21-latest-visit.md
-              - "Put a copy of the notes in date order": start/computer-to-c/photo-dates/22-date-order-copy.md
-              - "Ask for a date at the keyboard": start/computer-to-c/photo-dates/23-ask-for-a-day.md
-              - "Open the right guide pages from a date": start/computer-to-c/photo-dates/24-visit-viewer.md
-              - "Look up two dated prints without losing the first": start/computer-to-c/photo-dates/25-compare-prints.md
-              - "Count day changes between two dates": start/computer-to-c/photo-dates/26-count-midnights.md
-              - "Give each day a number within the year": start/computer-to-c/photo-dates/27-days-since-january.md
-              - "Compare dates in different years": start/computer-to-c/photo-dates/28-across-new-year.md
-              - "Check a calendar calculation against known gaps": start/computer-to-c/photo-dates/29-check-the-gap.md
-              - "Count dated photographs for a caption": start/computer-to-c/photo-dates/30-choose-a-pair.md
-              - "Check the numbers, pages and dates together": start/computer-to-c/photo-dates/31-proof-the-pair.md
-              - "Prepare a two-picture comparison from the keyboard": start/computer-to-c/photo-dates/32-entrance-proof.md
-              - "Reading the camera clock in C": start/computer-to-c/camera-clock/index.md
-              - "Set up the camera clock examples": start/computer-to-c/camera-clock/00-files.md
-              - "Read a 24-hour clock": start/computer-to-c/camera-clock/01-camera-label.md
+              - "Separate the name from the line number": start/computer-to-c/named-marks/20-find-an-equals.md
+              - "Check both parts of a request": start/computer-to-c/named-marks/21-type-one-card.md
+              - "Name the current source line": start/computer-to-c/named-marks/22-name-the-view.md
+              - "Open a name and go back to the input check": start/computer-to-c/named-marks/23-ask-by-name.md
+              - "List the names before asking for a choice": start/computer-to-c/named-marks/24-two-requests.md
+              - "Read the source name before using a list": start/computer-to-c/named-marks/25-read-the-header.md
+              - "Report the row with the invalid number": start/computer-to-c/named-marks/26-problem-line.md
+              - "Keep the working list after a failed read": start/computer-to-c/named-marks/27-keep-my-list.md
+              - "Size the input buffer for the longest row": start/computer-to-c/named-marks/28-longest-line.md
+              - "Write a list under a new filename": start/computer-to-c/named-marks/29-write-a-list.md
+              - "Reopen the list and compare every entry": start/computer-to-c/named-marks/30-read-it-back.md
+              - "Open a list with no entries": start/computer-to-c/named-marks/31-blank-list.md
+              - "Check the text in a shorter version": start/computer-to-c/named-marks/32-check-the-edition.md
+              - "Tell a command from a saved name": start/computer-to-c/named-marks/33-open-by-prefix.md
+              - "Show the names beside the selected statement": start/computer-to-c/named-marks/34-name-on-screen.md
+              - "Use a name in an interactive source viewer": start/computer-to-c/named-marks/35-desk-requests.md
+              - "Save two names and use them in a second run": start/computer-to-c/named-marks/36-named-viewer.md
+              - "Compare two name and number pairs": start/computer-to-c/named-marks/37-compare-a-pair.md
+              - "Combine two lists with a shared entry": start/computer-to-c/named-marks/38-combine-two-lists.md
+              - "Keep all three tables after a late conflict": start/computer-to-c/named-marks/39-stop-at-a-clash.md
+              - "Save the combined list and check the source statements": start/computer-to-c/named-marks/40-third-copy.md
+              - "Find a C statement by part of its name": start/computer-to-c/partial-names/index.md
+              - "Prepare the C files for partial name searches": start/computer-to-c/partial-names/00-files.md
+              - "Compare the first two letters of a name": start/computer-to-c/partial-names/01-remember-east.md
+              - "Measure the prefix with strlen": start/computer-to-c/partial-names/02-use-typed-length.md
+              - "Compare a short name with a longer request": start/computer-to-c/partial-names/03-shorter-label.md
+              - "Decide what an empty search should do": start/computer-to-c/partial-names/04-nothing-typed.md
+              - "Find every name with the same beginning": start/computer-to-c/partial-names/05-keep-looking.md
+              - "Number the matches in order": start/computer-to-c/partial-names/06-which-card.md
+              - "Find a fragment anywhere with strstr": start/computer-to-c/partial-names/07-lift-anywhere.md
+              - "Locate a match by its byte offset": start/computer-to-c/partial-names/08-where-it-starts.md
+              - "Print only the matching letters": start/computer-to-c/partial-names/09-print-the-hit.md
+              - "Put brackets around a match": start/computer-to-c/partial-names/10-frame-the-match.md
+              - "Find the next occurrence of a letter": start/computer-to-c/partial-names/11-little-word.md
+              - "Count names and occurrences separately": start/computer-to-c/partial-names/12-one-row-per-name.md
+              - "Make a lowercase copy of the request": start/computer-to-c/partial-names/13-cases-on-paper.md
+              - "Trim spaces only at the ends": start/computer-to-c/partial-names/14-space-pending.md
+              - "Validate a search term before using it": start/computer-to-c/partial-names/15-search-spelling.md
+              - "Find a prefix in a saved list": start/computer-to-c/partial-names/16-saved-starts.md
+              - "Compare three search modes": start/computer-to-c/partial-names/17-three-modes.md
+              - "Keep two names for the same line": start/computer-to-c/partial-names/18-two-labels-one-photo.md
+              - "Read a search term from the keyboard": start/computer-to-c/partial-names/19-ask-the-list.md
+              - "Check a row number before using it": start/computer-to-c/partial-names/20-choose-a-line.md
+              - "Read a complete decimal choice": start/computer-to-c/partial-names/21-read-my-choice.md
+              - "Follow a name after the table changes order": start/computer-to-c/partial-names/22-card-moved.md
+              - "Check whether the saved number changed": start/computer-to-c/partial-names/23-different-pair.md
+              - "Print the selected source statement": start/computer-to-c/partial-names/24-open-the-answer.md
+              - "Check that a source line is available": start/computer-to-c/partial-names/25-missing-from-pocket.md
+              - "Return to the previous source line": start/computer-to-c/partial-names/26-search-and-back.md
+              - "Replace old results on every search": start/computer-to-c/partial-names/27-clear-old-answers.md
+              - "Narrow a search one letter at a time": start/computer-to-c/partial-names/28-one-more-letter.md
+              - "Complete the part shared by every result": start/computer-to-c/partial-names/29-finish-the-start.md
+              - "Sort the menu without moving the saved rows": start/computer-to-c/partial-names/30-sort-the-menu.md
+              - "Move a whole-name match to the front": start/computer-to-c/partial-names/31-exact-on-top.md
+              - "Check the source filename before searching": start/computer-to-c/partial-names/32-only-this-guide.md
+              - "Open a line only for a unique match": start/computer-to-c/partial-names/33-one-candidate.md
+              - "Separate a search command from its text": start/computer-to-c/partial-names/34-request-mark.md
+              - "Distinguish a source line from a result row": start/computer-to-c/partial-names/35-number-or-row.md
+              - "Read the whole request after an overlong line": start/computer-to-c/partial-names/36-unfinished-line.md
+              - "Check the expected number of matches": start/computer-to-c/partial-names/37-count-the-replies.md
+              - "Check the position of a highlight": start/computer-to-c/partial-names/38-verify-highlights.md
+              - "Use the same search loop for a file and the keyboard": start/computer-to-c/partial-names/39-two-readers.md
+              - "Find and open a statement from the keyboard": start/computer-to-c/partial-names/40-search-the-guide.md
+              - "Find two words in a C print statement": start/computer-to-c/two-words/index.md
+              - "Prepare the files for a two-word search": start/computer-to-c/two-words/00-files.md
+              - "Compare a phrase with two separate words": start/computer-to-c/two-words/01-word-order.md
+              - "Tell a whole word from a fragment": start/computer-to-c/two-words/02-sign-or-design.md
+              - "Keep both searches on one line": start/computer-to-c/two-words/03-one-label.md
+              - "Read two parts of a request without changing it": start/computer-to-c/two-words/04-split-a-copy.md
+              - "Accept exactly two different words": start/computer-to-c/two-words/05-two-different-words.md
+              - "Leave space for the terminating zero": start/computer-to-c/two-words/06-first-word-box.md
+              - "Test complete words in each message": start/computer-to-c/two-words/07-same-photo-trap.md
+              - "Open a print statement using two words": start/computer-to-c/two-words/08-find-the-sign.md
+              - "Read and compare calendar dates in C": start/computer-to-c/photo-dates/index.md
+              - "Prepare the files for the calendar exercises": start/computer-to-c/photo-dates/00-files.md
+              - "Read the year, month and day": start/computer-to-c/photo-dates/01-envelope-date.md
+              - "Keep the three fields in one structure": start/computer-to-c/photo-dates/02-photo-fields.md
+              - "Print a date with leading zeros": start/computer-to-c/photo-dates/03-date-width.md
+              - "Compare two dates as text": start/computer-to-c/photo-dates/04-october-first.md
+              - "Check the last day of a month": start/computer-to-c/photo-dates/05-last-day.md
+              - "Work out the length of February": start/computer-to-c/photo-dates/06-leap-day.md
+              - "Check the layout before reading the digits": start/computer-to-c/photo-dates/07-ten-characters.md
+              - "Convert two digits to a number": start/computer-to-c/photo-dates/08-read-the-digits.md
+              - "Keep the last valid date": start/computer-to-c/photo-dates/09-keep-the-good-date.md
+              - "Check the date reader with six cases": start/computer-to-c/photo-dates/10-calendar-cases.md
+              - "Compare years before months and days": start/computer-to-c/photo-dates/11-which-print-first.md
+              - "Separate a date from its day number": start/computer-to-c/photo-dates/12-separate-the-number.md
+              - "Read a date and an expected day number": start/computer-to-c/photo-dates/13-one-note-per-print.md
+              - "Read four calendar records from a file": start/computer-to-c/photo-dates/14-read-the-insert.md
+              - "Reject a duplicate date without losing a valid list": start/computer-to-c/photo-dates/15-refuse-the-copy.md
+              - "Look up the expected value for a date": start/computer-to-c/photo-dates/16-dates-beside-names.md
+              - "Recognise a valid date missing from the list": start/computer-to-c/photo-dates/17-dates-missing.md
+              - "Report the row that stopped a file load": start/computer-to-c/photo-dates/18-no-such-page.md
+              - "Select every record in a year": start/computer-to-c/photo-dates/19-one-visit.md
+              - "Include the first and last dates of a range": start/computer-to-c/photo-dates/20-include-both-days.md
+              - "Find the latest date in one pass": start/computer-to-c/photo-dates/21-latest-visit.md
+              - "Sort a copy of the calendar records": start/computer-to-c/photo-dates/22-date-order-copy.md
+              - "Enter a complete date at the keyboard": start/computer-to-c/photo-dates/23-ask-for-a-day.md
+              - "Look up several dates in one run": start/computer-to-c/photo-dates/24-visit-viewer.md
+              - "Keep the year with the day number": start/computer-to-c/photo-dates/25-compare-prints.md
+              - "Count elapsed days and included dates": start/computer-to-c/photo-dates/26-count-midnights.md
+              - "Calculate the day of the year": start/computer-to-c/photo-dates/27-days-since-january.md
+              - "Count days across the end of a year": start/computer-to-c/photo-dates/28-across-new-year.md
+              - "Check the results in both directions": start/computer-to-c/photo-dates/29-check-the-gap.md
+              - "Supply the two dates on the command line": start/computer-to-c/photo-dates/30-choose-a-pair.md
+              - "Find a wrong day number in a valid file": start/computer-to-c/photo-dates/31-proof-the-pair.md
+              - "Verify a date file and compare two entries": start/computer-to-c/photo-dates/32-entrance-proof.md
+              - "Read a clock and measure elapsed minutes in C": start/computer-to-c/camera-clock/index.md
+              - "Prepare the C clock exercises": start/computer-to-c/camera-clock/00-files.md
+              - "Print hours and minutes in two columns": start/computer-to-c/camera-clock/01-camera-label.md
               - "Count minutes from midnight": start/computer-to-c/camera-clock/02-minute-scale.md
-              - "Recover hours and minutes with division and remainder": start/computer-to-c/camera-clock/03-clock-face.md
-              - "Check the writing before you read a time": start/computer-to-c/camera-clock/04-clock-writing.md
-              - "Correct a time at the keyboard": start/computer-to-c/camera-clock/05-clock-desk.md
-              - "Compare readings that have no seconds": start/computer-to-c/camera-clock/06-same-minute.md
-              - "Use the sign of a time difference": start/computer-to-c/camera-clock/07-signed-gap.md
-              - "Find every photograph in a time window": start/computer-to-c/camera-clock/08-clock-window.md
-              - "Read the dates on both sides of midnight": start/computer-to-c/camera-clock/09-midnight-print.md
-              - "Separate a written date from its time": start/computer-to-c/camera-clock/10-camera-slip.md
-              - "Accept both parts of a label together": start/computer-to-c/camera-clock/11-confirmed-slip.md
-              - "Check a file of camera readings in order": start/computer-to-c/camera-clock/12-night-shift.md
-              - "Comparing two cameras in C": start/computer-to-c/two-cameras/index.md
-              - "Set up the two camera examples": start/computer-to-c/two-cameras/00-files.md
-              - "Check both cameras against one clock": start/computer-to-c/two-cameras/01-clock-check.md
-              - "Compare corrected readings from two cameras": start/computer-to-c/two-cameras/02-second-camera.md
-              - "Carry a correction across midnight": start/computer-to-c/two-cameras/03-date-edge.md
-              - "Compare two checks of the same clock": start/computer-to-c/two-cameras/04-check-again.md
-              - "Read the camera letter before applying a correction": start/computer-to-c/two-cameras/05-whose-camera.md
-              - "Find every print nearest to a requested minute": start/computer-to-c/two-cameras/06-closest-print.md
-              - "Keep the original order when two readings tie": start/computer-to-c/two-cameras/07-tray-order.md
-              - "Prepare a print list from both cameras": start/computer-to-c/two-cameras/08-morning-proof.md
-              - "Saving a print report in C": start/computer-to-c/print-report/index.md
-              - "Set up a folder for the print reports": start/computer-to-c/print-report/00-files.md
-              - "Plan a line for the saved report": start/computer-to-c/print-report/01-proof-line.md
-              - "Check that a formatted line fits": start/computer-to-c/print-report/02-measure-line.md
-              - "Create a new file for one print": start/computer-to-c/print-report/03-single-proof.md
-              - "Check a saved line and the end of the file": start/computer-to-c/print-report/04-read-the-slip.md
-              - "Check the input before creating a file": start/computer-to-c/print-report/05-hold-the-tray.md
-              - "Write the ordered tray to a new report": start/computer-to-c/print-report/06-save-the-tray.md
-              - "Compare a report with the original labels": start/computer-to-c/print-report/07-inspect-the-copy.md
-              - "Save a new report and check it before handing it over": start/computer-to-c/print-report/08-verified-report.md
-              - "Matching photo numbers to captions in C": start/computer-to-c/match-photos/index.md
-              - "Set up the photo guide": start/computer-to-c/match-photos/00-files.md
-              - "Read the number on the back of a photograph": start/computer-to-c/match-photos/01-number-on-the-back.md
-              - "Keep a number and its caption in one structure": start/computer-to-c/match-photos/02-caption-card.md
-              - "Tell an array position from a photo number": start/computer-to-c/match-photos/03-four-caption-cards.md
-              - "Search the cards one at a time": start/computer-to-c/match-photos/04-find-one-print.md
-              - "Find every card with the same caption": start/computer-to-c/match-photos/05-both-entrances.md
-              - "Check that a photo number identifies one card": start/computer-to-c/match-photos/06-conflicting-cards.md
-              - "Return a pointer to the matching card": start/computer-to-c/match-photos/07-borrow-a-card.md
-              - "Find the caption in the existing photo album": start/computer-to-c/match-photos/08-album-caption.md
-              - "Open the caption guide from a file": start/computer-to-c/match-photos/09-read-the-guide.md
-              - "Check a photo number before looking it up": start/computer-to-c/match-photos/10-number-request.md
-              - "Look up a number from the keyboard": start/computer-to-c/match-photos/11-ask-for-a-print.md
-              - "Keep the page and caption together": start/computer-to-c/match-photos/12-keep-the-caption.md
-              - "Trace a print back to the original list": start/computer-to-c/match-photos/13-trace-the-print.md
-              - "Read a camera label and a photo number": start/computer-to-c/match-photos/14-read-one-sleeve.md
-              - "Keep the last complete reading": start/computer-to-c/match-photos/15-correct-a-sleeve.md
-              - "Detect a label that cannot identify one print": start/computer-to-c/match-photos/16-two-sleeves.md
-              - "Read the numbered sheet in its original order": start/computer-to-c/match-photos/17-original-sheet.md
-              - "Check each original label before taking its number": start/computer-to-c/match-photos/18-compare-the-label.md
-              - "Check that every requested print has a caption": start/computer-to-c/match-photos/19-check-the-set.md
-              - "Put the captions in meeting order": start/computer-to-c/match-photos/20-caption-the-report.md
-              - "Spot a mistake that passes every lookup": start/computer-to-c/match-photos/21-swapped-numbers.md
-              - "Compare the numbers with a separate note": start/computer-to-c/match-photos/22-check-the-backs.md
-              - "Compare the complete caption with approved wording": start/computer-to-c/match-photos/23-approved-wording.md
-              - "Check the complete set against the signed sheet": start/computer-to-c/match-photos/24-meeting-labels.md
-              - "Checking a print order in C": start/computer-to-c/photo-approvals/index.md
-              - "Prepare the printer’s files": start/computer-to-c/photo-approvals/00-files.md
-              - "Read the approved captions from a file": start/computer-to-c/photo-approvals/01-read-the-note.md
-              - "Compare two lists in order": start/computer-to-c/photo-approvals/02-compare-lists.md
-              - "Look up each approved number in the reply": start/computer-to-c/photo-approvals/03-check-the-words.md
-              - "Find photographs nobody requested": start/computer-to-c/photo-approvals/04-extra-prints.md
-              - "Return three counts from a function": start/computer-to-c/photo-approvals/05-approved-set.md
-              - "Keep the last readable sheet after a failed replacement": start/computer-to-c/photo-approvals/06-last-good-list.md
-              - "Save a new copy after the labels agree": start/computer-to-c/photo-approvals/07-export-captions.md
-              - "Read back the saved labels and compare every position": start/computer-to-c/photo-approvals/08-verify-export.md
-              - "Testing the caption checker in C": start/computer-to-c/caption-tests/index.md
-              - "Set up the caption tests": start/computer-to-c/caption-tests/00-files.md
-              - "Write a test for one decision": start/computer-to-c/caption-tests/01-one-decision.md
-              - "Check that a missing photograph causes a refusal": start/computer-to-c/caption-tests/02-a-good-refusal.md
-              - "Run a table of small test cases": start/computer-to-c/caption-tests/03-decision-cases.md
-              - "Test the comparison with two small albums": start/computer-to-c/caption-tests/04-one-word-change.md
-              - "Test a replacement without changing the words": start/computer-to-c/caption-tests/05-two-entrance-test.md
-              - "Test a change of order": start/computer-to-c/caption-tests/06-turn-the-pair.md
-              - "Test a failed replacement against a separate copy": start/computer-to-c/caption-tests/07-refuse-and-keep.md
-              - "Run a set of caption checks from one program": start/computer-to-c/caption-tests/08-caption-checks.md
-              - "Comparing files line by line in C": start/computer-to-c/compare-lines/index.md
-              - "Prepare the two copies": start/computer-to-c/compare-lines/00-files.md
-              - "Find the first line that differs": start/computer-to-c/compare-lines/01-which-line.md
+              - "Recover a clock reading from a minute count": start/computer-to-c/camera-clock/03-clock-face.md
+              - "Check the shape and range of a time": start/computer-to-c/camera-clock/04-clock-writing.md
+              - "Read a replacement time from the keyboard": start/computer-to-c/camera-clock/05-clock-desk.md
+              - "Compare two readings on the same day": start/computer-to-c/camera-clock/06-same-minute.md
+              - "Give a time difference a direction": start/computer-to-c/camera-clock/07-signed-gap.md
+              - "Advance a 24-hour clock by one hour": start/computer-to-c/camera-clock/08-clock-window.md
+              - "Measure a forward interval across midnight": start/computer-to-c/camera-clock/09-midnight-print.md
+              - "Read a start and end time from one line": start/computer-to-c/camera-clock/10-camera-slip.md
+              - "Keep the previous pair after an input error": start/computer-to-c/camera-clock/11-confirmed-slip.md
+              - "Read a file of intervals and report an invalid row": start/computer-to-c/camera-clock/12-night-shift.md
+              - "Compare clock readings in UTC": start/computer-to-c/two-cameras/index.md
+              - "Prepare the offset exercises": start/computer-to-c/two-cameras/00-files.md
+              - "Convert a local reading to UTC": start/computer-to-c/two-cameras/01-clock-check.md
+              - "Compare readings on the same time scale": start/computer-to-c/two-cameras/02-second-camera.md
+              - "Carry the date through midnight": start/computer-to-c/two-cameras/03-date-edge.md
+              - "Reverse a conversion to check the day": start/computer-to-c/two-cameras/04-check-again.md
+              - "Read a clock and its signed offset": start/computer-to-c/two-cameras/05-whose-camera.md
+              - "Find every reading nearest to a reference": start/computer-to-c/two-cameras/06-closest-print.md
+              - "Sort equal readings without changing their order": start/computer-to-c/two-cameras/07-tray-order.md
+              - "Check three readings before printing a report": start/computer-to-c/two-cameras/08-morning-proof.md
+              - "Save and reopen a UTC report": start/computer-to-c/print-report/index.md
+              - "Prepare the time report exercises": start/computer-to-c/print-report/00-files.md
+              - "Design one line of a UTC report": start/computer-to-c/print-report/01-proof-line.md
+              - "Measure the text before saving it": start/computer-to-c/print-report/02-measure-line.md
+              - "Create a file without replacing an earlier one": start/computer-to-c/print-report/03-single-proof.md
+              - "Check one line and the end of the file": start/computer-to-c/print-report/04-read-the-slip.md
+              - "Validate the input before creating a report": start/computer-to-c/print-report/05-hold-the-tray.md
+              - "Write every validated row in order": start/computer-to-c/print-report/06-save-the-tray.md
+              - "Compare a saved report with its input": start/computer-to-c/print-report/07-inspect-the-copy.md
+              - "Create and reopen a UTC report": start/computer-to-c/print-report/08-verified-report.md
+              - "Find a lesson by number in the C outline": start/computer-to-c/match-photos/index.md
+              - "Prepare the lookup exercises": start/computer-to-c/match-photos/00-files.md
+              - "Read a lesson number from the C outline": start/computer-to-c/match-photos/01-number-on-the-back.md
+              - "Put the number and title in a structure": start/computer-to-c/match-photos/02-caption-card.md
+              - "Distinguish a lesson number from an array index": start/computer-to-c/match-photos/03-four-caption-cards.md
+              - "Follow a linear search": start/computer-to-c/match-photos/04-find-one-print.md
+              - "Find every title containing the same text": start/computer-to-c/match-photos/05-both-entrances.md
+              - "Refuse a repeated lesson number": start/computer-to-c/match-photos/06-conflicting-cards.md
+              - "Use a pointer returned by a search": start/computer-to-c/match-photos/07-borrow-a-card.md
+              - "Read a numbered title with spaces": start/computer-to-c/match-photos/08-album-caption.md
+              - "Load four entries from the outline file": start/computer-to-c/match-photos/09-read-the-guide.md
+              - "Validate a number before looking it up": start/computer-to-c/match-photos/10-number-request.md
+              - "Look up a lesson at the keyboard": start/computer-to-c/match-photos/11-ask-for-a-print.md
+              - "Compare a copy with a pointer to a row": start/computer-to-c/match-photos/12-keep-the-caption.md
+              - "Trace a match back to its file row": start/computer-to-c/match-photos/13-trace-the-print.md
+              - "Measure the number and title fields": start/computer-to-c/match-photos/14-read-one-sleeve.md
+              - "Keep the last complete entry": start/computer-to-c/match-photos/15-correct-a-sleeve.md
+              - "Locate a duplicate number in a file": start/computer-to-c/match-photos/16-two-sleeves.md
+              - "Keep the order of the input file": start/computer-to-c/match-photos/17-original-sheet.md
+              - "Check a title against its lesson number": start/computer-to-c/match-photos/18-compare-the-label.md
+              - "Find every requested lesson that is missing": start/computer-to-c/match-photos/19-check-the-set.md
+              - "Display titles in the requested order": start/computer-to-c/match-photos/20-caption-the-report.md
+              - "Find two titles attached to the wrong numbers": start/computer-to-c/match-photos/21-swapped-numbers.md
+              - "Locate the first difference in order": start/computer-to-c/match-photos/22-check-the-backs.md
+              - "Check a complete title instead of its beginning": start/computer-to-c/match-photos/23-approved-wording.md
+              - "Verify the complete course extract": start/computer-to-c/match-photos/24-meeting-labels.md
+              - "Compare two files of lesson titles": start/computer-to-c/photo-approvals/index.md
+              - "Prepare the file comparison exercises": start/computer-to-c/photo-approvals/00-files.md
+              - "Read a reference and a second file": start/computer-to-c/photo-approvals/01-read-the-note.md
+              - "Count the positions that differ": start/computer-to-c/photo-approvals/02-compare-lists.md
+              - "Separate a missing lesson from a changed title": start/computer-to-c/photo-approvals/03-check-the-words.md
+              - "Look for entries found only in the second file": start/computer-to-c/photo-approvals/04-extra-prints.md
+              - "Return three counts from one comparison": start/computer-to-c/photo-approvals/05-approved-set.md
+              - "Check the current list after a failed reload": start/computer-to-c/photo-approvals/06-last-good-list.md
+              - "Save a different order with the same titles": start/computer-to-c/photo-approvals/07-export-captions.md
+              - "Reopen the saved list and check the requested order": start/computer-to-c/photo-approvals/08-verify-export.md
+              - "Test the course comparison functions": start/computer-to-c/caption-tests/index.md
+              - "Prepare the comparison test exercises": start/computer-to-c/caption-tests/00-files.md
+              - "Check a function against a known answer": start/computer-to-c/caption-tests/01-one-decision.md
+              - "Test a refusal as a successful outcome": start/computer-to-c/caption-tests/02-a-good-refusal.md
+              - "Run a table of five decisions": start/computer-to-c/caption-tests/03-decision-cases.md
+              - "Shorten one title and check all three counts": start/computer-to-c/caption-tests/04-one-word-change.md
+              - "Change only a lesson number": start/computer-to-c/caption-tests/05-two-entrance-test.md
+              - "Exchange two entries and test the order": start/computer-to-c/caption-tests/06-turn-the-pair.md
+              - "Check a failed reload against an independent copy": start/computer-to-c/caption-tests/07-refuse-and-keep.md
+              - "Run five course file checks together": start/computer-to-c/caption-tests/08-caption-checks.md
+              - "Compare two text files line by line in C": start/computer-to-c/compare-lines/index.md
+              - "Prepare the line comparison exercises": start/computer-to-c/compare-lines/00-files.md
+              - "Compare two complete lines": start/computer-to-c/compare-lines/01-which-line.md
               - "Open two files for reading": start/computer-to-c/compare-lines/02-open-the-pair.md
-              - "See what fgets keeps": start/computer-to-c/compare-lines/03-read-the-heading.md
-              - "Spot a line split across two reads": start/computer-to-c/compare-lines/04-half-a-heading.md
-              - "Count complete lines with the course reader": start/computer-to-c/compare-lines/05-count-whole-lines.md
-              - "Read a pair of lines together": start/computer-to-c/compare-lines/06-read-in-pairs.md
-              - "Stop on the first changed line": start/computer-to-c/compare-lines/07-first-changed-line.md
-              - "Check which file ended first": start/computer-to-c/compare-lines/08-a-shorter-copy.md
-              - "Keep a blank line in its place": start/computer-to-c/compare-lines/09-an-empty-line.md
-              - "Read the result of a paired comparison": start/computer-to-c/compare-lines/10-paired-read-results.md
-              - "Find the first different character": start/computer-to-c/compare-lines/11-point-to-the-column.md
-              - "Reveal a second space": start/computer-to-c/compare-lines/12-a-space-apart.md
-              - "Describe the end of a shorter string": start/computer-to-c/compare-lines/13-a-line-ends.md
-              - "Recognise when a line has been inserted": start/computer-to-c/compare-lines/14-out-of-step.md
-              - "Name the file that needs attention": start/computer-to-c/compare-lines/15-which-input.md
-              - "Compare two named files from the terminal": start/computer-to-c/compare-lines/16-compare-lines.md
-              - "Comparing long lines in C": start/computer-to-c/long-lines/index.md
-              - "Set up the long caption examples": start/computer-to-c/long-lines/00-files.md
-              - "Find a change beyond the first sixteen characters": start/computer-to-c/long-lines/01-beyond-sixteen.md
-              - "Read one byte at a time with fgetc": start/computer-to-c/long-lines/02-one-byte-forward.md
-              - "Count the width of each line": start/computer-to-c/long-lines/03-count-the-caption.md
-              - "Remember the longest line": start/computer-to-c/long-lines/04-widest-print.md
-              - "Stop at a chosen line and column": start/computer-to-c/long-lines/05-column-on-demand.md
-              - "Compare long lines without keeping a copy": start/computer-to-c/long-lines/06-two-long-captions.md
-              - "Keep a shorter line in step with a longer one": start/computer-to-c/long-lines/07-hold-the-short-side.md
-              - "Report every extra line at the end": start/computer-to-c/long-lines/08-two-more-prints.md
-              - "Recognise text at the end of a file": start/computer-to-c/long-lines/09-last-letter.md
-              - "Compare two kinds of line endings": start/computer-to-c/long-lines/10-ending-policy.md
-              - "Count each changed line once": start/computer-to-c/long-lines/11-all-corrections.md
-              - "Run a complete comparison from the terminal": start/computer-to-c/long-lines/12-review-lines.md
-              - "Testing a file comparison in C": start/computer-to-c/line-tests/index.md
-              - "Prepare the comparison checks": start/computer-to-c/line-tests/00-files.md
-              - "Test a change you made on purpose": start/computer-to-c/line-tests/01-expected-change.md
-              - "Check the column as well as the reply": start/computer-to-c/line-tests/02-check-the-column.md
-              - "Test the smallest possible pair of files": start/computer-to-c/line-tests/03-blank-against-empty.md
-              - "Check a sequence of replies": start/computer-to-c/line-tests/04-after-the-gap.md
-              - "Give a reusable check your own predictions": start/computer-to-c/line-tests/05-proof-expectations.md
-              - "Check a comparison in both directions": start/computer-to-c/line-tests/06-reverse-the-proof.md
-              - "Check what a tab does to a caption": start/computer-to-c/line-tests/07-tab-at-the-desk.md
-              - "Test a zero byte inside a sample": start/computer-to-c/line-tests/08-inside-the-string.md
-              - "Check for invalid input after a difference": start/computer-to-c/line-tests/09-read-past-a-change.md
-              - "Place a change at a known distant column": start/computer-to-c/line-tests/10-far-column.md
-              - "Turn a decision table into C test cases": start/computer-to-c/line-tests/11-endings-table.md
-              - "Run a small regression suite for the line reader": start/computer-to-c/line-tests/12-proof-suite.md
-              - "Finding an extra line in C": start/computer-to-c/align-lines/index.md
-              - "Set up the visitor lists": start/computer-to-c/align-lines/00-files.md
-              - "Compare an edit with its effect on line numbers": start/computer-to-c/align-lines/01-one-extra-stop.md
-              - "Find the common prefix of two lists": start/computer-to-c/align-lines/02-front-agreement.md
-              - "Compare from the end of each list": start/computer-to-c/align-lines/03-back-agreement.md
-              - "Find the gap between the matching ends": start/computer-to-c/align-lines/04-between-the-matches.md
-              - "Report every position that fits": start/computer-to-c/align-lines/05-which-lift.md
-              - "Load two short lists and keep their headings": start/computer-to-c/align-lines/06-load-the-walk.md
-              - "Check the first gap, the last gap and a repeated line": start/computer-to-c/align-lines/07-check-gap-positions.md
-              - "Find a single extra line in two files": start/computer-to-c/align-lines/08-locate-gap.md
+              - "Read the first line with fgets": start/computer-to-c/compare-lines/03-read-the-heading.md
+              - "Read a line in two pieces": start/computer-to-c/compare-lines/04-half-a-heading.md
+              - "Count complete lines": start/computer-to-c/compare-lines/05-count-whole-lines.md
+              - "Read a pair of lines": start/computer-to-c/compare-lines/06-read-in-pairs.md
+              - "Stop at the first changed line": start/computer-to-c/compare-lines/07-first-changed-line.md
+              - "Find the shorter file": start/computer-to-c/compare-lines/08-a-shorter-copy.md
+              - "Distinguish a blank line from the end": start/computer-to-c/compare-lines/09-an-empty-line.md
+              - "Check both read results": start/computer-to-c/compare-lines/10-paired-read-results.md
+              - "Find the first different byte": start/computer-to-c/compare-lines/11-point-to-the-column.md
+              - "Make an extra space visible": start/computer-to-c/compare-lines/12-a-space-apart.md
+              - "Show where a shorter line ends": start/computer-to-c/compare-lines/13-a-line-ends.md
+              - "Trace a shift after a blank line": start/computer-to-c/compare-lines/14-out-of-step.md
+              - "Locate a line that exceeds the limit": start/computer-to-c/compare-lines/15-which-input.md
+              - "Compare two files from the terminal": start/computer-to-c/compare-lines/16-compare-lines.md
+              - "Read and compare longer titles in C": start/computer-to-c/long-lines/index.md
+              - "Prepare the longer title exercises": start/computer-to-c/long-lines/00-files.md
+              - "Find the limit of a fixed array": start/computer-to-c/long-lines/01-beyond-sixteen.md
+              - "Count bytes without keeping the line": start/computer-to-c/long-lines/02-one-byte-forward.md
+              - "Keep a prefix while growing a string": start/computer-to-c/long-lines/03-count-the-caption.md
+              - "Reuse memory for several titles": start/computer-to-c/long-lines/04-widest-print.md
+              - "Inspect one byte by column": start/computer-to-c/long-lines/05-column-on-demand.md
+              - "Find a change beyond the old limit": start/computer-to-c/long-lines/06-two-long-captions.md
+              - "Locate the missing end of a title": start/computer-to-c/long-lines/07-hold-the-short-side.md
+              - "Count lines left on either side": start/computer-to-c/long-lines/08-two-more-prints.md
+              - "Keep the last byte before EOF": start/computer-to-c/long-lines/09-last-letter.md
+              - "Choose whether line endings matter": start/computer-to-c/long-lines/10-ending-policy.md
+              - "Count changed lines once": start/computer-to-c/long-lines/11-all-corrections.md
+              - "Report every changed line from the terminal": start/computer-to-c/long-lines/12-review-lines.md
+              - "Test a file comparison in C": start/computer-to-c/line-tests/index.md
+              - "Prepare the comparison test exercises": start/computer-to-c/line-tests/00-files.md
+              - "Test a difference you expect": start/computer-to-c/line-tests/01-expected-change.md
+              - "Check the exact byte column": start/computer-to-c/line-tests/02-check-the-column.md
+              - "Test empty input and a blank line": start/computer-to-c/line-tests/03-blank-against-empty.md
+              - "Read the title after a blank line": start/computer-to-c/line-tests/04-after-the-gap.md
+              - "Put expected results in a table": start/computer-to-c/line-tests/05-proof-expectations.md
+              - "Reverse the order of the strings": start/computer-to-c/line-tests/06-reverse-the-proof.md
+              - "Compare a tab with a space": start/computer-to-c/line-tests/07-tab-at-the-desk.md
+              - "Put a zero byte inside the input": start/computer-to-c/line-tests/08-inside-the-string.md
+              - "Keep checking after a difference": start/computer-to-c/line-tests/09-read-past-a-change.md
+              - "Check a change at column 74": start/computer-to-c/line-tests/10-far-column.md
+              - "Test three ways a line can end": start/computer-to-c/line-tests/11-endings-table.md
+              - "Run seven named regression checks": start/computer-to-c/line-tests/12-proof-suite.md
+              - "Find an extra line in a C course outline": start/computer-to-c/align-lines/index.md
+              - "Prepare the extra line exercises": start/computer-to-c/align-lines/00-files.md
+              - "Spot an extra lesson in an outline": start/computer-to-c/align-lines/01-one-extra-stop.md
+              - "Count a common beginning": start/computer-to-c/align-lines/02-front-agreement.md
+              - "Compare the last entries first": start/computer-to-c/align-lines/03-back-agreement.md
+              - "Locate one extra title": start/computer-to-c/align-lines/04-between-the-matches.md
+              - "Report two possible positions": start/computer-to-c/align-lines/05-which-lift.md
+              - "Load repeated lines without losing them": start/computer-to-c/align-lines/06-load-the-walk.md
+              - "Test the first and last possible positions": start/computer-to-c/align-lines/07-check-gap-positions.md
+              - "Locate one extra line in two files": start/computer-to-c/align-lines/08-locate-gap.md
       - "Language foundations":
           - "How programming languages work": start/language-introductions/index.md
           - "Assembly": start/language-introductions/assembly.md
@@ -927,6 +927,24 @@ nav:
               - "How do we write one score per line?": start/visitor-revision-c/07-revise-reopen.md
               - "Can we recover the same mean from the file?": start/visitor-revision-c/08-revise-repeat.md
               - "Verify a calculation after closing the program": start/visitor-revision-c/check-changes.md
+          - "Building a C program in several files":
+              - "What does main need to know about mean?": start/visitor-revision-c/09-mean-header.md
+              - "What does gcc -c produce?": start/visitor-revision-c/10-mean-objects.md
+              - "Why does the linker still need mean?": start/visitor-revision-c/11-mean-link.md
+              - "Can the file reader use the same calculation?": start/visitor-revision-c/12-mean-reader.md
+              - "How does Make build two programs?": start/visitor-revision-c/13-mean-make.md
+              - "Which files need to be rebuilt?": start/visitor-revision-c/14-mean-rebuild.md
+              - "How does CMake describe a library?": start/visitor-revision-c/15-mean-cmake.md
+              - "When does a program need its shared library?": start/visitor-revision-c/16-mean-shared.md
+          - "Defined data types, typedef, enums and structures":
+              - "Where does the type name size_t come from?": start/visitor-revision-c/17-score-types.md
+              - "What does typedef give us?": start/visitor-revision-c/18-score-alias.md
+              - "How does an enum name an array position?": start/visitor-revision-c/19-score-index.md
+              - "What should happen when the count is zero?": start/visitor-revision-c/20-mean-status.md
+              - "How can we keep the fraction 178/3?": start/visitor-revision-c/21-fraction.md
+              - "How do we set structure members by name?": start/visitor-revision-c/22-initialise-members.md
+              - "Does changing a copy change the original?": start/visitor-revision-c/23-copy-fraction.md
+              - "Can a function return a status and a mean?": start/visitor-revision-c/24-return-mean.md
           - "C fundamentals and data structures":
               - "Course contents": start/visitor-desk-c/index.md
               - "Declare an integer and print its value": start/visitor-desk-c/01-desk-name.md
@@ -1529,46 +1547,46 @@ nav:
           - "Trace the lifetime of an allocated copy": simple-steps/review-drafts.md
           - "Verify how qsort handles a tie": simple-steps/check-picture-order.md
           - "Check every character in a saved text file": simple-steps/verify-saved-sheet.md
-          - "Find the typing mistake in a picture list": simple-steps/try-records.md
-          - "Which limit did this picture reach?": simple-steps/check-record-limits.md
-          - "Compare two editions of a picture list": simple-steps/compare-picture-files.md
-          - "Check the captions in a CSV export": simple-steps/check-csv-captions.md
-          - "Proof a picture export before printing": simple-steps/proof-an-export.md
-          - "Search a picture list from the terminal": simple-steps/search-picture-list.md
-          - "Keep a photograph selected after a change": simple-steps/remember-a-picture.md
-          - "Prepare a corrected picture list for printing": simple-steps/review-a-caption.md
-          - "Check a new edition before sending it to print": simple-steps/check-an-edition.md
-          - "Prepare a visitor guide from the exhibition photographs": simple-steps/prepare-a-visitor-guide.md
-          - "Put the ramp before the lift": simple-steps/add-a-fifth-picture.md
-          - "Check the visitor guide before handing it over": simple-steps/check-the-growing-guide.md
-          - "Make room for the ramp on the back page": simple-steps/reuse-a-place.md
-          - "Can a visitor find every picture?": simple-steps/read-the-index.md
-          - "Find every page for a caption": simple-steps/locate-every-caption.md
-          - "Three ways to ask for Lift": simple-steps/three-caption-requests.md
-          - "Take two calls using one guide": simple-steps/take-two-calls.md
-          - "Help a caller with an older guide": simple-steps/compare-print-editions.md
-          - "Answer the printer’s next question": simple-steps/answer-a-print-query.md
-          - "Check the back page before printing": simple-steps/print-a-caption-index.md
-          - "Recover a bookmark from a page number": simple-steps/recover-a-bookmark.md
-          - "Follow a visitor’s five bookmarks": simple-steps/read-a-photo-route.md
-          - "Find your photograph after closing the program": simple-steps/restore-a-photo.md
-          - "Try the photograph viewer at your desk": simple-steps/try-the-viewer.md
-          - "Leave a bookmark for someone else": simple-steps/keep-your-place.md
-          - "Leave a photo list for the next person": simple-steps/share-a-list.md
-          - "Bring two bookmark lists together": simple-steps/combine-photo-lists.md
-          - "Compare two photographs from the keyboard": simple-steps/choose-a-bookmark.md
-          - "Find the print from two handwritten notes": simple-steps/search-the-envelope.md
-          - "Prepare a print request": simple-steps/print-a-visit.md
-          - "Check the night shift before printing": simple-steps/check-a-night.md
-          - "Check the list before you hand over the prints": simple-steps/prepare-the-shoot.md
-          - "Take a checked copy to the meeting": simple-steps/check-the-report.md
-          - "Check the four labels before the meeting": simple-steps/match-the-sleeves.md
-          - "Review the printer’s copy": simple-steps/review-the-printer-copy.md
-          - "Add another test case for a missing print": simple-steps/test-the-caption-checker.md
-          - "Compare two copies of a print list": simple-steps/compare-two-copies.md
-          - "Check a proof with long captions": simple-steps/check-a-long-proof.md
-          - "Add a check for a trailing space": simple-steps/add-a-proof-check.md
-          - "Check the visitor list before ordering a new sign": simple-steps/check-a-visitor-list.md
+          - "Compare files with and without a final newline": simple-steps/try-records.md
+          - "Check rejection and recovery separately": simple-steps/check-record-limits.md
+          - "Check moves and score changes independently": simple-steps/compare-picture-files.md
+          - "Read a CSV file with quoted numeric fields": simple-steps/check-csv-captions.md
+          - "Verify an exported file without replacing an earlier one": simple-steps/proof-an-export.md
+          - "Distinguish a missing value from a failed search": simple-steps/search-picture-list.md
+          - "Keep a selection when equal scores change places": simple-steps/remember-a-picture.md
+          - "Compare the input with a checked copy": simple-steps/review-a-caption.md
+          - "Compare agreement and conflict in three score files": simple-steps/check-an-edition.md
+          - "Verify a move before and after saving": simple-steps/prepare-a-visitor-guide.md
+          - "Add a fifth score to a full list": simple-steps/add-a-fifth-picture.md
+          - "Save seven scores and check the average": simple-steps/check-the-growing-guide.md
+          - "Check the results after removing an element": simple-steps/reuse-a-place.md
+          - "Follow a function name back to its call": simple-steps/read-the-index.md
+          - "Check the call numbers returned by a search": simple-steps/locate-every-caption.md
+          - "Find the start of printf in four different names": simple-steps/three-caption-requests.md
+          - "Compare exact, prefix and substring matches": simple-steps/take-two-calls.md
+          - "Find which C keywords were added between C99 and C11": simple-steps/compare-print-editions.md
+          - "Correct one repeated keyword and check the whole file": simple-steps/answer-a-print-query.md
+          - "Check the saved keyword index one line at a time": simple-steps/print-a-caption-index.md
+          - "Follow a C statement through an edit": simple-steps/recover-a-bookmark.md
+          - "Find the row that stopped a list of line requests": simple-steps/read-a-photo-route.md
+          - "Find a saved division in two versions of a C program": simple-steps/restore-a-photo.md
+          - "Move between the sum and the division at the terminal": simple-steps/try-the-viewer.md
+          - "Save a statement and reopen it in a second run": simple-steps/keep-your-place.md
+          - "Open a saved name in another run": simple-steps/share-a-list.md
+          - "Combine two lists and check what each name opens": simple-steps/combine-photo-lists.md
+          - "Find the statement that displays the average": simple-steps/choose-a-bookmark.md
+          - "Find a print statement using two words": simple-steps/search-the-envelope.md
+          - "Verify a date file and calculate elapsed days": simple-steps/print-a-visit.md
+          - "Check intervals that cross midnight": simple-steps/check-a-night.md
+          - "Compare three readings in UTC": simple-steps/prepare-the-shoot.md
+          - "Save and reopen a report of UTC times": simple-steps/check-the-report.md
+          - "Check the numbers and titles in a C course extract": simple-steps/match-the-sleeves.md
+          - "Keep a new order while checking the original titles": simple-steps/review-the-printer-copy.md
+          - "Find a failing comparison and check the correction": simple-steps/test-the-caption-checker.md
+          - "Locate the first difference between two copies": simple-steps/compare-two-copies.md
+          - "Read a comparison report for longer titles": simple-steps/check-a-long-proof.md
+          - "Add a regression check for a trailing space": simple-steps/add-a-proof-check.md
+          - "Use two files to locate an extra lesson": simple-steps/check-a-visitor-list.md
           - "Step-by-step course guides": simple-steps/course-guides/index.md
           - "Study Bits2Banking on any device": start/study-on-any-device.md
           - "Practise a small example":
@@ -7327,25 +7345,25 @@ nav:
           - "Start here": wiki/index.md
           - "Which source files do I need?": wiki/picture-frame-files.md
           - "Reading pointer expressions in C": wiki/reading-pointer-code.md
-          - "Picture record reference": wiki/picture-records.md
-          - "Caption editor messages": wiki/caption-editor.md
-          - "When a photograph won’t go into the guide": wiki/growing-album.md
-          - "Caption search reference": wiki/caption-lookup.md
-          - "Photograph bookmarks": wiki/photo-bookmarks.md
-          - "Photo viewer commands and messages": wiki/named-marks.md
-          - "Photo viewer commands": wiki/partial-names.md
-          - "Phrase or two words?": wiki/two-words.md
-          - "Photo dates and print requests": wiki/photo-dates.md
-          - "Camera labels at a glance": wiki/camera-clock.md
-          - "Read a two-camera print list": wiki/two-cameras.md
-          - "Print report reference": wiki/print-report.md
-          - "Which number should I use?": wiki/match-photos.md
-          - "Comparing a pair of photo lists": wiki/photo-approvals.md
-          - "Read a caption test result": wiki/caption-tests.md
-          - "Reading a line comparison": wiki/compare-lines.md
-          - "What a line report tells you": wiki/long-lines.md
-          - "Read a comparison test result": wiki/line-tests.md
-          - "When does one extra line explain a change?": wiki/align-lines.md
+          - "Which files do I need to build the score programs?": wiki/picture-records.md
+          - "Which files do I need to edit scores in C?": wiki/caption-editor.md
+          - "Which files do I need for the array and search programs?": wiki/growing-album.md
+          - "Which files do I need for the string and keyword programs?": wiki/caption-lookup.md
+          - "Which files do I need for the source bookmark programs?": wiki/photo-bookmarks.md
+          - "Which files do I need for the named bookmark programs?": wiki/named-marks.md
+          - "Which files do I need for the partial name search programs?": wiki/partial-names.md
+          - "Which files do I need for the word search programs?": wiki/two-words.md
+          - "Which files do I need for the calendar programs?": wiki/photo-dates.md
+          - "Which files do I need for the clock programs?": wiki/camera-clock.md
+          - "Which files do I need for the offset programs?": wiki/two-cameras.md
+          - "Which files do I need for the time report programs?": wiki/print-report.md
+          - "Which files do I need for the lookup programs?": wiki/match-photos.md
+          - "Which files do I need for the file comparison programs?": wiki/photo-approvals.md
+          - "Which files do I need for the comparison test programs?": wiki/caption-tests.md
+          - "Which files do I need for the line comparison programs?": wiki/compare-lines.md
+          - "Which files do I need for the longer title programs?": wiki/long-lines.md
+          - "Which files do I need for the comparison test programs?": wiki/line-tests.md
+          - "Which files do I need for the extra line programs?": wiki/align-lines.md
           - "Compiler and toolchain": wiki/toolchain.md
           - "Framework SDK": wiki/framework-sdk.md
           - "Read an SDK header identity error": wiki/sdk-header-identity.md
@@ -9378,3 +9396,556 @@ nav:
 #               - "Check the length and edges of a title": start/computer-to-c/records/05-title.md
 #               - "Replace a picture only after both fields pass": start/computer-to-c/records/06-commit.md
 #               - "Check the first digit of a picture ID": start/computer-to-c/records/25-compare-digits.md
+
+# Earlier labels retained for reference. Record exercises now use the same scores as the array lessons.
+#               - "Read one short line at a time": start/computer-to-c/records/07-fgets.md
+#               - "See how one line can arrive in pieces": start/computer-to-c/records/08-fragments.md
+#               - "Count the last line without an Enter key": start/computer-to-c/records/09-ending.md
+#               - "Spot a zero byte inside a line": start/computer-to-c/records/10-bytes.md
+#               - "Recognise LF and CRLF line endings": start/computer-to-c/records/11-line-break.md
+#               - "Recover after a line exceeds the buffer": start/computer-to-c/records/12-reader.md
+#               - "Report an error on the right line": start/computer-to-c/records/13-report.md
+#               - "Keep a separate copy of each picture": start/computer-to-c/records/14-store.md
+#               - "Locate the first occurrence of a repeated ID": start/computer-to-c/records/15-duplicates.md
+#               - "Check capacity before storing a record": start/computer-to-c/records/16-capacity.md
+#               - "Check a pair before updating the display": start/computer-to-c/records/17-batch.md
+#               - "Load a complete picture sheet": start/computer-to-c/records/18-import.md
+#               - "Check both sides of a limit": start/computer-to-c/records/19-boundaries.md
+#               - "Check a reader with a temporary file": start/computer-to-c/records/20-stream-cases.md
+#               - "Match pictures after the rows move": start/computer-to-c/records/21-find.md
+#               - "Find an edited caption": start/computer-to-c/records/22-diff.md
+#               - "Find additions and removals": start/computer-to-c/records/23-delta.md
+#               - "Compare two files after checking both": start/computer-to-c/records/24-reconcile.md
+#               - "Start with the column headings": start/computer-to-c/records/29-csv-header.md
+#               - "Keep the place of an empty field": start/computer-to-c/records/30-csv-empty.md
+#               - "Keep a comma inside a title": start/computer-to-c/records/31-csv-comma.md
+#               - "Read quotation marks inside a quoted title": start/computer-to-c/records/32-csv-quote.md
+#               - "Read a two-column picture export": start/computer-to-c/records/33-csv-picture.md
+#               - "Check a caption after writing and reading it": start/computer-to-c/records/34-csv-return.md
+#               - "Check the mistakes a writer would never make": start/computer-to-c/records/35-csv-reject.md
+#               - "Check the whole CSV list before displaying it": start/computer-to-c/records/36-csv-load.md
+#               - "Compare the pictures in two file formats": start/computer-to-c/records/37-csv-content.md
+#               - "Check which photograph comes first": start/computer-to-c/records/38-csv-order.md
+#               - "Check the writer against a hand-written answer": start/computer-to-c/records/39-csv-bytes.md
+#               - "Check a complete export before printing": start/computer-to-c/records/40-csv-sheet.md
+#               - "Pass a title to a program": start/computer-to-c/records/41-command.md
+#               - "Check every digit in a search request": start/computer-to-c/records/42-command-id.md
+#               - "Find part of a title": start/computer-to-c/records/43-title-search.md
+#               - "Find a title regardless of capital letters": start/computer-to-c/records/44-case-search.md
+#               - "Build the catalogue search command": start/computer-to-c/records/45-catalogue.md
+#               - "Tell an empty result from a failed search": start/computer-to-c/records/46-result.md
+#               - "Show every picture with the same title": start/computer-to-c/records/47-same-title.md
+#               - "Remember a picture after the list moves": start/computer-to-c/records/48-remember-id.md
+#               - "Find the earlier line of a duplicate ID": start/computer-to-c/records/27-compare-duplicates.md
+#               - "Can the lengths rule out a match?": start/computer-to-c/records/28-compare-pairs.md
+#           - "Find the typing mistake in a picture list": simple-steps/try-records.md
+#           - "Which limit did this picture reach?": simple-steps/check-record-limits.md
+#           - "Compare two editions of a picture list": simple-steps/compare-picture-files.md
+#           - "Check the captions in a CSV export": simple-steps/check-csv-captions.md
+#           - "Proof a picture export before printing": simple-steps/proof-an-export.md
+#           - "Search a picture list from the terminal": simple-steps/search-picture-list.md
+#           - "Keep a photograph selected after a change": simple-steps/remember-a-picture.md
+#           - "Picture record reference": wiki/picture-records.md
+
+# Earlier labels retained for reference. The first editing exercises follow the score used in the search lesson.
+#               - "Make a private copy of a caption": start/computer-to-c/editing/01-preview.md
+#               - "Follow a pointer to the original picture": start/computer-to-c/editing/02-alias.md
+#               - "Mark the end of a shorter title": start/computer-to-c/editing/03-shorter.md
+#               - "Check a title before accepting it": start/computer-to-c/editing/04-fit.md
+#               - "Check whether anything changed": start/computer-to-c/editing/05-same.md
+#               - "Preview a change and cancel it": start/computer-to-c/editing/06-decision.md
+#               - "Apply the edit after a change of order": start/computer-to-c/editing/07-moved-edit.md
+#               - "Stop when the original has changed": start/computer-to-c/editing/08-conflict.md
+#               - "Undo one accepted edit": start/computer-to-c/editing/09-undo.md
+#               - "Set up the caption editor": start/computer-to-c/editing/00-files.md
+
+# Earlier labels retained for reference. The editing exercises now follow the score through a file and an array move.
+#               - "Read a title with spaces at the keyboard": start/computer-to-c/editing/11-typing.md
+#               - "Ask for a decision after the preview": start/computer-to-c/editing/12-confirm.md
+#               - "Choose and edit a picture at the terminal": start/computer-to-c/editing/13-desk.md
+#               - "Read a list of requested corrections": start/computer-to-c/editing/14-plan.md
+#               - "Keep a set of corrections together": start/computer-to-c/editing/15-staging.md
+#               - "Print only the captions that changed": start/computer-to-c/editing/16-difference.md
+#               - "Rehearse the export in a temporary file": start/computer-to-c/editing/17-proof-copy.md
+#               - "Save under a fresh file name": start/computer-to-c/editing/18-new-copy.md
+#               - "Check the file the printer will receive": start/computer-to-c/editing/19-read-back.md
+#               - "Review the changes and save a checked copy": start/computer-to-c/editing/20-editor.md
+#               - "Put three versions of a caption side by side": start/computer-to-c/editing/23-three-copies.md
+#               - "Recognise an edit that is already there": start/computer-to-c/editing/24-agreement.md
+#               - "Keep a correction made after the notes were written": start/computer-to-c/editing/25-old-note.md
+#               - "Distinguish two missing pictures": start/computer-to-c/editing/26-missing-id.md
+#               - "Explain each correction before applying it": start/computer-to-c/editing/27-verdict.md
+#               - "Keep the new cover and the extra photograph": start/computer-to-c/editing/28-combine.md
+#               - "Record a decision without hiding another conflict": start/computer-to-c/editing/29-resolution.md
+#               - "Check every reply with small examples": start/computer-to-c/editing/30-review-cases.md
+#               - "Deliver a checked edition after a second review": start/computer-to-c/editing/31-final-proof.md
+#               - "Match a page to an array element": start/computer-to-c/editing/33-page-number.md
+#               - "Exchange two photographs and check the brief": start/computer-to-c/editing/34-swap-pages.md
+#               - "Make room at the front of the array": start/computer-to-c/editing/35-move-cover.md
+#               - "Move the first picture to the back with memmove": start/computer-to-c/editing/36-move-back.md
+#               - "Place a photograph on a chosen page": start/computer-to-c/editing/37-place-photo.md
+#               - "Check every move on the four-page sheet": start/computer-to-c/editing/38-page-cases.md
+#               - "Save a visitor guide and check the order": start/computer-to-c/editing/39-visitor-proof.md
+#               - "When two people edit a picture list": start/computer-to-c/editing/22-two-editors.md
+#               - "A second booklet for reception": start/computer-to-c/editing/32-print-order.md
+#           - "Prepare a corrected picture list for printing": simple-steps/review-a-caption.md
+#           - "Check a new edition before sending it to print": simple-steps/check-an-edition.md
+#           - "Prepare a visitor guide from the exhibition photographs": simple-steps/prepare-a-visitor-guide.md
+#           - "Caption editor messages": wiki/caption-editor.md
+
+# Earlier labels retained for reference. The array chapter follows the scores and the calls in the average program.
+#               - "Count the places on a full sheet": start/computer-to-c/growing/01-four-places.md
+#               - "Add a record in the last free place": start/computer-to-c/growing/02-last-place.md
+#               - "Recognise a repeated picture number": start/computer-to-c/growing/03-same-number.md
+#               - "Read a proposed record before changing the sheet": start/computer-to-c/growing/04-accept-photo.md
+#               - "Keep a fifth record separately": start/computer-to-c/growing/05-loose-print.md
+#               - "Copy the four records into a larger array": start/computer-to-c/growing/06-larger-proof.md
+#               - "Ask for space while the program runs": start/computer-to-c/growing/07-request-space.md
+#               - "Check the byte count before multiplying": start/computer-to-c/growing/08-measure-room.md
+#               - "Resize an allocated copy with realloc": start/computer-to-c/growing/09-resize-copy.md
+#               - "Decide when to ask for more places": start/computer-to-c/growing/10-plan-space.md
+#               - "Reserve space without adding a picture": start/computer-to-c/growing/11-reserve-only.md
+#               - "Add the fifth picture to a growing album": start/computer-to-c/growing/12-add-fifth.md
+#               - "Insert a photograph between two pages": start/computer-to-c/growing/13-insert-before.md
+#               - "Find a record again after the album changes": start/computer-to-c/growing/14-borrow-again.md
+#               - "Check a refusal without using up memory": start/computer-to-c/growing/15-refuse-space.md
+#               - "Check what a refused request left behind": start/computer-to-c/growing/16-unchanged-book.md
+#               - "Add a record from the terminal": start/computer-to-c/growing/17-ask-photo.md
+#               - "Open a CSV file with five pictures": start/computer-to-c/growing/18-read-five.md
+#               - "Keep the open album when a new file fails": start/computer-to-c/growing/19-keep-open.md
+#               - "Write a separate proof with six records": start/computer-to-c/growing/20-save-six.md
+#               - "Compare the pictures after reading them back": start/computer-to-c/growing/21-proof-values.md
+#               - "Make a draft that owns its own records": start/computer-to-c/growing/22-independent-draft.md
+#               - "Accept two new photographs together": start/computer-to-c/growing/23-two-arrivals.md
+#               - "Deliver a checked seven-picture guide": start/computer-to-c/growing/24-handover-guide.md
+#               - "Leave the last row out of a working copy": start/computer-to-c/growing/27-shorter-list.md
+#               - "Close a gap in the middle of a sheet": start/computer-to-c/growing/28-close-gap.md
+#               - "Choose a picture by its number": start/computer-to-c/growing/29-select-picture.md
+#               - "Put a new picture in the free place": start/computer-to-c/growing/30-space-for-ramp.md
+#               - "Undo the last cut": start/computer-to-c/growing/31-put-it-back.md
+#               - "Check the edges of the list": start/computer-to-c/growing/32-check-positions.md
+#               - "Which caption comes first?": start/computer-to-c/growing/34-compare-captions.md
+#               - "Keep the page number with the title": start/computer-to-c/growing/35-page-slips.md
+#               - "Insert each slip into a sorted list": start/computer-to-c/growing/36-file-the-slips.md
+#               - "Sort equal titles by page": start/computer-to-c/growing/37-two-lifts.md
+#               - "Rebuild the index when a page moves": start/computer-to-c/growing/38-refresh-slips.md
+#               - "Print an index for the five-picture guide": start/computer-to-c/growing/39-desk-index.md
+#               - "Find both photographs called Lift": start/computer-to-c/growing/41-every-lift.md
+#               - "Spot a repeated title in the index": start/computer-to-c/growing/42-neighbouring-slips.md
+#               - "Count a repeated caption once": start/computer-to-c/growing/43-caption-groups.md
+#               - "What a single search can tell you": start/computer-to-c/growing/44-one-answer.md
+#               - "Return every matching page": start/computer-to-c/growing/46-both-edges.md
+#               - "Check the answer against the original guide": start/computer-to-c/growing/47-check-captions.md
+#               - "Set up the photograph files": start/computer-to-c/growing/00-files.md
+#               - "Can this sheet take one more record?": start/computer-to-c/growing/25-compare-space.md
+#               - "Make a shorter proof": start/computer-to-c/growing/26-short-proof.md
+#               - "Give reception a title index": start/computer-to-c/growing/33-reception.md
+#               - "When two photographs have the same caption": start/computer-to-c/growing/40-find-captions.md
+#           - "Put the ramp before the lift": simple-steps/add-a-fifth-picture.md
+#           - "Check the visitor guide before handing it over": simple-steps/check-the-growing-guide.md
+#           - "Make room for the ramp on the back page": simple-steps/reuse-a-place.md
+#           - "Can a visitor find every picture?": simple-steps/read-the-index.md
+#           - "Find every page for a caption": simple-steps/locate-every-caption.md
+#           - "When a photograph won’t go into the guide": wiki/growing-album.md
+#               - "Adding records in C": start/computer-to-c/growing/index.md
+
+# Earlier labels retained for reference. The lookup chapter compares standard function names, keywords and source lines.
+#               - "Where would the missing caption go?": start/computer-to-c/lookup/01-missing-position.md
+#               - "Search empty, single and identical lists": start/computer-to-c/lookup/02-empty-guide.md
+#               - "Does a capital letter change a match?": start/computer-to-c/lookup/03-capital-letter.md
+#               - "Give the request and caption the same key": start/computer-to-c/lookup/04-same-key.md
+#               - "Sort the keys before searching": start/computer-to-c/lookup/05-sort-the-keys.md
+#               - "Find all three photographs in a longer guide": start/computer-to-c/lookup/06-desk-matches.md
+#               - "List all the repeated headings": start/computer-to-c/lookup/07-desk-repeats.md
+#               - "Find titles that begin with a word": start/computer-to-c/lookup/08-desk-prefix.md
+#               - "Look for letters anywhere in a title": start/computer-to-c/lookup/09-part-of-caption.md
+#               - "Read one complete request from the keyboard": start/computer-to-c/lookup/10-read-caption.md
+#               - "Recover from a mistyped caption": start/computer-to-c/lookup/11-try-another.md
+#               - "Build a search desk for the visitor guide": start/computer-to-c/lookup/12-reception-search.md
+#               - "Compare the two editions side by side": start/computer-to-c/lookup/15-count-editions.md
+#               - "Find a photograph after its caption changes": start/computer-to-c/lookup/16-follow-the-id.md
+#               - "Compare picture numbers in the same order": start/computer-to-c/lookup/17-order-the-ids.md
+#               - "Walk through two ordered lists": start/computer-to-c/lookup/18-compare-piles.md
+#               - "Look up the same picture after a reload": start/computer-to-c/lookup/19-change-edition.md
+#               - "Keep the current guide when a replacement fails": start/computer-to-c/lookup/20-keep-working-guide.md
+#               - "Read the reason and line number": start/computer-to-c/lookup/22-read-the-refusal.md
+#               - "Find both lines with the same ID": start/computer-to-c/lookup/23-remember-a-line.md
+#               - "Check a correction against the original prints": start/computer-to-c/lookup/24-check-the-labels.md
+#               - "Sort picture numbers without losing the pages": start/computer-to-c/lookup/25-keep-id-and-page.md
+#               - "Match pages in the old and new guides": start/computer-to-c/lookup/26-pair-the-pages.md
+#               - "Compare a heading from the command line": start/computer-to-c/lookup/27-answer-the-printer.md
+#               - "Choose the printed spelling of a heading": start/computer-to-c/lookup/29-choose-a-heading.md
+#               - "Print a comma between page numbers": start/computer-to-c/lookup/30-print-the-gaps.md
+#               - "Turn consecutive pages into a range": start/computer-to-c/lookup/31-consecutive-pages.md
+#               - "Save a new copy of the index": start/computer-to-c/lookup/32-save-an-index.md
+#               - "Check every line of the saved index": start/computer-to-c/lookup/33-check-an-index.md
+#               - "Prepare your search desk": start/computer-to-c/lookup/00-files.md
+#               - "How many slips are between two marks?": start/computer-to-c/lookup/13-count-results.md
+#               - "Did the photographs change?": start/computer-to-c/lookup/14-compare-editions.md
+#               - "Check a print proof": start/computer-to-c/lookup/21-print-check.md
+#               - "Make an index for the back of the guide": start/computer-to-c/lookup/28-printed-index.md
+#           - "Three ways to ask for Lift": simple-steps/three-caption-requests.md
+#           - "Take two calls using one guide": simple-steps/take-two-calls.md
+#           - "Help a caller with an older guide": simple-steps/compare-print-editions.md
+#           - "Answer the printer’s next question": simple-steps/answer-a-print-query.md
+#           - "Check the back page before printing": simple-steps/print-a-caption-index.md
+#           - "Caption search reference": wiki/caption-lookup.md
+#               - "Finding photographs by caption in C": start/computer-to-c/lookup/index.md
+
+# Earlier labels retained for reference. The bookmark chapter follows source statements in two versions of the average program.
+#               - "Check the photograph on a bookmarked page": start/computer-to-c/bookmarks/01-wrong-bookmark.md
+#               - "Check a page before using it": start/computer-to-c/bookmarks/02-page-before-index.md
+#               - "Save the details while the book is open": start/computer-to-c/bookmarks/03-read-a-mark.md
+#               - "Find the saved number in a new guide": start/computer-to-c/bookmarks/04-find-the-print.md
+#               - "Give the reader the correct page": start/computer-to-c/bookmarks/05-return-a-page.md
+#               - "Check the page and the caption separately": start/computer-to-c/bookmarks/06-read-the-changes.md
+#               - "Tell an absent photo from an unreadable guide": start/computer-to-c/bookmarks/07-missing-print.md
+#               - "Keep the guide name with the bookmark": start/computer-to-c/bookmarks/08-which-guide.md
+#               - "Read the whole number on a bookmark": start/computer-to-c/bookmarks/09-whole-number.md
+#               - "Ask for a photograph at the keyboard": start/computer-to-c/bookmarks/10-ask-for-photo.md
+#               - "Read a list of bookmarks in the order saved": start/computer-to-c/bookmarks/11-saved-order.md
+#               - "Move a bookmark using the old guide": start/computer-to-c/bookmarks/12-move-a-bookmark.md
+#               - "Save a bookmark before closing the program": start/computer-to-c/bookmarks/14-save-one-mark.md
+#               - "Read the two saved lines": start/computer-to-c/bookmarks/15-read-one-mark.md
+#               - "Protect a bookmark while checking a new one": start/computer-to-c/bookmarks/17-validate-the-note.md
+#               - "Open the right page after a restart": start/computer-to-c/bookmarks/18-reopen-photo.md
+#               - "Check the reply and the number left behind": start/computer-to-c/bookmarks/19-check-replies.md
+#               - "Read a route in visiting order": start/computer-to-c/bookmarks/20-read-the-walk.md
+#               - "Find the line that needs attention": start/computer-to-c/bookmarks/21-locate-a-bad-stop.md
+#               - "Allow the last place in an array": start/computer-to-c/bookmarks/22-eight-stops.md
+#               - "Keep the whole walk when a change fails": start/computer-to-c/bookmarks/23-keep-the-walk.md
+#               - "Print the walk for two editions": start/computer-to-c/bookmarks/24-print-the-itinerary.md
+#               - "Save the return walk and read it back": start/computer-to-c/bookmarks/25-save-the-return.md
+#               - "Go back to the last photograph you saw": start/computer-to-c/bookmarks/27-last-view.md
+#               - "Tell an empty history from the first visit": start/computer-to-c/bookmarks/28-empty-view.md
+#               - "Decide when to offer Back and Forward": start/computer-to-c/bookmarks/29-edge-buttons.md
+#               - "Recognise a second visit to the same picture": start/computer-to-c/bookmarks/30-same-again.md
+#               - "Make a new choice after going back": start/computer-to-c/bookmarks/31-new-direction.md
+#               - "Keep the four most recent visits": start/computer-to-c/bookmarks/32-recent-four.md
+#               - "Give a second viewer its own history": start/computer-to-c/bookmarks/33-second-desk.md
+#               - "Turn a typed request into a visit": start/computer-to-c/bookmarks/34-open-a-visit.md
+#               - "Keep Forward available after a failed search": start/computer-to-c/bookmarks/35-protect-forward.md
+#               - "Reopen a saved bookmark in the viewer": start/computer-to-c/bookmarks/36-resume-the-strip.md
+#               - "Replay a saved walk one visit at a time": start/computer-to-c/bookmarks/37-replay-the-walk.md
+#               - "Build a small photograph viewer for the terminal": start/computer-to-c/bookmarks/38-photo-console.md
+#               - "Choose the photograph to save": start/computer-to-c/bookmarks/40-which-visit.md
+#               - "Save the current photograph once": start/computer-to-c/bookmarks/41-keep-the-door.md
+#               - "Check a saved request before moving": start/computer-to-c/bookmarks/42-reopen-at-reception.md
+#               - "Save a photograph and return in a new session": start/computer-to-c/bookmarks/43-bookmark-viewer.md
+#               - "Set up the photograph guides": start/computer-to-c/bookmarks/00-files.md
+#               - "Save a place and come back to it": start/computer-to-c/bookmarks/13-saved-files.md
+#               - "Make a viewer for the photographs in the guide": start/computer-to-c/bookmarks/26-viewer-files.md
+#               - "Give the viewer a Save button": start/computer-to-c/bookmarks/39-desk-files.md
+#           - "Recover a bookmark from a page number": simple-steps/recover-a-bookmark.md
+#           - "Follow a visitor’s five bookmarks": simple-steps/read-a-photo-route.md
+#           - "Find your photograph after closing the program": simple-steps/restore-a-photo.md
+#           - "Try the photograph viewer at your desk": simple-steps/try-the-viewer.md
+#           - "Leave a bookmark for someone else": simple-steps/keep-your-place.md
+#           - "Photograph bookmarks": wiki/photo-bookmarks.md
+#               - "Finding bookmarked photographs in C": start/computer-to-c/bookmarks/index.md
+
+# Earlier labels retained for reference. The chapter relates named bookmarks to the original average program.
+#               - "Give two bookmarks different names": start/computer-to-c/named-marks/01-two-names.md
+#               - "List the occupied places in order": start/computer-to-c/named-marks/02-read-the-list.md
+#               - "Compare the whole bookmark name": start/computer-to-c/named-marks/03-match-a-name.md
+#               - "Handle a name that nobody saved": start/computer-to-c/named-marks/04-missing-name.md
+#               - "Copy a label before typing another one": start/computer-to-c/named-marks/05-keep-a-copy.md
+#               - "Leave space for the end of a name": start/computer-to-c/named-marks/06-name-space.md
+#               - "Check spaces and letters in a name": start/computer-to-c/named-marks/07-name-rules.md
+#               - "Put a new name in the next free place": start/computer-to-c/named-marks/08-add-a-card.md
+#               - "Keep an existing name when another request arrives": start/computer-to-c/named-marks/09-same-name.md
+#               - "Find all names for one photograph": start/computer-to-c/named-marks/10-one-photo.md
+#               - "Check the limit before adding a card": start/computer-to-c/named-marks/11-full-shelf.md
+#               - "Open a named photograph in the current guide": start/computer-to-c/named-marks/12-find-by-label.md
+#               - "Rename one bookmark in place": start/computer-to-c/named-marks/13-new-label.md
+#               - "Distinguish an unchanged name from a clash": start/computer-to-c/named-marks/14-rename-decisions.md
+#               - "Point one name at another photograph": start/computer-to-c/named-marks/15-move-one-mark.md
+#               - "Close a gap without losing the order": start/computer-to-c/named-marks/16-close-the-gap.md
+#               - "Find the name again after an edit": start/computer-to-c/named-marks/17-look-again.md
+#               - "Keep one previous list for Undo": start/computer-to-c/named-marks/18-undo-one-edit.md
+#               - "Separate a name from a number": start/computer-to-c/named-marks/20-find-an-equals.md
+#               - "Accept a complete name and number together": start/computer-to-c/named-marks/21-type-one-card.md
+#               - "Save the current visit under a typed name": start/computer-to-c/named-marks/22-name-the-view.md
+#               - "Reopen a label and return to the previous picture": start/computer-to-c/named-marks/23-ask-by-name.md
+#               - "List the names before asking for one": start/computer-to-c/named-marks/24-two-requests.md
+#               - "Read the collection name before the first card": start/computer-to-c/named-marks/25-read-the-header.md
+#               - "Report the first card that needs attention": start/computer-to-c/named-marks/26-problem-line.md
+#               - "Keep the working list when a file fails": start/computer-to-c/named-marks/27-keep-my-list.md
+#               - "Check the longest bookmark line": start/computer-to-c/named-marks/28-longest-line.md
+#               - "Create a new bookmark file": start/computer-to-c/named-marks/29-write-a-list.md
+#               - "Check every saved name and number": start/computer-to-c/named-marks/30-read-it-back.md
+#               - "Tell an empty list from an unreadable one": start/computer-to-c/named-marks/31-blank-list.md
+#               - "Check all the names against a shorter guide": start/computer-to-c/named-marks/32-check-the-edition.md
+#               - "Separate a name from a command": start/computer-to-c/named-marks/33-open-by-prefix.md
+#               - "Put a name on the current picture": start/computer-to-c/named-marks/34-name-on-screen.md
+#               - "Browse, name and reopen photos at the keyboard": start/computer-to-c/named-marks/35-desk-requests.md
+#               - "Save a list and use it in a second session": start/computer-to-c/named-marks/36-named-viewer.md
+#               - "Compare two bookmarks before combining lists": start/computer-to-c/named-marks/37-compare-a-pair.md
+#               - "Combine lists that share a bookmark": start/computer-to-c/named-marks/38-combine-two-lists.md
+#               - "Keep both lists when the last name clashes": start/computer-to-c/named-marks/39-stop-at-a-clash.md
+#               - "Save the combined list and read it back": start/computer-to-c/named-marks/40-third-copy.md
+#               - "Set up the bookmark examples": start/computer-to-c/named-marks/00-files.md
+#           - "Leave a photo list for the next person": simple-steps/share-a-list.md
+#           - "Bring two bookmark lists together": simple-steps/combine-photo-lists.md
+#           - "Photo viewer commands and messages": wiki/named-marks.md
+#               - "Managing named bookmarks in C": start/computer-to-c/named-marks/index.md
+
+# Earlier labels retained for reference. The chapter relates partial name searches to the original average program.
+#               - "Find a bookmark from the first few letters": start/computer-to-c/partial-names/01-remember-east.md
+#               - "Let the search word set the length": start/computer-to-c/partial-names/02-use-typed-length.md
+#               - "Recognise the end of a shorter name": start/computer-to-c/partial-names/03-shorter-label.md
+#               - "Handle an empty search deliberately": start/computer-to-c/partial-names/04-nothing-typed.md
+#               - "Continue after the first match": start/computer-to-c/partial-names/05-keep-looking.md
+#               - "Use the result number to find the original card": start/computer-to-c/partial-names/06-which-card.md
+#               - "Find a piece of text anywhere in a label": start/computer-to-c/partial-names/07-lift-anywhere.md
+#               - "Locate the start of the match": start/computer-to-c/partial-names/08-where-it-starts.md
+#               - "Print only the letters that matched": start/computer-to-c/partial-names/09-print-the-hit.md
+#               - "Mark the match without changing the name": start/computer-to-c/partial-names/10-frame-the-match.md
+#               - "Look for a whole word in a label": start/computer-to-c/partial-names/11-little-word.md
+#               - "Count matching names separately from occurrences": start/computer-to-c/partial-names/12-one-row-per-name.md
+#               - "Make a lowercase copy of the search text": start/computer-to-c/partial-names/13-cases-on-paper.md
+#               - "Keep a gap between words": start/computer-to-c/partial-names/14-space-pending.md
+#               - "Check the request before searching": start/computer-to-c/partial-names/15-search-spelling.md
+#               - "Read the original list and find the matches": start/computer-to-c/partial-names/16-saved-starts.md
+#               - "Choose a start, a fragment or a word": start/computer-to-c/partial-names/17-three-modes.md
+#               - "Separate matching names from distinct photos": start/computer-to-c/partial-names/18-two-labels-one-photo.md
+#               - "Read a new search at the keyboard": start/computer-to-c/partial-names/19-ask-the-list.md
+#               - "Read a choice as a complete number": start/computer-to-c/partial-names/20-choose-a-line.md
+#               - "Turn a choice into a name and number": start/computer-to-c/partial-names/21-read-my-choice.md
+#               - "Find the same pair after the list moves": start/computer-to-c/partial-names/22-card-moved.md
+#               - "Detect a changed name or photograph": start/computer-to-c/partial-names/23-different-pair.md
+#               - "Open the chosen photo in the guide": start/computer-to-c/partial-names/24-open-the-answer.md
+#               - "Keep your place when an edition omits the photo": start/computer-to-c/partial-names/25-missing-from-pocket.md
+#               - "Keep searches out of the visit history": start/computer-to-c/partial-names/26-search-and-back.md
+#               - "Clear old choices when a new request fails": start/computer-to-c/partial-names/27-clear-old-answers.md
+#               - "Refine a search and broaden it again": start/computer-to-c/partial-names/28-one-more-letter.md
+#               - "Find the beginning shared by every result": start/computer-to-c/partial-names/29-finish-the-start.md
+#               - "Sort the results and keep the guide in its original order": start/computer-to-c/partial-names/30-sort-the-menu.md
+#               - "Put a complete match first": start/computer-to-c/partial-names/31-exact-on-top.md
+#               - "Keep results available in the current edition": start/computer-to-c/partial-names/32-only-this-guide.md
+#               - "Check a short list before opening a photo": start/computer-to-c/partial-names/33-one-candidate.md
+#               - "Read the first character of a request": start/computer-to-c/partial-names/34-request-mark.md
+#               - "Keep a row number separate from a photo number": start/computer-to-c/partial-names/35-number-or-row.md
+#               - "Recover after a long line of input": start/computer-to-c/partial-names/36-unfinished-line.md
+#               - "Turn a sheet of predictions into a C check": start/computer-to-c/partial-names/37-count-the-replies.md
+#               - "Check the photo and the highlight after sorting": start/computer-to-c/partial-names/38-verify-highlights.md
+#               - "Keep two readers’ search results separate": start/computer-to-c/partial-names/39-two-readers.md
+#               - "Use the photo viewer from the keyboard": start/computer-to-c/partial-names/40-search-the-guide.md
+#               - "Set up the partial name search examples": start/computer-to-c/partial-names/00-files.md
+#           - "Compare two photographs from the keyboard": simple-steps/choose-a-bookmark.md
+#           - "Photo viewer commands": wiki/partial-names.md
+#               - "Finding bookmarks by part of a name in C": start/computer-to-c/partial-names/index.md
+
+# Earlier labels retained for reference. The two chapters now cover the print statements in the average program and elapsed calendar days.
+#               - "Look for two clues in the same name": start/computer-to-c/two-words/01-word-order.md
+#               - "Tell a complete word from part of a word": start/computer-to-c/two-words/02-sign-or-design.md
+#               - "Compare the names on two short lists": start/computer-to-c/two-words/03-one-label.md
+#               - "Split a writable copy at a space": start/computer-to-c/two-words/04-split-a-copy.md
+#               - "Accept two different words": start/computer-to-c/two-words/05-two-different-words.md
+#               - "Keep the first clue with its position": start/computer-to-c/two-words/06-first-word-box.md
+#               - "Check the name even when the numbers agree": start/computer-to-c/two-words/07-same-photo-trap.md
+#               - "Search for two words and open a page": start/computer-to-c/two-words/08-find-the-sign.md
+#               - "Set up the two-word examples": start/computer-to-c/two-words/00-files.md
+#           - "Find the print from two handwritten notes": simple-steps/search-the-envelope.md
+#           - "Phrase or two words?": wiki/two-words.md
+#               - "Finding two words on one bookmark in C": start/computer-to-c/two-words/index.md
+#               - "Read a date on a photograph": start/computer-to-c/photo-dates/01-envelope-date.md
+#               - "Keep a photo number with its date": start/computer-to-c/photo-dates/02-photo-fields.md
+#               - "Print a month and a day in two places": start/computer-to-c/photo-dates/03-date-width.md
+#               - "Compare dates written as text": start/computer-to-c/photo-dates/04-october-first.md
+#               - "Look up the last day of a month": start/computer-to-c/photo-dates/05-last-day.md
+#               - "Decide whether February has an extra day": start/computer-to-c/photo-dates/06-leap-day.md
+#               - "Check the outline of a date": start/computer-to-c/photo-dates/07-ten-characters.md
+#               - "Read a small decimal field": start/computer-to-c/photo-dates/08-read-the-digits.md
+#               - "Keep the last date until a correction is valid": start/computer-to-c/photo-dates/09-keep-the-good-date.md
+#               - "Check the boundaries of a calendar": start/computer-to-c/photo-dates/10-calendar-cases.md
+#               - "Compare the year, month and day in order": start/computer-to-c/photo-dates/11-which-print-first.md
+#               - "Separate the photo number from its date": start/computer-to-c/photo-dates/12-separate-the-number.md
+#               - "Tell a repeated number from a shared date": start/computer-to-c/photo-dates/13-one-note-per-print.md
+#               - "Load a page of photo dates": start/computer-to-c/photo-dates/14-read-the-insert.md
+#               - "Find a bad line without losing the current list": start/computer-to-c/photo-dates/15-refuse-the-copy.md
+#               - "Look up the date of each picture with a shared caption": start/computer-to-c/photo-dates/16-dates-beside-names.md
+#               - "List photographs that still need dates": start/computer-to-c/photo-dates/17-dates-missing.md
+#               - "Find a date note that has no page": start/computer-to-c/photo-dates/18-no-such-page.md
+#               - "Find every picture from one day": start/computer-to-c/photo-dates/19-one-visit.md
+#               - "Include both ends of a date range": start/computer-to-c/photo-dates/20-include-both-days.md
+#               - "Return every picture on the latest date": start/computer-to-c/photo-dates/21-latest-visit.md
+#               - "Put a copy of the notes in date order": start/computer-to-c/photo-dates/22-date-order-copy.md
+#               - "Ask for a date at the keyboard": start/computer-to-c/photo-dates/23-ask-for-a-day.md
+#               - "Open the right guide pages from a date": start/computer-to-c/photo-dates/24-visit-viewer.md
+#               - "Look up two dated prints without losing the first": start/computer-to-c/photo-dates/25-compare-prints.md
+#               - "Count day changes between two dates": start/computer-to-c/photo-dates/26-count-midnights.md
+#               - "Give each day a number within the year": start/computer-to-c/photo-dates/27-days-since-january.md
+#               - "Compare dates in different years": start/computer-to-c/photo-dates/28-across-new-year.md
+#               - "Check a calendar calculation against known gaps": start/computer-to-c/photo-dates/29-check-the-gap.md
+#               - "Count dated photographs for a caption": start/computer-to-c/photo-dates/30-choose-a-pair.md
+#               - "Check the numbers, pages and dates together": start/computer-to-c/photo-dates/31-proof-the-pair.md
+#               - "Prepare a two-picture comparison from the keyboard": start/computer-to-c/photo-dates/32-entrance-proof.md
+#               - "Set up the photograph date examples": start/computer-to-c/photo-dates/00-files.md
+#           - "Prepare a print request": simple-steps/print-a-visit.md
+#           - "Photo dates and print requests": wiki/photo-dates.md
+#               - "Finding photographs by date in C": start/computer-to-c/photo-dates/index.md
+
+# Earlier labels retained for reference. The chapter now uses clock readings and elapsed intervals.
+#               - "Read a 24-hour clock": start/computer-to-c/camera-clock/01-camera-label.md
+#               - "Recover hours and minutes with division and remainder": start/computer-to-c/camera-clock/03-clock-face.md
+#               - "Check the writing before you read a time": start/computer-to-c/camera-clock/04-clock-writing.md
+#               - "Correct a time at the keyboard": start/computer-to-c/camera-clock/05-clock-desk.md
+#               - "Compare readings that have no seconds": start/computer-to-c/camera-clock/06-same-minute.md
+#               - "Use the sign of a time difference": start/computer-to-c/camera-clock/07-signed-gap.md
+#               - "Find every photograph in a time window": start/computer-to-c/camera-clock/08-clock-window.md
+#               - "Read the dates on both sides of midnight": start/computer-to-c/camera-clock/09-midnight-print.md
+#               - "Separate a written date from its time": start/computer-to-c/camera-clock/10-camera-slip.md
+#               - "Accept both parts of a label together": start/computer-to-c/camera-clock/11-confirmed-slip.md
+#               - "Check a file of camera readings in order": start/computer-to-c/camera-clock/12-night-shift.md
+#               - "Set up the camera clock examples": start/computer-to-c/camera-clock/00-files.md
+#           - "Check the night shift before printing": simple-steps/check-a-night.md
+#           - "Camera labels at a glance": wiki/camera-clock.md
+#               - "Reading the camera clock in C": start/computer-to-c/camera-clock/index.md
+
+# Earlier labels retained for reference. The revised chapters follow UTC calculations, file handling and comparisons of C course entries.
+#               - "Check both cameras against one clock": start/computer-to-c/two-cameras/01-clock-check.md
+#               - "Compare corrected readings from two cameras": start/computer-to-c/two-cameras/02-second-camera.md
+#               - "Carry a correction across midnight": start/computer-to-c/two-cameras/03-date-edge.md
+#               - "Compare two checks of the same clock": start/computer-to-c/two-cameras/04-check-again.md
+#               - "Read the camera letter before applying a correction": start/computer-to-c/two-cameras/05-whose-camera.md
+#               - "Find every print nearest to a requested minute": start/computer-to-c/two-cameras/06-closest-print.md
+#               - "Keep the original order when two readings tie": start/computer-to-c/two-cameras/07-tray-order.md
+#               - "Prepare a print list from both cameras": start/computer-to-c/two-cameras/08-morning-proof.md
+#               - "Set up the two camera examples": start/computer-to-c/two-cameras/00-files.md
+#           - "Check the list before you hand over the prints": simple-steps/prepare-the-shoot.md
+#           - "Read a two-camera print list": wiki/two-cameras.md
+#               - "Comparing two cameras in C": start/computer-to-c/two-cameras/index.md
+#               - "Plan a line for the saved report": start/computer-to-c/print-report/01-proof-line.md
+#               - "Check that a formatted line fits": start/computer-to-c/print-report/02-measure-line.md
+#               - "Create a new file for one print": start/computer-to-c/print-report/03-single-proof.md
+#               - "Check a saved line and the end of the file": start/computer-to-c/print-report/04-read-the-slip.md
+#               - "Check the input before creating a file": start/computer-to-c/print-report/05-hold-the-tray.md
+#               - "Write the ordered tray to a new report": start/computer-to-c/print-report/06-save-the-tray.md
+#               - "Compare a report with the original labels": start/computer-to-c/print-report/07-inspect-the-copy.md
+#               - "Save a new report and check it before handing it over": start/computer-to-c/print-report/08-verified-report.md
+#               - "Set up a folder for the print reports": start/computer-to-c/print-report/00-files.md
+#           - "Take a checked copy to the meeting": simple-steps/check-the-report.md
+#           - "Print report reference": wiki/print-report.md
+#               - "Saving a print report in C": start/computer-to-c/print-report/index.md
+#               - "Read the number on the back of a photograph": start/computer-to-c/match-photos/01-number-on-the-back.md
+#               - "Keep a number and its caption in one structure": start/computer-to-c/match-photos/02-caption-card.md
+#               - "Tell an array position from a photo number": start/computer-to-c/match-photos/03-four-caption-cards.md
+#               - "Search the cards one at a time": start/computer-to-c/match-photos/04-find-one-print.md
+#               - "Find every card with the same caption": start/computer-to-c/match-photos/05-both-entrances.md
+#               - "Check that a photo number identifies one card": start/computer-to-c/match-photos/06-conflicting-cards.md
+#               - "Return a pointer to the matching card": start/computer-to-c/match-photos/07-borrow-a-card.md
+#               - "Find the caption in the existing photo album": start/computer-to-c/match-photos/08-album-caption.md
+#               - "Open the caption guide from a file": start/computer-to-c/match-photos/09-read-the-guide.md
+#               - "Check a photo number before looking it up": start/computer-to-c/match-photos/10-number-request.md
+#               - "Look up a number from the keyboard": start/computer-to-c/match-photos/11-ask-for-a-print.md
+#               - "Keep the page and caption together": start/computer-to-c/match-photos/12-keep-the-caption.md
+#               - "Trace a print back to the original list": start/computer-to-c/match-photos/13-trace-the-print.md
+#               - "Read a camera label and a photo number": start/computer-to-c/match-photos/14-read-one-sleeve.md
+#               - "Keep the last complete reading": start/computer-to-c/match-photos/15-correct-a-sleeve.md
+#               - "Detect a label that cannot identify one print": start/computer-to-c/match-photos/16-two-sleeves.md
+#               - "Read the numbered sheet in its original order": start/computer-to-c/match-photos/17-original-sheet.md
+#               - "Check each original label before taking its number": start/computer-to-c/match-photos/18-compare-the-label.md
+#               - "Check that every requested print has a caption": start/computer-to-c/match-photos/19-check-the-set.md
+#               - "Put the captions in meeting order": start/computer-to-c/match-photos/20-caption-the-report.md
+#               - "Spot a mistake that passes every lookup": start/computer-to-c/match-photos/21-swapped-numbers.md
+#               - "Compare the numbers with a separate note": start/computer-to-c/match-photos/22-check-the-backs.md
+#               - "Compare the complete caption with approved wording": start/computer-to-c/match-photos/23-approved-wording.md
+#               - "Check the complete set against the signed sheet": start/computer-to-c/match-photos/24-meeting-labels.md
+#               - "Set up the photo guide": start/computer-to-c/match-photos/00-files.md
+#           - "Check the four labels before the meeting": simple-steps/match-the-sleeves.md
+#           - "Which number should I use?": wiki/match-photos.md
+#               - "Matching photo numbers to captions in C": start/computer-to-c/match-photos/index.md
+#               - "Read the approved captions from a file": start/computer-to-c/photo-approvals/01-read-the-note.md
+#               - "Compare two lists in order": start/computer-to-c/photo-approvals/02-compare-lists.md
+#               - "Look up each approved number in the reply": start/computer-to-c/photo-approvals/03-check-the-words.md
+#               - "Find photographs nobody requested": start/computer-to-c/photo-approvals/04-extra-prints.md
+#               - "Return three counts from a function": start/computer-to-c/photo-approvals/05-approved-set.md
+#               - "Keep the last readable sheet after a failed replacement": start/computer-to-c/photo-approvals/06-last-good-list.md
+#               - "Save a new copy after the labels agree": start/computer-to-c/photo-approvals/07-export-captions.md
+#               - "Read back the saved labels and compare every position": start/computer-to-c/photo-approvals/08-verify-export.md
+#               - "Prepare the printer’s files": start/computer-to-c/photo-approvals/00-files.md
+#           - "Review the printer’s copy": simple-steps/review-the-printer-copy.md
+#           - "Comparing a pair of photo lists": wiki/photo-approvals.md
+#               - "Checking a print order in C": start/computer-to-c/photo-approvals/index.md
+#               - "Write a test for one decision": start/computer-to-c/caption-tests/01-one-decision.md
+#               - "Check that a missing photograph causes a refusal": start/computer-to-c/caption-tests/02-a-good-refusal.md
+#               - "Run a table of small test cases": start/computer-to-c/caption-tests/03-decision-cases.md
+#               - "Test the comparison with two small albums": start/computer-to-c/caption-tests/04-one-word-change.md
+#               - "Test a replacement without changing the words": start/computer-to-c/caption-tests/05-two-entrance-test.md
+#               - "Test a change of order": start/computer-to-c/caption-tests/06-turn-the-pair.md
+#               - "Test a failed replacement against a separate copy": start/computer-to-c/caption-tests/07-refuse-and-keep.md
+#               - "Run a set of caption checks from one program": start/computer-to-c/caption-tests/08-caption-checks.md
+#               - "Set up the caption tests": start/computer-to-c/caption-tests/00-files.md
+#           - "Add another test case for a missing print": simple-steps/test-the-caption-checker.md
+#           - "Read a caption test result": wiki/caption-tests.md
+#               - "Testing the caption checker in C": start/computer-to-c/caption-tests/index.md
+
+# Earlier labels retained for reference. The chapter now compares the text of the numbered C course entries.
+#               - "Find the first line that differs": start/computer-to-c/compare-lines/01-which-line.md
+#               - "See what fgets keeps": start/computer-to-c/compare-lines/03-read-the-heading.md
+#               - "Spot a line split across two reads": start/computer-to-c/compare-lines/04-half-a-heading.md
+#               - "Count complete lines with the course reader": start/computer-to-c/compare-lines/05-count-whole-lines.md
+#               - "Read a pair of lines together": start/computer-to-c/compare-lines/06-read-in-pairs.md
+#               - "Stop on the first changed line": start/computer-to-c/compare-lines/07-first-changed-line.md
+#               - "Check which file ended first": start/computer-to-c/compare-lines/08-a-shorter-copy.md
+#               - "Keep a blank line in its place": start/computer-to-c/compare-lines/09-an-empty-line.md
+#               - "Read the result of a paired comparison": start/computer-to-c/compare-lines/10-paired-read-results.md
+#               - "Find the first different character": start/computer-to-c/compare-lines/11-point-to-the-column.md
+#               - "Reveal a second space": start/computer-to-c/compare-lines/12-a-space-apart.md
+#               - "Describe the end of a shorter string": start/computer-to-c/compare-lines/13-a-line-ends.md
+#               - "Recognise when a line has been inserted": start/computer-to-c/compare-lines/14-out-of-step.md
+#               - "Name the file that needs attention": start/computer-to-c/compare-lines/15-which-input.md
+#               - "Compare two named files from the terminal": start/computer-to-c/compare-lines/16-compare-lines.md
+#               - "Prepare the two copies": start/computer-to-c/compare-lines/00-files.md
+#           - "Compare two copies of a print list": simple-steps/compare-two-copies.md
+#           - "Reading a line comparison": wiki/compare-lines.md
+#               - "Comparing files line by line in C": start/computer-to-c/compare-lines/index.md
+
+# Earlier labels retained for reference. The chapter now compares longer C course titles in growing buffers.
+#               - "Find a change beyond the first sixteen characters": start/computer-to-c/long-lines/01-beyond-sixteen.md
+#               - "Read one byte at a time with fgetc": start/computer-to-c/long-lines/02-one-byte-forward.md
+#               - "Count the width of each line": start/computer-to-c/long-lines/03-count-the-caption.md
+#               - "Remember the longest line": start/computer-to-c/long-lines/04-widest-print.md
+#               - "Stop at a chosen line and column": start/computer-to-c/long-lines/05-column-on-demand.md
+#               - "Compare long lines without keeping a copy": start/computer-to-c/long-lines/06-two-long-captions.md
+#               - "Keep a shorter line in step with a longer one": start/computer-to-c/long-lines/07-hold-the-short-side.md
+#               - "Report every extra line at the end": start/computer-to-c/long-lines/08-two-more-prints.md
+#               - "Recognise text at the end of a file": start/computer-to-c/long-lines/09-last-letter.md
+#               - "Compare two kinds of line endings": start/computer-to-c/long-lines/10-ending-policy.md
+#               - "Count each changed line once": start/computer-to-c/long-lines/11-all-corrections.md
+#               - "Run a complete comparison from the terminal": start/computer-to-c/long-lines/12-review-lines.md
+#               - "Set up the long caption examples": start/computer-to-c/long-lines/00-files.md
+#           - "Check a proof with long captions": simple-steps/check-a-long-proof.md
+#           - "What a line report tells you": wiki/long-lines.md
+#               - "Comparing long lines in C": start/computer-to-c/long-lines/index.md
+
+# Earlier labels retained for reference. These chapters now test comparisons and locate extra lines from the C outline.
+#               - "Test a change you made on purpose": start/computer-to-c/line-tests/01-expected-change.md
+#               - "Check the column as well as the reply": start/computer-to-c/line-tests/02-check-the-column.md
+#               - "Test the smallest possible pair of files": start/computer-to-c/line-tests/03-blank-against-empty.md
+#               - "Check a sequence of replies": start/computer-to-c/line-tests/04-after-the-gap.md
+#               - "Give a reusable check your own predictions": start/computer-to-c/line-tests/05-proof-expectations.md
+#               - "Check a comparison in both directions": start/computer-to-c/line-tests/06-reverse-the-proof.md
+#               - "Check what a tab does to a caption": start/computer-to-c/line-tests/07-tab-at-the-desk.md
+#               - "Test a zero byte inside a sample": start/computer-to-c/line-tests/08-inside-the-string.md
+#               - "Check for invalid input after a difference": start/computer-to-c/line-tests/09-read-past-a-change.md
+#               - "Place a change at a known distant column": start/computer-to-c/line-tests/10-far-column.md
+#               - "Turn a decision table into C test cases": start/computer-to-c/line-tests/11-endings-table.md
+#               - "Run a small regression suite for the line reader": start/computer-to-c/line-tests/12-proof-suite.md
+#               - "Prepare the comparison checks": start/computer-to-c/line-tests/00-files.md
+#           - "Add a check for a trailing space": simple-steps/add-a-proof-check.md
+#           - "Read a comparison test result": wiki/line-tests.md
+#               - "Testing a file comparison in C": start/computer-to-c/line-tests/index.md
+#               - "Compare an edit with its effect on line numbers": start/computer-to-c/align-lines/01-one-extra-stop.md
+#               - "Find the common prefix of two lists": start/computer-to-c/align-lines/02-front-agreement.md
+#               - "Compare from the end of each list": start/computer-to-c/align-lines/03-back-agreement.md
+#               - "Find the gap between the matching ends": start/computer-to-c/align-lines/04-between-the-matches.md
+#               - "Report every position that fits": start/computer-to-c/align-lines/05-which-lift.md
+#               - "Load two short lists and keep their headings": start/computer-to-c/align-lines/06-load-the-walk.md
+#               - "Check the first gap, the last gap and a repeated line": start/computer-to-c/align-lines/07-check-gap-positions.md
+#               - "Find a single extra line in two files": start/computer-to-c/align-lines/08-locate-gap.md
+#               - "Set up the visitor lists": start/computer-to-c/align-lines/00-files.md
+#           - "Check the visitor list before ordering a new sign": simple-steps/check-a-visitor-list.md
+#           - "When does one extra line explain a change?": wiki/align-lines.md
+#               - "Finding an extra line in C": start/computer-to-c/align-lines/index.md

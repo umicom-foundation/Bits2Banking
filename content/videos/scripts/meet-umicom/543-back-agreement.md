@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/543-back-agreement.md
 
 PURPOSE:
-Stage the office conversation “Do the last two signs still belong together?”
+Demonstrate the lesson with outline-back.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can the last two lessons agree on different rows?
+
+**Episode 543** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Start from each last entry
+
+*Islam and Sammy look at `outline-back.c` on the office monitor.*
+
+**Islam** “If I start from row three in both lists I get fifty and forty-three. How are you getting two fifties?”
+
+**Sammy** “I'm starting at the end of each list. Put one finger on the last entry in the short one and another on the last entry in the longer one. Where are your fingers?”
+
+## 0:25–1:15 · Use separate last indices
+
+*Show [Use separate last indices](../../../assets/illustrations/c-workshop/score-series/extra-row-03-trace.svg) on @image1. Put one pointer at the end of each list, then step back together.*
+
+**Islam** “On three and four. They both say fifty. When I move back one I get forty-two and forty-three. That's where I stop.”
+
+**Sammy** “Exactly. We measure the distance from each end. The first time that distance is zero. After one match it becomes one. Look at where the program checks the lengths. Why do those comparisons come first?”
+
+**Islam** “Because if I keep going backwards after the first element I'll try to subtract one from zero. These counters are unsigned.”
+
+## 1:15–2:20 · Check the common suffix
+
+*Show [Check the common suffix](../../../assets/illustrations/c-workshop/score-series/extra-row-03-result.svg) on @image1. Show the two row numbers before the matching count.*
+
+**Sammy** “That's right. We have to know there's another element before doing the subtraction. Now put the extra number at the beginning of the longer array. What do you expect at the other end?”
+
+**Islam** “The three original numbers are all at the end in their original order. So I should match three pairs, ending with row one on the left and row two on the right.”
+
+**Sammy** “Run it. That's the case where the shorter list runs out while we're moving backwards. Check that the loop stops there.”
+
+[Follow the written steps](../../../start/computer-to-c/align-lines/03-back-agreement.md) · [Previous episode](542-front-agreement.md) · [Next episode](544-between-the-matches.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Do the last two signs still belong together?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Do the last two signs still belong together?
 
 **Episode 543** · Target 2:14 · Umicom office
@@ -90,3 +133,5 @@ Load [walk-back-agreement-result.png](../../../assets/illustrations/office-video
 **Sammy.** You can go and look for it. You can’t count it as part of a matching end now.
 
 [Work through the example](../../../start/computer-to-c/align-lines/03-back-agreement.md) · [Previous episode](542-front-agreement.md) · [Next episode](544-between-the-matches.md) · [Opening series](index.md)
+
+-->

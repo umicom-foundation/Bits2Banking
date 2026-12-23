@@ -29,11 +29,15 @@ A missing key eventually leaves an empty interval.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/search_interval/step-7.svg)
 
+**Do I need to read one more element when the bounds meet?**
+
+The distance between the bounds is now zero. There are no candidates left. Stop before computing another middle position or reading another element.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `while (lo < hi) {` in `search_interval.c`.
-3. Predict the result of this experiment. Change the key to 33.
+3. Change the key to 33.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -138,4 +142,8 @@ Change just the expected end for Mona from 1 to 2. Compile again. Look for `chec
 
 [Previous](06-file-positions.md) · [Next](08-lookup-name.md) · [Course contents](index.md) · [Office conversation 643](../../videos/scripts/meet-umicom/643-check-directory.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change the key to 33.
 -->

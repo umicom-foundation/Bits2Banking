@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/growing/40-find-captions.md
 
 PURPOSE:
-Trace two matching photographs from the printed guide to an exact caption range.
+Distinguish a single match from the complete set of calls in the average program.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,34 @@ LICENCE:
 MIT
 -->
 
+# Decide whether you need one call or every call
+
+Which statement in the [average program](33-reception.md) displays the result? A search for the first occurrence of `printf` leads to the prompt. The answer is at the other occurrence.
+
+## Check the two orders
+
+```text
+Source order        Index by name
+printf   1          printf   1
+scanf    2          printf   3
+printf   3          scanf    2
+```
+
+1. Follow the left column from top to bottom. Write down every number beside `printf`.
+2. Find the first `printf` in the right column and keep reading until the name changes.
+3. Compare the numbers from both columns. Both methods should give 1 and 3. Repeat with `scanf` and `puts`.
+
+You should find one call to `scanf` and none to `puts`. Decide which searches would answer a question about existence and which ones need to return every call number.
+
+[Previous](39-desk-index.md) · [Next](41-every-lift.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Trace two matching photographs from the printed guide to an exact caption range.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # When two photographs have the same caption
 
 Sara photographed the lift by the window and the lift by reception. Both pictures are labelled Lift. She needs the two picture numbers for the designer. If you found one of them on page 2, would you keep looking?
@@ -110,3 +138,5 @@ Look at the line that tests `order`. A negative value means the middle caption b
 These positions describe the current sorted index. Rebuild it if pages change. The helper accepts an empty index and returns two zeroes. The file reader still expects at least one picture. The word comparison uses the exact spelling stored in each caption.
 
 Read [both pages](46-both-edges.md) and [check the result against the original guide](47-check-captions.md). Return to [the previous project](39-desk-index.md) or [the course index](index.md).
+
+-->

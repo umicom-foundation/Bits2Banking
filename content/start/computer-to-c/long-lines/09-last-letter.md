@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/long-lines/09-last-letter.md
 
 PURPOSE:
-Return the last piece of text once when the final newline is missing.
+Read the final title even when its last letter is followed immediately by EOF.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,93 @@ LICENCE:
 MIT
 -->
 
+# Keep the last byte before EOF
+
+**What if the final title has no newline?**
+
+## 1. Find the last letter
+
+Look at the string for lesson 82. Its last word is `free`. The program writes the text to a temporary file using `fputs`. It adds no newline. `fseek` returns to the beginning before reading.
+
+![Trace the final two reads. First EOF            deliver saved text](../../../assets/illustrations/c-workshop/score-series/wide-text-09-trace.svg)
+
+## 2. Read `title-final-byte.c`
+
+Save these supporting files in the same folder. [course-line.h](../../../labs/native/score-series/course-line.h) and [course-line.c](../../../labs/native/score-series/course-line.c)
+
+Save [title-final-byte.c](../../../labs/native/score-series/title-final-byte.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "course-line.h"
+#include <stdlib.h>
+
+int main(void)
+{
+    FILE *io = tmpfile();
+    if (!io)
+        return 2;
+    const char last[] = "82. Dynamic Memory Allocation: malloc, calloc, realloc and free";
+    if (fputs(last, io) == EOF || fseek(io, 0, SEEK_SET)) {
+        fclose(io);
+        return 2;
+    }
+    struct course_line row = {0};
+    enum course_read first = read_course_line(io, &row);
+    if (first == COURSE_TEXT && row.size) {
+        printf("Bytes %zu\n", row.size);
+        printf("Last [%c]\n", row.text[row.size - 1]);
+        printf("Has ending %d\n", row.ended);
+    }
+    enum course_read next = read_course_line(io, &row);
+    free(row.text);
+    if (fclose(io) || first != COURSE_TEXT || next != COURSE_END)
+        return 2;
+    puts("Next read reached the end");
+    return 0;
+}
+```
+
+End of input has two meanings for this reader. If it has accumulated text, it returns that final line with `ended` set to zero. A later call with no bytes left returns `COURSE_END`. Check `row.size` before subtracting one for the final byte.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `title-final-byte.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra title-final-byte.c course-line.c -o title-final-byte.exe
+.\title-final-byte.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra title-final-byte.c course-line.c -o title-final-byte
+./title-final-byte
+echo $?
+```
+
+**Expected result**
+
+![Check the last letter. Has ending 0](../../../assets/illustrations/c-workshop/score-series/wide-text-09-result.svg)
+
+If the temporary file cannot be created or repositioned, the program returns 2. Run in an environment where the C library can create a temporary file.
+
+**Try it yourself.** Add `\n` immediately before the closing double quote in the title string. Recompile. Predict which one of the four output lines changes. Why is the last letter still `e`?
+
+[Practice guide](../../../simple-steps/check-a-long-proof.md) · [File and compiler reference](../../../wiki/long-lines.md)
+
+[Previous](08-two-more-prints.md) · [Episode 525](../../../videos/scripts/meet-umicom/525-last-letter.md) · [Next](10-ending-policy.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Return the last piece of text once when the final newline is missing.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Recognise text at the end of a file
 
 You type Lift and save. Another editor adds a newline when it saves. Both editors show the same four letters. What does a C program read after the t?
@@ -103,3 +190,5 @@ When a printable byte arrives, `within_line` becomes 1. At the end of the first 
 Replace `"Lift"` in `plain` with `""`. Expect just `[end]` on that row. Replace it with `"\n"`. Expect `[break] [end]`. If you see `Cannot prepare sample`, check whether the current environment allows a temporary file.
 
 [Previous](08-two-more-prints.md) · [Next](10-ending-policy.md) · [Course contents](index.md) · [Office conversation 525](../../../videos/scripts/meet-umicom/525-last-letter.md)
+
+-->

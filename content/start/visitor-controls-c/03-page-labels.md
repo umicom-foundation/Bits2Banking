@@ -29,11 +29,15 @@ The window stores the pointer with a cleanup function. The callback borrows it.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/step_array/step-3.svg)
 
+**Why can’t I free the memory when the window first appears?**
+
+The button callback will need it later. The window holds the data and its release function. When that association is destroyed, the release function frees the structure.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `g_object_set_data_full(G_OBJECT(win), "view", state, g_free);` in `step_array.c`.
-3. Predict the result of this experiment. Identify the final argument.
+3. Identify the final argument.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -153,4 +157,8 @@ Visit page two, then page one, then page two again. Count the rows each time. If
 
 [Previous](02-page-heading.md) · [Next](04-row-on-page.md) · [Course contents](index.md) · [Office conversation 663](../../videos/scripts/meet-umicom/663-page-labels.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Identify the final argument.
 -->

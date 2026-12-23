@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/424-visit-viewer.md
 
 PURPOSE:
-Stage the office conversation “Which pages should I print for that visit?”
+Demonstrate the lesson with calendar-query.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do I try another date without reopening the file?
+
+**Episode 424** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Separate loading from asking
+
+*Sara and Sammy look at `calendar-query.c` on the office monitor.*
+
+**Sara** “I keep opening the same four records every time I want to check another date. Could we load the list once and leave the program running?”
+
+**Sammy** “Read the call to read_days and find the start of the loop. The file is loaded before the loop begins. Try a saved date, a valid date missing from the file and an impossible date, in that order.”
+
+## 0:25–1:15 · Prepare the three requests
+
+*Show [Prepare the three requests](../../../assets/illustrations/c-workshop/score-series/calendar-24-trace.svg) on @image1. Point to the two February dates and compare the day fields.*
+
+**Sara** “I'll try the leap day first. Then January the thirty-first. I'll finish with February the thirtieth. I expect three different answers.”
+
+**Sammy** “Each pass reads a new line. A blank line ends the session. A bad date produces a message and continue starts the next pass. A valid date goes to the lookup, which can return a record or report that none was saved.”
+
+**Sara** “If the second date is missing, is there any reason to reopen the file before I try the third one?”
+
+## 1:15–2:20 · Check the three replies
+
+*Show [Check the three replies](../../../assets/illustrations/c-workshop/score-series/calendar-24-result.svg) on @image1. Read the last two messages and distinguish their causes.*
+
+**Sammy** “The data haven't changed. All we need is a different request. Watch which variable receives the next line, and which one still holds the four saved records.”
+
+**Sara** “The text array changes as I type. The list is still there until I finish the program.”
+
+**Sammy** “Enter 2024-04-19 after an invalid request. Check that the program can still find day 110. Press Enter on an empty line to finish. If a valid request ends the session, check the loop's return statements.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/24-visit-viewer.md) · [Previous episode](423-ask-for-a-day.md) · [Next episode](425-compare-prints.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which pages should I print for that visit?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which pages should I print for that visit?
 
 **Episode 424** · Target 2:09 · Umicom office
@@ -90,3 +133,5 @@ Load [date-visit-viewer-result.png](../../../assets/illustrations/office-video/d
 **Sara.** I’ll keep both page numbers handy.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/24-visit-viewer.md) · [Previous episode](423-ask-for-a-day.md) · [Next episode](425-compare-prints.md) · [Opening series](index.md)
+
+-->

@@ -29,11 +29,15 @@ Each inner pair initialises one structure in field order.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_rows/step-3.svg)
 
+**How do I know where one record ends?**
+
+Follow one opening brace to its matching closing brace. Inside you’ll find a number and a score. The outer pair of braces encloses the whole list of records.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `struct score a[] = {{1, 72}, {2, 73}, {3, 33}};` in `score_rows.c`.
-3. Predict the result of this experiment. Sketch the three pairs before the assignment.
+3. Sketch the three pairs before the assignment.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -135,4 +139,8 @@ Run it again with `2x` for the quantity. Look for `Check the quantity.` A progra
 
 [Previous](02-separate-names.md) · [Next](04-replace-request.md) · [Course contents](index.md) · [Office conversation 575](../../videos/scripts/meet-umicom/575-badge-fields.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Sketch the three pairs before the assignment.
 -->

@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “Draw the two lines exactly as entered. Mark the newline after each. Now count the visible characters without those two separators.”
+**Islam** “Does the length include the square brackets on screen?”
+
+**Sammy** “Those brackets come from the format string. Measure the text between them. The newline has already been replaced with a zero, and the length calculation stops before that zero.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Count the printable bytes inside each pair of brackets.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the temporary stream above the text array. Mark the current stream position and the terminator in the array separately.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The lengths are 3 and 4.”
 
-**Sammy** “Here’s a question for the next step. How do we recognise a clean finish?”
+*Next question on @image1 · How do we recognise a clean finish?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/07-keep-list.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-files-c/07-keep-list.md) on screen.*
+
+[Work through the example](../../../start/visitor-files-c/07-keep-list.md) · [Previous episode](586-choose-list.md) · [Next episode](588-find-visitor.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Can we try a new list without losing the one we
 
 [Work through the example](../../../start/visitor-files-c/07-keep-list.md) · [Previous episode](586-choose-list.md) · [Next episode](588-find-visitor.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Draw the two lines exactly as entered. Mark the newline after each. Now count the visible characters without those two separators.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/07-keep-list.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do we recognise a clean finish?”
 -->

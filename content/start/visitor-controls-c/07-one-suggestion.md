@@ -29,11 +29,15 @@ The label should reflect the new index as soon as the click finishes.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/step_array/step-7.svg)
 
+**Which instruction decides whether I see the old or the new number?**
+
+Find the assignment to the index and the formatting call below it. The formatting call reads the updated position. Reversing those operations would display the previous selection.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `g_snprintf(line, sizeof line, "%d", a[state->index]);` in `step_array.c`.
-3. Predict the result of this experiment. Predict the third click from startup.
+3. Predict the third click from startup.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -136,4 +140,8 @@ Clear the field, type `Ax` and press Enter. There is no row to open. Now try `Al
 
 [Previous](06-page-search.md) · [Next](08-paged-file.md) · [Course contents](index.md) · [Office conversation 667](../../videos/scripts/meet-umicom/667-one-suggestion.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Predict the third click from startup.
 -->

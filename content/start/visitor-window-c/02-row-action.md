@@ -29,11 +29,15 @@ GTK calls the connected function when the application is activated.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_score/step-2.svg)
 
+**Does connecting the signal open the window straight away?**
+
+Look at the order in main. We register a function and then run the application. When GTK delivers the activation signal, the registered function starts building the window.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `g_signal_connect(app, "activate", G_CALLBACK(open_window), NULL);` in `show_score.c`.
-3. Predict the result of this experiment. Trace the connection to open\_window.
+3. Trace the connection to open\_window.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -149,4 +153,8 @@ Click the last name and then the first. Expect `Opened row 3.` followed by `Open
 
 [Previous](01-visitor-list.md) · [Next](03-row-details.md) · [Course contents](index.md) · [Office conversation 622](../../videos/scripts/meet-umicom/622-row-action.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the connection to open\_window.
 -->

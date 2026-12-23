@@ -37,21 +37,35 @@ MIT
             value < 0 || value > 100) {
 ~~~
 
-**Sammy** “Enter 72 on the first line. Keep 73 and 33 ready for the next two prompts. Give each value its own line so we can follow it from the keyboard into memory.”
+**Islam** “If the function returns zero either way, how do I tell?”
+
+**Sammy** “Watch where the end pointer lands. When you enter a zero, conversion moves past a digit. For an empty line, the pointer stays at the start. That’s the comparison on the left.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Press Enter without a value and then enter 0.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the entered text visible. Mark the first unconverted character and follow the checks in the order written.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The blank line repeats the question. Zero advances to the next one.”
 
-**Sammy** “Here’s a question for the next step. What if I type a decimal point?”
+**Islam** “Will the number on the prompt change if I just press Enter?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/10-copy-count.md) on screen.*
+**Sammy** “Watch the prompt on the next pass. It repeats after a blank reply. Entering the digit 0 instead supplies a valid score and advances the count.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+Empty line → same prompt       0 → next prompt
+~~~
+
+*Next question on @image1 · What if I type a decimal point?*
+
+*Leave the [written exercise](../../../start/reading-input-c/10-copy-count.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/10-copy-count.md) · [Previous episode](565-two-answers.md) · [Next episode](567-confirm-badge.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +138,14 @@ Stage the office conversation “Would you print two badges if I typed 2x?”
 
 [Work through the example](../../../start/reading-input-c/10-copy-count.md) · [Previous episode](565-two-answers.md) · [Next episode](567-confirm-badge.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Enter 72 on the first line. Keep 73 and 33 ready for the next two prompts. Give each value its own line so we can follow it from the keyboard into memory.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/10-copy-count.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What if I type a decimal point?”
 -->

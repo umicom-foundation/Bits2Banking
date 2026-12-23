@@ -37,21 +37,25 @@ MIT
     struct score saved = a[1];
 ~~~
 
-**Sammy** “Write three rows with the number on the left and the score on the right. Circle the middle score. Keep a separate copy of the middle row before making the change.”
+**Islam** “What units are we dividing here?”
+
+**Sammy** “The top gives the size in bytes of the entire array. The bottom gives the size of one complete record, including any padding. The quotient counts records. This works here because we have the array itself.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Count the elements and compare with n.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the number and value columns. Keep the saved row separate and mark the assignment before updating any displayed value.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The result is three structures, each with two fields.”
 
-**Sammy** “Here’s a question for the next step. Does a saved structure change later?”
+*Next question on @image1 · Does a saved structure change later?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/04-replace-request.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-rows-c/04-replace-request.md) on screen.*
+
+[Work through the example](../../../start/visitor-rows-c/04-replace-request.md) · [Previous episode](575-badge-fields.md) · [Next episode](577-two-requests.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Can I change my name and keep my old badge if I
 
 [Work through the example](../../../start/visitor-rows-c/04-replace-request.md) · [Previous episode](575-badge-fields.md) · [Next episode](577-two-requests.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Write three rows with the number on the left and the score on the right. Circle the middle score. Keep a separate copy of the middle row before making the change.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/04-replace-request.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does a saved structure change later?”
 -->

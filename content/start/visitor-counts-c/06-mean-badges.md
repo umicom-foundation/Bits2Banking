@@ -29,11 +29,15 @@ The increment adds one to the existing count.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_counts/step-6.svg)
 
+**Will the second occurrence overwrite the first count?**
+
+An increment uses the count already there. On the first visit it changes zero to one. The second visit starts with that one and adds another mark.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `++frequency[value];` in `score_counts.c`.
-3. Predict the result of this experiment. Track both occurrences of 72.
+3. Track both occurrences of 72.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -135,4 +139,8 @@ Change Amir's three to one in the practice file. Fourteen divided by seven is ex
 
 [Previous](05-rebuild-total.md) · [Next](07-popular-counts.md) · [Course contents](index.md) · [Office conversation 674](../../videos/scripts/meet-umicom/674-mean-badges.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Track both occurrences of 72.
 -->

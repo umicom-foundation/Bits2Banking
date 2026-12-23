@@ -37,21 +37,25 @@ MIT
     const char *last = strrchr(text, 'o');
 ~~~
 
-**Sammy** “If the first search fails, stop before subtracting pointers.”
+**Sara** “What changes when I add a star in front of found?”
+
+**Sammy** “The star reads one character at the address. Pair that character with the character conversion. For the string conversion, pass the address so printing can continue to the end of the string.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Replace the second printf conversion with %c and its argument with \*found. Run it again.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show a single row of characters with zero-based positions. Keep the first and last matches on that same row and leave absent matches unmarked.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The line now contains just the letter o after its label. Restore %s and found together.”
 
-**Sammy** “Here’s a question for the next step. How do I locate the final occurrence?”
+*Next question on @image1 · How do I locate the final occurrence?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-results-c/06-order-results.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-results-c/06-order-results.md) on screen.*
+
+[Work through the example](../../../start/visitor-results-c/06-order-results.md) · [Previous episode](617-same-spelling.md) · [Next episode](619-check-rows.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Can we put these names in order and keep the ti
 
 [Work through the example](../../../start/visitor-results-c/06-order-results.md) · [Previous episode](617-same-spelling.md) · [Next episode](619-check-rows.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the first search fails, stop before subtracting pointers.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-results-c/06-order-results.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do I locate the final occurrence?”
 -->

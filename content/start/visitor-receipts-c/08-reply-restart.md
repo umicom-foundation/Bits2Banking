@@ -29,11 +29,15 @@ Each call has its own key and comparison. A failed first call does not prevent t
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/stop_visit/step-8.svg)
 
+**Does the failure of the first search stop the second one?**
+
+Each call receives its own key and predicate. Follow both else branches. For the second search, compare the smallest available score with the strict boundary.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `else puts("No lower score");` in `stop_visit.c`.
-3. Predict the result of this experiment. With the original lengths use 1 for equality and 33 for below.
+3. With the original lengths use 1 for equality and 33 for below.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -135,4 +139,8 @@ We can carry yesterday’s decision into the next program by writing those three
 
 [Can I keep a receipt after the program closes?](../visitor-slip-c/01-slip-create.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. With the original lengths use 1 for equality and 33 for below.
 -->

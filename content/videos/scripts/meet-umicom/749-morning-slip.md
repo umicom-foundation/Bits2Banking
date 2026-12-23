@@ -37,21 +37,25 @@ MIT
     char *end;
 ~~~
 
-**Sammy** “The program name occupies the first slot. We need exactly one more slot for the index.”
+**Islam** “Where did the extra argument come from?”
+
+**Sammy** “In this invocation the first entry describes the program. The index you typed follows it. Count the entries before reading that second one because the user might have omitted it.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Run once without the number and once with two numbers.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the exact command line visible. Trace the argument through conversion and bounds checks before highlighting any array element.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Both calls stop at the argument count check.”
 
-**Sammy** “Here’s a question for the next step. What does base ten mean here?”
+*Next question on @image1 · What does base ten mean here?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/01-morning-slip.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-confirm-c/01-morning-slip.md) on screen.*
+
+[Work through the example](../../../start/visitor-confirm-c/01-morning-slip.md) · [Previous episode](748-note-draft.md) · [Next episode](750-key-reply.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Can you read my order back to me?”
 
 [Work through the example](../../../start/visitor-confirm-c/01-morning-slip.md) · [Previous episode](748-note-draft.md) · [Next episode](750-key-reply.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The program name occupies the first slot. We need exactly one more slot for the index.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/01-morning-slip.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does base ten mean here?”
 -->

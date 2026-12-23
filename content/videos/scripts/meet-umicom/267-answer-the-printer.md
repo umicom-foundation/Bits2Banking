@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/267-answer-the-printer.md
 
 PURPOSE:
-Stage the office conversation “Can I check a different heading without changing the program?”
+Show how to choose a file and keyword when running the program with query-word.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I change both the file and the search term without recompiling?
+
+**Episode 267** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Follow the argument numbers
+
+*Sara and Sammy look at `query-word.c` on the office monitor.*
+
+**Sara** “Sammy, I've been changing the filename in the program and compiling it again. Can I just tell it which file to use when I run it?”
+
+**Sammy** “Yes. Let's put the filename after the program name. Leave a space, then type the word you want to look up. How many arguments do you think the program sees?”
+
+## 0:25–1:15 · Separate the arguments
+
+*Show [Separate the arguments](../../../assets/illustrations/c-workshop/score-series/lookup-27-trace.svg) on @image1. Match the two arguments with their positions in argv.*
+
+**Sara** “I've typed two things after the command. I remember the program name counts as well, so that makes three.”
+
+**Sammy** “Right. The filename is at index one and the word is at index two. Keep the word the same and change just the filename. What do you get for Alignas?”
+
+**Sara** “Line one in the first file and line seven in the other one. I didn't have to touch the source. What if I ask it for int?”
+
+## 1:15–2:20 · Read the line numbers
+
+*Show [Read the line numbers](../../../assets/illustrations/c-workshop/score-series/lookup-27-result.svg) on @image1. Keep the keyword fixed while changing just the filename.*
+
+**Sammy** “Go ahead. The program can open the file and check every word, but int isn't one of the seven additions. Look at the exit status after the message.”
+
+**Sara** “It says absent and I get one. Now I've left the word off the end of the command and I get two. Does it even open the file that time?”
+
+**Sammy** “Look at the very first condition in main. It checks the number of arguments before using either of them. That's where the program stops on your last command.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/27-answer-the-printer.md) · [Previous episode](266-pair-the-pages.md) · [Next episode](268-choose-a-heading.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I check a different heading without changing the program?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I check a different heading without changing the program?
 
 **Episode 267** · Target 2:09 · Umicom office
@@ -94,3 +137,5 @@ Load [proof-answer-the-printer-result.png](../../../assets/illustrations/office-
 [Work through the example](../../../start/computer-to-c/lookup/27-answer-the-printer.md) · [Previous episode](266-pair-the-pages.md) · [Opening series](index.md)
 
 [Next episode · Who changed the capital letters in my index?](268-choose-a-heading.md)
+
+-->

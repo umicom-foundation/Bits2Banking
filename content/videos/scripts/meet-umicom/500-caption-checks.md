@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/500-caption-checks.md
 
 PURPOSE:
-Stage the office conversation “Can I check all the printer’s replies with one command?”
+Demonstrate the lesson with outline-suite.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which check failed and which file should I open?
+
+**Episode 500** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read one test row
+
+*Sara and Sammy look at `outline-suite.c` on the office monitor.*
+
+**Sara** “I've got five files to check now. If the program only tells me that something failed, I'll have to open them one after the other to find out which one.”
+
+**Sammy** “Start with loop-swapped.txt in the table. The file should load, the two exchanged titles should count as two changes and the exact sequence should differ. Compare that prediction with the row for loop-order.txt before running the program.”
+
+## 0:25–1:15 · Compare the five expectations
+
+*Show [Compare the five expectations](../../../assets/illustrations/c-workshop/score-series/outline-test-08-trace.svg) on @image1. Point to the two rows with different kinds of exchange.*
+
+**Sara** “The order file keeps the titles with their numbers. The swapped file doesn't. They both change the sequence, but only one changes the content.”
+
+**Sammy** “Each case names a file and its expected result. The helper checks the loader first. For valid files it compares the counts and the sequence. For the rejected file it checks that the original entries survived. The loop prints the filename beside every decision.”
+
+**Sara** “Why does the repeated number file say pass? I thought we wanted the reader to reject it.”
+
+## 1:15–2:20 · Read the five decisions
+
+*Show [Read the five decisions](../../../assets/illustrations/c-workshop/score-series/outline-test-08-result.svg) on @image1. Match each filename to its expected decision.*
+
+**Sammy** “Read the expected status for that row. The test also knows which line should fail. What would it say if the file happened to be missing instead?”
+
+**Sara** “That would be a different failure. It wouldn't prove the reader recognised a repeated number. Now I can see why every file needs its own expected answer.”
+
+**Sammy** “Change the expected title count for loop-swapped.txt from two to one. Compile again. Look for one line marked FAIL, four passes and an exit status of one. Restore the two and repeat the check.”
+
+[Follow the written steps](../../../start/computer-to-c/caption-tests/08-caption-checks.md) · [Previous episode](499-refuse-and-keep.md) · [Next episode](501-which-line.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I check all the printer’s replies with one command?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I check all the printer’s replies with one command?
 
 **Episode 500** · Target 2:10 · Umicom office
@@ -90,3 +133,5 @@ Load [test-caption-checks-result.png](../../../assets/illustrations/office-video
 [Work through the example](../../../start/computer-to-c/caption-tests/08-caption-checks.md) · [Previous episode](499-refuse-and-keep.md) · [Opening series](index.md)
 
 [Next episode · Which line do you want me to change?](501-which-line.md)
+
+-->

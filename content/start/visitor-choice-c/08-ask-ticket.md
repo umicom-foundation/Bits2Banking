@@ -29,11 +29,15 @@ When count is zero the display loop has no entries to print. The selection rule 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/occurrences/step-8.svg)
 
+**What keeps the program from reading an unfilled slot?**
+
+The result count is zero. Every positive choice exceeds that count, so control leaves before the selection line. Trace the guard immediately above it in the complete program.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `size_t index = positions[choice - 1];` in `occurrences.c`.
-3. Predict the result of this experiment. Change target to uppercase 'L'. Leave choice at 2. Compare the output with the lowercase search.
+3. Change target to uppercase 'L'. Leave choice at 2. Compare the output with the lowercase search.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -155,4 +159,8 @@ Read the two rows back aloud. If the screen says two for ticket 2 and three for 
 
 [Try the correction on a copy](../visitor-amend-c/01-copy-request.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change target to uppercase 'L'. Leave choice at 2. Compare the output with the lowercase search.
 -->

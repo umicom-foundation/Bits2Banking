@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/260-change-edition.md
 
 PURPOSE:
-Stage the office conversation “Can we keep our place when a new guide arrives?”
+Show how to choose a keyword at the command line with lookup-edition.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What will the two lists say about printf?
+
+**Episode 260** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Compare the result with the correct length
+
+*Adam and Sammy look at `lookup-edition.c` on the office monitor.*
+
+**Adam** “Sammy, you keep saying printf isn't a keyword. I've been using it since the first C program I wrote. How can it be missing from both of these lists?”
+
+**Sammy** “Let's look at the beginning of that program. Which header did we include to get the declaration for printf?”
+
+## 0:25–1:15 · Separate the three questions
+
+*Show [Separate the three questions](../../../assets/illustrations/c-workshop/score-series/lookup-19-trace.svg) on @image1. Read the two headings before looking up each name.*
+
+**Adam** “Stdio dot h. I remember that. We also used scanf from the same header. So those are functions we can call.”
+
+**Sammy** “Exactly. Now look at the word return near the end. Did we have to include a header to give that word its meaning?”
+
+**Adam** “No. That's part of the language itself. Can I check return in both tables without going back and changing the program?”
+
+## 1:15–2:20 · Try a library name
+
+*Show [Try a library name](../../../assets/illustrations/c-workshop/score-series/lookup-19-result.svg) on @image1. Change just the argument between the two runs.*
+
+**Sammy** “You can. Run the same command with return after the program name. Then try the keyword with the underscore and capital G in Generic. What do the two lines tell you?”
+
+**Adam** “Return gives me one in both. Generic with that exact spelling gives me zero and then one. If a word gives me two zeros, can I use it as my own name?”
+
+**Sammy** “That check alone can't tell you. There are other rules about names reserved for the library and the implementation. All we've asked here is whether the word occurs in those two keyword lists.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/19-change-edition.md) · [Previous episode](259-compare-piles.md) · [Next episode](261-keep-working-guide.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we keep our place when a new guide arrives?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we keep our place when a new guide arrives?
 
 **Episode 260** · Target 2:14 · Umicom office
@@ -88,3 +131,5 @@ Load [edition-change-edition-result.png](../../../assets/illustrations/office-vi
 **Sammy.** I’ll keep a note of the edition beside the number. Now I can tell them which page to turn to.
 
 [Work through the example](../../../start/computer-to-c/lookup/19-change-edition.md) · [Previous episode](259-compare-piles.md) · [Next episode](261-keep-working-guide.md) · [Opening series](index.md)
+
+-->

@@ -29,11 +29,15 @@ The vertical box lays out its children in insertion order.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/refresh_score/step-3.svg)
 
+**Does the order of the declarations decide which comes first?**
+
+Follow the two append calls. The box is vertical. The first widget appended occupies the top position, even if its variable was declared later in the source.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `gtk_box_append(GTK_BOX(box), button);` in `refresh_score.c`.
-3. Predict the result of this experiment. Trace which widget enters the box first.
+3. Trace which widget enters the box first.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -152,4 +156,8 @@ Paste a name, select all the letters, then replace them with a single space. Sho
 
 [Previous](02-clear-entry.md) · [Next](04-try-refresh.md) · [Course contents](index.md) · [Office conversation 631](../../videos/scripts/meet-umicom/631-enable-clear.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace which widget enters the box first.
 -->

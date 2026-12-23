@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/245-empty-guide.md
 
 PURPOSE:
-Stage the office conversation “What happens before the first photograph arrives?”
+Show how to check empty and single-element searches with search-limits.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What does the search do when the length is zero?
+
+**Episode 245** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Cover the unused part
+
+*Adam and Sammy look at `search-limits.c` on the office monitor.*
+
+**Adam** “Sammy, can we actually search an empty list? What's the point of passing in an array if we're going to tell the function there's nothing in it?”
+
+**Sammy** “Let me show you why I put that in the first check. Watch the line that works out the middle position. When we give it a length of zero, does it get there?”
+
+## 0:25–1:15 · Read only the stated length
+
+*Show [Read only the stated length](../../../assets/illustrations/c-workshop/score-series/lookup-02-trace.svg) on @image1. Cover every entry before tracing the first check.*
+
+**Adam** “The loop says the lower number has to be smaller than the upper one. They're both zero. It doesn't even go in.”
+
+**Sammy** “Exactly. We've just checked an important case without needing to make another array. Now I'll let it see one entry. What would you expect if we search for printf?”
+
+**Adam** “It's the first one, so we start at zero and finish just before one. If you give it the next entry as well, the end should go up to two.”
+
+## 1:15–2:20 · Follow the upper boundary
+
+*Show [Follow the upper boundary](../../../assets/illustrations/c-workshop/score-series/lookup-02-result.svg) on @image1. Uncover scanf and ask what the fourth result would be.*
+
+**Sammy** “Right. Now I'm going to show it the third name. Would you still expect the end of the matching group to be the same as the length?”
+
+**Adam** “No, the last one's scanf. We'd still have only two. That means the check we wrote for the first three runs is going to complain.”
+
+**Sammy** “It will. Leave the search alone for a moment. Write down what the fourth answer should be and change the check to allow for it.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/02-empty-guide.md) · [Previous episode](244-missing-position.md) · [Next episode](246-capital-letter.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What happens before the first photograph arrives?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What happens before the first photograph arrives?
 
 **Episode 245** · Target 2:15 · Umicom office
@@ -94,3 +137,5 @@ Load [desk-empty-guide-result.png](../../../assets/illustrations/office-video/de
 **Adam.** The last one. The first two drawings never used the fourth picture in the first place.
 
 [Work through the example](../../../start/computer-to-c/lookup/02-empty-guide.md) · [Previous episode](244-missing-position.md) · [Next episode](246-capital-letter.md) · [Opening series](index.md)
+
+-->

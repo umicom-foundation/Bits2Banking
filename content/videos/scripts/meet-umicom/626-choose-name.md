@@ -37,21 +37,25 @@ MIT
     gtk_box_append(GTK_BOX(box), label);
 ~~~
 
-**Sammy** “If the window is empty, check both the append call and the main child of the window.”
+**Sara** “Will the label lose its text when the function returns?”
+
+**Sammy** “The character array belongs to this function. GTK takes a copy of the label text. Once the function returns the label can still display that copy.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change Score to Value in the format.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the source and the finished window side by side. Trace the label back to its text and the window back to its application.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The window displays Value followed by the score.”
 
-**Sammy** “Here’s a question for the next step. Why do we need a box?”
+*Next question on @image1 · Why do we need a box?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-window-c/06-choose-name.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-window-c/06-choose-name.md) on screen.*
+
+[Work through the example](../../../start/visitor-window-c/06-choose-name.md) · [Previous episode](625-live-results.md) · [Next episode](627-check-display.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Whose quantity am I looking at?”
 
 [Work through the example](../../../start/visitor-window-c/06-choose-name.md) · [Previous episode](625-live-results.md) · [Next episode](627-check-display.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the window is empty, check both the append call and the main child of the window.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-window-c/06-choose-name.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why do we need a box?”
 -->

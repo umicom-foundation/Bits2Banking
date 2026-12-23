@@ -29,11 +29,15 @@ An ordinary binary search can stop at any equal value.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/lower_bound/step-2.svg)
 
+**Can we return as soon as we see seventy-two?**
+
+If we only needed any occurrence, yes. We want the first one. Look immediately to the left of the first position examined. That’s why the search has more work to do.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const int key = 72;` in `lower_bound.c`.
-3. Predict the result of this experiment. Calculate the first probe for four elements.
+3. Calculate the first probe for four elements.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -122,4 +126,8 @@ Replace `const char question[]` with `const char question[12]`. Leave the initia
 
 [Previous](01-start-of-name.md) · [Next](03-scan-prefix.md) · [Course contents](index.md) · [Office conversation 646](../../videos/scripts/meet-umicom/646-prefix-width.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Calculate the first probe for four elements.
 -->

@@ -22,23 +22,39 @@ MIT
 A zero byte ends a C string. Replacing the newline leaves only the text before Enter for the conversion.
 
 ~~~c
-        }
-        char *newline = strchr(line, '\n');
         if (!newline) {
+            puts("Long or unfinished line");
+            return 1;
+        }
+        *newline = '\0';
+        char *end;
+        errno = 0;
 ~~~
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-8.svg)
 
+**Does that put the digit zero after the two?**
+
+The digit zero would change the number. Here we write the byte that ends a string. Follow the pointer to the old newline. The digits stay exactly where they were.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
-2. Find `char *newline = strchr(line, '\n');` in `read_scores.c`.
-3. Predict the result of this experiment. Redraw the first four cells for 72 after this assignment.
-4. Compare your prediction with the relevant value or message.
+2. Find `*newline = '\0';` in `read_scores.c`.
+3. Redraw the first four cells for 72 after this assignment.
+4. Circle the first zero byte. Read only the characters to its left.
 
 ## Check your reasoning
 
-The first two cells still contain digits. The third now ends the string.
+For `72`, the first four cells now hold `'7'`, `'2'`, `'\0'` and `'\0'`. The first zero ends the string. The second was already there after the read.
+
+**Why are there two zero bytes next to each other now?**
+
+The reader already wrote a zero after the newline. We have just written a second zero one place earlier. Reading the string stops at that earlier one.
+
+~~~text
+Before     '7'  '2'  '\n'  '\0'      After     '7'  '2'  '\0'  '\0'
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 564](../../videos/scripts/meet-umicom/564-last-line.md)
 
@@ -144,4 +160,20 @@ Change the third sample to `"East\n"`. Expect `Other input.` because this sample
 
 [Previous](07-fresh-answer.md) · [Next](09-two-answers.md) · [Course contents](index.md) · [Office conversation 564](../../videos/scripts/meet-umicom/564-last-line.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Redraw the first four cells for 72 after this assignment.
+
+~~~c
+        }
+        char *newline = strchr(line, '\n');
+        if (!newline) {
+~~~
+
+2. Find `char *newline = strchr(line, '\n');` in `read_scores.c`.
+
+The first two cells still contain digits. The third now ends the string.
+
+4. Compare your prediction with the relevant value or message.
 -->

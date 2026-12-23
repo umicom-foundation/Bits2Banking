@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/328-close-the-gap.md
 
 PURPOSE:
-Stage the office conversation “If I take out the middle card, where does the next one go?”
+Show how to close the gap after removing a name with remove-label.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What happens to output when I remove average?
+
+**Episode 328** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Count the rows after the match
+
+*Islam and Sammy look at `remove-label.c` on the office monitor.*
+
+**Islam** “Sammy, if I remove average from the middle, I'll be left with sum at the beginning and output at the end. How will the loop know to skip the gap?”
+
+**Sammy** “Let's see whether we can avoid leaving a gap. Put the three entries on one line. Cover the one in the middle and tell me how many entries come after it.”
+
+## 0:25–1:15 · Move the whole entry
+
+*Show [Move the whole entry](../../../assets/illustrations/c-workshop/score-series/named-16-trace.svg) on @image1. Show the one entry after average and move both its fields.*
+
+**Islam** “Just output. I could put that where average was. Do I move the word output first and then change the number underneath it?”
+
+**Sammy** “Look at the type of one element in this array. It holds a complete record. We can move the name and number together. What does the function need to know about the size?”
+
+**Islam** “How many bytes to move. There's one entry after the gap, so we need the size of one whole entry. What about the count?”
+
+## 1:15–2:20 · Read the remaining entries
+
+*Show [Read the remaining entries](../../../assets/illustrations/c-workshop/score-series/named-16-result.svg) on @image1. Check that output moved to index 1 and still refers to line 11.*
+
+**Sammy** “We reduce it by one. Now read the two occupied places from the terminal. What happened to the eleven that was beside output?”
+
+**Islam** “It's still there. Only the index changed. If I removed the last entry instead there wouldn't be anything to move into its place.”
+
+**Sammy** “Exactly. Try that next. Put your finger on the line where we check how many rows follow the match. With none following, we can go straight to changing the count.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/16-close-the-gap.md) · [Previous episode](327-move-one-mark.md) · [Next episode](329-look-again.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “If I take out the middle card, where does the next one go?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # If I take out the middle card, where does the next one go?
 
 **Episode 328** · Target 2:10 · Umicom office
@@ -92,3 +135,5 @@ Load [names-close-the-gap-result.png](../../../assets/illustrations/office-video
 **Sara.** Right where that last card came from. The count tells me.
 
 [Work through the example](../../../start/computer-to-c/named-marks/16-close-the-gap.md) · [Previous episode](327-move-one-mark.md) · [Next episode](329-look-again.md) · [Opening series](index.md)
+
+-->

@@ -37,13 +37,15 @@ MIT
     }
 ~~~
 
-**Sammy** “Both words have five letters. Only the second equals world.”
+**Adam** “Where does the pointer land after the first unsuccessful comparison?”
+
+**Sammy** “Move the length of the first word. You’re on the comma. On the next pass the separator check moves you to the w. No characters in the input were changed.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Search for hello and then world in separate runs.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the current pointer. Underline the next group of separators or letters and move the pointer only by the measured length.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “Check which characters belong to the separator set before comparing the words.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/08-which-search.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-words-c/08-which-search.md) on screen.*
+
+[Work through the example](../../../start/visitor-words-c/08-which-search.md) · [Previous episode](611-one-word-prompt.md) · [Next episode](613-row-ticket.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,12 @@ Stage the office conversation “How can the same three letters give me three di
 
 [Next episode · I asked for number two. Why have you given me number three?](613-row-ticket.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Both words have five letters. Only the second equals world.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/08-which-search.md) on screen.*
 -->

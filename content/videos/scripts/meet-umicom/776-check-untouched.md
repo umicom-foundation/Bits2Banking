@@ -37,21 +37,25 @@ MIT
     int one = mean(a, 1, &x) && x == 72;
 ~~~
 
-**Sammy** “Read the three checks from left to right. Each check has a result from the function and a condition that must also hold.”
+**Islam** “Would a large negative error pass a test for a small difference?”
+
+**Sammy** “It could if we compared the signed difference with a positive limit. Taking its absolute value measures the distance in either direction. A wrong expected total should fail that comparison.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change 178.0 to 177.0 in the check only.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the function status beside the output value for each call. Keep the previous value visible when the empty input is rejected.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The first flag falls to zero because the expected value is now too low.”
 
-**Sammy** “Here’s a question for the next step. What does a single input tell us?”
+*Next question on @image1 · What does a single input tell us?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-tests-c/04-check-untouched.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-tests-c/04-check-untouched.md) on screen.*
+
+[Work through the example](../../../start/visitor-tests-c/04-check-untouched.md) · [Previous episode](775-check-draft.md) · [Next episode](777-check-limits.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Why put Dana’s order in a test about Sam?”
 
 [Work through the example](../../../start/visitor-tests-c/04-check-untouched.md) · [Previous episode](775-check-draft.md) · [Next episode](777-check-limits.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Read the three checks from left to right. Each check has a result from the function and a condition that must also hold.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-tests-c/04-check-untouched.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does a single input tell us?”
 -->

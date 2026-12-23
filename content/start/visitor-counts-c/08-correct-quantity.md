@@ -29,11 +29,15 @@ The condition skips zero counts.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_counts/step-8.svg)
 
+**How can I tell an unused counter from a missing line?**
+
+The loop visits the counter even when its value is zero. Only the print statement is conditional. Trace one absent score and then a score you entered.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (frequency[value] != 0)` in `score_counts.c`.
-3. Predict the result of this experiment. Replace the final 72 with 100.
+3. Replace the final 72 with 100.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -150,4 +154,8 @@ A colleague who opens the file tomorrow will see one. To share the correction, y
 
 [Start with the exact two lines the reader needs](../visitor-save-c/01-two-lines.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Replace the final 72 with 100.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/lookup/16-follow-the-id.md
 
 PURPOSE:
-Look across a complete guide by picture ID when a caption search no longer finds it.
+Find the same keyword at different indexes in two standard editions.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,75 @@ LICENCE:
 MIT
 -->
 
+# Look up the same keyword in two editions
+
+Find `int` in each table. Its spelling stayed the same, but seven more entries now occur before it in this ordering.
+
+## 1. Count from zero
+
+The function `word_index` visits each name until `strcmp` gives zero. It returns the array length when the search ends without a match.
+
+![Read the local order. C11     if 25    inline 26    int 27    long 28](../../../assets/illustrations/c-workshop/score-series/lookup-16-trace.svg)
+
+## 2. Read `locate-int.c`
+
+Save these supporting files in the same folder. [c-words.h](../../../labs/native/score-series/c-words.h) and [c-words.c](../../../labs/native/score-series/c-words.c)
+
+Save [locate-int.c](../../../labs/native/score-series/locate-int.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "c-words.h"
+#include <stdio.h>
+
+int main(void)
+{
+    size_t a = word_index(c99, WORDS_99, "int");
+    size_t b = word_index(c11, WORDS_11, "int");
+    if (a == WORDS_99 || b == WORDS_11)
+        return 1;
+    printf("C99[%zu] = %s\n", a, c99[a]);
+    printf("C11[%zu] = %s\n", b, c11[b]);
+    return 0;
+}
+```
+
+The program checks each result against the length of the corresponding table before using it. The numbers 20 and 27 describe positions in our arrays. They carry no special meaning in C.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `locate-int.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra locate-int.c c-words.c -o locate-int.exe
+.\locate-int.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra locate-int.c c-words.c -o locate-int
+./locate-int
+echo $?
+```
+
+![Follow the word. C11\[27\] = int](../../../assets/illustrations/c-workshop/score-series/lookup-16-result.svg)
+
+Replace both search terms with `_Bool`. Expect indexes 0 and 3. Try `_Atomic` in both calls. The program returns 1 without printing either line because the first lookup fails.
+
+[Practice guide](../../../simple-steps/compare-print-editions.md) · [File and compiler reference](../../../wiki/caption-lookup.md)
+
+[Previous](15-count-editions.md) · [Episode 257](../../../videos/scripts/meet-umicom/257-follow-the-id.md) · [Next](17-order-the-ids.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Look across a complete guide by picture ID when a caption search no longer finds it.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Find a photograph after its caption changes
 
 Picture 17 is missing from the revised list of lifts. It might still be in the guide under a longer name. Look for the picture number before deciding what happened.
@@ -92,3 +161,5 @@ The photograph still exists. The new title includes a direction, so a whole-titl
 Look up 68 instead. The original file should report absent. The new one should say Lift. Now use 42. The caption is unchanged even though its page moved.
 
 [Previous](15-count-editions.md) · [Next](17-order-the-ids.md) · [Course contents](index.md) · [Office conversation 257](../../../videos/scripts/meet-umicom/257-follow-the-id.md)
+
+-->

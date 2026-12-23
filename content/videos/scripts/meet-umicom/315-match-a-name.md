@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/315-match-a-name.md
 
 PURPOSE:
-Stage the office conversation “Why did lift open the lift lobby?”
+Show how to compare the full spelling of a name with whole-label.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does print match printf?
+
+**Episode 315** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Compare one character at a time
+
+*Sara and Sammy look at `whole-label.c` on the office monitor.*
+
+**Sara** “Sammy, if I ask you to find print in our C program, you'd have a good idea what I meant. Would the computer find it as well?”
+
+**Sammy** “That depends on the question we ask. Are you looking for a word that starts with those letters, or are you asking whether you've typed the entire name?”
+
+## 0:25–1:15 · Find the first difference
+
+*Show [Find the first difference](../../../assets/illustrations/c-workshop/score-series/named-03-trace.svg) on @image1. Cover the final f and point to the end of each string.*
+
+**Sara** “I want the entire name. I've just noticed there's an f on the end of the function we used to print the average. What does C compare after the t?”
+
+**Sammy** “Let's put the two strings underneath one another. At the end of print there's a zero byte. In the other string there's still an f in that position. Would you call those equal?”
+
+**Sara** “No. I follow that. What I don't understand is why you've put two equals signs and a zero after the function call.”
+
+## 1:15–2:20 · Read the equality check
+
+*Show [Read the equality check](../../../assets/illustrations/c-workshop/score-series/named-03-result.svg) on @image1. Explain why the equal strings produce a printed one.*
+
+**Sammy** “Look at the second result. The comparison function gives us zero when both spellings agree. We're asking whether the reply was zero. In C a true comparison gives us one.”
+
+**Sara** “So the one beside printf says yes, they're the same. With a capital P it says no, even though the rest is identical.”
+
+**Sammy** “Exactly. Try a space after the last letter. You might hardly notice the space on the screen. See whether the comparison notices it.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/03-match-a-name.md) · [Previous episode](314-read-the-list.md) · [Next episode](316-missing-name.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did lift open the lift lobby?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did lift open the lift lobby?
 
 **Episode 315** · Target 2:12 · Umicom office
@@ -92,3 +135,5 @@ Load [names-match-a-name-result.png](../../../assets/illustrations/office-video/
 **Sara.** Leave the lobby at the top of the list. Ask for lift again. If you bring me thirty we’re getting somewhere.
 
 [Work through the example](../../../start/computer-to-c/named-marks/03-match-a-name.md) · [Previous episode](314-read-the-list.md) · [Next episode](316-missing-name.md) · [Opening series](index.md)
+
+-->

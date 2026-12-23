@@ -29,11 +29,15 @@ Writing a zero byte creates an earlier terminator. Later bytes remain in the arr
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_strings/step-7.svg)
 
+**Where do the remaining characters go if I put a zero in the middle?**
+
+They can still be present in the array. A string operation stops at the new first zero. Draw the complete array and underline only the part that the string conversion will print.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("After change: %s %s\n", a, b);` in `compare_strings.c`.
-3. Predict the result of this experiment. In your copy set b[1] to zero and inspect the output.
+3. In your copy set b[1] to zero and inspect the output.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ Try `"6"` in place of `"3x"`. This time every character is a digit. You should s
 
 [Previous](06-field-range.md) · [Next](08-field-cases.md) · [Course contents](index.md) · [Office conversation 819](../../videos/scripts/meet-umicom/819-field-retain.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. In your copy set b[1] to zero and inspect the output.
 -->

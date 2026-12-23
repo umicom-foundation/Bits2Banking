@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/374-card-moved.md
 
 PURPOSE:
-Stage the office conversation “Did you move my bookmark?”
+Demonstrate the lesson with moved-label.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What if the rows move after I choose one?
+
+**Episode 374** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Keep the result and change the table
+
+*Islam and Sammy look at `moved-label.c` on the office monitor.*
+
+**Islam** “I picked the second result, output. Now I've swapped the two rows in the original table. If I open my selection will I still get output?”
+
+**Sammy** “Draw the table twice. Leave the copy on the left as it was when you searched for put. Swap the two entries on the right. Read the second entry in each copy.”
+
+## 0:25–1:15 · Swap only the original table
+
+*Show [Swap only the original table](../../../assets/illustrations/c-workshop/score-series/fragment-22-trace.svg) on @image1. Keep the menu still as the two table rows exchange places.*
+
+**Islam** “Output is still second on the left, but input has moved to second on the right. The name I chose is now at the top of the original table.”
+
+**Sammy** “search_labels copies each matching structure into a separate result array. The pointer returned by choice refers to that copy. The function still_listed searches the current table by name and checks the corresponding line number.”
+
+**Islam** “What if I just saved the index of the second entry in the original table instead of copying the result?”
+
+## 1:15–2:20 · Check the selected pair
+
+*Show [Check the selected pair](../../../assets/illustrations/c-workshop/score-series/fragment-22-result.svg) on @image1. Connect the saved output to the new first row.*
+
+**Sammy** “An index would take you straight to the position you marked. Read the name in that position now. Then look for the pair you actually chose.”
+
+**Islam** “That position now contains input. Output and eleven are still together, so we can find my choice in its new position.”
+
+**Sammy** “Change the selected row to one and repeat the swap. Expect the saved name to be input and the pair check to succeed. Keep the results alive while you use the pointer to the selected entry.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/22-card-moved.md) · [Previous episode](373-read-my-choice.md) · [Next episode](375-different-pair.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did you move my bookmark?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did you move my bookmark?
 
 **Episode 374** · Target 2:08 · Umicom office
@@ -88,3 +131,5 @@ Load [find-card-moved-result.png](../../../assets/illustrations/office-video/fin
 **Sammy.** Exactly. Give me the new number when you’re looking at the new menu.
 
 [Work through the example](../../../start/computer-to-c/partial-names/22-card-moved.md) · [Previous episode](373-read-my-choice.md) · [Next episode](375-different-pair.md) · [Opening series](index.md)
+
+-->

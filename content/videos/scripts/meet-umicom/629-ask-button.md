@@ -37,21 +37,25 @@ MIT
     GtkWidget *label = gtk_label_new("Ready");
 ~~~
 
-**Sammy** “The button has a caption describing the action.”
+**Islam** “Why are there two pieces of text on the screen?”
+
+**Sammy** “Read the argument in the button constructor first. It names the action. The label is a separate widget below the button and holds the result of that action.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Find Show score before clicking.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the initial label before touching the button. Follow the connection into the callback and return to the same window for the result.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The caption belongs to the button.”
 
-**Sammy** “Here’s a question for the next step. Why does the result say Ready?”
+*Next question on @image1 · Why does the result say Ready?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/01-ask-button.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-refresh-c/01-ask-button.md) on screen.*
+
+[Work through the example](../../../start/visitor-refresh-c/01-ask-button.md) · [Previous episode](628-file-window.md) · [Next episode](630-clear-entry.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “How do I know my button works?”
 
 [Work through the example](../../../start/visitor-refresh-c/01-ask-button.md) · [Previous episode](628-file-window.md) · [Next episode](630-clear-entry.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The button has a caption describing the action.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/01-ask-button.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why does the result say Ready?”
 -->

@@ -37,21 +37,25 @@ MIT
     int status = g_application_run(G_APPLICATION(app), argc, argv);
 ~~~
 
-**Sammy** “The visible number comes from the integer used by the formatter.”
+**Adam** “Does connecting the signal open the window straight away?”
+
+**Sammy** “Look at the order in main. We register a function and then run the application. When GTK delivers the activation signal, the registered function starts building the window.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the connection to open\_window.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the source and the finished window side by side. Trace the label back to its text and the window back to its application.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The callback creates the window.”
 
-**Sammy** “Here’s a question for the next step. How is the window associated with the application?”
+*Next question on @image1 · How is the window associated with the application?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-window-c/02-row-action.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-window-c/02-row-action.md) on screen.*
+
+[Work through the example](../../../start/visitor-window-c/02-row-action.md) · [Previous episode](621-visitor-list.md) · [Next episode](623-row-details.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “How does the window know which row I clicked?�
 
 [Work through the example](../../../start/visitor-window-c/02-row-action.md) · [Previous episode](621-visitor-list.md) · [Next episode](623-row-details.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The visible number comes from the integer used by the formatter.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-window-c/02-row-action.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How is the window associated with the application?”
 -->

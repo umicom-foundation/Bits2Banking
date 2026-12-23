@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/378-search-and-back.md
 
 PURPOSE:
-Stage the office conversation “Can I look something up without losing my way forward?”
+Demonstrate the lesson with back-to-input.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What should Back remember after a search?
+
+**Episode 378** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Trace a visit
+
+*Islam and Sammy look at `back-to-input.c` on the office monitor.*
+
+**Islam** “I was reading the input check on line seven. I searched for put and opened result two. When I go back, will I get the first search result?”
+
+**Sammy** “Start on line seven. Write down the source line reached by the second result. Keep the two visits in order. The search results have their own numbers, so keep them away from the visit list.”
+
+## 0:25–1:15 · Separate visits and choices
+
+*Show [Separate visits and choices](../../../assets/illustrations/c-workshop/score-series/fragment-26-trace.svg) on @image1. Move the cursor between the two visits only.*
+
+**Islam** “The second result points to eleven. I wrote seven followed by eleven. It just happens that the first result also points to seven.”
+
+**Sammy** “The function jump_to receives the selected line, eleven. The history now contains seven and eleven. go_back moves the cursor to the earlier visit. go_next moves it forward again. Neither operation repeats the search.”
+
+**Islam** “Is there a way we can tell whether Back is following the menu or following my previous visit?”
+
+## 1:15–2:20 · Follow the history cursor
+
+*Show [Follow the history cursor](../../../assets/illustrations/c-workshop/score-series/fragment-26-result.svg) on @image1. Pause on Back and compare it with the original line.*
+
+**Sammy** “Change just the line you visit before opening the second result. Pick the addition this time. Keep both names and the spelling of the search exactly as they are.”
+
+**Islam** “The addition is on nine. If Back shows me nine, I know it remembered where I was before the search.”
+
+**Sammy** “Start on line nine instead of seven. Choose the same result and follow the two movements again. Expect eleven, nine and eleven. Notice that nine doesn't appear anywhere in the results for put.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/26-search-and-back.md) · [Previous episode](377-missing-from-pocket.md) · [Next episode](379-clear-old-answers.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I look something up without losing my way forward?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I look something up without losing my way forward?
 
 **Episode 378** · Target 2:09 · Umicom office
@@ -88,3 +131,5 @@ Load [find-search-and-back-result.png](../../../assets/illustrations/office-vide
 **Sammy.** And when you do want to take a different route, you know exactly how to do it.
 
 [Work through the example](../../../start/computer-to-c/partial-names/26-search-and-back.md) · [Previous episode](377-missing-from-pocket.md) · [Next episode](379-clear-old-answers.md) · [Opening series](index.md)
+
+-->

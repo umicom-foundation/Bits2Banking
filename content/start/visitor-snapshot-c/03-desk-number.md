@@ -114,6 +114,10 @@ Length in bytes: 3
 
 The digit `'0'` is a printable character. It differs from `'\0'`. If the second run reports a length of zero, compare those two character constants in the loop. We used decimal digits so each visible character occupies one byte here.
 
+**Where does the loop find the end after I type `072`?**
+
+Draw four positions. The first three hold `'0'`, `'7'` and `'2'`. The last holds `'\0'`. The comparison succeeds on the printable zero and fails at the fourth position.
+
 [Previous](02-desk-show.md) · [Contents](index.md) · [Video script 871](../../videos/scripts/meet-umicom/871-desk-number.md) · [Next · Did the conversion use the whole argument?](04-desk-summary.md)
 
 <!-- The original description is retained with the earlier lesson below.

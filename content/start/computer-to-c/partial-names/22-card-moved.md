@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/partial-names/22-card-moved.md
 
 PURPOSE:
-Choose the correct result after removing an earlier card.
+Find a saved name after a change in table order.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,84 @@ LICENCE:
 MIT
 -->
 
+# Follow a name after the table changes order
+
+**What if the rows move after I choose one?**
+
+## 1. Keep the result and change the table
+
+Draw the table twice. Leave the copy on the left as it was when you searched for `put`. Swap the two entries on the right. Read the second entry in each copy.
+
+![Swap only the original table. 2  output 11     input   7](../../../assets/illustrations/c-workshop/score-series/fragment-22-trace.svg)
+
+## 2. Read `moved-label.c`
+
+Save these supporting files in the same folder. [label-matches.h](../../../labs/native/score-series/label-matches.h) and [label-matches.c](../../../labs/native/score-series/label-matches.c) · [line-names.h](../../../labs/native/score-series/line-names.h) and [line-names.c](../../../labs/native/score-series/line-names.c)
+
+Save [moved-label.c](../../../labs/native/score-series/moved-label.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "label-matches.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct table t = {{{"input", 7}, {"output", 11}}, 2};
+    struct hits h = search_labels(&t, "put", INSIDE);
+    const struct label *p = choice(&h, 2);
+    if (!p)
+        return 1;
+    struct label tmp = t.rows[0];
+    t.rows[0] = t.rows[1];
+    t.rows[1] = tmp;
+    printf("Saved: %s\n", p->name);
+    printf("Second now: %s\n", t.rows[1].name);
+    printf("Pair present: %d\n", still_listed(&t, p));
+    return 0;
+}
+```
+
+`search_labels` copies each matching structure into a separate result array. The pointer returned by `choice` refers to that copy. The function `still_listed` searches the current table by name and checks the corresponding line number.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `moved-label.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra moved-label.c label-matches.c line-names.c -o moved-label.exe
+.\moved-label.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra moved-label.c label-matches.c line-names.c -o moved-label
+./moved-label
+echo $?
+```
+
+**Expected result**
+
+![Check the selected pair. Pair present: 1](../../../assets/illustrations/c-workshop/score-series/fragment-22-result.svg)
+
+The saved choice still says `output` while the second table entry now says `input`. The check returns one because the saved pair still exists at another position.
+
+**Try it yourself.** Change the selected row to one and repeat the swap. Expect the saved name to be `input` and the pair check to succeed. Keep the results alive while you use the pointer to the selected entry.
+
+[Check the original listing](00-files.md#4-read-the-original-program) · [File and compiler reference](../../../wiki/partial-names.md)
+
+[Previous](21-read-my-choice.md) · [Episode 374](../../../videos/scripts/meet-umicom/374-card-moved.md) · [Next](23-different-pair.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Choose the correct result after removing an earlier card.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Find the same pair after the list moves
 
 The screen still shows the two east results. Someone removes the north lift from the desk. East lobby is now in a different place. See if the old choice still identifies the right picture.
@@ -89,3 +167,5 @@ The older menu contains its own copy of the name and number. The selection searc
 Take away `east entry` instead. Choice 2 on the original menu can still find east lobby. What number would it have on a new menu? Run `find_labels` again and use `print_results` to check.
 
 [Previous](21-read-my-choice.md) · [Next](23-different-pair.md) · [Course contents](index.md) · [Office conversation 374](../../../videos/scripts/meet-umicom/374-card-moved.md)
+
+-->

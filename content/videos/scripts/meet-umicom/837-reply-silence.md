@@ -36,21 +36,25 @@ MIT
 typedef int (*Predicate)(int, int);
 ~~~
 
-**Sammy** “It is a function that answers a yes or no question. C comparisons produce one for true and zero for false.”
+**Islam** “Why give both functions the same two arguments?”
+
+**Sammy** “The loop always supplies the current score and the key. A predicate answers a yes or no question about them. Changing the function lets the loop ask a different question with the same inputs.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “List the two questions the functions ask of a value and a key.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the key and selected comparison above the array. Stop the trace at the first true result or at the end of the array.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “One tests equality. The other tests whether the value is lower.”
 
-**Sammy** “Here’s a question for the next step. Which score satisfies equality?”
+*Next question on @image1 · Which score satisfies equality?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/01-reply-silence.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-receipts-c/01-reply-silence.md) on screen.*
+
+[Work through the example](../../../start/visitor-receipts-c/01-reply-silence.md) · [Previous episode](836-print-retry.md) · [Next episode](838-reply-number.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -115,4 +119,14 @@ Stage the office conversation “Should I press Send again?”
 
 [Work through the example](../../../start/visitor-receipts-c/01-reply-silence.md) · [Previous episode](836-print-retry.md) · [Next episode](838-reply-number.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “It is a function that answers a yes or no question. C comparisons produce one for true and zero for false.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/01-reply-silence.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which score satisfies equality?”
 -->

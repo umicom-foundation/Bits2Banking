@@ -37,21 +37,25 @@ MIT
     printf("Equal: %d\n", strcmp(a, b) == 0);
 ~~~
 
-**Sammy** “If both arrays change in your version, check whether both names point into the same storage.”
+**Sara** “Will giving the array more room make the string longer?”
+
+**Sammy** “The initial text still has its first zero after the same characters. The size of the array measures the space reserved. The length function stops when it reaches that first zero.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Give a an explicit capacity of 10 and leave the initialiser unchanged.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw separate arrays including the zero bytes. Mark the first differing position before revealing the comparison result.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The length is still 3. Storage grows to 10 bytes.”
 
-**Sammy** “Here’s a question for the next step. What does a zero comparison mean?”
+*Next question on @image1 · What does a zero comparison mean?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/03-field-space.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-fields-c/03-field-space.md) on screen.*
+
+[Work through the example](../../../start/visitor-fields-c/03-field-space.md) · [Previous episode](814-field-prefix.md) · [Next episode](816-field-format.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Why can I type five but not paste it?”
 
 [Work through the example](../../../start/visitor-fields-c/03-field-space.md) · [Previous episode](814-field-prefix.md) · [Next episode](816-field-format.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If both arrays change in your version, check whether both names point into the same storage.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/03-field-space.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does a zero comparison mean?”
 -->

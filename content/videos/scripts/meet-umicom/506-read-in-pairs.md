@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/506-read-in-pairs.md
 
 PURPOSE:
-Stage the office conversation “How do I keep my place in both files?”
+Demonstrate the lesson with outline-first-pair.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can the second read overwrite the first line?
+
+**Episode 506** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Find the two arrays
+
+*Adam and Sammy look at `outline-first-pair.c` on the office monitor.*
+
+**Adam** “If I use the same array twice, won't the second read replace the text I wanted to compare?”
+
+**Sammy** “It will. Open the header beside the program. Look for the structure called line pair. Find left and right. How many bytes have we reserved for each?”
+
+## 0:25–1:15 · Trace each destination
+
+*Show [Trace each destination](../../../assets/illustrations/c-workshop/score-series/text-rows-06-trace.svg) on @image1. Point to the two arrays in the structure definition.*
+
+**Adam** “Sixty-four each. I can see two more fields underneath them, a and b. Are those the lengths?”
+
+**Sammy** “They're the results from reading the two streams. Look at next pair in the C file. Follow the first call across the line. It reads from the left stream into the left array. Now follow the second call. Which array receives that text?”
+
+**Adam** “The right one. But you close both files before printing. Wouldn't I lose the text when I closed them?”
+
+## 1:15–2:20 · Read both copies
+
+*Show [Read both copies](../../../assets/illustrations/c-workshop/score-series/text-rows-06-result.svg) on @image1. Exchange the filenames and predict the two labels.*
+
+**Sammy** “The streams let us read the files. We've already copied the characters into our two arrays in main. Those arrays are still there. Before we print, we check that each read gave us a complete line and that both streams closed.”
+
+**Adam** “The numbers are the same and I can see the different titles on separate lines. If I swap the filenames, the titles should swap too.”
+
+**Sammy** “Go ahead and try that. Keep the labels in the print statement as they are. You're changing which file supplies each line, so the labels tell you which stream you read.”
+
+[Follow the written steps](../../../start/computer-to-c/compare-lines/06-read-in-pairs.md) · [Previous episode](505-count-whole-lines.md) · [Next episode](507-first-changed-line.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do I keep my place in both files?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do I keep my place in both files?
 
 **Episode 506** · Target 2:08 · Umicom office
@@ -94,3 +137,5 @@ Load [line-read-in-pairs-result.png](../../../assets/illustrations/office-video/
 **Adam.** Just one. I’ll get the rulers back out.
 
 [Work through the example](../../../start/computer-to-c/compare-lines/06-read-in-pairs.md) · [Previous episode](505-count-whole-lines.md) · [Next episode](507-first-changed-line.md) · [Opening series](index.md)
+
+-->

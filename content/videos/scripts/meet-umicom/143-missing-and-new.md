@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/143-missing-and-new.md
 
 PURPOSE:
-Stage the office conversation “How many pictures arrived and how many went missing?”
+Show how to find missing and added positions with membership.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can both lists have two rows and still have different entries?
+
+**Episode 143** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Look in both directions
+
+*Adam and Sammy look at `membership.c` on the office monitor.*
+
+**Adam** “Sammy, both of these lists have two entries. If I take one count away from the other I get zero. How can there be anything missing?”
+
+**Sammy** “Let’s put the counts aside for a minute. Read the positions in the first list, and for each one show me where it appears in the second.”
+
+## 0:25–1:15 · Reverse the search
+
+*Show [Reverse the search](../../../assets/illustrations/c-workshop/score-series/record-23-trace.svg) on @image1. Underline the shared two and mark the remaining entries.*
+
+**Adam** “I’ve got one and two. Two is there. I can’t find one. So we’ve lost an entry. But the second list has a three.”
+
+**Sammy** “How did you spot the three? Were you still going down the first list when you found it?”
+
+**Adam** “No. I had to start with the other list and look back at the first one. Is that why you’ve called the same function twice?”
+
+## 1:15–2:20 · Check both directions
+
+*Show [Check both directions](../../../assets/illustrations/c-workshop/score-series/record-23-result.svg) on @image1. Follow each count back to the argument order.*
+
+**Sammy** “Exactly. The first time I ask what’s in the first list that I can’t find in the second. Then I swap the arguments. What do the two answers tell me together?”
+
+**Adam** “One position is missing and another one has been added. That explains how we’ve still got the same number of entries.”
+
+**Sammy** “Good. Try the same two positions in both lists, but reverse their order. Before you run it, tell me what each search should find. A change of order alone shouldn’t leave anything missing.”
+
+[Follow the written steps](../../../start/computer-to-c/records/23-delta.md) · [Previous episode](142-caption-changed.md) · [Next episode](144-review-two-files.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How many pictures arrived and how many went missing?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How many pictures arrived and how many went missing?
 
 **Episode 143** · Target 2:27 · Umicom office
@@ -102,3 +145,5 @@ Load [compare-both.png](../../../assets/illustrations/office-video/compare-both.
 **Adam.** Seven came off the list and twelve went on.
 
 [Work through the example](../../../start/computer-to-c/records/23-delta.md) · [Previous episode](142-caption-changed.md) · [Next episode](144-review-two-files.md) · [Opening series](index.md)
+
+-->

@@ -29,11 +29,15 @@ The converted value can be negative. A negative index is invalid even when the c
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/validate_index/step-6.svg)
 
+**Where does a negative index get rejected?**
+
+Read the conditions in order. A negative value makes the sign check true. The remaining comparison is skipped, so this path never converts that negative value to an unsigned index.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (errno == ERANGE || pos < 0 ||` in `validate_index.c`.
-3. Predict the result of this experiment. Supply -1. Locate the condition that ends this attempt.
+3. Supply -1. Locate the condition that ends this attempt.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -143,4 +147,8 @@ Change the reference in the first lookup to `R-0042`. Compile and run again. The
 
 [Previous](05-later-slip.md) · [Next](07-exact-yes.md) · [Course contents](index.md) · [Office conversation 754](../../videos/scripts/meet-umicom/754-read-conflict.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Supply -1. Locate the condition that ends this attempt.
 -->

@@ -37,21 +37,25 @@ MIT
     gtk_window_present(GTK_WINDOW(win));
 ~~~
 
-**Sammy** “Point to the message before clicking. Now click Show score and watch the same part of the window.”
+**Islam** “Which of these four arguments says what will happen?”
+
+**Sammy** “Read the name inside the callback macro. It points to the function called show. The signal name tells GTK when to call it, and the final argument supplies the label.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Activate the button once.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the initial label before touching the button. Follow the connection into the callback and return to the same window for the result.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Ready changes to Score followed by 72.”
 
-**Sammy** “Here’s a question for the next step. Why does the callback receive a button?”
+*Next question on @image1 · Why does the callback receive a button?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/04-try-refresh.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-refresh-c/04-try-refresh.md) on screen.*
+
+[Work through the example](../../../start/visitor-refresh-c/04-try-refresh.md) · [Previous episode](631-enable-clear.md) · [Next episode](633-check-name-lines.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Which list do we keep if the file is wrong?”
 
 [Work through the example](../../../start/visitor-refresh-c/04-try-refresh.md) · [Previous episode](631-enable-clear.md) · [Next episode](633-check-name-lines.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Point to the message before clicking. Now click Show score and watch the same part of the window.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/04-try-refresh.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why does the callback receive a button?”
 -->

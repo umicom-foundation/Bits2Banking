@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “A different path may mean you used an inclusive upper bound.”
+**Sara** “Where is the equality test?”
+
+**Sammy** “The first condition rules out a smaller value. The second rules out a larger one. For these integers, equality is the only possibility left when neither condition holds.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the third comparison.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use one row for the sorted array and another for the indices. Mark the excluded upper bound just beyond the remaining candidates.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Index 4 contains 50.”
 
-**Sammy** “Here’s a question for the next step. What if the key is between two values?”
+*Next question on @image1 · What if the key is between two values?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/06-file-positions.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-index-c/06-file-positions.md) on screen.*
+
+[Work through the example](../../../start/visitor-index-c/06-file-positions.md) · [Previous episode](641-all-equal.md) · [Next episode](643-check-directory.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Can I sort the names and leave the tickets alon
 
 [Work through the example](../../../start/visitor-index-c/06-file-positions.md) · [Previous episode](641-all-equal.md) · [Next episode](643-check-directory.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A different path may mean you used an inclusive upper bound.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/06-file-positions.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What if the key is between two values?”
 -->

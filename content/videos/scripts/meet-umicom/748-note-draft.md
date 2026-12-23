@@ -37,13 +37,15 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “Changing the local copies leaves the first row intact. Writing through the pointers exchanges it.”
+**Adam** “Does the second call need the original numbers as arguments?”
+
+**Sammy** “The addresses haven’t changed. The second call reads the current contents from those same locations and exchanges them again. Trace the two values after each call.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Insert a second call to swap with the same addresses before the last printf.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the caller’s variables separately from the parameters. Use arrows for pointers and record the saved integer before each exchange.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “Check for an ampersand in the call and a dereference in the assignment.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/08-note-draft.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-recheck-c/08-note-draft.md) on screen.*
+
+[Work through the example](../../../start/visitor-recheck-c/08-note-draft.md) · [Previous episode](747-note-outcomes.md) · [Next episode](749-morning-slip.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,12 @@ Stage the office conversation “What happened to Dana’s extra badge?”
 
 [Next episode · Can you read my order back to me?](749-morning-slip.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Changing the local copies leaves the first row intact. Writing through the pointers exchanges it.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/08-note-draft.md) on screen.*
 -->

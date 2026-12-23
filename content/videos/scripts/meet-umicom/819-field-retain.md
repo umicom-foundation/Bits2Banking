@@ -37,21 +37,25 @@ MIT
     printf("First byte equal: %d\n", strncmp(a, b, 1) == 0);
 ~~~
 
-**Sammy** “Draw separate arrays for the two copies of HI!. Keep the terminator visible. Make the edit only in the row labelled b.”
+**Islam** “Where do the remaining characters go if I put a zero in the middle?”
+
+**Sammy** “They can still be present in the array. A string operation stops at the new first zero. Draw the complete array and underline only the part that the string conversion will print.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “In your copy set b[1] to zero and inspect the output.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw separate arrays including the zero bytes. Mark the first differing position before revealing the comparison result.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Only H prints for b. Its storage still has four bytes.”
 
-**Sammy** “Here’s a question for the next step. Does a matching prefix prove equality?”
+*Next question on @image1 · Does a matching prefix prove equality?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/07-field-retain.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-fields-c/07-field-retain.md) on screen.*
+
+[Work through the example](../../../start/visitor-fields-c/07-field-retain.md) · [Previous episode](818-field-range.md) · [Next episode](820-field-cases.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Did a refused edit spoil the old order?”
 
 [Work through the example](../../../start/visitor-fields-c/07-field-retain.md) · [Previous episode](818-field-range.md) · [Next episode](820-field-cases.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Draw separate arrays for the two copies of HI!. Keep the terminator visible. Make the edit only in the row labelled b.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/07-field-retain.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does a matching prefix prove equality?”
 -->

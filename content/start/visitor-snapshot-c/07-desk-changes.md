@@ -122,6 +122,10 @@ Cannot open the file.
 
 This time the program received one filename and got as far as `fopen`. Failure can mean a missing file, an incorrect folder or a lack of read permission. Check `Get-Location` and `Get-ChildItem -Name` in PowerShell, or `pwd` and `ls` in Bash. If the named file exists, your result will reflect its contents.
 
+**What if the file really exists but is in another folder?**
+
+The given name is relative to the program’s working folder. Read `Get-Location` in PowerShell or `pwd` in Bash and compare it with the folder containing the file. Check access if the location agrees.
+
 [Previous](06-desk-extend.md) · [Contents](index.md) · [Video script 875](../../videos/scripts/meet-umicom/875-desk-changes.md) · [Next · How do I check a complete file before printing the mean?](08-desk-query.md)
 
 <!-- The original description is retained with the earlier lesson below.

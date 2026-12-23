@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/286-read-one-mark.md
 
 PURPOSE:
-Stage the office conversation “Can we read yesterday’s note without opening the guide?”
+Show how to read the saved label and text with read-division.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we tell whether the spaces at the beginning were saved?
+
+**Episode 286** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Make the spaces visible
+
+*Adam and Sammy look at `read-division.c` on the office monitor.*
+
+**Adam** “Sammy, I opened the bookmark in my editor. There's a gap at the beginning of the second line. How do I know whether that's in the file or just the way the editor displays it?”
+
+**Sammy** “Let's mark the beginning and the end when we print it. I'll put an opening square bracket immediately before the string and a closing one immediately after it.”
+
+## 0:25–1:15 · Count from the opening bracket
+
+*Show [Count from the opening bracket](../../../assets/illustrations/c-workshop/score-series/mark-15-trace.svg) on @image1. Place the cursor after the opening bracket and count the spaces.*
+
+**Adam** “Can we do that without editing the file? If we save the brackets in there as well, the division won't match any more.”
+
+**Sammy** “Good point. Look at the format string we give printf. That's where the brackets go. Between them we put the characters the reader brought back from the second line.”
+
+**Adam** “Now I can see the first bracket, a gap and then the word average. Are the spaces after the word Text part of our file as well?”
+
+## 1:15–2:20 · Check the two fields
+
+*Show [Check the two fields](../../../assets/illustrations/c-workshop/score-series/mark-15-result.svg) on @image1. Compare the sample with the file written in the previous lesson.*
+
+**Sammy** “Read it again from the colon. The opening bracket comes straight after it. Everything from there to the a belongs to the field. Count the spaces in the example file.”
+
+**Adam** “Four. And the other bracket comes straight after the semicolon. Why hasn't that bracket dropped onto the next line?”
+
+**Sammy** “The reader handles the line ending separately. We keep the spaces and the semicolon, and print our own newline when we've finished displaying the field.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/15-read-one-mark.md) · [Previous episode](285-save-one-mark.md) · [Next episode](287-one-more-read.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we read yesterday’s note without opening the guide?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we read yesterday’s note without opening the guide?
 
 **Episode 286** · Target 2:09 · Umicom office
@@ -82,3 +125,5 @@ Load [saved-read-one-mark-result.png](../../../assets/illustrations/office-video
 **Sammy.** No. You asked me to read two lines. I haven’t checked what comes after them yet.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/15-read-one-mark.md) · [Previous episode](285-save-one-mark.md) · [Next episode](287-one-more-read.md) · [Opening series](index.md)
+
+-->

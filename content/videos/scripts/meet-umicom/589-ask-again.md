@@ -37,21 +37,25 @@ MIT
     unsigned marks = 0;
 ~~~
 
-**Sammy** “The compiler adds a zero byte after the last visible character.”
+**Islam** “Where is the last byte in the source code?”
+
+**Sammy** “The compiler supplies it when it creates the array from this literal. Put a zero byte after the exclamation mark. The string length counts only the three characters before that byte.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Write down the four array cells.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, follow each character to its case label. Write the running count beside the switch and point to the instruction reached after each break.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The last cell holds zero.”
 
-**Sammy** “Here’s a question for the next step. Why does the loop stop before the zero?”
+*Next question on @image1 · Why does the loop stop before the zero?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/01-ask-again.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-menu-c/01-ask-again.md) on screen.*
+
+[Work through the example](../../../start/visitor-menu-c/01-ask-again.md) · [Previous episode](588-find-visitor.md) · [Next episode](590-one-key.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Do I have to start the program again for every 
 
 [Work through the example](../../../start/visitor-menu-c/01-ask-again.md) · [Previous episode](588-find-visitor.md) · [Next episode](590-one-key.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The compiler adds a zero byte after the last visible character.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/01-ask-again.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why does the loop stop before the zero?”
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/bookmarks/index.md
 
 PURPOSE:
-Use photo IDs to find bookmarked prints when a visitor guide changes.
+Follow the average program through a change in line numbers and restore a saved statement in another run.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,134 @@ LICENCE:
 MIT
 -->
 
+# Finding your place in a C program
+
+Open [the numbered average program](../lookup/28-printed-index.md) and find line 10. It divides the sum by three. Insert one blank line above the sum and look at line 10 again. How would you find the division if you had closed the editor before you noticed the change?
+
+Start with two short arrays. You will then read the listings from files, save the text of a statement and use Back and Forward to revisit earlier selections. The final exercise opens a saved statement in a new run.
+
+**Start here** · [Set up a folder for the source bookmark exercises](00-files.md) · [Compare the two versions](01-wrong-bookmark.md)
+
+## Lessons and practice
+
+### Find a statement after an edit
+
+Compare two listings, save the original text and check whether it identifies just one line.
+
+| Lesson | Video script |
+| --- | --- |
+| [01. Find the division after inserting a blank line](01-wrong-bookmark.md) | [Episode 273](../../../videos/scripts/meet-umicom/273-wrong-bookmark.md) |
+| [02. Convert a line number to an array index](02-page-before-index.md) | [Episode 274](../../../videos/scripts/meet-umicom/274-page-before-index.md) |
+| [03. Copy the text before reading another file](03-read-a-mark.md) | [Episode 275](../../../videos/scripts/meet-umicom/275-read-a-mark.md) |
+| [04. Find the saved statement in a revised program](04-find-the-print.md) | [Episode 276](../../../videos/scripts/meet-umicom/276-find-the-print.md) |
+| [05. Display the line you actually found](05-return-a-page.md) | [Episode 277](../../../videos/scripts/meet-umicom/277-return-a-page.md) |
+| [06. Handle two identical statements](06-read-the-changes.md) | [Episode 278](../../../videos/scripts/meet-umicom/278-read-the-changes.md) |
+
+[Follow a C statement through an edit](../../../simple-steps/recover-a-bookmark.md)
+
+### Choose a line by number
+
+Check the input file, the program name and the number typed at the keyboard.
+
+| Lesson | Video script |
+| --- | --- |
+| [07. Distinguish a missing statement from a file error](07-missing-print.md) | [Episode 279](../../../videos/scripts/meet-umicom/279-missing-print.md) |
+| [08. Keep the source name with the statement](08-which-guide.md) | [Episode 280](../../../videos/scripts/meet-umicom/280-which-guide.md) |
+| [09. Read a complete decimal line number](09-whole-number.md) | [Episode 281](../../../videos/scripts/meet-umicom/281-whole-number.md) |
+| [10. Choose a source line at the keyboard](10-ask-for-photo.md) | [Episode 282](../../../videos/scripts/meet-umicom/282-ask-for-photo.md) |
+| [11. Read selected lines in a specified order](11-saved-order.md) | [Episode 283](../../../videos/scripts/meet-umicom/283-saved-order.md) |
+| [12. Move a bookmark between two versions](12-move-a-bookmark.md) | [Episode 284](../../../videos/scripts/meet-umicom/284-move-a-bookmark.md) |
+
+[Follow a C statement through an edit](../../../simple-steps/recover-a-bookmark.md)
+
+[Read the two fields of a saved bookmark](13-saved-files.md)
+
+### Save one bookmark
+
+Write two lines to a file. Read both fields back and check the new location of the division.
+
+| Lesson | Video script |
+| --- | --- |
+| [14. Save a source bookmark as two lines](14-save-one-mark.md) | [Episode 285](../../../videos/scripts/meet-umicom/285-save-one-mark.md) |
+| [15. Read the saved label and text](15-read-one-mark.md) | [Episode 286](../../../videos/scripts/meet-umicom/286-read-one-mark.md) |
+| [16. Check for an unexpected third line](16-one-more-read.md) | [Episode 287](../../../videos/scripts/meet-umicom/287-one-more-read.md) |
+| [17. Keep the earlier mark when a read fails](17-validate-the-note.md) | [Episode 288](../../../videos/scripts/meet-umicom/288-validate-the-note.md) |
+| [18. Open one saved statement in two versions](18-reopen-photo.md) | [Episode 289](../../../videos/scripts/meet-umicom/289-reopen-photo.md) |
+| [19. Check the reply and the destination](19-check-replies.md) | [Episode 290](../../../videos/scripts/meet-umicom/290-check-replies.md) |
+
+[Find a saved division in two versions of a C program](../../../simple-steps/restore-a-photo.md)
+
+### Read several requests
+
+Trace the two returns from main, locate an invalid row and reverse the order of three requests.
+
+| Lesson | Video script |
+| --- | --- |
+| [20. Read the two exits from the average program](20-read-the-walk.md) | [Episode 291](../../../videos/scripts/meet-umicom/291-read-the-walk.md) |
+| [21. Report the row with the invalid request](21-locate-a-bad-stop.md) | [Episode 292](../../../videos/scripts/meet-umicom/292-locate-a-bad-stop.md) |
+| [22. Use the last place in a request array](22-eight-stops.md) | [Episode 293](../../../videos/scripts/meet-umicom/293-eight-stops.md) |
+| [23. Keep all earlier requests after a bad row](23-keep-the-walk.md) | [Episode 294](../../../videos/scripts/meet-umicom/294-keep-the-walk.md) |
+| [24. Match several statements after one edit](24-print-the-itinerary.md) | [Episode 295](../../../videos/scripts/meet-umicom/295-print-the-itinerary.md) |
+| [25. Save and reopen a reversed sequence](25-save-the-return.md) | [Episode 296](../../../videos/scripts/meet-umicom/296-save-the-return.md) |
+
+[Find the row that stopped a list of line requests](../../../simple-steps/read-a-photo-route.md)
+
+[Plan Back and Forward on paper](26-viewer-files.md)
+
+### Go back and forward
+
+Watch the cursor move through an array. Find out which entries remain after a new selection.
+
+| Lesson | Video script |
+| --- | --- |
+| [27. Go back to the previous source line](27-last-view.md) | [Episode 297](../../../videos/scripts/meet-umicom/297-last-view.md) |
+| [28. Recognise an empty history](28-empty-view.md) | [Episode 298](../../../videos/scripts/meet-umicom/298-empty-view.md) |
+| [29. Decide when Back and Forward are available](29-edge-buttons.md) | [Episode 299](../../../videos/scripts/meet-umicom/299-edge-buttons.md) |
+| [30. Avoid an immediate duplicate in the history](30-same-again.md) | [Episode 300](../../../videos/scripts/meet-umicom/300-same-again.md) |
+| [31. Choose a new line after going back](31-new-direction.md) | [Episode 301](../../../videos/scripts/meet-umicom/301-new-direction.md) |
+| [32. Keep the four most recent selections](32-recent-four.md) | [Episode 302](../../../videos/scripts/meet-umicom/302-recent-four.md) |
+
+[Move between the sum and the division at the terminal](../../../simple-steps/try-the-viewer.md)
+
+### Navigate a listing at the terminal
+
+Type a line number and use Back and Forward. Try an invalid request and check what you can still reach.
+
+| Lesson | Video script |
+| --- | --- |
+| [33. Keep separate histories for two versions](33-second-desk.md) | [Episode 303](../../../videos/scripts/meet-umicom/303-second-desk.md) |
+| [34. Jump to a line typed at the terminal](34-open-a-visit.md) | [Episode 304](../../../videos/scripts/meet-umicom/304-open-a-visit.md) |
+| [35. Keep Forward after a refused jump](35-protect-forward.md) | [Episode 305](../../../videos/scripts/meet-umicom/305-protect-forward.md) |
+| [36. Start a new history at a saved statement](36-resume-the-strip.md) | [Episode 306](../../../videos/scripts/meet-umicom/306-resume-the-strip.md) |
+| [37. Replay a list of selections](37-replay-the-walk.md) | [Episode 307](../../../videos/scripts/meet-umicom/307-replay-the-walk.md) |
+| [38. Navigate the source from a terminal](38-photo-console.md) | [Episode 308](../../../videos/scripts/meet-umicom/308-photo-console.md) |
+
+[Move between the sum and the division at the terminal](../../../simple-steps/try-the-viewer.md)
+
+[Decide what to save when you close the program](39-desk-files.md)
+
+### Close the program and return to the division
+
+Save the current statement. Protect the first file and open the mark in a second run.
+
+| Lesson | Video script |
+| --- | --- |
+| [40. Save the current selection after Back](40-which-visit.md) | [Episode 309](../../../videos/scripts/meet-umicom/309-which-visit.md) |
+| [41. Check that a second save leaves the first file intact](41-keep-the-door.md) | [Episode 310](../../../videos/scripts/meet-umicom/310-keep-the-door.md) |
+| [42. Leave the cursor alone if a saved statement is absent](42-reopen-at-reception.md) | [Episode 311](../../../videos/scripts/meet-umicom/311-reopen-at-reception.md) |
+| [43. Save a line and reopen it in a new run](43-bookmark-viewer.md) | [Episode 312](../../../videos/scripts/meet-umicom/312-bookmark-viewer.md) |
+
+[Save a statement and reopen it in a second run](../../../simple-steps/keep-your-place.md)
+
+[File and compiler reference](../../../wiki/photo-bookmarks.md) · [Continue to the next chapter](../named-marks/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Use photo IDs to find bookmarked prints when a visitor guide changes.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Finding bookmarked photographs in C
 
 Sara saved page 4 because she wanted to show the photographer a reflection in a window. The new guide opens at the same page. It still shows a lift. Where did the window go?
@@ -116,3 +244,5 @@ If you are new to programming, begin with [the first lessons](../index.md). Here
 ## Keeping several bookmarks
 
 [Give each bookmark a name](../named-marks/index.md). How can two people save different photographs in the same guide?
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/505-count-whole-lines.md
 
 PURPOSE:
-Stage the office conversation “When is it safe to count another line?”
+Demonstrate the lesson with outline-line-count.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does a blank line count towards the total?
+
+**Episode 505** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Number the rows
+
+*Sara and Sammy look at `outline-line-count.c` on the office monitor.*
+
+**Sara** “There are four lessons in both files. Why have I got four lines in one and five in the other?”
+
+**Sammy** “Keep the files beside each other, Sara. Look down the first column and tell me where lesson forty-two begins. Now find the same title in the other file.”
+
+## 0:25–1:15 · Number the lines in each file
+
+*Show [Number the lines in each file](../../../assets/illustrations/c-workshop/score-series/text-rows-05-trace.svg) on @image1. Move a ruler down both files and pause at the blank line.*
+
+**Sara** “Line two in the first one and line three in the other. The second line in that file doesn't have anything on it.”
+
+**Sammy** “When we read it, we reach a line ending immediately. That's still a line. The helper gives us an empty string and tells us the read succeeded. Watch the counter. We add one for every complete line, including an empty one.”
+
+**Sara** “Then how do I know when to stop? I used to look for an empty string.”
+
+## 1:15–2:20 · Count the original first
+
+*Show [Count the original first](../../../assets/illustrations/c-workshop/score-series/text-rows-05-result.svg) on @image1. Run the second command again with the other input name.*
+
+**Sammy** “Read the result of the function before you examine the text. If there's no more input it reports the end. If a line is too long or reading failed, we stop too, but we can't call that a complete count.”
+
+**Sara** “I'll run it with the original first, then change just the filename. I should get four followed by five.”
+
+**Sammy** “Yes. Now use your numbering to find lesson fifty in the second file. That tells you exactly how far the blank line moved the remaining entries.”
+
+[Follow the written steps](../../../start/computer-to-c/compare-lines/05-count-whole-lines.md) · [Previous episode](504-half-a-heading.md) · [Next episode](506-read-in-pairs.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “When is it safe to count another line?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # When is it safe to count another line?
 
 **Episode 505** · Target 2:12 · Umicom office
@@ -88,3 +131,5 @@ Load [line-count-whole-lines-result.png](../../../assets/illustrations/office-vi
 **Sammy.** Good. Now we can use a reader like that on each side.
 
 [Work through the example](../../../start/computer-to-c/compare-lines/05-count-whole-lines.md) · [Previous episode](504-half-a-heading.md) · [Next episode](506-read-in-pairs.md) · [Opening series](index.md)
+
+-->

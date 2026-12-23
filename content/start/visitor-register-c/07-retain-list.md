@@ -29,11 +29,15 @@ The stream records an error separately. With this fixed format, reaching the fin
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/scan_stream/step-7.svg)
 
+**Do I need a newline after the last digit?**
+
+The conversion can finish a valid integer at the end of the stream. The next call finds no further input. Check the stream’s error indicator before treating that as normal completion.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (ferror(in)) puts("Read error");` in `scan_stream.c`.
-3. Predict the result of this experiment. Remove the final newline in the original string and trace the last two calls.
+3. Remove the final newline in the original string and trace the last two calls.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -141,4 +145,8 @@ To check the whole list, keep an independent copy of the expected values and com
 
 [Previous](06-file-reference.md) · [Next](08-slip-counter.md) · [Course contents](index.md) · [Office conversation 731](../../videos/scripts/meet-umicom/731-retain-list.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Remove the final newline in the original string and trace the last two calls.
 -->

@@ -37,21 +37,25 @@ static int total(const int values[], size_t length)
 {
 ~~~
 
-**Sammy** “The successive sums are 72, 145 and 178.”
+**Adam** “Does the debugger work out the number by looking at the array?”
+
+**Sammy** “Look at the call in main. It passes the number separately. Printing the length inside the function shows the value the caller supplied. The pointer alone wouldn’t supply it.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “At the first breakpoint enter print length.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the debugger prompt and the current source line together. Enter one command at a time and distinguish the next instruction from the last completed one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The value should be 3. GDB may give the result a numbered label.”
 
-**Sammy** “Here’s a question for the next step. When is the initial value valid?”
+*Next question on @image1 · When is the initial value valid?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/02-queue-arguments.md) on screen.*
+*Keep the current debugger session for the next command. Leave the [written exercise](../../../start/visitor-debug-c/02-queue-arguments.md) on screen.*
+
+[Work through the example](../../../start/visitor-debug-c/02-queue-arguments.md) · [Previous episode](805-queue-count.md) · [Next episode](807-queue-next.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “What does a breakpoint do?”
 
 [Work through the example](../../../start/visitor-debug-c/02-queue-arguments.md) · [Previous episode](805-queue-count.md) · [Next episode](807-queue-next.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The successive sums are 72, 145 and 178.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/02-queue-arguments.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. When is the initial value valid?”
 -->

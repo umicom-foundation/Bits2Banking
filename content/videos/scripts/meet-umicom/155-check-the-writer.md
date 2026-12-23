@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/155-check-the-writer.md
 
 PURPOSE:
-Stage the office conversation “How can we check the writer without trusting the reader?”
+Show how to check the exact bytes written to a CSV file with writer-check.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What if the reader and writer make the same mistake?
+
+**Episode 155** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count the expected bytes
+
+*Adam and Sammy look at `writer-check.c` on the office monitor.*
+
+**Adam** “Sammy, we’ve written the scores and read them back. Is there any reason to check the actual bytes as well?”
+
+**Sammy** “Suppose I leave the carriage return out of every line. Our reader accepts a line feed on its own. Would reading the scores back tell me I’d left anything out?”
+
+## 0:25–1:15 · Count the line endings
+
+*Show [Count the line endings](../../../assets/illustrations/c-workshop/score-series/record-39-trace.svg) on @image1. Count two ending bytes for every line, including the last.*
+
+**Adam** “No. We’d get the same numbers. But we said the writer was going to put both characters at the end of every line.”
+
+**Sammy** “Exactly. Let’s work out the length ourselves. Start with the heading. Eight letters in position, a comma and five in score. Add two for the ending. What have we got?”
+
+**Adam** “Sixteen. Then I’ve got three lines of six bytes each. That’s eighteen more. So the complete file ought to have 34 bytes.”
+
+## 1:15–2:20 · Keep the length and change a digit
+
+*Show [Keep the length and change a digit](../../../assets/illustrations/c-workshop/score-series/record-39-result.svg) on @image1. Keep the byte count in view as the match result changes.*
+
+**Sammy** “Good. Now look at the buffer. I’ve allowed room for one more byte. If the writer puts an extra character at the end, I’d like to know about it. Is getting 34 enough by itself?”
+
+**Adam** “It could still be the wrong score. If you changed 72 to 73 the length wouldn’t change at all.”
+
+**Sammy** “Let’s make that change in the expected text and leave the writer alone. Watch the two numbers. The length still agrees. It’s the comparison of the contents that finds the difference.”
+
+[Follow the written steps](../../../start/computer-to-c/records/39-csv-bytes.md) · [Previous episode](154-cover-moved.md) · [Next episode](156-proof-before-printing.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How can we check the writer without trusting the reader?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How can we check the writer without trusting the reader?
 
 **Episode 155** · Target 2:29 · Umicom office
@@ -94,3 +137,5 @@ Load [golden-count.png](../../../assets/illustrations/office-video/golden-count.
 **Sammy.** Put the A back. Now we’ve got an answer we can keep for next time.
 
 [Work through the example](../../../start/computer-to-c/records/39-csv-bytes.md) · [Previous episode](154-cover-moved.md) · [Next episode](156-proof-before-printing.md) · [Opening series](index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/partial-names/index.md
 
 PURPOSE:
-Follow a remembered part of a bookmark to a photograph in a guide.
+Teach prefix and substring matching using the original average program.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,123 @@ LICENCE:
 MIT
 -->
 
+# Find a C statement by part of its name
+
+The [average program](../lookup/28-printed-index.md) reads three numbers and prints their average. The names `input` and `output` both contain `put`. How can a search find both statements and let you choose the one you need?
+
+In [the previous chapter](../named-marks/index.md) you saved a name beside a line number. Here you will compare strings, collect more than one result and build a small viewer that prints a line of C without running it.
+
+**Start here** · [Prepare the C files for partial name searches](00-files.md) · [Compare the first two letters of a name](01-remember-east.md)
+
+## Lessons and practice
+
+### Compare the beginning of a name
+
+Compare one name first. Then work through the list and number the matches.
+
+| Lesson | Video script |
+| --- | --- |
+| [01. Compare the first two letters of a name](01-remember-east.md) | [Episode 353](../../../videos/scripts/meet-umicom/353-remember-east.md) |
+| [02. Measure the prefix with strlen](02-use-typed-length.md) | [Episode 354](../../../videos/scripts/meet-umicom/354-use-typed-length.md) |
+| [03. Compare a short name with a longer request](03-shorter-label.md) | [Episode 355](../../../videos/scripts/meet-umicom/355-shorter-label.md) |
+| [04. Decide what an empty search should do](04-nothing-typed.md) | [Episode 356](../../../videos/scripts/meet-umicom/356-nothing-typed.md) |
+| [05. Find every name with the same beginning](05-keep-looking.md) | [Episode 357](../../../videos/scripts/meet-umicom/357-keep-looking.md) |
+| [06. Number the matches in order](06-which-card.md) | [Episode 358](../../../videos/scripts/meet-umicom/358-which-card.md) |
+
+**Check your understanding** · How would you distinguish a full match from a matching first letter?
+
+### Find the letters inside a name
+
+Measure the position of a match and show the surrounding text.
+
+| Lesson | Video script |
+| --- | --- |
+| [07. Find a fragment anywhere with strstr](07-lift-anywhere.md) | [Episode 359](../../../videos/scripts/meet-umicom/359-lift-anywhere.md) |
+| [08. Locate a match by its byte offset](08-where-it-starts.md) | [Episode 360](../../../videos/scripts/meet-umicom/360-where-it-starts.md) |
+| [09. Print only the matching letters](09-print-the-hit.md) | [Episode 361](../../../videos/scripts/meet-umicom/361-print-the-hit.md) |
+| [10. Put brackets around a match](10-frame-the-match.md) | [Episode 362](../../../videos/scripts/meet-umicom/362-frame-the-match.md) |
+| [11. Find the next occurrence of a letter](11-little-word.md) | [Episode 363](../../../videos/scripts/meet-umicom/363-little-word.md) |
+| [12. Count names and occurrences separately](12-one-row-per-name.md) | [Episode 364](../../../videos/scripts/meet-umicom/364-one-row-per-name.md) |
+
+**Check your understanding** · What is the offset of put in input? Which column is that?
+
+### Prepare a search term
+
+Check the spelling at the keyboard and read names saved in a file.
+
+| Lesson | Video script |
+| --- | --- |
+| [13. Make a lowercase copy of the request](13-cases-on-paper.md) | [Episode 365](../../../videos/scripts/meet-umicom/365-cases-on-paper.md) |
+| [14. Trim spaces only at the ends](14-space-pending.md) | [Episode 366](../../../videos/scripts/meet-umicom/366-space-pending.md) |
+| [15. Validate a search term before using it](15-search-spelling.md) | [Episode 367](../../../videos/scripts/meet-umicom/367-search-spelling.md) |
+| [16. Find a prefix in a saved list](16-saved-starts.md) | [Episode 368](../../../videos/scripts/meet-umicom/368-saved-starts.md) |
+
+**Check your understanding** · Does a valid search term have to be a saved name?
+
+### Choose a statement from the results
+
+Follow a numbered choice back to the source, even if the table has moved.
+
+| Lesson | Video script |
+| --- | --- |
+| [17. Compare three search modes](17-three-modes.md) | [Episode 369](../../../videos/scripts/meet-umicom/369-three-modes.md) |
+| [18. Keep two names for the same line](18-two-labels-one-photo.md) | [Episode 370](../../../videos/scripts/meet-umicom/370-two-labels-one-photo.md) |
+| [19. Read a search term from the keyboard](19-ask-the-list.md) | [Episode 371](../../../videos/scripts/meet-umicom/371-ask-the-list.md) |
+| [20. Check a row number before using it](20-choose-a-line.md) | [Episode 372](../../../videos/scripts/meet-umicom/372-choose-a-line.md) |
+| [21. Read a complete decimal choice](21-read-my-choice.md) | [Episode 373](../../../videos/scripts/meet-umicom/373-read-my-choice.md) |
+| [22. Follow a name after the table changes order](22-card-moved.md) | [Episode 374](../../../videos/scripts/meet-umicom/374-card-moved.md) |
+| [23. Check whether the saved number changed](23-different-pair.md) | [Episode 375](../../../videos/scripts/meet-umicom/375-different-pair.md) |
+| [24. Print the selected source statement](24-open-the-answer.md) | [Episode 376](../../../videos/scripts/meet-umicom/376-open-the-answer.md) |
+| [25. Check that a source line is available](25-missing-from-pocket.md) | [Episode 377](../../../videos/scripts/meet-umicom/377-missing-from-pocket.md) |
+| [26. Return to the previous source line](26-search-and-back.md) | [Episode 378](../../../videos/scripts/meet-umicom/378-search-and-back.md) |
+| [27. Replace old results on every search](27-clear-old-answers.md) | [Episode 379](../../../videos/scripts/meet-umicom/379-clear-old-answers.md) |
+
+**Check your understanding** · When can the saved name still exist but point to a different line?
+
+### Narrow and order the choices
+
+Find the common beginning and decide when a single result is enough.
+
+| Lesson | Video script |
+| --- | --- |
+| [28. Narrow a search one letter at a time](28-one-more-letter.md) | [Episode 380](../../../videos/scripts/meet-umicom/380-one-more-letter.md) |
+| [29. Complete the part shared by every result](29-finish-the-start.md) | [Episode 381](../../../videos/scripts/meet-umicom/381-finish-the-start.md) |
+| [30. Sort the menu without moving the saved rows](30-sort-the-menu.md) | [Episode 382](../../../videos/scripts/meet-umicom/382-sort-the-menu.md) |
+| [31. Move a whole-name match to the front](31-exact-on-top.md) | [Episode 383](../../../videos/scripts/meet-umicom/383-exact-on-top.md) |
+| [32. Check the source filename before searching](32-only-this-guide.md) | [Episode 384](../../../videos/scripts/meet-umicom/384-only-this-guide.md) |
+| [33. Open a line only for a unique match](33-one-candidate.md) | [Episode 385](../../../videos/scripts/meet-umicom/385-one-candidate.md) |
+
+**Check your understanding** · What could you complete if both prompt and printf were in the list?
+
+### Build a keyboard search
+
+Check commands and positions, replay requests and use the complete viewer.
+
+| Lesson | Video script |
+| --- | --- |
+| [34. Separate a search command from its text](34-request-mark.md) | [Episode 386](../../../videos/scripts/meet-umicom/386-request-mark.md) |
+| [35. Distinguish a source line from a result row](35-number-or-row.md) | [Episode 387](../../../videos/scripts/meet-umicom/387-number-or-row.md) |
+| [36. Read the whole request after an overlong line](36-unfinished-line.md) | [Episode 388](../../../videos/scripts/meet-umicom/388-unfinished-line.md) |
+| [37. Check the expected number of matches](37-count-the-replies.md) | [Episode 389](../../../videos/scripts/meet-umicom/389-count-the-replies.md) |
+| [38. Check the position of a highlight](38-verify-highlights.md) | [Episode 390](../../../videos/scripts/meet-umicom/390-verify-highlights.md) |
+| [39. Use the same search loop for a file and the keyboard](39-two-readers.md) | [Episode 391](../../../videos/scripts/meet-umicom/391-two-readers.md) |
+| [40. Find and open a statement from the keyboard](40-search-the-guide.md) | [Episode 392](../../../videos/scripts/meet-umicom/392-search-the-guide.md) |
+
+[Find the statement that displays the average](../../../simple-steps/choose-a-bookmark.md)
+
+## Check your understanding
+
+Why does `2` open a blank line when `#2` opens the print statement after a search for `/put`? Try both in [the final lesson](40-search-the-guide.md).
+
+[File and compiler reference](../../../wiki/partial-names.md) · [Continue with two words](../two-words/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Follow a remembered part of a bookmark to a photograph in a guide.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Finding bookmarks by part of a name in C
 
 Islam has a photograph of the sign outside the office. She saved a bookmark for it yesterday. Today all she can remember is that the name began with `east`.
@@ -121,3 +238,5 @@ Check the replies, the positions and two separate lists of visits. Then use the 
 ## Two words in either order
 
 [Find a photo when you remember the words in a different order](../two-words/index.md).
+
+-->

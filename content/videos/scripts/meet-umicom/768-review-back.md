@@ -37,21 +37,25 @@ MIT
     if (!gtk_check_button_get_active(button)) {
 ~~~
 
-**Sammy** “Look at the unchecked option. Select it once. Divide the total of the three scores by three and compare your answer with the new label.”
+**Islam** “Why does the function need data as well as the button?”
+
+**Sammy** “It reads the selection from the button and writes the answer to a different widget. The last argument of the connection gives the callback a way to reach that label.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the last argument of g\_signal\_connect to the first line of update.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, hold the unchecked and checked views in sequence. Trace the return on the unchecked path separately from the division on the checked path.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The same label receives the hidden message and the number.”
 
-**Sammy** “Here’s a question for the next step. Why return so early?”
+*Next question on @image1 · Why return so early?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-approval-c/04-review-back.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-approval-c/04-review-back.md) on screen.*
+
+[Work through the example](../../../start/visitor-approval-c/04-review-back.md) · [Previous episode](767-review-counts.md) · [Next episode](769-review-open.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Can I go back without closing the window?”
 
 [Work through the example](../../../start/visitor-approval-c/04-review-back.md) · [Previous episode](767-review-counts.md) · [Next episode](769-review-open.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Look at the unchecked option. Select it once. Divide the total of the three scores by three and compare your answer with the new label.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-approval-c/04-review-back.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why return so early?”
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/records/23-delta.md
 
 PURPOSE:
-Look in both directions to distinguish added and removed pictures.
+Check missing and added positions separately in two partial lists.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,88 @@ LICENCE:
 MIT
 -->
 
+# Find missing and added positions
+
+Use two partial lists to practise the comparison. The first contains positions 1 and 2. The second contains 2 and 3. Their counts agree.
+
+## 1. Look in both directions
+
+Start with the first list. Circle each position you cannot find in the second. Now begin with the second list and repeat the search in the first. Keep the two answers separate.
+
+![Reverse the search. First only     1](../../../assets/illustrations/c-workshop/score-series/record-23-trace.svg)
+
+## 2. Read `membership.c`
+
+Save these supporting files in the same folder. [results.h](../../../labs/native/score-series/results.h) and [results.c](../../../labs/native/score-series/results.c)
+
+Save [membership.c](../../../labs/native/score-series/membership.c) in the [practice folder](index.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+#include "results.h"
+
+static int difference(const struct table *a, const struct table *b,
+                      const char *label)
+{
+    int count = 0;
+    for (int i = 0; i < a->count; ++i) {
+        int position = a->rows[i].position;
+        if (index_of(b, position) < 0) {
+            printf("%s: %d\n", label, position);
+            ++count;
+        }
+    }
+    return count;
+}
+
+int main(void)
+{
+    struct table first = {2, {{1, 72}, {2, 73}}};
+    struct table second = {2, {{2, 73}, {3, 33}}};
+    int removed = difference(&first, &second, "Missing");
+    int added = difference(&second, &first, "Added");
+    printf("Counts: %d missing, %d added\n", removed, added);
+    return 0;
+}
+```
+
+The same function runs twice. Changing the order of its arguments changes the question. We use partial tables in memory because the file reader from the earlier exercise expects all three positions.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `membership.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra membership.c results.c -o membership.exe
+.\membership.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra membership.c results.c -o membership
+./membership
+echo $?
+```
+
+![Check both directions. Counts: 1 missing, 1 added](../../../assets/illustrations/c-workshop/score-series/record-23-result.svg)
+
+Make the second list contain 2 and 1 with their original scores. The missing and added counts should both be zero. A move alone does not affect membership.
+
+[Practice guide](../../../simple-steps/compare-picture-files.md) · [File and compiler reference](../../../wiki/picture-records.md)
+
+[Previous](22-diff.md) · [Episode 143](../../../videos/scripts/meet-umicom/143-missing-and-new.md) · [Next](24-reconcile.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Look in both directions to distinguish added and removed pictures.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Find additions and removals
 
 Both sheets contain three pictures. One entry has gone and another has arrived. Subtracting the two counts gives zero. Which numbers account for the difference?
@@ -81,3 +163,5 @@ Try replacing the last entry on the revised sheet with `{7, "North entry"}`. Reb
 [Previous](22-diff.md) · [Next · Can we trust the differences between these two sheets?](24-reconcile.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 143](../../../videos/scripts/meet-umicom/143-missing-and-new.md) · [Compare the title lengths in five languages](28-compare-pairs.md)
+
+-->

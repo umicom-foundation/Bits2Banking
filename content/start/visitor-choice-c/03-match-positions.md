@@ -29,11 +29,15 @@ Each character can contribute at most one position. Here text is an array, so si
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/occurrences/step-3.svg)
 
+**Why is the array size one larger than the visible text?**
+
+The text array includes a final zero byte. The positions array has room for a match at every visible character and one extra slot. The count tells us how many were actually filled.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `size_t positions[sizeof text];` in `occurrences.c`.
-3. Predict the result of this experiment. Count the visible characters. Compare that number with sizeof text by printing it with %zu.
+3. Count the visible characters. Compare that number with sizeof text by printing it with %zu.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -121,4 +125,8 @@ Search for `"Dana"`. Expect position zero, row three and ticket four. If you see
 
 [Previous](02-list-every-sam.md) · [Next](04-digit-ticket.md) · [Course contents](index.md) · [Office conversation 695](../../videos/scripts/meet-umicom/695-match-positions.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Count the visible characters. Compare that number with sizeof text by printing it with %zu.
 -->

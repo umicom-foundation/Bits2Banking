@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/137-replace-the-sheet.md
 
 PURPOSE:
-Stage the office conversation “Should we replace the old sheet when one row fails?”
+Show how to validate the whole set before replacing it with proposed.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What if only the last score fails?
+
+**Episode 137** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Separate saved and proposed values
+
+*Adam and Sammy look at `proposed.c` on the office monitor.*
+
+**Adam** “Sammy, I can see why you checked the score before changing a record. Why do we need a second table as well?”
+
+**Sammy** “Let me give you three changes together. I want to replace the first score, 72, with 100. Is that allowed?”
+
+## 0:25–1:15 · Stop before the assignment
+
+*Show [Stop before the assignment](../../../assets/illustrations/c-workshop/score-series/record-17-trace.svg) on @image1. Follow both tables until the last score is read.*
+
+**Adam** “Yes. And the second one is 73. That’s fine too. It’s only the last one that’s over a hundred.”
+
+**Sammy** “Right. Now suppose I’d already changed the first score in the saved table. You tell me the whole set was rejected. What will I see when I open that table again?”
+
+**Adam** “A hundred. But if you told me nothing had been accepted, I’d expect to see 72. You’d have to put the old value back.”
+
+## 1:15–2:20 · Check the first score afterwards
+
+*Show [Check the first score afterwards](../../../assets/illustrations/c-workshop/score-series/record-17-result.svg) on @image1. Ask for the first score before showing each result.*
+
+**Sammy** “Exactly. Instead, follow the changes in the other table. We’re free to fill that one as we go. Look at where the assignment to the saved table takes place.”
+
+**Adam** “It’s after the loop. So we only reach it if every row worked. If the third one fails we come straight back and the first score is still 72.”
+
+**Sammy** “Let’s check. There’s the first result. Now correct just that last score and try again. When you see 100 this time, you know the complete set has been accepted.”
+
+[Follow the written steps](../../../start/computer-to-c/records/17-batch.md) · [Previous episode](136-last-empty-slot.md) · [Next episode](138-check-a-file.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Should we replace the old sheet when one row fails?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Should we replace the old sheet when one row fails?
 
 **Episode 137** · Target 2:27 · Umicom office
@@ -86,3 +129,5 @@ Load [stage-retain.png](../../../assets/illustrations/office-video/stage-retain.
 **Sammy.** Exactly. Now I’m happy to print it.
 
 [Work through the example](../../../start/computer-to-c/records/17-batch.md) · [Previous episode](136-last-empty-slot.md) · [Next episode](138-check-a-file.md) · [Opening series](index.md)
+
+-->

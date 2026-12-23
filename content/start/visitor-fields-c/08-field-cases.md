@@ -29,11 +29,15 @@ The third argument limits the number of characters compared. One matching byte s
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_strings/step-8.svg)
 
+**Why did a limit of one give us equality?**
+
+Only the first character was examined. Move the limit to two to include the position we changed. That result tells us about a longer prefix, still only up to the stated limit.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("First byte equal: %d\n", strncmp(a, b, 1) == 0);` in `compare_strings.c`.
-3. Predict the result of this experiment. Restore the original code. Change the comparison limit to two and adjust the printed label.
+3. Restore the original code. Change the comparison limit to two and adjust the printed label.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -146,4 +150,8 @@ Now imagine the visitor pressed Enter after typing five. They followed the instr
 
 [Read the original bytes and find out](../visitor-lines-c/01-line-first.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the original code. Change the comparison limit to two and adjust the printed label.
 -->

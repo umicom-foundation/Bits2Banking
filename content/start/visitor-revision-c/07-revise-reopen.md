@@ -75,6 +75,10 @@ int main(void)
 
 Why keep the existing file when a second run fails? The program is meant to create a fresh file. Verify the filename and working folder. After a write or close failure, treat any partial file as incomplete and start in a fresh folder.
 
+**Should `Saved scores.txt` appear on a fourth line in the file?**
+
+No. `fprintf` uses the file stream to write the scores. The success message goes to standard output through `puts` after the close succeeds. Check those two destinations separately.
+
 [Previous](06-revise-save.md) · [Contents](index.md) · [Next](08-revise-repeat.md) · [Video script 891](../../videos/scripts/meet-umicom/891-revise-reopen.md)
 
 <!-- The original description is retained with the earlier lesson below.

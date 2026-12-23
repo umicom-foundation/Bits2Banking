@@ -37,21 +37,25 @@ MIT
     else puts("No equal score");
 ~~~
 
-**Sammy** “For each element ask whether it equals 73. Start again and ask whether it is below 72. Stop at the first yes on each pass.”
+**Islam** “Does this check still work when the length is zero?”
+
+**Sammy** “The search loop runs no comparisons and returns the length. Test that result against the same length. The condition fails before any element could be selected.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “On paper, set the length n to zero for both the call and its guard. Trace the condition.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the key and selected comparison above the array. Stop the trace at the first true result or at the end of the array.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “With length zero the function returns zero. The guard must use that same length.”
 
-**Sammy** “Here’s a question for the next step. When will neither search succeed?”
+*Next question on @image1 · When will neither search succeed?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/07-reply-late.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-receipts-c/07-reply-late.md) on screen.*
+
+[Work through the example](../../../start/visitor-receipts-c/07-reply-late.md) · [Previous episode](842-reply-full.md) · [Next episode](844-reply-restart.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Whose answer just appeared?”
 
 [Work through the example](../../../start/visitor-receipts-c/07-reply-late.md) · [Previous episode](842-reply-full.md) · [Next episode](844-reply-restart.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “For each element ask whether it equals 73. Start again and ask whether it is below 72. Stop at the first yes on each pass.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/07-reply-late.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. When will neither search succeed?”
 -->

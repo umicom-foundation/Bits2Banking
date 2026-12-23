@@ -29,11 +29,15 @@ The first is explicitly zero. The remaining members are implicitly zero-initiali
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_counts/step-3.svg)
 
+**There’s only one zero between the braces. What fills the rest?**
+
+The first element gets the explicit initialiser. C supplies zero for the remaining integers in this initialised array. That rule matters when we add the first mark to a counter.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `unsigned frequency[101] = {0};` in `score_counts.c`.
-3. Predict the result of this experiment. Predict the contents before the first loop.
+3. Predict the contents before the first loop.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -128,4 +132,8 @@ Find the two people who asked for three. They are Sara and Amir. Change Amir's q
 
 [Previous](02-file-quantity.md) · [Next](04-request-bars.md) · [Course contents](index.md) · [Office conversation 671](../../videos/scripts/meet-umicom/671-quantity-groups.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Predict the contents before the first loop.
 -->

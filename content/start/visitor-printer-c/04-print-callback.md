@@ -29,11 +29,15 @@ The loop calls the selected function once per element. It passes the current pos
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/visit_scores/step-4.svg)
 
+**Who chooses which score to send to the callback?**
+
+The loop reads the array at the current position. It passes that position and its associated value. The printing function receives both without having to search the array again.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `print(i, a[i]);` in `visit_scores.c`.
-3. Predict the result of this experiment. Write down the two arguments on the second iteration.
+3. Write down the two arguments on the second iteration.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -126,4 +130,8 @@ Change just the submitted name to `"Sam Li"`. Keep the spelling inside `remember
 
 [Previous](03-print-count.md) · [Next](05-print-block.md) · [Course contents](index.md) · [Office conversation 832](../../videos/scripts/meet-umicom/832-print-callback.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Write down the two arguments on the second iteration.
 -->

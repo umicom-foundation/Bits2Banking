@@ -37,21 +37,25 @@ MIT
     size_t positions[sizeof text];
 ~~~
 
-**Sammy** “The second match is at character index 3. The last is at index 10.”
+**Adam** “Does the search stop when it finds the first one?”
+
+**Sammy** “Look below the comparison. The program records a position and continues scanning. Keep a separate mark for each occurrence until you reach the string terminator.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change the search character from 'l' to 'o'. Underline the matching positions on paper before rebuilding.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the characters from zero. Make a separate list of matching indices and number the choices from one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The two positions are 4 and 8. The second match is the o in world.”
 
-**Sammy** “Here’s a question for the next step. How much room do the positions need?”
+*Next question on @image1 · How much room do the positions need?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/02-list-every-sam.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-choice-c/02-list-every-sam.md) on screen.*
+
+[Work through the example](../../../start/visitor-choice-c/02-list-every-sam.md) · [Previous episode](693-same-name.md) · [Next episode](695-match-positions.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Why did the search miss the second order?”
 
 [Work through the example](../../../start/visitor-choice-c/02-list-every-sam.md) · [Previous episode](693-same-name.md) · [Next episode](695-match-positions.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The second match is at character index 3. The last is at index 10.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/02-list-every-sam.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How much room do the positions need?”
 -->

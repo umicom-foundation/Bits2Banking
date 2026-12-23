@@ -37,21 +37,25 @@ MIT
     GtkWidget *label = gtk_label_new("");
 ~~~
 
-**Sammy** “The second item has index 1. Returning to the first restores index 0.”
+**Adam** “Why does the answer underneath look different from the item I chose?”
+
+**Sammy** “The menu displays the string. The label reports its position. Read from the first item using zero and check the position of the item you chose.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Open the menu and choose 33. Check the label below it.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, open the list and point to each label in order. Compare the selected text with the zero-based position below it.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “You should see 33 and Index 2. Selecting an item leaves the source array alone.”
 
-**Sammy** “Here’s a question for the next step. Why call the function at startup?”
+*Next question on @image1 · Why call the function at startup?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/02-selected-slip.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pick-c/02-selected-slip.md) on screen.*
+
+[Work through the example](../../../start/visitor-pick-c/02-selected-slip.md) · [Previous episode](709-slip-window.md) · [Next episode](711-clear-slip.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Why does the second line say row one?”
 
 [Work through the example](../../../start/visitor-pick-c/02-selected-slip.md) · [Previous episode](709-slip-window.md) · [Next episode](711-clear-slip.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The second item has index 1. Returning to the first restores index 0.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/02-selected-slip.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why call the function at startup?”
 -->

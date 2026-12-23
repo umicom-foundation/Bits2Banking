@@ -37,13 +37,15 @@ MIT
 }
 ~~~
 
-**Sammy** “The stored characters are converted back to the integer 72.”
+**Adam** “Could I get a failure status even after seeing a number on screen?”
+
+**Sammy** “The print statement comes before the equality check. You can see the value that was read even when the comparison will fail. Read both the printed number and the exit status.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore 72 and use a new directory. Check the exit status before another command.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the saved text beside the conversion result. Mark which characters the read consumed and leave any unread characters visible.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the program refuses to create the file, keep it and use a fresh folder.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-slip-c/08-slip-ask.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-slip-c/08-slip-ask.md) on screen.*
+
+[Work through the example](../../../start/visitor-slip-c/08-slip-ask.md) · [Previous episode](851-slip-rebuild.md) · [Next episode](853-book-plan.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -126,4 +130,12 @@ Stage the office conversation “Are you asking about two badges or asking for t
 
 [Next episode · Two orders or five badges?](853-book-plan.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The stored characters are converted back to the integer 72.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-slip-c/08-slip-ask.md) on screen.*
 -->

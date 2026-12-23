@@ -29,16 +29,28 @@ The cast converts the sum before division. Without it, integer division would di
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-16.svg)
 
+**Could I put the conversion around the whole division?**
+
+By then the two integers would already have been divided and the fraction lost. Convert the sum first. Division keeps the fraction and the format rounds the displayed result to two decimal places.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Mean: %.2f\n", (double)sum / count);` in `read_scores.c`.
-3. Predict the result of this experiment. Calculate 178 divided by 3. Compare it with the displayed value for the original scores.
+3. Calculate 178 divided by 3. Compare it with the displayed value for the original scores.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
 
 The mean rounds to 59.33. The sum and the count were both integers.
+
+**How can we check whether fifty-nine point three three is reasonable?**
+
+Multiply fifty-nine by three. You get 177. There’s one left over from 178, so the exact answer is fifty-nine and one third. The display rounds it to two decimal places.
+
+~~~text
+72 + 73 + 33 = 178        178 / 3.0 ≈ 59.33
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 572](../../videos/scripts/meet-umicom/572-badge-preview.md)
 
@@ -217,4 +229,8 @@ Change only the name. Does the old result disappear? Then try `05`, `6` and `2x`
 
 [Previous](15-desk-keys.md) · [Next](17-compare-the-rule.md) · [Course contents](index.md) · [Office conversation 572](../../videos/scripts/meet-umicom/572-badge-preview.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Calculate 178 divided by 3. Compare it with the displayed value for the original scores.
 -->

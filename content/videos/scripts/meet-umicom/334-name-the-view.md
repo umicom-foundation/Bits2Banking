@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/334-name-the-view.md
 
 PURPOSE:
-Stage the office conversation “Do I have to type the photo number again?”
+Show how to name the current source line with label-current.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# After Back, which line gets the name I type?
+
+**Episode 334** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read the selected entry
+
+*Islam and Sammy look at `label-current.c` on the office monitor.*
+
+**Islam** “Sammy, I'm looking at the division now. I came back here from the line that prints the answer. Can I just type a name for the line I'm on?”
+
+**Sammy** “Yes, and you've picked a useful time to try it. Look at the two entries in the history. Which one did you ask for last?”
+
+## 0:25–1:15 · Follow Back before naming
+
+*Show [Follow Back before naming](../../../assets/illustrations/c-workshop/score-series/named-22-trace.svg) on @image1. Move the cursor back without erasing the last entry.*
+
+**Islam** “Eleven. Then I went back once. I'm on ten now. If the program takes the last number in the list, I'll be naming the wrong statement.”
+
+**Sammy** “That's why we're going to ask for the selected number. Keep the arrow where it is. When you get the question on the terminal, type average and press Enter.”
+
+**Islam** “Do I put equals ten after it like I did in the last example? Or have you already got that part?”
+
+## 1:15–2:20 · Read the stored number
+
+*Show [Read the stored number](../../../assets/illustrations/c-workshop/score-series/named-22-result.svg) on @image1. Compare the number printed with the cursor and the last visit.*
+
+**Sammy** “We've already got it from the cursor. All we need from you is the spelling. Read back the complete pair we've made.”
+
+**Islam** “Average, ten. If I hadn't gone back before I typed the name, I suppose I'd have got eleven. It wouldn't know that the name average ought to go with the division.”
+
+**Sammy** “Exactly. Look at the statement before you name it. Now try a capital A. This time watch the exit status as well. Can you tell which check stopped us saving the pair?”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/22-name-the-view.md) · [Previous episode](333-type-one-card.md) · [Next episode](335-ask-by-name.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Do I have to type the photo number again?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Do I have to type the photo number again?
 
 **Episode 334** · Target 2:10 · Umicom office
@@ -82,3 +125,5 @@ Load [names-name-the-view-result.png](../../../assets/illustrations/office-video
 **Islam.** Name for photo seventeen. And if you ask me to type seventeen afterwards I’m going back to writing on paper.
 
 [Work through the example](../../../start/computer-to-c/named-marks/22-name-the-view.md) · [Previous episode](333-type-one-card.md) · [Next episode](335-ask-by-name.md) · [Opening series](index.md)
+
+-->

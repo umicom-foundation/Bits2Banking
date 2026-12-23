@@ -29,11 +29,15 @@ The byte size of the array divided by the size of one element gives the number o
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/rank_scores/step-3.svg)
 
+**If I add a row, do I also change the count?**
+
+The numerator measures the complete array. Adding another record changes that size when we rebuild. The size of one record stays the same, so the division gives the new count.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `size_t count = sizeof rows / sizeof rows[0];` in `rank_scores.c`.
-3. Predict the result of this experiment. Append {10, 3} inside the outer braces. Predict the first line.
+3. Append {10, 3} inside the outer braces. Predict the first line.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ Add `"R-9999"`. It should be marked ready even though it doesn't appear in [our 
 
 [Previous](02-printed-ref.md) · [Next](04-ref-lookup.md) · [Course contents](index.md) · [Office conversation 719](../../videos/scripts/meet-umicom/719-reference-shape.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Append {10, 3} inside the outer braces. Predict the first line.
 -->

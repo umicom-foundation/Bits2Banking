@@ -37,21 +37,25 @@ static void by_value(int a, int b)
 {
 ~~~
 
-**Sammy** “Changing the local copies leaves the first row intact. Writing through the pointers exchanges it.”
+**Adam** “When I pass x, isn’t the function working on x itself?”
+
+**Sammy** “The function receives the integer value in a separate parameter. Write the same number in both spaces initially. A later assignment to the parameter changes only its own space.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Add boxes for a and b. Follow the first call up to the first assignment.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the caller’s variables separately from the parameters. Use arrows for pointers and record the saved integer before each exchange.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “You have four boxes holding two pairs of equal values.”
 
-**Sammy** “Here’s a question for the next step. Why keep a temporary value?”
+*Next question on @image1 · Why keep a temporary value?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/02-note-now.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-recheck-c/02-note-now.md) on screen.*
+
+[Work through the example](../../../start/visitor-recheck-c/02-note-now.md) · [Previous episode](741-note-three.md) · [Next episode](743-note-value.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Who spoke to Sam last?”
 
 [Work through the example](../../../start/visitor-recheck-c/02-note-now.md) · [Previous episode](741-note-three.md) · [Next episode](743-note-value.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Changing the local copies leaves the first row intact. Writing through the pointers exchanges it.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/02-note-now.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why keep a temporary value?”
 -->

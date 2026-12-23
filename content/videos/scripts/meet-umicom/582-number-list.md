@@ -37,21 +37,25 @@ MIT
              fseek(f, 0L, SEEK_SET) == 0;
 ~~~
 
-**Sammy** “The first length is three and the second is four.”
+**Adam** “Do the quotation marks or the final zero go into the file?”
+
+**Sammy** “The quotation marks delimit the literal in the source. The write stops before the string terminator. Each newline inside the literal is part of the text that gets written.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Count the two separators.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the temporary stream above the text array. Mark the current stream position and the terminator in the array separately.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The second one follows BYE!.”
 
-**Sammy** “Here’s a question for the next step. How can we read what we just wrote?”
+*Next question on @image1 · How can we read what we just wrote?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/02-number-list.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-files-c/02-number-list.md) on screen.*
+
+[Work through the example](../../../start/visitor-files-c/02-number-list.md) · [Previous episode](581-open-list.md) · [Next episode](583-first-pair.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Have I added an empty line by mistake?”
 
 [Work through the example](../../../start/visitor-files-c/02-number-list.md) · [Previous episode](581-open-list.md) · [Next episode](583-first-pair.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first length is three and the second is four.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/02-number-list.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How can we read what we just wrote?”
 -->

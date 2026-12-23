@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/307-replay-the-walk.md
 
 PURPOSE:
-Stage the office conversation “Why can I only go back three times on a five-stop walk?”
+Show how to replay a list of selections with replay-jumps.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why can I go back only three times after five requests?
+
+**Episode 307** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count the moves separately
+
+*Adam and Sammy look at `replay-jumps.c` on the office monitor.*
+
+**Adam** “Sammy, I've got five numbers in my file. I thought I could go back four times. Why have I only got three moves?”
+
+**Sammy** “Let's read the five requests first. Start with the prompt and finish where we print the result. Which numbers did you ask the program to open?”
+
+## 0:25–1:15 · Count the transitions
+
+*Show [Count the transitions](../../../assets/illustrations/c-workshop/score-series/mark-37-trace.svg) on @image1. Follow the three arrows without counting the starting point.*
+
+**Adam** “Six, seven, nine, ten and eleven. Oh, we've only got four places in the history. So we've already lost six. Shouldn't that leave four moves?”
+
+**Sammy** “Draw four boxes. Write seven, nine, ten and eleven in them. Now put your finger on the one you're looking at. Have you made a move yet?”
+
+**Adam** “No. I'm already on eleven. I'll move to ten, then nine, then seven. That's three moves. I was counting the place where I started.”
+
+## 1:15–2:20 · Read the reverse order
+
+*Show [Read the reverse order](../../../assets/illustrations/c-workshop/score-series/mark-37-result.svg) on @image1. Check that the final request to go back adds no output line.*
+
+**Sammy** “That's easy to do. Compare your three moves with the rows on the screen. Notice how the very first row is labelled Current. Which row records the first move?”
+
+**Adam** “The one that says Back ten. And by the time I get to seven there's no earlier entry. The six is still there in the request file though.”
+
+**Sammy** “Yes. The file tells us all the requests we made. Our array keeps only the last four. Try reading just two requests and work out how many steps Back that gives you.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/37-replay-the-walk.md) · [Previous episode](306-resume-the-strip.md) · [Next episode](308-photo-console.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why can I only go back three times on a five-stop walk?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why can I only go back three times on a five-stop walk?
 
 **Episode 307** · Target 2:12 · Umicom office
@@ -84,3 +127,5 @@ Load [trail-replay-the-walk-result.png](../../../assets/illustrations/office-vid
 **Islam.** Yes. I’ll get the pocket copy. This time I’m expecting the walk to stop at the north lift because that photograph is missing.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/37-replay-the-walk.md) · [Previous episode](306-resume-the-strip.md) · [Next episode](308-photo-console.md) · [Opening series](index.md)
+
+-->

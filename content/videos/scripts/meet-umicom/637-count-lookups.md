@@ -37,21 +37,25 @@ MIT
     int key = 50;
 ~~~
 
-**Sammy** “Discarding half relies on knowing which side contains larger values.”
+**Islam** “Why can’t I do this with the unsorted list?”
+
+**Sammy** “A single comparison lets us discard several positions only because we know the order. If a smaller number could be anywhere, crossing out one side could lose the key.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Check each adjacent pair.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use one row for the sorted array and another for the indices. Mark the excluded upper bound just beyond the remaining candidates.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The seven values increase from left to right.”
 
-**Sammy** “Here’s a question for the next step. Why is the upper bound seven?”
+*Next question on @image1 · Why is the upper bound seven?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/01-count-lookups.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-index-c/01-count-lookups.md) on screen.*
+
+[Work through the example](../../../start/visitor-index-c/01-count-lookups.md) · [Previous episode](636-reload-window.md) · [Next episode](638-check-order.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Why does Sara take longer to find than Adam?”
 
 [Work through the example](../../../start/visitor-index-c/01-count-lookups.md) · [Previous episode](636-reload-window.md) · [Next episode](638-check-order.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Discarding half relies on knowing which side contains larger values.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-index-c/01-count-lookups.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why is the upper bound seven?”
 -->

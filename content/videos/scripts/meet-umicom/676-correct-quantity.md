@@ -37,13 +37,15 @@ MIT
             printf("%d: %u\n", value, frequency[value]);
 ~~~
 
-**Sammy** “The total of the three counters is four. The score 72 occurs twice.”
+**Adam** “How can I tell an unused counter from a missing line?”
+
+**Sammy** “The loop visits the counter even when its value is zero. Only the print statement is conditional. Trace one absent score and then a score you entered.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Replace the final 72 with 100.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, put the input row above the counter array. Use separate pointers for the input position and the counter selected by that value.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If each counter reads one, check that you increment the old value.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/08-correct-quantity.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-counts-c/08-correct-quantity.md) on screen.*
+
+[Work through the example](../../../start/visitor-counts-c/08-correct-quantity.md) · [Previous episode](675-popular-counts.md) · [Next episode](677-two-lines.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,12 @@ Stage the office conversation “Can I check a correction before I save it?”
 
 [Next episode · How would the program read my note?](677-two-lines.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The total of the three counters is four. The score 72 occurs twice.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/08-correct-quantity.md) on screen.*
 -->

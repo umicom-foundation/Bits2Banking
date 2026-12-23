@@ -29,11 +29,15 @@ The double equals sign compares the two integers. It leaves them unchanged.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/stop_visit/step-2.svg)
 
+**Does the predicate return the position of the score?**
+
+The comparison returns a truth value. The surrounding loop owns the position. Read the return inside that loop to see how a true answer becomes an index.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `return value == key;` in `stop_visit.c`.
-3. Predict the result of this experiment. Trace the comparisons for the key 73 in the order the loop sees them.
+3. Trace the comparisons for the key 73 in the order the loop sees them.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -124,4 +128,8 @@ In a copy, set `again.copies = 3;` immediately after making the copy. Read the f
 
 [Previous](01-reply-silence.md) · [Next](03-reply-lookup.md) · [Course contents](index.md) · [Office conversation 838](../../videos/scripts/meet-umicom/838-reply-number.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the comparisons for the key 73 in the order the loop sees them.
 -->

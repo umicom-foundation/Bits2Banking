@@ -29,11 +29,15 @@ The second search uses exactly the character already found. That earlier success
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_positions/step-7.svg)
 
+**Do both searches have to use the same letter?**
+
+For this comparison, yes. The successful first search then guarantees that a last occurrence exists too. If you change just one search, that guarantee disappears.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const char *last = strrchr(text, 'o');` in `text_positions.c`.
-3. Predict the result of this experiment. Change both searches to the letter l. Mark the first and last occurrence, including the one in world.
+3. Change both searches to the letter l. Mark the first and last occurrence, including the one in world.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -154,4 +158,8 @@ The 99 is a marker for this small check. It isn't a ticket and must never be use
 
 [Previous](06-order-results.md) · [Next](08-open-result.md) · [Course contents](index.md) · [Office conversation 619](../../videos/scripts/meet-umicom/619-check-rows.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change both searches to the letter l. Mark the first and last occurrence, including the one in world.
 -->

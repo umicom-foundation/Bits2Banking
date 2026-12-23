@@ -37,21 +37,25 @@ MIT
              copy(src, dst) &&
 ~~~
 
-**Sammy** “A blank display for the original input can mean the destination was still positioned at its end.”
+**Sara** “Will moving the source change the destination position too?”
+
+**Sammy** “They are independent. Changing the starting offset affects the first byte the reader sees. The destination still receives its first byte at the beginning.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change just the source offset to 1L on the temporary binary stream.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate source and destination columns. Mark the position of each stream before and after each copy.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Only I and the exclamation mark reach the destination.”
 
-**Sammy** “Here’s a question for the next step. Why store a byte in an int?”
+*Next question on @image1 · Why store a byte in an int?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/03-one-slip-copy.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-write-c/03-one-slip-copy.md) on screen.*
+
+[Work through the example](../../../start/visitor-write-c/03-one-slip-copy.md) · [Previous episode](758-slip-boundary.md) · [Next episode](760-copy-whole-list.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Can I run the same program twice?”
 
 [Work through the example](../../../start/visitor-write-c/03-one-slip-copy.md) · [Previous episode](758-slip-boundary.md) · [Next episode](760-copy-whole-list.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A blank display for the original input can mean the destination was still positioned at its end.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/03-one-slip-copy.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why store a byte in an int?”
 -->

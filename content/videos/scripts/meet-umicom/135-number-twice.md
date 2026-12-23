@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/135-number-twice.md
 
 PURPOSE:
-Stage the office conversation “What if two pictures have the same ID?”
+Show how to identify a repeated position with repeated.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can two records use the same position?
+
+**Episode 135** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Look for an earlier position
+
+*Sara and Sammy look at `repeated.c` on the office monitor.*
+
+**Sara** “Sammy, I’ve got two scores of 72 here. Does that mean I’ve entered the same record twice?”
+
+**Sammy** “Well, let’s cover the scores and look at the positions first. If I’ve got a 72 in position one and another 72 in position three, can I still tell them apart?”
+
+## 0:25–1:15 · Which field has to be unique?
+
+*Show [Which field has to be unique?](../../../assets/illustrations/c-workshop/score-series/record-15-trace.svg) on @image1. Cover the scores and compare only the positions.*
+
+**Sara** “Yes. I can ask for either position. But in the example on the screen there are two entries for position one, and their scores are different.”
+
+**Sammy** “Exactly. Imagine I ask you for the score at position one. Which answer should I get? That’s why we check the position before we put another entry in the array.”
+
+**Sara** “I’ve just noticed something. The search gives you zero. I thought that meant you hadn’t found it.”
+
+## 1:15–2:20 · A match at index zero
+
+*Show [A match at index zero](../../../assets/illustrations/c-workshop/score-series/record-15-result.svg) on @image1. Convert the earlier index into the displayed line number.*
+
+**Sammy** “Count from the beginning of the array. The first entry has index zero. That’s where we found the position. We agreed to use minus one for a search that found nothing.”
+
+**Sara** “So I add one to that index to show line one in this example. And line three is the one I need to check.”
+
+**Sammy** “Yes. Correct that last position to three. Give it the same score as the first entry and run it again. How many records can we keep now?”
+
+[Follow the written steps](../../../start/computer-to-c/records/15-duplicates.md) · [Previous episode](134-hold-one-row.md) · [Next episode](136-last-empty-slot.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if two pictures have the same ID?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if two pictures have the same ID?
 
 **Episode 135** · Target 2:26 · Umicom office
@@ -100,3 +143,5 @@ Load [identity-report.png](../../../assets/illustrations/office-video/identity-r
 **Sammy.** Lovely. We’ve found the conflict. Now you can decide how to put it right.
 
 [Work through the example](../../../start/computer-to-c/records/15-duplicates.md) · [Previous episode](134-hold-one-row.md) · [Next episode](136-last-empty-slot.md) · [Opening series](index.md)
+
+-->

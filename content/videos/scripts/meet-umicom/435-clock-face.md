@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/435-clock-face.md
 
 PURPOSE:
-Stage the office conversation “What time is minute 598?”
+Demonstrate the lesson with recover-reading.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can I get 09:05 back from 545?
+
+**Episode 435** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Divide the minutes into hours
+
+*Islam and Sammy look at `recover-reading.c` on the office monitor.*
+
+**Islam** “I can turn a reading into a count. Now I'm looking at five hundred and forty-five with no colon in it. How would I put the time back on the screen?”
+
+**Sammy** “Write 545 on paper. Take out as many complete groups of sixty as you can. Multiply the number of groups by sixty and compare your answer with the number you started with. How much is left?”
+
+## 0:25–1:15 · Divide one count two ways
+
+*Show [Divide one count two ways](../../../assets/illustrations/c-workshop/score-series/minute-dial-03-trace.svg) on @image1. Point out the amount left after taking nine full hours.*
+
+**Islam** “I took out nine groups. That's five hundred and forty, leaving five minutes. I need both answers if I'm going to display the time.”
+
+**Sammy** “For a nonnegative integer count, dividing by sixty gives the number of whole hours. The remainder after division by sixty gives the minutes left over. The loop applies both operations to the same value before moving to the next one.”
+
+**Islam** “What would the remainder be for a count of exactly sixty?”
+
+## 1:15–2:20 · Read the clock again
+
+*Show [Read the clock again](../../../assets/illustrations/c-workshop/score-series/minute-dial-03-result.svg) on @image1. Read the first and last lines as well as minute 545.*
+
+**Sammy** “There is a whole hour in sixty minutes. Take that one group away. How many minutes do you have left to display after the colon?”
+
+**Islam** “None, so the second field must be zero zero. I can multiply the hour by sixty and add the minute to get my starting value back.”
+
+**Sammy** “Add 59 just before 60 in the array. Save and compile again. Check the two consecutive readings. One minute has passed, but both the hour field and the minute field have changed.”
+
+[Follow the written steps](../../../start/computer-to-c/camera-clock/03-clock-face.md) · [Previous episode](434-minute-scale.md) · [Next episode](436-clock-writing.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What time is minute 598?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What time is minute 598?
 
 **Episode 435** · Target 2:12 · Umicom office
@@ -90,3 +133,5 @@ Load [clock-clock-face-result.png](../../../assets/illustrations/office-video/cl
 **Sara.** On tomorrow’s page. We’d have to check the date as well.
 
 [Work through the example](../../../start/computer-to-c/camera-clock/03-clock-face.md) · [Previous episode](434-minute-scale.md) · [Next episode](436-clock-writing.md) · [Opening series](index.md)
+
+-->

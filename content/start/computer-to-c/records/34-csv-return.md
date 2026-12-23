@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/records/34-csv-return.md
 
 PURPOSE:
-Write a picture as CSV, read it back and compare the actual fields.
+Check that a change in text spelling preserves the stored field values.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,78 @@ LICENCE:
 MIT
 -->
 
+# Read a record back after formatting it
+
+The quoted score `"073"` has three decimal digits. The score reader accepts it as 73. If we print the integer again, the quotes and leading zero disappear.
+
+## 1. Work out the expected output
+
+Write down the two integers you expect from `"2","073"`. Next write them using `%d,%d`. The longest output in this exercise is five characters, such as `3,100`. Allow one extra byte for the terminating zero.
+
+![Follow the two integer values. Output     2,73](../../../assets/illustrations/c-workshop/score-series/record-34-trace.svg)
+
+## 2. Read `encode-score.c`
+
+Save these supporting files in the same folder. [results.h](../../../labs/native/score-series/results.h) and [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) and [columns.c](../../../labs/native/score-series/columns.c)
+
+Save [encode-score.c](../../../labs/native/score-series/encode-score.c) in the [practice folder](index.md), or type the program below and use that filename.
+
+```c
+#include "columns.h"
+
+int main(void)
+{
+    const char *input = "\"2\",\"073\"";
+    struct result a, b;
+    char text[6];
+    if (!csv_result(input, &a))
+        return 1;
+    int n = snprintf(text, sizeof text, "%d,%d", a.position, a.score);
+    if (n < 0 || (size_t)n >= sizeof text || !csv_result(text, &b))
+        return 1;
+    int same = a.position == b.position && a.score == b.score;
+    printf("Input: %s\nOutput: %s\nSame values: %d\n", input, text, same);
+    return !same;
+}
+```
+
+The program checks the return from `snprintf` for a formatting error or insufficient space. It reads the new text into another record, then compares each field. That is a round trip from text to values, back to text and into values again.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `encode-score.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra encode-score.c results.c columns.c -o encode-score.exe
+.\encode-score.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra encode-score.c results.c columns.c -o encode-score
+./encode-score
+echo $?
+```
+
+![Check the round trip. Same values: 1](../../../assets/illustrations/c-workshop/score-series/record-34-result.svg)
+
+Try `"1,000"` as the input string. Expect `1,0` and equal values. If an application needs the original spelling, keep the input text too. The two integers cannot reconstruct it.
+
+[Practice guide](../../../simple-steps/check-csv-captions.md) · [File and compiler reference](../../../wiki/picture-records.md)
+
+[Previous](33-csv-picture.md) · [Episode 150](../../../videos/scripts/meet-umicom/150-caption-round-trip.md) · [Next](35-csv-reject.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Write a picture as CSV, read it back and compare the actual fields.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Check a caption after writing and reading it
 
 Could the file look different even though the caption is exactly the same? We can check by writing one picture, reading it back and comparing its two fields. This is called a **round trip**.
@@ -112,3 +184,5 @@ A reader and writer could share the same mistake. That’s why we also checked a
 [Read the office conversation for episode 150](../../../videos/scripts/meet-umicom/150-caption-round-trip.md) · [Picture record reference](../../../wiki/picture-records.md)
 
 [Continue · Try a row the writer would never produce](35-csv-reject.md)
+
+-->

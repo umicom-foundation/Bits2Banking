@@ -37,21 +37,25 @@ MIT
         else {
 ~~~
 
-**Sammy** “If the first attempt reaches the end straight away, look at the file position.”
+**Sara** “Could the program read the number and still leave a letter behind?”
+
+**Sammy** “The integer conversion stops at the first character that doesn’t fit. A later call can fail on that same letter. Repeating the same call without consuming anything would make no progress.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change 73 to 73x. Identify the first character that stops the next conversion.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the unread part of the stream. Display the conversion result separately from the value assigned, and count only successful assignments.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “72 and 73 print. The x causes the next attempt to return zero.”
 
-**Sammy** “Here’s a question for the next step. How can I tell a read error from normal completion?”
+*Next question on @image1 · How can I tell a read error from normal completion?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/06-file-reference.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-register-c/06-file-reference.md) on screen.*
+
+[Work through the example](../../../start/visitor-register-c/06-file-reference.md) · [Previous episode](729-two-line-numbers.md) · [Next episode](731-retain-list.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Why does line seven become row two?”
 
 [Work through the example](../../../start/visitor-register-c/06-file-reference.md) · [Previous episode](729-two-line-numbers.md) · [Next episode](731-retain-list.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the first attempt reaches the end straight away, look at the file position.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/06-file-reference.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How can I tell a read error from normal completion?”
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/532-after-the-gap.md
 
 PURPOSE:
-Stage the office conversation “Will the next photograph still match?”
+Demonstrate the lesson with check-next-title.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do we check that the reader carries on?
+
+**Episode 532** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Predict three calls
+
+*Sara and Sammy look at `check-next-title.c` on the office monitor.*
+
+**Sara** “I checked the empty line and it passed. Does that tell me whether the reader will move on to the next title?”
+
+**Sammy** “It tells us about the first call, Sara. Let's give it a little more to read. Look at the first character in the sample. After that newline, what do you expect to get?”
+
+## 0:25–1:15 · Plan three reads
+
+*Show [Plan three reads](../../../assets/illustrations/c-workshop/score-series/reader-check-04-trace.svg) on @image1. Trace both newline escapes in the source string.*
+
+**Sara** “The whole line for lesson forty-three. I've got a second newline after loops. Then there shouldn't be anything else.”
+
+**Sammy** “Good. We'll make three calls. Keep the answer to the first question in blank. Before we read again after the title, compare the string with the original spelling. Why do you think I did the comparison there?”
+
+**Sara** “We're using the same space again. If we wait until after another read, we can't rely on the title still being there.”
+
+## 1:15–2:20 · Record the three answers
+
+*Show [Record the three answers](../../../assets/illustrations/c-workshop/score-series/reader-check-04-result.svg) on @image1. Cover the last answer before adding another newline.*
+
+**Sammy** “Exactly. We keep the result of the comparison. The third call now only has to tell us whether we've reached the end. You can see the three answers together. Let's add one newline after the last one.”
+
+**Sara** “Then I still get the blank line and the title, but my third read gives me another blank line. I wouldn't have noticed that with only two checks.”
+
+**Sammy** “Run it and look at the last number. That's a useful way to spot an extra line that looks like empty space in an editor.”
+
+[Follow the written steps](../../../start/computer-to-c/line-tests/04-after-the-gap.md) · [Previous episode](531-blank-against-empty.md) · [Next episode](533-proof-expectations.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Will the next photograph still match?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Will the next photograph still match?
 
 **Episode 532** · Target 2:12 · Umicom office
@@ -86,3 +129,5 @@ Load [checks-after-the-gap-result.png](../../../assets/illustrations/office-vide
 **Sammy.** Keep your three notes as well. Tomorrow I’ll bring another pair of captions and we’ll see if we can use the same idea without typing out the whole loop again.
 
 [Work through the example](../../../start/computer-to-c/line-tests/04-after-the-gap.md) · [Previous episode](531-blank-against-empty.md) · [Next episode](533-proof-expectations.md) · [Opening series](index.md)
+
+-->

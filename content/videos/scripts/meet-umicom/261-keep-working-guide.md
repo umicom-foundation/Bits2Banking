@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/261-keep-working-guide.md
 
 PURPOSE:
-Stage the office conversation “What if the new file uses a number twice?”
+Show how to keep the complete list after a short read with retain-words.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What happens to our seven words if the next file ends after six?
+
+**Episode 261** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Build the replacement separately
+
+*Sara and Sammy look at `retain-words.c` on the office monitor.*
+
+**Sara** “Sammy, I've opened the second file and I can only see six words. Why is the program still telling me it's got seven?”
+
+**Sammy** “Let's start with the first file. We read all seven names and checked them. Where do you think those entries are while we open the next file?”
+
+## 0:25–1:15 · Check before replacing
+
+*Show [Check before replacing](../../../assets/illustrations/c-workshop/score-series/lookup-20-trace.svg) on @image1. Cover the seventh line of the complete file.*
+
+**Sara** “I thought we'd clear them out and start again. If we do that, though, we've lost the good list before we've checked the other one.”
+
+**Sammy** “Exactly. Look for the structure called draft. That's where we put the entries from the second file. What's the last word we actually read?”
+
+**Sara** “Static assert, with the underscores. The next one should have been Thread local. The file just ends there. Did the reader fail?”
+
+## 1:15–2:20 · Check the retained count
+
+*Show [Check the retained count](../../../assets/illustrations/c-workshop/score-series/lookup-20-result.svg) on @image1. Explain the difference between the incomplete flag and program status.*
+
+**Sammy** “It reached the end normally. The check after the loop is the one that spots the problem. Count the words we accepted and compare that with the seven we expected.”
+
+**Sara** “We're one short. So we leave the first list alone. That explains the seven. But if it says incomplete, how come the program returns zero?”
+
+**Sammy** “Read the question this program is checking. We expected the second file to be short and the original count to be seven. Both of those things happened. Try giving it the complete file twice.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/20-keep-working-guide.md) · [Previous episode](260-change-edition.md) · [Next episode](262-read-the-refusal.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if the new file uses a number twice?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if the new file uses a number twice?
 
 **Episode 261** · Target 2:13 · Umicom office
@@ -86,3 +129,5 @@ Load [edition-keep-working-guide-result.png](../../../assets/illustrations/offic
 [Work through the example](../../../start/computer-to-c/lookup/20-keep-working-guide.md) · [Previous episode](260-change-edition.md) · [Opening series](index.md)
 
 [Next episode · How can the third picture be on line four?](262-read-the-refusal.md)
+
+-->

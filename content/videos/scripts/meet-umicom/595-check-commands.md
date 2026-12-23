@@ -37,21 +37,25 @@ MIT
         default:
 ~~~
 
-**Sammy** “Point to each character in HI! as the loop advances. Draw a tick only when a switch label matches that character.”
+**Islam** “How can the program print the letters after it reaches break?”
+
+**Sammy** “Look for the nearest enclosing switch or loop. Here the switch is inside the loop. The break leaves that switch and control reaches the loop’s increment.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Put the exclamation mark before HI.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, follow each character to its case label. Write the running count beside the switch and point to the instruction reached after each break.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Punctuation prints before both Other lines.”
 
-**Sammy** “Here’s a question for the next step. What happens with an empty string?”
+*Next question on @image1 · What happens with an empty string?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/07-check-commands.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-menu-c/07-check-commands.md) on screen.*
+
+[Work through the example](../../../start/visitor-menu-c/07-check-commands.md) · [Previous episode](594-reload-list.md) · [Next episode](596-visitor-menu.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “How can we check that the next command still wo
 
 [Work through the example](../../../start/visitor-menu-c/07-check-commands.md) · [Previous episode](594-reload-list.md) · [Next episode](596-visitor-menu.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Point to each character in HI! as the loop advances. Draw a tick only when a switch label matches that character.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/07-check-commands.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What happens with an empty string?”
 -->

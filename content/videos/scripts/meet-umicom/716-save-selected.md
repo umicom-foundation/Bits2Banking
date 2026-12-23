@@ -37,13 +37,15 @@ MIT
     gtk_label_set_text(GTK_LABEL(data), line);
 ~~~
 
-**Sammy** “The second item has index 1. Returning to the first restores index 0.”
+**Adam** “Can I use the old position after moving an item?”
+
+**Sammy** “The position describes the current order. When the strings move, the same position can identify different text. Check the visible item and its new index together.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the original strings. Swap the first and last strings and reopen the window. Select 72.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, open the list and point to each label in order. Compare the selected text with the zero-based position below it.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the initial position is missing, check the direct call after connecting the signal.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/08-save-selected.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pick-c/08-save-selected.md) on screen.*
+
+[Work through the example](../../../start/visitor-pick-c/08-save-selected.md) · [Previous episode](715-try-extra.md) · [Next episode](717-moving-slip.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,12 @@ Stage the office conversation “Did we change the right Sam Lee?”
 
 [Next episode · Whose order is on the second line now?](717-moving-slip.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The second item has index 1. Returning to the first restores index 0.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/08-save-selected.md) on screen.*
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/223-two-arrivals.md
 
 PURPOSE:
-Stage the office conversation “Why is the help desk missing when only the second number was wrong?”
+Show how to accept two additions together with two-results.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can the first addition get through when the second fails?
+
+**Episode 223** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Try both on the copy
+
+*Adam and Sammy look at `two-results.c` on the office monitor.*
+
+**Adam** “Hey Sammy, I'd like to add two results together. If the first one works and the second one doesn't, do I have to go and take the first one out again?”
+
+**Sammy** “Let's try it. We're starting with five records. Read the first request for me and tell me whether you think it'll go through.”
+
+## 0:25–1:15 · Follow the pair
+
+*Show [Follow the pair](../../../assets/illustrations/c-workshop/score-series/grow-23-trace.svg) on @image1. Pause after the first temporary addition.*
+
+**Adam** “Six, 72. We haven't used position six yet, so that's fine. But the other one says six, 33. That's the same position again.”
+
+**Sammy** “Right. The first request will work in our draft. When the second one fails, look at the name of the list we're releasing. Which one is it?”
+
+**Adam** “The draft. So the original should still have five. Can we try the six again straight away with a seven this time?”
+
+## 1:15–2:20 · Compare the two counts
+
+*Show [Compare the two counts](../../../assets/illustrations/c-workshop/score-series/grow-23-result.svg) on @image1. Show the count before trying the valid pair.*
+
+**Sammy** “We can. That's a useful check. If we'd accidentally left the first six in the original list, what would happen when we tried to add it again?”
+
+**Adam** “We'd get another duplicate. The second attempt wouldn't work either. Let's run it. Five after the duplicate and seven after the two different positions.”
+
+**Sammy** “There you are. Both results are worth checking. Now try giving position seven a score of a hundred and one in the first attempt instead. That's a different reason to refuse the pair. Should the original five change?”
+
+[Follow the written steps](../../../start/computer-to-c/growing/23-two-arrivals.md) · [Previous episode](222-independent-draft.md) · [Next episode](224-handover-guide.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why is the help desk missing when only the second number was wrong?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why is the help desk missing when only the second number was wrong?
 
 **Episode 223** · Target 2:21 · Umicom office
@@ -88,3 +131,5 @@ Load [album-two-arrivals-result.png](../../../assets/illustrations/office-video/
 **Sammy.** There we are. Seven pages. There’s the help desk on page six and the exit on page seven. Before we send it out, let’s open a fresh copy and check both captions.
 
 [Work through the example](../../../start/computer-to-c/growing/23-two-arrivals.md) · [Previous episode](222-independent-draft.md) · [Next episode](224-handover-guide.md) · [Opening series](index.md)
+
+-->

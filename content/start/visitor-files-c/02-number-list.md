@@ -29,11 +29,15 @@ Each newline in the string ends one line of data.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_fields/step-2.svg)
 
+**Do the quotation marks or the final zero go into the file?**
+
+The quotation marks delimit the literal in the source. The write stops before the string terminator. Each newline inside the literal is part of the text that gets written.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int ok = fputs("HI!\nBYE!\n", f) >= 0 &&` in `text_fields.c`.
-3. Predict the result of this experiment. Count the two separators.
+3. Count the two separators.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -130,4 +134,8 @@ In a separate practice copy, leave a blank line between `2` and `Sara`. Point `f
 
 [Previous](01-open-list.md) · [Next](03-first-pair.md) · [Course contents](index.md) · [Office conversation 582](../../videos/scripts/meet-umicom/582-number-list.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Count the two separators.
 -->

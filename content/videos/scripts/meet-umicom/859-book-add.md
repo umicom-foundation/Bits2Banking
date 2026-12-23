@@ -37,21 +37,25 @@ MIT
     if (fclose(in) != 0) ok = 0;
 ~~~
 
-**Sammy** “Number the file lines from one. Number the array positions from zero. Draw an arrow from each line to the array position that the reader checks.”
+**Islam** “Why is there a space before the character conversion?”
+
+**Sammy** “The space consumes any remaining whitespace. The character conversion then looks for one more non-whitespace byte. Finding even the first digit of an extra number is enough to reject the file.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the expression. Insert fputs("33", out) after the write loop before closing, for this experiment.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, line up the expected elements with the converted fields. Keep the final check for extra input visible after the loop.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The expected values print. The additional digits trigger Mismatch.”
 
-**Sammy** “Here’s a question for the next step. Does reaching the end prove success?”
+*Next question on @image1 · Does reaching the end prove success?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-book-c/07-book-add.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-book-c/07-book-add.md) on screen.*
+
+[Work through the example](../../../start/visitor-book-c/07-book-add.md) · [Previous episode](858-book-check.md) · [Next episode](860-book-two.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Can I just add Nura at the bottom?”
 
 [Work through the example](../../../start/visitor-book-c/07-book-add.md) · [Previous episode](858-book-check.md) · [Next episode](860-book-two.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Number the file lines from one. Number the array positions from zero. Draw an arrow from each line to the array position that the reader checks.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-book-c/07-book-add.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does reaching the end prove success?”
 -->

@@ -37,21 +37,25 @@ MIT
     const char *found = strchr(text, 'o');
 ~~~
 
-**Sammy** “o appears at 4 and 8. The difference is four positions.”
+**Adam** “How far apart are the two letters?”
+
+**Sammy** “Put zero under h. Between the two o characters you pass a comma, a space and w. Count the moves from the first o until you land on the second one.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Write the positions of both lowercase o characters before reading the output.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show a single row of characters with zero-based positions. Keep the first and last matches on that same row and leave absent matches unmarked.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “They are 4 and 8. The second result is at index 8 in the source.”
 
-**Sammy** “Here’s a question for the next step. Does the search return a number?”
+*Next question on @image1 · Does the search return a number?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-results-c/02-save-positions.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-results-c/02-save-positions.md) on screen.*
+
+[Work through the example](../../../start/visitor-results-c/02-save-positions.md) · [Previous episode](613-row-ticket.md) · [Next episode](615-choose-row.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Do we have to copy everybody’s name again?”
 
 [Work through the example](../../../start/visitor-results-c/02-save-positions.md) · [Previous episode](613-row-ticket.md) · [Next episode](615-choose-row.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “o appears at 4 and 8. The difference is four positions.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-results-c/02-save-positions.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does the search return a number?”
 -->

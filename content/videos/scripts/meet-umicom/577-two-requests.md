@@ -37,21 +37,25 @@ MIT
     a[1].value = 72;
 ~~~
 
-**Sammy** “After the edit two scores agree, but the original middle value is still available.”
+**Adam** “Is saved another name for the second element?”
+
+**Sammy** “An assignment between these structures copies both member values. Follow the next line. It writes into the array. There’s no write to saved, so you can still read the previous value there.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Follow the copy before the edit.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the number and value columns. Keep the saved row separate and mark the assignment before updating any displayed value.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The saved value is 73.”
 
-**Sammy** “Here’s a question for the next step. Which field changes?”
+*Next question on @image1 · Which field changes?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/05-two-requests.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-rows-c/05-two-requests.md) on screen.*
+
+[Work through the example](../../../start/visitor-rows-c/05-two-requests.md) · [Previous episode](576-replace-request.md) · [Next episode](578-matching-names.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “If there are two places, where is number two?�
 
 [Work through the example](../../../start/visitor-rows-c/05-two-requests.md) · [Previous episode](576-replace-request.md) · [Next episode](578-matching-names.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “After the edit two scores agree, but the original middle value is still available.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/05-two-requests.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which field changes?”
 -->

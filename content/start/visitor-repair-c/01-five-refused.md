@@ -29,11 +29,15 @@ static int contains(const int a[], size_t n, int key)
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/last_item/step-1.svg)
 
+**Why choose these three keys instead of just one?**
+
+Find the very first element, the very last one and a value nowhere in the array. Those cases tell us whether the search starts correctly, reaches the end and handles a missing key.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `static int contains(const int a[], size_t n, int key)` in `last_item.c`.
-3. Predict the result of this experiment. Mark 20, 50 and 33 in the array if present.
+3. Mark 20, 50 and 33 in the array if present.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -130,4 +134,8 @@ Run the same executable again without touching the source. Do you get the same f
 
 [Previous](00-practice.md) · [Next](02-five-neighbours.md) · [Course contents](index.md) · [Office conversation 797](../../videos/scripts/meet-umicom/797-five-refused.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Mark 20, 50 and 33 in the array if present.
 -->

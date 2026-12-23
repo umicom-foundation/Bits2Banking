@@ -29,11 +29,15 @@ Each pass tests one character value against the cases.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/classify_character/step-3.svg)
 
+**Does the switch look at the whole word?**
+
+The subscript picks one character. On the first pass that character is H. Compare it with each case label. Only after the switch finishes does the loop move to the next character.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `switch (text[i]) {` in `classify_character.c`.
-3. Predict the result of this experiment. Read the first value and search the labels.
+3. Read the first value and search the labels.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -139,4 +143,8 @@ In a separate practice copy, leave out just the `break` after the help message. 
 
 [Previous](02-one-key.md) · [Next](04-prompt-context.md) · [Course contents](index.md) · [Office conversation 591](../../videos/scripts/meet-umicom/591-menu-choice.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Read the first value and search the labels.
 -->

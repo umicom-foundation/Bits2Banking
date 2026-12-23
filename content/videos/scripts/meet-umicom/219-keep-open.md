@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/219-keep-open.md
 
 PURPOSE:
-Stage the office conversation “If the last line is wrong, which file am I looking at?”
+Show how to keep the open list when a file fails with preserve-open.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which results survive a bad last line?
+
+**Episode 219** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Delay the replacement
+
+*Islam and Sammy look at `preserve-open.c` on the office monitor.*
+
+**Islam** “Sammy, I've got the five results open. I'd like to try reading this other file, but look at the last score. It's a hundred and one. Am I going to lose what's already here?”
+
+**Sammy** “Let's keep both files on screen. The first one's fine. In the other one, how far can we get before we know there's a problem?”
+
+## 0:25–1:15 · Follow the two lists
+
+*Show [Follow the two lists](../../../assets/illustrations/c-workshop/score-series/grow-19-trace.svg) on @image1. Show the different final lines before following the error branch.*
+
+**Islam** “Almost to the end. The first four records are fine. If we're reading them straight over the old ones, we've already changed most of the list.”
+
+**Sammy** “That's the problem I want to avoid. Have a look at the beginning of the function. Every time we open a file, we prepare an empty draft. Where are those first four records going?”
+
+**Islam** “Into that new list. And when we get to the hundred and one, we give up on the draft. The one we opened first is still there.”
+
+## 1:15–2:20 · Read both status values
+
+*Show [Read both status values](../../../assets/illustrations/c-workshop/score-series/grow-19-result.svg) on @image1. Point out which operation gave each status.*
+
+**Sammy** “Exactly. Run it and read the two numbers. The first tells you how the second request finished. The other tells you how many records are still open.”
+
+**Islam** “One for the rejected file and five still open. But what if I'd just typed the wrong filename? I'd still have five records.”
+
+**Sammy** “You would. That's why we check the reason as well. A file we couldn't open gives us a different status from a file we opened and found a bad score in.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/19-keep-open.md) · [Previous episode](218-read-five.md) · [Next episode](220-save-six.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “If the last line is wrong, which file am I looking at?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # If the last line is wrong, which file am I looking at?
 
 **Episode 219** · Target 2:07 · Umicom office
@@ -84,3 +127,5 @@ Load [album-keep-open-result.png](../../../assets/illustrations/office-video/alb
 **Sammy.** Good idea. That tells me what I can safely do next.
 
 [Work through the example](../../../start/computer-to-c/growing/19-keep-open.md) · [Previous episode](218-read-five.md) · [Next episode](220-save-six.md) · [Opening series](index.md)
+
+-->

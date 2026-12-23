@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/318-name-space.md
 
 PURPOSE:
-Stage the office conversation “Will twelve letters fit in twelve spaces?”
+Show how to allow room for the string terminator with label-storage.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can nine letters fit in a nine-byte name?
+
+**Episode 318** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Count the bytes including the end
+
+*Sara and Sammy look at `label-storage.c` on the office monitor.*
+
+**Sara** “Sammy, I've counted nine places in this array. Calculate has nine letters. Why are you telling me it won't fit?”
+
+**Sammy** “Let me ask you something. When printf comes to the last letter of a string, how does it know where to stop reading?”
+
+## 0:25–1:15 · Fill a nine-byte array
+
+*Show [Fill a nine-byte array](../../../assets/illustrations/c-workshop/score-series/named-06-trace.svg) on @image1. Count the eight letters and point to the final byte.*
+
+**Sara** “It looks for that zero at the end. I've done it again. I've counted the letters and forgotten to leave a place for the zero.”
+
+**Sammy** “Let's try division. Put one letter in each box, starting at index zero. Which box takes the last letter, and which one is still free?”
+
+**Sara** “The n goes at seven and I've still got eight for the zero. So eight letters fit in nine places. Does the length function include that extra byte?”
+
+## 1:15–2:20 · Check the three lengths
+
+*Show [Check the three lengths](../../../assets/illustrations/c-workshop/score-series/named-06-result.svg) on @image1. Compare a word that fits exactly with one that needs another byte.*
+
+**Sammy** “Read the first result for average. It has seven letters. We've added one to the length to show how many bytes we'd have to copy. What does it say beside division?”
+
+**Sara** “Nine bytes. And calculate needs ten. I can see why the check refuses a length that's equal to the size of the whole array.”
+
+**Sammy** “Try making the array one byte smaller. Leave the words alone. Which one of those two names we managed to save will still fit? Work it out from the boxes before you run it.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/06-name-space.md) · [Previous episode](317-keep-a-copy.md) · [Next episode](319-name-rules.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Will twelve letters fit in twelve spaces?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Will twelve letters fit in twelve spaces?
 
 **Episode 318** · Target 2:10 · Umicom office
@@ -84,3 +127,5 @@ Load [names-name-space-result.png](../../../assets/illustrations/office-video/na
 **Sammy.** Nothing at all. By the time we reach those, we’ll have finished reading.
 
 [Work through the example](../../../start/computer-to-c/named-marks/06-name-space.md) · [Previous episode](317-keep-a-copy.md) · [Next episode](319-name-rules.md) · [Opening series](index.md)
+
+-->

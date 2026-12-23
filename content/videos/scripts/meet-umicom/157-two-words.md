@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/157-two-words.md
 
 PURPOSE:
-Stage the office conversation “Why did my title arrive in two pieces?”
+Show how to read a file name containing a space with arguments.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did the terminal give my program three arguments?
+
+**Episode 157** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Count the arguments you supplied
+
+*Islam and Sammy look at `arguments.c` on the office monitor.*
+
+**Islam** “Sammy, I only gave the program a filename and a position. It’s telling me I’ve supplied three things. Where did the third one come from?”
+
+**Sammy** “Let’s have a look at the command you typed. Read me the filename exactly as you see it in the folder.”
+
+## 0:25–1:15 · Group the words
+
+*Show [Group the words](../../../assets/illustrations/c-workshop/score-series/record-41-trace.svg) on @image1. Move across the two words between the quotes.*
+
+**Islam** “My scores, with a space in the middle, followed by dot CSV. Then I put a space and the number two.”
+
+**Sammy** “Right. We know which space belongs to the filename. How would the terminal know? Let’s print each argument on a separate line and put brackets around it. What’s inside the first pair?”
+
+**Islam** “Just the word my. The rest of the filename is in the second pair. That’s pushed the two into the third one.”
+
+## 1:15–2:20 · Remove the quotation marks
+
+*Show [Remove the quotation marks](../../../assets/illustrations/c-workshop/score-series/record-41-result.svg) on @image1. Show where the position moved after the quotes came off.*
+
+**Sammy** “Exactly. Put double quotes around the filename. Leave the space before the two outside the quotes. We don’t even need to open a file to see the difference.”
+
+**Islam** “Now I’ve got the whole name together and the position on the next line. Why are you taking one away from the argument count?”
+
+**Sammy** “Look at where the loop starts. The terminal has supplied an entry for the program itself at index zero. We’re showing just the arguments you typed after the program name.”
+
+[Follow the written steps](../../../start/computer-to-c/records/41-command.md) · [Previous episode](156-proof-before-printing.md) · [Next episode](158-typed-number.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did my title arrive in two pieces?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did my title arrive in two pieces?
 
 **Episode 157** · Target 2:28 · Umicom office
@@ -90,3 +133,5 @@ Load [args-one.png](../../../assets/illustrations/office-video/args-one.png) as 
 **Sammy.** Good. When a command surprises you, look at what actually reached the program. It might save you a long afternoon in the editor.
 
 [Work through the example](../../../start/computer-to-c/records/41-command.md) · [Previous episode](156-proof-before-printing.md) · [Next episode](158-typed-number.md) · [Opening series](index.md)
+
+-->

@@ -37,21 +37,25 @@ MIT
     while (ok && fgets(text, sizeof text, f)) {
 ~~~
 
-**Sammy** “Draw the two lines exactly as entered. Mark the newline after each. Now count the visible characters without those two separators.”
+**Islam** “How many places do the line endings use?”
+
+**Sammy** “For this exercise, reserve one array element for the newline read from the stream and another for the zero supplied by the reader. Both have to fit in the sixteen elements.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Subtract those two bytes from the capacity.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the temporary stream above the text array. Mark the current stream position and the terminator in the array separately.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Fourteen text bytes can precede the newline.”
 
-**Sammy** “Here’s a question for the next step. Does the second read append to the first?”
+*Next question on @image1 · Does the second read append to the first?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/04-file-queue.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-files-c/04-file-queue.md) on screen.*
+
+[Work through the example](../../../start/visitor-files-c/04-file-queue.md) · [Previous episode](583-first-pair.md) · [Next episode](585-locate-answer.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Two visitors. How many badges should I prepare?
 
 [Work through the example](../../../start/visitor-files-c/04-file-queue.md) · [Previous episode](583-first-pair.md) · [Next episode](585-locate-answer.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Draw the two lines exactly as entered. Mark the newline after each. Now count the visible characters without those two separators.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/04-file-queue.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does the second read append to the first?”
 -->

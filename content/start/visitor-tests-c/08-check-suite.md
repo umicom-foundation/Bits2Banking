@@ -29,11 +29,15 @@ Each true condition has value one. The process uses zero to indicate successful 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_mean/step-8.svg)
 
+**Why don’t we return the combined truth value directly?**
+
+Inside the program, one means a check succeeded. The final expression translates three successful checks into the exit status used for a successful run. Any failed check takes the other path.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `return three && one && empty ? 0 : 1;` in `check_mean.c`.
-3. Predict the result of this experiment. Restore the checks. Compare the printed results with the exit status immediately after running.
+3. Restore the checks. Compare the printed results with the exit status immediately after running.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -169,4 +173,8 @@ Write two names on paper. Put `register.txt` beside **complete** and `short.txt`
 
 [Send the names to main](../visitor-command-c/01-desk-words.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the checks. Compare the printed results with the exit status immediately after running.
 -->

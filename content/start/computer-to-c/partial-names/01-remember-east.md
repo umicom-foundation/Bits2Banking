@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/partial-names/01-remember-east.md
 
 PURPOSE:
-Compare a full name with the part someone remembers.
+Distinguish a two-letter prefix from an exact name.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,75 @@ LICENCE:
 MIT
 -->
 
+# Compare the first two letters of a name
+
+**Can I find average just by typing av?**
+
+## 1. Cover the rest of the name
+
+A prefix is the beginning of a string. Look at the name `average` in the list from the last lesson. Cover everything after the letter v. What can you still see, and what have you hidden?
+
+![Two ways to compare. Prefix     a v](../../../assets/illustrations/c-workshop/score-series/fragment-01-trace.svg)
+
+## 2. Read `prefix-pair.c`
+
+Save [prefix-pair.c](../../../labs/native/score-series/prefix-pair.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+    const char name[] = "average";
+    const char key[] = "av";
+    printf("Whole name: %d\n", strcmp(name, key) == 0);
+    printf("First two: %d\n", strncmp(name, key, 2) == 0);
+    return 0;
+}
+```
+
+`strcmp` compares whole strings. When it reaches the end of `av`, the longer string still has an e. With `strncmp` we can ask a different question. Do the first two characters agree? The third argument sets that limit.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `prefix-pair.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra prefix-pair.c -o prefix-pair.exe
+.\prefix-pair.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra prefix-pair.c -o prefix-pair
+./prefix-pair
+echo $?
+```
+
+**Expected result**
+
+![Read the two answers. First two: 1](../../../assets/illustrations/c-workshop/score-series/fragment-01-result.svg)
+
+The first line prints `0` because the complete strings differ. The second prints `1` because `strncmp` returned zero and the expression `== 0` is true. This is the value of the test, not the raw return value of the function.
+
+**Try it yourself.** Replace `av` with `ag`, save the file and compile it again. Both answers should now be zero. If the second answer is still one, check the second letter in the file you actually compiled.
+
+[Check the original listing](00-files.md#4-read-the-original-program) · [File and compiler reference](../../../wiki/partial-names.md)
+
+[Previous](00-files.md) · [Episode 353](../../../videos/scripts/meet-umicom/353-remember-east.md) · [Next](02-use-typed-length.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Compare a full name with the part someone remembers.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Find a bookmark from the first few letters
 
 Islam took a photograph of the new sign. She remembers typing `east` when she saved the bookmark. The list now contains `east entry` and `east lobby`. What would you like the computer to show her?
@@ -83,3 +152,5 @@ First four letters match: east entry
 Replace `east entry` with `east lobby`. Predict both lines. Now change it to `west door`. Which line disappears? Keep the search word at four letters for now.
 
 [Previous](00-files.md) · [Next](02-use-typed-length.md) · [Course contents](index.md) · [Office conversation 353](../../../videos/scripts/meet-umicom/353-remember-east.md)
+
+-->

@@ -57,6 +57,8 @@ MIT
 
 ![The last valid index is two. The final total is 178 and the displayed mean is 59.33.](../../../assets/illustrations/c-average/scores-iterate-after.png)
 
+*Keep the final printed row on screen while advancing to the last comparison.*
+
 **Islam.** I’ve got zero, one and two. The last total is a hundred and seventy-eight.
 
 **Sammy.** Good. The update runs once more. What’s i now?
@@ -71,7 +73,7 @@ MIT
 
 *Sammy highlights the less-than sign in the editor.*
 
-**Sammy.** That one comparison stops us before we try to read an element that isn’t there. When you write your own loop, work out the first and last indices before you run it.
+**Sammy.** The index reaches three. Now watch the comparison. It stops us before we try to read a fourth value.
 
 [Work through the example](../../../start/visitor-revision-c/05-revise-show.md) · [Previous episode](888-revise-limits.md) · [Next episode](890-revise-save.md) · [Series](index.md)
 
@@ -150,4 +152,8 @@ Stage the office conversation “Four altogether or four more?”
 
 [Work through the example](../../../start/visitor-revision-c/05-revise-show.md) · [Previous episode](888-revise-limits.md) · [Next episode](890-revise-save.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** That one comparison stops us before we try to read an element that isn’t there. When you write your own loop, work out the first and last indices before you run it.
 -->

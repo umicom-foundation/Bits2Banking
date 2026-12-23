@@ -37,21 +37,25 @@ MIT
     visit(a, n, field);
 ~~~
 
-**Sammy** “The loop takes a function as an argument. Each call chooses a different function for presenting a value.”
+**Islam** “What stays the same when I change the layout?”
+
+**Sammy** “Both calls walk through the same numbers in the same order. Only the function passed at the end changes. Follow where the loop hands it an index and a value.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Compare the last argument of the two calls in main.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, point from the last argument to the selected function. Trace each printed character, including separators and line breaks.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Both calls pass the same array and length. Only the printing function changes.”
 
-**Sammy** “Here’s a question for the next step. How do we describe the callback?”
+*Next question on @image1 · How do we describe the callback?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/01-print-preview.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-printer-c/01-print-preview.md) on screen.*
+
+[Work through the example](../../../start/visitor-printer-c/01-print-preview.md) · [Previous episode](828-line-desk.md) · [Next episode](830-print-select.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Can we check a print job without a printer?”
 
 [Work through the example](../../../start/visitor-printer-c/01-print-preview.md) · [Previous episode](828-line-desk.md) · [Next episode](830-print-select.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The loop takes a function as an argument. Each call chooses a different function for presenting a value.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/01-print-preview.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do we describe the callback?”
 -->

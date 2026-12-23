@@ -29,11 +29,15 @@ Each array element has the size of one complete structure.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_rows/step-4.svg)
 
+**What units are we dividing here?**
+
+The top gives the size in bytes of the entire array. The bottom gives the size of one complete record, including any padding. The quotient counts records. This works here because we have the array itself.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `size_t n = sizeof a / sizeof a[0];` in `score_rows.c`.
-3. Predict the result of this experiment. Count the elements and compare with n.
+3. Count the elements and compare with n.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -122,4 +126,8 @@ Run it again. Enter `Islam Ali` and `3`. You should now see `Replaced.` and `Aft
 
 [Previous](03-badge-fields.md) · [Next](05-two-requests.md) · [Course contents](index.md) · [Office conversation 576](../../videos/scripts/meet-umicom/576-replace-request.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Count the elements and compare with n.
 -->

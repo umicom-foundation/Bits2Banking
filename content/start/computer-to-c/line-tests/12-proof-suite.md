@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/line-tests/12-proof-suite.md
 
 PURPOSE:
-Keep independent checks for the cases most likely to break when the reader changes.
+Keep separate names and expected outcomes for reader and column regressions.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,92 @@ LICENCE:
 MIT
 -->
 
+# Run seven named regression checks
+
+**How will I know which check failed after a change?**
+
+## 1. Read the names first
+
+A regression check repeats a result that should keep working after a change. The first four cases check where two strings differ. The last three check how the reader handles an empty line, a CRLF ending and a final line without an ending.
+
+![Group the seven checks. Reader    Blank    CRLF    Final](../../../assets/illustrations/c-workshop/score-series/reader-check-12-trace.svg)
+
+## 2. Read `check-outline-regression.c`
+
+Save these supporting files in the same folder. [course-line.h](../../../labs/native/score-series/course-line.h) and [course-line.c](../../../labs/native/score-series/course-line.c) · [course-sample.h](../../../labs/native/score-series/course-sample.h) and [course-sample.c](../../../labs/native/score-series/course-sample.c) · [course-expect.h](../../../labs/native/score-series/course-expect.h) and [course-expect.c](../../../labs/native/score-series/course-expect.c) · [outline-column.h](../../../labs/native/score-series/outline-column.h) and [outline-column.c](../../../labs/native/score-series/outline-column.c)
+
+Save [check-outline-regression.c](../../../labs/native/score-series/check-outline-regression.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "course-expect.h"
+#include "outline-column.h"
+#include <stdio.h>
+
+static int record(const char *name, int status, int *failures)
+{
+    printf("%s  %s\n", name, status == 0 ? "pass" : status == 1 ? "FAIL" : "error");
+    if (status)
+        ++*failures;
+    return status;
+}
+
+int main(void)
+{
+    const char *line = "43. Nested loops";
+    int failures = 0;
+    record("Equal", changed_column(line, line) != 0, &failures);
+    record("Case", changed_column(line, "43. Nested Loops") != 12, &failures);
+    record("Tab", changed_column(line, "43.\tNested loops") != 4, &failures);
+    record("Prefix", changed_column(line, "43. Nested") != 11, &failures);
+    int a = record("Blank", expect_single("\n", 1, "", 1), &failures);
+    int b = record("CRLF", expect_single("43. Nested loops\r\n", 18, line, 1), &failures);
+    int c = record("Final", expect_single(line, 16, line, 0), &failures);
+    printf("Failed checks %d\n", failures);
+    return a == 2 || b == 2 || c == 2 ? 2 : failures != 0;
+}
+```
+
+Each call to `record` prints a name and a result. It also increments the failure count on a disagreement or an error. The program still runs later checks. A problem with the temporary stream or reader gives status 2. A wrong expectation alone gives status 1.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `check-outline-regression.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra check-outline-regression.c course-line.c course-sample.c course-expect.c outline-column.c -o check-outline-regression.exe
+.\check-outline-regression.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra check-outline-regression.c course-line.c course-sample.c course-expect.c outline-column.c -o check-outline-regression
+./check-outline-regression
+echo $?
+```
+
+**Expected result**
+
+![Inspect the named results. Failed checks 0](../../../assets/illustrations/c-workshop/score-series/reader-check-12-result.svg)
+
+With the original expectations each line should say `pass` and the final total should be zero. A named error needs investigation before interpreting the count.
+
+**Try it yourself.** Change the expected column in `Case` from 12 to 11. Keep the two strings unchanged. Rebuild and find the one failure among the other six results. Restore 12. The practice guide adds a check for a trailing space.
+
+[Practice guide](../../../simple-steps/add-a-proof-check.md) · [File and compiler reference](../../../wiki/line-tests.md)
+
+[Previous](11-endings-table.md) · [Episode 540](../../../videos/scripts/meet-umicom/540-proof-suite.md) · [Next](../align-lines/index.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Keep independent checks for the cases most likely to break when the reader changes.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Run a small regression suite for the line reader
 
 When somebody changes the reader, you can repeat the checks that caught earlier mistakes. A group of tests you keep for that purpose is called a regression suite. Give each check a name that tells you where to look if it fails.
@@ -115,3 +201,5 @@ Follow the [desk exercise](../../../simple-steps/add-a-proof-check.md) to add a 
 [Previous](11-endings-table.md) · [Next](../../../simple-steps/add-a-proof-check.md) · [Course contents](index.md) · [Office conversation 540](../../../videos/scripts/meet-umicom/540-proof-suite.md)
 
 [Next · Compare two walks on paper](../align-lines/01-one-extra-stop.md)
+
+-->

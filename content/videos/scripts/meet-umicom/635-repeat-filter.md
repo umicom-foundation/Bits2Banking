@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “Point to the message before clicking. Now click Show score and watch the same part of the window.”
+**Islam** “Would I notice a second click if the result stayed the same?”
+
+**Sammy** “Each activation asks the same label to display the same text. Counting visible labels tells us about the widgets. It doesn’t tell us how many times the callback ran.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Click three times and count the displayed results.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the initial label before touching the button. Follow the connection into the callback and return to the same window for the result.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “There is still one result label.”
 
-**Sammy** “Here’s a question for the next step. What happens when I restart?”
+*Next question on @image1 · What happens when I restart?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/07-repeat-filter.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-refresh-c/07-repeat-filter.md) on screen.*
+
+[Work through the example](../../../start/visitor-refresh-c/07-repeat-filter.md) · [Previous episode](634-count-again.md) · [Next episode](636-reload-window.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Can I repeat the search without retyping the na
 
 [Work through the example](../../../start/visitor-refresh-c/07-repeat-filter.md) · [Previous episode](634-count-again.md) · [Next episode](636-reload-window.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Point to the message before clicking. Now click Show score and watch the same part of the window.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-refresh-c/07-repeat-filter.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What happens when I restart?”
 -->

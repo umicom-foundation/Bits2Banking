@@ -37,21 +37,25 @@ MIT
         case ',':
 ~~~
 
-**Sammy** “The exclamation mark is the only one counted here.”
+**Adam** “Will a comma increase the count twice?”
+
+**Sammy** “Both labels lead to the same increment. A label marks where execution can start. The increment occurs once and the break leaves the switch before the default code.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change the exclamation mark to a comma.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, follow each character to its case label. Write the running count beside the switch and point to the instruction reached after each break.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “One mark is still counted.”
 
-**Sammy** “Here’s a question for the next step. Does the count restart for each character?”
+*Next question on @image1 · Does the count restart for each character?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/05-ticket-number.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-menu-c/05-ticket-number.md) on screen.*
+
+[Work through the example](../../../start/visitor-menu-c/05-ticket-number.md) · [Previous episode](592-prompt-context.md) · [Next episode](594-reload-list.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -126,4 +130,14 @@ Stage the office conversation “If the desk holds ten requests, why can’t I c
 
 [Work through the example](../../../start/visitor-menu-c/05-ticket-number.md) · [Previous episode](592-prompt-context.md) · [Next episode](594-reload-list.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The exclamation mark is the only one counted here.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/05-ticket-number.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does the count restart for each character?”
 -->

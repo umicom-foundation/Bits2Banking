@@ -29,11 +29,15 @@ The first differing byte is enough to decide that two strings differ. The functi
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_strings/step-5.svg)
 
+**What if the first characters are already different?**
+
+That pair settles the comparison. The function needn’t find the length of either string first. If all the earlier characters match, the terminating zeros let it recognise the end.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Different: %d\n", strcmp(a, c) != 0);` in `compare_strings.c`.
-3. Predict the result of this experiment. Compare HI! with BYE! from the left.
+3. Compare HI! with BYE! from the left.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -122,4 +126,8 @@ Change the first field to `"x"`. It now contains a character. Does it contain a 
 
 [Previous](04-field-format.md) · [Next](06-field-range.md) · [Course contents](index.md) · [Office conversation 817](../../videos/scripts/meet-umicom/817-field-empty.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Compare HI! with BYE! from the left.
 -->

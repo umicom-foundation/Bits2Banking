@@ -28,11 +28,15 @@ The C library declares its string functions in string.h. The compiler needs thos
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_positions/step-1.svg)
 
+**Is the second r in that function name intentional?**
+
+Yes. Compare strchr and strrchr. The first locates the first occurrence of a character. The version with the extra r locates the last. Both declarations are in the same header.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `#include <string.h>` in `text_positions.c`.
-3. Predict the result of this experiment. Find the two function names that start with str. Compare their spellings letter by letter.
+3. Find the two function names that start with str. Compare their spellings letter by letter.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -139,4 +143,8 @@ If you landed on Sara, check whether you read the ticket before looking up the n
 
 [Previous](00-practice.md) · [Next](02-save-positions.md) · [Course contents](index.md) · [Office conversation 613](../../videos/scripts/meet-umicom/613-row-ticket.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Find the two function names that start with str. Compare their spellings letter by letter.
 -->

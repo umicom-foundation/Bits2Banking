@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/266-pair-the-pages.md
 
 PURPOSE:
-Stage the office conversation “Can you tell me where each picture went?”
+Show how to compare line numbers in two files with line-changes.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which word stays on the same line after reversing seven entries?
+
+**Episode 266** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Find the second occurrence by spelling
+
+*Adam and Sammy look at `line-changes.c` on the office monitor.*
+
+**Adam** “Sammy, if I turn this list upside down, will any of the words still be on the same line?”
+
+**Sammy** “Before we run anything, put the first line next to the last one. Now do the same for the second and the third. What's left in the middle?”
+
+## 0:25–1:15 · Trace the middle word
+
+*Show [Trace the middle word](../../../assets/illustrations/c-workshop/score-series/lookup-26-trace.svg) on @image1. Show which number belongs to each file.*
+
+**Adam** “Line four. There's Generic in the middle of both lists. Is the program actually working that out by counting in from the two ends?”
+
+**Sammy** “No. That would give us an answer for this particular arrangement. Have a look at the search inside the loop. What are we comparing?”
+
+**Adam** “We're taking the number for the word in the first file and finding that same number in the second file. So it would work even if I just swapped two lines.”
+
+## 1:15–2:20 · Compare the two orders
+
+*Show [Compare the two orders](../../../assets/illustrations/c-workshop/score-series/lookup-26-result.svg) on @image1. Point to the only unchanged pair.*
+
+**Sammy** “Exactly. For each word we start looking again from the beginning of the second list. Now read the two numbers beside Generic.”
+
+**Adam** “Four and four. All the other pairs are different. If I give it the same file twice, I ought to get matching numbers all the way down.”
+
+**Sammy** “Try that. Then go back to your idea of swapping just two lines in a separate copy. Predict which two pairs should change before you run the comparison. Look for any other differences as well.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/26-pair-the-pages.md) · [Previous episode](265-keep-id-and-page.md) · [Next episode](267-answer-the-printer.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can you tell me where each picture went?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can you tell me where each picture went?
 
 **Episode 266** · Target 2:14 · Umicom office
@@ -94,3 +137,5 @@ Load [proof-pair-the-pages-result.png](../../../assets/illustrations/office-vide
 **Islam.** I’d put zero first and four second. I’ll put the dates of the editions above those columns as well.
 
 [Work through the example](../../../start/computer-to-c/lookup/26-pair-the-pages.md) · [Previous episode](265-keep-id-and-page.md) · [Next episode](267-answer-the-printer.md) · [Opening series](index.md)
+
+-->

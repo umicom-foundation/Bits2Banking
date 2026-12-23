@@ -29,11 +29,15 @@ Equal elements sit next to each other in a sorted sequence.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/lower_bound/step-1.svg)
 
+**Do I need to scan the entire array to locate all the copies?**
+
+Sorting puts equal values side by side. Find where the group starts, then continue only while values still match and you remain inside the array.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const int a[] = {33, 72, 72, 73};` in `lower_bound.c`.
-3. Predict the result of this experiment. Mark the two positions holding 72.
+3. Mark the two positions holding 72.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ Change `question` to `"Al"`. Save the file and compile again. The last line shou
 
 [Previous](00-practice.md) · [Next](02-prefix-width.md) · [Course contents](index.md) · [Office conversation 645](../../videos/scripts/meet-umicom/645-start-of-name.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Mark the two positions holding 72.
 -->

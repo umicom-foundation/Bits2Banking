@@ -29,11 +29,15 @@ Use adjacent, nonoverlapping slices.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/array_slice/step-8.svg)
 
+**Why is the last group shorter?**
+
+Check how many values are left when the third call begins. The function limits each request to the remaining elements, so nothing has to be added to fill the group.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `for (size_t i = 0; i < count; ++i)` in `array_slice.c`.
-3. Predict the result of this experiment. Make three calls with starts 0, 3 and 6 and width 3.
+3. Make three calls with starts 0, 3 and 6 and width 3.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -174,4 +178,8 @@ Draw two rectangles marked Previous and Next. As you read each line, shade the b
 
 [Begin by telling two buttons apart](../visitor-controls-c/01-button-pair.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Make three calls with starts 0, 3 and 6 and width 3.
 -->

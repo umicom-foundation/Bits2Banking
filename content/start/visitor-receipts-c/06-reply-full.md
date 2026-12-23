@@ -29,11 +29,15 @@ The valid indices end at n minus one. The value n therefore signals that the sca
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/stop_visit/step-6.svg)
 
+**Why use the length as a missing position?**
+
+Every valid index is strictly below the length. Returning the length gives us a value that can never identify a valid element. Zero has to remain available for the first element.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `return n;` in `stop_visit.c`.
-3. Predict the result of this experiment. Restore the array. Search for equality with 1.
+3. Restore the array. Search for equality with 1.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -119,4 +123,8 @@ While the book is full, repeat 41 with three copies. Expect `CONFLICT`. Check th
 
 [Previous](05-reply-conflict.md) · [Next](07-reply-late.md) · [Course contents](index.md) · [Office conversation 842](../../videos/scripts/meet-umicom/842-reply-full.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the array. Search for equality with 1.
 -->

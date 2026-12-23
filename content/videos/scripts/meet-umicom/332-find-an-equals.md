@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/332-find-an-equals.md
 
 PURPOSE:
-Stage the office conversation “How does it know where the name finishes?”
+Show how to separate the name from the line number with split-label.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where does the name end in average=10?
+
+**Episode 332** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Locate the separator
+
+*Adam and Sammy look at `split-label.c` on the office monitor.*
+
+**Adam** “Sammy, can I type the name and the number together? I don't want to be asked for the name and then get another question for the line.”
+
+**Sammy** “Let's put an equals sign between them. Type average, equals, ten, all in one go. If you had to split that into two parts, where would you start?”
+
+## 0:25–1:15 · Find both parts
+
+*Show [Find both parts](../../../assets/illustrations/c-workshop/score-series/named-20-trace.svg) on @image1. Count seven letters before the separator and find the next character.*
+
+**Adam** “I'd look for the equals sign. I can see seven letters on the left and two digits on the right. Do we need to change the text I typed?”
+
+**Sammy** “No. We can keep a pointer to the beginning and another one where we find the equals sign. What do we get if we take the first position away from the second?”
+
+**Adam** “Seven. That's how many letters we want to show. And to read the ten we start one place after the equals sign.”
+
+## 1:15–2:20 · Display the two fields
+
+*Show [Display the two fields](../../../assets/illustrations/c-workshop/score-series/named-20-result.svg) on @image1. Point out that the right field is still text.*
+
+**Sammy** “Exactly. Read those two fields on the screen. Now try it with two equals signs. Which one would we want the program to use?”
+
+**Adam** “I'd rather it told me I'd typed it wrong. There it is, expected name equals line. But would ten followed by an x get past this check?”
+
+**Sammy** “Try it. Look at what I've called that second field on the screen. It's still text. We haven't asked the program to turn it into a number yet.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/20-find-an-equals.md) · [Previous episode](331-type-a-name.md) · [Next episode](333-type-one-card.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How does it know where the name finishes?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How does it know where the name finishes?
 
 **Episode 332** · Target 2:13 · Umicom office
@@ -88,3 +131,5 @@ Load [names-find-an-equals-result.png](../../../assets/illustrations/office-vide
 **Adam.** I’ll make sure I write something on both sides before I hand it over.
 
 [Work through the example](../../../start/computer-to-c/named-marks/20-find-an-equals.md) · [Previous episode](331-type-a-name.md) · [Next episode](333-type-one-card.md) · [Opening series](index.md)
+
+-->

@@ -37,21 +37,25 @@ MIT
         if (fprintf(f, "%zu %d\n", i, scores[i]) < 0) {
 ~~~
 
-**Sammy** “Launch the program from an empty practice folder. Open the saved file in a plain text editor. Match the first number on each line to a position in the array.”
+**Islam** “Why don’t I see a heading at the top of the file?”
+
+**Sammy** “Find the write call and count how often it runs. The loop writes one line per element and there’s no separate write for a heading. The terminal message goes elsewhere.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Count the data lines in the saved file.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the working folder and the terminal together. Keep the first file intact. Use a fresh folder whenever the exercise calls for a new file.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “There are three rows.”
 
-**Sammy** “Here’s a question for the next step. Which value comes first?”
+*Next question on @image1 · Which value comes first?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/04-save-pair.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-save-c/04-save-pair.md) on screen.*
+
+[Work through the example](../../../start/visitor-save-c/04-save-pair.md) · [Previous episode](679-reopen-slip.md) · [Next episode](681-refuse-pair.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -114,4 +118,14 @@ Stage the office conversation “Which line belongs to the second visitor?”
 
 [Work through the example](../../../start/visitor-save-c/04-save-pair.md) · [Previous episode](679-reopen-slip.md) · [Next episode](681-refuse-pair.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Launch the program from an empty practice folder. Open the saved file in a plain text editor. Match the first number on each line to a position in the array.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/04-save-pair.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which value comes first?”
 -->

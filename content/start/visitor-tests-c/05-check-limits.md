@@ -29,11 +29,15 @@ The average of one number equals that number. This case exposes an incorrect fix
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_mean/step-5.svg)
 
+**How can a wrong divisor still pass the first check?**
+
+The first input has exactly three values. A fixed divisor of three happens to work there. A single value forces the calculation to use a different divisor.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int one = mean(a, 1, &x) && x == 72;` in `check_mean.c`.
-3. Predict the result of this experiment. Restore the check. Replace sum / n with sum / 3 temporarily.
+3. Restore the check. Replace sum / n with sum / 3 temporarily.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -148,4 +152,8 @@ If you added the case for three above, keep it once. Put `{2, NOTE_READY},` imme
 
 [Previous](04-check-untouched.md) · [Next](06-check-spelling-first.md) · [Course contents](index.md) · [Office conversation 777](../../videos/scripts/meet-umicom/777-check-limits.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the check. Replace sum / n with sum / 3 temporarily.
 -->

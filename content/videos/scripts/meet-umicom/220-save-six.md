@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/220-save-six.md
 
 PURPOSE:
-Stage the office conversation “Does the comma in the title make another column?”
+Show how to write a sixth result to a new file with save-six.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we save six scores and keep the original five?
+
+**Episode 220** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Separate the two checks
+
+*Adam and Sammy look at `save-six.c` on the office monitor.*
+
+**Adam** “Sammy, I've put 72 against position six. I know there's another 72 further up. Are we going to get that repeated position message again?”
+
+**Sammy** “Let's read the two numbers separately. What position have we got against the first 72 in the original file?”
+
+## 0:25–1:15 · Check the two positions
+
+*Show [Check the two positions](../../../assets/illustrations/c-workshop/score-series/grow-20-trace.svg) on @image1. Underline the two original position numbers.*
+
+**Adam** “Position one. And this one's six. Oh, so the scores can be the same. It's the position number that needs to be different.”
+
+**Sammy** “That's it. Now before you run the program, have a look in this folder. We want to keep the five results we started with. Which name are we going to use for the new file?”
+
+**Adam** “Six-new.csv. I can't see one in the folder yet. I'll run it now. It says it's checked six rows. Can we see the bottom of the file?”
+
+## 1:15–2:20 · Inspect the saved file
+
+*Show [Inspect the saved file](../../../assets/illustrations/c-workshop/score-series/grow-20-result.svg) on @image1. Open the new file and check the last two data rows.*
+
+**Sammy** “Yes. In PowerShell I'll ask for the last two lines. You can also open it in your editor. Read the position just before the new one as well.”
+
+**Adam** “Five, zero and then six, 72. And when I open the original, it still finishes with five, zero. What happens if I run the program again?”
+
+**Sammy** “Try it with the file still there. We've asked to create a new file under that name. Check the status before assuming the program has replaced the one you're looking at.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/20-save-six.md) · [Previous episode](219-keep-open.md) · [Next episode](221-proof-values.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Does the comma in the title make another column?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Does the comma in the title make another column?
 
 **Episode 220** · Target 2:19 · Umicom office
@@ -92,3 +135,5 @@ Load [album-save-six-result.png](../../../assets/illustrations/office-video/albu
 **Sammy.** We asked for a new file. If that name is taken, the program should tell us it can’t create it.
 
 [Work through the example](../../../start/computer-to-c/growing/20-save-six.md) · [Previous episode](219-keep-open.md) · [Next episode](221-proof-values.md) · [Opening series](index.md)
+
+-->

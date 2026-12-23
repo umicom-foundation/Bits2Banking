@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “If the second result is zero, check whether your comparison accepts equality.”
+**Sara** “Will a score equal to the key qualify as below it?”
+
+**Sammy** “Read the operator aloud. It asks for strictly less. Equality fails that comparison, so the loop continues looking for a smaller score.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Try the three values by hand and mark the first true result.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the key and selected comparison above the array. Stop the trace at the first true result or at the end of the array.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Only 33 is lower. It is at index 2.”
 
-**Sammy** “Here’s a question for the next step. What changes when the function changes?”
+*Next question on @image1 · What changes when the function changes?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/03-reply-lookup.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-receipts-c/03-reply-lookup.md) on screen.*
+
+[Work through the example](../../../start/visitor-receipts-c/03-reply-lookup.md) · [Previous episode](838-reply-number.md) · [Next episode](840-reply-repeat.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Can I see the original receipt?”
 
 [Work through the example](../../../start/visitor-receipts-c/03-reply-lookup.md) · [Previous episode](838-reply-number.md) · [Next episode](840-reply-repeat.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the second result is zero, check whether your comparison accepts equality.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/03-reply-lookup.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What changes when the function changes?”
 -->

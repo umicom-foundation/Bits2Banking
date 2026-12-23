@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/322-one-photo.md
 
 PURPOSE:
-Stage the office conversation “Can I call the same photograph something else?”
+Show how to find every name for a line with names-for-line.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can two names take me to the same statement?
+
+**Episode 322** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Search in the other direction
+
+*Islam and Sammy look at `names-for-line.c` on the office monitor.*
+
+**Islam** “Sammy, if I call line ten average and you call it division, which name do we have to change?”
+
+**Sammy** “Let's think about what happens when we look one up. If you ask for average, can I give you a definite answer?”
+
+## 0:25–1:15 · Scan all three rows
+
+*Show [Scan all three rows](../../../assets/illustrations/c-workshop/score-series/named-10-trace.svg) on @image1. Follow the line numbers through the intervening row.*
+
+**Islam** “Ten. And if I ask for division, the answer's also ten. So there's no confusion until I ask the question the other way round.”
+
+**Sammy** “Go on then. Ask it the other way round. I'll put our three entries on the screen so we can work it out together.”
+
+**Islam** “Which names have we given to line ten? I can see average straight away. The next one is sum, and that points to nine. Do we keep looking?”
+
+## 1:15–2:20 · Count the names for line 10
+
+*Show [Count the names for line 10](../../../assets/illustrations/c-workshop/score-series/named-10-result.svg) on @image1. Read both names and compare their count with the number of rows examined.*
+
+**Sammy** “Yes. We've got another entry after sum. If I stopped at the first match, or even at the first different number, look what I'd miss. Let's read the result.”
+
+**Islam** “Average and division. Two matches, even though they're separated in the table. So this time the loop has to look at every line number we've stored.”
+
+**Sammy** “Exactly. Now ask for the names we gave to line eleven. The line itself exists in the source. What will the counter say if nobody saved a name for it in this table?”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/10-one-photo.md) · [Previous episode](321-same-name.md) · [Next episode](323-full-shelf.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I call the same photograph something else?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I call the same photograph something else?
 
 **Episode 322** · Target 2:15 · Umicom office
@@ -86,3 +129,5 @@ Load [names-one-photo-result.png](../../../assets/illustrations/office-video/nam
 **Islam.** So am I. I can ring both teams before I change anything.
 
 [Work through the example](../../../start/computer-to-c/named-marks/10-one-photo.md) · [Previous episode](321-same-name.md) · [Next episode](323-full-shelf.md) · [Opening series](index.md)
+
+-->

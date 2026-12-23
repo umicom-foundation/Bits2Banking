@@ -49,6 +49,10 @@ Start at the first double quotation mark. Read up to the second one. There’s a
 
 Why are there no quotation marks around the final `average`? Inside the quotation marks the letters would be text. Outside them the name asks C to use the value stored in the variable.
 
+**Why is the first call shorter than the second one?**
+
+The prompt contains fixed text. In the result, `%f` needs the value of `average` as another argument. The newline is already part of the format string.
+
 [Previous](04-recover-paper.md) · [Contents](index.md) · [Next](06-recover-pick.md) · [Video script 881](../../videos/scripts/meet-umicom/881-recover-count.md)
 
 <!-- The original description is retained with the earlier lesson below.

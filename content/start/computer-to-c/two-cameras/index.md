@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/two-cameras/index.md
 
 PURPOSE:
-Compare two cameras with the clock at reception and prepare one list of prints.
+Teach offset exercises in C with worked examples and annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,53 @@ LICENCE:
 MIT
 -->
 
+# Compare clock readings in UTC
+
+Why can two clocks show different hours at the same instant? Work through the examples in RFC 3339 using the [minute count from the previous chapter](../camera-clock/index.md). A signed offset tells you how far the local clock is ahead of or behind UTC.
+
+**Start here** · [Prepare the offset exercises](00-files.md) · [Convert a local reading to UTC](01-clock-check.md)
+
+## Lessons and practice
+
+### Read a signed offset
+
+Convert to UTC, follow a change of date and reverse the calculation.
+
+| Lesson | Video script |
+| --- | --- |
+| [01. Convert a local reading to UTC](01-clock-check.md) | [Episode 445](../../../videos/scripts/meet-umicom/445-clock-check.md) |
+| [02. Compare readings on the same time scale](02-second-camera.md) | [Episode 446](../../../videos/scripts/meet-umicom/446-second-camera.md) |
+| [03. Carry the date through midnight](03-date-edge.md) | [Episode 447](../../../videos/scripts/meet-umicom/447-date-edge.md) |
+| [04. Reverse a conversion to check the day](04-check-again.md) | [Episode 448](../../../videos/scripts/meet-umicom/448-check-again.md) |
+
+
+
+### Compare several readings
+
+Check the text, preserve ties and compare three readings supplied together.
+
+| Lesson | Video script |
+| --- | --- |
+| [05. Read a clock and its signed offset](05-whose-camera.md) | [Episode 449](../../../videos/scripts/meet-umicom/449-whose-camera.md) |
+| [06. Find every reading nearest to a reference](06-closest-print.md) | [Episode 450](../../../videos/scripts/meet-umicom/450-closest-print.md) |
+| [07. Sort equal readings without changing their order](07-tray-order.md) | [Episode 451](../../../videos/scripts/meet-umicom/451-tray-order.md) |
+| [08. Check three readings before printing a report](08-morning-proof.md) | [Episode 452](../../../videos/scripts/meet-umicom/452-morning-proof.md) |
+
+[Compare three readings in UTC](../../../simple-steps/prepare-the-shoot.md)
+
+## Check your understanding
+
+Where does the extra day come from when you convert 16:39 with an offset of minus eight hours?
+
+[File and compiler reference](../../../wiki/two-cameras.md) · [Continue with Save and reopen a UTC report](../print-report/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Compare two cameras with the clock at reception and prepare one list of prints.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Comparing two cameras in C
 
 Islam takes two photographs of the clock at reception. It says nine o’clock in both pictures. One camera puts 09:04 on the label. The other puts 08:57. If you filed these photographs by their labels, you’d put them seven minutes apart.
@@ -66,3 +113,5 @@ Put the corrected times in order, keep the sleeve numbers and check the complete
 ## Keep a copy for the meeting
 
 [Save a print report](../print-report/index.md).
+
+-->

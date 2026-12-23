@@ -29,11 +29,15 @@ A read at the end returns no new string. An error is recorded separately.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_fields/step-8.svg)
 
+**If I get no lines, has the read failed?**
+
+An empty file can reach its end immediately. Look at the stream’s error indicator and the earlier checks. With no error and no incomplete record, zero lines can be a valid result.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (ferror(f)) ok = 0;` in `text_fields.c`.
-3. Predict the result of this experiment. Trace an empty string in place of both lines.
+3. Trace an empty string in place of both lines.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -133,4 +137,8 @@ Run again with `Islam Ali`. Expect one result with two copies. Next, try `Islam`
 
 [Previous](07-keep-list.md) · [Course contents](index.md) · [Office conversation 588](../../videos/scripts/meet-umicom/588-find-visitor.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace an empty string in place of both lines.
 -->

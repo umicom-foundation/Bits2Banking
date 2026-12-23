@@ -37,21 +37,25 @@ static void visit(const int a[], size_t n, Printer print)
 {
 ~~~
 
-**Sammy** “If the second line of output starts with a comma, check how the callback handles index zero.”
+**Sara** “Would adding parentheses make the first call clearer?”
+
+**Sammy** “Parentheses would ask C to call the function there. We want to supply the function itself so the loop can call it later with the current position and score.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the first call from main into visit. Identify which function print designates.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, point from the last argument to the selected function. Trace each printed character, including separators and line breaks.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “During this pass print refers to row.”
 
-**Sammy** “Here’s a question for the next step. Where is the callback invoked?”
+*Next question on @image1 · Where is the callback invoked?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/03-print-count.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-printer-c/03-print-count.md) on screen.*
+
+[Work through the example](../../../start/visitor-printer-c/03-print-count.md) · [Previous episode](830-print-select.md) · [Next episode](832-print-callback.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Did we send one job or three?”
 
 [Work through the example](../../../start/visitor-printer-c/03-print-count.md) · [Previous episode](830-print-select.md) · [Next episode](832-print-callback.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the second line of output starts with a comma, check how the callback handles index zero.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/03-print-count.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Where is the callback invoked?”
 -->

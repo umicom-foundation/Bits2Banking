@@ -29,11 +29,15 @@ The three scores total 178. Dividing a floating-point sum by three retains the f
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/toggle_mean/step-6.svg)
 
+**Does adding integers to a double really make a difference?**
+
+All three scores add to a whole number. The difference appears at division. With a floating-point sum the quotient retains its fractional part before the display rounds it.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `double sum = 0;` in `toggle_mean.c`.
-3. Predict the result of this experiment. Work out the quotient to three places and then check the option.
+3. Work out the quotient to three places and then check the option.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -191,4 +195,8 @@ Close the program. Restore 4, save and start again. This time leave the file alo
 
 [Previous](05-review-open.md) · [Next](07-review-again.md) · [Course contents](index.md) · [Office conversation 770](../../videos/scripts/meet-umicom/770-review-reread.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Work out the quotient to three places and then check the option.
 -->

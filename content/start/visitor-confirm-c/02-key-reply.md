@@ -29,11 +29,15 @@ The last argument chooses decimal notation. The return value has type long.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/validate_index/step-2.svg)
 
+**Does a leading zero change which element we select?**
+
+Read the final argument of the conversion call. It specifies decimal notation. The two digits zero and one represent one, so you look at the second element.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `long pos = strtol(argv[1], &end, 10);` in `validate_index.c`.
-3. Predict the result of this experiment. Supply 01 as the index. Identify the selected score.
+3. Supply 01 as the index. Identify the selected score.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -126,4 +130,8 @@ Run it three more times. Try an empty line, `R-137` and `R-9999`. The last one i
 
 [Previous](01-morning-slip.md) · [Next](03-count-reply.md) · [Course contents](index.md) · [Office conversation 750](../../videos/scripts/meet-umicom/750-key-reply.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Supply 01 as the index. Identify the selected score.
 -->

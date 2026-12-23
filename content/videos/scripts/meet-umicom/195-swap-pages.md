@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/195-swap-pages.md
 
 PURPOSE:
-Stage the office conversation “Is swapping two pictures the same as moving a page?”
+Show how to exchange two complete records with exchange-rows.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Will swapping the first and last rows move the last one to the front?
+
+**Episode 195** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Save the first record
+
+*Islam and Sammy look at `exchange-rows.c` on the office monitor.*
+
+**Islam** “Sammy, I'd like to put that last score at the top. If I just swap the first and last rows, will that do it?”
+
+**Sammy** “It'll put the last one at the top. Before we do it, where do you want the other two to end up?”
+
+## 0:25–1:15 · Keep the first record available
+
+*Show [Keep the first record available](../../../assets/illustrations/c-workshop/score-series/edit-34-trace.svg) on @image1. Point to the saved value while the first and last rows look alike.*
+
+**Islam** “I hadn't thought about that. I'd like position one to stay ahead of position two. But if I swap the ends, position one will go right to the bottom.”
+
+**Sammy** “Let's try the swap first. Watch what happens to the first record. I'm going to keep a copy of it here before I put the last record in its place.”
+
+**Islam** “Now the first and last rows are identical. If we stopped there, we'd have two copies of position three. Is that why you saved the first one?”
+
+## 1:15–2:20 · Inspect the middle row
+
+*Show [Inspect the middle row](../../../assets/illustrations/c-workshop/score-series/edit-34-result.svg) on @image1. Compare the middle position before and after the swap.*
+
+**Sammy** “Exactly. Let's put it back in the last row. And remember, we're copying the whole record. I want the score to stay with its original position.”
+
+**Islam** “Now I've got three, two, one. The 33 is at the top, but I'd really like three, one, two. That's slightly different from what I asked for at the beginning.”
+
+**Sammy** “It is. Keep that result on the screen. In the next example we'll move the last record to the front and shift the other two down together.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/34-swap-pages.md) · [Previous episode](194-page-number.md) · [Next episode](196-move-cover.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Is swapping two pictures the same as moving a page?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Is swapping two pictures the same as moving a page?
 
 **Episode 195** · Target 2:34 · Umicom office
@@ -100,3 +143,5 @@ Load [caption-swap-pages-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Certainly. Which one do you want me to move first?
 
 [Work through the example](../../../start/computer-to-c/editing/34-swap-pages.md) · [Previous episode](194-page-number.md) · [Next episode](196-move-cover.md) · [Opening series](index.md)
+
+-->

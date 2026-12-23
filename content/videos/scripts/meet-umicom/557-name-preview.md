@@ -37,21 +37,35 @@ MIT
     size_t count = 0;
 ~~~
 
-**Sammy** “A variable holds a value. An array gives several values of one type a shared name and a numbered position.”
+**Islam** “Does the three in square brackets mean the last score goes at position three?”
+
+**Sammy** “Put a finger on the first space. Call it zero. Now move twice. You reach two. The three in the declaration counts the spaces available.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Draw three empty boxes. Label them 0, 1 and 2.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, label the three spaces 0, 1 and 2. Keep the prompt number above the row and mark the next free space below it.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The first score belongs in box 0. None of the boxes has a usable score yet.”
 
-**Sammy** “Here’s a question for the next step. Why does the first prompt say 1?”
+**Islam** “Before I type anything, how many of those three spaces can I read?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/01-name-preview.md) on screen.*
+**Sammy** “The declaration sets aside three integers. None holds a score yet. After the first accepted reply, only scores[0] is ready to use.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+0 accepted     [ — ]   [ — ]   [ — ]
+~~~
+
+*Next question on @image1 · Why does the first prompt say 1?*
+
+*Leave the [written exercise](../../../start/reading-input-c/01-name-preview.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/01-name-preview.md) · [Previous episode](556-visitor-window.md) · [Next episode](558-read-keys.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +138,14 @@ Stage the office conversation “Can I be your first visitor again?”
 
 [Work through the example](../../../start/reading-input-c/01-name-preview.md) · [Previous episode](556-visitor-window.md) · [Next episode](558-read-keys.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A variable holds a value. An array gives several values of one type a shared name and a numbered position.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/01-name-preview.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why does the first prompt say 1?”
 -->

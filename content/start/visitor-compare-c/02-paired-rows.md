@@ -29,11 +29,15 @@ static void compare(const int *a, size_t m, const int *b, size_t n)
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_arrays/step-2.svg)
 
+**Can the function work out each length from its pointer?**
+
+Each pointer locates the first integer. It carries no count of the elements available. The caller measures each array where it was declared and passes each count with its pointer.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `static void compare(const int *a, size_t m, const int *b, size_t n)` in `compare_arrays.c`.
-3. Predict the result of this experiment. Match a, m, b and n with their arguments at the call.
+3. Match a, m, b and n with their arguments at the call.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ Replace `R-0137` in the program with `R-0780` and compile again. Dana appears on
 
 [Previous](01-compare-top-slips.md) · [Next](03-order-fields.md) · [Course contents](index.md) · [Office conversation 734](../../videos/scripts/meet-umicom/734-paired-rows.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Match a, m, b and n with their arguments at the call.
 -->

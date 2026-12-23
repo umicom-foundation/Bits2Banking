@@ -37,21 +37,35 @@ MIT
             puts(ferror(stdin) ? "Read error" : "Incomplete input");
 ~~~
 
-**Sammy** “The sum is 178. The mean is about 59.33.”
+**Adam** “Can I type sixty-four digits in this array?”
+
+**Sammy** “Reserve one space for the zero byte first. That leaves sixty-three characters. This program also needs to see the newline in the same read. Leave one more space for it.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Count the maximum digits that leave room for both newline and terminator.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the input buffer. Show each digit, the newline and the terminating zero in separate cells. Pause before changing any byte.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The 64 cells have room for 62 digits and both ending bytes. A score uses far fewer.”
 
-**Sammy** “Here’s a question for the next step. What if the input ends early?”
+**Adam** “If I type sixty-three digits and press Enter, where’s the newline?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/05-name-edges.md) on screen.*
+**Sammy** “The read has room for 63 characters and the zero byte. The newline is still waiting in the input stream. This program detects its absence and stops.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+62 digits + 1 newline + 1 zero byte = 64
+~~~
+
+*Next question on @image1 · What if the input ends early?*
+
+*Leave the [written exercise](../../../start/reading-input-c/05-name-edges.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/05-name-edges.md) · [Previous episode](560-greeting-line.md) · [Next episode](562-short-field.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +138,14 @@ Stage the office conversation “How do you see a space at the end of a name?”
 
 [Work through the example](../../../start/reading-input-c/05-name-edges.md) · [Previous episode](560-greeting-line.md) · [Next episode](562-short-field.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The sum is 178. The mean is about 59.33.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/05-name-edges.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What if the input ends early?”
 -->

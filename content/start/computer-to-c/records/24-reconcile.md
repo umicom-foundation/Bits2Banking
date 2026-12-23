@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/records/24-reconcile.md
 
 PURPOSE:
-Validate two files before printing a report of additions, removals and changes.
+Validate both complete inputs before reporting moved or changed scores.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,90 @@ LICENCE:
 MIT
 -->
 
+# Compare two complete score files
+
+Compare `scores.txt` with `revised.txt`. There are three records in each file. We want two counts, one for records that changed places and another for records whose scores changed.
+
+## 1. Draw the matches first
+
+Write the old and new row number beside each original position. Each position moved. Only the score for position 1 changed from 72 to 73. That record contributes to both counts.
+
+![Follow each position. 1               1          2       72 -\> 73](../../../assets/illustrations/c-workshop/score-series/record-24-trace.svg)
+
+## 2. Read `compare-files.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) and [results.c](../../../labs/native/score-series/results.c) · [dataset.h](../../../labs/native/score-series/dataset.h) and [dataset.c](../../../labs/native/score-series/dataset.c)
+
+Input for this exercise · [scores.txt](../../../labs/native/score-series/scores.txt) · [revised.txt](../../../labs/native/score-series/revised.txt) · [repeated.txt](../../../labs/native/score-series/repeated.txt)
+
+Save [compare-files.c](../../../labs/native/score-series/compare-files.c) in the [practice folder](index.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+#include "dataset.h"
+
+int main(int argc, char **argv)
+{
+    if (argc != 3) {
+        fputs("Supply two file names\n", stderr);
+        return 2;
+    }
+    struct table a, b;
+    if (load_scores(argv[1], &a) || load_scores(argv[2], &b)) {
+        puts("Cannot compare inputs");
+        return 2;
+    }
+    int moves = 0, edits = 0;
+    for (int i = 0; i < a.count; ++i) {
+        struct result old = a.rows[i];
+        int j = index_of(&b, old.position);
+        if (j < 0)
+            return 2;
+        moves += i != j;
+        edits += old.score != b.rows[j].score;
+    }
+    printf("Moved: %d  Changed: %d\n", moves, edits);
+    return moves || edits;
+}
+```
+
+Both files must pass `load_scores`. The program compares indices for movement and scores for edits. Each true comparison adds 1 to its counter. A missing or invalid file stops the comparison.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `compare-files.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra compare-files.c bounded.c results.c dataset.c -o compare-files.exe
+.\compare-files.exe scores.txt revised.txt
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra compare-files.c bounded.c results.c dataset.c -o compare-files
+./compare-files scores.txt revised.txt
+echo $?
+```
+
+![Count moves independently. Moved: 3  Changed: 1](../../../assets/illustrations/c-workshop/score-series/record-24-result.svg)
+
+Status 1 indicates a difference here. Pass `scores.txt` twice to get status 0. Use `repeated.txt` as the second file to get status 2. A failure to compare tells us nothing about whether the values agree.
+
+[Practice guide](../../../simple-steps/compare-picture-files.md) · [File and compiler reference](../../../wiki/picture-records.md)
+
+[Previous](23-delta.md) · [Episode 144](../../../videos/scripts/meet-umicom/144-review-two-files.md) · [Next](29-csv-header.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Validate two files before printing a report of additions, removals and changes.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Compare two files after checking both
 
 Suppose a report says North entry has disappeared. Before you send that report, would you want to know that the second file contained a typing error?
@@ -121,3 +205,5 @@ This comparison relies on each picture keeping its ID across editions. It cannot
 [Read the office conversation for episode 144](../../../videos/scripts/meet-umicom/144-review-two-files.md) · [Compare the title lengths in five languages](28-compare-pairs.md)
 
 [Continue · Read the column headings in a CSV file](29-csv-header.md)
+
+-->

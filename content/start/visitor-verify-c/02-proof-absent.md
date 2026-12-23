@@ -29,11 +29,15 @@ An adjacent comparison needs a predecessor. The first pair has indices one and z
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/verify_order/step-2.svg)
 
+**Which pair would we read if we started the loop at zero?**
+
+The comparison needs the current position and the one before it. At zero there’s no previous element. Starting at one gives us the first complete pair.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (a[i] < a[i - 1]) return 0;` in `verify_order.c`.
-3. Predict the result of this experiment. Exchange 1 and 5 in the output only.
+3. Exchange 1 and 5 in the output only.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -129,4 +133,8 @@ Use the three-line groups to make a new file, `moved.txt`, with Dana first, foll
 
 [Previous](01-proof-size.md) · [Next](03-proof-spelling.md) · [Course contents](index.md) · [Office conversation 790](../../videos/scripts/meet-umicom/790-proof-absent.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Exchange 1 and 5 in the output only.
 -->

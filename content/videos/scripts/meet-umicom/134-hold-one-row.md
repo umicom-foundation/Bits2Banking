@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/134-hold-one-row.md
 
 PURPOSE:
-Stage the office conversation “Why did all the pictures get the last caption?”
+Show how to save a record before reusing a buffer with retain.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did the first line seem to change?
+
+**Episode 134** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Predict the three lines
+
+*Adam and Sammy look at `retain.c` on the office monitor.*
+
+**Adam** “Sammy, I thought I’d saved that first line. I’ve only changed the second one. Why am I getting two and 73 when I ask to see the first one?”
+
+**Sammy** “Show me what you saved. You’ve given that pointer the address of the array. Point to the box on the screen that contains the first line.”
+
+## 0:25–1:15 · One buffer and two records
+
+*Show [One buffer and two records](../../../assets/illustrations/c-workshop/score-series/record-14-trace.svg) on @image1. Draw the arrow once and leave it in place.*
+
+**Adam** “There. But we’ve just put the second line in that very same box. So when I follow the arrow again I get whatever’s in it now.”
+
+**Sammy** “That’s right. Let’s go back a line. Before we changed the text, what did we put into the record we called first?”
+
+**Adam** “We read the position and the score. That was one and 72. Have they got their own space?”
+
+## 1:15–2:20 · Follow the pointer twice
+
+*Show [Follow the pointer twice](../../../assets/illustrations/c-workshop/score-series/record-14-result.svg) on @image1. Compare the pointer output with the stored first record.*
+
+**Sammy** “Yes. We took two numbers out of the text and stored them in that record. Now let’s print all three results. Start with the one that follows the arrow.”
+
+**Adam** “That shows the new line. Then the first record still has 72, and the second one has 73. I see why you did the conversion first.”
+
+**Sammy** “Good. Try replacing the second string with three and 33. Tell me which two results will change. That one small change will show you exactly what the pointer was keeping.”
+
+[Follow the written steps](../../../start/computer-to-c/records/14-store.md) · [Previous episode](133-which-line.md) · [Next episode](135-number-twice.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did all the pictures get the last caption?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did all the pictures get the last caption?
 
 **Episode 134** · Target 2:25 · Umicom office
@@ -88,3 +131,5 @@ Load [store-copy.png](../../../assets/illustrations/office-video/store-copy.png)
 **Sammy.** Exactly. And if you change that structure to hold just an address, remember what happened with those first three notes.
 
 [Work through the example](../../../start/computer-to-c/records/14-store.md) · [Previous episode](133-which-line.md) · [Next episode](135-number-twice.md) · [Opening series](index.md)
+
+-->

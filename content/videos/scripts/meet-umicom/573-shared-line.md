@@ -37,21 +37,25 @@ struct score {
     unsigned number;
 ~~~
 
-**Sammy** “A structure groups related fields under one type.”
+**Islam** “Do I need two separate arrays?”
+
+**Sammy** “Look inside the braces of the structure declaration. One object contains both members. When you take a copy of that object you get the number and its associated value together.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Draw two columns for number and value.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the number and value columns. Keep the saved row separate and mark the assignment before updating any displayed value.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Each row holds one unsigned number and one integer score.”
 
-**Sammy** “Here’s a question for the next step. Which number labels the score?”
+*Next question on @image1 · Which number labels the score?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/01-shared-line.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-rows-c/01-shared-line.md) on screen.*
+
+[Work through the example](../../../start/visitor-rows-c/01-shared-line.md) · [Previous episode](572-badge-preview.md) · [Next episode](574-separate-names.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Sammy, why have I got two badges with my name o
 
 [Work through the example](../../../start/visitor-rows-c/01-shared-line.md) · [Previous episode](572-badge-preview.md) · [Next episode](574-separate-names.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A structure groups related fields under one type.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/01-shared-line.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which number labels the score?”
 -->

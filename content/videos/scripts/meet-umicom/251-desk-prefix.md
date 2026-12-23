@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/251-desk-prefix.md
 
 PURPOSE:
-Stage the office conversation “Should Lift lobby be on the list too?”
+Show how to find names that begin with the same letters with starts-with.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How much of a name do I have to type to find snprintf?
+
+**Episode 251** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Compare the requested length
+
+*Adam and Sammy look at `starts-with.c` on the office monitor.*
+
+**Adam** “Sammy, I remember this function starts with an s, and there's an n in it. Can I find it without typing the whole thing?”
+
+**Sammy** “Let's start with just the s. Have a look at the nine names we've taken from the header. How many begin with that letter?”
+
+## 0:25–1:15 · Narrow the prefix
+
+*Show [Narrow the prefix](../../../assets/illustrations/c-workshop/score-series/lookup-08-trace.svg) on @image1. Cover everything after the first two letters of each candidate.*
+
+**Adam** “I can see scanf, snprintf, sprintf and sscanf. Four. If I type the n straight after the s, that leaves me with snprintf.”
+
+**Sammy** “Right. Look where the program works out how many letters to compare. For your first request the length was one. What is it now?”
+
+**Adam** “Two. So it only compares the first two characters. If those are right it doesn't matter how long the rest of the name is.”
+
+## 1:15–2:20 · Check two letters
+
+*Show [Check two letters](../../../assets/illustrations/c-workshop/score-series/lookup-08-result.svg) on @image1. Explain why these two commands use different keys.*
+
+**Sammy** “Exactly. That's a prefix search. What would happen if I let you give it an empty string and asked it to compare zero characters?”
+
+**Adam** “There'd be nothing to disagree about. It would look as if everything matched. I can see why you check for that before the loop.”
+
+**Sammy** “Now try the same two letters in capitals. This little program passes the spelling straight through. Compare that with the earlier one where we made a lowercase key. Which line would you need to bring across?”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/08-desk-prefix.md) · [Previous episode](250-desk-repeats.md) · [Next episode](252-part-of-caption.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Should Lift lobby be on the list too?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Should Lift lobby be on the list too?
 
 **Episode 251** · Target 2:09 · Umicom office
@@ -94,3 +137,5 @@ Load [desk-desk-prefix-result.png](../../../assets/illustrations/office-video/de
 **Sammy.** Then we’ll need to look in more than one place. Keep that picture of the bay handy.
 
 [Work through the example](../../../start/computer-to-c/lookup/08-desk-prefix.md) · [Previous episode](250-desk-repeats.md) · [Next episode](252-part-of-caption.md) · [Opening series](index.md)
+
+-->

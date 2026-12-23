@@ -37,21 +37,25 @@ MIT
     const char *hit = strstr(text, key);
 ~~~
 
-**Sammy** “The remaining text is orld. The two letters we searched for are or.”
+**Adam** “Both letters are there. Why might the search fail?”
+
+**Sammy** “Slide a two-character window along the text. The letters have to match in order and next to each other. Matching one letter here and another further on won’t satisfy this search.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Compare or with ol in the text.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the bytes in the original text. Put the key underneath and mark the first complete match, if one exists.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Only or is consecutive.”
 
-**Sammy** “Here’s a question for the next step. What does a successful search return?”
+*Next question on @image1 · What does a successful search return?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/02-empty-search.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-search-c/02-empty-search.md) on screen.*
+
+[Work through the example](../../../start/visitor-search-c/02-empty-search.md) · [Previous episode](597-part-name.md) · [Next episode](599-name-offset.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “How did I find everybody without typing a name?
 
 [Work through the example](../../../start/visitor-search-c/02-empty-search.md) · [Previous episode](597-part-name.md) · [Next episode](599-name-offset.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The remaining text is orld. The two letters we searched for are or.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/02-empty-search.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does a successful search return?”
 -->

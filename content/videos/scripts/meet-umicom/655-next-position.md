@@ -37,21 +37,25 @@ MIT
     size_t count = n - start;
 ~~~
 
-**Sammy** “Check that the offset is added once when reading the array.”
+**Sara** “Why reject a start equal to the length?”
+
+**Sammy** “Count from zero. The final element comes one position before the length. Starting at the length would leave no first element to display.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use start 7 and width 3.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the start under the complete array. Show the requested width and the available count separately before marking the printed positions.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Nothing prints.”
 
-**Sammy** “Here’s a question for the next step. Can a slice contain no items?”
+*Next question on @image1 · Can a slice contain no items?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/03-next-position.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pages-c/03-next-position.md) on screen.*
+
+[Work through the example](../../../start/visitor-pages-c/03-next-position.md) · [Previous episode](654-page-count.md) · [Next episode](656-previous-position.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -126,4 +130,14 @@ Stage the office conversation “Why does the same name appear on both pages?”
 
 [Work through the example](../../../start/visitor-pages-c/03-next-position.md) · [Previous episode](654-page-count.md) · [Next episode](656-previous-position.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Check that the offset is added once when reading the array.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/03-next-position.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can a slice contain no items?”
 -->

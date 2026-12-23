@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/172-conflict.md
 
 PURPOSE:
-Stage the office conversation “Whose caption are we about to replace?”
+Show how to check the original value before writing with check-before-edit.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What if the score changed during the review?
+
+**Episode 172** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Compare the two readings
+
+*Sara and Sammy look at `check-before-edit.c` on the office monitor.*
+
+**Sara** “Sammy, when I started checking this score it was 72. Now the screen says 73. I've still got 33 ready to go in. Which number am I about to replace?”
+
+**Sammy** “That's a good reason to stop for a moment. Let's show the two readings together. Here's the copy you made at the beginning. Read out the position and the score.”
+
+## 0:25–1:15 · Compare what was reviewed
+
+*Show [Compare what was reviewed](../../../assets/illustrations/c-workshop/score-series/edit-08-trace.svg) on @image1. Compare the original and current values before showing the proposal.*
+
+**Sara** “Position three, 72. And the current one is position three, 73. I can see where you've changed it in the program, just before the call.”
+
+**Sammy** “Yes. I put that assignment there so we can reproduce the difference every time. If we only checked the position, what would happen to that 73?”
+
+**Sara** “We'd replace it with 33. But I'd made my decision when I was looking at 72. I haven't checked the new value yet.”
+
+## 1:15–2:20 · Keep the latest value
+
+*Show [Keep the latest value](../../../assets/illustrations/c-workshop/score-series/edit-08-result.svg) on @image1. Distinguish a declined edit from a failed program check.*
+
+**Sammy** “Exactly. Watch the two comparisons. The positions agree. The scores don't. That takes us straight out of the function before we write anything. What's left in the current record?”
+
+**Sara** “It's still 73. If I take out that one assignment and run it again, the two readings should agree. Then it should accept 33.”
+
+**Sammy** “That's right. Try both versions. We're comparing two readings here. If the score changed and went back to 72 between them, could these two numbers tell us that?”
+
+[Follow the written steps](../../../start/computer-to-c/editing/08-conflict.md) · [Previous episode](171-moved-edit.md) · [Next episode](173-undo.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Whose caption are we about to replace?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Whose caption are we about to replace?
 
 **Episode 172** · Target 2:39 · Umicom office
@@ -100,3 +143,5 @@ Load [caption-conflict-result.png](../../../assets/illustrations/office-video/ca
 **Sammy.** It’s there on your first proof. Keep it. There’s something else we can do with that pair of names, even after we’ve accepted a change.
 
 [Work through the example](../../../start/computer-to-c/editing/08-conflict.md) · [Previous episode](171-moved-edit.md) · [Next episode](173-undo.md) · [Opening series](index.md)
+
+-->

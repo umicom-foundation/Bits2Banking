@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/485-read-the-note.md
 
 PURPOSE:
-Stage the office conversation “Do I need to recompile when a caption changes?”
+Demonstrate the lesson with read-reference.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can two files have four rows each and still disagree?
+
+**Episode 485** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Inspect the two lists
+
+*Sara and Sammy look at `read-reference.c` on the office monitor.*
+
+**Sara** “Both programs say four rows and the first number is forty-one in both files. Is there anything else I can find out before I start comparing every title?”
+
+**Sammy** “Open loop-outline.txt and loop-revised.txt beside each other. Read the lesson numbers down each page. The first and last numbers agree. Which number disappears from the middle and which one takes its place?”
+
+## 0:25–1:15 · Read the numbers in order
+
+*Show [Read the numbers in order](../../../assets/illustrations/c-workshop/score-series/outline-compare-01-trace.svg) on @image1. Cover the titles until you have checked the numbers.*
+
+**Sara** “Forty-two has disappeared and forty-nine has come in. I also noticed the title on the first line is shorter, even though its number is the same.”
+
+**Sammy** “The loader is called twice with two different destinations. The program checks each return value before it reads either result. The counts tell us the lengths. The first numbers tell us only which lesson starts each file.”
+
+**Sara** “I could use a single variable for both calls if I only wanted to print the counts. Why are we keeping two whole lists?”
+
+## 1:15–2:20 · Check what the program measured
+
+*Show [Check what the program measured](../../../assets/illustrations/c-workshop/score-series/outline-compare-01-result.svg) on @image1. Read out exactly what these three lines establish.*
+
+**Sammy** “Imagine you've just read the second file into the same variable. Where would you find the original title of lesson forty-one when you want to compare it?”
+
+**Sara** “I'd have overwritten the copy I needed. Holding the two lists separately means I can compare the original fields with the new ones at any point.”
+
+**Sammy** “Compare the first titles by eye. Underline the word missing from the second one. Then find the last entry in each file. Why would checking just the first and last numbers miss all three differences?”
+
+[Follow the written steps](../../../start/computer-to-c/photo-approvals/01-read-the-note.md) · [Previous episode](484-meeting-labels.md) · [Next episode](486-compare-lists.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Do I need to recompile when a caption changes?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Do I need to recompile when a caption changes?
 
 **Episode 485** · Target 2:09 · Umicom office
@@ -90,3 +133,5 @@ Load [approval-read-the-note-result.png](../../../assets/illustrations/office-vi
 **Islam.** Right, now look at the middle two. Has the printer changed anything apart from the order?
 
 [Work through the example](../../../start/computer-to-c/photo-approvals/01-read-the-note.md) · [Previous episode](484-meeting-labels.md) · [Next episode](486-compare-lists.md) · [Opening series](index.md)
+
+-->

@@ -37,21 +37,25 @@ MIT
         gtk_label_set_text(label, "Mean hidden");
 ~~~
 
-**Sammy** “The checkbox reveals the average rounded to two decimal places. Clearing it hides the result.”
+**Adam** “Would the hidden message stay there if we left out the return?”
+
+**Sammy** “Continue down the function on paper. The calculation would still run and the last call would replace the hidden message with the mean. The return keeps those outcomes separate.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Find the first line that the unchecked path skips after returning.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, hold the unchecked and checked views in sequence. Trace the return on the unchecked path separately from the division on the checked path.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The score array and the sum are only needed on the checked path.”
 
-**Sammy** “Here’s a question for the next step. Why use a floating-point sum?”
+*Next question on @image1 · Why use a floating-point sum?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-approval-c/05-review-open.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-approval-c/05-review-open.md) on screen.*
+
+[Work through the example](../../../start/visitor-approval-c/05-review-open.md) · [Previous episode](768-review-back.md) · [Next episode](770-review-reread.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Can I change the number without compiling again
 
 [Work through the example](../../../start/visitor-approval-c/05-review-open.md) · [Previous episode](768-review-back.md) · [Next episode](770-review-reread.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The checkbox reveals the average rounded to two decimal places. Clearing it hides the result.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-approval-c/05-review-open.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why use a floating-point sum?”
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/216-unchanged-book.md
 
 PURPOSE:
-Stage the office conversation “Is counting the pictures enough?”
+Show how to check the contents after a refusal with check-refusal.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# If the count is right, what else could be wrong?
+
+**Episode 216** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Compare one row at a time
+
+*Islam and Sammy look at `check-refusal.c` on the office monitor.*
+
+**Islam** “Sammy, we asked for too many places and the program refused. We've still got four scores. Is that enough to say everything stayed the same?”
+
+**Sammy** “Let me change one number on this copy. I've put 72 where the 33 used to be. How many records have I got now?”
+
+## 0:25–1:15 · Check more than the count
+
+*Show [Check more than the count](../../../assets/illustrations/c-workshop/score-series/grow-16-trace.svg) on @image1. Trace the first record in both arrays.*
+
+**Islam** “Still four. I see what you're getting at. I could even change the order and the count wouldn't tell me anything about it.”
+
+**Sammy** “Exactly. Before we make the request, let's take a copy of each position and its score. Then we'll compare them one at a time afterwards. What would you check before starting that loop?”
+
+**Islam** “I'd check that the count's still four, so I know there are four records to read. And I'd check the capacity as well.”
+
+## 1:15–2:20 · Try one wrong expectation
+
+*Show [Try one wrong expectation](../../../assets/illustrations/c-workshop/score-series/grow-16-result.svg) on @image1. Point to the changed expectation and explain why the check fails.*
+
+**Sammy** “Good. Now run it with the original values. It says unchanged. Let's do something slightly different. Change just the first score in the copy we're using as our expected answer.”
+
+**Islam** “Now it says zero. I haven't touched the list, but the comparison's picked up that difference. That's a useful way to check whether the check itself is working.”
+
+**Sammy** “It is. Put the correct value back and build it again. Before you leave that first row, make sure we're comparing the position as well as the score.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/16-unchanged-book.md) · [Previous episode](215-refuse-space.md) · [Next episode](217-ask-photo.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Is counting the pictures enough?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Is counting the pictures enough?
 
 **Episode 216** · Target 2:13 · Umicom office
@@ -92,3 +135,5 @@ Load [album-unchanged-book-result.png](../../../assets/illustrations/office-vide
 **Sammy.** Exactly. Let’s put it back now and check again.
 
 [Work through the example](../../../start/computer-to-c/growing/16-unchanged-book.md) · [Previous episode](215-refuse-space.md) · [Next episode](217-ask-photo.md) · [Opening series](index.md)
+
+-->

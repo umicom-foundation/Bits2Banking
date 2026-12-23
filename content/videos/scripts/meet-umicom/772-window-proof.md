@@ -37,13 +37,15 @@ MIT
 }
 ~~~
 
-**Sammy** “The checkbox reveals the average rounded to two decimal places. Clearing it hides the result.”
+**Adam** “Can I still see the answer once the local array is gone?”
+
+**Sammy** “The label takes a copy of the text. Repainting the window uses the label’s contents. Clearing the tick then replaces them with a different message.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Keep the result visible. Move the window and then clear the option.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, hold the unchecked and checked views in sequence. Trace the return on the unchecked path separately from the division on the checked path.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If you see 59.00, check whether division happened before conversion to double.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-approval-c/08-window-proof.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-approval-c/08-window-proof.md) on screen.*
+
+[Work through the example](../../../start/visitor-approval-c/08-window-proof.md) · [Previous episode](771-review-again.md) · [Next episode](773-check-ready.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -128,4 +132,12 @@ Stage the office conversation “Which window should show the five?”
 
 [Next episode · Can we check the rule without opening the window?](773-check-ready.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The checkbox reveals the average rounded to two decimal places. Clearing it hides the result.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-approval-c/08-window-proof.md) on screen.*
 -->

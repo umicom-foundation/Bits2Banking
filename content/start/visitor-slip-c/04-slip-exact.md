@@ -29,11 +29,15 @@ Closing flushes buffered output and releases the stream. Its return value can re
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_score/step-4.svg)
 
+**Why keep the result of the close if I already checked the write?**
+
+A stream can hold text in a buffer until closing. Check both results before opening the same path for reading. A failed close can make the saved contents unreliable.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `int closed = fclose(out);` in `save_score.c`.
-3. Predict the result of this experiment. Identify the two results checked before the second open.
+3. Identify the two results checked before the second open.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -127,4 +131,8 @@ Keep the receipt intact. Change only the last letter of the expected name to `i`
 
 [Previous](03-slip-bytes.md) · [Next](05-slip-fields.md) · [Course contents](index.md) · [Office conversation 848](../../videos/scripts/meet-umicom/848-slip-exact.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Identify the two results checked before the second open.
 -->

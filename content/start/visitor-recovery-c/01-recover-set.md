@@ -60,7 +60,11 @@ Look for the name of the compiler and its version. Nothing has been compiled yet
 
 If you want to change the calculation, which file should you open? Open `average.c`. Save the change and compile the file again before you run the program.
 
-[Previous](00-practice.md) · [Contents](index.md) · [Next](02-recover-list.md) · [Video script 877](../../videos/scripts/meet-umicom/877-recover-set.md)
+**Why don’t I see an object file beside `average.exe`?**
+
+When you ask GCC for the executable in one command, intermediate files can be temporary. The [first build](../first-workspace/05-build-run.md) shows how the input and output names appear in that command.
+
+[Previous exercise](../visitor-snapshot-c/08-desk-query.md) · [Set up the folder](00-practice.md) · [Contents](index.md) · [Next](02-recover-list.md) · [Video script 877](../../videos/scripts/meet-umicom/877-recover-set.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -156,4 +160,8 @@ If the program stops before all three names appear, check which files already ex
 
 [Previous](00-practice.md) · [Next](02-recover-list.md) · [Course contents](index.md) · [Office conversation 877](../../videos/scripts/meet-umicom/877-recover-set.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+[Previous](00-practice.md)
 -->

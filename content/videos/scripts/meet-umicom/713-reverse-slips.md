@@ -37,21 +37,25 @@ MIT
     if (pos == GTK_INVALID_LIST_POSITION) {
 ~~~
 
-**Sammy** “The second item has index 1. Returning to the first restores index 0.”
+**Adam** “Why can I see the same number at two different positions?”
+
+**Sammy** “The menu stores separate entries even when their text is identical. The selected position identifies which entry you chose. Reading the displayed text alone loses that distinction.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Replace the second label with 72. Choose the first 72 and then the second.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, open the list and point to each label in order. Compare the selected text with the zero-based position below it.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The displayed digits stay the same. The index changes from 0 to 1.”
 
-**Sammy** “Here’s a question for the next step. Can a selection be absent?”
+*Next question on @image1 · Can a selection be absent?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/05-reverse-slips.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pick-c/05-reverse-slips.md) on screen.*
+
+[Work through the example](../../../start/visitor-pick-c/05-reverse-slips.md) · [Previous episode](712-file-shortlist.md) · [Next episode](714-hold-ticket.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “If my name moves up, does my ticket change?”
 
 [Work through the example](../../../start/visitor-pick-c/05-reverse-slips.md) · [Previous episode](712-file-shortlist.md) · [Next episode](714-hold-ticket.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The second item has index 1. Returning to the first restores index 0.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/05-reverse-slips.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can a selection be absent?”
 -->

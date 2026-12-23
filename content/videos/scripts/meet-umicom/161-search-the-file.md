@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/161-search-the-file.md
 
 PURPOSE:
-Stage the office conversation “Can I search the picture list from my terminal?”
+Show how to look up a position in a CSV file with query-score.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where is position one after the file is sorted?
+
+**Episode 161** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Follow the two arguments
+
+*Adam and Sammy look at `query-score.c` on the office monitor.*
+
+**Adam** “Sammy, the first number on the screen says two. I asked for position one. Have I got the wrong score?”
+
+**Sammy** “Let’s open the file you gave the program. Start just below the heading. What do you see in the first column as you go down?”
+
+## 0:25–1:15 · Search by the saved position
+
+*Show [Search by the saved position](../../../assets/illustrations/c-workshop/score-series/record-45-trace.svg) on @image1. Point at the middle column before moving across the row.*
+
+**Adam** “Three, one and two. So position one is on the second data row. Oh, is that what the first two on the screen means?”
+
+**Sammy** “It is. Let’s trace how we got there. We checked the digit you typed. Then we read the whole file. Once we knew the positions were valid, we searched for the one you asked for.”
+
+**Adam** “And the search returned index one because it starts counting at zero. You’ve added one to show me the row number. Where did the 72 come from?”
+
+## 1:15–2:20 · Read all three numbers
+
+*Show [Read all three numbers](../../../assets/illustrations/c-workshop/score-series/record-45-result.svg) on @image1. Read the two results without counting the header.*
+
+**Sammy** “From the score field of that very same record. Now keep the filename and change the last argument to three. Tell me the whole line you expect.”
+
+**Adam** “Data row one, position three, score 33. I’m leaving the heading out of the count.”
+
+**Sammy** “Exactly. Try it. Then open the original file and ask for position three again. The row number will change. See if the position and the score still agree with what you’ve got here.”
+
+[Follow the written steps](../../../start/computer-to-c/records/45-catalogue.md) · [Previous episode](160-capital-door.md) · [Next episode](162-nothing-found.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I search the picture list from my terminal?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I search the picture list from my terminal?
 
 **Episode 161** · Target 2:28 · Umicom office
@@ -98,3 +141,5 @@ Load [query-result.png](../../../assets/illustrations/office-video/query-result.
 **Sammy.** And the number the program returns.
 
 [Work through the example](../../../start/computer-to-c/records/45-catalogue.md) · [Previous episode](160-capital-door.md) · [Next episode](162-nothing-found.md) · [Opening series](index.md)
+
+-->

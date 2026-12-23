@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/211-reserve-only.md
 
 PURPOSE:
-Stage the office conversation “Where are the eight photographs?”
+Show how to reserve space without adding a score with reserve-results.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# If I have eight places, where are the eight scores?
+
+**Episode 211** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Read the three fields
+
+*Adam and Sammy look at `reserve-results.c` on the office monitor.*
+
+**Adam** “Sammy, I've asked for space for five scores. It says capacity eight, but the count says zero. Where have the five gone?”
+
+**Sammy** “Let's go back to what you asked the program to do. Did you actually give it five scores, or did you ask it to get some space ready?”
+
+## 0:25–1:15 · Track the list fields
+
+*Show [Track the list fields](../../../assets/illustrations/c-workshop/score-series/grow-11-trace.svg) on @image1. Follow the count column without looking at the capacity.*
+
+**Adam** “Just the space. I was expecting it to put zeros in there until I typed the numbers in.”
+
+**Sammy** “Even if the memory happened to contain zeros, how would we tell the difference between an empty place and somebody's genuine score of zero?”
+
+**Adam** “We'd need to keep track of how many scores we'd entered. So the count's telling me there aren't any results to read yet.”
+
+## 1:15–2:20 · Check before and after release
+
+*Show [Check before and after release](../../../assets/illustrations/c-workshop/score-series/grow-11-result.svg) on @image1. Read the two zeros after release.*
+
+**Sammy** “Exactly. Have a look at those three fields. One tells us where the storage is. One tells us how many records we're using. The last one tells us how many we can fit.”
+
+**Adam** “I'll ask it for three instead. If we follow the doubling rule, we should get four places this time. And the count should still be zero.”
+
+**Sammy** “Try it. Before you close the program, follow the last call as well. Once we've released the memory, we set the list back to the empty state. That's why the two numbers at the bottom are both zero.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/11-reserve-only.md) · [Previous episode](210-plan-space.md) · [Next episode](212-add-fifth.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where are the eight photographs?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where are the eight photographs?
 
 **Episode 211** · Target 2:17 · Umicom office
@@ -90,3 +133,5 @@ Load [album-reserve-only-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Exactly. Next time we’ll put a picture in and watch which number changes.
 
 [Work through the example](../../../start/computer-to-c/growing/11-reserve-only.md) · [Previous episode](210-plan-space.md) · [Next episode](212-add-fifth.md) · [Opening series](index.md)
+
+-->

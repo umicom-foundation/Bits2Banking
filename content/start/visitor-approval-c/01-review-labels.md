@@ -29,11 +29,15 @@ The button stores a yes or no state. Its label describes the option.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/toggle_mean/step-1.svg)
 
+**Is the mean already visible as soon as the program starts?**
+
+Read the two strings in the setup. One describes the choice you can make. The other tells you what you’ll see before the check button has been activated.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `GtkWidget *button = gtk_check_button_new_with_label("Show mean");` in `toggle_mean.c`.
-3. Predict the result of this experiment. Open the window and compare the unchecked option with the text below it.
+3. Open the window and compare the unchecked option with the text below it.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -131,4 +135,8 @@ In the second label change 4 to 2. Save the C file and compile again. The reques
 
 [Previous](00-practice.md) · [Next](02-review-click.md) · [Course contents](index.md) · [Office conversation 765](../../videos/scripts/meet-umicom/765-review-labels.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Open the window and compare the unchecked option with the text below it.
 -->

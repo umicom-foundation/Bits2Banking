@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/bookmarks/08-which-guide.md
 
 PURPOSE:
-Check the collection before looking up a photograph number.
+Require the saved source label before using a matching statement.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,133 @@ LICENCE:
 MIT
 -->
 
+# Keep the source name with the statement
+
+A bookmark needs a source name as well as a statement. Use `average.c` as the name for both versions of the average program. The sample text files hold copies of that source.
+
+## 1. Check the label first
+
+The structure holds two independent arrays of characters. `capture` copies the name and a nonempty line. The lookup compares the name supplied by the caller with the saved name before searching the text.
+
+![Check both fields. Try average.c    search for the text](../../../assets/illustrations/c-workshop/score-series/mark-08-trace.svg)
+
+## 2. Read `source-label.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [listing.h](../../../labs/native/score-series/listing.h) and [listing.c](../../../labs/native/score-series/listing.c) · [source-mark.h](../../../labs/native/score-series/source-mark.h) and [source-mark.c](../../../labs/native/score-series/source-mark.c)
+
+Input for this exercise · [average-before.txt](../../../labs/native/score-series/average-before.txt) · [average-after.txt](../../../labs/native/score-series/average-after.txt)
+
+Save [source-label.c](../../../labs/native/score-series/source-label.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "source-mark.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct listing a, b;
+    struct mark saved;
+    if (!read_listing("average-before.txt", &a) ||
+        !read_listing("average-after.txt", &b) ||
+        !capture(&a, "average.c", 10, &saved))
+        return 2;
+    size_t number = 0;
+    printf("Other label: %d\n", resolve_mark(&b, "count.c", &saved, &number));
+    if (!resolve_mark(&b, "average.c", &saved, &number))
+        return 1;
+    printf("%s line %zu\n", saved.file, number);
+    return 0;
+}
+```
+
+The program first supplies the name `count.c` from the [range exercise](../lookup/13-count-results.md). It then uses `average.c` with the same listing. This isolates the name check. The label is just text. The program never opens a file using that label.
+
+### How `source-mark.c` works
+
+Copy the source name and the statement. Compare the name before trying to locate the text in another listing.
+
+#### source-mark.h
+
+```c
+#ifndef BTB_SOURCE_MARK_H
+#define BTB_SOURCE_MARK_H
+#include "listing.h"
+
+struct mark {
+    char file[LINE_BYTES];
+    char text[LINE_BYTES];
+};
+
+int capture(const struct listing *src, const char *file, size_t number,
+            struct mark *out);
+int resolve_mark(const struct listing *src, const char *file,
+                 const struct mark *mark, size_t *number);
+#endif
+```
+
+#### source-mark.c
+
+```c
+#include "source-mark.h"
+#include <string.h>
+
+int capture(const struct listing *src, const char *file, size_t number,
+            struct mark *out)
+{
+    const char *line = line_at(src, number);
+    if (!line || !*line || !*file || strlen(file) >= LINE_BYTES ||
+        strpbrk(file, "\r\n"))
+        return 0;
+    struct mark draft = {0};
+    memcpy(draft.file, file, strlen(file) + 1);
+    memcpy(draft.text, line, strlen(line) + 1);
+    *out = draft;
+    return 1;
+}
+
+int resolve_mark(const struct listing *src, const char *file,
+                 const struct mark *mark, size_t *number)
+{
+    return *mark->file && *mark->text && !strcmp(file, mark->file) &&
+           find_text(src, mark->text, number) == UNIQUE;
+}
+```
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `source-label.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra source-label.c bounded.c listing.c source-mark.c -o source-label.exe
+.\source-label.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra source-label.c bounded.c listing.c source-mark.c -o source-label
+./source-label
+echo $?
+```
+
+![Use the correct source. average.c line 11](../../../assets/illustrations/c-workshop/score-series/mark-08-result.svg)
+
+Change the second label to `Average.c` with a capital A. Expect status 1 because the label comparison is case-sensitive. Restore the spelling afterwards. Identical filenames in different folders would need a stronger way to identify the source.
+
+[Practice guide](../../../simple-steps/recover-a-bookmark.md) · [File and compiler reference](../../../wiki/photo-bookmarks.md)
+
+[Previous](07-missing-print.md) · [Episode 280](../../../videos/scripts/meet-umicom/280-which-guide.md) · [Next](09-whole-number.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Check the collection before looking up a photograph number.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Keep the guide name with the bookmark
 
 The people in the recording studio also number their photographs from 1. They already have a photo numbered 17. The new edition of the reception guide is still part of the reception collection. The studio tour is a different collection.
@@ -111,3 +238,5 @@ Different guide
 Change just the ticket to `{STUDIO, 17}` and rebuild. The first reply should give Mixing desk. The second should refuse the other collection. Put the ticket back before continuing.
 
 [Previous](07-missing-print.md) · [Next](09-whole-number.md) · [Course contents](index.md) · [Office conversation 280](../../../videos/scripts/meet-umicom/280-which-guide.md)
+
+-->

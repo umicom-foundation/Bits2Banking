@@ -37,21 +37,25 @@ MIT
     *out = sum / n;
 ~~~
 
-**Sammy** “A failed empty case can also mean the previous call left the wrong value in x.”
+**Sara** “Why work it out by hand if the program already calculates it?”
+
+**Sammy** “We need a result obtained independently. Write down the three terms, their total and the divisor. Compare your calculation with the expression used in the test.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Add the three integers by hand and divide their sum by three.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the function status beside the output value for each call. Keep the previous value visible when the empty input is rejected.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The exact result is 178 divided by 3. It lies between 59 and 60.”
 
-**Sammy** “Here’s a question for the next step. Why compare the size of the difference?”
+*Next question on @image1 · Why compare the size of the difference?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-tests-c/03-check-draft.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-tests-c/03-check-draft.md) on screen.*
+
+[Work through the example](../../../start/visitor-tests-c/03-check-draft.md) · [Previous episode](774-check-failure.md) · [Next episode](776-check-untouched.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “What if the wrong Sam got five?”
 
 [Work through the example](../../../start/visitor-tests-c/03-check-draft.md) · [Previous episode](774-check-failure.md) · [Next episode](776-check-untouched.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A failed empty case can also mean the previous call left the wrong value in x.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-tests-c/03-check-draft.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why compare the size of the difference?”
 -->

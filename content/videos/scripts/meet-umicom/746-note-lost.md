@@ -37,21 +37,25 @@ MIT
     *a = *b;
 ~~~
 
-**Sammy** “Check for an ampersand in the call and a dereference in the assignment.”
+**Sara** “Why isn’t the temporary variable a pointer as well?”
+
+**Sammy** “We need to preserve the old number before writing a different number at the same address. The star reads the integer at that address. That integer is what we save.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Read the line once using the arrows and replace \*a with the name it designates.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the caller’s variables separately from the parameters. Use arrows for pointers and record the saved integer before each exchange.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The line saves the old value of x, which is 1.”
 
-**Sammy** “Here’s a question for the next step. Which box changes first?”
+*Next question on @image1 · Which box changes first?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/06-note-lost.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-recheck-c/06-note-lost.md) on screen.*
+
+[Work through the example](../../../start/visitor-recheck-c/06-note-lost.md) · [Previous episode](745-note-spelling.md) · [Next episode](747-note-outcomes.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Which Sam Lee should I open if the slip is miss
 
 [Work through the example](../../../start/visitor-recheck-c/06-note-lost.md) · [Previous episode](745-note-spelling.md) · [Next episode](747-note-outcomes.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Check for an ampersand in the call and a dereference in the assignment.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/06-note-lost.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which box changes first?”
 -->

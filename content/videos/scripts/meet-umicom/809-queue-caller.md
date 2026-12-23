@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “The successive sums are 72, 145 and 178.”
+**Adam** “Why inspect the total twice around the same line?”
+
+**Sammy** “The first reading is the amount already accumulated. One step executes the addition. Compare the second reading with your prediction before you advance to another element.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Enter next once from the first addition and then print sum.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the debugger prompt and the current source line together. Enter one command at a time and distinguish the next instruction from the last completed one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The first partial sum is 72.”
 
-**Sammy** “Here’s a question for the next step. How can I watch the index move?”
+*Next question on @image1 · How can I watch the index move?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/05-queue-caller.md) on screen.*
+*Keep the current debugger session for the next command. Leave the [written exercise](../../../start/visitor-debug-c/05-queue-caller.md) on screen.*
+
+[Work through the example](../../../start/visitor-debug-c/05-queue-caller.md) · [Previous episode](808-queue-step.md) · [Next episode](810-queue-condition.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -114,4 +118,14 @@ Stage the office conversation “Who sent the same number twice?”
 
 [Work through the example](../../../start/visitor-debug-c/05-queue-caller.md) · [Previous episode](808-queue-step.md) · [Next episode](810-queue-condition.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The successive sums are 72, 145 and 178.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/05-queue-caller.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How can I watch the index move?”
 -->

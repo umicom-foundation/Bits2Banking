@@ -29,11 +29,15 @@ For this text input strcspn counts the bytes before the newline or the string te
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/line_end/step-3.svg)
 
+**What if the count takes me all the way to the end of the string?**
+
+Inspect the byte at that position. It can be a newline or the string’s terminating zero. Only the first means this read actually brought in the separator.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `size_t n = strcspn(line, "\n");` in `line_end.c`.
-3. Predict the result of this experiment. Trace the function on each buffer. Assume the supplied text contains no embedded zero bytes.
+3. Trace the function on each buffer. Assume the supplied text contains no embedded zero bytes.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -128,4 +132,8 @@ With a fresh filename, add `'\n'` after the five. On the second check predict `C
 
 [Previous](02-line-blank.md) · [Next](04-line-capacity.md) · [Course contents](index.md) · [Office conversation 823](../../videos/scripts/meet-umicom/823-line-last.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the function on each buffer. Assume the supplied text contains no embedded zero bytes.
 -->

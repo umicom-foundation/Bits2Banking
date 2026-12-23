@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/lookup/23-remember-a-line.md
 
 PURPOSE:
-Use a validated picture ID to remember where it first appeared.
+Report the earlier and later occurrence of a repeated keyword.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,76 @@ LICENCE:
 MIT
 -->
 
+# Report both occurrences of a repeated word
+
+Open `twice.txt` with line numbers visible. Follow the loader until it sees `_Alignof` a second time. Count the words accepted up to that point.
+
+## 1. Recover the earlier line
+
+The temporary array retains the input order. Its element at index 1 came from line 2. Because the loader stops at the first problem and skips no lines, adding one to an earlier index recovers its line number.
+
+![Trace the repeated spelling. Line 6      \_Alignof   already stored](../../../assets/illustrations/c-workshop/score-series/lookup-23-trace.svg)
+
+## 2. Read `repeated-word.c`
+
+Save these supporting files in the same folder. [c-words.h](../../../labs/native/score-series/c-words.h) and [c-words.c](../../../labs/native/score-series/c-words.c) · [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [additions.h](../../../labs/native/score-series/additions.h) and [additions.c](../../../labs/native/score-series/additions.c)
+
+Input for this exercise · [twice.txt](../../../labs/native/score-series/twice.txt)
+
+Save [repeated-word.c](../../../labs/native/score-series/repeated-word.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "additions.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct selection words = {0};
+    struct report r = load_words("twice.txt", &words);
+    if (r.problem != REPEATED)
+        return 2;
+    printf("First line: %zu\nAgain: %zu\n", r.earlier, r.line);
+    return 0;
+}
+```
+
+The error report carries the current line and the earlier line separately. The program checks for `REPEATED` before reading either number. A different outcome returns status 2 in this exercise.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `repeated-word.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra repeated-word.c c-words.c bounded.c additions.c -o repeated-word.exe
+.\repeated-word.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra repeated-word.c c-words.c bounded.c additions.c -o repeated-word
+./repeated-word
+echo $?
+```
+
+![Read the pair. Again: 6](../../../assets/illustrations/c-workshop/score-series/lookup-23-result.svg)
+
+In a practice copy replace line 3 with `_Alignas`. Expect lines 1 and 3 because the first duplicate now occurs earlier. Restore line 3 to `_Atomic`. Check the original two reported numbers.
+
+[Practice guide](../../../simple-steps/answer-a-print-query.md) · [File and compiler reference](../../../wiki/caption-lookup.md)
+
+[Previous](22-read-the-refusal.md) · [Episode 263](../../../videos/scripts/meet-umicom/263-remember-a-line.md) · [Next](24-check-the-labels.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Use a validated picture ID to remember where it first appeared.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Find both lines with the same ID
 
 A line number gets the editor to the second occurrence. It helps to send the first line as well. Keep a small table in memory as you read the file once.
@@ -103,3 +173,5 @@ The array has positions 0 through 999. This file format limits IDs to 1 through 
 Use `reception.csv`. The original guide repeats some captions. Its IDs are all different, so the answer should be No repeated ID found.
 
 [Previous](22-read-the-refusal.md) · [Next](24-check-the-labels.md) · [Course contents](index.md) · [Office conversation 263](../../../videos/scripts/meet-umicom/263-remember-a-line.md)
+
+-->

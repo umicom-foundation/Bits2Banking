@@ -29,11 +29,15 @@ This program treats a comma or a space as a separator.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/word_limits/step-1.svg)
 
+**Are we looking for a comma followed by a space?**
+
+Read the separator string as a set. Either character ends a word here. You can have several separators together and the next word can still start immediately after them.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const char *separators = ", ";` in `word_limits.c`.
-3. Predict the result of this experiment. Underline both separators in the input.
+3. Underline both separators in the input.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -132,4 +136,8 @@ Change `Alina` to `Alina Ali`. The program still says `part only` because it sto
 
 [Previous](00-practice.md) · [Next](02-scan-spaces.md) · [Course contents](index.md) · [Office conversation 605](../../videos/scripts/meet-umicom/605-name-edges-check.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Underline both separators in the input.
 -->

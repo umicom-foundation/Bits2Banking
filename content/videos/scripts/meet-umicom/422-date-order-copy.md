@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/422-date-order-copy.md
 
 PURPOSE:
-Stage the office conversation “Can I have the dates in order and still keep my original?”
+Demonstrate the lesson with sort-ordinals.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Will sorting change the line numbers in my file?
+
+**Episode 422** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Predict the first and last rows
+
+*Adam and Sammy look at `sort-ordinals.c` on the office monitor.*
+
+**Adam** “I want the dates in order on the screen. I'm still using the original file to check the line numbers. Can I keep the two orders?”
+
+**Sammy** “Arrange the dates on paper from earliest to latest. Keep the expected day beside each one. The February date in 2026 has a smaller day number than the July date in 2024. Which comes last?”
+
+## 0:25–1:15 · Compare two orders
+
+*Show [Compare two orders](../../../assets/illustrations/c-workshop/score-series/calendar-22-trace.svg) on @image1. Point out that each year is compared before the day number.*
+
+**Adam** “February 2026 belongs at the bottom. If I sorted on the number fifty-eight alone it would have gone to the top.”
+
+**Sammy** “The array is part of the structure. Assigning list to copy gives us a second set of rows. qsort rearranges the occupied records in that copy. The comparison function receives pointers to two records and compares their dates, leaving each expected number attached.”
+
+**Adam** “What stops the program from sorting the dates and leaving all the numbers behind in the wrong places?”
+
+## 1:15–2:20 · Check the original after sorting
+
+*Show [Check the original after sorting](../../../assets/illustrations/c-workshop/score-series/calendar-22-result.svg) on @image1. Follow July from the sorted copy back to the original.*
+
+**Sammy** “Read the third argument to the sort. It gives the size of one complete record. Which fields are inside the piece of memory that gets moved each time?”
+
+**Adam** “Both the date and the expected value. Now I can check the ordered list against the original without losing any pair.”
+
+**Sammy** “Look at the last two lines of output. They should still identify July as the first entry in the original file. If February appears there instead, check which array you passed to the sorting function.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/22-date-order-copy.md) · [Previous episode](421-latest-visit.md) · [Next episode](423-ask-for-a-day.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I have the dates in order and still keep my original?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I have the dates in order and still keep my original?
 
 **Episode 422** · Target 2:09 · Umicom office
@@ -88,3 +131,5 @@ Load [date-date-order-copy-result.png](../../../assets/illustrations/office-vide
 **Islam.** Just don’t put your copy back in my folder by mistake.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/22-date-order-copy.md) · [Previous episode](421-latest-visit.md) · [Next episode](423-ask-for-a-day.md) · [Opening series](index.md)
+
+-->

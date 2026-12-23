@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/130-hidden-zero.md
 
 PURPOSE:
-Stage the office conversation “Why did the caption stop halfway across the screen?”
+Show how to find a zero byte inside a record with zero-byte.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did the string stop before the last digit?
+
+**Episode 130** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Compare a digit with a terminator
+
+*Islam and Sammy look at `zero-byte.c` on the office monitor.*
+
+**Islam** “Sammy, I can see the two in that array. I can even point to it. Why does the program only print the seven?”
+
+**Sammy** “Let’s read from left to right. We’ve got one, a colon, a space and a seven. Now tell me what comes immediately after that seven.”
+
+## 0:25–1:15 · Seven bytes in storage
+
+*Show [Seven bytes in storage](../../../assets/illustrations/c-workshop/score-series/record-10-trace.svg) on @image1. Place the cursor on the zero byte and pause before the digit 2.*
+
+**Islam** “It looks like a zero with a backslash in front of it. Is that the same as typing the digit zero?”
+
+**Sammy** “No. If I typed the digit zero, you’d see a zero beside the seven. This byte has the value zero. When printf is printing a string, that’s where it stops. Let’s check the length of the string first.”
+
+**Islam** “Four. But I’ve counted seven places in the array. Has anything happened to the remaining bytes?”
+
+## 1:15–2:20 · Measure two different lengths
+
+*Show [Measure two different lengths](../../../assets/illustrations/c-workshop/score-series/record-10-result.svg) on @image1. Point to the two lengths, then count the elements aloud.*
+
+**Sammy** “They’re still there. Look at the loop below. It uses the size of the whole array. It can tell us exactly where we put that zero. Which index did you expect?”
+
+**Islam** “Four, because the first index was zero. If I move the zero just past the two, the length should go up by one.”
+
+**Sammy** “Try it. Keep the same seven elements. The size of the array stays the same, and now the last digit appears on the screen. We changed where the string ends.”
+
+[Follow the written steps](../../../start/computer-to-c/records/10-bytes.md) · [Previous episode](129-no-final-enter.md) · [Next episode](131-two-line-endings.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did the caption stop halfway across the screen?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did the caption stop halfway across the screen?
 
 **Episode 130** · Target 2:25 · Umicom office
@@ -88,3 +131,5 @@ Load [row-counted.png](../../../assets/illustrations/office-video/row-counted.pn
 **Sammy.** That’s right. Especially when it’s somebody else’s file.
 
 [Work through the example](../../../start/computer-to-c/records/10-bytes.md) · [Previous episode](129-no-final-enter.md) · [Next episode](131-two-line-endings.md) · [Opening series](index.md)
+
+-->

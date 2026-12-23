@@ -37,21 +37,25 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “The starting index gives the first position and the width limits the number of elements.”
+**Islam** “Which three means the first position?”
+
+**Sammy** “Read the function declaration above the call. After the array and its length come the starting index and the requested width. The starting index counts from zero.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Locate position 3 and the next two positions.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the start under the complete array. Show the requested width and the available count separately before marking the printed positions.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The slice contains 5, 100 and 1.”
 
-**Sammy** “Here’s a question for the next step. Does the function modify the array?”
+*Next question on @image1 · Does the function modify the array?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/01-two-rows.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pages-c/01-two-rows.md) on screen.*
+
+[Work through the example](../../../start/visitor-pages-c/01-two-rows.md) · [Previous episode](652-ask-prefix.md) · [Next episode](654-page-count.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “What do we put on the last line?”
 
 [Work through the example](../../../start/visitor-pages-c/01-two-rows.md) · [Previous episode](652-ask-prefix.md) · [Next episode](654-page-count.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The starting index gives the first position and the width limits the number of elements.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/01-two-rows.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does the function modify the array?”
 -->

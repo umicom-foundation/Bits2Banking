@@ -37,21 +37,25 @@ static int total(const int values[], size_t length)
 {
 ~~~
 
-**Sammy** “A breakpoint tells GDB where to pause. Debug information associates machine instructions with source lines.”
+**Islam** “Why type break before I type run?”
+
+**Sammy** “The first command tells the debugger where you want it to pause. The second starts the program. Look for the source line in the function and wait for the debugger prompt before typing again.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “At the GDB prompt enter break total and then run, on separate lines.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the debugger prompt and the current source line together. Enter one command at a time and distinguish the next instruction from the last completed one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Execution stops inside total before the complete sum is available.”
 
-**Sammy** “Here’s a question for the next step. How many elements did the caller pass?”
+*Next question on @image1 · How many elements did the caller pass?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/01-queue-count.md) on screen.*
+*Keep the current debugger session for the next command. Leave the [written exercise](../../../start/visitor-debug-c/01-queue-count.md) on screen.*
+
+[Work through the example](../../../start/visitor-debug-c/01-queue-count.md) · [Previous episode](804-limits-sweep.md) · [Next episode](806-queue-arguments.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Why is the printer making one extra badge?”
 
 [Work through the example](../../../start/visitor-debug-c/01-queue-count.md) · [Previous episode](804-limits-sweep.md) · [Next episode](806-queue-arguments.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A breakpoint tells GDB where to pause. Debug information associates machine instructions with source lines.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/01-queue-count.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How many elements did the caller pass?”
 -->

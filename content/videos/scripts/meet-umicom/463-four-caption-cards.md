@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/463-four-caption-cards.md
 
 PURPOSE:
-Stage the office conversation “Where is photo forty four in a tray of four prints?”
+Demonstrate the lesson with topic-index.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why is lesson 50 at index 3?
+
+**Episode 463** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Number the positions
+
+*Islam and Sammy look at `topic-index.c` on the office monitor.*
+
+**Islam** “I have four entries on the page. I counted down to the last one and got four. The program gives me three, and the lesson itself says fifty.”
+
+**Sammy** “Write lessons 41, 42, 43 and 50 in that order. On the left write the position of each entry starting with zero. Cover the lesson numbers. How many steps from the first entry to the last?”
+
+## 0:25–1:15 · Count from zero
+
+*Show [Count from zero](../../../assets/illustrations/c-workshop/score-series/outline-key-03-trace.svg) on @image1. Count the moves between rows.*
+
+**Islam** “Three steps. I can see why counting entries and counting steps gives me different answers. Fifty is the number from the full course.”
+
+**Sammy** “An index counts positions from the beginning of this array. The course number is stored inside each element. The loop uses the index to select a structure, then reads its number. The gap after 43 has no effect on the array.”
+
+**Islam** “Could I just use the lesson number between the square brackets to go straight to it?”
+
+## 1:15–2:20 · Read the two columns
+
+*Show [Read the two columns](../../../assets/illustrations/c-workshop/score-series/outline-key-03-result.svg) on @image1. Show the gap in the right column only.*
+
+**Sammy** “Look at the four positions you've just written. Is there a position numbered fifty? What would C be trying to access if you used that value as an index?”
+
+**Islam** “It would go beyond the array. I need to search the number inside each entry instead of assuming it tells me where the entry is.”
+
+**Sammy** “Exchange the first and last initialisers as complete pairs. Save and run again. Check that lesson 50 now appears at index zero. Why would subtracting 41 from a lesson number give an unreliable index?”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/03-four-caption-cards.md) · [Previous episode](462-caption-card.md) · [Next episode](464-find-one-print.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where is photo forty four in a tray of four prints?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where is photo forty four in a tray of four prints?
 
 **Episode 463** · Target 2:17 · Umicom office
@@ -96,3 +139,5 @@ Load [match-four-caption-cards-result.png](../../../assets/illustrations/office-
 **Adam.** Start at one end and look at each card until I find it.
 
 [Work through the example](../../../start/computer-to-c/match-photos/03-four-caption-cards.md) · [Previous episode](462-caption-card.md) · [Next episode](464-find-one-print.md) · [Opening series](index.md)
+
+-->

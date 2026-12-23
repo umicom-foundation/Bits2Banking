@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/373-read-my-choice.md
 
 PURPOSE:
-Stage the office conversation “How did you know I meant the lobby?”
+Demonstrate the lesson with parse-menu.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Should the program accept 2x as row two?
+
+**Episode 373** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check every character
+
+*Sara and Sammy look at `parse-menu.c` on the office monitor.*
+
+**Sara** “The first character is a two and there's a row two in the menu. Would a program that just read the first digit notice the x?”
+
+**Sammy** “Compare 2, 2x and 11. For each one ask two questions. Does the entire entry consist of decimal digits? Does the number select a row that's actually on this menu?”
+
+## 0:25–1:15 · Decide which requests are valid
+
+*Show [Decide which requests are valid](../../../assets/illustrations/c-workshop/score-series/fragment-21-trace.svg) on @image1. Separate the spelling check from the range check.*
+
+**Sara** “Two is fine. Two followed by x fails the first question. Eleven passes that one but there are only two choices, so it fails the second.”
+
+**Sammy** “The earlier line_number function checks each digit and the limit as it builds the number. We supply the number of results as the limit. A failed conversion goes straight to the next entry with continue.”
+
+**Sara** “There's another entry at the bottom with a zero in front of the one. Is that allowed?”
+
+## 1:15–2:20 · Compare five choices
+
+*Show [Compare five choices](../../../assets/illustrations/c-workshop/score-series/fragment-21-result.svg) on @image1. Point out the difference between 2x and 11.*
+
+**Sammy** “Look at how the function accumulates a decimal value. Start with zero, then include the digit one. What value have you built and is it in range?”
+
+**Sara** “One. I can see input on the first row. A leading zero doesn't make the whole number zero.”
+
+**Sammy** “Add 02 and +2 to the list. The first selects row two. The second fails because this reader accepts digits only. If eleven is accepted, check whether you passed the source line count by mistake.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/21-read-my-choice.md) · [Previous episode](372-choose-a-line.md) · [Next episode](374-card-moved.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How did you know I meant the lobby?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How did you know I meant the lobby?
 
 **Episode 373** · Target 2:09 · Umicom office
@@ -88,3 +131,5 @@ Load [find-read-my-choice-result.png](../../../assets/illustrations/office-video
 **Islam.** I’ll leave the screen blank until then.
 
 [Work through the example](../../../start/computer-to-c/partial-names/21-read-my-choice.md) · [Previous episode](372-choose-a-line.md) · [Next episode](374-card-moved.md) · [Opening series](index.md)
+
+-->

@@ -51,6 +51,8 @@ MIT
 
 ![The saved scores produce a count of three and a mean displayed as 59.33.](../../../assets/illustrations/c-average/scores-read-after.png)
 
+*Hold the loop condition beside the count check. Reveal the mean only after the clean end and the count agree.*
+
 **Islam.** There are our three scores. Seventy-two, seventy-three and thirty-three. Now I’ll run the reader.
 
 **Sammy.** What did it give you?
@@ -65,9 +67,9 @@ MIT
 
 **Islam.** We could still reach the end normally, but the count would be two.
 
-**Sammy.** Exactly. Reading to the end and getting all the numbers we expected are two different checks. That’s why we do both.
+**Sammy.** A clean end tells us we finished reading. The count tells us how many scores we actually received. We need both answers before we divide.
 
-[Work through the example](../../../start/visitor-revision-c/08-revise-repeat.md) · [Previous episode](891-revise-reopen.md) · [Series](index.md)
+[Work through the example](../../../start/visitor-revision-c/08-revise-repeat.md) · [Previous episode](891-revise-reopen.md) · [Next episode](893-mean-header.md) · [Series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -144,4 +146,8 @@ Stage the office conversation “That note’s already been dealt with”
 
 [Work through the example](../../../start/visitor-revision-c/08-revise-repeat.md) · [Previous episode](891-revise-reopen.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** Exactly. Reading to the end and getting all the numbers we expected are two different checks. That’s why we do both.
 -->

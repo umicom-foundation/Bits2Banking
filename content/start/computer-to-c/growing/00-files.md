@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/growing/00-files.md
 
 PURPOSE:
-Set up the C practice folder and supply complete listings for the readers, album, sample lists and draft operations.
+Set up the compiler, source files and data for the array and lookup exercises.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,119 @@ LICENCE:
 MIT
 -->
 
+# Prepare a folder for the C array exercises
+
+The first exercise uses one file. Later you will link several files to the same program. Keep the files together and compile only the ones named in each lesson.
+
+## 1. Check that you can use GCC
+
+Open PowerShell or Bash. Type `gcc --version` and press Enter. Look for a version number. If the command is missing, follow [Find GCC in PowerShell](../../first-workspace/02-find-gcc.md) on Windows or check that the GCC package is installed on Linux.
+
+## 2. Create a practice folder
+
+Start in a folder where you can save your work. Run the two commands for your terminal. If the name is already in use, choose a new name in both commands.
+
+**PowerShell on Windows**
+
+```powershell
+New-Item -ItemType Directory -Name score-arrays
+Set-Location -LiteralPath score-arrays
+```
+
+**Bash on Linux**
+
+```bash
+mkdir score-arrays
+cd score-arrays
+```
+
+## 3. Save the first program
+
+Open [full-array.c](../../../labs/native/score-series/full-array.c) and save it as plain text in that folder. You can also type the program from [the first lesson](01-four-places.md). Look for the filename with the command below.
+
+**PowerShell on Windows**
+
+```powershell
+Get-ChildItem -Name
+```
+
+**Bash on Linux**
+
+```bash
+ls
+```
+
+If the name ends in `.c.txt`, save it again with just the `.c` extension. Go to the first lesson and follow the compiler and run commands for your terminal.
+
+## 4. Add files as you need them
+
+Start with the links beside each program. When you reach the file exercises, save the input as plain text. The first line names the fields. Each following line contains two whole numbers separated by one comma, with no spaces or quotation marks. In this exercise the original position is from 1 to 99 and the score is from 0 to 100. A position must occur only once.
+
+### five.csv
+
+[five.csv](../../../labs/native/score-series/five.csv) · five scores
+
+```text
+position,score
+3,33
+1,72
+2,73
+4,100
+5,0
+```
+
+### invalid-end.csv
+
+[invalid-end.csv](../../../labs/native/score-series/invalid-end.csv) · score above 100
+
+```text
+position,score
+3,33
+1,72
+2,73
+4,100
+5,101
+```
+
+### six.csv
+
+[six.csv](../../../labs/native/score-series/six.csv) · one more score
+
+```text
+position,score
+3,33
+1,72
+2,73
+4,100
+5,0
+6,72
+```
+
+### changed-six.csv
+
+[changed-six.csv](../../../labs/native/score-series/changed-six.csv) · change in the final row
+
+```text
+position,score
+3,33
+1,72
+2,73
+4,100
+5,0
+6,73
+```
+
+The [file and compiler reference](../../../wiki/growing-album.md) lists the commands by episode. A file ending in `.h` belongs beside the source files. Its declarations are included when the compiler reads the program.
+
+[Previous](index.md) · [Next](01-four-places.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up the C practice folder and supply complete listings for the readers, album, sample lists and draft operations.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Set up the photograph files
 
 You’ll use a text editor, a terminal and a C compiler. If you need help installing them, follow [the C tools lesson](../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md). Use a separate working folder. The examples later in the course create files there.
@@ -873,3 +986,5 @@ enum Addition add_group(struct Album *book, const struct Album *incoming,
 ```
 
 [Previous booklet](../editing/39-visitor-proof.md) · [Next](01-four-places.md) · [Course contents](index.md)
+
+-->

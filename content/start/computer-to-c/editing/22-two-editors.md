@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/editing/22-two-editors.md
 
 PURPOSE:
-Prepare two independently changed copies of the catalogue and the functions that compare them.
+Identify the original, current and incoming values of one score before choosing an edit.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,64 @@ LICENCE:
 MIT
 -->
 
+# Prepare three versions of a score table
+
+Open the files below in a plain text editor. Each has three data rows. The number before the comma is the original position. Follow position 3 even when it moves to the top.
+
+## 1. Put the files side by side
+
+### Original
+
+[ties.csv](../../../labs/native/score-series/ties.csv)
+
+```text
+position,score
+1,72
+2,73
+3,72
+```
+
+### Current
+
+[reordered.csv](../../../labs/native/score-series/reordered.csv)
+
+```text
+position,score
+3,72
+1,72
+2,73
+```
+
+### Incoming
+
+[scores.csv](../../../labs/native/score-series/scores.csv)
+
+```text
+position,score
+1,72
+2,73
+3,33
+```
+
+## 2. Compare the three scores
+
+Position 3 starts at 72. Its current value is 72 and the incoming value is 33. The order changed in one version. The value changed in the other.
+
+![Compare data row numbers with original position 3](../../../assets/illustrations/c-workshop/score-series/edit-23-trace.svg)
+
+## 3. Change one input
+
+Open [competing.csv](../../../labs/native/score-series/competing.csv) in place of the current file. The three readings now differ. Neither of the two new readings equals the original. Record that position for review.
+
+[Previous · Check an edit](21-decisions.md) · [Next · Locate position 3](23-three-copies.md) · [Editing lessons](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Prepare two independently changed copies of the catalogue and the functions that compare them.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # When two people edit a picture list
 
 The photographer and the office started with `exhibit.csv`. The photographer returned a few proposed names. The office moved a photograph, changed some words and added a picture. Which corrections should the editor keep?
@@ -173,3 +231,5 @@ int reconcile(const struct Sheet *original, const struct Sheet *notes,
 The names of the variables tell you which list goes where. The code cannot prove the two editors really started with the same list. Ask for their common copy before relying on the result.
 
 [Previous comparison](21-decisions.md) · [Follow one change](23-three-copies.md) · [Course contents](index.md)
+
+-->

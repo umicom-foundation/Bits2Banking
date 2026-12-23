@@ -29,11 +29,15 @@ All failure paths return before the subscript. A successful lookup has a complet
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/validate_index/step-8.svg)
 
+**Which earlier check changes when another score is added?**
+
+The length expression is calculated from the array declaration. Rebuild the program and compare the old length with the new one. The final read is reached only after the new bound is checked.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Score: %d\n", scores[pos]);` in `validate_index.c`.
-3. Predict the result of this experiment. Append 72 as a fourth value. Try argument 3 again.
+3. Append 72 as a fourth value. Try argument 3 again.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -201,4 +205,8 @@ On paper, put two headings side by side. Write `later.txt` above the original re
 
 [Check the three lines before writing them](../visitor-write-c/01-slip-lines.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Append 72 as a fourth value. Try argument 3 again.
 -->

@@ -37,21 +37,25 @@ MIT
     if (!src) return 1;
 ~~~
 
-**Sammy** “Each temporary file has its own contents and position. Reading one does not advance the other.”
+**Islam** “Could I use one file for both sides of this copy?”
+
+**Sammy** “The exercise needs an independent source and destination. Each stream has its own current position. Read from one and write to the other so advancing one doesn’t reposition the other.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Label two columns source and destination. Mark the position of each just after opening.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate source and destination columns. Mark the position of each stream before and after each copy.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Both start at the beginning.”
 
-**Sammy** “Here’s a question for the next step. Does the string terminator get copied?”
+*Next question on @image1 · Does the string terminator get copied?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/01-slip-lines.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-write-c/01-slip-lines.md) on screen.*
+
+[Work through the example](../../../start/visitor-write-c/01-slip-lines.md) · [Previous episode](756-confirm-phone.md) · [Next episode](758-slip-boundary.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Why did you leave the labels off?”
 
 [Work through the example](../../../start/visitor-write-c/01-slip-lines.md) · [Previous episode](756-confirm-phone.md) · [Next episode](758-slip-boundary.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Each temporary file has its own contents and position. Reading one does not advance the other.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/01-slip-lines.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does the string terminator get copied?”
 -->

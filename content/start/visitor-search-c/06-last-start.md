@@ -29,11 +29,15 @@ The returned pointer has no new terminator after the match.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/substring/step-6.svg)
 
+**Where does the print function stop reading?**
+
+The pointer tells it where to start. It keeps reading until the terminating zero in the original text. Searching for two letters didn’t insert a terminator after them.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Suffix: %s\n", hit);` in `substring.c`.
-3. Predict the result of this experiment. Read from the second o to the end.
+3. Read from the second o to the end.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -130,4 +134,8 @@ Change the query to `"ISLAM ALI"`. There is just one possible start, offset zero
 
 [Previous](05-case-copy.md) · [Next](07-search-checks.md) · [Course contents](index.md) · [Office conversation 602](../../videos/scripts/meet-umicom/602-last-start.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Read from the second o to the end.
 -->

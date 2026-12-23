@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/548-locate-gap.md
 
 PURPOSE:
-Stage the office conversation “Can I give the printer just one line to check?”
+Demonstrate the lesson with locate-outline-line.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# When can we name one extra line with confidence?
+
+**Episode 548** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Choose the shorter file first
+
+*Islam and Sammy look at `locate-outline-line.c` on the office monitor.*
+
+**Islam** “Can I give the program both filenames now and have it tell me exactly which line to check?”
+
+**Sammy** “Yes, provided one extra line explains the change and we can identify it uniquely. Start with the shorter file. Read the three numbers and then look at the longer list beside it.”
+
+## 0:25–1:15 · Check the order of the files
+
+*Show [Check the order of the files](../../../assets/illustrations/c-workshop/score-series/extra-row-08-trace.svg) on @image1. Hide and reveal the third entry of the longer list.*
+
+**Islam** “Forty-one, forty-two and fifty. The other file has forty-three between the last two. I should get row three and the title Nested loops.”
+
+**Sammy** “Try that pair first. Look at the result. We printed the row number separately from the lesson number. Now keep the full outline as the first file and use the copy with the repeated title as the second.”
+
+**Islam** “This time I get possible rows two through three. I can leave out either one and still get the original list. What if I have a different title as well?”
+
+## 1:15–2:20 · Read the unique result
+
+*Show [Read the unique result](../../../assets/illustrations/c-workshop/score-series/extra-row-08-result.svg) on @image1. Point to the distinction between row three and lesson 43.*
+
+**Sammy** “Use the shorter extract again and compare it with the revised file. Look at the first title. It stops before the word Loop. Can you restore that missing word by leaving out one of the other lines?”
+
+**Islam** “No. Even though there's one more row in the file, the titles don't agree. I should get a message that one extra line can't explain the change.”
+
+**Sammy** “Exactly. Look at the exit status too. That answer is different from being unable to open the files. Both files are still there for you to inspect.”
+
+[Follow the written steps](../../../start/computer-to-c/align-lines/08-locate-gap.md) · [Previous episode](547-check-gap-positions.md) · [Next episode](549-open-powershell.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I give the printer just one line to check?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I give the printer just one line to check?
 
 **Episode 548** · Target 2:08 · Umicom office
@@ -92,3 +135,5 @@ Load [walk-locate-gap-result.png](../../../assets/illustrations/office-video/wal
 [Work through the example](../../../start/computer-to-c/align-lines/08-locate-gap.md) · [Previous episode](547-check-gap-positions.md) · [Opening series](index.md)
 
 [Next episode · Which PowerShell do I open?](549-open-powershell.md)
+
+-->

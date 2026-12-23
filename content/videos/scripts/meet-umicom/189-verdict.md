@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/189-verdict.md
 
 PURPOSE:
-Stage the office conversation “Can I see which changes need my attention?”
+Show how to explain a decision with switch with explain-action.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which two changes need a review?
+
+**Episode 189** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Match the case label
+
+*Islam and Sammy look at `explain-action.c` on the office monitor.*
+
+**Islam** “Sammy, I can follow the four answers in the function, but when I'm looking at the results, I'd like to see what I'm supposed to do next.”
+
+**Sammy** “Let's put the decision into words. Here's a switch statement. Have a look at the first case. If the two later scores are the same, what will we print?”
+
+## 0:25–1:15 · Read the three values in order
+
+*Show [Read the three values in order](../../../assets/illustrations/c-workshop/score-series/edit-27-trace.svg) on @image1. Pause before revealing the final choice.*
+
+**Islam** “Agree. Then the next one's Keep current and the one after that says Take incoming. I'm interested in that last one. When would it ask me to review both?”
+
+**Sammy** “Let's read the numbers on the last line. We started with 72. The current score has changed to 73. The incoming score has changed to 33. Can you pick one using our earlier rule?”
+
+**Islam** “No, because neither one is the original value and they don't agree with each other. I'd want to check both changes before I decided.”
+
+## 1:15–2:20 · Display the decision
+
+*Show [Display the decision](../../../assets/illustrations/c-workshop/score-series/edit-27-result.svg) on @image1. Replace one value and point to the changed message.*
+
+**Sammy** “And that's what the last message is telling us. Now, did you notice I haven't written break after each case? Follow what happens when we find a match.”
+
+**Islam** “You're returning the words straight away. We've already left the function, so we can't carry on into the next case.”
+
+**Sammy** “Exactly. Change just that last 33 to 73 and run it again. Keep your eye on the last message. Which case are we going to reach now?”
+
+[Follow the written steps](../../../start/computer-to-c/editing/27-verdict.md) · [Previous episode](188-missing-id.md) · [Next episode](190-combine.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I see which changes need my attention?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I see which changes need my attention?
 
 **Episode 189** · Target 2:38 · Umicom office
@@ -96,3 +139,5 @@ Load [caption-verdict-result.png](../../../assets/illustrations/office-video/cap
 **Sammy.** No. I’m happy to tell you what I could change. I’ll wait for you to come back before I put the whole lot through.
 
 [Work through the example](../../../start/computer-to-c/editing/27-verdict.md) · [Previous episode](188-missing-id.md) · [Next episode](190-combine.md) · [Opening series](index.md)
+
+-->

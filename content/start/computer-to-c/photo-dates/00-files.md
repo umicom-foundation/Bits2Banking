@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/photo-dates/00-files.md
 
 PURPOSE:
-Set up the practice folder and supply all photograph data and support code used here.
+Prepare the compiler, first program and input files for the chapter.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,140 @@ LICENCE:
 MIT
 -->
 
+# Prepare the files for the calendar exercises
+
+Start with a single date. Later you will read a list of dates and check the number of days since the beginning of each year.
+
+## 1. Open a terminal
+
+On Windows press the Windows key, type PowerShell and open PowerShell 7. The older screenshot highlights Windows PowerShell, a separate version. On Linux open a terminal running Bash. Start in a folder where you can create files.
+
+![Find PowerShell using Windows Search](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg)
+
+Type `gcc --version` and press Enter. Look for the compiler version on the first line. If you see a message saying GCC is not recognised, [check the compiler location in PowerShell](../../first-workspace/02-find-gcc.md). On Linux check that the GCC package is installed. Use the same terminal for the next step.
+
+## 2. Make a folder
+
+If a folder with this name exists, choose another name and change it in both commands.
+
+**PowerShell on Windows**
+
+```powershell
+New-Item -ItemType Directory -Name c-calendar
+Set-Location -LiteralPath c-calendar
+```
+
+**Bash on Linux**
+
+```bash
+mkdir c-calendar
+cd c-calendar
+```
+
+## 3. Save and run the first example
+
+1. Open a blank document in your editor. The screenshots come from the average exercise. For this lesson use the filename `calendar-parts.c`.
+2. Open [Read the year, month and day](01-envelope-date.md). Copy the C program from the include line to the last closing brace, or save the linked file below.
+3. Choose **Save As** and select the folder you created. If your editor offers a file type, choose **All files**. Confirm that the name ends in `.c` without an extra `.txt`.
+
+![An empty C document in Visual Studio Code](../../../assets/screenshots/c-average-empty-editor.png)
+
+Main program · [calendar-parts.c](../../../labs/native/score-series/calendar-parts.c)
+
+Use the Open command to check the file. Keep the editor open beside the terminal.
+
+![Use the Open command in the editor](../../../assets/screenshots/c-average-open-command.png)
+
+Run the first command in the terminal you chose. If the compiler reports an error, check the first line it mentions and try again. When compilation succeeds, use the next command to run the program. The last command prints its exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra calendar-parts.c -o calendar-parts.exe
+.\calendar-parts.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra calendar-parts.c -o calendar-parts
+./calendar-parts
+echo $?
+```
+
+```text
+Year  2024
+Month 7
+Day   4
+```
+
+The last command should print zero. This is the exit status. It appears after the three lines printed by the program. If the output is different, check the program name after `-o` and the name you typed to run it.
+
+## 4. Read the fields in order
+
+The examples use the Gregorian calendar for the years 1753 through 9999. The text `2024-07-04` means 4 July 2024. The year comes first, then the month and finally the day. A day number counts from 1 on 1 January.
+
+## 5. Add supporting files
+
+From lesson 6 onwards some programs use several files. Save each linked file beside your main program. A header ending in `.h` declares functions and types. Its partner ending in `.c` contains the function definitions. Use the compiler command for your lesson. Compiling every C file at once would include several different main functions.
+
+If you see a missing header diagnostic, check the folder and spelling. For an undefined reference check the supporting C filenames in the compiler command. The [file and compiler reference](../../../wiki/photo-dates.md) lists each command.
+
+## 6. Save the input for the file exercises
+
+Starting with lesson 14, save the file named in each exercise as plain text in UTF-8 without a byte order mark. Keep each entry on its own line. The first file contains the four checks. The other three files each demonstrate a different error. Keep those errors in place for the exercises.
+
+### calendar-checks.txt
+
+[calendar-checks.txt](../../../labs/native/score-series/calendar-checks.txt) · four calendar checks
+
+```text
+2024-07-04,186
+2024-02-29,60
+2026-02-27,58
+2024-04-19,110
+```
+
+### calendar-repeat.txt
+
+[calendar-repeat.txt](../../../labs/native/score-series/calendar-repeat.txt) · a repeated date
+
+```text
+2024-07-04,186
+2024-02-29,60
+2024-07-04,186
+```
+
+### calendar-invalid.txt
+
+[calendar-invalid.txt](../../../labs/native/score-series/calendar-invalid.txt) · an impossible date
+
+```text
+2024-07-04,186
+2024-02-30,60
+```
+
+### calendar-wrong.txt
+
+[calendar-wrong.txt](../../../labs/native/score-series/calendar-wrong.txt) · one incorrect day number
+
+```text
+2024-07-04,186
+2024-02-29,59
+2026-02-27,58
+2024-04-19,110
+```
+
+[Previous](index.md) · [Next](01-envelope-date.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up the practice folder and supply all photograph data and support code used here.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Set up the photograph date examples
 
 If you have the course files, copy the contents of `labs/native/picture-records` into a new practice folder. In the recording kit these files are in `source`. Keep the originals separate so you can repeat an exercise. If you are typing along, the first program needs just one file. The remaining listings below are here for later.
@@ -1043,3 +1177,5 @@ id,title
 ```
 
 [Open the first program](01-envelope-date.md)
+
+-->

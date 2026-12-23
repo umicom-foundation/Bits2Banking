@@ -29,16 +29,28 @@ A blank answer contains no digits. The end pointer stays at the start, which is 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-10.svg)
 
+**If the function returns zero either way, how do I tell?**
+
+Watch where the end pointer lands. When you enter a zero, conversion moves past a digit. For an empty line, the pointer stays at the start. That’s the comparison on the left.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (line == end || *end != '\0' || errno == ERANGE ||` in `read_scores.c`.
-3. Predict the result of this experiment. Press Enter without a value and then enter 0.
+3. Press Enter without a value and then enter 0.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
 
 The blank line repeats the question. Zero advances to the next one.
+
+**Will the number on the prompt change if I just press Enter?**
+
+Watch the prompt on the next pass. It repeats after a blank reply. Entering the digit `0` instead supplies a valid score and advances the count.
+
+~~~text
+Empty line → same prompt       0 → next prompt
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 566](../../videos/scripts/meet-umicom/566-copy-count.md)
 
@@ -126,4 +138,8 @@ Try `0`, `5`, `6`, `+2` and a space after `2`. Only `5` should be accepted in th
 
 [Previous](09-two-answers.md) · [Next](11-confirm-badge.md) · [Course contents](index.md) · [Office conversation 566](../../videos/scripts/meet-umicom/566-copy-count.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Press Enter without a value and then enter 0.
 -->

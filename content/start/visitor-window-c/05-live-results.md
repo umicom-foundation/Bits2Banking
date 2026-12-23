@@ -29,11 +29,15 @@ The format writes the digits into a bounded buffer.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_score/step-5.svg)
 
+**Why is the size passed before the format?**
+
+It gives the capacity of the destination array in bytes, including room for the zero at the end. The format decides how to write the score into that space.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `g_snprintf(text, sizeof text, "Score: %d", score);` in `show_score.c`.
-3. Predict the result of this experiment. Locate the capacity and format arguments.
+3. Locate the capacity and format arguments.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -170,4 +174,8 @@ Paste `Ali` over `zzz`, then erase just the final `i`. Count the rows. Now leave
 
 [Previous](04-query-change.md) · [Next](06-choose-name.md) · [Course contents](index.md) · [Office conversation 625](../../videos/scripts/meet-umicom/625-live-results.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Locate the capacity and format arguments.
 -->

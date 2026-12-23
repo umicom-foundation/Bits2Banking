@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/growing/39-desk-index.md
 
 PURPOSE:
-Allocate one slip for every active record and check every printed page.
+Display the original call order and the alphabetical index independently.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,75 @@ LICENCE:
 MIT
 -->
 
+# Read the source order beside its index
+
+Read the three original calls from top to bottom. Now compare that list with the alphabetical copy. The two lists have different purposes.
+
+## 1. Compare the arrays
+
+The original array records the order of the calls in the example. The second array tells us where to look for each name. The number beside a sorted name directs us back to the original program.
+
+![Trace the second printf. printf 3               scanf 2](../../../assets/illustrations/c-workshop/score-series/grow-39-trace.svg)
+
+## 2. Read `show-index.c`
+
+Save these supporting files in the same folder. [call-index.h](../../../labs/native/score-series/call-index.h) and [call-index.c](../../../labs/native/score-series/call-index.c)
+
+Save [show-index.c](../../../labs/native/score-series/show-index.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "call-index.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct call sorted[CALL_COUNT];
+    index_calls(calls, CALL_COUNT, sorted);
+    puts("Source     Index");
+    for (size_t i = 0; i < CALL_COUNT; ++i)
+        printf("%-6s %zu   %s %zu\n", calls[i].name, calls[i].number,
+               sorted[i].name, sorted[i].number);
+    return 0;
+}
+```
+
+The format `%-6s` left-aligns a name in a field at least six characters wide. The minus sign here controls alignment. It does not remove a character. The conversion `%zu` prints the call number stored as `size_t`.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `show-index.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra show-index.c call-index.c -o show-index.exe
+.\show-index.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra show-index.c call-index.c -o show-index
+./show-index
+echo $?
+```
+
+![Compare both columns. scanf  2   printf 3](../../../assets/illustrations/c-workshop/score-series/grow-39-result.svg)
+
+Cover the left column. Find the second `printf` on the right, read its number and uncover the matching source entry. If the two lists look identical, check that the first pair of arguments comes from `calls` and the second from `sorted`.
+
+[Practice guide](../../../simple-steps/read-the-index.md) · [File and compiler reference](../../../wiki/growing-album.md)
+
+[Previous](38-refresh-slips.md) · [Episode 236](../../../videos/scripts/meet-umicom/236-desk-index.md) · [Next](40-find-captions.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Allocate one slip for every active record and check every printed page.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Print an index for the five-picture guide
 
 Remember the ramp that would not fit on our first sheet? Here it is in a guide of five photographs. Reception needs the index to include it as well.
@@ -123,3 +192,5 @@ Run again with `two-lifts.csv`. Both Lift entries should appear, pointing to pag
 [Previous](38-refresh-slips.md) · [Next](../../../simple-steps/read-the-index.md) · [Course contents](index.md) · [Office conversation 236](../../../videos/scripts/meet-umicom/236-desk-index.md)
 
 [Next project · Find every matching page](40-find-captions.md)
+
+-->

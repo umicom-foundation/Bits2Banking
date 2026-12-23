@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/426-count-midnights.md
 
 PURPOSE:
-Stage the office conversation “Is that one day or two?”
+Demonstrate the lesson with elapsed-in-year.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Do I count the starting day as well?
+
+**Episode 426** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Decide what you are counting
+
+*Islam and Sammy look at `elapsed-in-year.c` on the office monitor.*
+
+**Islam** “I subtracted the day numbers and got twenty-nine. Then I counted the dates including both ends and got thirty. Which answer should I use?”
+
+**Sammy** “Start at 31 January 2024, day 31. Finish at 29 February, day 60. First count how many times you have to move to the next date. Then include the date you started on in your list.”
+
+## 0:25–1:15 · Count the steps between dates
+
+*Show [Count the steps between dates](../../../assets/illustrations/c-workshop/score-series/calendar-26-trace.svg) on @image1. Move from January to February before counting the first step.*
+
+**Islam** “I don't move at all on the starting date. My first move takes me to the first of February. That's different from writing January the thirty-first at the top of a list.”
+
+**Sammy** “Subtracting the starting ordinal from the ending ordinal gives the elapsed days within the year. To count all dates from the first through the last, including both ends, add one to that difference.”
+
+**Islam** “What happens when the start and end are the same day? That's where I usually lose track of the extra one.”
+
+## 1:15–2:20 · Compare the two totals
+
+*Show [Compare the two totals](../../../assets/illustrations/c-workshop/score-series/calendar-26-result.svg) on @image1. Compare each answer with the wording beside it.*
+
+**Sammy** “Put your finger on the leap day and leave it there. How many times did you move? How many dates would be on a list that includes the start and the end?”
+
+**Islam** “I didn't move, but I still have one date to write down. Now I can tell which total I need.”
+
+**Sammy** “Use day sixty for both variables. You should get zero elapsed days and one included date. This is a useful check whenever you're unsure whether a calculation needs the extra one.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/26-count-midnights.md) · [Previous episode](425-compare-prints.md) · [Next episode](427-days-since-january.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Is that one day or two?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Is that one day or two?
 
 **Episode 426** · Target 2:08 · Umicom office
@@ -90,3 +133,5 @@ Load [date-count-midnights-result.png](../../../assets/illustrations/office-vide
 **Sara.** Why don’t we start counting in January and carry on right through to December?
 
 [Work through the example](../../../start/computer-to-c/photo-dates/26-count-midnights.md) · [Previous episode](425-compare-prints.md) · [Next episode](427-days-since-january.md) · [Opening series](index.md)
+
+-->

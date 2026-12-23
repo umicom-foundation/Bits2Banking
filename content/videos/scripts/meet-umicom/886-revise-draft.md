@@ -55,6 +55,8 @@ MIT
 
 ![The first run prints 59.33. The second reports two numbers read.](../../../assets/illustrations/c-average/scores-condition-after.png)
 
+*Show the two numeric fields, then the letter. Keep the assignment count visible beside the branch.*
+
 **Sammy.** Let’s use the same three scores. There’s our average. Now run it again and replace the last score with the letter c.
 
 **Islam.** The first two are still numbers. I’d expect it to say two.
@@ -71,7 +73,7 @@ MIT
 
 **Islam.** Would that stop it?
 
-**Sammy.** It can keep waiting. A new line is white space here. You can still type the third number and finish the calculation.
+**Sammy.** Enter finishes a line. The next conversion can still wait for a number. The letter in our second run is what stops that conversion.
 
 [Work through the example](../../../start/visitor-revision-c/02-revise-draft.md) · [Previous episode](885-revise-orders.md) · [Next episode](887-revise-agree.md) · [Series](index.md)
 
@@ -144,4 +146,8 @@ Stage the office conversation “Can I see it before you save it?”
 
 [Work through the example](../../../start/visitor-revision-c/02-revise-draft.md) · [Previous episode](885-revise-orders.md) · [Next episode](887-revise-agree.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** It can keep waiting. A new line is white space here. You can still type the third number and finish the calculation.
 -->

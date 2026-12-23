@@ -29,11 +29,15 @@ A matching failure can leave the unexpected character unread. Repeating the same
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/scan_stream/step-6.svg)
 
+**Could the program read the number and still leave a letter behind?**
+
+The integer conversion stops at the first character that doesn’t fit. A later call can fail on that same letter. Repeating the same call without consuming anything would make no progress.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `else if (rc == 0) puts("Invalid field");` in `scan_stream.c`.
-3. Predict the result of this experiment. Change 73 to 73x. Identify the first character that stops the next conversion.
+3. Change 73 to 73x. Identify the first character that stops the next conversion.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -136,4 +140,8 @@ This is why a successful lookup alone isn't enough. Check the returned values ag
 
 [Previous](05-two-line-numbers.md) · [Next](07-retain-list.md) · [Course contents](index.md) · [Office conversation 730](../../videos/scripts/meet-umicom/730-file-reference.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change 73 to 73x. Identify the first character that stops the next conversion.
 -->

@@ -166,6 +166,10 @@ Check line 3 or the input stream.
 
 A missing third line gives no third score. In a separate copy, type `0` on line three. You should now get `48.33` because 145 divided by three is about 48.33. Add a fourth line to the copy and check that the program withholds the result. If the first line fails unexpectedly, check for a byte order mark and save as plain UTF-8 without a signature.
 
+**Does a newline have to follow the third score in this program?**
+
+Here `next_score` accepts a final number that ends at a clean end of file. A missing number is different. Compare this with the [fixed two-digit format](../visitor-restore-c/06-restore-lines.md), which checks the newline explicitly.
+
 [Previous](07-desk-changes.md) · [Contents](index.md) · [Video script 876](../../videos/scripts/meet-umicom/876-desk-query.md) · [Compare the interactive version](../visitor-recovery-c/index.md)
 
 <!-- The original description is retained with the earlier lesson below.

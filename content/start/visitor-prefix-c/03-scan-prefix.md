@@ -29,11 +29,15 @@ The midpoint is still a possible boundary. An earlier position might also qualif
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/lower_bound/step-3.svg)
 
+**How can we set the upper bound there without losing a possible answer?**
+
+That bound itself remains a possible final position. We still have to inspect earlier elements to see if any of them also meet the condition.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `else hi = mid;` in `lower_bound.c`.
-3. Predict the result of this experiment. Trace the first assignment to hi.
+3. Trace the first assignment to hi.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -133,4 +137,8 @@ Add `show(names, count, "Ali ");` before the return in `main`. Keep the space af
 
 [Previous](02-prefix-width.md) · [Next](04-first-prefix.md) · [Course contents](index.md) · [Office conversation 647](../../videos/scripts/meet-umicom/647-scan-prefix.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the first assignment to hi.
 -->

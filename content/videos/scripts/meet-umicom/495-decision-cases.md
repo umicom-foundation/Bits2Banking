@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/495-decision-cases.md
 
 PURPOSE:
-Stage the office conversation “Which of the three counts did we forget to check?”
+Demonstrate the lesson with check-three-counts.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which count did we forget to check?
+
+**Episode 495** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Change one count at a time
+
+*Islam and Sammy look at `check-three-counts.c` on the office monitor.*
+
+**Islam** “I tried the case where all three counts are zero and the one where a lesson is missing. How would I find out if the function ignored an extra entry?”
+
+**Sammy** “Write the three headings missing, extra and changed. Start with three zeros. Make three more rows by putting a single one under a different heading each time. Finally write a row with all three counts set to one.”
+
+## 0:25–1:15 · Isolate the three inputs
+
+*Show [Isolate the three inputs](../../../assets/illustrations/c-workshop/score-series/outline-test-03-trace.svg) on @image1. Read the third row across all four columns.*
+
+**Islam** “The third case leaves the other two counts at zero. If the function ignores extra, there's nothing else there to make it refuse.”
+
+**Sammy** “Each test row contains its own expected answer. The loop calls the function with that row's counts. On a disagreement it prints the case number and both answers. It carries on so one failure cannot hide another.”
+
+**Islam** “Could the last case catch the same mistake? It has an extra entry as well.”
+
+## 1:15–2:20 · Read the failure count
+
+*Show [Read the failure count](../../../assets/illustrations/c-workshop/score-series/outline-test-03-result.svg) on @image1. Describe what a disagreement would print before the total.*
+
+**Sammy** “Cover the extra column in the last row. Are any other counts still large enough to make the answer zero? Now cover the same column in case three.”
+
+**Islam** “The last row would still be refused for two other reasons. In case three the extra count is the only reason, so that's the one that would fail.”
+
+**Sammy** “Change only the expectation of the third case to one. Look for Case 3 expected 1 got 0 and one failure. Restore the zero. Which single case would expose a function that ignored only the extra count?”
+
+[Follow the written steps](../../../start/computer-to-c/caption-tests/03-decision-cases.md) · [Previous episode](494-a-good-refusal.md) · [Next episode](496-one-word-change.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which of the three counts did we forget to check?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which of the three counts did we forget to check?
 
 **Episode 495** · Target 2:10 · Umicom office
@@ -90,3 +133,5 @@ Load [test-decision-cases-result.png](../../../assets/illustrations/office-video
 **Sammy.** That’s a very good reason to keep that slip.
 
 [Work through the example](../../../start/computer-to-c/caption-tests/03-decision-cases.md) · [Previous episode](494-a-good-refusal.md) · [Next episode](496-one-word-change.md) · [Opening series](index.md)
+
+-->

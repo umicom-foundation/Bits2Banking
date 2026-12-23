@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/475-correct-a-sleeve.md
 
 PURPOSE:
-Stage the office conversation “What if I copy only half the label?”
+Demonstrate the lesson with retain-topic.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What if the number is present but the title is empty?
+
+**Episode 475** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Identify the missing field
+
+*Islam and Sammy look at `retain-topic.c` on the office monitor.*
+
+**Islam** “I can read the number forty-three and then the line stops. If I put that number into my current entry now, I'll still have the title for forty-two.”
+
+**Sammy** “Begin with 42. The for Loop. In the next string look closely at the space after the full stop. There is no title after that space. Decide which two fields should remain available if the reader refuses the line.”
+
+## 0:25–1:15 · Check a partial replacement
+
+*Show [Check a partial replacement](../../../assets/illustrations/c-workshop/score-series/outline-key-15-trace.svg) on @image1. Place the cursor just beyond the separator.*
+
+**Islam** “I'd leave both fields alone. The old entry is complete. The new one hasn't given me enough information to replace it.”
+
+**Sammy** “The parser builds a temporary entry and checks the title length before copying its characters. Only the last assignment replaces the caller's structure. Returning early keeps the saved number and its title together.”
+
+**Islam** “If I know the number is forty-three, why can't I just get the missing words from the outline?”
+
+## 1:15–2:20 · Inspect the saved entry
+
+*Show [Inspect the saved entry](../../../assets/illustrations/c-workshop/score-series/outline-key-15-result.svg) on @image1. Compare both saved fields with their original values.*
+
+**Sammy** “You could design a separate lookup that does that. Here we're checking what was actually in the file. Would adding the title ourselves tell us that the line was incomplete?”
+
+**Islam** “No. It would hide the missing field. I want the reader to report the problem so I can check the original text.”
+
+**Sammy** “Complete the second string with Nested loops. Compile and run again. Look for an acceptance value of one and lesson 43 on the next line. Now omit the full stop. At which check does the reader return?”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/15-correct-a-sleeve.md) · [Previous episode](474-read-one-sleeve.md) · [Next episode](476-two-sleeves.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if I copy only half the label?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if I copy only half the label?
 
 **Episode 475** · Target 2:10 · Umicom office
@@ -90,3 +133,5 @@ Load [match-correct-a-sleeve-result.png](../../../assets/illustrations/office-vi
 **Islam.** A. If it still says B, we’ve only done half the job.
 
 [Work through the example](../../../start/computer-to-c/match-photos/15-correct-a-sleeve.md) · [Previous episode](474-read-one-sleeve.md) · [Next episode](476-two-sleeves.md) · [Opening series](index.md)
+
+-->

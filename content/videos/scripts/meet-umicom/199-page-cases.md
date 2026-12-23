@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/199-page-cases.md
 
 PURPOSE:
-Stage the office conversation “Would moving it back prove we got it right?”
+Show how to check all nine moves in a three-row array with row-cases.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Would moving a row back prove the first move worked?
+
+**Episode 199** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Write an independent answer
+
+*Sara and Sammy look at `row-cases.c` on the office monitor.*
+
+**Sara** “Sammy, I've found a quick way to check the move. I'll move the first row to the end, put it back and see if everything looks the same.”
+
+**Sammy** “That's a useful check. Can I try something with you? Imagine I've made a mistake and my function does absolutely nothing. What would your check tell you?”
+
+## 0:25–1:15 · Predict the order independently
+
+*Show [Predict the order independently](../../../assets/illustrations/c-workshop/score-series/edit-38-trace.svg) on @image1. Read the top right cell as a move from row 1 to row 3.*
+
+**Sara** “I'd start with one, two, three. I'd finish with one, two, three. Oh, it would look right even though it hadn't moved a thing.”
+
+**Sammy** “Exactly. Let's write down what we expect immediately after the first move. For the first row going to the end, what order should we get?”
+
+**Sara** “Two, three, one. That's the last entry on the top line. I can see three possible destinations for every starting row. That's nine checks altogether.”
+
+## 1:15–2:20 · Check the failure report
+
+*Show [Check the failure report](../../../assets/illustrations/c-workshop/score-series/edit-38-result.svg) on @image1. Show the single wrong expectation and restore it.*
+
+**Sammy** “And we start each one with the same original table. We check the positions and the scores. Now change just that answer you gave me to one, two, three and run the checks again.”
+
+**Sara** “It says Check one to three. One failure. So it found the exact move where the answer I gave it was wrong.”
+
+**Sammy** “Good. Restore the expected order and build it again. Keep your original idea as an extra check. Just make sure you look at what happened halfway through as well.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/38-page-cases.md) · [Previous episode](198-place-photo.md) · [Next episode](200-visitor-proof.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Would moving it back prove we got it right?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Would moving it back prove we got it right?
 
 **Episode 199** · Target 2:34 · Umicom office
@@ -100,3 +143,5 @@ Load [caption-page-cases-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Exactly. Those deserve a check too. Now, how do we know the printer will see the same order we’ve just checked?
 
 [Work through the example](../../../start/computer-to-c/editing/38-page-cases.md) · [Previous episode](198-place-photo.md) · [Next episode](200-visitor-proof.md) · [Opening series](index.md)
+
+-->

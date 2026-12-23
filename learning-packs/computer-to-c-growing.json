@@ -2,10 +2,10 @@
   "schema": "umicom.learning.pack",
   "version": 1,
   "id": "bits2banking.computer-to-c-growing",
-  "title": "Adding records in C",
+  "title": "Growing arrays and finding function calls in C",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 5,
+  "revision": 6,
   "compatibility": {
     "minimum": [
       0,
@@ -21,371 +21,371 @@
   "resources": [
     {
       "id": "resource-a34b43fc7abb4959881e1a7c",
-      "title": "Adding records in C",
+      "title": "Growing arrays and finding function calls in C",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/index.md",
       "kind": "guide",
-      "sha256": "a60a20a2f09f83c89348f3727b4af58b60ea86076a75013a6e12d1bad15e26ee"
+      "sha256": "52e6bc7447fa9653eafde675c1f89dbdd8b83392c5ac325011fe8ca437a60ff5"
     },
     {
       "id": "resource-fd5fb61c854f6a630ad3e4e8",
-      "title": "Set up the photograph files",
+      "title": "Prepare a folder for the C array exercises",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/00-files.md",
       "kind": "lesson",
-      "sha256": "6971f8429090daee2a7e877deb33c989885e50c64d9c090386929678b8e192e6"
+      "sha256": "b4a181ba1b74adea12e5e7a6dcc5d79d8e8388f51cbe55b438f270906fce47d2"
     },
     {
       "id": "resource-12364361505fabae602c846f",
-      "title": "Count the places on a full sheet",
+      "title": "Check whether an array is full",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/01-four-places.md",
       "kind": "lesson",
-      "sha256": "8b5e555a41fab3230822931a96f161a3ab0b7f11d20fb5f2dba6de495d99795c"
+      "sha256": "f3b7ea67009dd7cc1acc62f012e2d94675ea2a0bf1b0f7cfb9f9950f48aa96c6"
     },
     {
       "id": "resource-3493758463ee75f6ca971f90",
-      "title": "Add a record in the last free place",
+      "title": "Write the last available element",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/02-last-place.md",
       "kind": "lesson",
-      "sha256": "e5088fd1cc4ca3bab8f8811c2207090af01f8a99a3851db15f09df797c69d3e7"
+      "sha256": "b1abcc386450754011ac2ba6a43c5322187000f80e7f331baaac258e2d24c24b"
     },
     {
       "id": "resource-c29a5de2d82555048019c9b0",
-      "title": "Recognise a repeated picture number",
+      "title": "Check for a repeated position",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/03-same-number.md",
       "kind": "lesson",
-      "sha256": "30adbb410a9534bf81418ebcd7f59278c6541b1f46ea4ce50a202c4b454354a9"
+      "sha256": "9975f858697a5c43708018b13132ea8bd3832dbaa4f12c33338e26ecf241ee0c"
     },
     {
       "id": "resource-dd5fecbbb49f3e678e75f8a0",
-      "title": "Read a proposed record before changing the sheet",
+      "title": "Validate a new position and score",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/04-accept-photo.md",
       "kind": "lesson",
-      "sha256": "82eabb0f80317022cf4935ebab84f0b08b854501b93e179933b90d1d32a0567c"
+      "sha256": "7fee970f179d9839939523cfedf5bf4616a92926d755c763cd72e20a8e8eb11f"
     },
     {
       "id": "resource-425aa15a4cf7c5f6f8ba3885",
-      "title": "Keep a fifth record separately",
+      "title": "Keep a proposed result separate",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/05-loose-print.md",
       "kind": "lesson",
-      "sha256": "62b80a2c1ac6e213a5270fa7e5b2bc8ca222073b4a389a24eb8d832a66f99a2d"
+      "sha256": "6e8f561f04a5246a3ea25cf2eacd76494fabce5c10878973e0a6de6bbbeab22d"
     },
     {
       "id": "resource-985ee9a4dbd8beb3ad781c87",
-      "title": "Copy the four records into a larger array",
+      "title": "Copy the records into a larger array",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/06-larger-proof.md",
       "kind": "lesson",
-      "sha256": "cf14de6740be40e6401c953dda7fe7beed53a5c2196b37b933d9ae387965b9de"
+      "sha256": "aefa7b64d4f175b702cc6e69cf2efd955826e8bf6e6e09f0d9098108c2fdacd7"
     },
     {
       "id": "resource-4a2c1253fc55d20279dc31b5",
-      "title": "Ask for space while the program runs",
+      "title": "Request space while the program runs",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/07-request-space.md",
       "kind": "lesson",
-      "sha256": "0b61537fef31e6a358b2ea01dc9aed2d86365fe1c69140b24ef510cd74a58f6e"
+      "sha256": "ef12cde9f8d342df87ade4d89ffe2437efdf3d3015d975f189f07ab81a275165"
     },
     {
       "id": "resource-f53c9cba4c5e951895835391",
-      "title": "Check the byte count before multiplying",
+      "title": "Check the number of bytes before multiplying",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/08-measure-room.md",
       "kind": "lesson",
-      "sha256": "9349dbc0ce84ada6d5707122e59fe24ea88315787934827918bf2a2b8f296820"
+      "sha256": "19635d49b30b3285dcaf80f07b14e2a38dceeb4adbd3f1274bba57cf53c88980"
     },
     {
       "id": "resource-890e4654160b48b2163f6519",
-      "title": "Resize an allocated copy with realloc",
+      "title": "Resize an allocated array",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/09-resize-copy.md",
       "kind": "lesson",
-      "sha256": "61ce0595bc96681931bbe8e9d1d8f7f43f1faf7909b10641c4ee4c257d6c2b59"
+      "sha256": "f1961fdfd1f96893a96e656694b1bc1fd23ad52f6845180ac629d5e18578b616"
     },
     {
       "id": "resource-361b0cbb8dfc005eb65c5a41",
-      "title": "Decide when to ask for more places",
+      "title": "Plan the next capacity",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/10-plan-space.md",
       "kind": "lesson",
-      "sha256": "8347cd7f958da4dbb265d5d31206b5da3ad7e068304f46a5ff32a85ec3700229"
+      "sha256": "c49400f642945b671b9f82a3192d951bc6b88ff3afb389022534a928816e19f4"
     },
     {
       "id": "resource-812b9f0aa50f97c9c93f6520",
-      "title": "Reserve space without adding a picture",
+      "title": "Reserve space without adding a score",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/11-reserve-only.md",
       "kind": "lesson",
-      "sha256": "6f19d1e517bdc12284b9a5ed2cac8ba13b6e66236a7412dffca9242b6a126976"
+      "sha256": "e6b248582218f1b8e3d2a1f88b77a0af57689e295a2169d3c068890d73e1c004"
     },
     {
       "id": "resource-aa960d7faee434ff167794e5",
-      "title": "Add the fifth picture to a growing album",
+      "title": "Add a fifth score to the list",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/12-add-fifth.md",
       "kind": "lesson",
-      "sha256": "a1cfcd32c88837b95657c9d46e7e9dbf62651111b7ab8d5c3740bb851072b4fa"
+      "sha256": "2d0bd56585173851b7e5f740f36c583836fb407b3f2c80dfcb3ef3e417b20856"
     },
     {
       "id": "resource-c6bf553fc632da50df6a5ec1",
-      "title": "Insert a photograph between two pages",
+      "title": "Insert a record between two rows",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/13-insert-before.md",
       "kind": "lesson",
-      "sha256": "f52eaaef31ee04163bdbe8f5bdc68221bd16a7df42637d3480d54c788d13098a"
+      "sha256": "7312f47ca8667a4c69e63e8a4b2d1aa5197f322eb83c34a1b10ce32271489f6f"
     },
     {
       "id": "resource-f09262c9c72afbbd1a4c42cd",
-      "title": "Find a record again after the album changes",
+      "title": "Find the same position after a change",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/14-borrow-again.md",
       "kind": "lesson",
-      "sha256": "52628e65e6911c7435d70c661dc7286c5bbde227696cf8f00262375785294859"
+      "sha256": "aa05b9705d00eb0c3e60d0a33041bc56fa3e952b69b794db372177cd14195405"
     },
     {
       "id": "resource-9751f398d91878860490083d",
-      "title": "Check a refusal without using up memory",
+      "title": "Try a request outside the permitted range",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/15-refuse-space.md",
       "kind": "lesson",
-      "sha256": "6c2ea300d50fc87d6afe2ea52337d317304d3a7ea1adcc0a988c3cdfe9f66416"
+      "sha256": "05cbb597462ff5f7584c6db9480bc167d398b1e9c24d6827dc1dc83d4c0d5e11"
     },
     {
       "id": "resource-45373cb542e7e0a4316948c7",
-      "title": "Check what a refused request left behind",
+      "title": "Check the contents after a refusal",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/16-unchanged-book.md",
       "kind": "lesson",
-      "sha256": "bc2d6b85b14b5ddcc5b78f205d3f1d8cadd225dcccfb7b9e4ac18dd4d3b97272"
+      "sha256": "3313ecde5b935460ddbbb8696472888ffa55247581f6197c9981a5d34a2b0eae"
     },
     {
       "id": "resource-c6889e012bd1a0c0b43a3c90",
-      "title": "Add a record from the terminal",
+      "title": "Add a result from the keyboard",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/17-ask-photo.md",
       "kind": "lesson",
-      "sha256": "5b5835ead0892266a745575741f83dc23dae5e7c8ffd8a8c6b031f928f22b4ac"
+      "sha256": "3454aa2f04baac18bd9ff103c81f706565464742dcdd05381102d5cc395e1334"
     },
     {
       "id": "resource-e5425a0f4609b91d35ea783d",
-      "title": "Open a CSV file with five pictures",
+      "title": "Read five scores from a CSV file",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/18-read-five.md",
       "kind": "lesson",
-      "sha256": "c02dd24315db7e987d22b4aa3b51d6dcdd74814a8c5031cef649128f4fa02401"
+      "sha256": "1c5af47cc69c94b9aa21044a341dad0fb1ae1a4209431501937ecf9bc3423c0d"
     },
     {
       "id": "resource-74e44bf9bd5bb9ed1111553c",
-      "title": "Keep the open album when a new file fails",
+      "title": "Keep the open list when a file fails",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/19-keep-open.md",
       "kind": "lesson",
-      "sha256": "0dbb7b2e50a998ce27ac48ada3fb27d41b48ba0ec73e0b309513888fc74d53ae"
+      "sha256": "c4d52b4f8aec6046905dc1317a05e30774d30a77324214d6ccd66cf8ffa40dc7"
     },
     {
       "id": "resource-c6dba3547f74786bc2d4812b",
-      "title": "Write a separate proof with six records",
+      "title": "Write a sixth result to a new file",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/20-save-six.md",
       "kind": "lesson",
-      "sha256": "3fba1a16cb8475405c8ac8c62ec36edf61f6a2a0fe473ea71dcc2be616c5394a"
+      "sha256": "0112b9d41fd1a4620c2e5a5c81c629c666285a8d7173f2a55bdb61c4a81f2b18"
     },
     {
       "id": "resource-07072d1de6c6515cf2fad37d",
-      "title": "Compare the pictures after reading them back",
+      "title": "Compare two lists after reading them back",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/21-proof-values.md",
       "kind": "lesson",
-      "sha256": "ed1d88298b30eba2bf9a6eca182aad2f8ddc1f9bdee3b444ac00889769b475af"
+      "sha256": "c1a9616aad1a9a428484e83fe325c9131fcc6924123c47ed325e85f1476a3f8e"
     },
     {
       "id": "resource-12042bf55734a420ec076244",
-      "title": "Make a draft that owns its own records",
+      "title": "Give a draft its own array",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/22-independent-draft.md",
       "kind": "lesson",
-      "sha256": "71a511beca022495959fe59ea82ef25b346af67d79de2e5e958eb577e4706353"
+      "sha256": "6c6a40f8441211a578470a84ff90e749c4f400cdad7d48fb55a292cabb769cad"
     },
     {
       "id": "resource-de3031e2de885b61a00b54d8",
-      "title": "Accept two new photographs together",
+      "title": "Accept two additions together",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/23-two-arrivals.md",
       "kind": "lesson",
-      "sha256": "bf9b83fece20142bdda1ee97697594c8f2125ec513cbebfa158ff40f656e71d8"
+      "sha256": "6a5ac5cf6124ea93284012cea1bc5c559335c5b7a3b4617b0ae438c02ba72984"
     },
     {
       "id": "resource-043efbaf7d34ddc5c4eb1d18",
-      "title": "Deliver a checked seven-picture guide",
+      "title": "Calculate the mean from the current count",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/24-handover-guide.md",
       "kind": "lesson",
-      "sha256": "70afdee4676480baeb6b78b038bb61d6bc4861dba59fb9d00605b0d1e29efa81"
+      "sha256": "4468c8f7eee98d849bdbd8665f12337270beb023fd041565bd43af1074f530e2"
     },
     {
       "id": "resource-15b30b467653d6e0c315c405",
-      "title": "Can this sheet take one more record?",
+      "title": "Can the array take one more result?",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/25-compare-space.md",
       "kind": "lesson",
-      "sha256": "345db49265626a7992921fc1f02fba9484c14615d99c9f8199d9f2794d3a1cf8"
+      "sha256": "9877e4eca9158d4d173f7235c32259ffe3171bb65c902a5d51c6b760e5732c1d"
     },
     {
       "id": "resource-9c69d8a247dcaff0c09582de",
-      "title": "Make a shorter proof",
+      "title": "Plan a removal before moving the records",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/26-short-proof.md",
       "kind": "lesson",
-      "sha256": "ec8f3c0be98f9a77f40c5fa59746f2293b5638e67f4354d59dd98a2cacd0e531"
+      "sha256": "cad1c89228641241ead938a79334d6b910c9d2553604cd02dcc75cd925a848db"
     },
     {
       "id": "resource-bcad08b9fa7985f117696427",
-      "title": "Leave the last row out of a working copy",
+      "title": "Shorten the active part of the list",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/27-shorter-list.md",
       "kind": "lesson",
-      "sha256": "1b401a3ef233df4df426a7f82b1d2f613cda4ed59a2e842f24d1318302880f71"
+      "sha256": "925b60b4bba573bc496c2ff547ae22c2880fdaca15dbc0f5492ad7093124d580"
     },
     {
       "id": "resource-9fcd06173c2bd76210274293",
-      "title": "Close a gap in the middle of a sheet",
+      "title": "Close a gap in the middle of an array",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/28-close-gap.md",
       "kind": "lesson",
-      "sha256": "5fc79c8f396fa3cb7cf14c7e31be7907bbe55953c2a981f84cd925435d4d696a"
+      "sha256": "4183e50790be1ecc3edf4a202bfd08e2b35608cf4ce41d5634ef738a1a877286"
     },
     {
       "id": "resource-22af19cb1d6911fd89535ec2",
-      "title": "Choose a picture by its number",
+      "title": "Find a position before taking out a row",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/29-select-picture.md",
       "kind": "lesson",
-      "sha256": "769a7fb148648515f7296661618de2cadf8f025499fe1a0d6556f6efca2225af"
+      "sha256": "5bf93818dd96f140e9fb50c30d877d0eed55375991b41b9f18dce49051f5465a"
     },
     {
       "id": "resource-e7e5449a6833751ba37df771",
-      "title": "Put a new picture in the free place",
+      "title": "Reuse space after a removal",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/30-space-for-ramp.md",
       "kind": "lesson",
-      "sha256": "7b5757eb4241b765f798844c9030edfd7523f8107d3daf12fca8be656cc98eb8"
+      "sha256": "48465851c2a40c743d32feee1483e4730db8b49bd80a66d0ab829cfb79e47f8d"
     },
     {
       "id": "resource-3f1ba0bcdea03882c034c3eb",
-      "title": "Undo the last cut",
+      "title": "Restore a removed row at its earlier index",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/31-put-it-back.md",
       "kind": "lesson",
-      "sha256": "60f1726651e5f606ea9589473ad4c3553895d3e3255a6b53ee4ed22435b35c54"
+      "sha256": "bff6c2ea9697ffb21580098cb6a24473f70a5c07d774f130f5c13ecb754bddd3"
     },
     {
       "id": "resource-480f941338d062e018de908e",
-      "title": "Check the edges of the list",
+      "title": "Check every removal position",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/32-check-positions.md",
       "kind": "lesson",
-      "sha256": "9b41f1fca99caec59903abe38b0d602aab8c43733058bf5e39f95712fe523372"
+      "sha256": "371d80e31357d512321a4d8a2a01ccdd6c42c0b98194d02c7468598f095092fb"
     },
     {
       "id": "resource-aad61c9d056cb1c1201ffb0c",
-      "title": "Give reception a title index",
+      "title": "Identify the three calls in the average program",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/33-reception.md",
       "kind": "lesson",
-      "sha256": "7af8f8391fce2f462d35ef5ea7de4973e436513113d3331b00297ed131158903"
+      "sha256": "29babdddf131e1d20dfb719b702970afebc71f1a571f49672aa2aa664745ae06"
     },
     {
       "id": "resource-594e964a733430dc96785a68",
-      "title": "Which caption comes first?",
+      "title": "Compare two C function names",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/34-compare-captions.md",
       "kind": "lesson",
-      "sha256": "4063a82d0286920fb856641f25db59e1a14f32f5024f016d6c909a01a8d0212c"
+      "sha256": "81195bec844b97787ec7c2079b80a3ce0cd30cb8fd66b7febc1475d9fbd97b42"
     },
     {
       "id": "resource-c31fbf94d9ca8a4d280943d7",
-      "title": "Keep the page number with the title",
+      "title": "Give each call its own number",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/35-page-slips.md",
       "kind": "lesson",
-      "sha256": "65f02b23c6d62ecd62fc5ad0c9f6c7a22ea9d2c32facd62593fcf00117a94d52"
+      "sha256": "cc7ee17b5219982ce20c9411967fb5c86dce30a98e6ec0c3c677e4ad68671c67"
     },
     {
       "id": "resource-bd1f929053967117829a6b64",
-      "title": "Insert each slip into a sorted list",
+      "title": "Insert names into a sorted array",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/36-file-the-slips.md",
       "kind": "lesson",
-      "sha256": "cf46cc27b5168c77eee5bfe1758ae505a0a9f95df44712b5e017d6525c51bc67"
+      "sha256": "dac6142135f016f32a67bff0fd0451e59763580f7fbf4131288830023322c358"
     },
     {
       "id": "resource-d8b975510c678d4f1a64a0cf",
-      "title": "Sort equal titles by page",
+      "title": "Give equal names a predictable order",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/37-two-lifts.md",
       "kind": "lesson",
-      "sha256": "12745dc50514ab1c95f1b321a62ddba5d00a221eae385651d70e87c33f1b409d"
+      "sha256": "159423e0d0aea74f83b71f665e060a92906205bbfc2066984f18de656a6ef4e2"
     },
     {
       "id": "resource-29268318183766885b51cf92",
-      "title": "Rebuild the index when a page moves",
+      "title": "Rebuild the index after a source change",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/38-refresh-slips.md",
       "kind": "lesson",
-      "sha256": "b14ff4bb3250a9a76558b12f1e4167cfea75a4dccfe4b32404ef455eb33ef948"
+      "sha256": "3136e99b3d9f9bc308adb7a6207cd8bfa213f8f38f09c61519f718a27d3ce9f5"
     },
     {
       "id": "resource-9d9a8a2f1637109780268021",
-      "title": "Print an index for the five-picture guide",
+      "title": "Read the source order beside its index",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/39-desk-index.md",
       "kind": "lesson",
-      "sha256": "806e5547fae9fcb6500dac79695656d7dd22b73a26e41427d2ca69837a7fb4a5"
+      "sha256": "9375214d3d232db36c9196a71ec924efc1defcdaea0777d04d0e83fe48354373"
     },
     {
       "id": "resource-aedeb9911638732bc4ecbdff",
-      "title": "When two photographs have the same caption",
+      "title": "Decide whether you need one call or every call",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/40-find-captions.md",
       "kind": "lesson",
-      "sha256": "7a872ea3b0e0681e9e95261a58fef45eeadf6589ca6f8a121bd6dc099ff8295b"
+      "sha256": "619dfdb79650cf14b503158c3ed42b212203b37a374299424b4bb00c1db6d60e"
     },
     {
       "id": "resource-1cfaa3cc0ad5384e57a98a2a",
-      "title": "Find both photographs called Lift",
+      "title": "Find every call with the same name",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/41-every-lift.md",
       "kind": "lesson",
-      "sha256": "888aac2d37675408c46f8590a2527625fda3a3d499e2d46ffc5f3a39ff16eb73"
+      "sha256": "3554ff1f007a9c93ce9d104af4d45b8005f0207e034ed6dab2cbf735326aac2c"
     },
     {
       "id": "resource-acb9dad0f7622f6298f5795b",
-      "title": "Spot a repeated title in the index",
+      "title": "Find repeated names in adjacent rows",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/42-neighbouring-slips.md",
       "kind": "lesson",
-      "sha256": "224d656ac18ede5b1bc7984da355fe0724587f628cd8724d6fee304a61372845"
+      "sha256": "1bfcfcd176ec48fa54b1d9cc349d2f7bffcf4ccaf6020e39f3084d266492b8f6"
     },
     {
       "id": "resource-3b8894c3d39a9d9fa900d30c",
-      "title": "Count a repeated caption once",
+      "title": "Count each distinct name once",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/43-caption-groups.md",
       "kind": "lesson",
-      "sha256": "5717e618cdb5303724518352ccbe86ef18a069631002d9c8330ccc6ad5f3bf20"
+      "sha256": "8a5728f3fa4be74e1d799a62a73d17a8dbed079428f45da734ee4ffd4b369784"
     },
     {
       "id": "resource-b75d195be38e77f31bcc32f3",
-      "title": "What a single search can tell you",
+      "title": "Ask bsearch for one matching call",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/44-one-answer.md",
       "kind": "lesson",
-      "sha256": "89e695e5ecbb1a9685e3d364c7cac5abadf113316c23803418b4d048af536202"
+      "sha256": "1cd87eeac667367a4a577e71839abbf22a576e68a5d9c05adb5d1f71f486b012"
     },
     {
       "id": "resource-8553e888c3b3a9bb5d62962f",
@@ -393,1679 +393,1623 @@
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/45-left-edge.md",
       "kind": "lesson",
-      "sha256": "5d13ecdb1922a49d16848431db020ca885db9a6b9187f30f5ff3dc8338870c83"
+      "sha256": "e75751539cd3b34443bc700ca478c769e351f32d6e9c430333dbd9e5e86b793a"
     },
     {
       "id": "resource-46f7de43d4079cd5131ea8a8",
-      "title": "Return every matching page",
+      "title": "Return the whole range of matches",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/46-both-edges.md",
       "kind": "lesson",
-      "sha256": "9d17da6d8b4959c8ee9af15e42d176029c8cab4db14f711347d4a10306286165"
+      "sha256": "1e5c3808d07ba02592e91b528251a985a9079e92e1543a1d99337b946c88876e"
     },
     {
       "id": "resource-1ef1d7273bb3e4be829ed54d",
-      "title": "Check the answer against the original guide",
+      "title": "Check a binary search against a direct scan",
       "topic": "computer-to-c-growing",
       "path": "content/start/computer-to-c/growing/47-check-captions.md",
       "kind": "lesson",
-      "sha256": "13c5e47bb2651c8e1fbed38530cdea9bd259d8e1a7affb31f254512792011fe6"
+      "sha256": "2c530eba306367d5704d86cc82f07e87dbb7bd494b25c1e339336d992b5cf00c"
     },
     {
       "id": "resource-4e34fefdadeb3839a0ba9aa2",
-      "title": "Put the ramp before the lift",
+      "title": "Add a fifth score to a full list",
       "topic": "computer-to-c-growing",
       "path": "content/simple-steps/add-a-fifth-picture.md",
       "kind": "guide",
-      "sha256": "8d1af9757380efaa4aab08594cad0b604f96b96b6c9f7320139bb61f5021731a"
+      "sha256": "fdbb866b6fd310f08a0863d6337595919c8286ec8feddbf8ae40c16d2d810304"
     },
     {
       "id": "resource-d4a8232227af0141655a8c53",
-      "title": "Check the visitor guide before handing it over",
+      "title": "Save seven scores and check the average",
       "topic": "computer-to-c-growing",
       "path": "content/simple-steps/check-the-growing-guide.md",
       "kind": "guide",
-      "sha256": "cbfcdc216d126abb887762012ca47168aa6ee274e9bb962eac5dbb6b03f776e5"
+      "sha256": "89204dc4ed879369ecd90f9e08e093b805abd887916f650b22880b2372adb8c9"
     },
     {
       "id": "resource-d75140ae1c1b07c8dd612c7d",
-      "title": "When a photograph won’t go into the guide",
+      "title": "Which files do I need for the array and search programs?",
       "topic": "computer-to-c-growing",
       "path": "content/wiki/growing-album.md",
       "kind": "guide",
-      "sha256": "79385b15dc1d46212682b39f0697b6caa25f73c9a8a90b8a563f6de6f2e13966"
+      "sha256": "c66cb3b4fa7131398ce32860a539f2bce3cccf97b1c2a374e5e380544220653d"
     },
     {
       "id": "resource-1248cb47aa10a9c18b55bd02",
-      "title": "Office conversation 201 — Where do I put the fifth photograph?",
+      "title": "Can I put the next score at index three?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/201-four-places.md",
       "kind": "guide",
-      "sha256": "a8f780febdb8cb3491cb541f14c456ab594816df8162125b7aa565e76f1d97a7"
+      "sha256": "29c3f7043669476c0aa5a799bd47980398807e63b2ff7fb33af9f8c413ae3d53"
     },
     {
       "id": "resource-5fe1c2f30100934a311897ad",
-      "title": "Office conversation 202 — Why did you write three when this is page four?",
+      "title": "Why do we add one after writing the score?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/202-last-place.md",
       "kind": "guide",
-      "sha256": "2dfa0109a1f9273f3b91d4693df2cc8556f69a1b6c0ea3036b5798f62312a41a"
+      "sha256": "ab9849ae252393fb2948ca970933bf06409fe71b171f3aedd501ea2c125830ac"
     },
     {
       "id": "resource-7333b44326ef3769a6532855",
-      "title": "Office conversation 203 — Why does it say the sheet is full when I’ve sent the same picture twice?",
+      "title": "Can an array be full and already contain my record?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/203-same-number.md",
       "kind": "guide",
-      "sha256": "8a3cb8db86e3358109bd42d66fffd9166dbc66bae39b8ebe64474b5b7534f22f"
+      "sha256": "f57bb18928ed222ab1574f1b42812b3e63224f44174bdaf4442cd86cbd81929a"
     },
     {
       "id": "resource-ebbb4af461e4f42d039251f6",
-      "title": "Office conversation 204 — What happens when I leave the title blank?",
+      "title": "What happens when the score is missing?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/204-accept-photo.md",
       "kind": "guide",
-      "sha256": "4fc4c48eb59bc5a6f13f2c701e416d254e60f95e591f294d3ad51d973ed3f8f7"
+      "sha256": "f8b23ae7b95a58d32c4c22656fb3d8e46ce841ccfbd0a457badec66b8ccb5abb"
     },
     {
       "id": "resource-b2ea889b05f9890cbc2f9bfa",
-      "title": "Office conversation 205 — Can we keep the photograph without changing the sheet?",
+      "title": "Should the new score count towards the total yet?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/205-loose-print.md",
       "kind": "guide",
-      "sha256": "17fdc4c62baf2d0b8f8fa65945c81e0c1070723f6e8350fc15f175f3c2c41859"
+      "sha256": "12b381934f8aa511dbcef5b8fe6510f7f66f56a31c6b0962e34670c625502c7d"
     },
     {
       "id": "resource-79e22a937f59827909fa6a84",
-      "title": "Office conversation 206 — If we need five places, why don’t we make five?",
+      "title": "Why did the average change when I added a score?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/206-larger-proof.md",
       "kind": "guide",
-      "sha256": "75547029cce4713831ce5de108a880b96617a3f90f1a7fe6e7826e24d5170ae4"
+      "sha256": "cc8821cab7258348796c57806107e9432a942ec80ae833534a0b212ad7cc2df8"
     },
     {
       "id": "resource-cd26cd22d260bd9c9aebd595",
-      "title": "Office conversation 207 — What if we don’t know the size until the file arrives?",
+      "title": "How do we know whether malloc gave us any memory?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/207-request-space.md",
       "kind": "guide",
-      "sha256": "ef812ac087cc4c57536c224a694b369e130d7bbc69c84c8df35f70bdba0d387d"
+      "sha256": "62752b3583f97ba805f1568bda921c648d82a0e1e06dc7999b7a3e9752db81d6"
     },
     {
       "id": "resource-5fe3300ccdf84c46057ab747",
-      "title": "Office conversation 208 — Does sizeof know how many pictures I asked for?",
+      "title": "Does sizeof tell me how many records I asked for?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/208-measure-room.md",
       "kind": "guide",
-      "sha256": "a69651c8ce19bb4ae2be4b58d5fc9787df80dce32ddd5c048694a3363166ceac"
+      "sha256": "f7ea1ed823a11a2e40e514003dab645ed0637f662cb30a60fcef3b4b8c99fdaf"
     },
     {
       "id": "resource-5f3751445dd58630e95eb6ec",
-      "title": "Office conversation 209 — Can we keep the four pictures we’ve already copied?",
+      "title": "Why do we need a second pointer for realloc?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/209-resize-copy.md",
       "kind": "guide",
-      "sha256": "3cdb609e060f51135777deaff32c48acce9359d51981e6e2af82026710e5083f"
+      "sha256": "9b33fffa0638f143f52f34788b5aae23da172009a64a8a8d7da02c984ea8bbfd"
     },
     {
       "id": "resource-a8b330bf5c1dfd3936fb8bc5",
-      "title": "Office conversation 210 — Why ask for eight places when we only need five?",
+      "title": "Why reserve eight places for five scores?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/210-plan-space.md",
       "kind": "guide",
-      "sha256": "2d18c1bf639934411dda125c426e2b8bada4effef1dfa0c71c575b3f3f0cd3c1"
+      "sha256": "bbb17736ed6fd981f10fcbde2a07c9c2b4ef853640e475fe3082e7542e122e90"
     },
     {
       "id": "resource-0f22dbde3506d9d1f6f7771e",
-      "title": "Office conversation 211 — Where are the eight photographs?",
+      "title": "If I have eight places, where are the eight scores?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/211-reserve-only.md",
       "kind": "guide",
-      "sha256": "7ce919b979a5b5d49d10e1bcc90fff13d8b37e94dc7f27babe0f736f95ee92df"
+      "sha256": "4f31a5bea36038e196fa6502b17c3d1ebdd52a10cf7e8c10cddfa055d7453da3"
     },
     {
       "id": "resource-b6dc8850949dca868e0aacb8",
-      "title": "Office conversation 212 — Can we finally put the ramp in the guide?",
+      "title": "How can a score of zero increase the count?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/212-add-fifth.md",
       "kind": "guide",
-      "sha256": "a18402f028570a198bf5f590e1fb6942b8ea063fe050ba3e875b9700942f2f2a"
+      "sha256": "c620189e6cb6e450e9619e11105494ce9289ca636212a9ed8f1daaf92a8dddc2"
     },
     {
       "id": "resource-81cf7cbf770b356eb698d001",
-      "title": "Office conversation 213 — How do we put the ramp just before the lift?",
+      "title": "How can I write into a place that is already occupied?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/213-insert-before.md",
       "kind": "guide",
-      "sha256": "9f342000cfab1764adb8f9c07bf1d33a6f4de72900dbeba04fe533ef4c80c409"
+      "sha256": "073a92fdb0102c54b17aaf76917b242e7b8ac47e415dfee8d90ccfe68c2610e1"
     },
     {
       "id": "resource-c89b42380ee0c82db98dc88b",
-      "title": "Office conversation 214 — Why can’t I keep pointing at the lift?",
+      "title": "Can I keep a pointer to the score I selected?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/214-borrow-again.md",
       "kind": "guide",
-      "sha256": "744a17116a68da5c4e1c94407705c7d218df6941001018b31f3bfbf9a8f4c61b"
+      "sha256": "e4513fd49b216983616b454759beacb1996b82731e9a6debe7432ce59ce4dd42"
     },
     {
       "id": "resource-ae96e582d412b8adb5c5f2e4",
-      "title": "Office conversation 215 — Can we try a failed request on purpose?",
+      "title": "Can we check a refusal without exhausting memory?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/215-refuse-space.md",
       "kind": "guide",
-      "sha256": "a0590e7f81eb6e87a3897ef5067af5292c3d10dbb5e60bfde3ec2f4ed4625055"
+      "sha256": "81d44100ce8b93fdc439956119729fd1d5646ce55eaea312d962af0b3de49489"
     },
     {
       "id": "resource-dd1f9c6e8bfaa4c87fe4d3cf",
-      "title": "Office conversation 216 — Is counting the pictures enough?",
+      "title": "If the count is right, what else could be wrong?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/216-unchanged-book.md",
       "kind": "guide",
-      "sha256": "4496cfbb93e30a3b2bdfc4a27877629649f6ad2624e4e91ede555f3e9ab21d7c"
+      "sha256": "6aa68df679bfbc90f014c20b72e5efeb589c4fff4950a7e0e2a41062e7b99459"
     },
     {
       "id": "resource-dda676ef5fe36e6a0df5e952",
-      "title": "Office conversation 217 — Can the person at reception add a photograph?",
+      "title": "What should I type to add the fifth score?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/217-ask-photo.md",
       "kind": "guide",
-      "sha256": "d753b9b2bbc358230915654f1933da18968ee3c0d7be046ebc40b77e3e60cde9"
+      "sha256": "54a8e9ea746acb95bfefaea64880eb99c101f68b58d35cf390bb0b3d7d1c0732"
     },
     {
       "id": "resource-024d83b4c25b88deec4ed7cd",
-      "title": "Office conversation 218 — Why does the old reader stop at the lift?",
+      "title": "Why are there six lines but only five results?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/218-read-five.md",
       "kind": "guide",
-      "sha256": "5fdbe020667632524d62021b007250c1ed93d4be1e601323560a3766c383962e"
+      "sha256": "a8c39fb7d95c6b70f85273114d8f0b446def30887e9300421ac733320d1e934e"
     },
     {
       "id": "resource-8d1a57e87b6c91c30942c119",
-      "title": "Office conversation 219 — If the last line is wrong, which file am I looking at?",
+      "title": "Which results survive a bad last line?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/219-keep-open.md",
       "kind": "guide",
-      "sha256": "92af1fcbd9aa1432aa0d480ab9bc67eba1e796224e8b7de55181ac29a376174b"
+      "sha256": "1289a574e6011c5cbaacc32ae9176a2d4e0edb57bb0cb55ca4fb160085517941"
     },
     {
       "id": "resource-1a2c04327f294cfe4265ac89",
-      "title": "Office conversation 220 — Does the comma in the title make another column?",
+      "title": "Can we save six scores and keep the original five?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/220-save-six.md",
       "kind": "guide",
-      "sha256": "ad10c3a4626f0d54cd72c6abfb2ce3ea4f35759350c12af31302d2580164f0e2"
+      "sha256": "2126630358e7a17ca2793a2893453b970da74e5959a6c0464608f52705f8326a"
     },
     {
       "id": "resource-b994a32bf4c48480821b4b5a",
-      "title": "Office conversation 221 — These two files look different. Are the pictures the same?",
+      "title": "How could six rows still be the wrong answer?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/221-proof-values.md",
       "kind": "guide",
-      "sha256": "ec9bbfe4272cce83e3232eeb7fe022191f79fbbe12af1f9e1853337edfc54f42"
+      "sha256": "4b127cae7d48e28c9b983b9500c4e386dda5e0dfe2b8391b00c229bf406f8c4f"
     },
     {
       "id": "resource-c69c0b3bdd50dcd021888649",
-      "title": "Office conversation 222 — Why did my change appear in both copies?",
+      "title": "Why did copying the structure stop working?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/222-independent-draft.md",
       "kind": "guide",
-      "sha256": "6e4794ad50ce350e741f597ccf6cbd1200177a1f98fde434ffb03b33f48ea3d2"
+      "sha256": "f13a7edd887f8f0c94ea43312c8ee92c98cd520849440441c56cd89b2d5ec7a2"
     },
     {
       "id": "resource-26e3e842fd59f6849754784b",
-      "title": "Office conversation 223 — Why is the help desk missing when only the second number was wrong?",
+      "title": "Can the first addition get through when the second fails?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/223-two-arrivals.md",
       "kind": "guide",
-      "sha256": "0d4109ee1e844fce210652b4ffb520abbb10a163e400213ab8fe6f59aeeba1c0"
+      "sha256": "f8b8b8dc8191f46cf5cb82b500c04ca52b7d2f167c416468c5befa56a68e97c7"
     },
     {
       "id": "resource-ea5af536c2901a39234682de",
-      "title": "Office conversation 224 — Can I send this copy to reception?",
+      "title": "Why can’t I divide by three any more?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/224-handover-guide.md",
       "kind": "guide",
-      "sha256": "e9df9f959c4e15cbf974e31a640260936cec67fc9a10093e7ae4a21d6845a549"
+      "sha256": "0f857ae24ed2c9ef2ff5e76f6c34f00158c8a3125e8dd7816f65315127d316d8"
     },
     {
-      "id": "resource-76681457a63f9b093b486cb1",
-      "title": "One new photograph",
+      "id": "resource-13a84fb223196cbaa37e2824",
+      "title": "Count the elements",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-four-places-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-01-trace.svg",
       "kind": "image",
-      "sha256": "2d0f3db7912ea7e354e8d420cd18f7090cce096f1a8413e7c5e45f12bdd69366"
+      "sha256": "891be486a33737e06f8b721cb044c45249967b052ace71017acbd84f2f64db16"
     },
     {
-      "id": "resource-669486d02943d810b3061fb0",
-      "title": "Count and capacity",
+      "id": "resource-01b81f2710e7e937cc76c187",
+      "title": "Read the last valid index",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-four-places-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-01-result.svg",
       "kind": "image",
-      "sha256": "44295434f249afd31d9be6f812c0388dccf1dd598b763eebbd14b0432652a0c2"
+      "sha256": "95a4b55c116dde423662d6a3bec4d00ba339cfb336803338c74236585131b575"
     },
     {
-      "id": "resource-6091211418c649f01386a928",
-      "title": "The first unused place",
+      "id": "resource-221358a181bdb77f72b3ff1b",
+      "title": "Find the next index",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-last-place-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-02-trace.svg",
       "kind": "image",
-      "sha256": "a234b1a2b5854943fd0726e484cdc2070b3e75d10d452e68d9abbd5b8d29f595"
+      "sha256": "f648477e433901b1008076c460c0b45d38523e2596d518e98aa73b8de5653f47"
     },
     {
-      "id": "resource-5ee532acae31eab93601bacc",
-      "title": "Store first, then count",
+      "id": "resource-305041f7a0cdffe6183aae89",
+      "title": "Check the order of operations",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-last-place-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-02-result.svg",
       "kind": "image",
-      "sha256": "b01be9f006067a1f1477de41fc89695c1b81920976655ce88ad65ca2305f3bb0"
+      "sha256": "6b0f534c8a177589db6e70f8180eedfcd68958a2b0f5cfe2b7a181ff3ef1a103"
     },
     {
-      "id": "resource-90189ecb3047ec911bfaf80d",
-      "title": "Read the ID before the count",
+      "id": "resource-7e31b8b20d9f50313fd1dbf4",
+      "title": "Follow the two requests",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-same-number-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-03-trace.svg",
       "kind": "image",
-      "sha256": "d50df7ac4a2f40c79ce951b7a445da29d7368992d8b589493dc19a49b7506e9b"
+      "sha256": "7680bb1b4a616342a2c913f7d49d1f2c9357602a19afe2cf3c9884441fabe8ed"
     },
     {
-      "id": "resource-01628e5dd3d636021dd711b9",
-      "title": "Three replies from a full sheet",
+      "id": "resource-4c713d46327d07420a26efc4",
+      "title": "Check both answers",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-same-number-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-03-result.svg",
       "kind": "image",
-      "sha256": "47701aaca28325865a7ce9bcf7003b5f9a667d581c61d3093733ef7bd3e84eb6"
+      "sha256": "ccafefbba116f210bf762250391bff609e15e7cdd9d23ec4223b9126d8a5d75c"
     },
     {
-      "id": "resource-a2974dbeb969a38d90cf7a0d",
-      "title": "A title is missing",
+      "id": "resource-0b1b326fb1bac8ce9db31755",
+      "title": "Trace a missing field",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-accept-photo-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-04-trace.svg",
       "kind": "image",
-      "sha256": "4cebce5c6ceb3d1a3f2942cfde6a922dc533931eb08ec1c16889745413bf4910"
+      "sha256": "ff1ad202cc2055745ac01cb10aa6edcfa15154bd8e98f1d9a4f9ceda8b8aee3d"
     },
     {
-      "id": "resource-7fe25b83b0d9904d7f20ab97",
-      "title": "The complete line",
+      "id": "resource-a892f8ad1a2e6e6c35158102",
+      "title": "Compare the stored record",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-accept-photo-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-04-result.svg",
       "kind": "image",
-      "sha256": "2d09351230249116ac1234ed3224cd1a4905d6259ac303d57f1b46ab3e69e4a9"
+      "sha256": "5959f73e287d4d6d605c3ffc484bfe94af3a5b5ec50647c01ff6d30d74f28974"
     },
     {
-      "id": "resource-9257b6e22c6f20f58602b26c",
-      "title": "What have we accepted?",
+      "id": "resource-68dd2dba159ea4eb743e9735",
+      "title": "Separate the two objects",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-loose-print-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-05-trace.svg",
       "kind": "image",
-      "sha256": "daf217b7411db68d896ca858c50f69d0acfb2afb36f8b1194a5564f3174c8fde"
+      "sha256": "bab1ff226721b72e2083e1d3557d817c548205f57f8b9ebfcd6fae7ec63757af"
     },
     {
-      "id": "resource-b3d910c7404df9703b893c04",
-      "title": "A second photograph arrives",
+      "id": "resource-f443f2f526709c1fd771c2b1",
+      "title": "Check the two outputs",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-loose-print-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-05-result.svg",
       "kind": "image",
-      "sha256": "9a966050431650c2d054c0d393a68cf2ac5c912c6a24c6026cbfee5621731000"
+      "sha256": "92f495d11b61288e5c51b5954dfa7469308670edfcbcd7019a16c2d9743394f1"
     },
     {
-      "id": "resource-5d8f3fbf405f7de8c24b3d14",
-      "title": "Leave the first sheet intact",
+      "id": "resource-1ed6dd5eabf1128f2b92f890",
+      "title": "Compare the loop bounds",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-larger-proof-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-06-trace.svg",
       "kind": "image",
-      "sha256": "c6fb47d5354ee67dbead6bba88676d56b791a137281ef1b2129b1b5d0165b1b2"
+      "sha256": "00b529a01d73aa5a0571186e3fb8f18834ce2019c53b64dcfbb7a186ec62152b"
     },
     {
-      "id": "resource-76ded0c7a28df9279523ad76",
-      "title": "The fifth record fits",
+      "id": "resource-5afee8386bb075167e24edf2",
+      "title": "Check the fraction",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-larger-proof-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-06-result.svg",
       "kind": "image",
-      "sha256": "15bc8797f816713e5ac9208156c23691529b25bbed7ff11d988f92d18612e23d"
+      "sha256": "cab64f6b17ef37b00d7c406cd706b80f5c8dc9889f9c9a6965f1b8512067a8fa"
     },
     {
-      "id": "resource-8f123f4a240087b1de91a023",
-      "title": "One extra photograph",
+      "id": "resource-fe7183939f696c1f92ee5794",
+      "title": "Follow the returned pointer",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-request-space-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-07-trace.svg",
       "kind": "image",
-      "sha256": "7f2c0d97b0207aee9667d71a3d5d1ae8e5ed340e22cafb2cb5e0a087bd8404d8"
+      "sha256": "c08693cf3f0635e80b3fcab0cf12240ff0c83d18d9b76fa273ea9e320ec4026a"
     },
     {
-      "id": "resource-20fbe72fb2998ab2b939eea7",
-      "title": "What did malloc return?",
+      "id": "resource-d6de50341f01a9e1dfd82d52",
+      "title": "Inspect the last element",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-request-space-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-07-result.svg",
       "kind": "image",
-      "sha256": "6f005fdf80e82f80125b394557a1f12ac315b3dc720ec18a2196fca1e507a589"
+      "sha256": "c8a8f99dfa9b3eb0aa04e852e50878a33aae6618e6962800ebb35185ab1d0864"
     },
     {
-      "id": "resource-de4a350c430263681fb5c525",
-      "title": "Three different questions",
+      "id": "resource-ac84b0ba331f208dafdf9233",
+      "title": "Calculate a safe count",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-measure-room-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-08-trace.svg",
       "kind": "image",
-      "sha256": "1a196a3be2c16d781c1d3b26afe39073d6892b069a8520e71dea0bd8e68fc69c"
+      "sha256": "edce366b3e0a46587c6d9c87b9ef01d1cddfe44b2a9fa6ba0a529fa7f6ac256a"
     },
     {
-      "id": "resource-cdad468e49a09090b3181765",
-      "title": "Check before multiplying",
+      "id": "resource-a32993aaafe66b1ad395bdd9",
+      "title": "Read one possible result",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-measure-room-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-08-result.svg",
       "kind": "image",
-      "sha256": "96a3d9e09e0787b6a37cbc192b00b55b205060a7f4c90025df053562a55275d3"
+      "sha256": "1c86a7d0030986f521ce70b63b857a03a12059ec38c5212740ca95756e950e7e"
     },
     {
-      "id": "resource-f6115ffb3e45d0f39d7834ad",
-      "title": "Which one can change size?",
+      "id": "resource-694219335dabf6f1158502f4",
+      "title": "Trace a positive size request",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-resize-copy-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-09-trace.svg",
       "kind": "image",
-      "sha256": "299cd0fd48992b30fc55742da03abbefa39167f76996861b706fda9d06c0ae8c"
+      "sha256": "a99108f013ab0ce9b099d0bc372471cfdafd5618539e8d97ed13637a75ca9295"
     },
     {
-      "id": "resource-eb4e07e5e4b1f7efa233819e",
-      "title": "Keep the answer separately",
+      "id": "resource-58111059b5e69eaaf2010db9",
+      "title": "Check the retained values",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-resize-copy-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-09-result.svg",
       "kind": "image",
-      "sha256": "b7ea8e23c0d2949b4159da7ca3d8b5b236628366abf1605735491944093c897a"
+      "sha256": "0e5905079e19300ad7888916ea70d2ef8f44748db0a54550f2148144068d72fa"
     },
     {
-      "id": "resource-e9d8783e2614ddf03e28fa4f",
-      "title": "How often do we ask?",
+      "id": "resource-922436a7d1454ece8e632b1a",
+      "title": "Plan without allocating",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-plan-space-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-10-trace.svg",
       "kind": "image",
-      "sha256": "b463ab33661d08a28ec4a3103c7c69893f805952470fca5bdcec3cdfc12c1b50"
+      "sha256": "fa16c89e8d9018c50c902c6c1f0b4852a1a32d866b66494ceb16639a98f53f86"
     },
     {
-      "id": "resource-e104ddd1ee875e09fc3aecf9",
-      "title": "One request, three arrivals",
+      "id": "resource-fe62c09aebe2cb1bb670b6fe",
+      "title": "Read the four decisions",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-plan-space-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-10-result.svg",
       "kind": "image",
-      "sha256": "a1d53f8dc1642526467d5cf3f4a71387ce68e0990db1e6dac9eba05a4c158b8a"
+      "sha256": "49b57c45292477b9dc7e38150f3f2f790ecb7459221ba3a7287409b48e835b2f"
     },
     {
-      "id": "resource-b758a7cad589617229516af6",
-      "title": "An album starts empty",
+      "id": "resource-7f2502b697e25e8af2a4c56e",
+      "title": "Track the list fields",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-reserve-only-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-11-trace.svg",
       "kind": "image",
-      "sha256": "428402225ee015652410eb9c7a83bf25097c58aa07611eab4e6e71e5501efb1d"
+      "sha256": "84ea05d010f9f6671e32577a4f2e1109ea7d8b16c424abfc2ce577a2712f9086"
     },
     {
-      "id": "resource-a430cc5925815418118cb5ba",
-      "title": "Before and after release",
+      "id": "resource-2d364f6bae6746b60f1b8d16",
+      "title": "Check before and after release",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-reserve-only-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-11-result.svg",
       "kind": "image",
-      "sha256": "8dda158f815af07681deadca0ec2c1afdf0d0a48b38719fab65cf75c4f40d70a"
+      "sha256": "d360496e869b27786c36cd2f3d67fdbd863f5deb83de054e2d69fb95e67e422e"
     },
     {
-      "id": "resource-4cd5427a87576adb950ad1e6",
-      "title": "The fifth call",
+      "id": "resource-cb737adf36115eaeba833feb",
+      "title": "Trace the fifth result",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-add-fifth-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-12-trace.svg",
       "kind": "image",
-      "sha256": "3abf2a5a6e9ec439c057f2832325ab7f78a0d9d1e596f9218086b5c778187edc"
+      "sha256": "5ae9bf36511d33de23c968b5e72f853a14a16c129fea25601bd9277f3d68aaac"
     },
     {
-      "id": "resource-ec4e9479ddac6b5184289805",
-      "title": "The ramp joins the guide",
+      "id": "resource-edd812c473461040c434e409",
+      "title": "Look at both numbers",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-add-fifth-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-12-result.svg",
       "kind": "image",
-      "sha256": "3217fd6c3758e8e00d44c0501aaeda3406a75f97cec0a619b20cf732b794ecbb"
+      "sha256": "d07097b9af64a326dbc10c5ee0b595ca4ce07dee888e980530f1a2e8467b3446"
     },
     {
-      "id": "resource-a4ce9b4ba5a5eec852b2ae07",
-      "title": "Leave the first three alone",
+      "id": "resource-ca0e9cea50f7fc93fdacc17b",
+      "title": "Trace by original position",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-insert-before-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-13-trace.svg",
       "kind": "image",
-      "sha256": "7df440c411a1f6b662f05394dac25f0d5776c50310851410163208ed0fc31345"
+      "sha256": "3556f38b647e3b552e118fa46cc36fe35af4aced5b53ab33a68522910861a2da"
     },
     {
-      "id": "resource-6189bc4307fdd2c182b699ee",
-      "title": "How many records move?",
+      "id": "resource-261e37c7e1c88f64c802ecbf",
+      "title": "Check both neighbours",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-insert-before-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-13-result.svg",
       "kind": "image",
-      "sha256": "01755e8b0cccac23b087f260b2aaf327481cc1a2b4cc9f1aacb06f3adb380c71"
+      "sha256": "abb6f7538ddb0a69dd46c70e56db36849881249dcea337d6238240be6c0ad9e9"
     },
     {
-      "id": "resource-d2c80c92c444a157432ed4c2",
-      "title": "A finger on index 3",
+      "id": "resource-6fa287652a2908135c9fa911",
+      "title": "Keep the key and repeat the lookup",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-borrow-again-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-14-trace.svg",
       "kind": "image",
-      "sha256": "d33ea522be0411adff991b9ff70392d971bb9de08d9694a211c031569cc382d8"
+      "sha256": "10794bec7d9428ccb612a8b05ddd02871dabcc2f3bdb0d96a559c143ab30b17c"
     },
     {
-      "id": "resource-9ccabc5045292b81bc0a6976",
-      "title": "Search the current album",
+      "id": "resource-59c0ca8bd4591781154fb613",
+      "title": "Check the selected score",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-borrow-again-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-14-result.svg",
       "kind": "image",
-      "sha256": "149fa1d5bc19822135c6ef3af383f102c35cf3c7e9b5135773af1da374fc944f"
+      "sha256": "1ddeb4cd7322a6bbfbc0f9ecbfc3c0d79b4ed2b674aa91e5d1783aa28359b427"
     },
     {
-      "id": "resource-89f23f9fbf1af9b6541e979f",
-      "title": "How many different IDs exist?",
+      "id": "resource-47e668dbfd16b118d513fa31",
+      "title": "Trace the limit",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-refuse-space-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-15-trace.svg",
       "kind": "image",
-      "sha256": "652e021ba3f74427adceaa5fe99841ab0d9b51db7ca527f34bf9a30d937f7eec"
+      "sha256": "aa90e1bb25fa921804ef8bcc8fac97cb8fee37614216515c9277567c80a97915"
     },
     {
-      "id": "resource-994d7dc0ccac6b4952db0da4",
-      "title": "Read the number with its label",
+      "id": "resource-da3441e0e4aaf94846c0ce2b",
+      "title": "Read the expected refusal",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-refuse-space-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-15-result.svg",
       "kind": "image",
-      "sha256": "5de02a8c62f8053d961df0c2db808397c07ee18ed3c70d39f8d2c990f19447ec"
+      "sha256": "f300aecf4f838042e6b6c2055e2449102670aa14fabd1f575d82e04ba26acdba"
     },
     {
-      "id": "resource-dbe4b3832a892c4ec3fb43dc",
-      "title": "Same count, different caption",
+      "id": "resource-3e97e5262d9aaf48c53f8440",
+      "title": "Check more than the count",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-unchanged-book-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-16-trace.svg",
       "kind": "image",
-      "sha256": "94c92b981a427b29f9e63bb998703c500a0f90dc9e12880bf1d0574f90fb214a"
+      "sha256": "9c23791e273b5818416f29cb7b6da5010cbdefa901380fe2f53edd703ba33bf2"
     },
     {
-      "id": "resource-b08d534f8d8b774e6ece29c5",
-      "title": "Three refusal checks",
+      "id": "resource-75fc63df476e58688ddce4c1",
+      "title": "Try one wrong expectation",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-unchanged-book-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-16-result.svg",
       "kind": "image",
-      "sha256": "0ba5e1df85f6301f4c825e5d907beee213138df74341951a78940bb9b21d27cf"
+      "sha256": "ecc2b002c8edcdd9a6580d69e9128aa746b3cfb1364ab86e76a0518a5d4df18f"
     },
     {
-      "id": "resource-ca00ca74eb159d7fe0f2f633",
-      "title": "A prompt for reception",
+      "id": "resource-9acd3c68d75fbf3fae145991",
+      "title": "Check each part of the request",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-ask-photo-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-17-trace.svg",
       "kind": "image",
-      "sha256": "ef3538d6e0be64bd6a442d8d9a7fef78b856548d44bdf7911808743381a0ce49"
+      "sha256": "ccd6f26ff313fad893ce91ba7e593dcab05777ed198559ae3a4883ad522613df"
     },
     {
-      "id": "resource-58d3659eb2c4bb06935f68c2",
-      "title": "Start again with the original",
+      "id": "resource-7860020dd76e13f058a369db",
+      "title": "Type a complete row",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-ask-photo-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-17-result.svg",
       "kind": "image",
-      "sha256": "7233e254f4d4ff3e04c683318b6ab15aadd453468d5710d28f2e375515328adb"
+      "sha256": "25e7037676fdb570585d9a9e66a08f2274ea55d72cd86a82762f53ee69891fc9"
     },
     {
-      "id": "resource-07019350b744398b82fb1127",
-      "title": "Count the heading once",
+      "id": "resource-f6807a78162300021717f597",
+      "title": "Separate the header",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-read-five-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-18-trace.svg",
       "kind": "image",
-      "sha256": "d8b4aaa1d3d61e9b47ae94eca7f9aeb766cae40109a2679812c63620523697d5"
+      "sha256": "8fd80bcf98814ef6b6df79d108f35f7f006466e5bb29d3afc45238f8afdcbc07"
     },
     {
-      "id": "resource-5ac0a299258bbce843ab219e",
-      "title": "All five photographs",
+      "id": "resource-6bb6883de36106b107a0b2c1",
+      "title": "Read the last record",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-read-five-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-18-result.svg",
       "kind": "image",
-      "sha256": "688eed273ead1ab8926139595690dbd904d624c8a18ef6c2541fb7f770606500"
+      "sha256": "0c098bb0ca801db89e9939c44eae709e9630481211977e95fb19b6bc2282ec45"
     },
     {
-      "id": "resource-c9fdf1d9e422255cf3258624",
-      "title": "Which number belongs to Lift?",
+      "id": "resource-1af593752313841b846ea5c0",
+      "title": "Follow the two lists",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-keep-open-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-19-trace.svg",
       "kind": "image",
-      "sha256": "1dd86c62c7a8e61039136d36c69b812bcdbd937056ea4d67423ce9803a95abfb"
+      "sha256": "6751476c4292d027a4b0b37170b12b9ad96d3719a3567ead9ebeec025b5ddb3f"
     },
     {
-      "id": "resource-ee5fde52c5b87b2e82c23b93",
-      "title": "Keep the open album",
+      "id": "resource-cdef507b593d5b8abe22c793",
+      "title": "Read both status values",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-keep-open-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-19-result.svg",
       "kind": "image",
-      "sha256": "6d6cce35fb87aa3af2f33aa5383a0220268b65605bd4df19fc99c1654efcf352"
+      "sha256": "8877e5968cc4e188033c5bf6f48f71551835d5df683d04ddf00fd1a664ed5397"
     },
     {
-      "id": "resource-c0eebabb142946f763456788",
-      "title": "Which comma belongs to the title?",
+      "id": "resource-b1ef09530b94e79f5305a9ad",
+      "title": "Check the two positions",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-save-six-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-20-trace.svg",
       "kind": "image",
-      "sha256": "52d992b553cba2d36f8f677ed711b33b8e48f3913bc5cf7cb4303426f5aa55eb"
+      "sha256": "368c49371ec4947af3b73ef0100c8a3c993ddeceeb96d4a8f86c056ce1e47de2"
     },
     {
-      "id": "resource-6e71000da710ca365303500b",
-      "title": "Look in the new file",
+      "id": "resource-f73d8ce44159c0ec52f4e946",
+      "title": "Inspect the saved file",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-save-six-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-20-result.svg",
       "kind": "image",
-      "sha256": "7eea8c5b5d53bafe6f4592c87955133788aa2efa5dc5abc046a4c608b874368a"
+      "sha256": "91c0a2f152fe66c67d221ed5f6cc2cb51c6c023586d56b44af8679704dcfd38f"
     },
     {
-      "id": "resource-4f02890d168966f02c55851a",
-      "title": "A difference on paper",
+      "id": "resource-78c56db9f16832159263eead",
+      "title": "Find a single changed field",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-proof-values-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-21-trace.svg",
       "kind": "image",
-      "sha256": "0013b29e8b76eeb0614292ea89d479de37ce0d2c58c6121517cc5a1fe5a1dca2"
+      "sha256": "cb3c3056e1f955b4cf39d8b558c9c9295643f6334ded1bd3bc3f5e57674bca8a"
     },
     {
-      "id": "resource-930ac0e5e313ccdba7dd22ac",
-      "title": "Compare what the reader found",
+      "id": "resource-12a587ec2c3d056db8205d9e",
+      "title": "Check the mismatch",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-proof-values-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-21-result.svg",
       "kind": "image",
-      "sha256": "70df80581c3745da608943d8f9edff2f686ed9cfdb2f474d91aa3870218b5ca6"
+      "sha256": "2bbfde978e165f995cd5ee83cfb4f36a4985e5c93105cd2d43ec83b637e6522a"
     },
     {
-      "id": "resource-658d9c95ee1bfeb7dd809df1",
-      "title": "What does an album hold?",
+      "id": "resource-9933dd9cd2ba1ca94686e043",
+      "title": "Compare the two allocations",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-independent-draft-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-22-trace.svg",
       "kind": "image",
-      "sha256": "32d2d7655fd84024e61f49910565214cd5d20d1205b18a2883979a2597966f16"
+      "sha256": "1ac202e98be7dab64281461ab287092763858d4db282998f9d3c81a608d49133"
     },
     {
-      "id": "resource-03cbb7999950d86f4f40b503",
-      "title": "Two independent blocks",
+      "id": "resource-df91ca68a3748ee19f3e74bb",
+      "title": "Read each first element",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-independent-draft-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-22-result.svg",
       "kind": "image",
-      "sha256": "d4b7e7c220730c0571e330f406a3d5c1b6ca882cb7d564f4e6085adb7403c67b"
+      "sha256": "5ede212cbe7ebdb1f29a578ccc10ff038492c9f16a6ae7c0302dcde3f692f200"
     },
     {
-      "id": "resource-4ee155b4e59d989a395c5821",
-      "title": "Look across both files",
+      "id": "resource-f0341e5ef850fdde35df47e1",
+      "title": "Follow the pair",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-two-arrivals-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-23-trace.svg",
       "kind": "image",
-      "sha256": "cd32d0a2af6da0150454c9ea09cb8ed0285ebdea8b5a0c7cde852c7f47fa13bb"
+      "sha256": "d2cf3dfc87eb94ab06a43def719e12112f43b5beb5d320a819dd035cc5de1338"
     },
     {
-      "id": "resource-c27cbf88d9ff7fcd8fbdbeba",
-      "title": "Either both pages or neither",
+      "id": "resource-2689c2918eb98f0512a76001",
+      "title": "Compare the two counts",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-two-arrivals-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-23-result.svg",
       "kind": "image",
-      "sha256": "613e4580b5fd7556ef056ce9f176d6897d37641e263a118d98aa455b05018b3e"
+      "sha256": "b554845cf422af91b9c716dcc7f06b5371ed1b362fa5ed4e7fb4cc89f3b2c19a"
     },
     {
-      "id": "resource-5284f28a8c19b77b20ef478c",
-      "title": "What will the visitor read?",
+      "id": "resource-0a61ce90d7d4a1956eff4e78",
+      "title": "Trace the seven scores",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-handover-guide-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-24-trace.svg",
       "kind": "image",
-      "sha256": "4563d19db9ed8f9b4654e908db12f6f74a60eb8f296712d80d4804267ecb3858"
+      "sha256": "b0eaa4f0f201c81af24a6a7567ad2313ff5c6c5188df82bfaf924e4a7c17d4e9"
     },
     {
-      "id": "resource-48d53a5417c59443f533a40a",
-      "title": "The guide for reception",
+      "id": "resource-fb29f3afcfdba4bda751c65b",
+      "title": "Check the calculation",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-handover-guide-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-24-result.svg",
       "kind": "image",
-      "sha256": "85735e7e1ad22e075eb58cf85dcbf87d531c69521efc87264ab8b3141a8e93f9"
+      "sha256": "b5d21325030c45e2bc1f16de0120f9f2b5bec124472c7f8271f820400032b751"
     },
     {
-      "id": "resource-65fddf3613a8450dc52e00b7",
-      "title": "album.h — Describe an owned list of checked photographs and the outcomes of adding a record.",
+      "id": "resource-d3882d20aa4793a0ec5711ca",
+      "title": "full-array.c — Distinguish a count of three from the last usable subscript of two.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/album.h",
+      "path": "content/labs/native/score-series/full-array.c",
       "kind": "example",
-      "sha256": "57ea8f163756e5939413173720fa0a1037d9bb7e68ce268de7c8fcd7367a9709"
+      "sha256": "a98cef6e61b0b62eb8528d8157cd9a4deba823e7f57cb594e625e4231746b8bb"
     },
     {
-      "id": "resource-6a55b6a7b16aa23f79962880",
-      "title": "album.c — Keep the old allocation on refusal and shift only occupied records when inserting a photograph.",
+      "id": "resource-d3acc991a3a7964b8b64d692",
+      "title": "last-element.c — Write one complete result in the last available array element.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/album.c",
+      "path": "content/labs/native/score-series/last-element.c",
       "kind": "example",
-      "sha256": "19331554d8e514d61b1eeb0d84d4b9b81b714378f7a0f68f0bffc0caeb6c334c"
+      "sha256": "6ce7e33b1ef234118ec664bf61f23e4affbe3a1310642ff5bb348de2c011ae32"
     },
     {
-      "id": "resource-5ea785f97bf844b8a6750ec2",
-      "title": "album-file.h — Define the results of reading a whole album and creating a separate CSV proof.",
+      "id": "resource-79d754f591df26a91dd3abee",
+      "title": "duplicate-first.c — Check an original position before reporting the remaining array space.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/album-file.h",
+      "path": "content/labs/native/score-series/duplicate-first.c",
       "kind": "example",
-      "sha256": "bcf01c48b0cd572d96167ee7b0a42461f968047d1a4c290fd6508738a1668aab"
+      "sha256": "1ae9ea20cc10267e074f006b609380483cb839dde62047e51993608942913311"
     },
     {
-      "id": "resource-48798e4cd44988f1a61ebb57",
-      "title": "album-file.c — Keep a partial import private, transfer its storage only on success and check the close of a newly written file.",
+      "id": "resource-cc4c4f4815bfc0576dd84db2",
+      "title": "score-pair.h — Declare the two fields and the checks shared by the growing array exercises.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/album-file.c",
+      "path": "content/labs/native/score-series/score-pair.h",
       "kind": "example",
-      "sha256": "bcf7980c9664c4a39dc3daec95e913e6e638dbd8b3d10f0aa8e4c08e2b17fd44"
+      "sha256": "f1b96492017201c9873600337235b90d5ea0e1bda5adbfaf594b86285fad9551"
     },
     {
-      "id": "resource-c1361cb9ee551a312ec783b1",
-      "title": "album-copy.h — Declare independent copy and grouped addition operations for validated albums.",
+      "id": "resource-0db20370506ceea19cf1e0a3",
+      "title": "score-pair.c — Parse two unsigned decimal fields into a temporary result before assigning it.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/album-copy.h",
+      "path": "content/labs/native/score-series/score-pair.c",
       "kind": "example",
-      "sha256": "1364b14b74d5b43c2729fab3818248a01732c14edba61e1a855342988803cf8e"
+      "sha256": "96a2d68fd34ad7cb6f3e1bb3217536775aee685543a34962b02aecc5369a48c0"
     },
     {
-      "id": "resource-0b69a41f26c8793982659077",
-      "title": "album-copy.c — Build an independent draft before accepting any of a group of new records.",
+      "id": "resource-0b35d22fc689932ef06940b6",
+      "title": "parse-next.c — Keep a previously checked score when the next input ends after the comma.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/album-copy.c",
+      "path": "content/labs/native/score-series/parse-next.c",
       "kind": "example",
-      "sha256": "33f9ef8ae28b2941f758aa9827cabfcbbdf27080ef3d4fadf6d717f9b4515594"
+      "sha256": "dd717388eb682f93c0c83773af8fcdf1038b764f9b551c8ac3b1be3f897b89f1"
     },
     {
-      "id": "resource-5c131aca8c6c901ae32873ce",
-      "title": "five-views.csv — A five-picture guide with the side ramp immediately before the lift.",
+      "id": "resource-b5869b9dbc6998ee6f60db5e",
+      "title": "pending-result.c — Keep a proposed score outside the full array until a write is possible.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/five-views.csv",
+      "path": "content/labs/native/score-series/pending-result.c",
       "kind": "example",
-      "sha256": "4dbfdfff9c1a20c794cf1ace66721a6218047fd40c10c9dc3f6b0c8e87848ffb"
+      "sha256": "4da65c0d3f1c4e45238934b843e66b2c1202fa5b2d128bc68673d8c472d8222b"
     },
     {
-      "id": "resource-88a2e9f16a1e32f9131153d9",
-      "title": "repeat-last.csv — Exercise a repeated ID after the sheet would already have been full.",
+      "id": "resource-c9825d68eca62e616e3e79a3",
+      "title": "copy-to-four.c — Copy three complete records before calculating a new four-score mean.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/repeat-last.csv",
+      "path": "content/labs/native/score-series/copy-to-four.c",
       "kind": "example",
-      "sha256": "4ca230bfef74dcf661bf7ed19c46c178d5b785e61f447b609b4ee2d69cbec250"
+      "sha256": "a9998a460cfad7a3b08a71e573388013346a364a2fa32da5579764fde4a44065"
     },
     {
-      "id": "resource-94b88ea4f346728d7089698c",
-      "title": "extra-views.csv — Two extra views with a comma and two literal quotation marks in the titles.",
+      "id": "resource-d5d41a693de01956484cac25",
+      "title": "allocate-four.c — Allocate four result objects and release the storage after its last use.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/extra-views.csv",
+      "path": "content/labs/native/score-series/allocate-four.c",
       "kind": "example",
-      "sha256": "ad1f1f0477f1d36c540c8dc55a4be390b926ab9763d1a0855226841109f48000"
+      "sha256": "a5d07d6665de680a20893324a0affec8adc7c68ca37bbda58eeb35af0ce0b5c1"
     },
     {
-      "id": "resource-cdf6be267e34a587410e1ac6",
-      "title": "repeat-extra.csv — Check whether the first addition survives when the second repeats a number in the original guide.",
+      "id": "resource-4ea12d458cc2c73b5233d6b7",
+      "title": "result-bytes.c — Check the size limit by division before multiplying the number of records.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/repeat-extra.csv",
+      "path": "content/labs/native/score-series/result-bytes.c",
       "kind": "example",
-      "sha256": "6e5e6ded1e3f7271772514c4021403248041f80c205b62552e5af7c7670becb4"
+      "sha256": "716fb63425d8f868c322b07969913c51d3c2f42d697b725a7e502925f37d2ea3"
     },
     {
-      "id": "resource-4105ff3cb0d81d794d9ca89b",
-      "title": "four-places.c — Read the count and capacity of a four-place array before deciding whether another record fits.",
+      "id": "resource-416b51532adabe5062f98756",
+      "title": "resize-three.c — Use a temporary pointer so a failed growth request leaves the original accessible.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/four-places.c",
+      "path": "content/labs/native/score-series/resize-three.c",
       "kind": "example",
-      "sha256": "fd2b76b436f255b2fa0ede5eb72649d8c1a1f8d0d87beebff750629adba24870"
+      "sha256": "82c3143e3b9a778a612542239338519529b028ad636c6c126e5bf2c07e2e7bc3"
     },
     {
-      "id": "resource-7027ee332d2a4bf91a6a7867",
-      "title": "last-place.c — Append one checked record and increase the count only after storing it.",
+      "id": "resource-6776ecdbfcbe17d1248bab44",
+      "title": "capacity-plan.c — Plan room for another result without requesting storage.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/last-place.c",
+      "path": "content/labs/native/score-series/capacity-plan.c",
       "kind": "example",
-      "sha256": "eb4df3bf14d73172fb333577cf0247f569b973bfac22acb4f81986592458f33e"
+      "sha256": "ed64472ee34f69b9170b27e3e01e9c633657c8e9910db337e786d4dfe2d44c7e"
     },
     {
-      "id": "resource-751e0483e9621f461f108611",
-      "title": "same-number.c — Explain why a repeated ID deserves a different reply from a new picture on a full sheet.",
+      "id": "resource-de7520b829e05025895d1455",
+      "title": "result-list.h — Describe an owning list and its permitted changes without exposing stale element pointers.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/same-number.c",
+      "path": "content/labs/native/score-series/result-list.h",
       "kind": "example",
-      "sha256": "7bc4f4c087c148990dda49fa3c1beb62e36077159d3e0b003972021a7bac6dfb"
+      "sha256": "26be1b8cb5debdffe095cfa829b4e9d2e8c5056822356b30b3ae67e0f0a4feeb"
     },
     {
-      "id": "resource-a9ee1b2c808d51dceb3e0894",
-      "title": "accept-photo.c — Parse a line into a temporary record before committing it to a free slot.",
+      "id": "resource-5a35c3ed064870866accf0c3",
+      "title": "result-list.c — Keep count, capacity and ownership consistent when reserving or inserting records.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/accept-photo.c",
+      "path": "content/labs/native/score-series/result-list.c",
       "kind": "example",
-      "sha256": "da557bf5c9fdab7da997b4098f04edcdd840a7689fd953bee9a28598841709db"
+      "sha256": "d8eb175c2d3f4d98df094b8aa95261994897d7684a5ac823bbc12758b3c0c4d1"
     },
     {
-      "id": "resource-96658b1bdb439b1a0b029b33",
-      "title": "loose-print.c — Use a separate pending record when an approved sheet has no spare slot.",
+      "id": "resource-08f91f1afd0bbae88a4ef73d",
+      "title": "reserve-results.c — Inspect an empty list after a successful reservation.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/loose-print.c",
+      "path": "content/labs/native/score-series/reserve-results.c",
       "kind": "example",
-      "sha256": "bb0400a0445cdbe2cf9faf018e3e8e224dfaafad9e9bd0b11815b843ed7081e5"
+      "sha256": "07eb5d3f85c8135e02a68514ae66f6c33f7b0027817331161744e132092eaeca"
     },
     {
-      "id": "resource-3768d5fb2955cae227ca1802",
-      "title": "larger-proof.c — Copy a full sheet into a second fixed array with a single spare place and append the waiting photograph.",
+      "id": "resource-ed2682464a8e41f96f71ab1c",
+      "title": "sample-list.h — Let each exercise start with the same independently owned score list.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/larger-proof.c",
+      "path": "content/labs/native/score-series/sample-list.h",
       "kind": "example",
-      "sha256": "543a86b36cecbf914f41bff32b4d436eea2a78a146089cec9a5ff15f72ee31b6"
+      "sha256": "3a2e9f818faf1c3cf2cd07f6803691c9c274593a3233feca9dc6ed3f016eeab6"
     },
     {
-      "id": "resource-f34c7ae36617684092602277",
-      "title": "request-space.c — Allocate a new block for the records actually read and one extra picture, then release it.",
+      "id": "resource-8d8860add50e59828b9ad90e",
+      "title": "sample-list.c — Recreate the ordered scores and the boundary values needed by the exercises.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/request-space.c",
+      "path": "content/labs/native/score-series/sample-list.c",
       "kind": "example",
-      "sha256": "cb9a2909bd86c3596e17882899a830421b752c0b4eea8cd5e0bff75a0bbeaabe"
+      "sha256": "5f5c4af178501a115c3c8415129c3c07d6f182d436c75944f6faab54d9fa8d99"
     },
     {
-      "id": "resource-471b35bd24603c98580305c4",
-      "title": "measure-room.c — Separate a pointer’s size from the size of a record and check a byte calculation without allocating memory.",
+      "id": "resource-2697b5a8652e2c26ce7ccc65",
+      "title": "append-result.c — Add a zero score to four occupied elements and report the new capacity.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/measure-room.c",
+      "path": "content/labs/native/score-series/append-result.c",
       "kind": "example",
-      "sha256": "fb9e60302ff850a22a218f064dac8b812f6333a192385451b9e29629e3e961ba"
+      "sha256": "b4bfedbdf3ee20b6f1c8ae5d3a327821669d6f3542d77c5e810ca08cbb88aa2f"
     },
     {
-      "id": "resource-8fb10989586b4c914c2586fb",
-      "title": "resize-copy.c — Grow a separately allocated copy through a temporary pointer and preserve its original records.",
+      "id": "resource-4f7e48a6bcca83ba43f6457b",
+      "title": "open-gap.c — Insert a score between two existing records without losing the following rows.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/resize-copy.c",
+      "path": "content/labs/native/score-series/open-gap.c",
       "kind": "example",
-      "sha256": "c58a272cbc0e106c13e467ad0993979f7f16c223b724942049572a011e512221"
+      "sha256": "56cbebd1a4d9b995f29158c59b2ed3969455a8d681141a6cc1f8377fa8e895ee"
     },
     {
-      "id": "resource-350469df640f3c98203580c1",
-      "title": "plan-space.c — Trace the capacity change when a new record arrives at a full array.",
+      "id": "resource-9e8e26a8022e2dc2d5266e2a",
+      "title": "locate-again.c — Find a selected position again after a resize and a shift.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/plan-space.c",
+      "path": "content/labs/native/score-series/locate-again.c",
       "kind": "example",
-      "sha256": "3be3cae791ec035ed4cc4c0a847b89e96ae5bad7438bb105c5ba6cb57a020c81"
+      "sha256": "f95d65dc0134c8bc3c5647cbb217b38212f7bf7d917824ba0add84ac42268da3"
     },
     {
-      "id": "resource-b713fffced8611536322b65c",
-      "title": "reserve-only.c — Initialise an empty album, request storage and release the allocation without reading unfilled slots.",
+      "id": "resource-8111ebf8895f6f03cc46633e",
+      "title": "refuse-reserve.c — Exercise the list limit before the allocator is called.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/reserve-only.c",
+      "path": "content/labs/native/score-series/refuse-reserve.c",
       "kind": "example",
-      "sha256": "eead9dc4af5eac0362daf73420bbb43cf9ff397213baf3c17f3a9c5d9e4ad2ac"
+      "sha256": "e036a9318f75c594440f7716b18d6e710fb903fe8483b4e214dfddbd1f18168f"
     },
     {
-      "id": "resource-b21c328413af40b8f508f9cd",
-      "title": "add-fifth.c — Append the four original records and the waiting photograph to a growing album.",
+      "id": "resource-3a9142acd08ce55e93ba8153",
+      "title": "check-refusal.c — Compare the storage and every field after a refused capacity request.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/add-fifth.c",
+      "path": "content/labs/native/score-series/check-refusal.c",
       "kind": "example",
-      "sha256": "91ff513edcb2fcb1f06fcbdf6fdc4c5ae334063120d21ec56a9478fd83c6d229"
+      "sha256": "4a8c08f7810483e35d8ac0a241dbba2821cfc6038df66f0075a9cf4a91128811"
     },
     {
-      "id": "resource-a387313ab8bbe355a021c08b",
-      "title": "insert-before.c — Insert at an occupied index by shifting the following records one place to the right.",
+      "id": "resource-c0383b7351b0048422d15aba",
+      "title": "type-extra.c — Read one proposed row from the keyboard before trying to insert it.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/insert-before.c",
+      "path": "content/labs/native/score-series/type-extra.c",
       "kind": "example",
-      "sha256": "514a1c2f055c72946a2f1f656d513cf8b3c9c6f0a850489156dafaa5f4c468f3"
+      "sha256": "bbed217e97e89ef64925284f1c20db1c4c0baf0e0be43fc64122d724b65c6ff9"
     },
     {
-      "id": "resource-986f5c06226dde4f7e007890",
-      "title": "borrow-again.c — Save a picture number and repeat the lookup after an operation that may move the storage.",
+      "id": "resource-6472da0021cc8826af36be38",
+      "title": "list-file.h — Read, compare and save a variable number of score records.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/borrow-again.c",
+      "path": "content/labs/native/score-series/list-file.h",
       "kind": "example",
-      "sha256": "b501b2dc69e6f236a9de98491242be7031523a7327d06293ad56f532bdaa3ca4"
+      "sha256": "63cc27b4abd28a667c70de1a407c1118726babbac3bbda16539170809966ce66"
     },
     {
-      "id": "resource-448dd7f85d32d36cabfe7222",
-      "title": "refuse-space.c — Use the catalogue limit to exercise a refusal while retaining four pictures.",
+      "id": "resource-38d97d952e5d2cc9ca46017a",
+      "title": "list-file.c — Replace a table only after reading all records and check new output after closing it.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/refuse-space.c",
+      "path": "content/labs/native/score-series/list-file.c",
       "kind": "example",
-      "sha256": "82d588b1916a4e46e12e2445f107908ab58550d6050f340e0b4685b73d2d5445"
+      "sha256": "92edef2347c9bb999e35b7569de906540580ab2f2862f8c4cecded69e9b4d6d2"
     },
     {
-      "id": "resource-da5fefd314ef06de3ce5da89",
-      "title": "unchanged-book.c — Compare fields, order, count and capacity after three refused requests.",
+      "id": "resource-f5a0f8e847e1276c1c733f9f",
+      "title": "read-five.c — Count records loaded from the five-score file separately from its header.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/unchanged-book.c",
+      "path": "content/labs/native/score-series/read-five.c",
       "kind": "example",
-      "sha256": "8ad17d1d4f9bd328c284e287324962057d96a2dec3b9bf8dde8e8216a1080736"
+      "sha256": "bd90fad0a7fe5a788a1bb2bacb0d1e5659c9442ae5ce7781dd1e5b33f20ffe55"
     },
     {
-      "id": "resource-cd270ada860542f3214e74be",
-      "title": "ask-photo.c — Read one complete request, reject invalid input and show exactly what was added.",
+      "id": "resource-dbd118c82633babbdf2cbe53",
+      "title": "preserve-open.c — Reject an invalid final score without replacing the open results.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/ask-photo.c",
+      "path": "content/labs/native/score-series/preserve-open.c",
       "kind": "example",
-      "sha256": "3c8a818868e4bdc252871c34eff7667115cd0911a336d0cd3aef4990372864b8"
+      "sha256": "51ecc1044017b8a55dc21ebc2f51c4feecfc1465b226b91d1272f8fa5dbcfd3e"
     },
     {
-      "id": "resource-5695f6623195d24c4a214e9c",
-      "title": "read-five.c — Load a five-row file into a new album and distinguish a data row from its file line number.",
+      "id": "resource-54f5bada7d553f9888da9412",
+      "title": "save-six.c — Append a sixth result in memory and save to an unused file name.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/read-five.c",
+      "path": "content/labs/native/score-series/save-six.c",
       "kind": "example",
-      "sha256": "efbd67f6ee44d4b58b2f9d36058e2613066b52a96dcf9d49f615d8412aa37c03"
+      "sha256": "3ae7a606b8558d63c4d56c6fddc8328f670316a4b7b99b5dd8932004ae746d4b"
     },
     {
-      "id": "resource-2d3eeb7f08ade5120d31b7b3",
-      "title": "keep-open.c — Load a replacement into a temporary album and preserve the displayed records if any row fails.",
+      "id": "resource-a4f49852c15ccbdc3218fc9b",
+      "title": "compare-six.c — Compare two files in row order and detect a single changed score.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/keep-open.c",
+      "path": "content/labs/native/score-series/compare-six.c",
       "kind": "example",
-      "sha256": "f6ce0d67adb70e6bf2fc64ea7a3f4fa8605c690542fde058ed78bfbe05934309"
+      "sha256": "8ee5b1313e03658af9014cd3011c50cff4d5d9f847c84de5373cac01702b362a"
     },
     {
-      "id": "resource-314d7b9cf167fa878979ad03",
-      "title": "save-six.c — Add a sixth picture and write a new CSV file using the existing quoted-field writer.",
+      "id": "resource-aa1cd59183f7770f266ecd7d",
+      "title": "list-copy.h — Prepare independent results and apply two additions together.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/save-six.c",
+      "path": "content/labs/native/score-series/list-copy.h",
       "kind": "example",
-      "sha256": "d90e8b4cdaccef140687f2a4be160e699e6e60c6697c79df61dd9a6e8e6df76a"
+      "sha256": "8db580f006e8c0ab42353a85ba5fdc4b697deb75a4ed41a326ac8e653686d7c2"
     },
     {
-      "id": "resource-81633dcb8632a618628189a1",
-      "title": "proof-values.c — Compare parsed IDs, captions and order independently of the way the CSV was written.",
+      "id": "resource-64924c3afe4f7b49b2c6a306",
+      "title": "list-copy.c — Avoid shared ownership of a heap array and commit a pair of rows only after both fit.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/proof-values.c",
+      "path": "content/labs/native/score-series/list-copy.c",
       "kind": "example",
-      "sha256": "4e303d46389c4f6b2ba2637eda6b5214f5fe5b8a0573a4ec3423de28823cb05d"
+      "sha256": "7b8d091e85a0dc2ea172f6d868b9c02007c875ef94e652d9a3636b2b9116bb50"
     },
     {
-      "id": "resource-ce615b4768fefda5dcb30f46",
-      "title": "independent-draft.c — Build an independent draft and show that editing its first caption cannot change the original.",
+      "id": "resource-7dfcff6b0cad2dc5619e8e1f",
+      "title": "independent-results.c — Change a score in a second allocation and inspect the original.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/independent-draft.c",
+      "path": "content/labs/native/score-series/independent-results.c",
       "kind": "example",
-      "sha256": "011eef508f0007caa2c708e1c5b03ef1386a7bbfb69fa66dba43bc5d040a7b4c"
+      "sha256": "55d2bab499107d79c6740e5100a790728b5644da3d500f382060bdcf2acfc640"
     },
     {
-      "id": "resource-fe99b6a1c40dea6a45d31bc2",
-      "title": "two-arrivals.c — Reject a whole submission if one new number conflicts with the open guide.",
+      "id": "resource-01748b971c55aa0ab284c0ae",
+      "title": "two-results.c — Keep five results if the second of two proposed additions repeats a position.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/two-arrivals.c",
+      "path": "content/labs/native/score-series/two-results.c",
       "kind": "example",
-      "sha256": "250c585f1d8454a2261e80060b28459d7fc1e76b45f9acb03272fae241e83bdd"
+      "sha256": "d96a58233c87c5337522fab73ce83bdf5828e85361303074af19420b5c889930"
     },
     {
-      "id": "resource-b04e46886cb6c108572dd135",
-      "title": "handover-guide.c — Combine two lists, create a separate CSV and reopen it to check the order, numbers and captions.",
+      "id": "resource-763b478ab9e5599908cb3aad",
+      "title": "seven-mean.c — Recalculate the mean from the updated count and verify a separately saved table.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/handover-guide.c",
+      "path": "content/labs/native/score-series/seven-mean.c",
       "kind": "example",
-      "sha256": "e717c30331c3ecfa8b06e4390c2bef716f7f2ebd73089f07b6d754e265e30432"
+      "sha256": "5befdc367985dc4560fc9c36416a3e7f23e2e9cb380f4632336fd6e7cdccb152"
     },
     {
-      "id": "resource-da50e153aac459d411d84628",
-      "title": "record.h — Picture record reader",
+      "id": "resource-25ca44c7c4e4347bd8979702",
+      "title": "shorter-results.c — Leave the last element outside the active range while retaining the allocation.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/record.h",
+      "path": "content/labs/native/score-series/shorter-results.c",
       "kind": "example",
-      "sha256": "58ae72c8847130d38b59ef21a677dd69131884c46243fdf32cd6b1df3f96a8fb"
+      "sha256": "04d9fe8674c37c83165cc97f1ad11d2a9d6a20428f5e9f79db997246f17f7281"
     },
     {
-      "id": "resource-7212ac9e589f1829ef4b3785",
-      "title": "record.c — Picture record reader",
+      "id": "resource-01699d926f2e2209de72502d",
+      "title": "list-remove.h — Return the removed record to the caller so it can be restored.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/record.c",
+      "path": "content/labs/native/score-series/list-remove.h",
       "kind": "example",
-      "sha256": "4cad8baeba3618c24614b2ca466939333f7afdf7d0a3c867941e4a098b4daa4f"
+      "sha256": "afacc138fc1cb7b9a8f21c608a0d9a82260cd4fa64bee6983067d7844861db0c"
     },
     {
-      "id": "resource-9735461105580c9e7c1b53ad",
-      "title": "row.h — Picture record reader",
+      "id": "resource-664c19ca75a877337ec28290",
+      "title": "list-remove.c — Close a gap using an overlapping move of the records that follow it.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/row.h",
+      "path": "content/labs/native/score-series/list-remove.c",
       "kind": "example",
-      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
+      "sha256": "39f8c6a168197fbc09af9acdbbbd174d1c62261fc0e6c9074cdffc370dab63ab"
     },
     {
-      "id": "resource-36235d0a672f6d9d019d0f7a",
-      "title": "row.c — Picture record reader",
+      "id": "resource-519ab04e26e4219b1042fc92",
+      "title": "close-result-gap.c — Move the remaining rows left after taking out the middle element.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/row.c",
+      "path": "content/labs/native/score-series/close-result-gap.c",
       "kind": "example",
-      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
+      "sha256": "f09b8e1ad6dd356e33015b82b1d1192a3c7a57a7c4f7b4f8a12ebe836a73fcd8"
     },
     {
-      "id": "resource-9e2874a9b62719b0e596c70c",
-      "title": "sheet.h — Picture record reader",
+      "id": "resource-672a5045b0b39879a4ae840f",
+      "title": "take-position.c — Search for a position before removing its current row.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/sheet.h",
+      "path": "content/labs/native/score-series/take-position.c",
       "kind": "example",
-      "sha256": "73a99f63bc8c344dd93cb6c7c24e909f4f45c07704d81036b619775d2e10b201"
+      "sha256": "8786e2278ced144117e1ae191e74225289316cc76769fcfbac31b91861879fee"
     },
     {
-      "id": "resource-c1694ba0656be3d69181a821",
-      "title": "sheet.c — Picture record reader",
+      "id": "resource-1fd64b614202f2ff3e726f0f",
+      "title": "reuse-element.c — Show how a new record can reuse space without another allocation.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/sheet.c",
+      "path": "content/labs/native/score-series/reuse-element.c",
       "kind": "example",
-      "sha256": "38644bbf807f19c84d9a619c4010211268a1db4b10f7a91e0ad0fbb16fae3fde"
+      "sha256": "150980a278b1298298aca84791dbadba45a88f2b9b9a039e58c70a90bf652c97"
     },
     {
-      "id": "resource-6eb73527e5b4df9cf49da6da",
-      "title": "csv-picture.h — Picture record reader",
+      "id": "resource-5ecb33c1923973b7ef0302c8",
+      "title": "restore-result.c — Restore a removed value at its saved index and compare the entire list.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/csv-picture.h",
+      "path": "content/labs/native/score-series/restore-result.c",
       "kind": "example",
-      "sha256": "18ab0fa0fd7bcc5db19d05d2c8eef5ed8eba3c8577afdeabb901e82638446d4e"
+      "sha256": "eca217a7cd7deefc2a5486f772e5edfb5ef5c6aa84a1c381b0f3db805e28f996"
     },
     {
-      "id": "resource-495cc51087c8af0e25877243",
-      "title": "csv-picture.c — Picture record reader",
+      "id": "resource-9f22362a14e7e409433797fe",
+      "title": "remove-cases.c — Check removal at every index and rejection at the end and in an empty list.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/csv-picture.c",
+      "path": "content/labs/native/score-series/remove-cases.c",
       "kind": "example",
-      "sha256": "a53f1989c57b69f1d60f1d38fbfaa80b0edc450e809952f04e7f8ac4518e16a4"
+      "sha256": "00fd85e188f61ce1e379d13325544e93962112ed589be720a7114c7b3402ac91"
     },
     {
-      "id": "resource-af12b17b32f6d909f07cdb5d",
-      "title": "csv-sheet.h — Picture record reader",
+      "id": "resource-3973846ae126e188a2a7f258",
+      "title": "compare-calls.c — Interpret only the sign of a C string comparison.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/csv-sheet.h",
+      "path": "content/labs/native/score-series/compare-calls.c",
       "kind": "example",
-      "sha256": "874d94444a3eb6443cd93426d87d4663f01af62f3fd260806e3d58a0cddf7bc6"
+      "sha256": "0f862cc375bf9e0eee0a41d3d4f6718c50779ae27da3b3cf8b5d0ad7bb53f39e"
     },
     {
-      "id": "resource-2c1c3cdb2f21ed284d9da075",
-      "title": "csv-sheet.c — Picture record reader",
+      "id": "resource-22fa959b173ee15fb93d316d",
+      "title": "call-index.h — Keep a function name together with its occurrence in the average program.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/csv-sheet.c",
+      "path": "content/labs/native/score-series/call-index.h",
       "kind": "example",
-      "sha256": "9cd22840fae12363076c9c1bd5a782b066179088207e3fc3c2a2427720de6545"
+      "sha256": "8a31bea096e6de913b20b4f989819224458df672f516df4cd04989f47c01a99c"
     },
     {
-      "id": "resource-e9757593b01bf9e6c00ba938",
-      "title": "exhibit.csv — Original photograph list",
+      "id": "resource-751776d09ff03479d18494c3",
+      "title": "call-index.c — Build a separate name index and break equal-name ties by call number.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/exhibit.csv",
+      "path": "content/labs/native/score-series/call-index.c",
       "kind": "example",
-      "sha256": "eec84b439d1d80fc36aec3c429f67f3b45ae8128bc49cd2c2c1447ebc0826710"
+      "sha256": "153a138b82d9536418c59999b2a1bdc7b538827584bff8da6c7ec216271746d7"
     },
     {
-      "id": "resource-822e7d3198985cfaeefbc6bb",
-      "title": "walk.csv — Original photograph list",
+      "id": "resource-f7c43b80e6c7ab307ffb7eb0",
+      "title": "call-order.c — Number the calls in the three-input average example before sorting.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/walk.csv",
+      "path": "content/labs/native/score-series/call-order.c",
       "kind": "example",
-      "sha256": "b817e9930201150ed89179241b20dff4215c1b9d1e4894128e1ee38554905551"
+      "sha256": "9770eefb4bd59c21340f5869d1511b6d8880aadd6ac58fb7dfb58aa73538ddad"
     },
     {
       "id": "resource-a13b48f958e15d09fa4e5367",
-      "title": "Make room for the ramp on the back page",
+      "title": "Check the results after removing an element",
       "topic": "computer-to-c-growing",
       "path": "content/simple-steps/reuse-a-place.md",
       "kind": "guide",
-      "sha256": "7eaa60fa33f45f4558d8f696d548502ed39f192f21331d1ff1c3494c07721f7f"
+      "sha256": "a3f2a4b189856be0ca7725762cf44f64b25c58ca5eb49fb0d7fcca583cc5c926"
     },
     {
       "id": "resource-c737456724f96eb15c464e9b",
-      "title": "Office conversation 225 — If the count changes, where does the last picture go?",
+      "title": "Does a shorter list immediately use less storage?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/225-shorter-list.md",
       "kind": "guide",
-      "sha256": "d62274b1a1ebe4c5c85537f865fdd1ae30cb6bfba5d06a33e58f18bf2b337a0f"
+      "sha256": "1315cbe25074a874150741e1ddcd54e7fa4aed7ad42423870af5f89c47cc52b1"
     },
     {
       "id": "resource-f338d7a7d70670432a1cab26",
-      "title": "Office conversation 226 — Why did the lift disappear instead of the loading bay?",
+      "title": "Which records have to move when I take out the middle one?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/226-close-gap.md",
       "kind": "guide",
-      "sha256": "8e58a43891f63666d2ec767aa2c20fe9d8df65b90901376864adce198222383f"
+      "sha256": "1fdfcc1214952974073a0091f574d0738a53a5cf1d9a6537bdb82f123902c85e"
     },
     {
       "id": "resource-2d00db6a3108742b2df1aaa1",
-      "title": "Office conversation 227 — Which door did you mean?",
+      "title": "Is position one always the first element?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/227-select-picture.md",
       "kind": "guide",
-      "sha256": "e7c5827536cb14fb5e8acf44a315c9e40fc9e936dbeb5d0ede7e31b3cf2ab3ac"
+      "sha256": "da9887b25a941c0969b31e8b62f7359a48630fa36c33c372f65f47b3251af778"
     },
     {
       "id": "resource-5f5de8773b68b80675bc0e58",
-      "title": "Office conversation 228 — Why has the ramp gone at the back?",
+      "title": "Do we need another allocation to replace one record?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/228-space-for-ramp.md",
       "kind": "guide",
-      "sha256": "be6e3e804e7bceef9f51a5620035a2301cc28209cc092337b607205a6cac11e1"
+      "sha256": "e65f0d7923d46fd9fea4234f37eb34790796798bb3ffd004efff9c5e2ace7607"
     },
     {
       "id": "resource-0a33ef0318cd6a512728304c",
-      "title": "Office conversation 229 — How did you know where to put it back?",
+      "title": "Is putting the score back enough to undo the change?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/229-put-it-back.md",
       "kind": "guide",
-      "sha256": "e55f16fa7640e312d375a9327f0291be0369e4cb3dab43f83c03f43468ba06bc"
+      "sha256": "31a1bfc12a00b544304ee9ee5b99ac51c7e27a05909206c7d665dcd7c92ec2dd"
     },
     {
       "id": "resource-b8f81a149b324ec943868fe3",
-      "title": "Office conversation 230 — Can a wrong guide have the right page count?",
+      "title": "Why are there seven checks for five records?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/230-check-positions.md",
       "kind": "guide",
-      "sha256": "58796d9473a7f15fa3279ebf4852225ca5bee39abf0fb323451123e406da954d"
+      "sha256": "8a8250d902f85b2d955fcc8addcb5e6100da362c04a8ec905ed8310d8a450e7c"
     },
     {
-      "id": "resource-e68757dc9ce465e3c5ec4226",
-      "title": "The original stays open",
+      "id": "resource-5e2996d957496bf883cf305d",
+      "title": "Read the active range",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-shorter-list-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-27-trace.svg",
       "kind": "image",
-      "sha256": "e3d55a43d07fbe9787eb2def1b56827ae936608e2c50f0075f57325cf7f2c7f5"
+      "sha256": "47f41a6bc059f22c1a5cb352d98d0ed4d5ceb59baff3106f93837e0e15a70bd6"
     },
     {
-      "id": "resource-6d47435b88eadd74d9e52298",
-      "title": "Three pictures, four places",
+      "id": "resource-39389cc0663b9fa318c19bf1",
+      "title": "Check the shorter list",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-shorter-list-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-27-result.svg",
       "kind": "image",
-      "sha256": "a4f78d23f6efce01722f53e529755a2e1f095214aa9d477108020a0d5cf50710"
+      "sha256": "db75208ad63124a2975f00abc2d8a610c9e348cef160710a14dbaaf46e807003"
     },
     {
-      "id": "resource-df1f5bf906c2e0f73e8df264",
-      "title": "Keep the lift",
+      "id": "resource-6a59278cd06e96bd3ad98033",
+      "title": "Count the rows to move",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-close-gap-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-28-trace.svg",
       "kind": "image",
-      "sha256": "d94ab338c52f8901059c95a81e1d93ea65793978d055d623ee12021cb2ae006c"
+      "sha256": "9d0eb57f1d0c61de1be3250a086a2e6c8b150c944051cca0768f08fafe4754ad"
     },
     {
-      "id": "resource-040e4d254f4dce229c904335",
-      "title": "Move towards the front",
+      "id": "resource-bbb20d04ade428f27c0f676c",
+      "title": "Inspect the saved row",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-close-gap-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-28-result.svg",
       "kind": "image",
-      "sha256": "e22facf1bb4b7c12dd09c97194dc01cbaf1c2b70688223aadb9e9d84eca0dfee"
+      "sha256": "d532905c4d5f946f17b57cae0d0efeebaa118369677a84e3f736c3a7c12d6ccc"
     },
     {
-      "id": "resource-c159c6eee310293a1da8a0d7",
-      "title": "Which entrance?",
+      "id": "resource-8e6b29937ab2f1f257187734",
+      "title": "Find the position field",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-select-picture-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-29-trace.svg",
       "kind": "image",
-      "sha256": "f9de9337e5d3fb36e52a5031d3a78bc24882e793910580d47f8c89684b864eed"
+      "sha256": "d5f3415f8ebab976a204da2ad6b86692ed0358fc1245286170f21594d47147cc"
     },
     {
-      "id": "resource-15ef6c268cdf13b1047e88f3",
-      "title": "Move three records together",
+      "id": "resource-b6c639319d66334652e559d6",
+      "title": "Check the count after removal",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-select-picture-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-29-result.svg",
       "kind": "image",
-      "sha256": "df9c07b5f9176a7bbd602109ad970661065d2cf0a4fdec705d213de71ea7a2ec"
+      "sha256": "7588781d8b5a2b4c9d61d63fe6cebd844009c4f30e8f2fa5994a963515ca689d"
     },
     {
-      "id": "resource-055e8514c2979fc0acc386fc",
-      "title": "A new back page",
+      "id": "resource-064838d0a11e2ef59a2b2344",
+      "title": "Reuse the last free element",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-space-for-ramp-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-30-trace.svg",
       "kind": "image",
-      "sha256": "462f3c64eedd383ce00fd00aaff317b9f7413179f206dd36c61d2ba30fa01996"
+      "sha256": "f7ed22cc0f0bf67f1116de22ce1bca091a4fb153ae7e95cfc18d3f128aebbccd"
     },
     {
-      "id": "resource-17bf75b6e75f21754689e6fe",
-      "title": "Check the printed order",
+      "id": "resource-f7fc82281905cf6a39ad76e5",
+      "title": "Read both measurements",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-space-for-ramp-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-30-result.svg",
       "kind": "image",
-      "sha256": "0abf540e75e85d7c93688d97e070be1ef8003b6a3fc961899cd851c80e82b037"
+      "sha256": "ec291c4cde3062ae7ab739b270ca2e7adc03cbc8b1d394e8f8b7735480f3a16d"
     },
     {
-      "id": "resource-c06cc4a464add3cfc2200726",
-      "title": "Before you put it back",
+      "id": "resource-5447254337bdd616f27ea808",
+      "title": "Compare two ways to put it back",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-put-it-back-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-31-trace.svg",
       "kind": "image",
-      "sha256": "a280e20d7d04447370cfca573464cc3ba34c3ee8ba388894202c4dc014d55063"
+      "sha256": "e377aef2b2da662d3f8177e1a0f49d9ff36fbdad122ef4c3b6d3bfc9a243cb17"
     },
     {
-      "id": "resource-b1f255420c88e00ebe13975c",
-      "title": "Start at the free end",
+      "id": "resource-6f24741d9d83b05ed43e8f41",
+      "title": "Check the original order",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-put-it-back-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-31-result.svg",
       "kind": "image",
-      "sha256": "e776828c44e0ea6d27f42c84364e733f91c391af3becb2f5926e894e023a9b24"
+      "sha256": "615bf69136d17b85a06981a0adbcec2641c4b5a476d109fe549cf7e411996dbc"
     },
     {
-      "id": "resource-72ad1c8659810ced3a9e943f",
-      "title": "Predict the remaining IDs",
+      "id": "resource-7d2a0cc9632024ddd131d237",
+      "title": "Count the cases",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-check-positions-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-32-trace.svg",
       "kind": "image",
-      "sha256": "640aa8acc26c7ed04670a41bde52d763c5aecb6bf8ff9deb0c44966876beb981"
+      "sha256": "2ed63a7b405ddb3686d834aab3c6cffb9cbcfa6486f94d462872b22a1c038544"
     },
     {
-      "id": "resource-2551dde3f782ae4c2119464a",
-      "title": "When the count reaches zero",
+      "id": "resource-3fcb752405d30e596850d622",
+      "title": "Try a deliberately wrong count",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-check-positions-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-32-result.svg",
       "kind": "image",
-      "sha256": "5acf15397244a71ea5bd9ca4893820e843225568f244c2b254e1321a2ea8b789"
+      "sha256": "75735a8e15bd75b3c8804f48a0a135c289e20675aa56b60ea8021b0a4ab6164b"
     },
     {
-      "id": "resource-be08bc23d11d84d0066a2bf2",
-      "title": "short-proof.h — Describe how to keep one picture and its former position for an immediate undo.",
+      "id": "resource-adce7474368fc0649be8f75b",
+      "title": "insert-call.c — Insert each function name into the sorted part of a second array.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/short-proof.h",
+      "path": "content/labs/native/score-series/insert-call.c",
       "kind": "example",
-      "sha256": "0294649104df404c0931a97d49153d161a37a0ce918e659fd6b8c657675f2e84"
+      "sha256": "d97cac632932c128c541fa9cb0d18d52cd79e313279ebc9a27878e5ff903a19c"
     },
     {
-      "id": "resource-b48f66637e9d31ef76b684e5",
-      "title": "short-proof.c — Close a gap in the active part of a picture sheet without changing the order of later pages.",
+      "id": "resource-a680775e59e78fbc0c2123b5",
+      "title": "order-equal.c — Use a second comparison to give equal names a predictable order.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/short-proof.c",
+      "path": "content/labs/native/score-series/order-equal.c",
       "kind": "example",
-      "sha256": "3a086269825601d2e64acd48760595d8e3d4efe307453131e0d3138b6aa1a59a"
+      "sha256": "bff03b53172e32e7e584b24c06401907e0d13f02c0df1140b8b9ef085b108111"
     },
     {
-      "id": "resource-111fa8e13b37e04935dfaa46",
-      "title": "shorter-list.c — Shorten a temporary list by one record and compare its count with the unchanged original.",
+      "id": "resource-79508d29470541f75569c905",
+      "title": "rebuild-calls.c — Rebuild the index when the source sequence contains fewer calls.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/shorter-list.c",
+      "path": "content/labs/native/score-series/rebuild-calls.c",
       "kind": "example",
-      "sha256": "a49fda6922f5c109d338ee4c2d4aba1734b9888aa18d27d94eaa4e0b5a0b354f"
+      "sha256": "9bd31990e4e0b2992e7a093e791955ff41ae0da55fb9cd73fbbfd96d6f0c5806"
     },
     {
-      "id": "resource-e93a4929367a5ff2bb484fe2",
-      "title": "close-gap.c — Copy following records towards the front in order before reducing the count.",
+      "id": "resource-a021457052fdc60e2fec7891",
+      "title": "show-index.c — Display the original call order and the alphabetical index independently.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/close-gap.c",
+      "path": "content/labs/native/score-series/show-index.c",
       "kind": "example",
-      "sha256": "b919d837e73a622ef99aace4d4059a438ec1aa6e3372431c7eba5a52d82b5bbf"
+      "sha256": "2b948501be8dc4704a29ade0c3c5a01582a1b994cdf53420aec309823d1af832"
     },
     {
-      "id": "resource-b6347d4bc73979b62c8f0343",
-      "title": "select-picture.c — Find a record by ID and close the gap with memmove.",
+      "id": "resource-098c650a4e6a05aee91142c7",
+      "title": "find-output.c — Keep searching after finding the first call with the requested name.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/select-picture.c",
+      "path": "content/labs/native/score-series/find-output.c",
       "kind": "example",
-      "sha256": "9c21b3b245d3397ce4e48a8d79ff8b10913724e37231b969b7c3680ebbaaf2ff"
+      "sha256": "2cfbc8c269a1646f1a8e147bbefcfcc2d3468ce3ea4a31ed89224132c61c84cd"
     },
     {
-      "id": "resource-bd462b49523bc267d9047805",
-      "title": "space-for-ramp.c — Append one checked record to the active part of a fixed array.",
+      "id": "resource-63e951c35d681ee270458f88",
+      "title": "next-name.c — Detect two consecutive equal names after ordering the index.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/space-for-ramp.c",
+      "path": "content/labs/native/score-series/next-name.c",
       "kind": "example",
-      "sha256": "7938c846819b01975fc5fef818957eb62c50d59f342c934144ea8170be21bc85"
+      "sha256": "7de4c3d232820656556efb40f632ee7b90c66ce75cd22b5e1b430482d65a70fd"
     },
     {
-      "id": "resource-19d40670bf1c234ac00a8c27",
-      "title": "put-it-back.c — Restore a saved value at its former index before making any other change.",
+      "id": "resource-73f445f1fbce97b8f88bf7ae",
+      "title": "count-names.c — Count a complete group before moving to the next distinct function name.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/put-it-back.c",
+      "path": "content/labs/native/score-series/count-names.c",
       "kind": "example",
-      "sha256": "e81dd26b82e0ea6df49e68a289003979c4b657b686e90a3c8712ad04444fb809"
+      "sha256": "e5267771ebbabb5fcb775349f22f5b390ae25f06464436c7c7d425c3edd7d41e"
     },
     {
-      "id": "resource-0e83535ca48d0b6a17dbdebe",
-      "title": "check-positions.c — Compare the outcome, length and complete ID order for six small proofs.",
+      "id": "resource-5e31bd0d13302ca9a0e4f2ab",
+      "title": "one-call.c — Use a name-only comparator for a binary search and handle an absent name.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/check-positions.c",
+      "path": "content/labs/native/score-series/one-call.c",
       "kind": "example",
-      "sha256": "fab5ae24c648bde0a6b92a996f8dca89cdd40a8d4bf285e1e1124889d37f335f"
+      "sha256": "6afcaddc2da8149aa5a074b42302af15363ab571045460f6940c124b215a7e20"
     },
     {
       "id": "resource-02f9f90bc37c3ddd221c556f",
-      "title": "Can a visitor find every picture?",
+      "title": "Follow a function name back to its call",
       "topic": "computer-to-c-growing",
       "path": "content/simple-steps/read-the-index.md",
       "kind": "guide",
-      "sha256": "878d7d9956b3642c2e66002b55b6f1346c8879ec2df997b2c2ba2772216b5fe3"
+      "sha256": "7aebaa2cf8bf2b35819d6a6f7e080874f42a6f517fd5e74b7ce05aae4f806783"
     },
     {
       "id": "resource-354b8bf3c59f111fc82c7e48",
-      "title": "Office conversation 231 — Why do both captions start with L?",
+      "title": "Which comes first in an index, printf or scanf?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/231-compare-captions.md",
       "kind": "guide",
-      "sha256": "e2253f2e2f23049364c9dc8046a24b7c2241306e6001fbfd47db45e15e4e31d2"
+      "sha256": "59db5920e8efe6052b46df82678bf64efb3a3a710dd782b1618d813a3f231446"
     },
     {
       "id": "resource-cd6b25f7925ccf7f9f5d116b",
-      "title": "Office conversation 232 — How can the fourth page be first?",
+      "title": "Why is printf listed twice in the same program?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/232-page-slips.md",
       "kind": "guide",
-      "sha256": "7eded49bbf4c73f9d7741837e2a5d712c22b9dafc750dd36bc65cb9909298bf9"
+      "sha256": "099b18ff3fd3c533fcb9bc26b509640dcd8575af61da0f9c9731cd71ca40a5f5"
     },
     {
       "id": "resource-5da68aa768ddd943de5ae1e7",
-      "title": "Office conversation 233 — Where do you put the next slip?",
+      "title": "Where should the second printf go?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/233-file-the-slips.md",
       "kind": "guide",
-      "sha256": "3d0d43d522782a0368c7187d986bb2b7ee7057e1e9dfe3bc6ed5b0ca82427fae"
+      "sha256": "91d662fb19d2502d65331d1cfbd67e1c9a6d6e866896146e5d7bf6bf99d848ef"
     },
     {
       "id": "resource-9a1a706e2d68eac691b8d950",
-      "title": "Office conversation 234 — Which lift did the visitor mean?",
+      "title": "Can I rely on qsort to put call one before call three?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/234-two-lifts.md",
       "kind": "guide",
-      "sha256": "e0bf590b2293314d446beb9bd9073790293ea552159f8a7ae68f3d200a16e6fe"
+      "sha256": "35dd204603eee38a87ce795f450ecb4daa6f65a92ada8df3b8a10423dcb94ee1"
     },
     {
       "id": "resource-a5c4d56b0e3159e34414dc7d",
-      "title": "Office conversation 235 — Why is the index sending me to the wrong page?",
+      "title": "Would the old call numbers still lead us to the right place?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/235-refresh-slips.md",
       "kind": "guide",
-      "sha256": "53bd98bf67be53c34587770976812324350eae9949f56adb1d428643fed56a7f"
+      "sha256": "c55a540dad8a46e100db8134fc669b54be509ae8a2cfe467e2118630633287a1"
     },
     {
       "id": "resource-76458109b769fb8f23fff4d5",
-      "title": "Office conversation 236 — What happens to the index when we add the ramp?",
+      "title": "Did sorting the names change the program?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/236-desk-index.md",
       "kind": "guide",
-      "sha256": "d3bce0cd2b575753ceb457955f6a76e770c713daabc6c560e299d385f05b72ab"
+      "sha256": "4b0d65f067da0241421bd96a0146fdf3f5c308a2cd497dd313006978b39bc644"
     },
     {
-      "id": "resource-58da6530cd8e7b7ef183156c",
-      "title": "File these under L",
+      "id": "resource-1b1855d217c74a4e8a7afb51",
+      "title": "Find the deciding characters",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-compare-captions-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-34-trace.svg",
       "kind": "image",
-      "sha256": "1714f8ef444745f2617498d4dfed78ec7062f288f0013c8ba81675184f825ce7"
+      "sha256": "d27ef3dd4ffe24fcc83537b33a5549df9b86687f627ae001905d07360c54b262"
     },
     {
-      "id": "resource-7a32433adfc6f5f3642a6f6f",
-      "title": "What the result tells us",
+      "id": "resource-52429f974b4dfa8c91aee077",
+      "title": "Check order and equality",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-compare-captions-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-34-result.svg",
       "kind": "image",
-      "sha256": "604ba34ebe7f98b44600c0f2859c43c874b07fa2ce8634da033eaff55f8acbb8"
+      "sha256": "b83af6c38c6ee14ef4b1170e12854fb94f2cedc51a6e60d07953001cfa012325"
     },
     {
-      "id": "resource-7b5f89b50c9197b69c474b4e",
-      "title": "Make two slips",
+      "id": "resource-a51d2fe31e3a14c4c1bd1d91",
+      "title": "Read the original sequence",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-page-slips-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-35-trace.svg",
       "kind": "image",
-      "sha256": "1ec58ccf42affe8328a8e20578e16ce6e886e93c31e3162630bd29ce161653ad"
+      "sha256": "714d36915f244a8f53c96d5c5f254b53d38722a2723433743fc7b55e0e3a64d1"
     },
     {
-      "id": "resource-a91c174daaebaa91f1b3c816",
-      "title": "An index and a guide",
+      "id": "resource-ec7bd92a7acadf8f02925fa8",
+      "title": "Keep both occurrences",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-page-slips-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-35-result.svg",
       "kind": "image",
-      "sha256": "d64db0d0f24a6b2420bce22b45f222cd0cb7ec20882eae18fd128ecebb7bf37d"
+      "sha256": "747e9f957361095924425becc805ff1686c24806b4b722db27f2a79c05d52755"
     },
     {
-      "id": "resource-410644eceb315e5377f98c44",
-      "title": "Find a place for Lift",
+      "id": "resource-3cb426b8196f38458a268628",
+      "title": "Insert call 3",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-file-the-slips-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-36-trace.svg",
       "kind": "image",
-      "sha256": "d2df2a328f474b7896aa304c4b51043108c68897a80518a5df3589b98836aa66"
+      "sha256": "9a84956a363d29a220bd0f2907e77f5b2895d0996ed3f600b6fa973f5100c8a1"
     },
     {
-      "id": "resource-73377443ff387003ce8b4ba1",
-      "title": "Where was it filed?",
+      "id": "resource-2164682be450d14d8528adef",
+      "title": "Read the sorted index",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-file-the-slips-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-36-result.svg",
       "kind": "image",
-      "sha256": "5267912b8229a1305a6b90cad6c2d0c4cee11e008d02fd99e504cc2d90d887e6"
+      "sha256": "ef40b1c824566534313d0b00165a15ebc718991b4e49667b26e436bd511408a6"
     },
     {
-      "id": "resource-5c77932f27aa29167d001f8c",
-      "title": "Two photographs named Lift",
+      "id": "resource-d64b63e43ad173dac11c8757",
+      "title": "Compare names, then numbers",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-two-lifts-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-37-trace.svg",
       "kind": "image",
-      "sha256": "373bc23c933817848be86d7ed4930b2dc2fdb222fda8bfe67590e197b0ce6e39"
+      "sha256": "ea85e1305935a21d48b218f7d5127055bc3ace932073c6cc2d6cc35febcdf0da"
     },
     {
-      "id": "resource-63e5f541f83707fb852bb986",
-      "title": "Use the printed page to break a tie",
+      "id": "resource-dfe0f4b3cd988451606c638f",
+      "title": "Inspect the first two numbers",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-two-lifts-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-37-result.svg",
       "kind": "image",
-      "sha256": "64caee09b586f842daa2dc8476cc270eabe2abbda97e2e954931d6c9b972c226"
+      "sha256": "5aee9098a2a86f9a223626df1bdde9b812988ab93e5e17fb0c5b8ae6fddd75f3"
     },
     {
-      "id": "resource-b0ded4d40b5244f83da8ba74",
-      "title": "A page that no longer exists",
+      "id": "resource-1a757b60ce50d95384bd7cd9",
+      "title": "Compare the two source lists",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-refresh-slips-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-38-trace.svg",
       "kind": "image",
-      "sha256": "b91a94b384772f2ffd2992e34f2c91bab5c0e10d6950a02327a4b362b910cf6a"
+      "sha256": "b33baf18846fc52901ff7130ef89b55f3aba30523618b0262b52f9fbae66d56a"
     },
     {
-      "id": "resource-6a84b3811709b41d3a5705e5",
-      "title": "Make the slips again",
+      "id": "resource-b8a1e87c45b7151f138663c7",
+      "title": "Find the first output again",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-refresh-slips-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-38-result.svg",
       "kind": "image",
-      "sha256": "70a5d2badb90a2fad9e1e1719c7e50fc795f315a61bd302ea10b85b881b505f2"
+      "sha256": "bf7c411e05549980fcceb2cbd49b2b481963cc9b8cf0c5c242618cfda9502616"
     },
     {
-      "id": "resource-806e52fc1353d838591c29ca",
-      "title": "Five pictures need five slips",
+      "id": "resource-3b90dd069b0807cbacddac09",
+      "title": "Trace the second printf",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-desk-index-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-39-trace.svg",
       "kind": "image",
-      "sha256": "1fdabcdd51d05d174c660f4bae41a684333a196d6356ede071a56fa3d9cd022e"
+      "sha256": "fff8a866c21de3fc6c096a87e3a72235c7899303dadf02df759a567b5b2014e2"
     },
     {
-      "id": "resource-8504a4f81ca42ef3205dab3f",
-      "title": "Follow the ramp entry",
+      "id": "resource-6d0471cfcf6f7de3ceca9031",
+      "title": "Compare both columns",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-desk-index-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-39-result.svg",
       "kind": "image",
-      "sha256": "70c427e820b0c7853b75a4b94a34cbccbbbe11df47ca38fa5ff285487b8f5e56"
+      "sha256": "09eb45308fd60b2c9197b1f55b50ae9cfe8f83ebbf164ff914d249bca1448432"
     },
     {
-      "id": "resource-3e004d6ecb76688bcf2d39db",
-      "title": "caption-index.h — Describe a page index that owns copies of the pictures in a particular edition.",
+      "id": "resource-a92045f98264e673d5a8bf15",
+      "title": "name-range.h — Find the beginning and end of an equal-name group in an ordered index.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/caption-index.h",
+      "path": "content/labs/native/score-series/name-range.h",
       "kind": "example",
-      "sha256": "9aba5d1fa665fb9958e45efb2bd9b754b489ab475cf474d3b82fb843d646a326"
+      "sha256": "703ac6c1b0f6a8df161b416054cacb512972061d100ce39f0673dc703cd76348"
     },
     {
-      "id": "resource-6561b72facbfa4d6edf8e720",
-      "title": "caption-index.c — Order a separate list of captions by title and printed page, including repeated captions.",
+      "id": "resource-3f3d37a38bc54f857bd74ab8",
+      "title": "name-range.c — Narrow a half-open interval using the same name order as the index.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/caption-index.c",
+      "path": "content/labs/native/score-series/name-range.c",
       "kind": "example",
-      "sha256": "fb53c1400eb8b8b1e032f6c162ca63747470312b6ebc094702f29e2eda8106ca"
+      "sha256": "b46a631cb893c437dd336e3f5b7b989e74ab3fbc264ca62a0dba865875e4d2c8"
     },
     {
-      "id": "resource-8587b3c92905e21d50f8d6f0",
-      "title": "two-lifts.csv — Keep both photographs when the same caption occurs on two different pages.",
+      "id": "resource-d433aa7c67262a191228a35f",
+      "title": "first-call.c — Check the first possible index before reading a call number.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/two-lifts.csv",
+      "path": "content/labs/native/score-series/first-call.c",
       "kind": "example",
-      "sha256": "1973a4f130c682cc9baf7526a330e03eabd625d326a5e7a5a6a098aad40bbc37"
+      "sha256": "24d8cd903ca44239708ed79cb30ef74acb588ed842ce99c2d50ca0996a763bdd"
     },
     {
-      "id": "resource-c4c06deeb7d69431af4cf36c",
-      "title": "compare-captions.c — Read the sign of a string comparison and recognise equal captions.",
+      "id": "resource-cfff25b88ca3a1514073ba4d",
+      "title": "matching-calls.c — Visit every matching call without stepping into the next name.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/compare-captions.c",
+      "path": "content/labs/native/score-series/matching-calls.c",
       "kind": "example",
-      "sha256": "67d886915d24c97b8d7944bca5549bcfde012ed9a7c4230a4d3e3a72e5822b45"
+      "sha256": "118ce4f4ab352876b70644eb57b2f565e371cececbb0c21c34e5d0da66b911f2"
     },
     {
-      "id": "resource-d96425b05d3ed6cb63db80fc",
-      "title": "page-slips.c — Keep a page number with a copy of a picture while changing display order.",
+      "id": "resource-0f75b052bd3676ee4b1c144e",
+      "title": "check-call-search.c — Compare every returned occurrence with a direct scan of the original calls.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/page-slips.c",
+      "path": "content/labs/native/score-series/check-call-search.c",
       "kind": "example",
-      "sha256": "b8295d4326e32a263f65bd978dd6bf22c44f55871d54d4d19dd61badf6836aa7"
+      "sha256": "4e0b9dd889c72019cb3364002153594822e02a4008724c1d23a5cb439bca9bf4"
     },
     {
-      "id": "resource-d8f8af2beccdec18c133ddf4",
-      "title": "file-the-slips.c — Build a caption index one entry at a time using insertion sort.",
+      "id": "resource-2868fefb9a42501e9a7862be",
+      "title": "five.csv — five scores",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/file-the-slips.c",
+      "path": "content/labs/native/score-series/five.csv",
       "kind": "example",
-      "sha256": "10f0494f1cb021baaa2373b906dbffa52a2005483be9f8a8693876144b1b22b7"
+      "sha256": "7d7f2fab9623594005d6f43d090066150525eea360da16fd4bbaa307b74ec043"
     },
     {
-      "id": "resource-50699bf049cb1163c064b2a4",
-      "title": "two-lifts.c — Break a tie between equal captions by comparing their original page numbers.",
+      "id": "resource-39c2a686e157b2fc5b8b1b97",
+      "title": "invalid-end.csv — score above 100",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/two-lifts.c",
+      "path": "content/labs/native/score-series/invalid-end.csv",
       "kind": "example",
-      "sha256": "f234974530406da99da91188a7530cfbf5f70945c23d23e71be5140c6bb7d11d"
+      "sha256": "3b687369c97fa37086aef1a3a61f17fd8dfb96349ac277cdf043a61e83892cb4"
     },
     {
-      "id": "resource-8b55a5658467848a438ed048",
-      "title": "refresh-slips.c — Rebuild a snapshot after a cut changes the page numbers.",
+      "id": "resource-705a8a8a412ab1a5d6afee23",
+      "title": "six.csv — one more score",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/refresh-slips.c",
+      "path": "content/labs/native/score-series/six.csv",
       "kind": "example",
-      "sha256": "4eedc4d1d2bfe032f23476a7ef518bac73d18287bdb9543a7fd8cd68e7607d43"
+      "sha256": "210fc17af56de12e4649e4c391d61c2f33b1fb8d096260ffddf33fdd45605b7e"
     },
     {
-      "id": "resource-268a75e22ffb56dba927ef3f",
-      "title": "desk-index.c — Allocate one slip for every active record and check every printed page.",
+      "id": "resource-929a4399595a0815e96f69ec",
+      "title": "changed-six.csv — change in the final row",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/desk-index.c",
+      "path": "content/labs/native/score-series/changed-six.csv",
       "kind": "example",
-      "sha256": "05fa9990af3446cb9742a48886455e933bf5025fc8e24220933d19013841b42c"
+      "sha256": "f1a1075f1074e4d636f6c3f3409fc9286b15ce0b4a64a7109ff5b9e17d4ef35f"
     },
     {
       "id": "resource-8cdb9c715513afc06d88390f",
-      "title": "Find every page for a caption",
+      "title": "Check the call numbers returned by a search",
       "topic": "computer-to-c-growing",
       "path": "content/simple-steps/locate-every-caption.md",
       "kind": "guide",
-      "sha256": "60a86a67aca695a5222d593081dc2dcfb0e23103f68693c0afbd4f5877e997e0"
+      "sha256": "475217fba027f1d6051e83088bea38bde843f7114fcf0140d74061af68fee368"
     },
     {
       "id": "resource-20423113e69ac8bbca536e20",
-      "title": "Office conversation 237 — Why did you only send me one photograph?",
+      "title": "Why did the search miss the line that prints the average?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/237-every-lift.md",
       "kind": "guide",
-      "sha256": "a9720619a963c80006b3ffc4b1bb13ed98c0bdbd7727bdf45d0fa1b3e3288999"
+      "sha256": "cda5f58267bae13c318d10a3062d0ef8eaa3e16b23d6c91ba21e066a2cc4982e"
     },
     {
       "id": "resource-672713f441ff92474354f9e7",
-      "title": "Office conversation 238 — How do I find repeats if I don’t know the title?",
+      "title": "Why start the comparison at index one?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/238-neighbouring-slips.md",
       "kind": "guide",
-      "sha256": "98478336d8b74130dfc16d22c50082f23a05d4eac09b4a7c487b43e80b09e43f"
+      "sha256": "c614393b31e9f0081a62e322ba0b71fc1c06dee32eefb588840fd71fcca240a9"
     },
     {
       "id": "resource-bb575b76f603a3f3230fb017",
-      "title": "Office conversation 239 — Do three photographs give us two repeats or three?",
+      "title": "How can we report printf on just one line?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/239-caption-groups.md",
       "kind": "guide",
-      "sha256": "5f183d6db2e63580f1562fd2cef524d040a39d408538827b5f653abdfbb30205"
+      "sha256": "0f70f5ad3800ad1838d9103bbdb5ccc3360532171c2f801fbec86c46442df07c"
     },
     {
       "id": "resource-f7be4ef1f34cbbaf4df3ab11",
-      "title": "Office conversation 240 — Which photograph will the library give us?",
+      "title": "Will bsearch always give me the first printf?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/240-one-answer.md",
       "kind": "guide",
-      "sha256": "53f6dce7060af161fae4ca515e3d0276e75119fee781fbba92577452e5714054"
+      "sha256": "8f19c22d62ab1a3465d52d330adf0c74431f4da93895ce1e0544e89001a3d227"
     },
     {
       "id": "resource-b43c4f75c61ea6ed0d727eac",
-      "title": "Office conversation 241 — We found Lift. Why are you still looking?",
+      "title": "What makes this search stop at the first printf?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/241-left-edge.md",
       "kind": "guide",
-      "sha256": "3a9f51722b2a648441e1128db2aa3288c4dfac429ae5be46e606c49edb389fc5"
+      "sha256": "b8f94fa069db8d08779467093ffe3f06dd0ad0e03223d154d30768c5a18af955"
     },
     {
       "id": "resource-25067784e204700a051dd8db",
-      "title": "Office conversation 242 — Where does the lift section finish?",
+      "title": "Why does the loop stop before index two?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/242-both-edges.md",
       "kind": "guide",
-      "sha256": "fcb604a45a00881ed78e082e5951091a8a7f1bd09308b2c72a3ec70a63d24e4a"
+      "sha256": "64936f3b7c8aef7296ae5be1a6fb4abf90cfd3c7a60fe9ebbef9198bb18d8010"
     },
     {
       "id": "resource-0e87c96c299f13ad1bb0da35",
-      "title": "Office conversation 243 — What if both lists say two and one is wrong?",
+      "title": "How do we know we found the right two calls?",
       "topic": "computer-to-c-growing",
       "path": "content/videos/scripts/meet-umicom/243-check-captions.md",
       "kind": "guide",
-      "sha256": "ba76084d2fbbb140c6ce2a7636b3866ed6875361ed8b6d374f58b97c6bd95705"
+      "sha256": "17a8daf7cdea9ba0c57f9b9ec7044c872efe01eec275129796560d0d4f5e125e"
     },
     {
-      "id": "resource-4ed94f5038c5fffad3dc96fd",
-      "title": "Which pages mention Lift?",
+      "id": "resource-05f8cbde71750a3724b7b7df",
+      "title": "Trace the direct search",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-every-lift-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-41-trace.svg",
       "kind": "image",
-      "sha256": "126a27760040002f815f807f0c80b02532b3a43b8a5e7cdfdfc607e47a000ad8"
+      "sha256": "e771d37e7864bab9308e1d4b6b2d3aeabb9c99b01cc9665b3617e56fc5226681"
     },
     {
-      "id": "resource-dbe6b07cb505e20fb36bc379",
-      "title": "Two matches for one caption",
+      "id": "resource-1f04004de38a438f307004b8",
+      "title": "Check both matches",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-every-lift-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-41-result.svg",
       "kind": "image",
-      "sha256": "9bfb8c7dfd46b8ba7872c478643e7b8b836e0dd1c1af03cc425f28e94d179199"
+      "sha256": "e2715c099a55c0fd539489acbf2bd8bb24356c212c37e9d235464afffc38d99a"
     },
     {
-      "id": "resource-87d461ab053e8d04bd7dfbc3",
-      "title": "Read down each column",
+      "id": "resource-ed681f575f83b7195d33fe7b",
+      "title": "Compare two pairs",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-neighbouring-slips-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-42-trace.svg",
       "kind": "image",
-      "sha256": "7d9764a726ef0623a6aabe4904409afb6b7a876a9993e623e7ae945470349947"
+      "sha256": "892e21409dfc903797c5a28ee4883c65398f020fe6079987e259ab9ed5c5f96b"
     },
     {
-      "id": "resource-84beba25c240ec261249c640",
-      "title": "Slide the comparison down",
+      "id": "resource-14eeaaebc650851e11d443b3",
+      "title": "Read the two original call numbers",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-neighbouring-slips-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-42-result.svg",
       "kind": "image",
-      "sha256": "bde8566f488d489a4005671d042e4b3ca72a9bdf700bd500770318dbbc1dca50"
+      "sha256": "1a065028b121248b3eb5a9f322748c1544f53e73c777832ec77905833f4173b2"
     },
     {
-      "id": "resource-19b06be54ca120e48a262c02",
-      "title": "Count the pictures or the pairs?",
+      "id": "resource-1c1056ecd660ecbbf8cc8ea5",
+      "title": "Mark the group boundaries",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-caption-groups-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-43-trace.svg",
       "kind": "image",
-      "sha256": "04bc820c1f154ebfdd0375494a4cf8806abcc4137efd4479f28c870afe11e98c"
+      "sha256": "f5c4e9dddbc42a6b1d5f2454a3fafc16a3ba6219513e2befd6e7f53c56612b89"
     },
     {
-      "id": "resource-4dadc9beb45858fac580ef40",
-      "title": "Mark the whole group",
+      "id": "resource-70c44390057d34aef99a1943",
+      "title": "Read the summary",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-caption-groups-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-43-result.svg",
       "kind": "image",
-      "sha256": "9f77014d3beb454af3288249d8ed811ba3188dade07ce4776e90d8f7788e5425"
+      "sha256": "43dc2f247e301be7452e0384e3ce78faf9984b1594653d87dafa92bf98c9a4ab"
     },
     {
-      "id": "resource-48d429a55810a76614a00b73",
-      "title": "What did the caller ask?",
+      "id": "resource-42413f06f4a17d0fff6973fc",
+      "title": "Identify the valid answers",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-one-answer-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-44-trace.svg",
       "kind": "image",
-      "sha256": "ef4c9331ba6d911f0bad7793c0bbba2f4c87dc24949b8bb05bb7e89776520b5a"
+      "sha256": "fa5dc554e3ec64e23e57cf9a87c70ba9037527b3a75ac9aa0dea3e3172bce674"
     },
     {
-      "id": "resource-18aa7218be5a1cbc6baa7379",
-      "title": "Either page can be returned",
+      "id": "resource-4703627d7349fe47bb25bbdb",
+      "title": "Read one possible run",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-one-answer-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-44-result.svg",
       "kind": "image",
-      "sha256": "2941e3c68a244d94a2a137d2e99ceb4a71253d1036b5227b63b711c3e9a5876c"
+      "sha256": "a54f777919654832b9a0e8ba058f1fbfe018131a134bc09030a3c70fabe97029"
     },
     {
-      "id": "resource-ec43c9760578935f34eef8ba",
-      "title": "Start in the middle",
+      "id": "resource-7c761136d5f5cf086216322b",
+      "title": "Follow the left boundary",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-left-edge-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-45-trace.svg",
       "kind": "image",
-      "sha256": "6ee64c14572303e2c8e1018d8289cfaaa2c87cceb2bd8db12400bdd3065e2539"
+      "sha256": "1f5f3a3bbe62585d7772f122545b09e6e0e858989436c192599ec1997ec6f2c0"
     },
     {
-      "id": "resource-c45e62fd027d5c10f6697f2d",
-      "title": "The first possible match",
+      "id": "resource-bae8826a9c46b864bf88f8e1",
+      "title": "Check the first occurrence",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-left-edge-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-45-result.svg",
       "kind": "image",
-      "sha256": "179d14cc481e2873d115206612bf8395337cc4a72727a61b665076e4dc0e821d"
+      "sha256": "17175f52cb61026d3b8ea44f81585aa039a404539fbb7704765035aa7cc5936c"
     },
     {
-      "id": "resource-4c35ef65aaad59cddcd423d5",
-      "title": "Stop before West door",
+      "id": "resource-6776dcdf39a839d1024329e7",
+      "title": "Mark the two boundaries",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-both-edges-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-46-trace.svg",
       "kind": "image",
-      "sha256": "033e88c918e7d8d25d3baeec7bebcd9c1fecb15a925170e6d4423116873fcf08"
+      "sha256": "e7df63a1a90f359c7bb13a14927e17b89c4a5d8bbe839e573416729acac48a30"
     },
     {
-      "id": "resource-578e1ab30bca4a74fa7f592a",
-      "title": "Give the caller both pages",
+      "id": "resource-de8d94f958af0da8017097a1",
+      "title": "Read every call number",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-both-edges-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-46-result.svg",
       "kind": "image",
-      "sha256": "b9dce16c49b0288529bbc2bbfac26277233423e1cf407718b319e2161dd948b8"
+      "sha256": "66782859a32cf723695a70205c2c57f14828bad153a902f4e523a772627b83db"
     },
     {
-      "id": "resource-8c042bc5f4d1ac4a4d622fff",
-      "title": "Two lines on each report",
+      "id": "resource-9a7041a0204879a2ac448c8c",
+      "title": "Compare every result",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-check-captions-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-47-trace.svg",
       "kind": "image",
-      "sha256": "cb7c9793b7a9aeb23353fcfb208bd1a1c6a51a8bc73b041df7bd65304ad35c85"
+      "sha256": "7c206fddc6691cccd9a7d1fd9965b2612c1ef2516e7ce7f940fbf0db6fd512b9"
     },
     {
-      "id": "resource-7c59db86de4757da6dc99627",
-      "title": "What does OK mean?",
+      "id": "resource-ea79d337c52d5549f1a37227",
+      "title": "Check the five requests",
       "topic": "computer-to-c-growing",
-      "path": "content/assets/illustrations/office-video/album-check-captions-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/grow-47-result.svg",
       "kind": "image",
-      "sha256": "28e6e66a6c0028bb87e69431f407abbb2ed02e0f1f952d8842c1c8f37afd4909"
+      "sha256": "3b3373e0b9514d27ab1466bef0eb30158d75353ddd552f5bf4a7f8a9d6295985"
     },
     {
-      "id": "resource-589e003e5515001fd6814ec3",
-      "title": "caption-range.h — Return the positions bounding all exact matches in a sorted caption index.",
+      "id": "resource-72d143526daffc0034ab4d6c",
+      "title": "bounded.h — Describe a complete line, a rejected line, end of input and a read error.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/caption-range.h",
+      "path": "content/labs/native/score-series/bounded.h",
       "kind": "example",
-      "sha256": "91fbcc4a79a83c94d83b23dd2d4e81dcf44ea0572f4e3d06305b51eccc0cde16"
+      "sha256": "c5858d650abfad31f21d41896ccdeed3086dbf6320165e3bcfbd28a5ea50b416"
     },
     {
-      "id": "resource-c42c5ac279c81a515be4b577",
-      "title": "caption-range.c — Keep all equal captions between two boundary positions without scanning unrelated pages.",
+      "id": "resource-4aa8e00a81202771a792050a",
+      "title": "bounded.c — Consume a complete LF or CRLF line before returning a rejection to the caller.",
       "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/caption-range.c",
+      "path": "content/labs/native/score-series/bounded.c",
       "kind": "example",
-      "sha256": "c54732600a39344d52f747b3950043e296688cfbb9846e567f1a01c37d2fe12f"
-    },
-    {
-      "id": "resource-1158e82d90afe27ce2de2f54",
-      "title": "every-lift.c — Read a guide in page order and report every exact match for one caption.",
-      "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/every-lift.c",
-      "kind": "example",
-      "sha256": "c1635c28572522ec72e12bff6f40e56bccbc9b446efbec9b38afdf9558726b5b"
-    },
-    {
-      "id": "resource-d0c47de1908a0b74f8c46893",
-      "title": "neighbouring-slips.c — Compare neighbouring entries after sorting and identify the first repeated caption.",
-      "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/neighbouring-slips.c",
-      "kind": "example",
-      "sha256": "f394db8a153aa84ca4c5352045afc3a31bbea10a42106ae44d86c1f91eafc901"
-    },
-    {
-      "id": "resource-ca9c6dc8a4ba7c047be957d2",
-      "title": "caption-groups.c — Walk from one group of equal captions to the next and report each repeated heading once.",
-      "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/caption-groups.c",
-      "kind": "example",
-      "sha256": "c6c1e85033f73faaa9df83d875e08f287d6a1a027e2723c8f546c1d52be9d6d5"
-    },
-    {
-      "id": "resource-8b8acd1680377d5659bba39f",
-      "title": "one-answer.c — Use bsearch to answer an existence question without assuming which equal entry it returns.",
-      "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/one-answer.c",
-      "kind": "example",
-      "sha256": "84b7cd57814028cb178a438878212b85b170e238955a96eb7099f100cc4d0381"
-    },
-    {
-      "id": "resource-1b7b37075ce443ee4b2e906c",
-      "title": "left-edge.c — Trace the first position whose caption is at least the requested title.",
-      "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/left-edge.c",
-      "kind": "example",
-      "sha256": "dad6f9c0e87497b88066210f7384b52409d290333766bce2a2e620762fefc13e"
-    },
-    {
-      "id": "resource-dd1375a3c725dea22a511aa2",
-      "title": "both-edges.c — Use the first matching position and the first position after the group to print all pages.",
-      "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/both-edges.c",
-      "kind": "example",
-      "sha256": "ec30121fd2686170cfd60450c7991caf37ed3a6c1a69522f375fc712fe2d9de2"
-    },
-    {
-      "id": "resource-9fe77ea7766a98ecb88d8bbb",
-      "title": "check-captions.c — Compare the ordered page and picture IDs from a search with a separate pass through the guide.",
-      "topic": "computer-to-c-growing",
-      "path": "labs/native/picture-records/check-captions.c",
-      "kind": "example",
-      "sha256": "2f2ec90593786fde92d52cd702064778a5efba23b57a5188cb7166160c700ced"
+      "sha256": "083f376fb165882cbb449e22075792fc714291dc5ffb02bdda71d5fb908abe42"
     }
   ]
 }

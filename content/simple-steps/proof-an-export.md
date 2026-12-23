@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/simple-steps/proof-an-export.md
 
 PURPOSE:
-Verify the content, order and written bytes of a small exhibition catalogue.
+Practise the checks taught in convert-file.c with the same input and terminal commands.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,57 @@ LICENCE:
 MIT
 -->
 
+# Verify an exported file without replacing an earlier one
+
+Use an empty practice folder so you can identify the first file created. Keep the source and destination names different.
+
+## 1. Prepare the conversion
+
+Main program · [convert-file.c](../labs/native/score-series/convert-file.c)
+
+Save these supporting files in the same folder. [bounded.h](../labs/native/score-series/bounded.h) and [bounded.c](../labs/native/score-series/bounded.c) · [results.h](../labs/native/score-series/results.h) and [results.c](../labs/native/score-series/results.c) · [dataset.h](../labs/native/score-series/dataset.h) and [dataset.c](../labs/native/score-series/dataset.c) · [columns.h](../labs/native/score-series/columns.h) and [columns.c](../labs/native/score-series/columns.c) · [csvfile.h](../labs/native/score-series/csvfile.h) and [csvfile.c](../labs/native/score-series/csvfile.c)
+
+Input for this exercise · [scores.txt](../labs/native/score-series/scores.txt)
+
+## 2. Write a new file and reopen it
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra convert-file.c bounded.c results.c dataset.c columns.c csvfile.c -o convert-file.exe
+.\convert-file.exe scores.txt export.csv
+$LASTEXITCODE
+Get-Content -LiteralPath export.csv
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra convert-file.c bounded.c results.c dataset.c columns.c csvfile.c -o convert-file
+./convert-file scores.txt export.csv
+echo $?
+cat export.csv
+```
+
+Expect status 0 and four lines in the file. The column heading accounts for the extra line. Open it as plain text. The first score should be written as `1,72`.
+
+![Verify before reporting success](../assets/illustrations/c-workshop/score-series/record-40-result.svg)
+
+## 3. Check the existing destination
+
+Run the conversion once more with the same arguments. Expect a refusal and status 2. If the first attempt failed partway through, keep its output for inspection and choose a fresh name. Do not rely on a filename alone as proof that the write finished.
+
+For an independent check of line endings, [compare the exact bytes](../start/computer-to-c/records/39-csv-bytes.md).
+
+[Worked lesson](../start/computer-to-c/records/40-csv-sheet.md) · [Episode 156](../videos/scripts/meet-umicom/156-proof-before-printing.md) · [Record lessons](../start/computer-to-c/records/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Verify the content, order and written bytes of a small exhibition catalogue.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Proof a picture export before printing
 
 You have the original caption sheet, an editor’s export and a proposed cover. Check the wording, placement and file format separately so you can explain any difference.
@@ -96,3 +147,5 @@ gcc-14 -std=c17 -Wall -Wextra proof.c csv-sheet.c csv-picture.c sheet.c row.c re
 You should see `Verified 3 pictures in order`. This last program checks a fresh temporary export of the plain list. It leaves the designer’s files unchanged. Before printing, confirm which photograph belongs on the cover.
 
 [Review the record checks](../start/computer-to-c/records/index.md)
+
+-->

@@ -29,11 +29,15 @@ The default branch handles all remaining values.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/classify_character/step-4.svg)
 
+**How do I know which character reached the default label?**
+
+Look for the character conversion in the output statement. It prints the element at the current position. Read those lines in order and you can trace the two letters through the same branch.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `default:` in `classify_character.c`.
-3. Predict the result of this experiment. Trace H and I through the branch.
+3. Trace H and I through the branch.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -145,4 +149,8 @@ Choose `n` and press Enter alone at the name question. Expect `Cancelled.` Now p
 
 [Previous](03-menu-choice.md) · [Next](05-ticket-number.md) · [Course contents](index.md) · [Office conversation 592](../../videos/scripts/meet-umicom/592-prompt-context.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace H and I through the branch.
 -->

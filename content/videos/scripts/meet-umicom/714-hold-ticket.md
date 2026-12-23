@@ -37,21 +37,25 @@ MIT
         gtk_label_set_text(GTK_LABEL(data), "No selection");
 ~~~
 
-**Sammy** “If the initial position is missing, check the direct call after connecting the signal.”
+**Sara** “Is zero the code for no selection?”
+
+**Sammy** “Zero is the position of the first item. GTK reserves a separate value for an invalid position. Handle that value before trying to display an index.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use a list containing only the final NULL in a separate build.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, open the list and point to each label in order. Compare the selected text with the zero-based position below it.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The message is No selection. A large unsigned number would mean the special case reached the formatter.”
 
-**Sammy** “Here’s a question for the next step. What does the middle argument describe?”
+*Next question on @image1 · What does the middle argument describe?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/06-hold-ticket.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pick-c/06-hold-ticket.md) on screen.*
+
+[Work through the example](../../../start/visitor-pick-c/06-hold-ticket.md) · [Previous episode](713-reverse-slips.md) · [Next episode](715-try-extra.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Can somebody move my selection halfway through 
 
 [Work through the example](../../../start/visitor-pick-c/06-hold-ticket.md) · [Previous episode](713-reverse-slips.md) · [Next episode](715-try-extra.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the initial position is missing, check the direct call after connecting the signal.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/06-hold-ticket.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does the middle argument describe?”
 -->

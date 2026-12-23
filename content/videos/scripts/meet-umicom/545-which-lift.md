@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/545-which-lift.md
 
 PURPOSE:
-Stage the office conversation “Which of the two Lift lines was added?”
+Demonstrate the lesson with outline-two-positions.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can the files tell us which identical line was added?
+
+**Episode 545** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Cover each copy in turn
+
+*Adam and Sammy look at `outline-two-positions.c` on the office monitor.*
+
+**Adam** “I know there's an extra copy of lesson forty-two. Can you tell me whether it was the first one or the second one that was added?”
+
+**Sammy** “Let's try both possibilities. Cover row two in the longer list and read the entries you can still see. Then move your finger to row three. What changes?”
+
+## 0:25–1:15 · Match from each end
+
+*Show [Match from each end](../../../assets/illustrations/c-workshop/score-series/extra-row-05-trace.svg) on @image1. Cover row two, then row three, without changing either file.*
+
+**Adam** “Nothing. Either way I'm left with forty-one, forty-two and forty-three. I could give you two different answers and they'd both work.”
+
+**Sammy** “Exactly. Look at the matching beginning. We can count forty-one and forty-two. Now start again from the end. We can count forty-three and forty-two. Notice that we've used the same entry in the shorter list in both counts.”
+
+**Adam** “I was going to stop the second count as soon as I reached something we'd already matched. That would have left me with just one answer.”
+
+## 1:15–2:20 · Keep both answers
+
+*Show [Keep both answers](../../../assets/illustrations/c-workshop/score-series/extra-row-05-result.svg) on @image1. Underline the first and last possible positions together.*
+
+**Sammy** “That's why we keep the counts independent. One of them gives the earliest possible row. The other gives the latest. Read the result as a range of choices.”
+
+**Adam** “Either row two or row three. I shouldn't say we need to leave out both of them. That would remove the title altogether.”
+
+**Sammy** “Right. We can say what would reproduce the shorter list. The text alone doesn't tell us which copy someone typed first.”
+
+[Follow the written steps](../../../start/computer-to-c/align-lines/05-which-lift.md) · [Previous episode](544-between-the-matches.md) · [Next episode](546-load-the-walk.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which of the two Lift lines was added?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which of the two Lift lines was added?
 
 **Episode 545** · Target 2:12 · Umicom office
@@ -94,3 +137,5 @@ Load [walk-which-lift-result.png](../../../assets/illustrations/office-video/wal
 **Sammy.** That’s a much more useful answer than a guess.
 
 [Work through the example](../../../start/computer-to-c/align-lines/05-which-lift.md) · [Previous episode](544-between-the-matches.md) · [Next episode](546-load-the-walk.md) · [Opening series](index.md)
+
+-->

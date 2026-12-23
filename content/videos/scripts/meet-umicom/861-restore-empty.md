@@ -37,21 +37,25 @@ MIT
     int ok = fputs("72\n73\n33\n", in) >= 0 &&
 ~~~
 
-**Sammy** “The receiving array starts with three zeroes. A failed load must leave all three unchanged.”
+**Islam** “Why begin with three zeros if the next step reads three scores?”
+
+**Sammy** “Those zeros make the original state visible. Check whether a failed read leaves all three untouched. A partially changed result would tell us that a write reached the destination too soon.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Omit the last score and its newline from the input string.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate rows for the temporary and destination arrays. Leave the destination alone until the final check succeeds.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Rejected appears with three zeroes even though the first two lines were complete.”
 
-**Sammy** “Here’s a question for the next step. Where are the first two values held?”
+*Next question on @image1 · Where are the first two values held?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/01-restore-empty.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-restore-c/01-restore-empty.md) on screen.*
+
+[Work through the example](../../../start/visitor-restore-c/01-restore-empty.md) · [Previous episode](860-book-two.md) · [Next episode](862-restore-heading.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Does a blank page mean nobody came in?”
 
 [Work through the example](../../../start/visitor-restore-c/01-restore-empty.md) · [Previous episode](860-book-two.md) · [Next episode](862-restore-heading.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The receiving array starts with three zeroes. A failed load must leave all three unchanged.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/01-restore-empty.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Where are the first two values held?”
 -->

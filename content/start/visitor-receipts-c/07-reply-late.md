@@ -29,11 +29,15 @@ The sentinel can be compared but cannot be used to access an array element. The 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/stop_visit/step-7.svg)
 
+**Does this check still work when the length is zero?**
+
+The search loop runs no comparisons and returns the length. Test that result against the same length. The condition fails before any element could be selected.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (i < n) printf("Equal at %zu\n", i);` in `stop_visit.c`.
-3. Predict the result of this experiment. On paper, set the length n to zero for both the call and its guard. Trace the condition.
+3. On paper, set the length n to zero for both the call and its guard. Trace the condition.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -123,4 +127,8 @@ Set `active` to 43 and keep both receipts. Neither should confirm the current re
 
 [Previous](06-reply-full.md) · [Next](08-reply-restart.md) · [Course contents](index.md) · [Office conversation 843](../../videos/scripts/meet-umicom/843-reply-late.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. On paper, set the length n to zero for both the call and its guard. Trace the condition.
 -->

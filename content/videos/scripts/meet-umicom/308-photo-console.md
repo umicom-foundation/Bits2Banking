@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/308-photo-console.md
 
 PURPOSE:
-Stage the office conversation “Can I use Back and Forward myself now?”
+Show how to navigate the source from a terminal with line-browser.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I go back and forward without restarting the program?
+
+**Episode 308** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Follow the command loop
+
+*Sara and Sammy look at `line-browser.c` on the office monitor.*
+
+**Sara** “Sammy, every time I run one of these examples it finishes. Can I keep the program open and move between the addition and the division myself?”
+
+**Sammy** “Yes. Open the line browser in your terminal. We'll send one command at a time. Type nine and press Enter. What do you see?”
+
+## 0:25–1:15 · Try the commands
+
+*Show [Try the commands](../../../assets/illustrations/c-workshop/score-series/mark-38-trace.svg) on @image1. Show one command at a time in the terminal.*
+
+**Sara** “The sum. Now I've typed ten and I can see the division underneath. Do I have to type nine again or can I use Back?”
+
+**Sammy** “Type a small b and press Enter. Watch the line number on the left. We moved to the earlier entry. Now what would take you straight to the division again?”
+
+**Sara** “A small f for Forward. There's ten again. Can I try another f just to see what happens at the end?”
+
+## 1:15–2:20 · Read the viewer output
+
+*Show [Read the viewer output](../../../assets/illustrations/c-workshop/score-series/mark-38-result.svg) on @image1. Pause after Back and ask which statement Forward will show.*
+
+**Sammy** “Go ahead. Look for the words No move. The program waits for another command, so you can still go back. Which statement would you expect if you type b now?”
+
+**Sara** “The addition on nine. There it is. I can see four lines in your example, but only two different statements. How do I finish?”
+
+**Sammy** “Type a small q and press Enter. Once the PowerShell prompt comes back, the program has finished. The next time you run it you'll start with a fresh history.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/38-photo-console.md) · [Previous episode](307-replay-the-walk.md) · [Next episode](309-which-visit.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I use Back and Forward myself now?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I use Back and Forward myself now?
 
 **Episode 308** · Target 2:08 · Umicom office
@@ -84,3 +127,5 @@ Load [trail-photo-console-result.png](../../../assets/illustrations/office-video
 [Work through the example](../../../start/computer-to-c/bookmarks/38-photo-console.md) · [Previous episode](307-replay-the-walk.md) · [Opening series](index.md)
 
 [Next episode · Will Save remember the lift or the door?](309-which-visit.md)
+
+-->

@@ -37,21 +37,25 @@ MIT
     GtkWidget *button = gtk_button_new_with_label("Next");
 ~~~
 
-**Sammy** “If the first click repeats 72, check when the index advances.”
+**Sara** “Why can’t I free the memory when the window first appears?”
+
+**Sammy** “The button callback will need it later. The window holds the data and its release function. When that association is destroyed, the release function frees the structure.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Identify the final argument.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the index beside the visible label. Advance one click at a time and pause on the last index before the wrap to zero.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The cleanup function is g\_free.”
 
-**Sammy** “Here’s a question for the next step. Which function receives the stored state?”
+*Next question on @image1 · Which function receives the stored state?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/03-page-labels.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-controls-c/03-page-labels.md) on screen.*
+
+[Work through the example](../../../start/visitor-controls-c/03-page-labels.md) · [Previous episode](662-page-heading.md) · [Next episode](664-row-on-page.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Why is Alison still on the last page?”
 
 [Work through the example](../../../start/visitor-controls-c/03-page-labels.md) · [Previous episode](662-page-heading.md) · [Next episode](664-row-on-page.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the first click repeats 72, check when the index advances.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/03-page-labels.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which function receives the stored state?”
 -->

@@ -37,21 +37,25 @@ MIT
     size_t count = n - start;
 ~~~
 
-**Sammy** “Number the seven elements from zero and draw a bracket starting at index 3. Include exactly three positions.”
+**Islam** “Do we still print the starting value when the width is zero?”
+
+**Sammy** “Width counts how many items we’re requesting. A width of zero asks for none. Follow the early return and see which statements it skips.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use start 0 and width 0.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the start under the complete array. Show the requested width and the available count separately before marking the printed positions.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The function returns immediately.”
 
-**Sammy** “Here’s a question for the next step. How many elements remain?”
+*Next question on @image1 · How many elements remain?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/04-previous-position.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pages-c/04-previous-position.md) on screen.*
+
+[Work through the example](../../../start/visitor-pages-c/04-previous-position.md) · [Previous episode](655-next-position.md) · [Next episode](657-restart-page.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “If I can see one name, how far back should I go
 
 [Work through the example](../../../start/visitor-pages-c/04-previous-position.md) · [Previous episode](655-next-position.md) · [Next episode](657-restart-page.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Number the seven elements from zero and draw a bracket starting at index 3. Include exactly three positions.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/04-previous-position.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How many elements remain?”
 -->

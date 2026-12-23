@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/320-add-a-card.md
 
 PURPOSE:
-Stage the office conversation “Can I reuse the same box for the next name?”
+Show how to put a new name in the first free position with append-label.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where does the next name go?
+
+**Episode 320** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Use the count before increasing it
+
+*Adam and Sammy look at `append-label.c` on the office monitor.*
+
+**Adam** “Sammy, I know the first entry goes at zero. When I add the next one, do I increase the count first or put the name in first?”
+
+**Sammy** “Let's stop just before the second call. We've already stored sum. Point to the count on the screen. What's in the array at that index?”
+
+## 0:25–1:15 · Find the next free position
+
+*Show [Find the next free position](../../../assets/illustrations/c-workshop/score-series/named-08-trace.svg) on @image1. Mark the free index before writing the new name.*
+
+**Adam** “The count is one. At index one I haven't put anything yet. That's the first empty place. If I increased the count now I'd skip it.”
+
+**Sammy** “Right. Keep that index so we can look at it afterwards. We're going to ask for average on line ten. What should the program check before writing anything?”
+
+**Adam** “That the name fits, we haven't used it already and there's room in the table. And we ought to check there's actually a line ten.”
+
+## 1:15–2:20 · Read the inserted record
+
+*Show [Read the inserted record](../../../assets/illustrations/c-workshop/score-series/named-08-result.svg) on @image1. Check the line and the two counts independently.*
+
+**Sammy** “Good. Those checks are in the function that adds the entry. Now compare the index we kept with the count after the call. Which one tells you where to read the new name?”
+
+**Adam** “The old count, one. It says average, line ten. The new count is two, which is where the next name could go.”
+
+**Sammy** “Provided there's room. Try a request for line fourteen instead. Watch the first line of output and check the exit code. Can you see where the program stopped?”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/08-add-a-card.md) · [Previous episode](319-name-rules.md) · [Next episode](321-same-name.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I reuse the same box for the next name?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I reuse the same box for the next name?
 
 **Episode 320** · Target 2:15 · Umicom office
@@ -88,3 +131,5 @@ Load [names-add-a-card-result.png](../../../assets/illustrations/office-video/na
 **Adam.** Position one, as long as you accept the name.
 
 [Work through the example](../../../start/computer-to-c/named-marks/08-add-a-card.md) · [Previous episode](319-name-rules.md) · [Next episode](321-same-name.md) · [Opening series](index.md)
+
+-->

@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “The three visible characters are H, I and ! in both rows.”
+**Adam** “How does the loop know whether to read the next byte?”
+
+**Sammy** “Each successful read leads to a write. If the write reports failure, the function returns immediately. Only after a successful write do we go back to ask for another byte.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the offset. Write down ch during the first three iterations.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate source and destination columns. Mark the position of each stream before and after each copy.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The sequence is H, I and !. No EOF marker is written.”
 
-**Sammy** “Here’s a question for the next step. Can EOF mean a failed read?”
+*Next question on @image1 · Can EOF mean a failed read?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/05-open-written.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-write-c/05-open-written.md) on screen.*
+
+[Work through the example](../../../start/visitor-write-c/05-open-written.md) · [Previous episode](760-copy-whole-list.md) · [Next episode](762-copy-order.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Can nine lines still be wrong?”
 
 [Work through the example](../../../start/visitor-write-c/05-open-written.md) · [Previous episode](760-copy-whole-list.md) · [Next episode](762-copy-order.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The three visible characters are H, I and ! in both rows.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/05-open-written.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can EOF mean a failed read?”
 -->

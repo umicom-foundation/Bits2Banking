@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/556-visitor-window.md
 
 PURPOSE:
-Trace the clicked signal to its callback and check the label and button independently.
+Demonstrate Build a welcome window in C with the same commands and screen details as the written steps.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,51 @@ LICENCE:
 MIT
 -->
 
+# Who calls the function when I click Continue?
+
+**Episode 556** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Look at the label
+
+**Sara** “Sammy, I’ve found the function that changes the label to Hello, World. It’s right at the top. Why does the window say Ready?”
+
+**Sammy** “Let’s leave the button alone for a moment. Putting a function at the top of the file tells us where to find its definition. We still need to find out when it runs.”
+
+## 0:25–1:15 · Read the connection
+
+*Show [The initial label and button](../../../assets/illustrations/c-arguments/hello-wait.png) on @image1. Point to Ready. Hold the pointer above Continue without clicking. Highlight the connection in the source.*
+
+**Sara** “I can see the word Ready here, where we create the label. And further down I’ve found the name of our function again.”
+
+**Sammy** “Read that line from the left. First, the button. Next, the signal we’re interested in, clicked. Then the function, greet. The last part tells GTK which label to pass to that function. At this stage we’ve made the connection. Look back at the window.”
+
+~~~c
+g_signal_connect(button, "clicked", G_CALLBACK(greet), message);
+~~~
+
+## 1:15–2:20 · Follow the callback
+
+*Show [The label after the click](../../../assets/illustrations/c-arguments/hello-click.png) on @image1. Keep the first view until Sara clicks. Then show the new text and the disabled button.*
+
+**Sara** “It still says Ready. I’ll click Continue now. There’s the greeting. Hang on, the button’s gone grey as well.”
+
+**Sammy** “Go back to greet. That function is our callback. GTK calls it when the button sends the clicked signal. The first change you saw comes from setting the label text. What does the next line do?”
+
+**Sara** “It sets the button’s sensitivity to false. That’s why I can’t click again. If I close the window and run the program again, will I get Ready back?”
+
+**Sammy** “Let’s check. Close the window completely, wait for the prompt and run the program again. There’s Ready, and you can use the button again. That’s a new label and a new button.”
+
+[Work through the example](../../../start/first-workspace/08-visitor-window.md) · [Previous episode](555-prepare-gtk.md) · [Next episode](557-name-preview.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Trace the clicked signal to its callback and check the label and button independently.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Who calls the function when I click Continue?
 
 **Episode 556** · Target 2:12 · Umicom office
@@ -71,12 +116,16 @@ MIT
 
 [Work through the example](../../../start/first-workspace/08-visitor-window.md) · [Previous episode](555-prepare-gtk.md) · [Next episode](557-name-preview.md) · [Opening series](index.md)
 
+
+-->
 <!-- The original description is retained with the earlier lesson below.
 
 Stage the office conversation “Who calls the function when I click Continue?”
 
 
 -->
+
+
 <!-- This lesson now uses the same text from the first keystroke through the byte display. The previous edition remains in source for comparison.
 # Who calls the function when I click Continue?
 
@@ -144,6 +193,8 @@ Stage the office conversation “Who calls the function when I click Continue?�
 
 
 -->
+
+
 <!-- The two C chapters now use one calculation from input to file handling. Previous links are retained for comparison.
 *Sara picks up the sketch and adds a box above the button.*
 

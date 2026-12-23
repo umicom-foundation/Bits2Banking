@@ -37,21 +37,25 @@ MIT
     swap(&x, &y);
 ~~~
 
-**Sammy** “Write x and y beside 1 and 2. Now add a separate row for the function parameters. Draw an arrow only when you see an address being passed.”
+**Islam** “Did the first print give the wrong answer?”
+
+**Sammy** “Read the variable names in the two calls. The first prints the local parameters after their exchange. The second prints the caller’s variables, which that exchange never touched.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Read the second line and identify which two variables printf reads.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the caller’s variables separately from the parameters. Use arrows for pointers and record the saved integer before each exchange.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The caller still prints 1 and 2.”
 
-**Sammy** “Here’s a question for the next step. What does the ampersand pass?”
+*Next question on @image1 · What does the ampersand pass?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/04-note-position.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-recheck-c/04-note-position.md) on screen.*
+
+[Work through the example](../../../start/visitor-recheck-c/04-note-position.md) · [Previous episode](743-note-value.md) · [Next episode](745-note-spelling.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -126,4 +130,14 @@ Stage the office conversation “Why did the old row give me the wrong order?”
 
 [Work through the example](../../../start/visitor-recheck-c/04-note-position.md) · [Previous episode](743-note-value.md) · [Next episode](745-note-spelling.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Write x and y beside 1 and 2. Now add a separate row for the function parameters. Draw an arrow only when you see an address being passed.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/04-note-position.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does the ampersand pass?”
 -->

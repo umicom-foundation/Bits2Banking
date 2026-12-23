@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/simple-steps/match-the-sleeves.md
 
 PURPOSE:
-Compare two kinds of copying mistake using the same four photographs.
+Practise the checks taught in verify-outline.c with the same input and terminal commands.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,63 @@ LICENCE:
 MIT
 -->
 
+# Check the numbers and titles in a C course extract
+
+## 1. Read the original four entries
+
+[Set up the folder](../start/computer-to-c/match-photos/00-files.md). Save each file beside the main program.
+
+Main program · [verify-outline.c](../labs/native/score-series/verify-outline.c)
+
+Save these supporting files in the same folder. [topic-list.h](../labs/native/score-series/topic-list.h) and [topic-list.c](../labs/native/score-series/topic-list.c) · [topic-text.h](../labs/native/score-series/topic-text.h) and [topic-text.c](../labs/native/score-series/topic-text.c) · [topic-file.h](../labs/native/score-series/topic-file.h) and [topic-file.c](../labs/native/score-series/topic-file.c) · [bounded.h](../labs/native/score-series/bounded.h) and [bounded.c](../labs/native/score-series/bounded.c)
+
+Input for this exercise · [loop-outline.txt](../labs/native/score-series/loop-outline.txt) · [loop-swapped.txt](../labs/native/score-series/loop-swapped.txt) · [loop-order.txt](../labs/native/score-series/loop-order.txt) · [loop-repeat.txt](../labs/native/score-series/loop-repeat.txt)
+
+Open `loop-outline.txt` in your editor. The first three entries cover the while loop, the for loop and nested loops. The last covers the switch statement. The gap between 43 and 50 is intentional.
+
+## 2. Check the file against the original
+
+The four reference pairs are in `topic-list.c`. Leave them unchanged. Run the compiler command first and check the [compiler reference](../wiki/match-photos.md) if it fails.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra verify-outline.c topic-list.c topic-text.c topic-file.c bounded.c -o verify-outline.exe
+.\verify-outline.exe loop-outline.txt
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra verify-outline.c topic-list.c topic-text.c topic-file.c bounded.c -o verify-outline
+./verify-outline loop-outline.txt
+echo $?
+```
+
+![Check the complete extract](../assets/illustrations/c-workshop/score-series/outline-key-24-result.svg)
+
+## 3. Change only the input filename
+
+Repeat the run command for each file and read the status after each run.
+
+| Input | First difference | Expected response |
+| --- | --- | --- |
+| `loop-swapped.txt` | Lesson 41 has the title of lesson 42. | Check row 1 and compare the two titles. |
+| `loop-order.txt` | The first complete entry is lesson 42. | Check row 1 and compare the numbers. |
+| `loop-repeat.txt` | The number on row 3 already occurred on row 1. | The loader returns 1 and identifies row 3. |
+
+These deliberate errors should all give status one. A load status of two indicates a file error. Check the spelling and your current folder before investigating the text.
+
+[Worked lesson](../start/computer-to-c/match-photos/24-meeting-labels.md) · [Episode 484](../videos/scripts/meet-umicom/484-meeting-labels.md) · [Chapter contents](../start/computer-to-c/match-photos/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Compare two kinds of copying mistake using the same four photographs.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Check the four labels before the meeting
 
 1. [Open the practice folder](../start/computer-to-c/match-photos/00-files.md). Leave the four sleeve files unchanged.
@@ -55,3 +112,5 @@ If you see a filename message, list the files in the terminal with `Get-ChildIte
 [Find a field or message](../wiki/match-photos.md) · [Return to the lessons](../start/computer-to-c/match-photos/index.md)
 
 [Compare the printer’s reply](../start/computer-to-c/photo-approvals/index.md) against the approved list.
+
+-->

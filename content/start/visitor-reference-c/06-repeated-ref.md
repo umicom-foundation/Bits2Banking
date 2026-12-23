@@ -29,11 +29,15 @@ A positive result places the first argument after the second. The library only n
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/rank_scores/step-6.svg)
 
+**Do we need to return the difference between the scores?**
+
+Only the sign of the comparison result matters. A positive result orders the first row after the second. Comparing the integers directly also avoids overflow from subtracting large scores.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (a->score > b->score) return 1;` in `rank_scores.c`.
-3. Predict the result of this experiment. Reverse the two scores in the comparison by hand. Trace the first two if statements.
+3. Reverse the two scores in the comparison by hand. Trace the first two if statements.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -126,4 +130,8 @@ Try looking up `R-0780` on that same trial list. The current program should prin
 
 [Previous](05-find-after-move.md) · [Next](07-check-register.md) · [Course contents](index.md) · [Office conversation 722](../../videos/scripts/meet-umicom/722-repeated-ref.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Reverse the two scores in the comparison by hand. Trace the first two if statements.
 -->

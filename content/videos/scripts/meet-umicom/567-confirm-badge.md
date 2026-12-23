@@ -37,21 +37,35 @@ MIT
             value < 0 || value > 100) {
 ~~~
 
-**Sammy** “The sum is 178. The mean is about 59.33.”
+**Adam** “Why refuse the number if the first two digits were valid?”
+
+**Sammy** “The conversion can finish before the text ends. Read the character where it stopped. A decimal point or a trailing space fails this program’s requirement that the entire line be consumed.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Enter 72.5 and then 72 followed by a space.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the entered text visible. Mark the first unconverted character and follow the checks in the order written.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Both answers leave text behind and are refused. Leading white space is accepted.”
 
-**Sammy** “Here’s a question for the next step. Can a long string of digits fit in a long?”
+**Adam** “Can you show me exactly where it stopped?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/11-confirm-badge.md) on screen.*
+**Sammy** “Count two places from the start of 72.5. That puts the end pointer on the full stop. With a space after 72, the pointer lands on that space.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+Input = 72.5     converted part = 72     unread part = .5
+~~~
+
+*Next question on @image1 · Can a long string of digits fit in a long?*
+
+*Leave the [written exercise](../../../start/reading-input-c/11-confirm-badge.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/11-confirm-badge.md) · [Previous episode](566-copy-count.md) · [Next episode](568-revise-badge.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +138,14 @@ Stage the office conversation “Is the first letter enough to confirm a request
 
 [Work through the example](../../../start/reading-input-c/11-confirm-badge.md) · [Previous episode](566-copy-count.md) · [Next episode](568-revise-badge.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The sum is 178. The mean is about 59.33.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/11-confirm-badge.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can a long string of digits fit in a long?”
 -->

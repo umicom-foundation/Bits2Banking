@@ -2,10 +2,10 @@
   "schema": "umicom.learning.pack",
   "version": 1,
   "id": "bits2banking.computer-to-c-lookup",
-  "title": "Finding photographs by caption in C",
+  "title": "Searching function names and C keywords",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 5,
+  "revision": 6,
   "compatibility": {
     "minimum": [
       0,
@@ -21,1491 +21,1427 @@
   "resources": [
     {
       "id": "resource-8afa764d9e13b23cfec9cfc2",
-      "title": "Finding photographs by caption in C",
+      "title": "Searching function names and C keywords",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/index.md",
       "kind": "guide",
-      "sha256": "9d5ad34d4e31ada75d87120f929180ec0205639de0930ee747514988e492b83d"
+      "sha256": "7da3281521e02281b069aeea19aefd9faebca9f84e46017f9379796c88560f06"
     },
     {
       "id": "resource-f1bc4c741a310936261ded9b",
-      "title": "Prepare your search desk",
+      "title": "Prepare the files for the lookup exercises",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/00-files.md",
       "kind": "lesson",
-      "sha256": "e72b1a9d74bda816aee281e9a3bf8037843c7174f36e146df9f7b020f565d813"
+      "sha256": "abaf9b6b6150ef885ecca4b017793e2361db62ac3b886795d4ddecc6e63ac5da"
     },
     {
       "id": "resource-7025c0e6ecc2cf75a3634ebe",
-      "title": "Where would the missing caption go?",
+      "title": "Find where a missing name belongs",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/01-missing-position.md",
       "kind": "lesson",
-      "sha256": "e950692240e3d3c45c7a7c13ddf6bf43026b24d3821cccba3723e57381cd38c5"
+      "sha256": "41c4d4fb7b0fc196331fe44542e7a9ad692e0f14092514362d6a2b5a709d6373"
     },
     {
       "id": "resource-741bb5a3b2042815973f0a46",
-      "title": "Search empty, single and identical lists",
+      "title": "Check empty and single-element searches",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/02-empty-guide.md",
       "kind": "lesson",
-      "sha256": "546809cb9fc78a31ec8f895d7b26309a194a301355d80640be4714eee456899a"
+      "sha256": "f75de3b33697ef513cedb1f92ba8809df898164583a11530489934d4eb9caf23"
     },
     {
       "id": "resource-844836e268a032d884fbabb5",
-      "title": "Does a capital letter change a match?",
+      "title": "Compare uppercase and lowercase letters",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/03-capital-letter.md",
       "kind": "lesson",
-      "sha256": "9cf39e7a050eee7ebff21fdea0ba4c6b41c24409942753e6f3ce57fbd73c371a"
+      "sha256": "bdd0e4b43097223f78b150a99b2697a3a9bc01094b1e97e524279f758529d069"
     },
     {
       "id": "resource-0d6e92c9d078771931b2757e",
-      "title": "Give the request and caption the same key",
+      "title": "Make a separate lowercase search key",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/04-same-key.md",
       "kind": "lesson",
-      "sha256": "06d054a35ebb77e18f9d5fbfaab964a1e3558d583ad00801a36dbd5faf36b9e6"
+      "sha256": "be48216e62a5d5cc548401f42370e15a1bec2a91cb14086181e787201a394ed7"
     },
     {
       "id": "resource-9c30785be27981000f520e44",
-      "title": "Sort the keys before searching",
+      "title": "Sort names using the comparison key",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/05-sort-the-keys.md",
       "kind": "lesson",
-      "sha256": "e1e76f7aec7ab40186a247ace415fc18a21918c37995e39b5395bea5ae9372a0"
+      "sha256": "ae51e44c5150eea2e5519b1d3373859f082c186400d418930c6d9aef7d4e75d0"
     },
     {
       "id": "resource-24e8bb43800cb1da140dc116",
-      "title": "Find all three photographs in a longer guide",
+      "title": "Look up one standard I/O function",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/06-desk-matches.md",
       "kind": "lesson",
-      "sha256": "b546b0d56889574ac014a0859d0814acf44b1ecf517deb8283dc587f01b59047"
+      "sha256": "1c671aaeefa6caca9e9e818b7a7dc27bcd3090111bbeb9ac44ec1c3d0a20552c"
     },
     {
       "id": "resource-b7a1f07788159d09510c6156",
-      "title": "List all the repeated headings",
+      "title": "Count names and calls separately",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/07-desk-repeats.md",
       "kind": "lesson",
-      "sha256": "94ef867392a81a4e33af7150c43e11451168308fe065a3e5786440a761142bfc"
+      "sha256": "5ae797a4b118c05cd42f436403b2ac5b5c7a5fba2e946c4dc7fa15b424a2cee7"
     },
     {
       "id": "resource-82b55de0c5052fd108143874",
-      "title": "Find titles that begin with a word",
+      "title": "Find names that begin with the same letters",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/08-desk-prefix.md",
       "kind": "lesson",
-      "sha256": "b61f9e80f53cb7e5cc1d5c38814ae77f03fbc65db97c56fd09c491c496d61666"
+      "sha256": "f04c2b267762aee05a23430995e6fd4f6cd0d3f8223ceb84df6cf6ba47a59cb2"
     },
     {
       "id": "resource-d033a2ca933cd0159110982c",
-      "title": "Look for letters anywhere in a title",
+      "title": "Find text anywhere in a function name",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/09-part-of-caption.md",
       "kind": "lesson",
-      "sha256": "138c124c67f13890743173d650f449c9fd1128ff2cb8b5ff1ca0f3fd768c49db"
+      "sha256": "8d1b6e6299538a736b9c40e0c6f6c26ae1b54f1d8b75bb75f2dd51da4b82b0ed"
     },
     {
       "id": "resource-f1b57d819613f155097b93df",
-      "title": "Read one complete request from the keyboard",
+      "title": "Read one search term from the keyboard",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/10-read-caption.md",
       "kind": "lesson",
-      "sha256": "8a3906a9bf2bc3cba4025ba4763710e82c3b45de5085f0cbb9c60b854446496f"
+      "sha256": "d65da633565f7c50f66b8ba9cf3a945ae12bf55964f92ae1c41637c7153ab253"
     },
     {
       "id": "resource-b061cd31e514c8e89dbb9ecd",
-      "title": "Recover from a mistyped caption",
+      "title": "Ask again after an unsuccessful search",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/11-try-another.md",
       "kind": "lesson",
-      "sha256": "cb48a8bef85a3cb7fdd66c091e9db45a9fedc79640e65bb0de9f7346b9359389"
+      "sha256": "f58f51ba898be74035a74ff7a4b1cd7c2bc142a0eec9ba346e6b654878c3fe4f"
     },
     {
       "id": "resource-9da8860e87e50d90744df92b",
-      "title": "Build a search desk for the visitor guide",
+      "title": "Compare three ways to look up a name",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/12-reception-search.md",
       "kind": "lesson",
-      "sha256": "3e1f7f1279cff42cb71f89cebe69cec6681fb28e8aa81c026d91389a916b4555"
+      "sha256": "182143d7486a0a24c79e692d659524da425828e53e08e48c63359320d07ab794"
     },
     {
       "id": "resource-4a082d9014be97e0588ce93a",
-      "title": "How many slips are between two marks?",
+      "title": "Count the elements between two search boundaries",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/13-count-results.md",
       "kind": "lesson",
-      "sha256": "21524c63f8557cba99926c9b71a6493cc549c48f5199fbaf2e9e6062eb3c4d0c"
+      "sha256": "a48c8097a62bd1d709521e9683c6fae241c8b65957b9678e32296f1441ce00ac"
     },
     {
       "id": "resource-35d8cfccaa4a9b60b3f0963d",
-      "title": "Did the photographs change?",
+      "title": "Identify keywords before comparing two editions",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/14-compare-editions.md",
       "kind": "lesson",
-      "sha256": "b6b3af56fd1426dcd4d651ae5a83b92bf1f3fb7b0ad7a5e86b60f23a44c2f5fe"
+      "sha256": "f26b91f6f90c37aa5f9eb3ac1baaa805e2b3cfe505afdaad3db94641ff301ac8"
     },
     {
       "id": "resource-7656495310e5f20a5f509311",
-      "title": "Compare the two editions side by side",
+      "title": "Compare the C99 and C11 keyword lists",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/15-count-editions.md",
       "kind": "lesson",
-      "sha256": "92e0305dbf1607216b52f80a6d9eb50045261ceb2b8974bd75217dec8b29d6af"
+      "sha256": "9b5874ad06fd22c84d6fe36903cbd6d8d24b11c692f245b13fae0435c4fe2980"
     },
     {
       "id": "resource-465c332411ae0f0f5c766b30",
-      "title": "Find a photograph after its caption changes",
+      "title": "Look up the same keyword in two editions",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/16-follow-the-id.md",
       "kind": "lesson",
-      "sha256": "0482d2bfb47870f93c833e8dff930f314cbd7efd90f1789aa1112bd7ce86279b"
+      "sha256": "8e4fd2e88966dfb75a566536ec673ea2dc749daa39786f7b51185b2ac2db15b3"
     },
     {
       "id": "resource-33e356c72f6b8b556ad1f602",
-      "title": "Compare picture numbers in the same order",
+      "title": "Check that every keyword is in order",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/17-order-the-ids.md",
       "kind": "lesson",
-      "sha256": "12e1ed982c902fa4326fa82f45d2782125310544afc8933ba72a1bbe85bbd441"
+      "sha256": "14b4f614f07823658be5bd83854a9228c57470aaa2b40c4ab9ab9ff405878e4b"
     },
     {
       "id": "resource-f140fe8aa197ac40677e274b",
-      "title": "Walk through two ordered lists",
+      "title": "Identify the seven C11 additions",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/18-compare-piles.md",
       "kind": "lesson",
-      "sha256": "ad78b15ca40bef6967637fb6ada0b17578c4c4a44df239f0273e1088bb257264"
+      "sha256": "f0956b1eb9c76997947c500fcae96412f16d2b950c2627db24fe315d22c0df54"
     },
     {
       "id": "resource-749355a1554dc84c43de2b89",
-      "title": "Look up the same picture after a reload",
+      "title": "Choose a keyword at the command line",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/19-change-edition.md",
       "kind": "lesson",
-      "sha256": "b2c4769468a05e74bb9564a46e35c578e89f080e0b931536c38cd8673e0b79b2"
+      "sha256": "e742ef47e35ac0a4e1b4b977b3cffee2b55c441881ad8e651350fed894b39831"
     },
     {
       "id": "resource-8b2caf427e8be801d6886bdb",
-      "title": "Keep the current guide when a replacement fails",
+      "title": "Keep the complete list after a short read",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/20-keep-working-guide.md",
       "kind": "lesson",
-      "sha256": "5657d8dea7dae3096800b02f6292ddd6893b6792346ec574afb7d935249cb1f8"
+      "sha256": "866ef618a11f0e84ee50dae061e1bff6fccf4400724572aeda989f9d870fcd9d"
     },
     {
       "id": "resource-410f3f1ce896eb35c4158a78",
-      "title": "Check a print proof",
+      "title": "Check the seven additions before using a file",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/21-print-check.md",
       "kind": "lesson",
-      "sha256": "671678ba2b749fbb71b934f2f9812c436b32f7976c02e3f2378d2ce3ec8201ec"
+      "sha256": "b6ad87e0666a982e2606c7f820259ef448eb6861cf7ed847810836a2b756aac3"
     },
     {
       "id": "resource-ff81bc33eb5608f3f0a173d2",
-      "title": "Read the reason and line number",
+      "title": "Report the first incorrect line",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/22-read-the-refusal.md",
       "kind": "lesson",
-      "sha256": "f4df834ff13daaa33ef1ea856c25044c187ef7e4e31854b2139f6e42b928a91f"
+      "sha256": "a6b51a98cc2925df5de3686783cfd2162acf6467f89db3babfd264addafd3d41"
     },
     {
       "id": "resource-73e780cf0d2c8f6e4c893576",
-      "title": "Find both lines with the same ID",
+      "title": "Report both occurrences of a repeated word",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/23-remember-a-line.md",
       "kind": "lesson",
-      "sha256": "9211bd48bc709c9ddc1520bc1a13d06dbb5d8b4181ed0a67726070de01ea7fd0"
+      "sha256": "84198278452fefac3468ce0e042112aa4a7e02a96732ca89b79a9c1673a96e18"
     },
     {
       "id": "resource-2388f98856e3c25290e4ee8e",
-      "title": "Check a correction against the original prints",
+      "title": "Check a correction against the reference list",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/24-check-the-labels.md",
       "kind": "lesson",
-      "sha256": "38526f99a70a60b808852951fbab69395da153b37b2a3909203c484b1c3ad5a5"
+      "sha256": "bb227443d79fd28c0805fdeeca002c9af83d86aeb042b62af332f820736e8dda"
     },
     {
       "id": "resource-f09f760e48fbbb1328f3f1b0",
-      "title": "Sort picture numbers without losing the pages",
+      "title": "Keep the line number when sorting words",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/25-keep-id-and-page.md",
       "kind": "lesson",
-      "sha256": "d806faa8e283af4c821fdd7976246fa7eb286555a054c49df9ea59f767a47751"
+      "sha256": "08751be6493e08ae7a98ac8094e2468f4bd2c5d2e953edca5a973cf29ecc6e41"
     },
     {
       "id": "resource-18a59b74d115236f3b965208",
-      "title": "Match pages in the old and new guides",
+      "title": "Compare line numbers in two files",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/26-pair-the-pages.md",
       "kind": "lesson",
-      "sha256": "111ddeb2551755d5c1ac5d094dab9cf3fed151b02dc4e742a6c3d338a120ff84"
+      "sha256": "123152347816de09c76d04b2fc12ef9ccb9d14cb159031826a085adefb9ee3dd"
     },
     {
       "id": "resource-39413d000f2c7cd83ae1729b",
-      "title": "Compare a heading from the command line",
+      "title": "Choose a file and keyword when running the program",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/27-answer-the-printer.md",
       "kind": "lesson",
-      "sha256": "dbdcc058fa7e68d38d0aa5abadebb0673b022edca04452031d01d708c7af0fdf"
+      "sha256": "23689fc455b4285d2f6bf51b06165d1d68ecfe24b534c0bfe3b80f4904e5e724"
     },
     {
       "id": "resource-2fcb4e86d60bf632993f8c42",
-      "title": "Make an index for the back of the guide",
+      "title": "Mark the keywords in the three-number average",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/28-printed-index.md",
       "kind": "lesson",
-      "sha256": "3d089e547e5e8d4ebf9dd6620537be959b912956a980dc8fb3a3db531cdebb37"
+      "sha256": "b6fa3b990ca4ac27d53593ed82589fbbca2015514655fe8f72ffd8d6b2f506da"
     },
     {
       "id": "resource-a62f176ccbe8c5795332d6cc",
-      "title": "Choose the printed spelling of a heading",
+      "title": "Mark the keywords in the average program",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/29-choose-a-heading.md",
       "kind": "lesson",
-      "sha256": "cbf8a4f4b4381262587d3e710a035e6fec62c456720a3e63433c3514316b9bd4"
+      "sha256": "e619d91dc2068d31cc075a96a02275a45c7f6ef5d1a600fe1993d8bedf23d239"
     },
     {
       "id": "resource-831f71638bfb2f3c0a08203b",
-      "title": "Print a comma between page numbers",
+      "title": "Group the lines for each keyword",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/30-print-the-gaps.md",
       "kind": "lesson",
-      "sha256": "2e45d0aab60db7a2ba15d1b34c4fb0d78bb3e1c0de7cffa9e7a071e3003fb186"
+      "sha256": "56a2b63d38f441e14f4e56bc5c66943f79e60956886d184ee19ccfe5d8f17bb2"
     },
     {
       "id": "resource-65df0711dfea4ed5d038c581",
-      "title": "Turn consecutive pages into a range",
+      "title": "Combine consecutive line numbers",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/31-consecutive-pages.md",
       "kind": "lesson",
-      "sha256": "2a15fb911315db7270b232b1d4bc8ca6fb437af81b7574a1a70c6123b1c88196"
+      "sha256": "6b836524bd0eaf344529a512fe90dc640d1a584368f05f98b605c7ff38486585"
     },
     {
       "id": "resource-f83ae2380f05679033e2dfba",
-      "title": "Save a new copy of the index",
+      "title": "Write the keyword index to a new file",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/32-save-an-index.md",
       "kind": "lesson",
-      "sha256": "619926b28ceaa3da93895bd5da28396000dbfcaa38a7afeeba916a8be411e2be"
+      "sha256": "96cb8e1e468a98497973ec37c5963fdb239acf832fefe3ee008014dae5fcacf5"
     },
     {
       "id": "resource-6a827890753f20b3f792424a",
-      "title": "Check every line of the saved index",
+      "title": "Compare the saved index with the expected lines",
       "topic": "computer-to-c-lookup",
       "path": "content/start/computer-to-c/lookup/33-check-an-index.md",
       "kind": "lesson",
-      "sha256": "0d3c93a4adf501b7250539dacd0ac91768b3560e06c63ec227f7922be8ab054b"
+      "sha256": "137913f533d5e856cc9ffba0d2ed0ab4c8f555e54bd1fd5b432b4a04ab9aebe0"
     },
     {
       "id": "resource-56e64baa723743e843fcbf14",
-      "title": "Three ways to ask for Lift",
+      "title": "Find the start of printf in four different names",
       "topic": "computer-to-c-lookup",
       "path": "content/simple-steps/three-caption-requests.md",
       "kind": "guide",
-      "sha256": "c63b6bdaa0a16e7f2a8e09d304bdb2d3d4d1ec8b74466bf1b9924ae7d5beddda"
+      "sha256": "d99358a235950beca68238d07b813ac5068eee9a3ff9a8cbd6dea8cd5610dd91"
     },
     {
       "id": "resource-a38b307e36ab52b4d49a5770",
-      "title": "Take two calls using one guide",
+      "title": "Compare exact, prefix and substring matches",
       "topic": "computer-to-c-lookup",
       "path": "content/simple-steps/take-two-calls.md",
       "kind": "guide",
-      "sha256": "9809d56a596432721814d5fdd7ccaa7963b88d3a50f4859fc14f8315d986d755"
+      "sha256": "891f9f1ba984f2e1098539c5c0f54b8af1a8868db951d8cf4984c963525120f4"
     },
     {
       "id": "resource-13c2c6ff7cf7f8311563c3bc",
-      "title": "Caption search reference",
+      "title": "Which files do I need for the string and keyword programs?",
       "topic": "computer-to-c-lookup",
       "path": "content/wiki/caption-lookup.md",
       "kind": "guide",
-      "sha256": "ee333ba9588415aefb251b15b680be92ef7f6428715a1c602fa8f4a0bc5b24dc"
+      "sha256": "0efeee1c9585b9cf3e9f89b490f757366a7ac197552058039d6e44166feeaf0e"
     },
     {
       "id": "resource-91ff894cae9a345e91a1cdf7",
-      "title": "Office conversation 244 — How can two empty answers be different?",
+      "title": "How can three unsuccessful searches give different answers?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/244-missing-position.md",
       "kind": "guide",
-      "sha256": "71ef37547224306ae4bad460854b0660aceea2a836a9fc4e22ebd0b2b83daa10"
+      "sha256": "8421662823d6c88f622125518e03edcf4dc2af0a1c198468ab99c3647d0c0b61"
     },
     {
       "id": "resource-cb2af3941cfa8fd149c33117",
-      "title": "Office conversation 245 — What happens before the first photograph arrives?",
+      "title": "What does the search do when the length is zero?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/245-empty-guide.md",
       "kind": "guide",
-      "sha256": "4a6cc6c1a39e6396f695ea23f64dde55a04bcb35b322aec363a37ee29002a245"
+      "sha256": "631a3d3bf9e1b21015312da96e20a239459f050eb0d531a63152a3d7a36e1c20"
     },
     {
       "id": "resource-30477a68fe3a99cc6bc2337f",
-      "title": "Office conversation 246 — Why did my phone find only one lift?",
+      "title": "Will C recognise Printf if I use a capital P?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/246-capital-letter.md",
       "kind": "guide",
-      "sha256": "94bcaf8fdb5421a2f2ebc61bb0d5c8f9bcfe246f3e2acb1797437fd5bb48c525"
+      "sha256": "3bd795a84caaf3dd543ee25f0268dce2b7b57a978cf752fb759db692bc53d651"
     },
     {
       "id": "resource-6f7447e99745044a4a9269e0",
-      "title": "Office conversation 247 — Can I type LIFT in capitals?",
+      "title": "Can a search accept PrInTf and still show me what I typed?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/247-same-key.md",
       "kind": "guide",
-      "sha256": "7a71e1c677fd1985850bb19ec096966b0535705ef012855c5e3ba70471fd9d1f"
+      "sha256": "1d3f6738c76efb8cc6e452da4ead88896f779a968f0dc55ef4edefb3ede7a514"
     },
     {
       "id": "resource-d3dfc33324cb4ae451aeb041",
-      "title": "Office conversation 248 — Why did you sort the same list twice?",
+      "title": "Why did SCANF move below printf when I sorted the list?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/248-sort-the-keys.md",
       "kind": "guide",
-      "sha256": "cd3836bbe5b51a617d13e5cebc9a9a8e2f50d01db8c155e19b3ad3b7b53ba64f"
+      "sha256": "0cb20f685b41d748dc6c4e014dba18db7b25dd268cb690f37f792b6a6e3bc9e2"
     },
     {
       "id": "resource-a414711412589aa8cd502487",
-      "title": "Office conversation 249 — Can we read the original caption back?",
+      "title": "If I ask for printf, should fprintf be in the answer?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/249-desk-matches.md",
       "kind": "guide",
-      "sha256": "9bd790a652890d55dfa12dc0870d261bbf0aff56bbb45f735445bcef39248e65"
+      "sha256": "6fece13890acc1ac355b6d127c4dd247e854dc817f1e5baa0b73c500aa3516f3"
     },
     {
       "id": "resource-9949335d17043bec7ac38275",
-      "title": "Office conversation 250 — How many captions need a second look?",
+      "title": "How can two functions account for three calls?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/250-desk-repeats.md",
       "kind": "guide",
-      "sha256": "0ae69001de5ce629d3abb6a37079335310fe96e2f87ad659fe26630b937a532b"
+      "sha256": "e61e335906b9466bf017ae3313db46a9fa50b18d2386db565c35c2b3e282f118"
     },
     {
       "id": "resource-aebb526a7202da6499b2feb3",
-      "title": "Office conversation 251 — Should Lift lobby be on the list too?",
+      "title": "How much of a name do I have to type to find snprintf?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/251-desk-prefix.md",
       "kind": "guide",
-      "sha256": "55d62aa13b150987af718596387a640351de1b9dfa0d10a8a2593ca05e70ecc4"
+      "sha256": "a45aeeb0e0c300e2b240511a94bff9bf52febfad5e9605f17501937cd1735346"
     },
     {
       "id": "resource-6b42114eef22d3bcb813e3fd",
-      "title": "Office conversation 252 — What if Lift is the last word?",
+      "title": "Where does printf start inside snprintf?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/252-part-of-caption.md",
       "kind": "guide",
-      "sha256": "e399c6849a8ee1ca6832b07e903e0326c81ce3ad0990edf3471bb14af2029131"
+      "sha256": "cb36bdac8849052a6644babc770d80150127885ef42c34a1de7f593c0ee591bc"
     },
     {
       "id": "resource-ab7872a26a6ff9a77b20b255",
-      "title": "Office conversation 253 — Do I really have to type those quotation marks?",
+      "title": "Is pressing Enter the same as reaching the end of input?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/253-read-caption.md",
       "kind": "guide",
-      "sha256": "fdcbb7bcc777c615dcf2b6770fd89c75c0c832b211278c036944f4691612d594"
+      "sha256": "856dc8599408f20e139c2b0d620c8a50b8f7f68a70080c9e7280a90415e16baf"
     },
     {
       "id": "resource-7b5f3ed2e8099056a1e79d70",
-      "title": "Office conversation 254 — Why did the next search start halfway through my last question?",
+      "title": "Can I correct the spelling without restarting the program?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/254-try-another.md",
       "kind": "guide",
-      "sha256": "178cbdd2b506166ede5ee66a85d22c7cac081455319956e097b945b2867dd794"
+      "sha256": "b4f5da959d84470b4fa0d6495b6853e7a300bee442fd6c8c78ea4ef0b45aac26"
     },
     {
       "id": "resource-4e33e25792171e95b3809c37",
-      "title": "Office conversation 255 — Can I ask a second question without reopening the guide?",
+      "title": "Why does print give us zero, one and four matches?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/255-reception-search.md",
       "kind": "guide",
-      "sha256": "036371f236d1873d567449aaa1bbf5d776dad4232ed5a87ae5ed32c7c97389ab"
+      "sha256": "e7ac04b8c4236c51b3fefe851d4820dee0a229305f5b9653dd219487027f472b"
     },
     {
-      "id": "resource-e77bfda7d204a2fa5ce01c80",
-      "title": "Mark the empty spaces",
+      "id": "resource-a4ba4ebf0d0075addffdcaf0",
+      "title": "Mark the gaps",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-missing-position-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-01-trace.svg",
       "kind": "image",
-      "sha256": "798b7e957b5ee9edfe29f18e48a1fe988331b8f257f52d3dd3aaf0ce9cdf5939"
+      "sha256": "1a5b9b4c60afd75fee1219702561b9303fc879f66fc7a0b4d76ac1e470b32e4a"
     },
     {
-      "id": "resource-28ff93e448c8c8650d9fff7d",
-      "title": "Check the positions too",
+      "id": "resource-9170f0142d0f2fdb4fbc305e",
+      "title": "Compare three empty ranges",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-missing-position-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-01-result.svg",
       "kind": "image",
-      "sha256": "8084258f49c10d0570e2672920e6835bd6666bf8bc45d31f78974f2272898451"
+      "sha256": "61cbbaacaa0458d8c97b6e43ee3f1dd4cf7db378c91567bb53025b091fb3cb9c"
     },
     {
-      "id": "resource-71139db520586668f9c96463",
-      "title": "Before the first photograph",
+      "id": "resource-8fdd2c1246af448fa7cd5f5b",
+      "title": "Read only the stated length",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-empty-guide-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-02-trace.svg",
       "kind": "image",
-      "sha256": "8a018b968ac872746f4b32da0e124f07619409c3c7995260895c29c2db8f3d18"
+      "sha256": "4bb6a8bceb956e00ef9f8d080da2544ff5eac1fb07c8faf58bbd716dcd74244d"
     },
     {
-      "id": "resource-83286ebe7abe8e4476f548e6",
-      "title": "Read up to the round bracket",
+      "id": "resource-3caccfb6ee37f3efeb8c5470",
+      "title": "Follow the upper boundary",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-empty-guide-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-02-result.svg",
       "kind": "image",
-      "sha256": "43ae4c207588da2c74ec223ff762f677e9055261e1583ddc8611fd5791982475"
+      "sha256": "d3069789867aa22ab440b06d52c17831809fb84ec2ab3070e7dedd4eb425d0d3"
     },
     {
-      "id": "resource-e8d0f55080b986c5a97ffd6d",
-      "title": "Look at the first letter",
+      "id": "resource-7bf5cc2efd76b563b1bfa408",
+      "title": "Compare the first character",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-capital-letter-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-03-trace.svg",
       "kind": "image",
-      "sha256": "13096a06140a7368975f0a108c49dc7816fb24c6f66a7fd96037582ff487a27c"
+      "sha256": "e6f8e2f343fa395d0e616d1909851d0291829e6ebceee5010f89df3573f9f80f"
     },
     {
-      "id": "resource-48acad9361ec109528598804",
-      "title": "Two totals for the same request",
+      "id": "resource-d222b1f51368dbad06e7f689",
+      "title": "Read the three comparisons",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-capital-letter-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-03-result.svg",
       "kind": "image",
-      "sha256": "2d1abc891191bde05e4e84cbb020e49d3d5c1ffb742ac6d64be80b48ffd3c814"
+      "sha256": "8cfe108a9bf21c0f49cb049cc7bc5990e5802d66b131c6837e84d73fdca8950d"
     },
     {
-      "id": "resource-36223903820d6dbb21022a43",
-      "title": "Apply the same rule twice",
+      "id": "resource-bb670b0bafc532d776b70254",
+      "title": "Keep the input",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-same-key-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-04-trace.svg",
       "kind": "image",
-      "sha256": "7dca3efd852d2490475b9f92b4d9bda435f3e0b7f2497c12b41210671b6385f3"
+      "sha256": "5301418af9f4114a329d04aaeb50a6a1428ffce37ee3d6a92e7a9bde81900377"
     },
     {
-      "id": "resource-3b11831bb462ff5bb2010389",
-      "title": "Which question can we use?",
+      "id": "resource-e53504c8e35592d112a7ed9c",
+      "title": "Check both spellings",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-same-key-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-04-result.svg",
       "kind": "image",
-      "sha256": "21cffc514b773b54c13ef42c27bebe69d86657d2464ea67e7c24ac77f9d4c8c7"
+      "sha256": "a3bd172547f7c506646e1c3cc4815bb0de338afa3bf8d1dd6025731eb7c81d7c"
     },
     {
-      "id": "resource-c0eb41459895b6d0ed205f81",
-      "title": "Are these keys in order?",
+      "id": "resource-61b9999323e60dc4a9b4c80f",
+      "title": "Pair the two spellings",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-sort-the-keys-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-05-trace.svg",
       "kind": "image",
-      "sha256": "312213c7e2eb6108607145ade3a768d111c1946cd05c9b24b47fce04840807a4"
+      "sha256": "c5325f2c0da238dd2a9e847a3d6ef4309c50f580bb90fccbe7ddd5c24edf4035"
     },
     {
-      "id": "resource-e3d37a67fa1d053edfb3b748",
-      "title": "Sort the copies",
+      "id": "resource-f276685f91508f02f1ee6ac8",
+      "title": "Read both fields after sorting",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-sort-the-keys-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-05-result.svg",
       "kind": "image",
-      "sha256": "5507b53be7ba3daac27b0593f47d85b995a33e1504be94ecb70a681dfb46818f"
+      "sha256": "2219464c61170665e853f3b475cc136c5375d323a4ce8fce7eb6a00ac9f3ee7b"
     },
     {
-      "id": "resource-dd071b109943eea2e93fd040",
-      "title": "Read the original through its page number",
+      "id": "resource-de8137a51b90bb9c532c61f7",
+      "title": "Compare the whole name",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-desk-matches-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-06-trace.svg",
       "kind": "image",
-      "sha256": "7a6cfebb3f80ffdfb2babb62b07fbb0c12dc9af5db8f2bf161f0bb7982a8ec00"
+      "sha256": "95b0bd6bcbd754eefc8845e6134a3e09fa50a152bf95ed81e79e74fb78bf6b2e"
     },
     {
-      "id": "resource-c8fe3187731cdcea28fca8f9",
-      "title": "Three whole titles match",
+      "id": "resource-85cfdbbc07959b6e9b570e35",
+      "title": "Read an exact result",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-desk-matches-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-06-result.svg",
       "kind": "image",
-      "sha256": "b9137bfaaa67b2bbb004d2d5a613ea400dae15ca95b572a24db46a3d8bf97e33"
+      "sha256": "a3a73e5b9afa249e073ef1ed055e83fd8ddcdf5af5e78b924fd8ed23c7fdf5de"
     },
     {
-      "id": "resource-4ee6b8b92966e93df45cb42d",
-      "title": "Sort the headings into groups",
+      "id": "resource-28ff507d882b712ead4b7d4c",
+      "title": "Count one name at a time",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-desk-repeats-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-07-trace.svg",
       "kind": "image",
-      "sha256": "f26a75eafd98fd2cbb705244321ed77e2be8f7f268821ddb1e2879da4e27c024"
+      "sha256": "df303848a563c7c828db8261b71721902aa029649337ae9f66133f3bdb8b5ad3"
     },
     {
-      "id": "resource-72ef1e2df92b57cb0c29d563",
-      "title": "How many lines will she review?",
+      "id": "resource-276e5f77a7ffdccf1713fe16",
+      "title": "Check both totals",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-desk-repeats-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-07-result.svg",
       "kind": "image",
-      "sha256": "092e246b91271f477797b935a505eb5d10f750a47e972ca2850c510493900174"
+      "sha256": "04390317b4d33b8b0458515d976a3d8d8024c650b8b57dcc85136011edf5dc84"
     },
     {
-      "id": "resource-5e0092d347a9fd23cc831d62",
-      "title": "Read just the beginning",
+      "id": "resource-d9176f4a489cc0503c670ce7",
+      "title": "Narrow the prefix",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-desk-prefix-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-08-trace.svg",
       "kind": "image",
-      "sha256": "ae4db9a2743343279ecb6a271d5ed045185b5f3e73ec5f2a615f9bde039e3fbd"
+      "sha256": "416287b8120ec1068c797a8d386d52cfc17a1bd17a262ad1e049a568b332b638"
     },
     {
-      "id": "resource-8826069504260220ad75c602",
-      "title": "How much does the caller remember?",
+      "id": "resource-c4d5904924534bd172565bab",
+      "title": "Check two letters",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-desk-prefix-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-08-result.svg",
       "kind": "image",
-      "sha256": "f7973991ee4c1a44d39fb9a1167ebeaac8e90fc678c1ab849aa8c7961cbf6b36"
+      "sha256": "f419299e0b0538a457078147a837a21f768ce309943cb8650142fc7c67d72a9f"
     },
     {
-      "id": "resource-feea1512b7d114cb7674706c",
-      "title": "Count from the start of Bay lift",
+      "id": "resource-7511a3379482b330d2bbb4d3",
+      "title": "Count the leading letters",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-part-of-caption-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-09-trace.svg",
       "kind": "image",
-      "sha256": "a3ab5d7c5dc69a4aa752e9c70d8efe8aac95e3ea7ee0ccc6152f59cc1378a454"
+      "sha256": "905c47aeef03672d3da23eec2552de667ec85a513d5e57a50c5a756681d8ca8a"
     },
     {
-      "id": "resource-87e59aa9dbf8cab60afb71e5",
-      "title": "Where did the letters begin?",
+      "id": "resource-a99d61d7abc56a0a3abba895",
+      "title": "Check every offset",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-part-of-caption-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-09-result.svg",
       "kind": "image",
-      "sha256": "3d92aff767381a8736923f3313fb3cd5c70470a50af1395e93ec3b65985f2a64"
+      "sha256": "a97734be20100d6451876f14fa2a914f33f2e3432fb27842c22e0e81d2075a72"
     },
     {
-      "id": "resource-6b009ba01ec9a6c7b5f74cfb",
-      "title": "When do you type the name?",
+      "id": "resource-0df97f22d2a297bc61d94bd9",
+      "title": "Read the keyboard states",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-read-caption-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-10-trace.svg",
       "kind": "image",
-      "sha256": "1238cf48c8f71c884726a4d51052619149fa19f0ef45aa9cd485c1926b68f6a2"
+      "sha256": "40fe0991e1080a4ab1ebf9e93f7f745647a092c296c862f85c117fc001471367"
     },
     {
-      "id": "resource-ce95109d35f393d79080e9df",
-      "title": "Read one line",
+      "id": "resource-6131bdcee640df3907e8134f",
+      "title": "Try two runs",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-read-caption-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-10-result.svg",
       "kind": "image",
-      "sha256": "b1c3262c4db5621d8c5c672f62990727d2d10e0a1876a59885b7fd0f9c32b911"
+      "sha256": "45340c708410bf858c83a559e0983ec3ec335fa4d35044cf74a08d16ff4a5080"
     },
     {
-      "id": "resource-ca00e5712c47957bbefebd76",
-      "title": "Finish reading the line",
+      "id": "resource-a4752e11c2ddf5d8c606a1ac",
+      "title": "Decide whether to ask again",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-try-another-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-11-trace.svg",
       "kind": "image",
-      "sha256": "f6b7af67b629acd18da859df3fd6e81e5a109aaa20f7c483325dd0b9b82d465d"
+      "sha256": "062a0d4491bccbbdc3fe093104d36b3c4a09339cf74837d9244f6fde8a22db08"
     },
     {
-      "id": "resource-e233f557298d97d476db3bfe",
-      "title": "A fresh request",
+      "id": "resource-4696e38632a120d2ce248fc6",
+      "title": "Correct the search",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-try-another-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-11-result.svg",
       "kind": "image",
-      "sha256": "eb8aee26af5fd5cad93d8880cf0c77f4e176085a08728daac123b618a8994b7a"
+      "sha256": "51a510be09b42712b5776d0e27d79e6f7282b7cdcd7601c967b5fc9ff5f265db"
     },
     {
-      "id": "resource-e2a0d167d0d9e2357789d312",
-      "title": "Keep the guide open",
+      "id": "resource-fd52ee7d44512307bf433640",
+      "title": "Compare the rules",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-reception-search-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-12-trace.svg",
       "kind": "image",
-      "sha256": "308b8fbfe3d98668a13749804ff60c15c3cfbe6d20a3eed8a016c51939bb52fa"
+      "sha256": "6d313b5c658319babb84350c745386af5512ff1b2d5954dc6dca725e15b4895f"
     },
     {
-      "id": "resource-44b07d4f24bd822e37904999",
-      "title": "One edition, three requests",
+      "id": "resource-ce7025e9d6f7612ebacbd370",
+      "title": "Read the counts in order",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/desk-reception-search-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-12-result.svg",
       "kind": "image",
-      "sha256": "e2383c8a7bffac148a357204c850811c63d8f1dd53663274e23c18af497f0a97"
+      "sha256": "9e2c42850d12ba1d7ca70b4c0238943834a94adcce5c3c791349798872aedb57"
     },
     {
-      "id": "resource-e7ccba0ce3021a4ed53bc3be",
-      "title": "desk-key.h — Define one search key that fits the title space of a picture record.",
+      "id": "resource-293901e20c6224f83e16fb19",
+      "title": "missing-name.c — Locate a missing name between two groups without reading beyond the index.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/desk-key.h",
+      "path": "content/labs/native/score-series/missing-name.c",
       "kind": "example",
-      "sha256": "7099fc598c3df7eaaef51ab2d41da77c83815564ed28c47342abcd60dbbd49cb"
+      "sha256": "bb381961b258991f9352533558061397927177c26aa446fc48a46a3d0518ef9a"
     },
     {
-      "id": "resource-42f1c91f98afe4af5af24440",
-      "title": "desk-key.c — Use one lower-case spelling for both sides of a printable ASCII caption search.",
+      "id": "resource-ddbea9c9d30d7a1e2706eb4a",
+      "title": "search-limits.c — Check an empty input, a single occurrence and two equal names.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/desk-key.c",
+      "path": "content/labs/native/score-series/search-limits.c",
       "kind": "example",
-      "sha256": "343c455135277619a44442db5990563cc196efd095f1a54208aa1079030526a8"
+      "sha256": "993b97a81824427a1897a2a31e22b063227549bd5146bd9862dead21edf0ecc5"
     },
     {
-      "id": "resource-4372d65b4a39e159d6843f91",
-      "title": "desk-guide.h — Keep original pages and a searchable copy together for one visit to the reception desk.",
+      "id": "resource-8ab5b8f85e9ae3771e96833a",
+      "title": "exact-case.c — Compare the exact spelling of the output function with two variations.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/desk-guide.h",
+      "path": "content/labs/native/score-series/exact-case.c",
       "kind": "example",
-      "sha256": "b70cf182f0db35bd6295ed217ce4608785171f56bc1d8e6fb4d131c0171c0bc0"
+      "sha256": "405d8d6dfaff1a2ac843287b06c918e62f04a97cc26c6d732f526620c7a965b8"
     },
     {
-      "id": "resource-5560af7c629f4b52e260669d",
-      "title": "desk-guide.c — Build an independent lower-case index without rewriting a title or retaining a partial edition.",
+      "id": "resource-474e9bc2a817f046c49ecf91",
+      "title": "io-names.h — Declare the sample of standard input and output functions and the search modes.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/desk-guide.c",
+      "path": "content/labs/native/score-series/io-names.h",
       "kind": "example",
-      "sha256": "7289cc6ff36780206ec2bd0fae56b05ac39294ea1f4061097f5925dc61f62a8f"
+      "sha256": "de5ebf5c6298cd9c0015c25a0c5896564cb176d7b20428ae5785b65d8ce2ba3d"
     },
     {
-      "id": "resource-0eb9625b16aee6e7a28a6b2c",
-      "title": "reception.csv — Nine pages with two identical Lift headings, an alternate spelling and two longer captions.",
+      "id": "resource-4b9b7d15a55eb539ba7dbb96",
+      "title": "io-names.c — Match a nonempty search key against selected standard library names.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/reception.csv",
+      "path": "content/labs/native/score-series/io-names.c",
       "kind": "example",
-      "sha256": "8ee21ccaeb277b13239392ac188fed85680415f6bd97ff779f5c7b2681ec45e5"
+      "sha256": "c55e289ae46a97afddb705a7f28597156fac444c3fe1bc87a6868ac71f0ab8f1"
     },
     {
-      "id": "resource-c4c2eb0b166ed6a8beb67712",
-      "title": "missing-position.c — Check the exact position of an empty group on a sorted index.",
+      "id": "resource-98a3b0dd19545f4dd0822710",
+      "title": "lower-key.c — Lowercase a lookup key without changing the original function name.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/missing-position.c",
+      "path": "content/labs/native/score-series/lower-key.c",
       "kind": "example",
-      "sha256": "dad0216ad1dd89b0f47927bdca18274c8bdbe232a3d0555a2f474bec5df7dcad"
+      "sha256": "e1b2d5fa4b5778a24b1a901823e93a1bba8db560e50a4b146af7f45d24f5e8f2"
     },
     {
-      "id": "resource-671f708417a7ce705fb4539e",
-      "title": "empty-guide.c — Check that empty, one-picture and all-equal indexes give usable boundaries.",
+      "id": "resource-30b01fa6375cf284eb9e9d3b",
+      "title": "sort-keys.c — Sort the lower-case keys and retain the original spelling beside each key.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/empty-guide.c",
+      "path": "content/labs/native/score-series/sort-keys.c",
       "kind": "example",
-      "sha256": "dab37f75e61d402655ced0acec6ef35b4a885233bf304fa1a429ee76be811448"
+      "sha256": "b8465139975e3475d88e0876dc262f10f8ebb49f31bf6982832c5887047162fc"
     },
     {
-      "id": "resource-e88077ffe800ed71f394e22d",
-      "title": "capital-letter.c — Compare the original titles with temporary lower-case keys while preserving the printed text.",
+      "id": "resource-f8de7bec7c7febc3e3fa0ee9",
+      "title": "lookup-io.c — Look up one exact function name supplied on the command line.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/capital-letter.c",
+      "path": "content/labs/native/score-series/lookup-io.c",
       "kind": "example",
-      "sha256": "3b8846561cb7a8d7e7a1cf276a74d7ce49a3ce2e9329cc3846a682054a865efd"
+      "sha256": "31405b5cb49f2c6ff0a9dd7ae720103c9d966d0cfa70c4c3774a22e8ef5c9e90"
     },
     {
-      "id": "resource-2f03e2b1e5f4c6282187346b",
-      "title": "same-key.c — Validate a complete request before comparing its key with a caption key.",
+      "id": "resource-585da4dec76332a53e267175",
+      "title": "count-uses.c — Distinguish entries in the function list from occurrences in the average program.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/same-key.c",
+      "path": "content/labs/native/score-series/count-uses.c",
       "kind": "example",
-      "sha256": "056a3c0f8aa1bd5ffc18550e42e0b3148c9304a6316477ee979ab01807e2d8a6"
+      "sha256": "7f6df7332e93e250828795e3b2a5659ca5f0a4baab56f55fa1763d772ee00942"
     },
     {
-      "id": "resource-38b21f2a3252bbc9cdd3d171",
-      "title": "sort-the-keys.c — See why changing letter case after sorting can separate matching keys.",
+      "id": "resource-7b90fca3d61284fdcf557bf8",
+      "title": "starts-with.c — Use the length of the requested prefix in a bounded comparison.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/sort-the-keys.c",
+      "path": "content/labs/native/score-series/starts-with.c",
       "kind": "example",
-      "sha256": "61cb17f078f14f9880aae5025fdf8333f31898dab37f578be56a8303b7e7f274"
+      "sha256": "b5a4b3c98e2d401b51a30b2742fb8c377a96eafeeb4786e31ca836f5d8bf8cee"
     },
     {
-      "id": "resource-5b5185a19ba89594bd4e4fd2",
-      "title": "desk-matches.c — Use a sorted key to recover every original page and its unchanged caption.",
+      "id": "resource-29f75422aab25e47f5f56e7b",
+      "title": "contains-name.c — Locate a sequence of characters and print its offset in each matching name.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/desk-matches.c",
+      "path": "content/labs/native/score-series/contains-name.c",
       "kind": "example",
-      "sha256": "8726fb704f4729e2e2ca95ae9aa3119e27a574cb29f1d05e193454259c712fbb"
+      "sha256": "350e0fbc020fb01bdab071679e6895dd81b7303b7ec7d6fbbc3738da63643aaa"
     },
     {
-      "id": "resource-c912fe7e94e53a1c4589e2e9",
-      "title": "desk-repeats.c — Report each group of repeated search keys once with its page numbers.",
+      "id": "resource-d9924a67a7cc889916bf2686",
+      "title": "read-io.c — Read one search term while distinguishing an empty line from end of input.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/desk-repeats.c",
+      "path": "content/labs/native/score-series/read-io.c",
       "kind": "example",
-      "sha256": "f64cb243d1dbc113bfa3cf74558504078ed26a13a14ffa05a8b445053e2b132b"
+      "sha256": "0a7828f916a8f97637bbd8477800b02f551a228759bb49621a1ca7520b5f55db"
     },
     {
-      "id": "resource-597eabb108d4b76e6ba1ad26",
-      "title": "desk-prefix.c — Start at the lower bound and include every consecutive title with a matching prefix.",
+      "id": "resource-ed87e42c7383087f2c757cfe",
+      "title": "retry-io.c — Repeat a search after a rejected line and stop on a match or end of input.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/desk-prefix.c",
+      "path": "content/labs/native/score-series/retry-io.c",
       "kind": "example",
-      "sha256": "5b10d801a9b123c4283d05866240a15b6731efaeaafe83e50b0ddb6efa64cc5e"
+      "sha256": "50c557e9fac1036a8b9d16ab0fefd7e690c046d2890b2ef8ef1e924a6468eecc"
     },
     {
-      "id": "resource-3b03c9ee9da3dd3015c4fc05",
-      "title": "part-of-caption.c — Find a short sequence of letters inside any caption and keep the guide in page order.",
+      "id": "resource-50638222dcb9cea07e2039b0",
+      "title": "search-io.c — Compare exact, prefix and substring results for the same search term.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/part-of-caption.c",
+      "path": "content/labs/native/score-series/search-io.c",
       "kind": "example",
-      "sha256": "399cfa911d328b37d01eeabddbebc3c08b9072a76bc27c0ed94fc2cd376c6f4b"
+      "sha256": "50f544ec8045b042c52af0bfb7c804357467e056c596916feea5282c6fd87b17"
     },
     {
-      "id": "resource-114bc074ece6b1ca0dab7800",
-      "title": "read-caption.c — Read one line from standard input and distinguish a blank line, an invalid row and the end of input.",
+      "id": "resource-cd5daeec04aecfc30434d0f2",
+      "title": "c-words.h — Expose the keyword lists from the C99 and C11 drafts for exact comparisons.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/read-caption.c",
+      "path": "content/labs/native/score-series/c-words.h",
       "kind": "example",
-      "sha256": "d23b844b958a0b9e8de6debceb198b770d7e11dfd2ac75e9226571b6d87a5862"
+      "sha256": "017c3ebb828ed2befc1a261c79796975e05b91036e3cd4c282bcbdc55e2f90e6"
     },
     {
-      "id": "resource-4d8e10c234f3b3a9de168f68",
-      "title": "try-another.c — Reject an unsuitable request, finish reading the line and accept a new question.",
+      "id": "resource-30f70ef0f700adf3074b0667",
+      "title": "c-words.c — Keep two independent keyword tables ordered by spelling for the comparison exercises.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/try-another.c",
+      "path": "content/labs/native/score-series/c-words.c",
       "kind": "example",
-      "sha256": "a872f3a8450e5ac35cdf81b36965cfd4eb9a2869afcec952c71971344b9af1d3"
+      "sha256": "0f4781d099eb9bfa7d42ed19c87dd251e545789cb40fd6eff09d8b83e73092a7"
     },
     {
-      "id": "resource-7dc780787b444bf1bc24221e",
-      "title": "reception-search.c — Keep one checked index open while reading a sequence of complete caption requests.",
+      "id": "resource-f6a22e93a6237997410abed6",
+      "title": "keyword-totals.c — Compare the lengths of two complete keyword tables.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/reception-search.c",
+      "path": "content/labs/native/score-series/keyword-totals.c",
       "kind": "example",
-      "sha256": "7030f7c71aaf5d323dfa31ab47269e60ac62a0bd84435fbc018f39a3afcc7001"
+      "sha256": "eccf71c8811d5d83a7552c15681c09705043dcaffc3bd73d86093c5a640a5ff2"
     },
     {
-      "id": "resource-da50e153aac459d411d84628",
-      "title": "record.h — Picture record reader",
+      "id": "resource-006d56e0c46095ac1063c4c8",
+      "title": "locate-int.c — Find the same keyword at different indexes in two standard editions.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/record.h",
+      "path": "content/labs/native/score-series/locate-int.c",
       "kind": "example",
-      "sha256": "58ae72c8847130d38b59ef21a677dd69131884c46243fdf32cd6b1df3f96a8fb"
+      "sha256": "d0c04bbe1fe0dd48fb035b099d4b0358b24f2c1e3b1f7519d377b9918a511e05"
     },
     {
-      "id": "resource-7212ac9e589f1829ef4b3785",
-      "title": "record.c — Picture record reader",
+      "id": "resource-4e20ea86d9f3bc239813e473",
+      "title": "word-order.c — Verify strict order and show that a repeated keyword fails the same check.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/record.c",
+      "path": "content/labs/native/score-series/word-order.c",
       "kind": "example",
-      "sha256": "4cad8baeba3618c24614b2ca466939333f7afdf7d0a3c867941e4a098b4daa4f"
+      "sha256": "dbfed43fb5b076412540fc428ecfc24521e9333b3d5d28367f899deab837c640"
     },
     {
-      "id": "resource-6eb73527e5b4df9cf49da6da",
-      "title": "csv-picture.h — Picture record reader",
+      "id": "resource-4bb4a25c7c298adc458e05de",
+      "title": "new-keywords.c — Walk both sorted tables to identify the C11 additions.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/csv-picture.h",
+      "path": "content/labs/native/score-series/new-keywords.c",
       "kind": "example",
-      "sha256": "18ab0fa0fd7bcc5db19d05d2c8eef5ed8eba3c8577afdeabb901e82638446d4e"
+      "sha256": "23a28f42a5ec225ac853dec45b456a6e5fa51a140dcddf4f4c884d819bb1fb5d"
     },
     {
-      "id": "resource-495cc51087c8af0e25877243",
-      "title": "csv-picture.c — Picture record reader",
+      "id": "resource-7b0f32043ae8db40b3fc300c",
+      "title": "lookup-edition.c — Ask whether a word belongs to either standard without dereferencing a missing result.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/csv-picture.c",
+      "path": "content/labs/native/score-series/lookup-edition.c",
       "kind": "example",
-      "sha256": "a53f1989c57b69f1d60f1d38fbfaa80b0edc450e809952f04e7f8ac4518e16a4"
+      "sha256": "c8c77fd1f3f9e354518dae8a8ad500d994bce5ef2974314fd4bfa6b2e2c19a5a"
     },
     {
-      "id": "resource-65fddf3613a8450dc52e00b7",
-      "title": "album.h — Picture record reader",
+      "id": "resource-817323923e8d900a69628937",
+      "title": "additions.h — Represent a checked selection of C11 additions by indexes into the C11 table.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/album.h",
+      "path": "content/labs/native/score-series/additions.h",
       "kind": "example",
-      "sha256": "57ea8f163756e5939413173720fa0a1037d9bb7e68ce268de7c8fcd7367a9709"
+      "sha256": "a00042f156445f152669b122c2a4f71301883204364bc3567c8a8eb6f77ef201"
     },
     {
-      "id": "resource-6a55b6a7b16aa23f79962880",
-      "title": "album.c — Picture record reader",
+      "id": "resource-5108246e54ed8bba94e99033",
+      "title": "additions.c — Check membership and uniqueness before replacing the selected keyword list.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/album.c",
+      "path": "content/labs/native/score-series/additions.c",
       "kind": "example",
-      "sha256": "19331554d8e514d61b1eeb0d84d4b9b81b714378f7a0f68f0bffc0caeb6c334c"
+      "sha256": "21da4a6591c8b13abc73008299da54b16008e21743d55fd8296457bf00428ca3"
     },
     {
-      "id": "resource-5ea785f97bf844b8a6750ec2",
-      "title": "album-file.h — Picture record reader",
+      "id": "resource-69f6f2c3f5a3504ba681cc17",
+      "title": "retain-words.c — Keep a complete selection when the next input ends prematurely.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/album-file.h",
+      "path": "content/labs/native/score-series/retain-words.c",
       "kind": "example",
-      "sha256": "bcf01c48b0cd572d96167ee7b0a42461f968047d1a4c290fd6508738a1668aab"
+      "sha256": "a04f3f44167da39e0a0cbc2d66684538dd67012fea8ea15a86cdcb9be6babf51"
     },
     {
-      "id": "resource-48798e4cd44988f1a61ebb57",
-      "title": "album-file.c — Picture record reader",
+      "id": "resource-6f952efd58ea6609ca9d0df1",
+      "title": "word-error.c — Report the first line that does not contain a new C11 keyword.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/album-file.c",
+      "path": "content/labs/native/score-series/word-error.c",
       "kind": "example",
-      "sha256": "bcf7980c9664c4a39dc3daec95e913e6e638dbd8b3d10f0aa8e4c08e2b17fd44"
+      "sha256": "8e1fc86630aa8a2bca2ed461a33c8eee7035799d3247897a255b9211e9615e9e"
     },
     {
-      "id": "resource-3e004d6ecb76688bcf2d39db",
-      "title": "caption-index.h — Picture record reader",
+      "id": "resource-8e587e01caffa1233bb95638",
+      "title": "repeated-word.c — Report the earlier and later occurrence of a repeated keyword.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/caption-index.h",
+      "path": "content/labs/native/score-series/repeated-word.c",
       "kind": "example",
-      "sha256": "9aba5d1fa665fb9958e45efb2bd9b754b489ab475cf474d3b82fb843d646a326"
+      "sha256": "3bedcaa240d7a5680f79291266b4bd57e174ed7a568226027ee19cb8d84193c4"
     },
     {
-      "id": "resource-6561b72facbfa4d6edf8e720",
-      "title": "caption-index.c — Picture record reader",
+      "id": "resource-42768a2c655440be198ae1ed",
+      "title": "missing-word.c — Compare a rejected draft with the complete seven-word list after a manual correction.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/caption-index.c",
+      "path": "content/labs/native/score-series/missing-word.c",
       "kind": "example",
-      "sha256": "fb53c1400eb8b8b1e032f6c162ca63747470312b6ebc094702f29e2eda8106ca"
+      "sha256": "c26dc0ba5dfabcd30c23149e96fa9f2d33402824a2690d77bffbf57b1d299f13"
     },
     {
-      "id": "resource-589e003e5515001fd6814ec3",
-      "title": "caption-range.h — Picture record reader",
+      "id": "resource-fade856724b8c2597daa9fbc",
+      "title": "sort-words.c — Retain original file line numbers when sorting selected keywords.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/caption-range.h",
+      "path": "content/labs/native/score-series/sort-words.c",
       "kind": "example",
-      "sha256": "91fbcc4a79a83c94d83b23dd2d4e81dcf44ea0572f4e3d06305b51eccc0cde16"
+      "sha256": "7ffe58eb09dc9d657e60b7f422e16a61ccd80f5f92fe985d71c2f5cae99d7df5"
     },
     {
-      "id": "resource-c42c5ac279c81a515be4b577",
-      "title": "caption-range.c — Picture record reader",
+      "id": "resource-80d87e33cfc0e49584739dd7",
+      "title": "line-changes.c — Find each spelling in both selections and report its original and revised lines.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/caption-range.c",
+      "path": "content/labs/native/score-series/line-changes.c",
       "kind": "example",
-      "sha256": "c54732600a39344d52f747b3950043e296688cfbb9846e567f1a01c37d2fe12f"
+      "sha256": "a952ba40f4433ea8f5a2adda83c8b2a0009469e237c9d781881c0559c9c4f271"
     },
     {
-      "id": "resource-9735461105580c9e7c1b53ad",
-      "title": "row.h — Picture record reader",
+      "id": "resource-a24675c31f068839443330d8",
+      "title": "query-word.c — Find the line occupied by one selected word in a named input file.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/row.h",
+      "path": "content/labs/native/score-series/query-word.c",
       "kind": "example",
-      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
+      "sha256": "81cbc5154da7a7804f3f37ad25edc1d32fb9529cfc68ea6160f2907105f6ac26"
     },
     {
-      "id": "resource-36235d0a672f6d9d019d0f7a",
-      "title": "row.c — Picture record reader",
+      "id": "resource-708e93bc809093c0b86d2bd9",
+      "title": "word-lines.h — Associate each keyword occurrence with the line in the average listing.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/row.c",
+      "path": "content/labs/native/score-series/word-lines.h",
       "kind": "example",
-      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
+      "sha256": "a2e719408f598fd197b523278183b381277d66e1c41fd05c673b80bc82d1f2cc"
     },
     {
       "id": "resource-2a79ad5f684275e2c10c092e",
-      "title": "Help a caller with an older guide",
+      "title": "Find which C keywords were added between C99 and C11",
       "topic": "computer-to-c-lookup",
       "path": "content/simple-steps/compare-print-editions.md",
       "kind": "guide",
-      "sha256": "83b1d739d3e6ce04b924e235277f2a17ad0a10df9b55dc788745340979fa290b"
+      "sha256": "bf14c52092e7d96f559afcea37496ae03c9490ef0e20aa4c2aca10e0981bedb3"
     },
     {
       "id": "resource-b63175f0ddc89d6eaf384949",
-      "title": "Office conversation 256 — Can the list change while the total stays the same?",
+      "title": "Did C11 add seven keywords or just seven more lines?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/256-count-editions.md",
       "kind": "guide",
-      "sha256": "f884ea8de77becd370a3b74d4de0255a90cc003820deb7e06dd06fcd844f5fa7"
+      "sha256": "b845288ee87399bca44856cc715ae6d5476c56e34648bf997ade6b41c322cef6"
     },
     {
       "id": "resource-2590d069f51be4362fd343a9",
-      "title": "Office conversation 257 — Did we lose picture seventeen?",
+      "title": "Does int have the same index in both tables?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/257-follow-the-id.md",
       "kind": "guide",
-      "sha256": "abf2a9bffcfe94d765867025b3c95b96a2a18164e13e4e4b2ec150ee9c40aa5e"
+      "sha256": "7fe0ce3595dc618d9a0fc75f78577d00c31d51a9cdf1d7c61466e9ee6083478b"
     },
     {
       "id": "resource-b4a0301cadb60bb2ff781f85",
-      "title": "Office conversation 258 — How do we compare two piles without moving the pages?",
+      "title": "Why is equal a problem in a sorted list?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/258-order-the-ids.md",
       "kind": "guide",
-      "sha256": "c7f3fc1fad293e096fc7056e504178528c0410bfbedecdbbbefd9fde92c301d4"
+      "sha256": "d644336d99a564c3ff5c1c8f5a36dd90b5d77bd4bfa851dd3247cba3b4f9f040"
     },
     {
       "id": "resource-40aee9e1f0799af5a7af5c58",
-      "title": "Office conversation 259 — Which picture numbers stayed on the list?",
+      "title": "How can we find the new words without searching from the top every time?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/259-compare-piles.md",
       "kind": "guide",
-      "sha256": "a730e706e48df19a0660376e51d8854568c11eac6d575affe35ade9ce0e32c77"
+      "sha256": "69baae0e39588eb12d9a1a892fac5f196e76e54afde5803067d17e6c74868eba"
     },
     {
       "id": "resource-f2fef00c06a8ea3906f0dfa2",
-      "title": "Office conversation 260 — Can we keep our place when a new guide arrives?",
+      "title": "What will the two lists say about printf?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/260-change-edition.md",
       "kind": "guide",
-      "sha256": "07fc18a3f7a119bd6d6c4d22241557e5b575a1884c9b7b71646a6ece597b4834"
+      "sha256": "8e2f87c0534f1872216f89b0fce692fba89704847303b024706ea04b30a65a6a"
     },
     {
       "id": "resource-e58531252680944d3eecfa0b",
-      "title": "Office conversation 261 — What if the new file uses a number twice?",
+      "title": "What happens to our seven words if the next file ends after six?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/261-keep-working-guide.md",
       "kind": "guide",
-      "sha256": "a21dbe8cb8f772b58ff64b66a77a06f6e8fa9c06bcbe903df840765ff20850ba"
+      "sha256": "4f6b04a4a52c1f442fb33f9962f2e8fecd6349e59c032066d42a09884d3b4369"
     },
     {
-      "id": "resource-fca845de701927122ad9e51e",
-      "title": "Open both copies at page 4",
+      "id": "resource-457b63f194d0127715eb0778",
+      "title": "Read a declaration",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/edition-count-editions-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-15-trace.svg",
       "kind": "image",
-      "sha256": "28c21b07cb7e64d68256b53148d33f4bc88dffec7093e79fcdd6b034387c69f8"
+      "sha256": "e7f66cce63d507e6d5b38ddd8e823000ab9a4b2b57b794b43df302d3a3e4c42a"
     },
     {
-      "id": "resource-5d0ad3964ee22b4b05a6e8da",
-      "title": "Same total, different pictures",
+      "id": "resource-81ddb5e2fdd9f6db55060469",
+      "title": "Compare table lengths",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/edition-count-editions-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-15-result.svg",
       "kind": "image",
-      "sha256": "5c0abd3eef452cd39ffe9a2c13959ef8d581d54cb4a4d09af6b14b4a2c785f05"
+      "sha256": "90eaa612075a3b24ecbc25e1564e5a48a525d60a6827099f992119ee51096845"
     },
     {
-      "id": "resource-f945715f0095fa626a65b716",
-      "title": "Use the number on the print",
+      "id": "resource-bacafb60dfae2a25a4d07263",
+      "title": "Read the local order",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/edition-follow-the-id-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-16-trace.svg",
       "kind": "image",
-      "sha256": "b1c58d9010b5e63ce01b5cc59740719ff420cedbc55bab5caaf1c9355432b0a5"
+      "sha256": "c259160038293e50beb8f558f49961b2b0a6c9860e1f2b4f5b853a24d00ec2d5"
     },
     {
-      "id": "resource-cfcb1c906eb98017eb8886e2",
-      "title": "Where did the picture go?",
+      "id": "resource-3066511b5f04e8a606654fd4",
+      "title": "Follow the word",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/edition-follow-the-id-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-16-result.svg",
       "kind": "image",
-      "sha256": "2b742106777d3ffb765ed18d0785c61bf1d99fe45b933f27e97bf1a0a9e16794"
+      "sha256": "3a5efcf732df11857a8e44ebf655650eec76c660faf3b759bca8fc4f2513c3e5"
     },
     {
-      "id": "resource-d0ab711e379b2fd49ad2f378",
-      "title": "Keep the guide in page order",
+      "id": "resource-50ade0c22329f8ada232c513",
+      "title": "Read the sign",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/edition-order-the-ids-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-17-trace.svg",
       "kind": "image",
-      "sha256": "8024783059469b4fcf5971866bca0a01b36e2a0e097774d0a4bba50cfbd54975"
+      "sha256": "4d2f09cf14b1f00bb0e1962cb960aca3c3cd62a19492e9b2c2989d0db253590f"
     },
     {
-      "id": "resource-438c607e340732443b543867",
-      "title": "Check both rows",
+      "id": "resource-6803971efd51a852e8685797",
+      "title": "Check both tables",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/edition-order-the-ids-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-17-result.svg",
       "kind": "image",
-      "sha256": "44906051dacfebc026622b6b81ccce308658fcee7543cc31c940096cb4ac6cd8"
+      "sha256": "04ec55bfa9f87b0c385c86832c8e2dd2c8465768143dd776dbacf39fe1240e04"
     },
     {
-      "id": "resource-278eef23ce37f01023a07ae6",
-      "title": "Which finger moves?",
+      "id": "resource-dd0ce1e320746d2483d76368",
+      "title": "Keep the first C99 word in place",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/edition-compare-piles-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-18-trace.svg",
       "kind": "image",
-      "sha256": "f9602f98f803e09ffbf5ff75795ede0c3cfcbe54b359a7962014cbd2e5192634"
+      "sha256": "0b6be5722623c25fa221ca9f2ba2e69ec1bb524c75709d4eff8b84671877691c"
     },
     {
-      "id": "resource-affb038da0037d69202c4614",
-      "title": "Who is still waiting?",
+      "id": "resource-d042b7ad1c7971a579f5af40",
+      "title": "Read the seven additions",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/edition-compare-piles-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-18-result.svg",
       "kind": "image",
-      "sha256": "b9c09f25f9ee33c7d0944c1a49796bf9909d882b629b570c0a9645cdd196704b"
+      "sha256": "77742c173bdbb39b7898e86b9094ac595dcd9411070de8c7359cd2cd41014fbe"
     },
     {
-      "id": "resource-556d35858832873a06f313be",
-      "title": "Save a value before the change",
+      "id": "resource-acb31b12b9c4257b1375f3a0",
+      "title": "Separate the three questions",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/edition-change-edition-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-19-trace.svg",
       "kind": "image",
-      "sha256": "0b8310efc95317680e7d8f98f79b54c18eabc076d7c81d315a0dee50aa0053ae"
+      "sha256": "4e5fad0fc4547ce08a221a188b9f8254eaa77dfc22899416dca8b1d6b2284c1f"
     },
     {
-      "id": "resource-1a5c98263f40dee10bf4d675",
-      "title": "Find picture 42 again",
+      "id": "resource-aaa31da130a1e01ddb164ade",
+      "title": "Try a library name",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/edition-change-edition-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-19-result.svg",
       "kind": "image",
-      "sha256": "d00c0d81e0608554528f8bdd18d72a1f05bf9006c08bf5c540770d28c9152aea"
+      "sha256": "ce23b628efcaa0451be3c3aacc18f9cf803807d7e120bba1a95f305871da9155"
     },
     {
-      "id": "resource-8ddceb3d20e85c585c23e262",
-      "title": "Same caption or same number?",
+      "id": "resource-79b4bfe37ee2516865c2e867",
+      "title": "Check before replacing",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/edition-keep-working-guide-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-20-trace.svg",
       "kind": "image",
-      "sha256": "1fc77c38b35cda2f0054a8abe8ee6484f34e3711344805946df1fdfa01291ccc"
+      "sha256": "949cc65d66351af49ef13241e2d29b87b1d8341f36b12ee219c5f0d769b560e0"
     },
     {
-      "id": "resource-fe3fcafaab0da8a2579dff75",
-      "title": "What does reception still have?",
+      "id": "resource-31ee47bf39fe2ddef72b91c3",
+      "title": "Check the retained count",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/edition-keep-working-guide-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-20-result.svg",
       "kind": "image",
-      "sha256": "9b8d068b373e656098923b8e4f9c90fff14320aa5ec8ce81deeb898343540637"
+      "sha256": "a9a42dc3c19530e40299d6905bd29c73abdbf33e5cd950e978beff68ad80b476"
     },
     {
-      "id": "resource-b1c63cf69276be7d0a81b8f3",
-      "title": "revised.csv — Change one member of the lift group and reorder the remaining pictures in a second edition.",
+      "id": "resource-25a30d92e051361c0b342014",
+      "title": "word-lines.c — Sort keyword occurrences by spelling and line before printing one row per keyword.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/revised.csv",
+      "path": "content/labs/native/score-series/word-lines.c",
       "kind": "example",
-      "sha256": "6aa34d02566ad672586272003bbf0ca01334cd3c12d4c68557754ba89f668a7a"
+      "sha256": "762a87857291bad4b5230dc45fce6d81b8c68d297c8a3542e41b651ac1a42dfe"
     },
     {
-      "id": "resource-0d939a9ce2fc1f9ecee17e80",
-      "title": "repeat-id.csv — Refuse a second edition that repeats a picture ID under a different heading.",
+      "id": "resource-9cb8504d4c2ee8b7eb51ab1b",
+      "title": "keyword-use.c — Read each keyword occurrence in source order before grouping names.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/repeat-id.csv",
+      "path": "content/labs/native/score-series/keyword-use.c",
       "kind": "example",
-      "sha256": "6e8875f7ae3b350b868bb962bd768473befc0c38166823c7c2523b59327188fa"
+      "sha256": "1fdda63f87881dd0f38b5a06cdaa7ebf0618ee632e88cdf0e9a1ab676c749c1b"
     },
     {
-      "id": "resource-71abad27e1cdf07841bf7620",
-      "title": "count-editions.c — Compare the page and picture numbers for one exact caption in two separate guides.",
+      "id": "resource-32366a9e108e09cde147ed35",
+      "title": "keyword-index.c — Print a separator only when a keyword has another line number.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/count-editions.c",
+      "path": "content/labs/native/score-series/keyword-index.c",
       "kind": "example",
-      "sha256": "325fadde69e905d60493b503621e1aac6e636f1dce36bcf03327a466f231049d"
+      "sha256": "72da0accdb8398ae316cd0b579354b9698bf142ecb986308b2c29a0e8ebc198f"
     },
     {
-      "id": "resource-108024890e8a2d8b0975e4cf",
-      "title": "follow-the-id.c — Look across a complete guide by picture ID when a caption search no longer finds it.",
+      "id": "resource-75fa37b47f3890c2c895bfa4",
+      "title": "line-ranges.c — Collapse consecutive source lines and avoid printing the same line twice.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/follow-the-id.c",
+      "path": "content/labs/native/score-series/line-ranges.c",
       "kind": "example",
-      "sha256": "e92a1eab91bdf331892a1492982ef7fc911a16bc960ca04fcc6156c521ac62ec"
+      "sha256": "8402e43f0cd269b1edd6f6164d390b69a5fa33a9450d696da52a76165f760084"
     },
     {
-      "id": "resource-ec3995073ce927bb2dfaecd0",
-      "title": "order-the-ids.c — Copy a group of IDs into a separate array and order them numerically.",
+      "id": "resource-27c6748b6f47973301080b34",
+      "title": "write-lines.c — Send the same formatted keyword rows to a new file without overwriting an earlier copy.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/order-the-ids.c",
+      "path": "content/labs/native/score-series/write-lines.c",
       "kind": "example",
-      "sha256": "97c3998ab37288e4c021ac97c677e7a4757550cd6f4c47f1e0d073e3a0df0e20"
+      "sha256": "dc898124791d4309ad714d75edf89bb696eae9fd1fccada0f35d13df1b976b72"
     },
     {
-      "id": "resource-7ff59cc4c762a52a172fc6e6",
-      "title": "compare-piles.c — Advance through two sorted arrays to separate retained, departing and arriving IDs.",
+      "id": "resource-f04555e71cf19f7529764ffd",
+      "title": "verify-lines.c — Compare two index files through the final line and distinguish bad input from a mismatch.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/compare-piles.c",
+      "path": "content/labs/native/score-series/verify-lines.c",
       "kind": "example",
-      "sha256": "0a3957adbcc5ebafc9b676b1371022d29b92d7f93db27260a03c3567c22b0a84"
+      "sha256": "1561a1c26c3b5e8cb415c7f9ac39ce59d156eece083d384017679a479d832106"
     },
     {
-      "id": "resource-75fefe71b544de9f7b277afd",
-      "title": "change-edition.c — Save a picture number by value and look it up again after replacing an owned guide.",
+      "id": "resource-68220756323b1b8b9fdf02d1",
+      "title": "added.txt — all seven C11 additions",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/change-edition.c",
+      "path": "content/labs/native/score-series/added.txt",
       "kind": "example",
-      "sha256": "533c1a31dc65fffc3c071155705af00516cca9dda6f0951913aed81758c91d9c"
+      "sha256": "09a34bbb1cdae873c5071ca8cfa9a6983348c9f19a82ad2090519880bb1a7808"
     },
     {
-      "id": "resource-e358b3a9b6c9ecc2cddf01ce",
-      "title": "keep-working-guide.c — Check a refused replacement and confirm the original matching pages are still available.",
+      "id": "resource-ef5be0d248a4694f70045002",
+      "title": "short-words.txt — the first six additions",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/keep-working-guide.c",
+      "path": "content/labs/native/score-series/short-words.txt",
       "kind": "example",
-      "sha256": "1d9b1164fc9c1bd3f791caebade080367c7c2e4eec6201257f83c0bd33cac470"
+      "sha256": "0fea7df7e4f82b40919e6d45860a0e99f97889ed20450a61eee2660b7d170acd"
     },
     {
       "id": "resource-38c2ad997bde995f8ce29ee0",
-      "title": "Answer the printer’s next question",
+      "title": "Correct one repeated keyword and check the whole file",
       "topic": "computer-to-c-lookup",
       "path": "content/simple-steps/answer-a-print-query.md",
       "kind": "guide",
-      "sha256": "47b51a25d95f4de48ed3bdc7558b504069401335f6f4e1326cb161b200cbf803"
+      "sha256": "fe19d15635395b981c4c29f8f6aed55c1909d6a08acd61c4b0e227dad0890fca"
     },
     {
       "id": "resource-d70ff0c2e2e260f6027d3d0a",
-      "title": "Office conversation 262 — How can the third picture be on line four?",
+      "title": "Why was a correctly spelt keyword refused?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/262-read-the-refusal.md",
       "kind": "guide",
-      "sha256": "47742423976aeab13d4b23ea4d11a8998ca3c531e71f580d3bea273d5f9f036b"
+      "sha256": "82db34b22944cf04870d39fc4b57fdc8a42d48feb25c58641e509d336e23fa83"
     },
     {
       "id": "resource-8129f1d5175372377dc0563d",
-      "title": "Office conversation 263 — How do I find the first eight without scrolling back?",
+      "title": "Which line did the second _Alignof repeat?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/263-remember-a-line.md",
       "kind": "guide",
-      "sha256": "0f1a1cbe1354d4765167c2b7ebe8fc082ae0ffb7b09a155c3f7969a8dc8d6118"
+      "sha256": "8bb66ba9abc4624780005ed59cef80d3adfe0273886dfaf4d7017982c7524c84"
     },
     {
       "id": "resource-bd5da7ad401fb011fa2ea635",
-      "title": "Office conversation 264 — Will any unused number do?",
+      "title": "Can we tell which word is missing just from the duplicate?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/264-check-the-labels.md",
       "kind": "guide",
-      "sha256": "4caf401d96ee33e9322dc3f3d15f85b7b7ba3878bbcd582e9b000a085edc0990"
+      "sha256": "89ed85da64c11dc7e0626bb1c18765f05c2f3cccefd1250a49ea8956c6a89abd"
     },
     {
       "id": "resource-fd8f2afe98df78046d879f72",
-      "title": "Office conversation 265 — Why has the right picture got the wrong page?",
+      "title": "If I sort the words, how do I get back to the file?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/265-keep-id-and-page.md",
       "kind": "guide",
-      "sha256": "b463eccc3082b2c476bb267b6d94721dc6a0f76cfe0b0182f116074a19197dff"
+      "sha256": "7393d76357eff847c3c710cb7b1faebc5cd38549035dc4517e13a4eeb8ad7cc2"
     },
     {
       "id": "resource-9fee8d9047264e42abca84c8",
-      "title": "Office conversation 266 — Can you tell me where each picture went?",
+      "title": "Which word stays on the same line after reversing seven entries?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/266-pair-the-pages.md",
       "kind": "guide",
-      "sha256": "c838974d09b4c7443aba137a08a9ad87b5a563ab6004ca62bc62d7c04451c388"
+      "sha256": "6a1e8cfc249cd175efcfd17682fc4497f0fb20e007d944895d6d821a66eed1e4"
     },
     {
       "id": "resource-4c8b776664b06e2556042538",
-      "title": "Office conversation 267 — Can I check a different heading without changing the program?",
+      "title": "Can I change both the file and the search term without recompiling?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/267-answer-the-printer.md",
       "kind": "guide",
-      "sha256": "bc89d7462ba154570c4d14bdea1b1385af64c283fb21a809c71ceb92621899e3"
+      "sha256": "27e392943d26ff2f14130c172f4e6df5d54e9ae8e9e5b3ab96f6a79b16591096"
     },
     {
-      "id": "resource-04e9627a4ed72a594dcff3a7",
-      "title": "Count the heading too",
+      "id": "resource-bef7b60cf02cc7155548ca4e",
+      "title": "Check the third line",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/proof-read-the-refusal-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-22-trace.svg",
       "kind": "image",
-      "sha256": "9fd7b75536eb1141805beecd5901bde13e0407fb7daa0166954b7b2e5f63cd9b"
+      "sha256": "18fd8fb8a7c80961226656ae4e96bf46097d25741db277e47511c73e0dd07694"
     },
     {
-      "id": "resource-2e3bdd81296943fedcc46d7c",
-      "title": "What can we tell the editor?",
+      "id": "resource-1ae58a6b3ca337a721dc732b",
+      "title": "Compare the two inputs",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/proof-read-the-refusal-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-22-result.svg",
       "kind": "image",
-      "sha256": "0aef3ea05343aac3b885b4bcfe6bea182ccf90c59052bd0730b392df16eec336"
+      "sha256": "73e6e9a47c755c966591c5627f90cc7d21f3ce6d641357828eb8eb0c78b37dfb"
     },
     {
-      "id": "resource-19b6d31bde3ef921b7eb99a2",
-      "title": "Where did the ID first appear?",
+      "id": "resource-5d4a6a2499061125c84a1a04",
+      "title": "Trace the repeated spelling",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/proof-remember-a-line-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-23-trace.svg",
       "kind": "image",
-      "sha256": "d06d861e22c20ec65657f1afd30604963c112cf36bd6c65d6b0f11f978ae2499"
+      "sha256": "a8765c36430169a711090d7b89e1664e779f40588905491707db4ba40edfed2b"
     },
     {
-      "id": "resource-64cd017d7e1c2e704e9f75a8",
-      "title": "Look before you write",
+      "id": "resource-ebe7b06bd0167c67ac80f287",
+      "title": "Read the pair",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/proof-remember-a-line-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-23-result.svg",
       "kind": "image",
-      "sha256": "ff46cba74fb599442714a1305a4c326e52475fb5d48644e2ce90539f921c2429"
+      "sha256": "15258d8edd23d7c189b75e4d6fdce76adfac8f5eb9bf7f7a05dbd926c6ad296d"
     },
     {
-      "id": "resource-a6d0713a733ca2e772f7e0c9",
-      "title": "Turn the photographs over",
+      "id": "resource-3600ccd40759517e0a961dd1",
+      "title": "Compare the same line",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/proof-check-the-labels-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-24-trace.svg",
       "kind": "image",
-      "sha256": "bb8fc30c6cb57451b93691922da44a0b1ef44c551ceaab26bf9b5925d2420eab"
+      "sha256": "860b8339a352ba2783f75afc01d99393ccaf11fe3c9a4449115cd17487b89021"
     },
     {
-      "id": "resource-2b968dd76e14e69160ab779f",
-      "title": "Check the corrected proof",
+      "id": "resource-0f5b0d92737e331a4abcea55",
+      "title": "Read before editing",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/proof-check-the-labels-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-24-result.svg",
       "kind": "image",
-      "sha256": "350966c45e75f612c0c799e81d85f9559bd9e67c5596617bff2f4115660bdcc5"
+      "sha256": "38c2a27a902747fc494b1495fbe36a7d74063c9d5d30b09f358f937de1d4f71b"
     },
     {
-      "id": "resource-89ec029fd4e7160a4709ee8f",
-      "title": "Keep both numbers together",
+      "id": "resource-dca796cc5efdc226c96719ab",
+      "title": "Keep two numbers",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/proof-keep-id-and-page-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-25-trace.svg",
       "kind": "image",
-      "sha256": "f138ed084567d84a1426c72ef9bd301b29166873be8e2b473fa166f9542b26af"
+      "sha256": "0445b28e100c8ab0a8e7dae3de0948feeea5200b2b96702535d647a593628c0e"
     },
     {
-      "id": "resource-eb42e53654001506b3d5feb7",
-      "title": "Read the page on the same line",
+      "id": "resource-529fecd285a42edd6c260c13",
+      "title": "Read the file references",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/proof-keep-id-and-page-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-25-result.svg",
       "kind": "image",
-      "sha256": "897669e0a3b6e9c27de1cbc346b002db86b147f6851959e0b2fa15c9168503b2"
+      "sha256": "6dd52204a7b251c9f03d009502df7251a36a67c14c71b87b33e47c5401f0bcad"
     },
     {
-      "id": "resource-6294d7521754fcabedeab1ef",
-      "title": "Give each ID one row",
+      "id": "resource-d03549a5365bdf4c210c69b5",
+      "title": "Trace the middle word",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/proof-pair-the-pages-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-26-trace.svg",
       "kind": "image",
-      "sha256": "7c1cffba74d569828e169a8bef0f1511a0cf6962d9c39e0f63ae7e0fecd9927b"
+      "sha256": "93ea4f806684e8325ab422d35a1e6a6b1b71266a3900327bebd534a574ae2916"
     },
     {
-      "id": "resource-2bbc43e8e2d7f3534b1c1a56",
-      "title": "Lift in two editions",
+      "id": "resource-bb27a3bfdd125083fe3f8a47",
+      "title": "Compare the two orders",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/proof-pair-the-pages-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-26-result.svg",
       "kind": "image",
-      "sha256": "549f796b68f9444a642b5b86a032c0b5806defe9e725fd84bbb74b91c31c7b0b"
+      "sha256": "d0285b95ed14f6fd3bd4c80217f7f52adb1549f5f6a1b53bf45be894a7556788"
     },
     {
-      "id": "resource-436aec075991f70994d497de",
-      "title": "Send one caption",
+      "id": "resource-4a9d10992d81e215f596d059",
+      "title": "Separate the arguments",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/proof-answer-the-printer-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-27-trace.svg",
       "kind": "image",
-      "sha256": "6add5506f45ca796acedd6a5cdd7f57a5d91eb187e9ed1d05e7ebac935a6ed65"
+      "sha256": "89c319f2d0d5cf23e741428afa82810b2ebf0bb067ee62432c0e98bcaeead953"
     },
     {
-      "id": "resource-c044779a38547aef6a81b243",
-      "title": "East entry",
+      "id": "resource-f10d84ca075ea23fd2227da7",
+      "title": "Read the line numbers",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/proof-answer-the-printer-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-27-result.svg",
       "kind": "image",
-      "sha256": "d26c7607504af2f475532400b7ec6295e57d501befc25953a32a6655ac726920"
+      "sha256": "c20ae67b133f51ab0621e2db3c687ee18812ad10d75aea08301945c91a3e70ba"
     },
     {
-      "id": "resource-b615bf0aaaf88d335c4f1d1c",
-      "title": "proof-pages.h — Keep a picture number with its printed page when two guides are compared.",
+      "id": "resource-839bff6cf3579e07cb881351",
+      "title": "old-word.txt — one keyword from the older table",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/proof-pages.h",
+      "path": "content/labs/native/score-series/old-word.txt",
       "kind": "example",
-      "sha256": "2afb344ca2955a7661ee6fd92b85e8e339c746d17a84bc2675e8438a94771e0d"
+      "sha256": "e585358f8f1aebf0b0718048986abc1dcc8b52c9f47fb6ba7480c8166f96fa75"
     },
     {
-      "id": "resource-0de6fa454d38a44bd02ddff1",
-      "title": "proof-pages.c — Select a caption group in the guide and order a separate copy by picture number.",
+      "id": "resource-5088966d2bfa270f66c0355a",
+      "title": "twice.txt — one word on lines 2 and 6",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/proof-pages.c",
+      "path": "content/labs/native/score-series/twice.txt",
       "kind": "example",
-      "sha256": "a95a59ff60b1f2c747e9b5c47962009c06db472ad9fee9925518fb7cc34dea54"
+      "sha256": "88717eee8c332b6cc9e0af80955bf55c24d7faada6aedac972ef90c141f5f630"
     },
     {
-      "id": "resource-c4e65f1729cfb97746718101",
-      "title": "proof-walk.h — Describe one photograph in either edition and mark the end of a comparison.",
+      "id": "resource-3fcf3f23ee976c568e61ef1b",
+      "title": "reverse-words.txt — the seven additions in reverse order",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/proof-walk.h",
+      "path": "content/labs/native/score-series/reverse-words.txt",
       "kind": "example",
-      "sha256": "e6c0789f7c1f3e7eab688f957cfd5c6300ad404c522223ad4b6e69bb6eea2401"
+      "sha256": "ed26d09c5a0ba3d69a6484e1042d5bb217a8ebcbb7736845e34f8d2992d50236"
     },
     {
-      "id": "resource-c3585acc63c27f62d0edc705",
-      "title": "proof-walk.c — Walk two sets of labels without reading beyond either end or dropping the last picture.",
+      "id": "resource-3ba2de5d64cf7e2edcd97f86",
+      "title": "keyword-lines.txt — reference to the numbered program",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/proof-walk.c",
+      "path": "content/labs/native/score-series/keyword-lines.txt",
       "kind": "example",
-      "sha256": "fd4a6299f4dfd4dcfba7baa0c844495d0bee3fd45deb1b45b5cc9f9ae5ca4677"
+      "sha256": "a828d4667fcf4b2fbd8766be1e29c71ef8c165328eb24e3cdc56b76273e3c979"
     },
     {
-      "id": "resource-06dc4e5dbfd53fed600fc486",
-      "title": "editor-proof.csv — Confirm which of two prints used the wrong identifier in the rejected proof.",
+      "id": "resource-ad87f79287bcca76538c4bdc",
+      "title": "wrong-line.txt — an incorrect line for return",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/editor-proof.csv",
+      "path": "content/labs/native/score-series/wrong-line.txt",
       "kind": "example",
-      "sha256": "b8dc0a0002b0082860fdf86d68938a4dcdb493913918476c098b59b48178d107"
+      "sha256": "fb1357b0605a5f3b11d87aadef185c1cca39bb8a731b3a97fff445e5c12fe756"
     },
     {
-      "id": "resource-21be2a67601dcfc8952adfe9",
-      "title": "read-the-refusal.c — Read the result of a file check and give the editor a useful line number.",
+      "id": "resource-72d143526daffc0034ab4d6c",
+      "title": "bounded.h — Describe a complete line, a rejected line, end of input and a read error.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/read-the-refusal.c",
+      "path": "content/labs/native/score-series/bounded.h",
       "kind": "example",
-      "sha256": "adc8f43e6874f67d81adb544c769fc9b3bda53741191cd1d885b3e041324da18"
+      "sha256": "c5858d650abfad31f21d41896ccdeed3086dbf6320165e3bcfbd28a5ea50b416"
     },
     {
-      "id": "resource-81c4e85683e06cd10b07af07",
-      "title": "remember-a-line.c — Use a validated picture ID to remember where it first appeared.",
+      "id": "resource-4aa8e00a81202771a792050a",
+      "title": "bounded.c — Consume a complete LF or CRLF line before returning a rejection to the caller.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/remember-a-line.c",
+      "path": "content/labs/native/score-series/bounded.c",
       "kind": "example",
-      "sha256": "b6b657f76d3a986f135503764e5c42c3bc3ce33e182f0dc00c41c6b12240838f"
+      "sha256": "083f376fb165882cbb449e22075792fc714291dc5ffb02bdda71d5fb908abe42"
     },
     {
-      "id": "resource-2816cbfed8a48a4d85c28044",
-      "title": "check-the-labels.c — Compare three approved pairs of IDs and titles with the corrected proof returned by the editor.",
+      "id": "resource-22fa959b173ee15fb93d316d",
+      "title": "call-index.h — Keep a function name together with its occurrence in the average program.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/check-the-labels.c",
+      "path": "content/labs/native/score-series/call-index.h",
       "kind": "example",
-      "sha256": "2aee81b18d8e3eb40fe32d544a280d90812b7754d53f4b254108089ce971e615"
+      "sha256": "8a31bea096e6de913b20b4f989819224458df672f516df4cd04989f47c01a99c"
     },
     {
-      "id": "resource-7f6b711e3ff953572c9bc5aa",
-      "title": "keep-id-and-page.c — Copy one group of search results and sort each ID together with its page number.",
+      "id": "resource-751776d09ff03479d18494c3",
+      "title": "call-index.c — Build a separate name index and break equal-name ties by call number.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/keep-id-and-page.c",
+      "path": "content/labs/native/score-series/call-index.c",
       "kind": "example",
-      "sha256": "517ad284e401bfe9de146ba2a0c715929413cfd3aefb777608ded4609f378a8f"
+      "sha256": "153a138b82d9536418c59999b2a1bdc7b538827584bff8da6c7ec216271746d7"
     },
     {
-      "id": "resource-60fe3a5873ab9cc03d447e53",
-      "title": "pair-the-pages.c — Use two positions to compare the old and new page for each picture under a heading.",
+      "id": "resource-a92045f98264e673d5a8bf15",
+      "title": "name-range.h — Find the beginning and end of an equal-name group in an ordered index.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/pair-the-pages.c",
+      "path": "content/labs/native/score-series/name-range.h",
       "kind": "example",
-      "sha256": "67f7fc9913c5e5d7b03272b049f34f9041c1caf53f7eec2205c633a6d25ec945"
+      "sha256": "703ac6c1b0f6a8df161b416054cacb512972061d100ce39f0673dc703cd76348"
     },
     {
-      "id": "resource-072162de14d89435ae3ea89a",
-      "title": "answer-the-printer.c — Use a quoted caption to compare two guide files and explain the result to a caller.",
+      "id": "resource-3f3d37a38bc54f857bd74ab8",
+      "title": "name-range.c — Narrow a half-open interval using the same name order as the index.",
       "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/answer-the-printer.c",
+      "path": "content/labs/native/score-series/name-range.c",
       "kind": "example",
-      "sha256": "ba176b8c97bcbeb711a918e27d5b38331b435ed708953a8ae1b4755238163758"
+      "sha256": "b46a631cb893c437dd336e3f5b7b989e74ab3fbc264ca62a0dba865875e4d2c8"
     },
     {
       "id": "resource-ad3ac0983ada8a6830a4a230",
-      "title": "Check the back page before printing",
+      "title": "Check the saved keyword index one line at a time",
       "topic": "computer-to-c-lookup",
       "path": "content/simple-steps/print-a-caption-index.md",
       "kind": "guide",
-      "sha256": "60b2f082556ecfbc8449c432f8ecbfbaeab1095aa1aa0f153aee68649ac64117"
+      "sha256": "b5ee1ed226808327127c496363bd4bbaadb8597032b82599bfac593bb068d6c3"
     },
     {
       "id": "resource-678c0f054d770fa1bd628258",
-      "title": "Office conversation 268 — Who changed the capital letters in my index?",
+      "title": "Why are there two entries for line three?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/268-choose-a-heading.md",
       "kind": "guide",
-      "sha256": "295806b356057a930ab39940b9e8418902d627350dbb7349c2e27f351d820018"
+      "sha256": "2c638fece77f8aae15a2d2f08483ca1f959f206a4418e70a9e4dc906034d02ca"
     },
     {
       "id": "resource-63780451403ce06f1d6c3f04",
-      "title": "Office conversation 269 — Where do I put the last comma?",
+      "title": "How do I put a comma between the numbers without leaving one at the end?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/269-print-the-gaps.md",
       "kind": "guide",
-      "sha256": "50d5a093c741c57185f48d5d4fd8ac4e616749851276522e78c7f420c40509ce"
+      "sha256": "8a66abfd89d790e6375868fc17a537f3adcb7e64aa791640f7848769ee802a2e"
     },
     {
       "id": "resource-6d5b034b802f8b7931292449",
-      "title": "Office conversation 270 — Why can’t we print pages two to five?",
+      "title": "Why can we write seven to eight but not seven to twelve?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/270-consecutive-pages.md",
       "kind": "guide",
-      "sha256": "68484f74f2ffb1d71527504d1933b172cf663668230fba01964b6eb1ae3ada90"
+      "sha256": "5ceadd99b7abac42f1112fa19b98533ab9195afc69226ce0eb046a9ccc8b0f11"
     },
     {
       "id": "resource-2175d9e9ebb65875d754a39b",
-      "title": "Office conversation 271 — What happens if I run it twice?",
+      "title": "Can we save the same lines we just displayed?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/271-save-an-index.md",
       "kind": "guide",
-      "sha256": "f6af92c07e081493f2643a244b960ddb6f98158b02484b3c6feb1d35a9b41f51"
+      "sha256": "1c876f6b2506874b3852680f44f857e7bd0612836e4a948078e1f0a61f5a4d65"
     },
     {
       "id": "resource-2f820c13fbb13060afc0a295",
-      "title": "Office conversation 272 — Can two indexes have six lines and still disagree?",
+      "title": "How can both files have five lines and still disagree?",
       "topic": "computer-to-c-lookup",
       "path": "content/videos/scripts/meet-umicom/272-check-an-index.md",
       "kind": "guide",
-      "sha256": "5b27266b73ba84a8255214106f007a2bc2fe2c0334d5433b0fefaa5facf990b9"
+      "sha256": "bda177318809f2a29137c839d82cbd7be3a674674794073de765c08617be0104"
     },
     {
-      "id": "resource-792445c93fd0ce0efaeddd8f",
-      "title": "Which copy is for printing?",
+      "id": "resource-c4c7d7ddf1d766cfba930f0e",
+      "title": "Read the declaration",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/print-choose-a-heading-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-29-trace.svg",
       "kind": "image",
-      "sha256": "39bcc6bc838ad89c6fe794d0baa72be670c061ad94042a12a2cf1deaf0046caa"
+      "sha256": "d1e152c69b1774e5ed7df4d969d35d948f02f0f3161d7858942c36e50f16a73d"
     },
     {
-      "id": "resource-8ca7e011e57d882a39e00e68",
-      "title": "One line for each heading",
+      "id": "resource-99f647326de98258924e1bb7",
+      "title": "Follow the occurrence list",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/print-choose-a-heading-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-29-result.svg",
       "kind": "image",
-      "sha256": "4af92803d2c37c48fb4404ecc6d1395012337e7cb18ca8062d17193afbaac571"
+      "sha256": "4212eab3a1d1ceae507c7536cfc4fc352e0417959caab4ceec8c5e70aa3728d2"
     },
     {
-      "id": "resource-1ae2c3881b6c9b7ea702faf3",
-      "title": "Put the comma between pages",
+      "id": "resource-0a58202c2872783c5475bae6",
+      "title": "Build the fourth row",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/print-print-the-gaps-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-30-trace.svg",
       "kind": "image",
-      "sha256": "662daf6767c65698ada34fe7a19bf596012d7eaf7acf6c686eeb924a4f4ed266"
+      "sha256": "57c8ba63d906f46ba729b4d12b58289a50c5a1bc9141443059cce2b4377498bb"
     },
     {
-      "id": "resource-fb4603a9c64526347e119cc8",
-      "title": "Begin again at each heading",
+      "id": "resource-4856112b8966dcd61190f77c",
+      "title": "Check the punctuation",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/print-print-the-gaps-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-30-result.svg",
       "kind": "image",
-      "sha256": "92e9c9204fc0f89b52196b050e4d13956b7937c5c69ce60a6224d11f86329cc6"
+      "sha256": "f77d32dda6490b322e10bb9c0ad5c35076c4a482d72b586e896537aeb1be0d79"
     },
     {
-      "id": "resource-bcba1cd8dc8bc6846d5ae2a8",
-      "title": "Which page is missing?",
+      "id": "resource-37a5a93b8ce4aaff55fe54b9",
+      "title": "Trace the source lines",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/print-consecutive-pages-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-31-trace.svg",
       "kind": "image",
-      "sha256": "193394c9bf0be3a149dbedc49ad3b1d6dd92a51069857a04ee4d0ff55265e8ca"
+      "sha256": "a2393dd20e8bbc9f952f6db505da99050cc231659b7932b89907a45dfcb18a21"
     },
     {
-      "id": "resource-3dd6370c7f5c38e8d19593c0",
-      "title": "Stop at each gap",
+      "id": "resource-a3b2a2bb90f17b1b280c254f",
+      "title": "Read the final range",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/print-consecutive-pages-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-31-result.svg",
       "kind": "image",
-      "sha256": "8e7f89a1d504dd285d52e9bb7846b46b35f83c58e01070788d9f59ffb035d4c1"
+      "sha256": "2ee3568e68091a31ab91b454a4247b5e1784d13602a1cb6e511e98c7ad93d400"
     },
     {
-      "id": "resource-1f7ca3ed44bca6abce03dfcb",
-      "title": "Ask for a new file",
+      "id": "resource-96e3d0e324d163c92d2074ae",
+      "title": "Follow the output stream",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/print-save-an-index-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-32-trace.svg",
       "kind": "image",
-      "sha256": "88427f7f6b09629a588dd1b6538246ab8f5b4177fc75608a74fc7bdc78601efa"
+      "sha256": "86b29b491a4eeae29d5097dced4b8fb85c44d1ac7a9e65fab3c826e970b4c550"
     },
     {
-      "id": "resource-4417ae445376e00c1a57adca",
-      "title": "Try the same name twice",
+      "id": "resource-84bda78ef6035c40f331369c",
+      "title": "Keep the first file",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/print-save-an-index-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-32-result.svg",
       "kind": "image",
-      "sha256": "6a50f1ab71987469626c3986425a1f49297a2326dbdccbbac8e8036bd440ce73"
+      "sha256": "6fd14be8de8587ad0be2a8ff1994c95a9622b9002feb1370b28331d5d24ecd46"
     },
     {
-      "id": "resource-53f9ce3628e3d650587de049",
-      "title": "Line 3 · Count every space",
+      "id": "resource-d4b1904103e91ddde7237358",
+      "title": "Compare row four",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/print-check-an-index-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-33-trace.svg",
       "kind": "image",
-      "sha256": "18be3d9c833600b7a39cf8c8bb8cde147b995edf6af4324af34cd6ef846898bb"
+      "sha256": "5dba592d07c8371a2816c9d80580393a255dda6551dac61225e357b3008fde8b"
     },
     {
-      "id": "resource-c9c694dc2729b365a0802d33",
-      "title": "Go back to the photographs",
+      "id": "resource-a798a3b7f263d0eea7257944",
+      "title": "Read the first disagreement",
       "topic": "computer-to-c-lookup",
-      "path": "content/assets/illustrations/office-video/print-check-an-index-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/lookup-33-result.svg",
       "kind": "image",
-      "sha256": "49ed5fbd7941a37402e7039252e95733f63e4d24612e5a66c9af35ff5d5ad0da"
-    },
-    {
-      "id": "resource-d54eb0d964f273e2b7550b44",
-      "title": "printed-index.h — Write headings and compact page ranges to an open stream owned by the caller.",
-      "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/printed-index.h",
-      "kind": "example",
-      "sha256": "1e2fa301f76cf2cf17d90b46d02ab689b957ad879005597ba599703fcfeee88d"
-    },
-    {
-      "id": "resource-e1243d603c9bae01fdc4d31e",
-      "title": "printed-index.c — Print each caption once and stop an incomplete report on the first write error.",
-      "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/printed-index.c",
-      "kind": "example",
-      "sha256": "e631b891479d1a063ae9de51917e2f665467f65e56c55e91f2c05ab7611025aa"
-    },
-    {
-      "id": "resource-25e5e2e4690b1f89973f2fb1",
-      "title": "choose-a-heading.c — Print one heading for each group using the spelling on its earliest page.",
-      "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/choose-a-heading.c",
-      "kind": "example",
-      "sha256": "d4224415bb3c7ad4865ff003c7b537914f10257d037f47c273e8c140bea3870e"
-    },
-    {
-      "id": "resource-799d01f2535e1568c99583eb",
-      "title": "print-the-gaps.c — Print each page in a group with a separator between neighbouring results.",
-      "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/print-the-gaps.c",
-      "kind": "example",
-      "sha256": "42f6d53dcf708443350598352c2aef2d4d7869679016400a83f722205bc23ebb"
-    },
-    {
-      "id": "resource-39c0efcbf5f51ebbd6dd1656",
-      "title": "consecutive-pages.c — Identify a gap before shortening an ordered list of page numbers.",
-      "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/consecutive-pages.c",
-      "kind": "example",
-      "sha256": "0979ef6facf39583126f4b82aba3b47b31681af28e3365c192235ce204e0a03b"
-    },
-    {
-      "id": "resource-3eb72ed2c8553d6c382bb3f3",
-      "title": "save-an-index.c — Write a fresh index file and leave a previous copy alone.",
-      "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/save-an-index.c",
-      "kind": "example",
-      "sha256": "558ec9717e63c823d557a9e0fa23f11e0775649a22bd575f909af313d8cd4b94"
-    },
-    {
-      "id": "resource-be4a43f20dcc2fe3ac4d1160",
-      "title": "check-an-index.c — Compare the saved file with an independently written reference and locate the first difference.",
-      "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/check-an-index.c",
-      "kind": "example",
-      "sha256": "35c7a7e74ced67080c3d2f153f2df12dc7b0f387209d9aad5339a0c9e34a9607"
-    },
-    {
-      "id": "resource-8587b3c92905e21d50f8d6f0",
-      "title": "two-lifts.csv — Keep both photographs when the same caption occurs on two different pages.",
-      "topic": "computer-to-c-lookup",
-      "path": "labs/native/picture-records/two-lifts.csv",
-      "kind": "example",
-      "sha256": "1973a4f130c682cc9baf7526a330e03eabd625d326a5e7a5a6a098aad40bbc37"
+      "sha256": "4ec2c6c2e49eaaa0feb027619cb675bd9f04792122e14a13919d1d710f8070a2"
     }
   ]
 }

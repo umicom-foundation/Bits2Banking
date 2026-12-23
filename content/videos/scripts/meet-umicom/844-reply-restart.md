@@ -37,13 +37,15 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “The first yes moves from index 1 to index 2 when the question changes.”
+**Adam** “Does the failure of the first search stop the second one?”
+
+**Sammy** “Each call receives its own key and predicate. Follow both else branches. For the second search, compare the smallest available score with the strict boundary.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “With the original lengths use 1 for equality and 33 for below.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the key and selected comparison above the array. Stop the trace at the first true result or at the end of the array.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the second result is zero, check whether your comparison accepts equality.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/08-reply-restart.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-receipts-c/08-reply-restart.md) on screen.*
+
+[Work through the example](../../../start/visitor-receipts-c/08-reply-restart.md) · [Previous episode](843-reply-late.md) · [Next episode](845-slip-create.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,12 @@ Stage the office conversation “What will we remember tomorrow?”
 
 [Next episode · Sammy, can I close the program now?](845-slip-create.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first yes moves from index 1 to index 2 when the question changes.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/08-reply-restart.md) on screen.*
 -->

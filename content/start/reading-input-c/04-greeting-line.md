@@ -29,16 +29,29 @@ A terminal normally sends a line when you press Enter. For a short line fgets st
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-4.svg)
 
+**I pressed two keys for the number. Why are there four cells?**
+
+Follow the input in order. The first two characters are digits. Enter supplies a newline in this text stream. The reader adds one more byte, a zero that marks the end of the string.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (!fgets(line, sizeof line, stdin)) {` in `read_scores.c`.
-3. Predict the result of this experiment. Type 72 and press Enter. Draw the contents of the first four buffer cells.
-4. Compare your prediction with the relevant value or message.
+3. Type 72 and press Enter. Draw the contents of the first four buffer cells.
+4. Mark the two cells added after the digits. Which one came from pressing Enter?
 
 ## Check your reasoning
 
 The characters are 7, 2, newline and the terminating zero.
+
+**Are those two digits already the number seventy-two?**
+
+At this stage each digit occupies a separate place in `line`. The program still has to call `strtol` to obtain the integer.
+
+~~~text
+Index          0       1       2       3
+Character     '7'     '2'     '\n'    '\0'
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 560](../../videos/scripts/meet-umicom/560-greeting-line.md)
 
@@ -124,4 +137,10 @@ Type `Ali`. The program changes `name[3]`. Now try an empty line. The greeting h
 
 [Previous](03-badge-word.md) · [Next](05-name-edges.md) · [Course contents](index.md) · [Office conversation 560](../../videos/scripts/meet-umicom/560-greeting-line.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Type 72 and press Enter. Draw the contents of the first four buffer cells.
+
+4. Compare your prediction with the relevant value or message.
 -->

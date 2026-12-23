@@ -37,21 +37,25 @@ MIT
     return 1;
 ~~~
 
-**Sammy** “If both flags change, put the original output array back before changing just one position.”
+**Sara** “Does repeating a value always mean the order is wrong?”
+
+**Sammy** “The order check rejects a drop. Equality isn’t a drop. The separate frequency check decides whether we had the right number of copies to begin with.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the output and change 5 to 1 in that array only.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, place the input above the proposed result. Mark neighbouring pairs for the order check and occurrences for the count check.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The order test passes. The value test detects the duplicate.”
 
-**Sammy** “Here’s a question for the next step. Why count each value?”
+*Next question on @image1 · Why count each value?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/03-proof-spelling.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-verify-c/03-proof-spelling.md) on screen.*
+
+[Work through the example](../../../start/visitor-verify-c/03-proof-spelling.md) · [Previous episode](790-proof-absent.md) · [Next episode](792-proof-totals.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Why put brackets around a name?”
 
 [Work through the example](../../../start/visitor-verify-c/03-proof-spelling.md) · [Previous episode](790-proof-absent.md) · [Next episode](792-proof-totals.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If both flags change, put the original output array back before changing just one position.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/03-proof-spelling.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why count each value?”
 -->

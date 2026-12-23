@@ -37,21 +37,25 @@ MIT
     GtkWidget *label = gtk_label_new("");
 ~~~
 
-**Sammy** “A spin button lets you change a number with small steps. The first two arguments set the smallest and largest values. The third sets the step.”
+**Islam** “Which argument makes the arrows move one unit at a time?”
+
+**Sammy** “Read the three values in order. The first two set the lower and upper limits. The third sets the step. The initial score is supplied in a separate call.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Point to 0, 100 and 1 in the construction line. Predict the value one step above 72.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the number control and the result label visible together. Point to the signal connection before changing the control.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “One increment should display 73. The third argument controls the size of that change.”
 
-**Sammy** “Here’s a question for the next step. Why is the number on top?”
+*Next question on @image1 · Why is the number on top?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/01-copy-step.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-review-c/01-copy-step.md) on screen.*
+
+[Work through the example](../../../start/visitor-review-c/01-copy-step.md) · [Previous episode](684-verify-copy.md) · [Next episode](686-copy-delta.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “If I click twice, how many will I get?”
 
 [Work through the example](../../../start/visitor-review-c/01-copy-step.md) · [Previous episode](684-verify-copy.md) · [Next episode](686-copy-delta.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A spin button lets you change a number with small steps. The first two arguments set the smallest and largest values. The third sets the step.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/01-copy-step.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why is the number on top?”
 -->

@@ -90,6 +90,10 @@ PowerShell should show the filename followed by the first line. Bash displays th
 
 Does the tab alone prove the file was saved? No. Reading it back from the terminal shows what the compiler will see on disk.
 
+**Could the first line be correct while the rest of the file is out of date?**
+
+Yes. `-TotalCount 1` limits that check to one line. Read the whole file with `Get-Content .\average.c` or `cat ./average.c` and compare the final closing brace with the listing.
+
 [Previous](01-recover-set.md) · [Contents](index.md) · [Next](03-recover-where.md) · [Video script 878](../../videos/scripts/meet-umicom/878-recover-list.md)
 
 <!-- The original description is retained with the earlier lesson below.

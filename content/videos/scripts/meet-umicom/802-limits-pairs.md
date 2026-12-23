@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “If an edit appears to do nothing, check for a compile error before running the executable again.”
+**Sara** “Could I put the return for a missing key inside the loop?”
+
+**Sammy** “One unequal element rules out just that position. The next one might match. Follow the closing brace to find the point where every available position has been considered.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the original search for 33. Count how many comparisons fail.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the legal indices above the array. Mark each visited position and hold on the final index before revealing the three flags.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “All seven comparisons fail before the function returns zero.”
 
-**Sammy** “Here’s a question for the next step. What is the smallest useful boundary case?”
+*Next question on @image1 · What is the smallest useful boundary case?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/06-limits-pairs.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-repair-c/06-limits-pairs.md) on screen.*
+
+[Work through the example](../../../start/visitor-repair-c/06-limits-pairs.md) · [Previous episode](801-limits-again.md) · [Next episode](803-limits-named.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “How do you keep an answer with its question?”
 
 [Work through the example](../../../start/visitor-repair-c/06-limits-pairs.md) · [Previous episode](801-limits-again.md) · [Next episode](803-limits-named.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If an edit appears to do nothing, check for a compile error before running the executable again.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/06-limits-pairs.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What is the smallest useful boundary case?”
 -->

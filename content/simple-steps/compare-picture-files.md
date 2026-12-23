@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/simple-steps/compare-picture-files.md
 
 PURPOSE:
-Build a comparison tool and check its report with two lists.
+Practise the checks taught in compare-files.c with the same input and terminal commands.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,65 @@ LICENCE:
 MIT
 -->
 
+# Check moves and score changes independently
+
+Keep the original file open on the left and the revised file on the right. Mark position 1 in both before looking at the scores.
+
+## 1. Save the files in one folder
+
+Main program · [compare-files.c](../labs/native/score-series/compare-files.c)
+
+Save these supporting files in the same folder. [bounded.h](../labs/native/score-series/bounded.h) and [bounded.c](../labs/native/score-series/bounded.c) · [results.h](../labs/native/score-series/results.h) and [results.c](../labs/native/score-series/results.c) · [dataset.h](../labs/native/score-series/dataset.h) and [dataset.c](../labs/native/score-series/dataset.c)
+
+Input for this exercise · [scores.txt](../labs/native/score-series/scores.txt) · [revised.txt](../labs/native/score-series/revised.txt) · [repeated.txt](../labs/native/score-series/repeated.txt)
+
+## 2. Compare in three ways
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra compare-files.c bounded.c results.c dataset.c -o compare-files.exe
+.\compare-files.exe scores.txt scores.txt
+$LASTEXITCODE
+.\compare-files.exe scores.txt revised.txt
+$LASTEXITCODE
+.\compare-files.exe scores.txt repeated.txt
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra compare-files.c bounded.c results.c dataset.c -o compare-files
+./compare-files scores.txt scores.txt
+echo $?
+./compare-files scores.txt revised.txt
+echo $?
+./compare-files scores.txt repeated.txt
+echo $?
+```
+
+## 3. Read the answers
+
+| Second input | Expected message | Status |
+| --- | --- | --- |
+| The original again | `Moved: 0  Changed: 0` | 0 |
+| Revised | `Moved: 3  Changed: 1` | 1 |
+| Repeated position | `Cannot compare inputs` | 2 |
+
+![Count moves independently](../assets/illustrations/c-workshop/score-series/record-24-result.svg)
+
+The second run compares all three pairs. The third cannot establish a unique match. If it gives a count instead, check which second file you supplied and whether position 1 appears twice in that file.
+
+[Worked lesson](../start/computer-to-c/records/24-reconcile.md) · [Episode 144](../videos/scripts/meet-umicom/144-review-two-files.md) · [Record lessons](../start/computer-to-c/records/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Build a comparison tool and check its report with two lists.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Compare two editions of a picture list
 
 Open [the sample files](../start/computer-to-c/records/index.md). Place `original.txt` on the left and `revised.txt` on the right. Before running the program, circle each ID that occurs in both lists.
@@ -93,3 +152,5 @@ echo "$?"
 ```
 
 Expect the repeated ID on line three and a status of 1. There should be no list of differences. If you see 2, check that both files can be opened. [Review the file rules](../wiki/picture-records.md).
+
+-->

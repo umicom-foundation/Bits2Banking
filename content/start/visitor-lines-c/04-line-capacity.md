@@ -29,11 +29,15 @@ The format writes its own line ending. Removing an existing newline prevents an 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/line_end/step-4.svg)
 
+**Why does the output gain a blank line when I leave the newline in place?**
+
+The string conversion writes the newline still in the text. Then the format supplies another one. Replacing the first with zero leaves the print statement in charge of line endings.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `line[n] = '\0';` in `line_end.c`.
-3. Predict the result of this experiment. Comment out just the replacement in your copy and inspect the first output line.
+3. Comment out just the replacement in your copy and inspect the first output line.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -124,4 +128,8 @@ Keep the same file. Enlarge `text` to four bytes. Expect `COMPLETE` on the secon
 
 [Previous](03-line-last.md) · [Next](05-line-resume.md) · [Course contents](index.md) · [Office conversation 824](../../videos/scripts/meet-umicom/824-line-capacity.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Comment out just the replacement in your copy and inspect the first output line.
 -->

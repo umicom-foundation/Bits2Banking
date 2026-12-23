@@ -55,6 +55,8 @@ MIT
 
 ![PowerShell shows .\characters.exe 072 and the output [0] 0, [1] 7, [2] 2, Length in bytes: 3.](../../../assets/illustrations/c-arguments/characters-second.png)
 
+*Place the two runs one above the other. Align the last two digits in each row.*
+
 **Sammy.** Try the same command with a zero in front of the seven. If we were doing a calculation in decimal, would that change the number?
 
 **Adam.** No. But now the length says three.
@@ -63,7 +65,7 @@ MIT
 
 **Adam.** So the length here is the number of digits I typed.
 
-**Sammy.** Yes, because we’re looking at plain decimal digits. The program counts bytes. In some text a single displayed character can use several bytes. For now, keep both versions of seventy-two. We’ll convert them next.
+**Sammy.** For these decimal digits, yes. It’s counting bytes. Follow the seven. It was at zero and now it’s at one. Some characters in other text take more than one byte.
 
 [Work through the example](../../../start/visitor-snapshot-c/03-desk-number.md) · [Previous episode](870-desk-show.md) · [Next episode](872-desk-summary.md) · [Opening series](index.md)
 
@@ -138,4 +140,8 @@ Stage the office conversation “Which Sam Lee are you looking for?”
 
 [Work through the example](../../../start/visitor-snapshot-c/03-desk-number.md) · [Previous episode](870-desk-show.md) · [Next episode](872-desk-summary.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy.** Yes, because we’re looking at plain decimal digits. The program counts bytes. In some text a single displayed character can use several bytes. For now, keep both versions of seventy-two. We’ll convert them next.
 -->

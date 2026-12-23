@@ -29,11 +29,15 @@ Equal values do not require equal labels.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_rows/step-7.svg)
 
+**Did the program print the first row twice?**
+
+Look at the first number on each line. Those numbers still differ. The loop advanced to another record even though the two scores now happen to be equal.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("%u %d\n", a[i].number, a[i].value);` in `score_rows.c`.
-3. Predict the result of this experiment. Compare the first two printed lines.
+3. Compare the first two printed lines.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -129,4 +133,8 @@ Run again with `1`, `Alex Smith` and `6`. All three original rows should come ba
 
 [Previous](06-matching-names.md) · [Next](08-broken-pair.md) · [Course contents](index.md) · [Office conversation 579](../../videos/scripts/meet-umicom/579-ticket-edit.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Compare the first two printed lines.
 -->

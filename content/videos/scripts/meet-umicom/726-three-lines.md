@@ -37,21 +37,25 @@ MIT
         fseek(in, 0L, SEEK_SET) == 0) {
 ~~~
 
-**Sammy** “Each group gives one assignment. The next attempt reaches the end of the stream.”
+**Adam** “Do the numbers have to be on separate lines?”
+
+**Sammy** “The integer conversion skips leading whitespace. A space between the numbers works here just as a newline does. A program that needs one record per line must check line boundaries separately.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Replace both internal newlines with spaces in the string. Keep the final newline.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the unread part of the stream. Display the conversion result separately from the value assigned, and count only successful assignments.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The same three scores print. This loop reads fields and does not enforce one per line.”
 
-**Sammy** “Here’s a question for the next step. Why return to the start?”
+*Next question on @image1 · Why return to the start?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/02-three-lines.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-register-c/02-three-lines.md) on screen.*
+
+[Work through the example](../../../start/visitor-register-c/02-three-lines.md) · [Previous episode](725-read-slip.md) · [Next episode](727-end-between.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “How many lines make one request?”
 
 [Work through the example](../../../start/visitor-register-c/02-three-lines.md) · [Previous episode](725-read-slip.md) · [Next episode](727-end-between.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Each group gives one assignment. The next attempt reaches the end of the stream.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/02-three-lines.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why return to the start?”
 -->

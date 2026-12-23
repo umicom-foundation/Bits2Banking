@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “Run the program with the two quoted arguments. On paper draw one pair of brackets per argument. Count only the characters inside each pair.”
+**Islam** “Why do I need more storage than the length tells me?”
+
+**Sammy** “The length counts the bytes before the zero that ends the string. If you want to copy the whole string, leave one extra byte for that final zero.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Count the bytes in BYE! and add one for the terminator.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the exact command before pressing Enter. Match each argument to one printed row and keep spaces inside the brackets visible.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The length is four. Its C string needs at least five bytes.”
 
-**Sammy** “Here’s a question for the next step. Why use a different format for length?”
+*Next question on @image1 · Why use a different format for length?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/07-desk-predict.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-command-c/07-desk-predict.md) on screen.*
+
+[Work through the example](../../../start/visitor-command-c/07-desk-predict.md) · [Previous episode](786-desk-many.md) · [Next episode](788-desk-cases.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “How can a rejected file earn a PASS?”
 
 [Work through the example](../../../start/visitor-command-c/07-desk-predict.md) · [Previous episode](786-desk-many.md) · [Next episode](788-desk-cases.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Run the program with the two quoted arguments. On paper draw one pair of brackets per argument. Count only the characters inside each pair.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/07-desk-predict.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why use a different format for length?”
 -->

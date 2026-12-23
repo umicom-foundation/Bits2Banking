@@ -29,11 +29,15 @@ Trace the loop once for each index. Compare the cells before moving on. Stop whe
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_array/step-8.svg)
 
+**What counts as one change in this loop?**
+
+Use the same index on both sides of the comparison. Add one to the counter only if that pair differs. Print the counter once after the loop so you see the final total.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `for (size_t i = 0; i < 3; ++i) {` in `copy_array.c`.
-3. Predict the result of this experiment. Introduce a counter initialised to zero before the loop. Increase it when original.value[i] differs from copy.value[i]. Print it after the loop.
+3. Introduce a counter initialised to zero before the loop. Increase it when original.value[i] differs from copy.value[i]. Print it after the loop.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -199,4 +203,8 @@ Swap the order of the lines. Did you move the mark as well? You should still hav
 
 [Show both requests in a window](../visitor-pick-c/01-slip-window.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Introduce a counter initialised to zero before the loop. Increase it when original.value[i] differs from copy.value[i]. Print it after the loop.
 -->

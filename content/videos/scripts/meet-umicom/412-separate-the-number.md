@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/412-separate-the-number.md
 
 PURPOSE:
-Stage the office conversation “What if the photograph number has three digits?”
+Demonstrate the lesson with split-day-row.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What does 186 mean after the comma?
+
+**Episode 412** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read one record
+
+*Sara and Sammy look at `split-day-row.c` on the office monitor.*
+
+**Sara** “I understand the date on the left. The number after the comma is much too big to be a day of the month. What are we saving there?”
+
+**Sammy** “Look at 2024-07-04,186. The part before the comma is a calendar date. The number on the right is its expected position in the year, counting January the first as day one. This position is called the ordinal day.”
+
+## 0:25–1:15 · Find the separator
+
+*Show [Find the separator](../../../assets/illustrations/c-workshop/score-series/calendar-12-trace.svg) on @image1. Indicate the first character after the comma.*
+
+**Sara** “So 186 counts from January. At the moment we've taken that number from the file. We haven't worked it out ourselves yet.”
+
+**Sammy** “strchr finds the first comma. Once we know it exists we can subtract the start of the row to measure the date field. The pointer one place after the comma gives us the start of the second field.”
+
+**Sara** “Could I put letters after the comma and still get past the check in this short program?”
+
+## 1:15–2:20 · Print both parts and the original
+
+*Show [Print both parts and the original](../../../assets/illustrations/c-workshop/score-series/calendar-12-result.svg) on @image1. Compare the last line with the original input.*
+
+**Sammy** “Yes. Right now it asks whether there's something after the comma. It doesn't know yet whether that's a number. Which check would you add before using it in arithmetic?”
+
+**Sara** “I'd go through the characters and make sure every one is a decimal digit before I convert it.”
+
+**Sammy** “Replace the row with 2024-02-29,60. Check that the comma stays at the same offset although the last number is shorter. Remove the comma in a practice copy. The program should return one without printing a row.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/12-separate-the-number.md) · [Previous episode](411-which-print-first.md) · [Next episode](413-one-note-per-print.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if the photograph number has three digits?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if the photograph number has three digits?
 
 **Episode 412** · Target 2:10 · Umicom office
@@ -86,3 +129,5 @@ Load [date-separate-the-number-result.png](../../../assets/illustrations/office-
 **Sammy.** Good. We’ll take one copy at a time and leave your sheet exactly as you gave it to us.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/12-separate-the-number.md) · [Previous episode](411-which-print-first.md) · [Next episode](413-one-note-per-print.md) · [Opening series](index.md)
+
+-->

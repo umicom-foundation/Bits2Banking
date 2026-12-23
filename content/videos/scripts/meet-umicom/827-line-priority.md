@@ -37,21 +37,25 @@ MIT
         }
 ~~~
 
-**Sammy** “Represent the newline by a small arrow and the string terminator by a zero. Place both in their own cells. Repeat with the second group of text.”
+**Islam** “Does a fifth byte always mean the line is too long?”
+
+**Sammy** “Check what that byte is. A newline simply finishes the four characters we have. An additional character of text would exceed the limit and this program rejects it.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use BYE!! as the input and trace the fifth byte.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the five buffer cells. Keep any separate lookahead byte outside those cells and mark where the string ends.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The second exclamation mark triggers Too long. The program stops with status 1.”
 
-**Sammy** “Here’s a question for the next step. How is an empty file different from an empty line?”
+*Next question on @image1 · How is an empty file different from an empty line?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-lines-c/07-line-priority.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-lines-c/07-line-priority.md) on screen.*
+
+[Work through the example](../../../start/visitor-lines-c/07-line-priority.md) · [Previous episode](826-line-zero.md) · [Next episode](828-line-desk.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Which mistake should we report first?”
 
 [Work through the example](../../../start/visitor-lines-c/07-line-priority.md) · [Previous episode](826-line-zero.md) · [Next episode](828-line-desk.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Represent the newline by a small arrow and the string terminator by a zero. Place both in their own cells. Repeat with the second group of text.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-lines-c/07-line-priority.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How is an empty file different from an empty line?”
 -->

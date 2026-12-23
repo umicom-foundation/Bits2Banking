@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/214-borrow-again.md
 
 PURPOSE:
-Stage the office conversation “Why can’t I keep pointing at the lift?”
+Show how to find the same position after a change with locate-again.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I keep a pointer to the score I selected?
+
+**Episode 214** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Keep the position number
+
+*Adam and Sammy look at `locate-again.c` on the office monitor.*
+
+**Adam** “Sammy, I found the score I wanted before we added the new row. Can't I keep pointing to it instead of searching all over again?”
+
+**Sammy** “Let's separate two things that can happen. First, remember the call that gave us a bigger allocation? Which pointer did we agree to use afterwards?”
+
+## 0:25–1:15 · Keep the key and repeat the lookup
+
+*Show [Keep the key and repeat the lookup](../../../assets/illustrations/c-workshop/score-series/grow-14-trace.svg) on @image1. Point to the position field and then the changing index.*
+
+**Adam** “The one it returned. So a pointer I'd saved into the old array could be out of date. What if we'd already had enough room?”
+
+**Sammy** “Then we might not need a new allocation at all. Let's look at index one before and after the insertion. Which score did we have there to begin with?”
+
+**Adam** “Seventy-two. And now I've got zero at index one. Oh, even if the storage stayed where it was, that place belongs to another record.”
+
+## 1:15–2:20 · Check the selected score
+
+*Show [Check the selected score](../../../assets/illustrations/c-workshop/score-series/grow-14-result.svg) on @image1. Read the selected score after the new search.*
+
+**Sammy** “Exactly. What could you keep that would still identify the 72 you're looking for, even when the row moves?”
+
+**Adam** “Its original position. That's one. I'll keep that number and ask the program to find it again after we've added the row.”
+
+**Sammy** “Go ahead. The earlier index was one. The new index is two. Check that the search actually found it before you read the score. There it is, 72. We've followed the record without having to rely on an old address.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/14-borrow-again.md) · [Previous episode](213-insert-before.md) · [Next episode](215-refuse-space.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why can’t I keep pointing at the lift?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why can’t I keep pointing at the lift?
 
 **Episode 214** · Target 2:12 · Umicom office
@@ -92,3 +135,5 @@ Load [album-borrow-again-result.png](../../../assets/illustrations/office-video/
 **Adam.** Yes. The whole collection could have moved.
 
 [Work through the example](../../../start/computer-to-c/growing/14-borrow-again.md) · [Previous episode](213-insert-before.md) · [Next episode](215-refuse-space.md) · [Opening series](index.md)
+
+-->

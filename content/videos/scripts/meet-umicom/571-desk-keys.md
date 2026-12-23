@@ -37,21 +37,35 @@ MIT
         ++count;
 ~~~
 
-**Sammy** “If the prompt repeats, check for unwanted characters after the number.”
+**Sara** “What keeps the third answer inside the array?”
+
+**Sammy** “Before the third assignment the count is two. Store the value there, then increase the count. The next comparison ends the loop before another assignment can use position three.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Follow the last valid answer through the assignment and increment.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, put the proposed value beside the prompt. Advance the counter only on the path that stores the score.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “33 is stored at index 2. The count becomes 3 and the input loop ends.”
 
-**Sammy** “Here’s a question for the next step. Why does the mean have a decimal part?”
+**Sara** “Now the count is three. Why isn’t there a fourth question?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/15-desk-keys.md) on screen.*
+**Sammy** “At the top of the loop, three is no longer less than three. The program leaves the loop and the next part reads only the stored elements at positions zero through two.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+Before 33     count = 2       After 33     scores[2] = 33, count = 3
+~~~
+
+*Next question on @image1 · Why does the mean have a decimal part?*
+
+*Leave the [written exercise](../../../start/reading-input-c/15-desk-keys.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/15-desk-keys.md) · [Previous episode](570-copies-left.md) · [Next episode](572-badge-preview.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +134,14 @@ Stage the office conversation “Can I press Enter instead of reaching for the m
 
 [Work through the example](../../../start/reading-input-c/15-desk-keys.md) · [Previous episode](570-copies-left.md) · [Next episode](572-badge-preview.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the prompt repeats, check for unwanted characters after the number.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/15-desk-keys.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why does the mean have a decimal part?”
 -->

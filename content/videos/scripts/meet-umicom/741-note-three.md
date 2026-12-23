@@ -37,21 +37,25 @@ MIT
     by_value(x, y);
 ~~~
 
-**Sammy** “The names x and y belong to the caller. A separate pair of parameters receives copies of their values.”
+**Islam** “Are these the two variables I should watch all the way through?”
+
+**Sammy** “Yes. Keep their values visible beside each call. Later we’ll compare the values printed inside the first function with the values main still holds after it returns.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Draw a box for each of x and y. Fill them from the initialisers.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the caller’s variables separately from the parameters. Use arrows for pointers and record the saved integer before each exchange.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The two boxes contain 1 and 2.”
 
-**Sammy** “Here’s a question for the next step. Does a stand for x?”
+*Next question on @image1 · Does a stand for x?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/01-note-three.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-recheck-c/01-note-three.md) on screen.*
+
+[Work through the example](../../../start/visitor-recheck-c/01-note-three.md) · [Previous episode](740-request-report.md) · [Next episode](742-note-now.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Five altogether or five more?”
 
 [Work through the example](../../../start/visitor-recheck-c/01-note-three.md) · [Previous episode](740-request-report.md) · [Next episode](742-note-now.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The names x and y belong to the caller. A separate pair of parameters receives copies of their values.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/01-note-three.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Does a stand for x?”
 -->

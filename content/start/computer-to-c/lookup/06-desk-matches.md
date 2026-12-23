@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/lookup/06-desk-matches.md
 
 PURPOSE:
-Use a sorted key to recover every original page and its unchanged caption.
+Look up one exact function name supplied on the command line.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,74 @@ LICENCE:
 MIT
 -->
 
+# Look up one standard I/O function
+
+Look through the nine names in `io-names.c`. Several include the letters in `printf`. An exact lookup compares the complete name.
+
+## 1. Read the argument
+
+The first argument after the executable name is `argv[1]`. The guard checks that there is exactly one search term before reading it. We convert the input to lowercase once.
+
+![Compare the whole name. printf      same length and spelling](../../../assets/illustrations/c-workshop/score-series/lookup-06-trace.svg)
+
+## 2. Read `lookup-io.c`
+
+Save these supporting files in the same folder. [io-names.h](../../../labs/native/score-series/io-names.h) and [io-names.c](../../../labs/native/score-series/io-names.c)
+
+Save [lookup-io.c](../../../labs/native/score-series/lookup-io.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "io-names.h"
+#include <stdio.h>
+
+int main(int argc, char **argv)
+{
+    char key[NAME_SIZE];
+    if (argc != 2 || !fold_name(argv[1], key, sizeof key))
+        return 2;
+    size_t found = show_names(key, EXACT);
+    printf("Matches: %zu\n", found);
+    return 0;
+}
+```
+
+`show_names` checks each entry against the key. It prints each matching name and returns the count. The list is a small selection of standard I/O functions. A missing name here tells you only that it is absent from this selection.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `lookup-io.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra lookup-io.c io-names.c -o lookup-io.exe
+.\lookup-io.exe PRINTF
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra lookup-io.c io-names.c -o lookup-io
+./lookup-io PRINTF
+echo $?
+```
+
+![Read an exact result. printf](../../../assets/illustrations/c-workshop/score-series/lookup-06-result.svg)
+
+Try `PRINTF`, `fprintf` and `print` as separate arguments. The first two produce one match each. The last produces none. With no argument, expect status 2. A completed search with no match returns 0.
+
+[Practice guide](../../../simple-steps/three-caption-requests.md) · [File and compiler reference](../../../wiki/caption-lookup.md)
+
+[Previous](05-sort-the-keys.md) · [Episode 249](../../../videos/scripts/meet-umicom/249-desk-matches.md) · [Next](07-desk-repeats.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Use a sorted key to recover every original page and its unchanged caption.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Find all three photographs in a longer guide
 
 The new guide has nine photographs. Pages 2 and 4 say Lift. Page 5 says lift. A receptionist types LIFT and expects all three pictures.
@@ -90,3 +158,5 @@ The guide keeps two lists in memory. Its album keeps the original captions. Its 
 Search for `"EAST ENTRY"`. Pages 3 and 8 should appear. If the search finds nothing, check the space between the words and the filename. Change back to `"LIFT"` for the next exercise.
 
 [Previous](05-sort-the-keys.md) · [Next](07-desk-repeats.md) · [Course contents](index.md) · [Office conversation 249](../../../videos/scripts/meet-umicom/249-desk-matches.md)
+
+-->

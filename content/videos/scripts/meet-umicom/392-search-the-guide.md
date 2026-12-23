@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/392-search-the-guide.md
 
 PURPOSE:
-Stage the office conversation “Can I find the sign again without knowing its name?”
+Demonstrate the lesson with view-by-fragment.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do I get from put to the line that prints the answer?
+
+**Episode 392** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Follow a complete request
+
+*Islam and Sammy look at `view-by-fragment.c` on the office monitor.*
+
+**Islam** “Sammy, I've found the two names that contain put. I'd like to open the result and check that it's really the statement that displays the average.”
+
+**Sammy** “Open statement-names.txt beside the source listing. Find input and output. Type /put in the running program and read both results. Before you enter #2, tell me which statement you expect to see.”
+
+## 0:25–1:15 · Choose the second result
+
+*Show [Choose the second result](../../../assets/illustrations/c-workshop/score-series/fragment-40-trace.svg) on @image1. Read both names and point to the second row.*
+
+**Islam** “The second entry is output. Its number is eleven. I'm expecting the call that prints the average, with the variable after the closing quotation mark.”
+
+**Sammy** “Each search clears the old count before validating the new request. The program builds a menu of matching names. A row selection retrieves a saved pair, checks it against the table and uses its line number to read the source.”
+
+**Islam** “Could we have just searched for printf in the source itself? That's the function that displays text on the screen.”
+
+## 1:15–2:20 · Check the line and clear the menu
+
+*Show [Check the line and clear the menu](../../../assets/illustrations/c-workshop/score-series/fragment-40-result.svg) on @image1. Read line eleven aloud, then show what happens after a miss.*
+
+**Sammy** “We could. But there are two calls in this short program. Read the message inside the one you've opened. Which words tell you whether you chose the right call?”
+
+**Islam** “It says the average is, followed by the format for the number. The other call asks me to enter three numbers. That's the difference I wanted to check.”
+
+**Sammy** “Try /sum and then #2. Expect No match followed by Invalid row. Now enter 6 to read the prompt directly. Compare it with line eleven before typing q to finish.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/40-search-the-guide.md) · [Previous episode](391-two-readers.md) · [Next episode](393-word-order.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I find the sign again without knowing its name?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I find the sign again without knowing its name?
 
 **Episode 392** · Target 2:13 · Umicom office
@@ -94,3 +137,5 @@ Load [find-search-the-guide-result.png](../../../assets/illustrations/office-vid
 [Work through the example](../../../start/computer-to-c/partial-names/40-search-the-guide.md) · [Previous episode](391-two-readers.md) · [Opening series](index.md)
 
 [Next episode · Was it east sign or sign east?](393-word-order.md)
+
+-->

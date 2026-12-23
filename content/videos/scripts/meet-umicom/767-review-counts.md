@@ -37,21 +37,25 @@ MIT
     gtk_window_present(GTK_WINDOW(win));
 ~~~
 
-**Sammy** “If you see 59.00, check whether division happened before conversion to double.”
+**Sara** “Does clearing the tick calculate the mean again?”
+
+**Sammy** “Both changes can trigger the callback. Follow the test of the active state. Clearing the tick takes the early return before the addition loop.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Check the option, clear it and check it again.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, hold the unchecked and checked views in sequence. Trace the return on the unchecked path separately from the division on the checked path.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The result appears, disappears and reappears.”
 
-**Sammy** “Here’s a question for the next step. How does the function find the right label?”
+*Next question on @image1 · How does the function find the right label?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-approval-c/03-review-counts.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-approval-c/03-review-counts.md) on screen.*
+
+[Work through the example](../../../start/visitor-approval-c/03-review-counts.md) · [Previous episode](766-review-click.md) · [Next episode](768-review-back.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Where did that second five come from?”
 
 [Work through the example](../../../start/visitor-approval-c/03-review-counts.md) · [Previous episode](766-review-click.md) · [Next episode](768-review-back.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If you see 59.00, check whether division happened before conversion to double.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-approval-c/03-review-counts.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How does the function find the right label?”
 -->

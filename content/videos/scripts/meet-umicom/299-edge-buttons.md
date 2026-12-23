@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/299-edge-buttons.md
 
 PURPOSE:
-Stage the office conversation “Which button should light up first?”
+Show how to decide when Back and Forward are available with jump-edges.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does Forward become available when I go back?
+
+**Episode 299** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check the neighbours
+
+*Sara and Sammy look at `jump-edges.c` on the office monitor.*
+
+**Sara** “Sammy, I've just opened line eleven. I can go back but I can't go forward. How does the program decide which one to let me use?”
+
+**Sammy** “Let's put the last three selections in a row. We've been to nine, ten and eleven. Put your finger on eleven. Is there another entry to the right of your finger?”
+
+## 0:25–1:15 · Mark the neighbours
+
+*Show [Mark the neighbours](../../../assets/illustrations/c-workshop/score-series/mark-29-trace.svg) on @image1. Move the cursor from right to left one entry at a time.*
+
+**Sara** “No. But the program has a line twelve. I could go there if I typed twelve, couldn't I?”
+
+**Sammy** “You could. Forward takes you to a place you've already visited. We haven't visited twelve. Let's move back to ten and check the same two questions again.”
+
+**Sara** “Now there's a nine on my left and an eleven on my right. So I should get a one for Back and a one for Forward.”
+
+## 1:15–2:20 · Read each pair of flags
+
+*Show [Read each pair of flags](../../../assets/illustrations/c-workshop/score-series/mark-29-result.svg) on @image1. Read both flags at the middle line before moving again.*
+
+**Sammy** “Read the middle row in the output. That's what those two ones mean. Now move one more place to the left. What would happen if we allowed another step backwards?”
+
+**Sara** “We'd run out of entries. So on nine it's zero for Back and one for Forward. Does the order of the numbers themselves matter?”
+
+**Sammy** “Try visiting eleven first, then ten, then nine. Going back from nine will take you to ten. The direction is about the order you visited the lines, even when their numbers decrease.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/29-edge-buttons.md) · [Previous episode](298-empty-view.md) · [Next episode](300-same-again.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which button should light up first?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which button should light up first?
 
 **Episode 299** · Target 2:13 · Umicom office
@@ -88,3 +131,5 @@ Load [trail-edge-buttons-result.png](../../../assets/illustrations/office-video/
 **Islam.** Yes, open the same picture again and show me what happens to the number underneath it.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/29-edge-buttons.md) · [Previous episode](298-empty-view.md) · [Next episode](300-same-again.md) · [Opening series](index.md)
+
+-->

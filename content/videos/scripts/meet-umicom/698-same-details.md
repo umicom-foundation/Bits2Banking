@@ -25,7 +25,7 @@ MIT
 
 **Sara** “Sammy, how do I select the last match?”
 
-**Sammy** “The number you type or assign is a position in the result list. First use it to look up the original index. Then read that character in the text.”
+**Sammy** “The number assigned to choice selects an entry in the result list. First use it to look up the original index. Then read that character in the text.”
 
 ## 0:25–1:00 · Read the code
 
@@ -37,21 +37,25 @@ MIT
     if (choice == 0 || choice > count) {
 ~~~
 
-**Sammy** “If the second choice gives 10, check where the choice becomes an array index.”
+**Sara** “Why do I subtract one when I’ve already chosen the third match?”
+
+**Sammy** “Choice three selects slot two in the results. Read that slot once to get the actual character position. The position is already zero-based, so leave it alone.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change choice to 3. Predict both the index and the character in the last line.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the characters from zero. Make a separate list of matching indices and number the choices from one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “You should see text[10] = l. Looking directly at text[3] would select a different occurrence of the same letter.”
 
-**Sammy** “Here’s a question for the next step. What happens if I select zero?”
+*Next question on @image1 · What happens if I select zero?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/06-same-details.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-choice-c/06-same-details.md) on screen.*
+
+[Work through the example](../../../start/visitor-choice-c/06-same-details.md) · [Previous episode](697-allowed-ticket.md) · [Next episode](699-selection-cases.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,16 @@ Stage the office conversation “Are these two slips really duplicates?”
 
 [Work through the example](../../../start/visitor-choice-c/06-same-details.md) · [Previous episode](697-allowed-ticket.md) · [Next episode](699-selection-cases.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the second choice gives 10, check where the choice becomes an array index.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/06-same-details.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What happens if I select zero?”
+
+The number you type or assign is a position in the result list.
 -->

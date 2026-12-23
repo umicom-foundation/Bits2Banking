@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “One pass gives an index and value on each line. The next puts all the values on one line.”
+**Adam** “Does the loop move to the next output line automatically?”
+
+**Sammy** “The row function supplies a newline at the end of each call. The loop decides how many times to call it. Read the format string to see where each line ends.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Pass a length of two to the first visit only.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, point from the last argument to the selected function. Trace each printed character, including separators and line breaks.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The first layout loses its last row. The second still prints three scores.”
 
-**Sammy** “Here’s a question for the next step. How do we avoid a leading comma?”
+*Next question on @image1 · How do we avoid a leading comma?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/05-print-block.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-printer-c/05-print-block.md) on screen.*
+
+[Work through the example](../../../start/visitor-printer-c/05-print-block.md) · [Previous episode](832-print-callback.md) · [Next episode](834-print-decline.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “How do we prove nothing was sent?”
 
 [Work through the example](../../../start/visitor-printer-c/05-print-block.md) · [Previous episode](832-print-callback.md) · [Next episode](834-print-decline.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “One pass gives an index and value on each line. The next puts all the values on one line.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/05-print-block.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do we avoid a leading comma?”
 -->

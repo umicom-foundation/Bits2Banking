@@ -29,11 +29,15 @@ Frequency means the number of occurrences of a value.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_counts/step-1.svg)
 
+**If I see the same number twice, do I give it a second row?**
+
+Write the number once. Each time it occurs, put a mark next to that same number. The array of counters will do the same job as those marks.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const int scores[] = {72, 73, 33, 72};` in `score_counts.c`.
-3. Predict the result of this experiment. Tally the four input values on paper.
+3. Tally the four input values on paper.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -120,4 +124,8 @@ Add `, 4` after the final `1` inside the braces. Save, compile and run again. Lo
 
 [Previous](00-practice.md) · [Next](02-file-quantity.md) · [Course contents](index.md) · [Office conversation 669](../../videos/scripts/meet-umicom/669-count-copies.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Tally the four input values on paper.
 -->

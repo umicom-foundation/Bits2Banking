@@ -29,11 +29,15 @@ An index counts the steps from the start. Reordering the rows changes their posi
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/rank_scores/step-2.svg)
 
+**Will a row that moves to the end get a new index field?**
+
+Follow the braces around that row. Both integers move together. The loop’s position changes as it prints the sorted array, while the saved index inside each row stays the same.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `struct entry rows[] = {{72, 0}, {73, 1}, {33, 2}};` in `rank_scores.c`.
-3. Predict the result of this experiment. Read the initialisers from left to right. Locate index 1 after sorting.
+3. Read the initialisers from left to right. Locate index 1 after sorting.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -124,4 +128,8 @@ Change both quantities to three. After the swap, can you still point to the earl
 
 [Previous](01-moving-slip.md) · [Next](03-reference-shape.md) · [Course contents](index.md) · [Office conversation 718](../../videos/scripts/meet-umicom/718-printed-ref.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Read the initialisers from left to right. Locate index 1 after sorting.
 -->

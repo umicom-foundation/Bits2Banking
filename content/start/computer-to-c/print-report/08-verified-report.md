@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/print-report/08-verified-report.md
 
 PURPOSE:
-Accept an input and output filename, then check the saved records against the prepared tray.
+Create and reopen a report before confirming that its lines match.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,97 @@ LICENCE:
 MIT
 -->
 
+# Create and reopen a UTC report
+
+**When is it safe to say the saved lines match?**
+
+## 1. Trace the three calls
+
+Open `utc-input.txt` and choose an unused output name. Find the calls that load, create and check the report. At each call, put your finger on the filename. Which file is opened a second time?
+
+![Follow the filenames. 3   Read       verified-times.txt](../../../assets/illustrations/c-workshop/score-series/time-file-08-trace.svg)
+
+## 2. Read `save-times.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [minute-dial.h](../../../labs/native/score-series/minute-dial.h) and [minute-dial.c](../../../labs/native/score-series/minute-dial.c) · [utc-minute.h](../../../labs/native/score-series/utc-minute.h) and [utc-minute.c](../../../labs/native/score-series/utc-minute.c) · [utc-report.h](../../../labs/native/score-series/utc-report.h) and [utc-report.c](../../../labs/native/score-series/utc-report.c)
+
+Input for this exercise · [utc-input.txt](../../../labs/native/score-series/utc-input.txt) · [utc-invalid.txt](../../../labs/native/score-series/utc-invalid.txt)
+
+Save [save-times.c](../../../labs/native/score-series/save-times.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "utc-report.h"
+#include <stdio.h>
+
+int main(int argc, char **argv)
+{
+    if (argc != 3) {
+        puts("Supply input and new output paths");
+        return 1;
+    }
+    struct time_report r;
+    int status = load_times(argv[1], &r);
+    if (status) {
+        puts("Check input");
+        return status;
+    }
+    status = create_times(argv[2], &r);
+    if (status) {
+        puts("Could not save a new report");
+        return status;
+    }
+    status = check_times(argv[2], &r);
+    if (status)
+        puts("Readback failed");
+    else
+        printf("Verified %zu rows\n", r.count);
+    return status;
+}
+```
+
+The program reads all the input first. The writer opens a new file, writes the rows and closes it. The checker reopens that path for reading. A failure at any stage stops the next stage from reporting success.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `save-times.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+Use an unused output filename. If you have already saved a report, change the last filename in the run command before you repeat the exercise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra save-times.c bounded.c minute-dial.c utc-minute.c utc-report.c -o save-times.exe
+.\save-times.exe utc-input.txt verified-times.txt
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra save-times.c bounded.c minute-dial.c utc-minute.c utc-report.c -o save-times
+./save-times utc-input.txt verified-times.txt
+echo $?
+```
+
+**Expected result**
+
+![Check the final confirmation. Exit status    0](../../../assets/illustrations/c-workshop/score-series/time-file-08-result.svg)
+
+The program reports three verified rows. The comparison covers text in input order and accepts either LF or CRLF line endings.
+
+**Try it yourself.** Try `utc-invalid.txt` with an unused output name. Expect `Check input` and no new report. Then use valid input with the name of the file you already saved. What prevents that file from being overwritten?
+
+[Practice guide](../../../simple-steps/check-the-report.md) · [File and compiler reference](../../../wiki/print-report.md)
+
+[Previous](07-inspect-the-copy.md) · [Episode 460](../../../videos/scripts/meet-umicom/460-verified-report.md) · [Next](../match-photos/index.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Accept an input and output filename, then check the saved records against the prepared tray.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Save a new report and check it before handing it over
 
 Bring the three steps together. Read the labels, save the list under a fresh name and reopen the report. Print a confirmation only when all three steps finish successfully.
@@ -87,3 +178,5 @@ Repeat the same command. Expect `Stop. Could not create report`. Next give `unma
 [Previous](07-inspect-the-copy.md) · [Next](../../../simple-steps/check-the-report.md) · [Course contents](index.md) · [Office conversation 460](../../../videos/scripts/meet-umicom/460-verified-report.md)
 
 [Next · Read the number on the back](../match-photos/01-number-on-the-back.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/156-proof-before-printing.md
 
 PURPOSE:
-Stage the office conversation “Is the whole picture list ready to print?”
+Show how to convert a score file and verify the saved result with convert-file.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do we know the new CSV file can be read back?
+
+**Episode 156** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Keep the original file safe
+
+*Sara and Sammy look at `convert-file.c` on the office monitor.*
+
+**Sara** “Sammy, before I run that command, which of those two files am I going to change? I’d like to keep the one we started with.”
+
+**Sammy** “Good idea. Read the two names from left to right. We’ll open the first one for reading. The second name is for a new file. Have a look in the folder first. Is that name already there?”
+
+## 0:25–1:15 · Read the new file after closing
+
+*Show [Read the new file after closing](../../../assets/illustrations/c-workshop/score-series/record-40-trace.svg) on @image1. Follow the last score across both formats.*
+
+**Sara** “No. I’ve got the original scores. There’s no export file yet. What happens after we write the last line?”
+
+**Sammy** “We check the result of closing the file. Then we open it again using the CSV reader. Put the two versions side by side for me. Can you see what’s changed?”
+
+**Sara** “We’ve got a heading in the new one. There are commas where we had the colon and space. But the numbers look exactly the same.”
+
+## 1:15–2:20 · Verify before reporting success
+
+*Show [Verify before reporting success](../../../assets/illustrations/c-workshop/score-series/record-40-result.svg) on @image1. Point to the second argument before discussing a repeat run.*
+
+**Sammy** “Let’s check them one pair at a time. We want the positions, the scores and the order to agree. How many rows does the program say it verified?”
+
+**Sara** “Three. Now that I’ve got the file, what if I accidentally run the same command again?”
+
+**Sammy** “Watch the second filename. We asked to create a new file exclusively. On this system the second attempt should be refused. Open the first export again and check that it’s still there.”
+
+[Follow the written steps](../../../start/computer-to-c/records/40-csv-sheet.md) · [Previous episode](155-check-the-writer.md) · [Next episode](157-two-words.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Is the whole picture list ready to print?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Is the whole picture list ready to print?
 
 **Episode 156** · Target 2:31 · Umicom office
@@ -102,3 +145,5 @@ Load [proof-sheet.png](../../../assets/illustrations/office-video/proof-sheet.pn
 [Work through the example](../../../start/computer-to-c/records/40-csv-sheet.md) · [Previous episode](155-check-the-writer.md) · [Proof an export](../../../simple-steps/proof-an-export.md) · [Opening series](index.md)
 
 [Next episode · Why did my title arrive in two pieces?](157-two-words.md)
+
+-->

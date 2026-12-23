@@ -37,21 +37,25 @@ MIT
         case '!':
 ~~~
 
-**Sammy** “Check that both punctuation cases lead to a single increment.”
+**Sara** “Does the switch look at the whole word?”
+
+**Sammy** “The subscript picks one character. On the first pass that character is H. Compare it with each case label. Only after the switch finishes does the loop move to the next character.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Read the first value and search the labels.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, follow each character to its case label. Write the running count beside the switch and point to the instruction reached after each break.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “H has no matching case.”
 
-**Sammy** “Here’s a question for the next step. What happens with no match?”
+*Next question on @image1 · What happens with no match?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/03-menu-choice.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-menu-c/03-menu-choice.md) on screen.*
+
+[Work through the example](../../../start/visitor-menu-c/03-menu-choice.md) · [Previous episode](590-one-key.md) · [Next episode](592-prompt-context.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Why does Help bring the menu back?”
 
 [Work through the example](../../../start/visitor-menu-c/03-menu-choice.md) · [Previous episode](590-one-key.md) · [Next episode](592-prompt-context.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Check that both punctuation cases lead to a single increment.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/03-menu-choice.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What happens with no match?”
 -->

@@ -37,21 +37,25 @@ MIT
     return n;
 ~~~
 
-**Sammy** “The first yes moves from index 1 to index 2 when the question changes.”
+**Adam** “If two scores match, how do I know which one will be reported?”
+
+**Sammy** “Follow the loop from zero. The return inside the condition ends the function on the first successful comparison. No later match can replace that result.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore both calls. Change the last score to 73.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the key and selected comparison above the array. Stop the trace at the first true result or at the end of the array.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The equality search still returns 1 even though two scores match.”
 
-**Sammy** “Here’s a question for the next step. How is a missing result represented?”
+*Next question on @image1 · How is a missing result represented?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/05-reply-conflict.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-receipts-c/05-reply-conflict.md) on screen.*
+
+[Work through the example](../../../start/visitor-receipts-c/05-reply-conflict.md) · [Previous episode](840-reply-repeat.md) · [Next episode](842-reply-full.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Is this a copy or a correction?”
 
 [Work through the example](../../../start/visitor-receipts-c/05-reply-conflict.md) · [Previous episode](840-reply-repeat.md) · [Next episode](842-reply-full.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first yes moves from index 1 to index 2 when the question changes.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-receipts-c/05-reply-conflict.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How is a missing result represented?”
 -->

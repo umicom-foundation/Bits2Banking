@@ -37,21 +37,25 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “Circle both copies of 72. Point to the first one and compare it with the middle element of the four-element array.”
+**Islam** “Why put the length check on the left of the two conditions?”
+
+**Sammy** “When the returned position equals the length there’s no element to inspect. The first comparison fails, so C skips the array access on the right.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Try 100.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep both equal entries visible. After each probe move one boundary and distinguish the final position from the test for equality.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The position is 4. The guard prevents an out-of-range read.”
 
-**Sammy** “Here’s a question for the next step. What if the key comes before every value?”
+*Next question on @image1 · What if the key comes before every value?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/07-verify-prefix.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-prefix-c/07-verify-prefix.md) on screen.*
+
+[Work through the example](../../../start/visitor-prefix-c/07-verify-prefix.md) · [Previous episode](650-prefix-tickets.md) · [Next episode](652-ask-prefix.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “How could two correct counts hide a mistake?”
 
 [Work through the example](../../../start/visitor-prefix-c/07-verify-prefix.md) · [Previous episode](650-prefix-tickets.md) · [Next episode](652-ask-prefix.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Circle both copies of 72. Point to the first one and compare it with the middle element of the four-element array.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/07-verify-prefix.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What if the key comes before every value?”
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/455-single-proof.md
 
 PURPOSE:
-Stage the office conversation “Can I save this without writing over yesterday’s copy?”
+Demonstrate the lesson with one-utc-row.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What happens if I run the save command twice?
+
+**Episode 455** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Choose an unused filename
+
+*Adam and Sammy look at `one-utc-row.c` on the office monitor.*
+
+**Adam** “I want to run the example again. How do I make sure I don't write over the first result before I've had a chance to look at it?”
+
+**Sammy** “Look in your practice folder for first-utc.txt. If it's already there, choose a different unused name in the command. The first run should create one file with one line. Leave that file where it is for the second run.”
+
+## 0:25–1:15 · Check the requested path
+
+*Show [Check the requested path](../../../assets/illustrations/c-workshop/score-series/time-file-03-trace.svg) on @image1. Underline the x in the open mode.*
+
+**Adam** “The first run gave me a message saying it wrote one row. I opened the file. I can see the time, but the message isn't there.”
+
+**Sammy** “The mode wx requests a new text file and fails if the name already exists. The program checks the open, the write and the close. A write can be buffered, so checking the close matters too.”
+
+**Adam** “How does C know which line belongs on the screen and which one belongs in the file?”
+
+## 1:15–2:20 · Inspect the file after the first run
+
+*Show [Inspect the file after the first run](../../../assets/illustrations/c-workshop/score-series/time-file-03-result.svg) on @image1. Distinguish terminal output from the line in the file.*
+
+**Sammy** “Look at the first argument of the formatted write. It names the stream we opened. Now find the message at the bottom. Which function prints that one?”
+
+**Adam** “The call to puts. That one goes to standard output. The other call uses the file we just opened.”
+
+**Sammy** “Repeat the run command with the same name. Expect Cannot create new file and status two. Open the first file again and check its contents. If the first attempt failed, check the folder, permissions and support for exclusive creation.”
+
+[Follow the written steps](../../../start/computer-to-c/print-report/03-single-proof.md) · [Previous episode](454-measure-line.md) · [Next episode](456-read-the-slip.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I save this without writing over yesterday’s copy?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I save this without writing over yesterday’s copy?
 
 **Episode 455** · Target 2:13 · Umicom office
@@ -86,3 +129,5 @@ Load [report-single-proof-result.png](../../../assets/illustrations/office-video
 **Islam.** Then leave the message where it is. I can wait for the answer.
 
 [Work through the example](../../../start/computer-to-c/print-report/03-single-proof.md) · [Previous episode](454-measure-line.md) · [Next episode](456-read-the-slip.md) · [Opening series](index.md)
+
+-->

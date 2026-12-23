@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/301-new-direction.md
 
 PURPOSE:
-Stage the office conversation “What happened to the photograph I could go forward to?”
+Show how to choose a new line after going back with replace-forward.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What happens to line 11 if I go back and choose line 7?
+
+**Episode 301** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Rebuild the end of the history
+
+*Adam and Sammy look at `replace-forward.c` on the office monitor.*
+
+**Adam** “Sammy, I've gone back from eleven to ten. I know I can go forward to eleven, but what happens if I type seven instead?”
+
+**Sammy** “Hold that thought. Before you type it, point to the three entries we've got. Which two would you want to keep if you had to retrace your steps from seven?”
+
+## 0:25–1:15 · Choose another destination
+
+*Show [Choose another destination](../../../assets/illustrations/c-workshop/score-series/mark-31-trace.svg) on @image1. Point to the forward entry before making a new selection.*
+
+**Adam** “Ten because that's where I am now, then nine because that's where I was before it. Where does eleven fit in?”
+
+**Sammy** “In this program a new selection after Back starts a different sequence from that point. We'll keep the entries through ten and put seven immediately after it.”
+
+**Adam** “So the new list is nine, ten and seven. Can I still press Forward to get to eleven from here?”
+
+## 1:15–2:20 · Check Forward availability
+
+*Show [Check Forward availability](../../../assets/illustrations/c-workshop/score-series/mark-31-result.svg) on @image1. Show the source listing beside the changed history.*
+
+**Sammy** “Look at the two lines on the terminal. Before you chose seven there was an entry ahead of the cursor. After the change we're at the last entry. What does the zero tell you?”
+
+**Adam** “There's nowhere to go forward. I could still type eleven to visit it again. It hasn't disappeared from the C program.”
+
+**Sammy** “Exactly. We've changed our record of the lines you visited. Open the source and find eleven. It's still the statement that displays the average. Now trace Back from seven and then Forward again.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/31-new-direction.md) · [Previous episode](300-same-again.md) · [Next episode](302-recent-four.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What happened to the photograph I could go forward to?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What happened to the photograph I could go forward to?
 
 **Episode 301** · Target 2:11 · Umicom office
@@ -90,3 +133,5 @@ Load [trail-new-direction-result.png](../../../assets/illustrations/office-video
 **Sara.** I’d show them the west door, then the ramp. That’s the order I’ve just put them in.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/31-new-direction.md) · [Previous episode](300-same-again.md) · [Next episode](302-recent-four.md) · [Opening series](index.md)
+
+-->

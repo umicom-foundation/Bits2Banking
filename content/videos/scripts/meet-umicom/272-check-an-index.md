@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/272-check-an-index.md
 
 PURPOSE:
-Stage the office conversation “Can two indexes have six lines and still disagree?”
+Show how to compare the saved index with the expected lines with verify-lines.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can both files have five lines and still disagree?
+
+**Episode 272** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Check the line status before the text
+
+*Adam and Sammy look at `verify-lines.c` on the office monitor.*
+
+**Adam** “Sammy, I've got five rows in both files. I've read the words down the left and they all agree. Why is your program telling me there's a difference?”
+
+**Sammy** “Let's put the fourth row of each file on the screen together. Read the numbers beside return slowly, starting with the first file.”
+
+## 0:25–1:15 · Compare row four
+
+*Show [Compare row four](../../../assets/illustrations/c-workshop/score-series/lookup-33-trace.svg) on @image1. Trace the last number on each row to the numbered source.*
+
+**Adam** “Eight and twelve in the first one. Eight and eleven in the other one. I missed that. Which number am I supposed to change?”
+
+**Sammy** “Before we change anything, open the average program. Have a look at lines eleven and twelve. What do those two lines do?”
+
+**Adam** “Eleven prints the answer and twelve returns from main. So the file that says twelve is right. But the message from the comparison says line four.”
+
+## 1:15–2:20 · Read the first disagreement
+
+*Show [Read the first disagreement](../../../assets/illustrations/c-workshop/score-series/lookup-33-result.svg) on @image1. Distinguish line 4 of the index from line 12 of the program.*
+
+**Sammy** “That's the line in the index file where the text first differs. The number inside that line points to a different file, the C program.”
+
+**Adam** “Right, I'm looking in two different places. What would happen if I left the last line off one of the files but all the earlier ones agreed?”
+
+**Sammy** “One reader would reach the end while the other still had a line. Try that on a copy. Then compare the complete reference with the file you saved in the last exercise. This time both readers should finish together.”
+
+[Follow the written steps](../../../start/computer-to-c/lookup/33-check-an-index.md) · [Previous episode](271-save-an-index.md) · [Next episode](273-wrong-bookmark.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can two indexes have six lines and still disagree?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can two indexes have six lines and still disagree?
 
 **Episode 272** · Target 2:08 · Umicom office
@@ -88,3 +131,5 @@ Load [print-check-an-index-result.png](../../../assets/illustrations/office-vide
 [Work through the example](../../../start/computer-to-c/lookup/33-check-an-index.md) · [Previous episode](271-save-an-index.md) · [Opening series](index.md)
 
 [Next episode · How did I bookmark the wrong lift?](273-wrong-bookmark.md)
+
+-->

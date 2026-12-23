@@ -29,11 +29,15 @@ C permits assignment between structures of the same type. This one contains its 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_array/step-3.svg)
 
+**Would the same thing happen with a pointer member?**
+
+A pointer member would copy an address. This declaration puts the actual array inside the structure, so initialising the second structure copies the integer values into its own storage.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `struct Scores copy = original;` in `copy_array.c`.
-3. Predict the result of this experiment. Draw a second box after the assignment. Write the values in both boxes before you follow the next line.
+3. Draw a second box after the assignment. Write the values in both boxes before you follow the next line.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -127,4 +131,8 @@ Change the last line of arguments to compare `requested.rows[1].copies` with `mi
 
 [Previous](02-target-copies.md) · [Next](04-propose-count.md) · [Course contents](index.md) · [Office conversation 703](../../videos/scripts/meet-umicom/703-equal-total.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Draw a second box after the assignment. Write the values in both boxes before you follow the next line.
 -->

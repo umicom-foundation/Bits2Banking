@@ -29,11 +29,15 @@ After a clean end, the text already read still belongs to the last line. The err
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/line_end/step-6.svg)
 
+**Will a shorter final read be thrown away?**
+
+A successful read may give us the last few characters without a newline. This program accepts them when the extra read confirms a clean end. That’s a choice made by this reader.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (c == EOF) printf("Final: %s\n", line);` in `line_end.c`.
-3. Predict the result of this experiment. Use just HI! with no newline as the entire input.
+3. Use just HI! with no newline as the entire input.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -130,4 +134,8 @@ Change the unquoted zero to `'0'` using a new sample name. Update the middle pre
 
 [Previous](05-line-resume.md) · [Next](07-line-priority.md) · [Course contents](index.md) · [Office conversation 826](../../videos/scripts/meet-umicom/826-line-zero.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use just HI! with no newline as the entire input.
 -->

@@ -29,11 +29,15 @@ A temporary stream lets us write known values and read them back in one run. The
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/scan_stream/step-1.svg)
 
+**Why doesn’t the program wait for me to type the scores?**
+
+Look at the first argument of the input call. It reads from a temporary stream. This program supplies the text itself before going back to read it.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `FILE *in = tmpfile();` in `scan_stream.c`.
-3. Predict the result of this experiment. Find the first return. Trace which operations would be skipped if the stream could not open.
+3. Find the first return. Trace which operations would be skipped if the stream could not open.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -144,4 +148,8 @@ If the first line contains a space after the four digits, there are seven visibl
 
 [Previous](00-practice.md) · [Next](02-three-lines.md) · [Course contents](index.md) · [Office conversation 725](../../videos/scripts/meet-umicom/725-read-slip.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Find the first return. Trace which operations would be skipped if the stream could not open.
 -->

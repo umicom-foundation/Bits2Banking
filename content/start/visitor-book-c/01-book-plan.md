@@ -29,11 +29,15 @@ The original array is the reference. Each read must agree with the corresponding
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_array/step-1.svg)
 
+**Does it matter which order I write the scores in?**
+
+The reader compares each converted number with the element at the same position in the original array. Keep the order when you write down your prediction. The sum alone can’t establish that order.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `const int a[] = {72, 73, 33};` in `save_array.c`.
-3. Predict the result of this experiment. Write the expected sequence of three values before inspecting the file.
+3. Write the expected sequence of three values before inspecting the file.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -114,4 +118,8 @@ Cross out Sam Lee’s three lines on paper. Keep the 2 at the top. What will the
 
 [Previous](00-practice.md) · [Next](02-book-save.md) · [Course contents](index.md) · [Office conversation 853](../../videos/scripts/meet-umicom/853-book-plan.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Write the expected sequence of three values before inspecting the file.
 -->

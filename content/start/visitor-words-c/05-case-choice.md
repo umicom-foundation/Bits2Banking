@@ -29,11 +29,15 @@ The scan counts bytes until a separator or the terminator.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/word_limits/step-5.svg)
 
+**Do we need a space after the last word to measure it?**
+
+The count stops at a separator or at the end of the string. Start at w and count every character up to the zero. No extra separator is needed.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `size_t n = strcspn(s, separators);` in `word_limits.c`.
-3. Predict the result of this experiment. Work out both lengths.
+3. Work out both lengths.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ Change `query` to `"Ali"`. Both calls should give six. Now try `"Alina"`. Both s
 
 [Previous](04-same-word.md) · [Next](06-check-word.md) · [Course contents](index.md) · [Office conversation 609](../../videos/scripts/meet-umicom/609-case-choice.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Work out both lengths.
 -->

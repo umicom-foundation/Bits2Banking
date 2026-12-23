@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/342-read-it-back.md
 
 PURPOSE:
-Stage the office conversation “How do I know both names came back?”
+Show how to reopen the list and compare every entry with reopen-names.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does getting two names back mean we saved the right two?
+
+**Episode 342** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Compare the fields in order
+
+*Sara and Sammy look at `reopen-names.c` on the office monitor.*
+
+**Sara** “Sammy, I've saved two names. I've opened the file again and I've got two names back. What else do you want me to check?”
+
+**Sammy** “Suppose I changed the number beside sum from nine to ten. How many names would you get back then?”
+
+## 0:25–1:15 · Compare corresponding entries
+
+*Show [Compare corresponding entries](../../../assets/illustrations/c-workshop/score-series/named-30-trace.svg) on @image1. Compare the first fields before moving across to the second pair.*
+
+**Sara** “Still two. And the names themselves would look right. I'd have to go along the row and check the number as well.”
+
+**Sammy** “Exactly. Let's put the original list above the one we just read back. Start with the first entry. Tell me the two things you're comparing.”
+
+**Sara** “Sum against sum, nine against nine. Then average against average, ten against ten. Are we checking that they come back in the same order as well?”
+
+## 1:15–2:20 · Read the comparison
+
+*Show [Read the comparison](../../../assets/illustrations/c-workshop/score-series/named-30-result.svg) on @image1. Describe which comparison would fail if only the first number changed.*
+
+**Sammy** “Yes. In this example we want to keep the order you saved. Look at the index on both sides of the comparison. It selects the same position in each table.”
+
+**Sara** “I see why you've got a one in the reply now. All those comparisons agreed. Can we deliberately change one number to make sure it notices?”
+
+**Sammy** “Try it just after the second table has been read. Keep the spelling and the count as they are. When you run the example again in a fresh folder, predict the reply before you reveal it.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/30-read-it-back.md) · [Previous episode](341-write-a-list.md) · [Next episode](343-blank-list.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do I know both names came back?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do I know both names came back?
 
 **Episode 342** · Target 2:09 · Umicom office
@@ -90,3 +133,5 @@ Load [names-read-it-back-result.png](../../../assets/illustrations/office-video/
 **Sara.** I’ll start with the first one then. Does window still take me to the north lift on page three?
 
 [Work through the example](../../../start/computer-to-c/named-marks/30-read-it-back.md) · [Previous episode](341-write-a-list.md) · [Next episode](343-blank-list.md) · [Opening series](index.md)
+
+-->

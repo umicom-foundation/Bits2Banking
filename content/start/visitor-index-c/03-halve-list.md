@@ -29,11 +29,15 @@ Half the interval width gives an offset from lo.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/search_interval/step-3.svg)
 
+**Which part of the expression measures the distance?**
+
+Subtract the lower bound from the upper one. Integer division halves that distance and drops the fraction. Add the result to the lower bound to land inside the current interval.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `size_t mid = lo + (hi - lo) / 2;` in `search_interval.c`.
-3. Predict the result of this experiment. Calculate the first middle index.
+3. Calculate the first middle index.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -130,4 +134,8 @@ Choose `Mona`. How many comparisons does she take? Then compare the cost of look
 
 [Previous](02-check-order.md) · [Next](04-missing-place.md) · [Course contents](index.md) · [Office conversation 639](../../videos/scripts/meet-umicom/639-halve-list.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Calculate the first middle index.
 -->

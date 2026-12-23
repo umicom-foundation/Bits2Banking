@@ -29,11 +29,15 @@ Four text bytes fit before the terminator. A fifth nonnewline byte proves that t
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/line_end/step-7.svg)
 
+**Does a fifth byte always mean the line is too long?**
+
+Check what that byte is. A newline simply finishes the four characters we have. An additional character of text would exceed the limit and this program rejects it.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `else { puts("Too long"); ok = 0; }` in `line_end.c`.
-3. Predict the result of this experiment. Use BYE!! as the input and trace the fifth byte.
+3. Use BYE!! as the input and trace the fifth byte.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -127,4 +131,8 @@ Keep the same input but enlarge `text` to eight bytes. No line now exceeds the a
 
 [Previous](06-line-zero.md) · [Next](08-line-desk.md) · [Course contents](index.md) · [Office conversation 827](../../videos/scripts/meet-umicom/827-line-priority.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use BYE!! as the input and trace the fifth byte.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/named-marks/15-move-one-mark.md
 
 PURPOSE:
-Change a single photo reference after checking that the new picture exists.
+Correct the line for an output label and reject an out-of-range replacement.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,77 @@ LICENCE:
 MIT
 -->
 
+# Change the line a name opens
+
+Open the numbered average program. The label `output` was saved against the prompt on line 6. The result appears on line 11. Keep the label and correct the number.
+
+## 1. Check the new destination
+
+The call to `change_target` first finds the label. It checks that the new number is positive and no greater than the length of the source. It changes just the line member.
+
+![Choose the right output. 11    printf("The average is %f\\n", average);](../../../assets/illustrations/c-workshop/score-series/named-15-trace.svg)
+
+## 2. Read `move-target.c`
+
+Save these supporting files in the same folder. [line-names.h](../../../labs/native/score-series/line-names.h) and [line-names.c](../../../labs/native/score-series/line-names.c) · [edit-label.h](../../../labs/native/score-series/edit-label.h) and [edit-label.c](../../../labs/native/score-series/edit-label.c)
+
+Save [move-target.c](../../../labs/native/score-series/move-target.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "edit-label.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct table t = {0};
+    if (!append_name(&t, "output", 6, 13))
+        return 2;
+    printf("First printf: %zu\n", t.rows[0].line);
+    if (!change_target(&t, "output", 11, 13))
+        return 1;
+    int accepted = change_target(&t, "output", 14, 13);
+    printf("Accepted 14: %d\n%s -> %zu\n", accepted, t.rows[0].name, t.rows[0].line);
+    return accepted || t.rows[0].line != 11;
+}
+```
+
+The next call proposes 14. There are only thirteen lines. A refusal should leave 11 in the entry. The final comparison checks the retained number as well as the reply.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `move-target.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra move-target.c line-names.c edit-label.c -o move-target.exe
+.\move-target.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra move-target.c line-names.c edit-label.c -o move-target
+./move-target
+echo $?
+```
+
+![Inspect the saved number. output -\> 11](../../../assets/illustrations/c-workshop/score-series/named-15-result.svg)
+
+Replace 14 with 0 in the second request and update the printed label. You should still end with 11. Then try 6. That number is valid, even though it leads to the prompt. The example check should now fail.
+
+[Check the original listing](00-files.md#4-read-the-original-program) · [File and compiler reference](../../../wiki/named-marks.md)
+
+[Previous](14-rename-decisions.md) · [Episode 327](../../../videos/scripts/meet-umicom/327-move-one-mark.md) · [Next](16-close-the-gap.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Change a single photo reference after checking that the new picture exists.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Point one name at another photograph
 
 The visitors will now meet by the side ramp. Drivers still use the west door. Both bookmarks originally opened photo 12. Keep the names as they are and change the destination for arrival alone.
@@ -95,3 +166,5 @@ The list knows whether a number is between 1 and 999. Only the guide can tell yo
 Use `"pickup"` in the call to `move_mark`. Predict which number will now change. Leave the two labels in the print statement as they are.
 
 [Previous](14-rename-decisions.md) · [Next](16-close-the-gap.md) · [Course contents](index.md) · [Office conversation 327](../../../videos/scripts/meet-umicom/327-move-one-mark.md)
+
+-->

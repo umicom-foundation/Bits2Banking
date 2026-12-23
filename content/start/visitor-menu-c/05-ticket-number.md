@@ -29,11 +29,15 @@ Both cases lead to the same group of statements.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/classify_character/step-5.svg)
 
+**Will a comma increase the count twice?**
+
+Both labels lead to the same increment. A label marks where execution can start. The increment occurs once and the break leaves the switch before the default code.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `case '!':` in `classify_character.c`.
-3. Predict the result of this experiment. Change the exclamation mark to a comma.
+3. Change the exclamation mark to a comma.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -139,4 +143,8 @@ Try `00`, `2x` and `002` in separate runs. Can you tell from the message whether
 
 [Previous](04-prompt-context.md) · [Next](06-reload-list.md) · [Course contents](index.md) · [Office conversation 593](../../videos/scripts/meet-umicom/593-ticket-number.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change the exclamation mark to a comma.
 -->

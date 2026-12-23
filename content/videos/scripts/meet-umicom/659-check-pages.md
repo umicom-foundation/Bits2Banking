@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “Number the seven elements from zero and draw a bracket starting at index 3. Include exactly three positions.”
+**Islam** “Where does the one in the second iteration come from?”
+
+**Sammy** “The loop counter starts at zero for each slice. To find the position in the original array, add that local counter to the starting index once.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the second iteration from start 3.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the start under the complete array. Show the requested width and the available count separately before marking the printed positions.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The local index is 1 and the array index is 4.”
 
-**Sammy** “Here’s a question for the next step. How can I print every item once?”
+*Next question on @image1 · How can I print every item once?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/07-check-pages.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pages-c/07-check-pages.md) on screen.*
+
+[Work through the example](../../../start/visitor-pages-c/07-check-pages.md) · [Previous episode](658-page-ticket.md) · [Next episode](660-browse-pages.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Can we check every page without reading every n
 
 [Work through the example](../../../start/visitor-pages-c/07-check-pages.md) · [Previous episode](658-page-ticket.md) · [Next episode](660-browse-pages.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Number the seven elements from zero and draw a bracket starting at index 3. Include exactly three positions.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pages-c/07-check-pages.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How can I print every item once?”
 -->

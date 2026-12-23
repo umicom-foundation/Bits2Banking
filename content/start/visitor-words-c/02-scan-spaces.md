@@ -29,11 +29,15 @@ A zero byte ends the C string.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/word_limits/step-2.svg)
 
+**What exactly does the loop test at the top?**
+
+The pointer tells us where to look. The star reads the character at that position. If the string is empty the first character is already the terminating zero.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `while (*s) {` in `word_limits.c`.
-3. Predict the result of this experiment. Try an empty input.
+3. Try an empty input.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -124,4 +128,8 @@ Replace the two leading spaces in the string literal with `\t`. Expect one skipp
 
 [Previous](01-name-edges-check.md) · [Next](03-each-word.md) · [Course contents](index.md) · [Office conversation 606](../../videos/scripts/meet-umicom/606-scan-spaces.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Try an empty input.
 -->

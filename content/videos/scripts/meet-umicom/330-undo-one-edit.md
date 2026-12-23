@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/330-undo-one-edit.md
 
 PURPOSE:
-Stage the office conversation “Can you put the list back the way it was?”
+Show how to undo one change to an array of structures with undo-label.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What exactly do I copy before I change a name?
+
+**Episode 330** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Identify what belongs to the table
+
+*Sara and Sammy look at `undo-label.c` on the office monitor.*
+
+**Sara** “Sammy, can I put the old name back without having to type it again? I want to try making a change and then undoing it.”
+
+**Sammy** “Yes. Just before we change anything, let's copy the table. Tell me what's inside the structure we're copying.”
+
+## 0:25–1:15 · Follow the saved table
+
+*Show [Follow the saved table](../../../assets/illustrations/c-workshop/score-series/named-18-trace.svg) on @image1. Trace the two arrays and locate the one that did not change.*
+
+**Sara** “There's the count, then the array of entries. And inside each entry there's a name and a line number. Are the actual letters in there as well?”
+
+**Sammy** “They are. Look for the square brackets where we declared the name. We've given each row its own character array. Now let's change average to division in the working table.”
+
+**Sara** “I can see division in the first line of the output. What's the second one going to show? We made that copy before we changed anything.”
+
+## 1:15–2:20 · Read the three states
+
+*Show [Read the three states](../../../assets/illustrations/c-workshop/score-series/named-18-result.svg) on @image1. Compare the edited and saved strings before revealing the restored row.*
+
+**Sammy** “Read it. There's the earlier spelling. All we need to do for this one Undo is assign that saved table back to the working one.”
+
+**Sara** “Average, line ten. Would the same thing work if I just kept a couple of pointers to the names like I did before?”
+
+**Sammy** “You'd have to be careful. Two pointers could still be looking at the same letters. Here we've copied the letters themselves. Put both tables side by side and see which one changes when you make the edit.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/18-undo-one-edit.md) · [Previous episode](329-look-again.md) · [Next episode](331-type-a-name.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can you put the list back the way it was?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can you put the list back the way it was?
 
 **Episode 330** · Target 2:11 · Umicom office
@@ -88,3 +131,5 @@ Load [names-undo-one-edit-result.png](../../../assets/illustrations/office-video
 **Sammy.** Try it once more anyway. There’s the message, and the two names are still there.
 
 [Work through the example](../../../start/computer-to-c/named-marks/18-undo-one-edit.md) · [Previous episode](329-look-again.md) · [Next episode](331-type-a-name.md) · [Opening series](index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/425-compare-prints.md
 
 PURPOSE:
-Stage the office conversation “Can we see the two entrances side by side?”
+Demonstrate the lesson with compare-ordinal-years.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can day 58 come after day 186?
+
+**Episode 425** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Restore the year
+
+*Adam and Sammy look at `compare-ordinal-years.c` on the office monitor.*
+
+**Adam** “I put the day numbers in order and got the wrong answer. February is day fifty-eight and July is day one hundred and eighty-six. What did I miss?”
+
+**Sammy** “Write 186 under 2024 and 58 under 2026. Mark the beginning of each year. Does the count keep going from the last day of one year into the first day of the next?”
+
+## 0:25–1:15 · Keep the year beside the ordinal
+
+*Show [Keep the year beside the ordinal](../../../assets/illustrations/c-workshop/score-series/calendar-25-trace.svg) on @image1. Point to the years before comparing the numbers.*
+
+**Adam** “It starts again. So I'm comparing how far we are into two different years. Fifty-eight just means we're nearer the start of that year.”
+
+**Sammy** “An ordinal starts again at one each January. We can compare two ordinals directly when their years agree. Across different years, compare the years first or use the complete date as we did with day_order.”
+
+**Adam** “Why does the program give me a one on both lines? I thought one of those statements had to be false.”
+
+## 1:15–2:20 · Check two different statements
+
+*Show [Check two different statements](../../../assets/illustrations/c-workshop/score-series/calendar-25-result.svg) on @image1. Read each sentence before its truth value.*
+
+**Sammy** “Read the subject of each comparison. The first is about the number within the year. The second is about the date on the calendar. Which year came earlier?”
+
+**Adam** “The date from 2024 came earlier, even though its position within its own year is the larger number.”
+
+**Sammy** “Compare the two dates in the other direction. Reverse both comparisons by swapping their operands. Both statements should now print zero. Explain why the two original comparisons could both be true.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/25-compare-prints.md) · [Previous episode](424-visit-viewer.md) · [Next episode](426-count-midnights.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we see the two entrances side by side?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we see the two entrances side by side?
 
 **Episode 425** · Target 2:08 · Umicom office
@@ -86,3 +129,5 @@ Load [date-compare-prints-result.png](../../../assets/illustrations/office-video
 **Islam.** I’ll call them after lunch.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/25-compare-prints.md) · [Previous episode](424-visit-viewer.md) · [Next episode](426-count-midnights.md) · [Opening series](index.md)
+
+-->

@@ -29,11 +29,15 @@ This comparison distinguishes uppercase and lowercase letters.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/substring/step-4.svg)
 
+**Why check the pointer before doing the subtraction?**
+
+If the search fails there’s no position in the array to subtract from. The branch handles that case before any calculation. Uppercase and lowercase letters compare differently here.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (!hit) {` in `substring.c`.
-3. Predict the result of this experiment. Try OR in uppercase.
+3. Try OR in uppercase.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -127,4 +131,8 @@ Try `"Sal"` and then `"Ali"`. The first answer should start with `[Sal]`. The se
 
 [Previous](03-name-offset.md) · [Next](05-case-copy.md) · [Course contents](index.md) · [Office conversation 600](../../videos/scripts/meet-umicom/600-mark-name.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Try OR in uppercase.
 -->

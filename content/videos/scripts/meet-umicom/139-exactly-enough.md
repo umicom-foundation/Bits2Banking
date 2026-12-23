@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/139-exactly-enough.md
 
 PURPOSE:
-Stage the office conversation “How do we check both sides of a limit?”
+Show how to check both sides of each limit with limits.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can we tell if a boundary check is wrong?
+
+**Episode 139** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Group the examples
+
+*Islam and Sammy look at `limits.c` on the office monitor.*
+
+**Islam** “Sammy, I’ve tried 72 and 73. Both are fine. Where would you look next if you wanted to check this function properly?”
+
+**Sammy** “I’d go straight to the ends of the range. Let’s write down what we expect before looking at the code. What’s the highest score we can accept?”
+
+## 0:25–1:15 · Choose the boundary cases
+
+*Show [Choose the boundary cases](../../../assets/illustrations/c-workshop/score-series/record-19-trace.svg) on @image1. Point to the two endpoints before looking outside them.*
+
+**Islam** “A hundred. So I’ll try a hundred and then 101. At the other end I’ll try zero and minus one.”
+
+**Sammy** “Good. Now have a look at those four zeroes on the screen. If we just thought about the number, what would our answer be?”
+
+**Islam** “Zero. But we agreed on no more than three digits. So I should expect that one to fail too. What are the two numbers you put in the record before each check?”
+
+## 1:15–2:20 · Change one expectation
+
+*Show [Change one expectation](../../../assets/illustrations/c-workshop/score-series/record-19-result.svg) on @image1. Show the altered prediction before revealing the failure.*
+
+**Sammy** “Two and 73. I want to know whether a refused input leaves both of those values alone. Let’s run the checks. Now change the prediction for a hundred. Say we expect it to be refused.”
+
+**Islam** “There’s one failure. But we haven’t changed the function at all. I’ve put the wrong answer in the test.”
+
+**Sammy** “Exactly. When you see a failure, read the input and the prediction together. Go back to the rule before you decide which line needs correcting.”
+
+[Follow the written steps](../../../start/computer-to-c/records/19-boundaries.md) · [Previous episode](138-check-a-file.md) · [Next episode](140-test-the-reader.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do we check both sides of a limit?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do we check both sides of a limit?
 
 **Episode 139** · Target 2:25 · Umicom office
@@ -92,3 +135,5 @@ Load [test-keep.png](../../../assets/illustrations/office-video/test-keep.png) a
 **Sammy.** Just for a minute. I want to see it point us to case eleven. Then put five back and check it again.
 
 [Work through the example](../../../start/computer-to-c/records/19-boundaries.md) · [Previous episode](138-check-a-file.md) · [Next episode](140-test-the-reader.md) · [Opening series](index.md)
+
+-->

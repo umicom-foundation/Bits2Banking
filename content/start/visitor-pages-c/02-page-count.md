@@ -29,11 +29,15 @@ static void show(const int a[], size_t n, size_t start, size_t width)
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/array_slice/step-2.svg)
 
+**What does const protect in this declaration?**
+
+Look at the type of an element as seen through this parameter. The function can read those integers. An attempt to assign to one through this parameter would require a diagnostic.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `static void show(const int a[], size_t n, size_t start, size_t width)` in `array_slice.c`.
-3. Predict the result of this experiment. Call the same function twice.
+3. Call the same function twice.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -127,4 +131,8 @@ Add `count_pages(7, 5);`. Work out the full page and the remainder separately. E
 
 [Previous](01-two-rows.md) · [Next](03-next-position.md) · [Course contents](index.md) · [Office conversation 654](../../videos/scripts/meet-umicom/654-page-count.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Call the same function twice.
 -->

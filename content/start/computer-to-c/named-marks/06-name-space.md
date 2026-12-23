@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/named-marks/06-name-space.md
 
 PURPOSE:
-Check a length before copying a name and its terminating zero byte.
+Count the terminating byte before deciding whether a name fits.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,79 @@ LICENCE:
 MIT
 -->
 
+# Allow room for the string terminator
+
+Draw nine boxes. Put one letter of `division` in each box. The next box holds the zero byte that tells a C string function where to stop.
+
+## 1. Count the bytes including the end
+
+The names in this exercise use one byte per letter. `strlen` counts the letters before the terminator. `sizeof name` gives the number of bytes in the whole destination array.
+
+![Fill a nine-byte array. division    d i v i s i o n \\0](../../../assets/illustrations/c-workshop/score-series/named-06-trace.svg)
+
+## 2. Read `label-storage.c`
+
+Save [label-storage.c](../../../labs/native/score-series/label-storage.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+    char name[9];
+    const char *words[] = {"average", "division", "calculate"};
+    for (size_t i = 0; i < 3; ++i) {
+        size_t n = strlen(words[i]);
+        printf("%s needs %zu bytes", words[i], n + 1);
+        if (n >= sizeof name) {
+            puts(" (too long)");
+            continue;
+        }
+        memcpy(name, words[i], n + 1);
+        printf(" (saved %s)\n", name);
+    }
+    return 0;
+}
+```
+
+When `n` equals the array size, the letters would fill every place. The condition `n >= sizeof name` refuses the copy. A shorter string can be copied with its final zero. The code displays the required size even when the word is too long.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `label-storage.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra label-storage.c -o label-storage.exe
+.\label-storage.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra label-storage.c -o label-storage
+./label-storage
+echo $?
+```
+
+![Check the three lengths. calculate needs 10 bytes (too long)](../../../assets/illustrations/c-workshop/score-series/named-06-result.svg)
+
+Change the destination to eight bytes. The word `average` should still fit. The word `division` should now be refused. Restore the original size before continuing.
+
+[Check the original listing](00-files.md#4-read-the-original-program) · [File and compiler reference](../../../wiki/named-marks.md)
+
+[Previous](05-keep-a-copy.md) · [Episode 318](../../../videos/scripts/meet-umicom/318-name-space.md) · [Next](07-name-rules.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Check a length before copying a name and its terminating zero byte.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Leave space for the end of a name
 
 The desk labels have space for twelve printed characters. The C array needs one more place so the display knows where to stop.
@@ -87,3 +160,5 @@ Here each character takes one byte. The capacity is thirteen bytes. When the tex
 Try the word `meeting`. How many bytes does the copy use? Count seven letters and the end marker. Does it matter that there are still unused places?
 
 [Previous](05-keep-a-copy.md) · [Next](07-name-rules.md) · [Course contents](index.md) · [Office conversation 318](../../../videos/scripts/meet-umicom/318-name-space.md)
+
+-->

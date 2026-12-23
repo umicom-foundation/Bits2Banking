@@ -29,11 +29,15 @@ A new run creates a fresh label with its original text.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/refresh_score/step-8.svg)
 
+**Where is the previous score saved when I close the program?**
+
+This example only changes a widget in memory. Start a fresh run and follow the constructor again. It creates a new label using the initial text.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `gtk_window_present(GTK_WINDOW(win));` in `refresh_score.c`.
-3. Predict the result of this experiment. Close and reopen the program.
+3. Close and reopen the program.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -178,4 +182,8 @@ The window reads the practice file when you press Reload. Once it has a list, ty
 2. Now imagine you know the complete spelling `Sara`. Can you find her sooner if the names are in order?
 3. Try [counting the comparisons in a terminal](../visitor-index-c/01-count-lookups.md). Use a sorted list for the exact question. Keep the window's partial search when you only know a few letters.
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Close and reopen the program.
 -->

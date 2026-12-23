@@ -37,21 +37,25 @@ MIT
     for (size_t i = 0; i < 3; ++i) {
 ~~~
 
-**Sammy** “With complete input the three values move together. With an incomplete line the receiving row remains unchanged.”
+**Adam** “Why can’t I see the first two valid scores in the final output?”
+
+**Sammy** “They were written to a temporary array inside the function. The copy into the caller’s array starts only after the whole input passes. Follow the early return on the missing line.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace a short file through the loop. Mark the first two cells of next.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate rows for the temporary and destination arrays. Leave the destination alone until the final check succeeds.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “They hold 72 and 73. The function returns before copying them out.”
 
-**Sammy** “Here’s a question for the next step. Why reserve four bytes for two digits?”
+*Next question on @image1 · Why reserve four bytes for two digits?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/02-restore-heading.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-restore-c/02-restore-heading.md) on screen.*
+
+[Work through the example](../../../start/visitor-restore-c/02-restore-heading.md) · [Previous episode](861-restore-empty.md) · [Next episode](863-restore-cut.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Which part of the file is wrong?”
 
 [Work through the example](../../../start/visitor-restore-c/02-restore-heading.md) · [Previous episode](861-restore-empty.md) · [Next episode](863-restore-cut.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “With complete input the three values move together. With an incomplete line the receiving row remains unchanged.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/02-restore-heading.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why reserve four bytes for two digits?”
 -->

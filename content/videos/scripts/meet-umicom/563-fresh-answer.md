@@ -37,21 +37,35 @@ MIT
         if (!newline) {
 ~~~
 
-**Sammy** “Enter 72 on the first line. Keep 73 and 33 ready for the next two prompts. Give each value its own line so we can follow it from the keyboard into memory.”
+**Islam** “What if the buffer contains digits but no newline?”
+
+**Sammy** “The search returns a null pointer. We can’t tell from those digits alone whether we have the full answer. This program stops before converting a possible fragment.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Enter a line of 64 digits. Read the message and start the program again.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the input buffer. Show each digit, the newline and the terminating zero in separate cells. Pause before changing any byte.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The first read cannot include that newline. The program stops before converting a partial line.”
 
-**Sammy** “Here’s a question for the next step. Why replace the newline with zero?”
+**Islam** “Can the program tell me how many digits are still waiting?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/07-fresh-answer.md) on screen.*
+**Sammy** “The absence of a newline tells us that this read didn’t deliver the required ending. It doesn’t tell us how much input remains. A short last line without Enter also fails this check.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+63 digits in line, then a zero byte     Long or unfinished line
+~~~
+
+*Next question on @image1 · Why replace the newline with zero?*
+
+*Leave the [written exercise](../../../start/reading-input-c/07-fresh-answer.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/07-fresh-answer.md) · [Previous episode](562-short-field.md) · [Next episode](564-last-line.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +138,14 @@ Stage the office conversation “Who entered “on” as the desk name?”
 
 [Work through the example](../../../start/reading-input-c/07-fresh-answer.md) · [Previous episode](562-short-field.md) · [Next episode](564-last-line.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Enter 72 on the first line. Keep 73 and 33 ready for the next two prompts. Give each value its own line so we can follow it from the keyboard into memory.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/07-fresh-answer.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why replace the newline with zero?”
 -->

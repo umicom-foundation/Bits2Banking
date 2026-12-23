@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/382-sort-the-menu.md
 
 PURPOSE:
-Stage the office conversation “Can we put the names in alphabetical order?”
+Demonstrate the lesson with ordered-menu.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I put printf before prompt?
+
+**Episode 382** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Predict the sorted order
+
+*Sara and Sammy look at `ordered-menu.c` on the office monitor.*
+
+**Sara** “The file lists prompt first. I'd like to see the results in alphabetical order, but I don't want to rearrange the data on disk.”
+
+**Sammy** “Compare the names one letter at a time. Both start with pr. On the systems used here i comes before o. Write down the name that should appear first and keep its line number beside it.”
+
+## 0:25–1:15 · Sort a copy
+
+*Show [Sort a copy](../../../assets/illustrations/c-workshop/score-series/fragment-30-trace.svg) on @image1. Keep the line number beside each name during the swap.*
+
+**Sara** “Printf should come first with eleven beside it. If I only move the letters, I'll end up with the right order and the wrong numbers.”
+
+**Sammy** “qsort receives the result array, the count, the size of one element and a comparison function. The function by_name reads two labels and returns the result of strcmp. The sort moves complete structures so each number travels with its name.”
+
+**Sara** “I can see the name of the comparison function in the call. Why haven't we written parentheses after it?”
+
+## 1:15–2:20 · Check the original order
+
+*Show [Check the original order](../../../assets/illustrations/c-workshop/score-series/fragment-30-result.svg) on @image1. Read the last line after the two sorted results.*
+
+**Sammy** “We're giving the sorting function a way to compare two entries when it needs to. It chooses the pairs. Which array did we give it permission to rearrange?”
+
+**Sara** “The items in the search results. The original table still starts with prompt and the file hasn't been opened for writing.”
+
+**Sammy** “Reverse the starting order in the table. The sorted menu should stay the same and the last message should change. This comparison uses byte order. Sorting words in different languages may require other rules.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/30-sort-the-menu.md) · [Previous episode](381-finish-the-start.md) · [Next episode](383-exact-on-top.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we put the names in alphabetical order?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we put the names in alphabetical order?
 
 **Episode 382** · Target 2:09 · Umicom office
@@ -86,3 +129,5 @@ Load [find-sort-the-menu-result.png](../../../assets/illustrations/office-video/
 **Islam.** I’ll tell her when she comes back. And I’ll keep this copy at the counter for anyone who asks for a name.
 
 [Work through the example](../../../start/computer-to-c/partial-names/30-sort-the-menu.md) · [Previous episode](381-finish-the-start.md) · [Next episode](383-exact-on-top.md) · [Opening series](index.md)
+
+-->

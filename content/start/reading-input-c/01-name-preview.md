@@ -29,16 +29,28 @@ A variable holds a value. An array gives several values of one type a shared nam
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/read_scores/step-1.svg)
 
+**Does the three in square brackets mean the last score goes at position three?**
+
+Put a finger on the first space. Call it zero. Now move twice. You reach two. The three in the declaration counts the spaces available.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int scores[3];` in `read_scores.c`.
-3. Predict the result of this experiment. Draw three empty boxes. Label them 0, 1 and 2.
+3. Draw three empty boxes. Label them 0, 1 and 2.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
 
 The first score belongs in box 0. None of the boxes has a usable score yet.
+
+**Before I type anything, how many of those three spaces can I read?**
+
+The declaration sets aside three integers. None holds a score yet. After the first accepted reply, only `scores[0]` is ready to use.
+
+~~~text
+0 accepted     [ — ]   [ — ]   [ — ]
+~~~
 
 [Original output for comparison](../../assets/illustrations/c-workshop/read_scores/output.svg) · [Video script 557](../../videos/scripts/meet-umicom/557-name-preview.md)
 
@@ -118,4 +130,8 @@ Run just the program again. Type `Sara Ali`. Expect both words in the preview. L
 
 [Previous](00-practice.md) · [Next](02-read-keys.md) · [Course contents](index.md) · [Office conversation 557](../../videos/scripts/meet-umicom/557-name-preview.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Draw three empty boxes. Label them 0, 1 and 2.
 -->

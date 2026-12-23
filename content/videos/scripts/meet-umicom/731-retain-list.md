@@ -37,21 +37,25 @@ MIT
         else if (rc == 0) puts("Invalid field");
 ~~~
 
-**Sammy** “Underline the three groups of digits in the input. Next to each group write the return value of the conversion that reads it.”
+**Islam** “Do I need a newline after the last digit?”
+
+**Sammy** “The conversion can finish a valid integer at the end of the stream. The next call finds no further input. Check the stream’s error indicator before treating that as normal completion.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Remove the final newline in the original string and trace the last two calls.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the unread part of the stream. Display the conversion result separately from the value assigned, and count only successful assignments.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “33 is still assigned. The following attempt reaches the end.”
 
-**Sammy** “Here’s a question for the next step. When can the program report success?”
+*Next question on @image1 · When can the program report success?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/07-retain-list.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-register-c/07-retain-list.md) on screen.*
+
+[Work through the example](../../../start/visitor-register-c/07-retain-list.md) · [Previous episode](730-file-reference.md) · [Next episode](732-slip-counter.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “What happens to my list if the new one is wrong
 
 [Work through the example](../../../start/visitor-register-c/07-retain-list.md) · [Previous episode](730-file-reference.md) · [Next episode](732-slip-counter.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Underline the three groups of digits in the input. Next to each group write the return value of the conversion that reads it.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/07-retain-list.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. When can the program report success?”
 -->

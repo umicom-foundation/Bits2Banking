@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/named-marks/23-ask-by-name.md
 
 PURPOSE:
-Record a visit only after a successful name and photo lookup.
+Move to a statement by name and return to the input check.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,86 @@ LICENCE:
 MIT
 -->
 
+# Open a name and go back to the input check
+
+Start at line 7 where the program checks the result from `scanf`. Ask to see average. Once you have read the division, go back to the input check.
+
+## 1. Follow the two lookups
+
+The table translates average to line 10. The history records the move from line 7 to 10. Going back uses the earlier visit without looking up another name.
+
+![Connect the name and history. Back        7](../../../assets/illustrations/c-workshop/score-series/named-23-trace.svg)
+
+## 2. Read `return-from-name.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [listing.h](../../../labs/native/score-series/listing.h) and [listing.c](../../../labs/native/score-series/listing.c) · [jump-list.h](../../../labs/native/score-series/jump-list.h) and [jump-list.c](../../../labs/native/score-series/jump-list.c) · [line-names.h](../../../labs/native/score-series/line-names.h) and [line-names.c](../../../labs/native/score-series/line-names.c)
+
+Input for this exercise · [average-before.txt](../../../labs/native/score-series/average-before.txt)
+
+Save [return-from-name.c](../../../labs/native/score-series/return-from-name.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "listing.h"
+#include "jump-list.h"
+#include "line-names.h"
+#include <stdio.h>
+
+int main(int argc, char **argv)
+{
+    struct table t = {0};
+    struct listing src;
+    struct history h = {0};
+    if (argc != 2 || !read_listing("average-before.txt", &src) ||
+        !append_name(&t, "average", 10, src.count) || !jump_to(&h, src.count, 7))
+        return 2;
+    size_t i = locate(&t, argv[1]);
+    if (i == t.count || !jump_to(&h, src.count, t.rows[i].line))
+        return 1;
+    printf("Opened %zu:%s\n", selected(&h), line_at(&src, selected(&h)));
+    if (!go_back(&h))
+        return 1;
+    printf("Back: %zu\n", selected(&h));
+    return 0;
+}
+```
+
+The expression using logical OR stops if the name is missing. This protects the later access to `t.rows[i]`. A successful request prints the actual statement before the program goes back.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `return-from-name.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra return-from-name.c bounded.c listing.c jump-list.c line-names.c -o return-from-name.exe
+.\return-from-name.exe average
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra return-from-name.c bounded.c listing.c jump-list.c line-names.c -o return-from-name
+./return-from-name average
+echo $?
+```
+
+![Check both destinations. Back: 7](../../../assets/illustrations/c-workshop/score-series/named-23-result.svg)
+
+Pass `sum` instead. This example only stores average, so expect status 1 without a jump. If the valid request fails, check the source filename and that line 10 exists.
+
+[Check the original listing](00-files.md#4-read-the-original-program) · [File and compiler reference](../../../wiki/named-marks.md)
+
+[Previous](22-name-the-view.md) · [Episode 335](../../../videos/scripts/meet-umicom/335-ask-by-name.md) · [Next](24-two-requests.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Record a visit only after a successful name and photo lookup.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Reopen a label and return to the previous picture
 
 You are on photo 21. Open arrival, then ask for a name the desk has never used. Press Back once. The small history should contain just the visits that actually opened.
@@ -91,3 +171,5 @@ Adding a name to the shelf and visiting a picture are separate actions. Opening 
 Use arrival for both requests. The visit count becomes three. When you go back, the earlier visit to photo 12 should appear. The shared bookmark list still has one card.
 
 [Previous](22-name-the-view.md) · [Next](24-two-requests.md) · [Course contents](index.md) · [Office conversation 335](../../../videos/scripts/meet-umicom/335-ask-by-name.md)
+
+-->

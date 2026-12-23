@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/438-same-minute.md
 
 PURPOSE:
-Stage the office conversation “Did we take both pictures at exactly the same time?”
+Demonstrate the lesson with compare-dials.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do I tell which reading comes first?
+
+**Episode 438** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Check the hours as well
+
+*Islam and Sammy look at `compare-dials.c` on the office monitor.*
+
+**Islam** “The minutes on one clock say thirty and on the other they say fifteen. If I compare the minutes first, I get the wrong answer. What should I compare?”
+
+**Sammy** “Put 09:30 and 10:15 next to each other. Assume both readings are on the same day. Decide which comes first. Then convert both to minutes from midnight. Do the two methods give the same order?”
+
+## 0:25–1:15 · Use the same starting point
+
+*Show [Use the same starting point](../../../assets/illustrations/c-workshop/score-series/minute-dial-06-trace.svg) on @image1. Cover the hours briefly, then reveal both complete readings.*
+
+**Islam** “Nine thirty comes first. I get five hundred and seventy for that one. The extra hour more than makes up for the smaller minute field in ten fifteen.”
+
+**Sammy** “Both calls to read_minute must succeed before we compare the counts. The first branch checks equality. If the counts differ, the smaller one belongs to the earlier minute of that day.”
+
+**Islam** “Could we just have an if and an else? If the first one isn't earlier, the second one must be.”
+
+## 1:15–2:20 · Compare the two integers
+
+*Show [Compare the two integers](../../../assets/illustrations/c-workshop/score-series/minute-dial-06-result.svg) on @image1. Read the two counts before revealing the comparison.*
+
+**Sammy** “Let's try your suggestion with the same reading in both places. If I ask whether five hundred and seventy is less than five hundred and seventy, which answer will I get?”
+
+**Islam** “False. But I can't say the second one came first either. That's why we've got a separate result for two readings that refer to the same minute.”
+
+**Sammy** “Replace the second reading with 09:30. Check for Same minute. Then exchange the two original readings. Which branch runs now? Put the original values back before the next exercise.”
+
+[Follow the written steps](../../../start/computer-to-c/camera-clock/06-same-minute.md) · [Previous episode](437-clock-desk.md) · [Next episode](439-signed-gap.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did we take both pictures at exactly the same time?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did we take both pictures at exactly the same time?
 
 **Episode 438** · Target 2:14 · Umicom office
@@ -92,3 +135,5 @@ Load [clock-same-minute-result.png](../../../assets/illustrations/office-video/c
 **Adam.** All right. Next time I’m asking for the seconds.
 
 [Work through the example](../../../start/computer-to-c/camera-clock/06-same-minute.md) · [Previous episode](437-clock-desk.md) · [Next episode](439-signed-gap.md) · [Opening series](index.md)
+
+-->

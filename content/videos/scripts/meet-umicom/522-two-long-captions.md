@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/522-two-long-captions.md
 
 PURPOSE:
-Stage the office conversation “Did the printer use the same letter?”
+Demonstrate the lesson with title-case.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Will the comparison notice one capital letter near the end?
+
+**Episode 522** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Inspect the second title
+
+*Sara and Sammy look at `title-case.c` on the office monitor.*
+
+**Sara** “I can see the difference on the screen, but it's almost at the end. Would the program we started with ever have reached that letter?”
+
+**Sammy** “No. It would have rejected the line because it couldn't store the whole title. That's a different result from saying the titles agree. Cover the last word for a moment. How far can you read before the spelling changes?”
+
+## 0:25–1:15 · Read beyond the earlier limit
+
+*Show [Read beyond the earlier limit](../../../assets/illustrations/c-workshop/score-series/wide-text-06-trace.svg) on @image1. Cover the final word and ask whether the prefix proves equality.*
+
+**Sara** “All the way through Sizes and the space after and. Then one copy has a capital R and the other has a small r.”
+
+**Sammy** “We've now got enough room to read both titles. Open the header for the pair. Each side has its own text, length and capacity. We read the first pair and then the second. Before using the text, what should we check?”
+
+**Sara** “That both sides gave us a complete line. A positive result on its own could mean we only got one.”
+
+## 1:15–2:20 · Compare the same position in both files
+
+*Show [Compare the same position in both files](../../../assets/illustrations/c-workshop/score-series/wide-text-06-result.svg) on @image1. Reveal the capital letter and the lower-case letter together.*
+
+**Sammy** “Exactly. Now we can use the same column function as before. Watch the two letters appear. If I open the files in the opposite order, which part of the answer will change?”
+
+**Sara** “The capital letter will move to the right. The first difference should still be seventy-four bytes from the start if I count from one.”
+
+**Sammy** “Try it. Look at the column first, then check the labels on the two letters. Both pieces of information matter.”
+
+[Follow the written steps](../../../start/computer-to-c/long-lines/06-two-long-captions.md) · [Previous episode](521-column-on-demand.md) · [Next episode](523-hold-the-short-side.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did the printer use the same letter?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did the printer use the same letter?
 
 **Episode 522** · Target 2:12 · Umicom office
@@ -90,3 +133,5 @@ Load [proofs-two-long-captions-result.png](../../../assets/illustrations/office-
 **Sammy.** Try it. Count across before you run it.
 
 [Work through the example](../../../start/computer-to-c/long-lines/06-two-long-captions.md) · [Previous episode](521-column-on-demand.md) · [Next episode](523-hold-the-short-side.md) · [Opening series](index.md)
+
+-->

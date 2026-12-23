@@ -50,6 +50,10 @@ Use the same value in all three positions. The average must equal that value. Tr
 
 Would writing `a + b + c / 3.0` give the same rule? Division has higher precedence than addition. That expression divides only `c` by three. To divide the entire sum, use the two original statements.
 
+**How can I check the calculation without doing another division?**
+
+Multiply the result in this example by three. You should recover `9.0`, the value that remains in `d`. In general, rounding can affect the final digits of a floating-point result.
+
 [Previous](06-recover-pick.md) · [Contents](index.md) · [Next](08-recover-close.md) · [Video script 883](../../videos/scripts/meet-umicom/883-recover-copy.md)
 
 <!-- The original description is retained with the earlier lesson below.

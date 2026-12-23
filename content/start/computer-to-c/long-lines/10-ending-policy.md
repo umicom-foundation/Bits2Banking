@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/long-lines/10-ending-policy.md
 
 PURPOSE:
-Distinguish a different way to end a line from a missing ending.
+Compare identical text with and without a final line ending.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,102 @@ LICENCE:
 MIT
 -->
 
+# Choose whether line endings matter
+
+**Can two lines contain the same text and have different endings?**
+
+## 1. Compare the two writes
+
+Both calls to `prepare` write the same title. The second argument decides whether to add a newline. Follow the call with 1 and then the call with 0. Both temporary streams return to the start.
+
+![Write the same title twice. Text lengths    63 and 63](../../../assets/illustrations/c-workshop/score-series/wide-text-10-trace.svg)
+
+## 2. Read `title-endings.c`
+
+Save these supporting files in the same folder. [course-line.h](../../../labs/native/score-series/course-line.h) and [course-line.c](../../../labs/native/score-series/course-line.c) · [course-duo.h](../../../labs/native/score-series/course-duo.h) and [course-duo.c](../../../labs/native/score-series/course-duo.c)
+
+Save [title-endings.c](../../../labs/native/score-series/title-endings.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "course-duo.h"
+#include <string.h>
+
+static int prepare(FILE *io, int ending)
+{
+    if (fputs("82. Dynamic Memory Allocation: malloc, calloc, realloc and free", io) == EOF)
+        return 0;
+    if (ending && fputc('\n', io) == EOF)
+        return 0;
+    return fseek(io, 0, SEEK_SET) == 0;
+}
+
+int main(void)
+{
+    FILE *a = tmpfile();
+    if (!a)
+        return 2;
+    FILE *b = tmpfile();
+    if (!b) {
+        fclose(a);
+        return 2;
+    }
+    struct course_duo pair = {0};
+    int ready = prepare(a, 1) && prepare(b, 0) && read_duo(a, b, &pair) == 1 &&
+                pair.a == COURSE_TEXT && pair.b == COURSE_TEXT;
+    if (ready) {
+        int same = !strcmp(pair.first.text, pair.second.text);
+        int endings = pair.first.ended == pair.second.ended;
+        printf("Equal text %d\n", same);
+        printf("Equal text and ending %d\n", same && endings);
+    }
+    free_duo(&pair);
+    int left = fclose(a);
+    int right = fclose(b);
+    return !ready || left || right ? 2 : 0;
+}
+```
+
+Compare the strings first. Then compare the flags that say whether the lines ended with a newline. A check requiring both conditions is stricter. The reader recognises LF and CRLF as line endings. Its flag cannot distinguish one encoding from the other.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `title-endings.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra title-endings.c course-line.c course-duo.c -o title-endings.exe
+.\title-endings.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra title-endings.c course-line.c course-duo.c -o title-endings
+./title-endings
+echo $?
+```
+
+**Expected result**
+
+![Choose what counts as equal. Equal text and ending 0](../../../assets/illustrations/c-workshop/score-series/wide-text-10-result.svg)
+
+Zero in the second answer means that checking for the presence of the ending changes the result. The text itself agrees.
+
+**Try it yourself.** Change `prepare(b, 0)` to `prepare(b, 1)`. Save and compile again. Both answers should become one. Now use zero for both calls. Why do both answers still agree?
+
+[Practice guide](../../../simple-steps/check-a-long-proof.md) · [File and compiler reference](../../../wiki/long-lines.md)
+
+[Previous](09-last-letter.md) · [Episode 526](../../../videos/scripts/meet-umicom/526-ending-policy.md) · [Next](11-all-corrections.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Distinguish a different way to end a line from a missing ending.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Compare two kinds of line endings
 
 One editor writes LF and another writes CR followed by LF. You want one line break in either case. You also want a warning if somebody left the last break out altogether.
@@ -99,3 +195,5 @@ Final newline differs at 5
 Set `missing` to `"Lift\r"`. A carriage return on its own is outside the accepted format. Expect `Check input` on the second line and status 2.
 
 [Previous](09-last-letter.md) · [Next](11-all-corrections.md) · [Course contents](index.md) · [Office conversation 526](../../../videos/scripts/meet-umicom/526-ending-policy.md)
+
+-->

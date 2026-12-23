@@ -29,11 +29,15 @@ The condition is checked before each iteration.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/classify_character/step-2.svg)
 
+**Is the last byte ever read?**
+
+Yes. The condition reads it to decide whether to enter the body again. The comparison fails on that final byte, so the switch never receives it.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `for (size_t i = 0; text[i] != '\0'; ++i) {` in `classify_character.c`.
-3. Predict the result of this experiment. Trace the indices used by the switch.
+3. Trace the indices used by the switch.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -133,4 +137,8 @@ Try an empty line, then a capital `N` on a fresh run. Both get `Choose n or q.` 
 
 [Previous](01-ask-again.md) · [Next](03-menu-choice.md) · [Course contents](index.md) · [Office conversation 590](../../videos/scripts/meet-umicom/590-one-key.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the indices used by the switch.
 -->

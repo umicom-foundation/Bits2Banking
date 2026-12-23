@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/336-two-requests.md
 
 PURPOSE:
-Stage the office conversation “How do I know which bookmarks are still available?”
+Show how to list the names before asking for a choice with choose-label.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do I see which names I can actually open?
+
+**Episode 336** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read the prompt twice
+
+*Sara and Sammy look at `choose-label.c` on the office monitor.*
+
+**Sara** “Sammy, I can't remember whether you called the last line output or result. Can I see the names you've saved before I start guessing?”
+
+**Sammy** “Let's put the list on the screen as soon as the program starts. Read it through for me. Is either of those names there?”
+
+## 0:25–1:15 · Read the available choices
+
+*Show [Read the available choices](../../../assets/illustrations/c-workshop/score-series/named-24-trace.svg) on @image1. Read both names before asking for output.*
+
+**Sara** “No, it says sum and average. I can see why output wasn't working for me. Could we leave the list there and let me have another go?”
+
+**Sammy** “Yes. The first loop prints the names. The second one waits for your choice. Let's deliberately type output first. What do you see below it?”
+
+**Sara** “Unknown name, then it's asking me again. Do I have to run the whole thing from the beginning to try sum?”
+
+## 1:15–2:20 · Retry an unknown name
+
+*Show [Retry an unknown name](../../../assets/illustrations/c-workshop/score-series/named-24-result.svg) on @image1. At the second prompt type sum and show Line 9 on the terminal.*
+
+**Sammy** “Go ahead and type it at that second prompt. We've still got the same two names in memory. Look at the line number that comes back.”
+
+**Sara** “Nine. That's where we add the three numbers. I like seeing the names first because I know exactly how you've spelt them.”
+
+**Sammy** “Run it once more and choose average straight away. Then try average with a space after it. If you get asked again, compare what you typed with the two names that appeared at the start.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/24-two-requests.md) · [Previous episode](335-ask-by-name.md) · [Next episode](337-read-the-header.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do I know which bookmarks are still available?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do I know which bookmarks are still available?
 
 **Episode 336** · Target 2:12 · Umicom office
@@ -84,3 +127,5 @@ Load [names-two-requests-result.png](../../../assets/illustrations/office-video/
 **Adam.** Yes. And I’d rather not have to edit your program every morning.
 
 [Work through the example](../../../start/computer-to-c/named-marks/24-two-requests.md) · [Previous episode](335-ask-by-name.md) · [Next episode](337-read-the-header.md) · [Opening series](index.md)
+
+-->

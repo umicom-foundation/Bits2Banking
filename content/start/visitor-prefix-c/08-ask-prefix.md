@@ -29,11 +29,15 @@ Every probe takes the upper-bound branch.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/lower_bound/step-8.svg)
 
+**How can the answer be zero if the key isn’t present?**
+
+Zero is the insertion position before the first element. The separate comparison tells us whether an element there already equals the key.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `while (lo < hi) {` in `lower_bound.c`.
-3. Predict the result of this experiment. Try 1 and record the successive upper bounds.
+3. Try 1 and record the successive upper bounds.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -158,4 +162,8 @@ Leave the practice file as it is. Write down the two tickets you get for `Ali`. 
 
 [Try a list with five names and room for two](../visitor-pages-c/01-two-rows.md). The last person will need a page of their own.
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Try 1 and record the successive upper bounds.
 -->

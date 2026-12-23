@@ -29,11 +29,15 @@ A null pointer indicates that the stream did not open.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/write_table/step-3.svg)
 
+**Does that message tell us the file already exists?**
+
+It tells us the open failed. In this particular second run we can see the existing file. In another folder, check that the location exists and allows file creation too.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `if (!f) { puts("Cannot create table.txt"); return 1; }` in `write_table.c`.
-3. Predict the result of this experiment. Trace the second run through the first condition.
+3. Trace the second run through the first condition.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -120,4 +124,8 @@ Change the expected name in the C program to `Allison` with two l's. Leave the f
 
 [Previous](02-new-slip.md) · [Next](04-save-pair.md) · [Course contents](index.md) · [Office conversation 679](../../videos/scripts/meet-umicom/679-reopen-slip.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the second run through the first condition.
 -->

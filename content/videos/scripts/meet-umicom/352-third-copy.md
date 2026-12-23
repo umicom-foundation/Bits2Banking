@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/352-third-copy.md
 
 PURPOSE:
-Stage the office conversation “Which copy should I take with me?”
+Show how to save the combined list and check the source statements with verify-combined.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do I know the saved names still open the right lines?
+
+**Episode 352** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Check the result in two ways
+
+*Islam and Sammy look at `verify-combined.c` on the office monitor.*
+
+**Islam** “Sammy, I've put both lists together and saved the result. I've opened it again and every name and number agrees. Is there anything else you'd check?”
+
+**Sammy** “Yes. Let's actually use the names. Start with sum and read the statement it opens. What do you expect to see?”
+
+## 0:25–1:15 · Compare the three statements
+
+*Show [Compare the three statements](../../../assets/illustrations/c-workshop/score-series/named-40-trace.svg) on @image1. Check 9, 10 and 11 against the original listing before the run.*
+
+**Islam** “The three numbers added together on line nine. Average should take me to the division on ten. Output should show me where we print the result.”
+
+**Sammy** “Look at that last statement. There's the word average after the comma. Now suppose we'd typed six instead of eleven in the second file. Would the save and the read still agree?”
+
+**Islam** “They would. We'd have saved six and read six back. And there's even a printf on six. I could quite easily have missed that.”
+
+## 1:15–2:20 · Read the reopened source
+
+*Show [Read the reopened source](../../../assets/illustrations/c-workshop/score-series/named-40-result.svg) on @image1. Point to the words inside printf and compare them with the prompt on line 6.*
+
+**Sammy** “Try it in a separate folder so we can keep our first result. Read the words between the quotation marks on the last line this time.”
+
+**Islam** “Enter three numbers. That's the prompt. So the program kept exactly what I gave it. I was the one who chose the wrong line.”
+
+**Sammy** “That's why I like to finish by opening the statement. We've answered two questions. Did we keep what we saved? And when we use that name, do we get back to the line we wanted to read?”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/40-third-copy.md) · [Previous episode](351-stop-at-a-clash.md) · [Next episode](353-remember-east.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which copy should I take with me?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which copy should I take with me?
 
 **Episode 352** · Target 2:08 · Umicom office
@@ -90,3 +133,5 @@ Load [names-third-copy-result.png](../../../assets/illustrations/office-video/na
 [Work through the example](../../../start/computer-to-c/named-marks/40-third-copy.md) · [Previous episode](351-stop-at-a-clash.md) · [Opening series](index.md)
 
 [Next episode · Sammy, what did I call that entrance?](353-remember-east.md)
+
+-->

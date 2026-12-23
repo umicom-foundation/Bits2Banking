@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/171-moved-edit.md
 
 PURPOSE:
-Stage the office conversation “Did I just rename the wrong photograph?”
+Show how to edit a score after the rows move with edit-by-position.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which 72 will this assignment change?
+
+**Episode 171** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Separate an index from a position
+
+*Islam and Sammy look at `edit-by-position.c` on the office monitor.*
+
+**Islam** “Sammy, just before I run this, can you check something for me? I want to change the score in position three. The third line on my screen says 73. I thought it was 72.”
+
+**Sammy** “It was 72. Let's look at the left column. Remember when we changed the order of the rows? Can you find the original three for me?”
+
+## 0:25–1:15 · Locate the original position
+
+*Show [Locate the original position](../../../assets/illustrations/c-workshop/score-series/edit-07-trace.svg) on @image1. Highlight the first row and follow its position to the condition.*
+
+**Islam** “It's right at the top. I was going to go straight to the third row. And there are two scores of 72, so I can't use the score to find it either.”
+
+**Sammy** “Exactly. Let's follow the arguments in that call. The first three tells us how many rows to look through. The next three tells us which position we're after.”
+
+**Islam** “So the loop starts at zero, checks the position in that record and finds three straight away. Does it still go through the other two?”
+
+## 1:15–2:20 · Compare both rows that held 72
+
+*Show [Compare both rows that held 72](../../../assets/illustrations/c-workshop/score-series/edit-07-result.svg) on @image1. Read both original positions before naming the changed score.*
+
+**Sammy** “The function returns as soon as it makes the change. We checked earlier that each position occurs just once. Let's print all three records to see what happened.”
+
+**Islam** “Position three now says 33. Position one still says 72. Can I try a position that isn't in the list?”
+
+**Sammy** “Please do. Ask for position four. Before you run it, write down the three lines you expect and the status you should get when the search finishes.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/07-moved-edit.md) · [Previous episode](170-decision.md) · [Next episode](172-conflict.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did I just rename the wrong photograph?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did I just rename the wrong photograph?
 
 **Episode 171** · Target 2:38 · Umicom office
@@ -98,3 +141,5 @@ Load [caption-moved-edit-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Exactly. Let’s do that on purpose. I want you to see the point where the program decides to leave it alone.
 
 [Work through the example](../../../start/computer-to-c/editing/07-moved-edit.md) · [Previous episode](170-decision.md) · [Next episode](172-conflict.md) · [Opening series](index.md)
+
+-->

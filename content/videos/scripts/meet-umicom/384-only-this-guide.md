@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/384-only-this-guide.md
 
 PURPOSE:
-Stage the office conversation “Which pictures can I show with this guide?”
+Demonstrate the lesson with check-source-name.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why reject two valid line numbers?
+
+**Episode 384** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Compare the first row
+
+*Islam and Sammy look at `check-source-name.c` on the office monitor.*
+
+**Islam** “The numbers nine and ten are both within the program. I opened the saved list and it failed on the very first row. What did I miss?”
+
+**Sammy** “Open wrong-listing.txt. Read the filename above the two entries. Now compare it with average-before.txt, the listing we've been using. Look closely at the word just after the hyphen.”
+
+## 0:25–1:15 · Inspect wrong-listing.txt
+
+*Show [Inspect wrong-listing.txt](../../../assets/illustrations/c-workshop/score-series/fragment-32-trace.svg) on @image1. Underline after in the header and before in the expected name.*
+
+**Islam** “It says after. I've been concentrating on the numbers underneath and I didn't check which version the names were saved against.”
+
+**Sammy** “The reader compares the first row with ORIGINAL_LISTING before accepting any name. The filename differs, so it reports row one and leaves our initially empty table unchanged. A matching filename alone can't prove that the contents are unchanged.”
+
+**Islam** “I also noticed the program finishes with zero. How can that be right when it has just reported a failure?”
+
+## 1:15–2:20 · Locate the rejection
+
+*Show [Locate the rejection](../../../assets/illustrations/c-workshop/score-series/fragment-32-result.svg) on @image1. Compare the reported row with the header.*
+
+**Sammy** “There are two results here. One comes from the reader. The other tells the terminal whether the demonstration finished. Which one reports the bad record?”
+
+**Islam** “The reader returned one. The example printed the details and finished normally. I need to read the labels beside the numbers.”
+
+**Sammy** “Make a separate copy of the input file, correct the first row and change the filename in the call to load_names. Expect status zero, bad row zero and two accepted entries. Keep the original file for comparison.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/32-only-this-guide.md) · [Previous episode](383-exact-on-top.md) · [Next episode](385-one-candidate.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which pictures can I show with this guide?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which pictures can I show with this guide?
 
 **Episode 384** · Target 2:08 · Umicom office
@@ -86,3 +129,5 @@ Load [find-only-this-guide-result.png](../../../assets/illustrations/office-vide
 **Islam.** Then I’d better borrow the larger copy if I want to show them the window as well.
 
 [Work through the example](../../../start/computer-to-c/partial-names/32-only-this-guide.md) · [Previous episode](383-exact-on-top.md) · [Next episode](385-one-candidate.md) · [Opening series](index.md)
+
+-->

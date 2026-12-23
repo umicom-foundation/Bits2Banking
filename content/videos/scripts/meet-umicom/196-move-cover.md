@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/196-move-cover.md
 
 PURPOSE:
-Stage the office conversation “Which picture do we move first?”
+Show how to shift rows to make room at the front with shift-right.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which row do I copy first?
+
+**Episode 196** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Begin at the right
+
+*Sara and Sammy look at `shift-right.c` on the office monitor.*
+
+**Sara** “Hey Sammy, I've tried moving the last row to the front. I did save it first, but now I've got position one twice. Where's position two gone?”
+
+**Sammy** “Show me the very first copy you made after saving the last row. Which way did you go?”
+
+## 0:25–1:15 · Trace the shift by original position
+
+*Show [Trace the shift by original position](../../../assets/illustrations/c-workshop/score-series/edit-35-trace.svg) on @image1. Point to the source of each assignment before the destination.*
+
+**Sara** “I started at the top. I copied position one into the second row, and then I copied the second row into the third. Oh, I've copied the same thing twice.”
+
+**Sammy** “That's it. By the time you needed position two, you'd already overwritten it. Let's go back to the original order and start at the other end. We have position three saved. Which space can we use?”
+
+**Sara** “The last one. I can put position two there. Now I've got two copies of position two, but I still have position one at the top.”
+
+## 1:15–2:20 · Check the two shifted positions
+
+*Show [Check the two shifted positions](../../../assets/illustrations/c-workshop/score-series/edit-35-result.svg) on @image1. Read positions 1 and 2 in their retained order.*
+
+**Sammy** “Good. Move position one down into the middle. Now we have a space at the front for the record we saved. What order do you get?”
+
+**Sara** “Three, one, two. Exactly what I wanted. So the loop starts at index two and counts down. Why do we stop before zero?”
+
+**Sammy** “Look at the expression on the right. We're reading from the previous index. At zero there wouldn't be one. That's when we stop shifting and put the saved record back.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/35-move-cover.md) · [Previous episode](195-swap-pages.md) · [Next episode](197-move-back.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which picture do we move first?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which picture do we move first?
 
 **Episode 196** · Target 2:34 · Umicom office
@@ -106,3 +149,5 @@ Load [caption-move-cover-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Keep it here a minute. Somebody’s going to ask us to put it back. How would you do that?
 
 [Work through the example](../../../start/computer-to-c/editing/35-move-cover.md) · [Previous episode](195-swap-pages.md) · [Next episode](197-move-back.md) · [Opening series](index.md)
+
+-->

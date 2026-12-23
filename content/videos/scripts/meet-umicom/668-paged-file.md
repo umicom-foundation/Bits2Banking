@@ -37,13 +37,15 @@ MIT
 }
 ~~~
 
-**Sammy** “The display cycles through 73 and 33 and returns to 72.”
+**Adam** “Why does the window stay the same size as I keep clicking?”
+
+**Sammy** “The callback changes the contents of the existing label. It never appends another widget. In this example each result also occupies the same number of digits.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Click six times from the original state.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the index beside the visible label. Advance one click at a time and pause on the last index before the wrap to zero.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the first click repeats 72, check when the index advances.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/08-paged-file.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-controls-c/08-paged-file.md) on screen.*
+
+[Work through the example](../../../start/visitor-controls-c/08-paged-file.md) · [Previous episode](667-one-suggestion.md) · [Next episode](669-count-copies.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,12 @@ Stage the office conversation “Do the terminal and the window find the same vi
 
 [Next episode · How many badges should I print?](669-count-copies.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The display cycles through 73 and 33 and returns to 72.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/08-paged-file.md) on screen.*
 -->

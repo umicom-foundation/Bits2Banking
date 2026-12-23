@@ -29,11 +29,15 @@ The connection passes the label as extra data. The callback uses it to update an
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/toggle_mean/step-4.svg)
 
+**Why does the function need data as well as the button?**
+
+It reads the selection from the button and writes the answer to a different widget. The last argument of the connection gives the callback a way to reach that label.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `GtkLabel *label = GTK_LABEL(data);` in `toggle_mean.c`.
-3. Predict the result of this experiment. Trace the last argument of g\_signal\_connect to the first line of update.
+3. Trace the last argument of g\_signal\_connect to the first line of update.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -157,4 +161,8 @@ Use Tab and Space to go from Review to Cancel. If a button seems to do nothing, 
 
 [Previous](03-review-counts.md) · [Next](05-review-open.md) · [Course contents](index.md) · [Office conversation 768](../../videos/scripts/meet-umicom/768-review-back.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the last argument of g\_signal\_connect to the first line of update.
 -->

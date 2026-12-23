@@ -29,11 +29,15 @@ A successful fgets terminates the stored text with zero. One cell must remain av
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/line_end/step-2.svg)
 
+**Does the zero come from the file?**
+
+The reader supplies that zero to finish the string. Four input bytes can fit in the five-element buffer. The extra space lets the next operation treat the result as a C string.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `char line[5];` in `line_end.c`.
-3. Predict the result of this experiment. Map the first read into five cells.
+3. Map the first read into five cells.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -130,4 +134,8 @@ Make a copy using `two-blanks.in`. Leave just two line feeds in the array and ch
 
 [Previous](01-line-first.md) · [Next](03-line-last.md) · [Course contents](index.md) · [Office conversation 822](../../videos/scripts/meet-umicom/822-line-blank.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Map the first read into five cells.
 -->

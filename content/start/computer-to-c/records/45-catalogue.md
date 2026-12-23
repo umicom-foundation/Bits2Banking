@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/records/45-catalogue.md
 
 PURPOSE:
-Validate a search request and the whole catalogue before printing matches.
+Look up the selected position in a validated CSV file.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,85 @@ LICENCE:
 MIT
 -->
 
+# Look up a position in a CSV file
+
+Open `moved.csv`. Its first data row is `3,33`. Ask the program for position 1 and predict which row it will display.
+
+## 1. Follow the two arguments
+
+The file name is the first argument after the program name. The position is the second. The program checks the single digit before opening the file. An invalid position stops the search early.
+
+![Search by the saved position. 2                 1            72](../../../assets/illustrations/c-workshop/score-series/record-45-trace.svg)
+
+## 2. Read `query-score.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) and [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) and [columns.c](../../../labs/native/score-series/columns.c) · [csvfile.h](../../../labs/native/score-series/csvfile.h) and [csvfile.c](../../../labs/native/score-series/csvfile.c)
+
+Input for this exercise · [moved.csv](../../../labs/native/score-series/moved.csv) · [scores.csv](../../../labs/native/score-series/scores.csv)
+
+Save [query-score.c](../../../labs/native/score-series/query-score.c) in the [practice folder](index.md), or type the program below and use that filename.
+
+```c
+#include "csvfile.h"
+
+int main(int argc, char **argv)
+{
+    if (argc != 3 || argv[2][0] < '1' || argv[2][0] > '3' ||
+        argv[2][1] != '\0') {
+        fputs("Supply a file and a position from 1 to 3\n", stderr);
+        return 2;
+    }
+    struct table t;
+    if (load_csv(argv[1], &t)) {
+        fputs("Check the input file\n", stderr);
+        return 2;
+    }
+    int position = argv[2][0] - '0';
+    int i = index_of(&t, position);
+    if (i < 0)
+        return 1;
+    printf("Data row %d  Position %d  Score %d\n", i + 1, position, t.rows[i].score);
+    return 0;
+}
+```
+
+After the table has been checked, `index_of` looks up the original position. Its result is an array index. Add one for the data row shown on screen. The CSV heading is excluded from that count.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `query-score.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra query-score.c bounded.c results.c columns.c csvfile.c -o query-score.exe
+.\query-score.exe moved.csv 1
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra query-score.c bounded.c results.c columns.c csvfile.c -o query-score
+./query-score moved.csv 1
+echo $?
+```
+
+![Read all three numbers. Data row 2  Position 1  Score 72](../../../assets/illustrations/c-workshop/score-series/record-45-result.svg)
+
+Search for 3 instead. Expect row 1 and score 33. If the program reports an input problem, check you supplied `moved.csv` with its header. The earlier `scores.txt` uses a different format.
+
+[Practice guide](../../../simple-steps/search-picture-list.md) · [File and compiler reference](../../../wiki/picture-records.md)
+
+[Previous](44-case-search.md) · [Episode 161](../../../videos/scripts/meet-umicom/161-search-the-file.md) · [Next](46-result.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Validate a search request and the whole catalogue before printing matches.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Build the catalogue search command
 
 You can identify a picture by its number, type its exact title or search for a few letters. How will the program know which question you want to ask?
@@ -230,3 +309,5 @@ The first should return East, door. The second should return Bay 2. If you see t
 [Previous](44-case-search.md) · [Next · Did the search fail or did it find nothing?](46-result.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 161](../../../videos/scripts/meet-umicom/161-search-the-file.md) · [Picture record reference](../../../wiki/picture-records.md)
+
+-->

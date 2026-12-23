@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/192-review-cases.md
 
 PURPOSE:
-Stage the office conversation “How do we know we haven’t missed a case?”
+Show how to check every pattern of agreement with action-cases.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why do four decisions need five test cases?
+
+**Episode 192** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Write the expected choice first
+
+*Islam and Sammy look at `action-cases.c` on the office monitor.*
+
+**Islam** “Sammy, you've given me four possible answers and five examples to check. Have we got the same example in here twice?”
+
+**Sammy** “Look at the first two lines. Cover up the last column for a moment. What's different about the three numbers on the first line?”
+
+## 0:25–1:15 · Separate two ways to agree
+
+*Show [Separate two ways to agree](../../../assets/illustrations/c-workshop/score-series/edit-30-trace.svg) on @image1. Compare only the first two rows, then count the other patterns.*
+
+**Islam** “They're all 72. On the second line we started with 72, but the other two are both 33. Ah, the answer's the same even though the numbers are different.”
+
+**Sammy** “Exactly. If I accidentally wrote a function that only recognised agreement when all three numbers were identical, which of those two checks would catch it?”
+
+**Islam** “The second one. The first would still work. I can see why we'd want both. How do we know the program's actually checking the answers we've written down?”
+
+## 1:15–2:20 · Read a deliberate failure
+
+*Show [Read a deliberate failure](../../../assets/illustrations/c-workshop/score-series/edit-30-result.svg) on @image1. Show which expected value changed and restore it afterwards.*
+
+**Sammy** “Let's give it one answer we know is wrong. Go to the last example. Leave the three scores alone. Just change the expected decision from Check to Take. Now build it again.”
+
+**Islam** “There it is. Check case five. One failure. So the program has compared what we asked for with what the function actually returned.”
+
+**Sammy** “Good. Put the correct answer back and run it once more. When somebody asks you why there are five lines, show them the two ways those later scores can agree.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/30-review-cases.md) · [Previous episode](191-resolution.md) · [Next episode](193-final-proof.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do we know we haven’t missed a case?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do we know we haven’t missed a case?
 
 **Episode 192** · Target 2:36 · Umicom office
@@ -94,3 +137,5 @@ Load [caption-review-cases-result.png](../../../assets/illustrations/office-vide
 **Sammy.** They tell you about those six decisions. We haven’t asked them to write a file or check the cover. That’s our next job.
 
 [Work through the example](../../../start/computer-to-c/editing/30-review-cases.md) · [Previous episode](191-resolution.md) · [Next episode](193-final-proof.md) · [Opening series](index.md)
+
+-->

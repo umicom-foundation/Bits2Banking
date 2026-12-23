@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/302-recent-four.md
 
 PURPOSE:
-Stage the office conversation “Where can I put a fifth photograph?”
+Show how to keep the four most recent selections with four-lines.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which line drops out when I make a fifth selection?
+
+**Episode 302** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Move the three remaining entries
+
+*Sara and Sammy look at `four-lines.c` on the office monitor.*
+
+**Sara** “Sammy, I've filled all four places and I still need to see the line that prints the result. Which entry will you give up?”
+
+**Sammy** “Let's agree to keep the four most recent selections. Read the ones we've already got from left to right. Which did you ask for first?”
+
+## 0:25–1:15 · Make room for line 11
+
+*Show [Make room for line 11](../../../assets/illustrations/c-workshop/score-series/mark-32-trace.svg) on @image1. Follow the three overlapping entries one place to the left.*
+
+**Sara** “Six, seven, nine and ten. Six was the first, so that one can go. Do I have to copy seven into the space where six was?”
+
+**Sammy** “Yes, and then nine and ten move one place to the left as well. Look at the three places we're copying from and the three we're copying to. Do any overlap?”
+
+**Sara** “Two of them do. The middle of the array belongs to both groups. Is that why you've used memmove here?”
+
+## 1:15–2:20 · Read the retained entries
+
+*Show [Read the retained entries](../../../assets/illustrations/c-workshop/score-series/mark-32-result.svg) on @image1. Check the new first entry and the position of line 11.*
+
+**Sammy** “Exactly. That function allows the two areas to overlap. We ask it to move three elements and give it their total size in bytes. What's free for our next selection?”
+
+**Sara** “The last place, index three. I'll put eleven there. So we should have seven at zero, then nine, ten and eleven.”
+
+**Sammy** “Check those four lines against your list. Now try going back as far as you can. The earliest selection you can reach is seven. The original source still has its prompt on line six.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/32-recent-four.md) · [Previous episode](301-new-direction.md) · [Next episode](303-second-desk.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where can I put a fifth photograph?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where can I put a fifth photograph?
 
 **Episode 302** · Target 2:13 · Umicom office
@@ -84,3 +127,5 @@ Load [trail-recent-four-result.png](../../../assets/illustrations/office-video/t
 **Adam.** That’s the oldest one now. It’ll go first. I’ll keep the other three and put twelve at the end.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/32-recent-four.md) · [Previous episode](301-new-direction.md) · [Next episode](303-second-desk.md) · [Opening series](index.md)
+
+-->

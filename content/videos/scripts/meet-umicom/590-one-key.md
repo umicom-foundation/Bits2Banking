@@ -37,21 +37,25 @@ MIT
         switch (text[i]) {
 ~~~
 
-**Sammy** “The exclamation mark is the only one counted here.”
+**Adam** “Is the last byte ever read?”
+
+**Sammy** “Yes. The condition reads it to decide whether to enter the body again. The comparison fails on that final byte, so the switch never receives it.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the indices used by the switch.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, follow each character to its case label. Write the running count beside the switch and point to the instruction reached after each break.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The switch sees indices 0, 1 and 2.”
 
-**Sammy** “Here’s a question for the next step. What selects the branch?”
+*Next question on @image1 · What selects the branch?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/02-one-key.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-menu-c/02-one-key.md) on screen.*
+
+[Work through the example](../../../start/visitor-menu-c/02-one-key.md) · [Previous episode](589-ask-again.md) · [Next episode](591-menu-choice.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “I pressed n. What’s it waiting for?”
 
 [Work through the example](../../../start/visitor-menu-c/02-one-key.md) · [Previous episode](589-ask-again.md) · [Next episode](591-menu-choice.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The exclamation mark is the only one counted here.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/02-one-key.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What selects the branch?”
 -->

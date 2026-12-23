@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/173-undo.md
 
 PURPOSE:
-Stage the office conversation “Can we take that change back?”
+Show how to undo one accepted change with undo-score.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we undo a change twice?
+
+**Episode 173** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Save the earlier value
+
+*Adam and Sammy look at `undo-score.c` on the office monitor.*
+
+**Adam** “Hey Sammy, can you show me how Undo works? If I've just replaced 72 with 33, how does the computer know what used to be there?”
+
+**Sammy** “Let's see if you can spot it. Watch the first assignment after the checks. Before we put 33 anywhere, which number are we saving?”
+
+## 0:25–1:15 · Save before assigning
+
+*Show [Save before assigning](../../../assets/illustrations/c-workshop/score-series/edit-09-trace.svg) on @image1. Trace the old current value into the previous field.*
+
+**Adam** “The current score. That's still 72 at this point. So if I swapped those two lines round, I'd be saving the new score twice.”
+
+**Sammy** “Exactly. Now look over to the right. There's a one in the last column. That's our way of saying we've got an earlier value we can use. Why can't we just check whether the previous score is zero?”
+
+**Adam** “Because zero's allowed. If I changed a zero to 33, I'd still want to be able to get my zero back.”
+
+## 1:15–2:20 · Check the second request
+
+*Show [Check the second request](../../../assets/illustrations/c-workshop/score-series/edit-09-result.svg) on @image1. Keep the flag visible as the second request is declined.*
+
+**Sammy** “That's right. Let's ask for Undo. Follow the saved 72 back into the current score. Now look at the last column again. The one has changed to zero.”
+
+**Adam** “But 72 is still sitting in the previous column as well. What happens if I ask it to undo the change again?”
+
+**Sammy** “Let's try it. The second request is declined. The old number is still in memory, but we've used that step. To go back twice we'd have to keep another earlier value.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/09-undo.md) · [Previous episode](172-conflict.md) · [Next episode](174-history.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we take that change back?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we take that change back?
 
 **Episode 173** · Target 2:37 · Umicom office
@@ -100,3 +143,5 @@ Load [caption-undo-result.png](../../../assets/illustrations/office-video/captio
 **Islam.** Actually, while you’re there, could you show me both versions one more time?
 
 [Work through the example](../../../start/computer-to-c/editing/09-undo.md) · [Previous episode](172-conflict.md) · [Next episode](174-history.md) · [Opening series](index.md)
+
+-->

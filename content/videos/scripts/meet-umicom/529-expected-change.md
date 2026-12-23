@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/529-expected-change.md
 
 PURPOSE:
-Stage the office conversation “How can a difference be a pass?”
+Demonstrate the lesson with check-outline-case.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why should a test pass when the titles differ?
+
+**Episode 529** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Choose one change
+
+*Sara and Sammy look at `check-outline-case.c` on the office monitor.*
+
+**Sara** “Sammy, I was expecting this test to fail. I've deliberately changed a letter and now the screen says pass.”
+
+**Sammy** “Good. Leave that letter as it is. We're testing the comparison function. What did you ask that function to do when we gave it two different titles?”
+
+## 0:25–1:15 · Separate the two questions
+
+*Show [Separate the two questions](../../../assets/illustrations/c-workshop/score-series/reader-check-01-trace.svg) on @image1. Circle the two letters and pause before showing the verdict.*
+
+**Sara** “Find the first place they differ. If it gave me zero, it would be telling me they were the same.”
+
+**Sammy** “Exactly. Read the next line. We ask whether the column is different from zero. If it is, the variable called found becomes one. That's precisely the outcome we wrote down before we tried the function.”
+
+**Sara** “So the first line is about the text. The next one tells me whether the program noticed my change. Why does the command below them give me zero?”
+
+## 1:15–2:20 · Check the decision
+
+*Show [Check the decision](../../../assets/illustrations/c-workshop/score-series/reader-check-01-result.svg) on @image1. Read the comparison result separately from the exit status.*
+
+**Sammy** “That last value is the exit status of the test. The exclamation mark reverses the answer in found. We return zero when the test succeeds. Now try something for me. Put the lower-case l back in the second title but leave our expectation alone.”
+
+**Sara** “The titles will agree. The comparison should return zero. Our test is still expecting a difference, so now it should fail.”
+
+**Sammy** “Run it. That's a useful check on the test itself. Put the capital letter back afterwards. Next we'll see why just finding any difference isn't quite enough.”
+
+[Follow the written steps](../../../start/computer-to-c/line-tests/01-expected-change.md) · [Previous episode](528-review-lines.md) · [Next episode](530-check-the-column.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How can a difference be a pass?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How can a difference be a pass?
 
 **Episode 529** · Target 2:08 · Umicom office
@@ -90,3 +133,5 @@ Load [checks-expected-change-result.png](../../../assets/illustrations/office-vi
 **Adam.** The signs are right, but my answer is wrong. I want to see it fail this time.
 
 [Work through the example](../../../start/computer-to-c/line-tests/01-expected-change.md) · [Previous episode](528-review-lines.md) · [Next episode](530-check-the-column.md) · [Opening series](index.md)
+
+-->

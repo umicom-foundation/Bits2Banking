@@ -29,11 +29,15 @@ The second loop walks through counter indices in numerical order.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_counts/step-7.svg)
 
+**Did the program sort the input when I wasn’t looking?**
+
+Follow the variable in the printing loop. It visits possible scores in increasing order and looks up the count at each position. The original input stays in its original order.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `for (int value = 0; value <= 100; ++value)` in `score_counts.c`.
-3. Predict the result of this experiment. Exchange the first and last distinct input values.
+3. Exchange the first and last distinct input values.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -135,4 +139,8 @@ Change Alison's one to two. Two badges should now be the only winning quantity, 
 
 [Previous](06-mean-badges.md) · [Next](08-correct-quantity.md) · [Course contents](index.md) · [Office conversation 675](../../videos/scripts/meet-umicom/675-popular-counts.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Exchange the first and last distinct input values.
 -->

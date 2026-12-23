@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/bookmarks/42-reopen-at-reception.md
 
 PURPOSE:
-Separate a wrong collection, a missing photo and a successful return without losing the current visit.
+Keep the selected line when the saved prompt is absent from a shorter program.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,85 @@ LICENCE:
 MIT
 -->
 
+# Leave the cursor alone if a saved statement is absent
+
+The mark in `prompt-mark.txt` is well formed. The program in `without-prompt.txt` starts reading the numbers without displaying that prompt. Line 6 is now the input check.
+
+## 1. Separate two decisions
+
+First load the two fields. Next look for the exact prompt in the shorter listing. If there is no match, the second part of the logical AND is skipped and the cursor stays where it was.
+
+![Compare the sixth line. Saved text   prompt absent from the shorter listing](../../../assets/illustrations/c-workshop/score-series/mark-42-trace.svg)
+
+## 2. Read `resume-check.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [listing.h](../../../labs/native/score-series/listing.h) and [listing.c](../../../labs/native/score-series/listing.c) · [source-mark.h](../../../labs/native/score-series/source-mark.h) and [source-mark.c](../../../labs/native/score-series/source-mark.c) · [mark-file.h](../../../labs/native/score-series/mark-file.h) and [mark-file.c](../../../labs/native/score-series/mark-file.c) · [jump-list.h](../../../labs/native/score-series/jump-list.h) and [jump-list.c](../../../labs/native/score-series/jump-list.c)
+
+Input for this exercise · [without-prompt.txt](../../../labs/native/score-series/without-prompt.txt) · [prompt-mark.txt](../../../labs/native/score-series/prompt-mark.txt)
+
+Save [resume-check.c](../../../labs/native/score-series/resume-check.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "mark-file.h"
+#include "jump-list.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct listing src;
+    struct history h = {0};
+    struct mark mark;
+    if (!read_listing("without-prompt.txt", &src) ||
+        !jump_to(&h, src.count, 6))
+        return 2;
+    int status = load_mark("prompt-mark.txt", &mark);
+    if (status)
+        return status;
+    size_t n;
+    int moved = resolve_mark(&src, "average.c", &mark, &n) &&
+                jump_to(&h, src.count, n);
+    printf("Moved: %d\nCurrent: %zu\n", moved, selected(&h));
+    return moved || selected(&h) != 6;
+}
+```
+
+This example begins with line 6 selected. Reusing the old number alone would point at a different statement. The program checks the move flag as well as the selection after the search.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `resume-check.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra resume-check.c bounded.c listing.c source-mark.c mark-file.c jump-list.c -o resume-check.exe
+.\resume-check.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra resume-check.c bounded.c listing.c source-mark.c mark-file.c jump-list.c -o resume-check
+./resume-check
+echo $?
+```
+
+![Check the current selection. Moved: 0](../../../assets/illustrations/c-workshop/score-series/mark-42-result.svg)
+
+Try `average-before.txt` from the [setup page](00-files.md) in place of the shorter file. The prompt exists at the current line. The request succeeds and the selected number stays 6. The check expecting a refused request should now return 1.
+
+[Practice guide](../../../simple-steps/keep-your-place.md) · [File and compiler reference](../../../wiki/photo-bookmarks.md)
+
+[Previous](41-keep-the-door.md) · [Episode 311](../../../videos/scripts/meet-umicom/311-reopen-at-reception.md) · [Next](43-bookmark-viewer.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Separate a wrong collection, a missing photo and a successful return without losing the current visit.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Check a saved request before moving
 
 Use the pocket guide at reception. Start with the lift followed by the ramp. Go back to the lift. Three notes arrive. Only the last one should change the display.
@@ -100,3 +179,5 @@ The studio note refers to another collection. The window note names the right co
 Use `revised.csv` instead. The second note should now open North lift on page 3. Where will you find the last photograph? Compare that page with the pocket edition.
 
 [Previous](41-keep-the-door.md) · [Next](43-bookmark-viewer.md) · [Course contents](index.md) · [Office conversation 311](../../../videos/scripts/meet-umicom/311-reopen-at-reception.md)
+
+-->

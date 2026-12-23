@@ -37,21 +37,25 @@ MIT
         s += strspn(s, separators);
 ~~~
 
-**Sammy** “Both words have five letters. Only the second equals world.”
+**Adam** “What exactly does the loop test at the top?”
+
+**Sammy** “The pointer tells us where to look. The star reads the character at that position. If the string is empty the first character is already the terminating zero.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Try an empty input.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the current pointer. Underline the next group of separators or letters and move the pointer only by the measured length.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The loop is skipped and no word is found.”
 
-**Sammy** “Here’s a question for the next step. How do we skip a group of separators?”
+*Next question on @image1 · How do we skip a group of separators?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/02-scan-spaces.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-words-c/02-scan-spaces.md) on screen.*
+
+[Work through the example](../../../start/visitor-words-c/02-scan-spaces.md) · [Previous episode](605-name-edges-check.md) · [Next episode](607-each-word.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “How do you know where the first word starts?”
 
 [Work through the example](../../../start/visitor-words-c/02-scan-spaces.md) · [Previous episode](605-name-edges-check.md) · [Next episode](607-each-word.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Both words have five letters. Only the second equals world.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/02-scan-spaces.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do we skip a group of separators?”
 -->

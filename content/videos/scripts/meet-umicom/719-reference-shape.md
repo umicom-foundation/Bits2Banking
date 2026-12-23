@@ -37,21 +37,25 @@ MIT
     qsort(rows, count, sizeof rows[0], compare);
 ~~~
 
-**Sammy** “If the indices appear as 0, 1, 2, check whether you printed the loop counter.”
+**Sara** “If I add a row, do I also change the count?”
+
+**Sammy** “The numerator measures the complete array. Adding another record changes that size when we rebuild. The size of one record stays the same, so the division gives the new count.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Append {10, 3} inside the outer braces. Predict the first line.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep each score beside its original index when moving the rows. Show the saved index and the current position in different columns.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “10 came from 3 appears before the original results.”
 
-**Sammy** “Here’s a question for the next step. What does qsort need to know?”
+*Next question on @image1 · What does qsort need to know?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/03-reference-shape.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-reference-c/03-reference-shape.md) on screen.*
+
+[Work through the example](../../../start/visitor-reference-c/03-reference-shape.md) · [Previous episode](718-printed-ref.md) · [Next episode](720-ref-lookup.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Why are there seven places for six characters?�
 
 [Work through the example](../../../start/visitor-reference-c/03-reference-shape.md) · [Previous episode](718-printed-ref.md) · [Next episode](720-ref-lookup.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the indices appear as 0, 1, 2, check whether you printed the loop counter.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/03-reference-shape.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does qsort need to know?”
 -->

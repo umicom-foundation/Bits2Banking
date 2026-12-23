@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/419-one-visit.md
 
 PURPOSE:
-Stage the office conversation “Did we take anything else that day?”
+Demonstrate the lesson with one-year-rows.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does the search stop after July?
+
+**Episode 419** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count before you filter
+
+*Adam and Sammy look at `one-year-rows.c` on the office monitor.*
+
+**Adam** “I reused our earlier search. It found July in 2024 and returned immediately. I still need all the other dates in that year.”
+
+**Sammy** “Read the year at the start of each row. Mark every occurrence of 2024. There's a row from another year between two matches. Do we still need to read the last row?”
+
+## 0:25–1:15 · Read every year in file order
+
+*Show [Read every year in file order](../../../assets/illustrations/c-workshop/score-series/calendar-19-trace.svg) on @image1. Cover the month and day while checking the year.*
+
+**Adam** “Yes. The date at the bottom is in April 2024. If I stopped at the first different year I'd lose that one too.”
+
+**Sammy** “An exact lookup can stop when it finds a unique date. Several records can share a year. Here the loop visits all the rows and increases count only after displaying a matching record.”
+
+**Adam** “How does the loop know whether to stop when it sees a different year?”
+
+## 1:15–2:20 · Check the selected rows
+
+*Show [Check the selected rows](../../../assets/illustrations/c-workshop/score-series/calendar-19-result.svg) on @image1. Read the April row after the skipped entry.*
+
+**Sammy** “Look at the order in the file. Is there anything there that guarantees every later date belongs to a different year? Read the loop condition aloud.”
+
+**Adam** “It only checks whether there are rows left. The condition inside decides which ones to print.”
+
+**Sammy** “Select 2026 instead of 2024. Expect just the February record. Then select 2025. The program should finish with a count of zero. Check for an early return if a later record never appears.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/19-one-visit.md) · [Previous episode](418-no-such-page.md) · [Next episode](420-include-both-days.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did we take anything else that day?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did we take anything else that day?
 
 **Episode 419** · Target 2:08 · Umicom office
@@ -90,3 +133,5 @@ Load [date-one-visit-result.png](../../../assets/illustrations/office-video/date
 **Sara.** The whole month, right up to the last day. That’s when they finished the ramp outside the building.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/19-one-visit.md) · [Previous episode](418-no-such-page.md) · [Next episode](420-include-both-days.md) · [Opening series](index.md)
+
+-->

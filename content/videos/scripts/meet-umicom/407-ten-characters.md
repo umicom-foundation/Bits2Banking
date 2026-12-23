@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/407-ten-characters.md
 
 PURPOSE:
-Stage the office conversation “Would you accept a date with a letter in it?”
+Demonstrate the lesson with date-layout.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can a ten-character date still be wrong?
+
+**Episode 407** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Mark the separator positions
+
+*Adam and Sammy look at `date-layout.c` on the office monitor.*
+
+**Adam** “I've counted the characters in the date and checked both hyphens. Does that mean I can put it straight into the file?”
+
+**Sammy** “Number the characters of 2024-07-04 from zero to nine. Point to the two hyphens. Compare their positions with the version written with slashes. What do the two strings have in common?”
+
+## 0:25–1:15 · Mark the two separators
+
+*Show [Mark the two separators](../../../assets/illustrations/c-workshop/score-series/calendar-07-trace.svg) on @image1. Count from zero and pause on positions four and seven.*
+
+**Adam** “They both have ten characters and the separators are in the same places. Only the one with hyphens passes this particular test.”
+
+**Sammy** “The first test requires a length of ten. Only then do we inspect positions four and seven. With the logical AND operator a failed condition prevents the later checks from running. This step only checks the length and separators.”
+
+**Adam** “That last line says February the thirtieth passed as well. Is there a mistake in the condition?”
+
+## 1:15–2:20 · Check the limits of this test
+
+*Show [Check the limits of this test](../../../assets/illustrations/c-workshop/score-series/calendar-07-result.svg) on @image1. Read the last result before explaining what it means.*
+
+**Sammy** “Read the name of the variable we're printing. It says layout. Have we asked the program how many days there are in February yet?”
+
+**Adam** “No. We know the fields are in the right places. We still have to read them and check the values.”
+
+**Sammy** “Try 2024-07-0x. It passes the layout test even though x cannot be part of the day. The next step checks the digits. Keep that example to try with the complete reader later.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/07-ten-characters.md) · [Previous episode](406-leap-day.md) · [Next episode](408-read-the-digits.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Would you accept a date with a letter in it?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Would you accept a date with a letter in it?
 
 **Episode 407** · Target 2:10 · Umicom office
@@ -90,3 +133,5 @@ Load [date-ten-characters-result.png](../../../assets/illustrations/office-video
 **Sammy.** And that would put the photograph nearly a month earlier. Show me how you’d do it.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/07-ten-characters.md) · [Previous episode](406-leap-day.md) · [Next episode](408-read-the-digits.md) · [Opening series](index.md)
+
+-->

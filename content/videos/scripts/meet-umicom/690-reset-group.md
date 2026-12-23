@@ -37,21 +37,25 @@ MIT
     gtk_label_set_text(GTK_LABEL(data), text);
 ~~~
 
-**Sammy** “Check that the label is connected before the initial value is set.”
+**Sara** “Can I change the wording without altering the number?”
+
+**Sammy** “Look inside the format string. Its fixed characters appear exactly as written. The integer conversion brings in the current value. Edit just the fixed text to separate those two jobs.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change the label format from Score: %d to %d. Leave the score itself unchanged.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the number control and the result label visible together. Point to the signal connection before changing the control.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The label now displays just 72 at startup. The spin button still behaves the same way.”
 
-**Sammy** “Here’s a question for the next step. Is the text still available after the function returns?”
+*Next question on @image1 · Is the text still available after the function returns?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/06-reset-group.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-review-c/06-reset-group.md) on screen.*
+
+[Work through the example](../../../start/visitor-review-c/06-reset-group.md) · [Previous episode](689-group-total.md) · [Next episode](691-save-group.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Can I undo all those clicks at once?”
 
 [Work through the example](../../../start/visitor-review-c/06-reset-group.md) · [Previous episode](689-group-total.md) · [Next episode](691-save-group.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Check that the label is connected before the initial value is set.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/06-reset-group.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Is the text still available after the function returns?”
 -->

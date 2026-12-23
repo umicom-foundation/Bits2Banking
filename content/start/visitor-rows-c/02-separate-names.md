@@ -29,11 +29,15 @@ struct score {
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_rows/step-2.svg)
 
+**Why do I see a two beside the seventy-three?**
+
+Read the declaration from the top. The first member is the number we print to identify the record. The second member holds the score. The array position is a separate number.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `unsigned number;` in `score_rows.c`.
-3. Predict the result of this experiment. Locate the label paired with 73.
+3. Locate the label paired with 73.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -126,4 +130,8 @@ First enter `Sara Ali`. At the second question just press Enter. Expect `Keep ba
 
 [Previous](01-shared-line.md) · [Next](03-badge-fields.md) · [Course contents](index.md) · [Office conversation 574](../../videos/scripts/meet-umicom/574-separate-names.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Locate the label paired with 73.
 -->

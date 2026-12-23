@@ -29,11 +29,15 @@ The precision limits the number of bytes printed for this short ASCII key.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/substring/step-7.svg)
 
+**What does the star after the full stop stand for?**
+
+It takes the precision from the next argument. The short key supplies a length of two. The string conversion can therefore write at most two bytes starting at the match.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Match: %.*s\n", (int)strlen(key), hit);` in `substring.c`.
-3. Predict the result of this experiment. Trace the precision for or.
+3. Trace the precision for or.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -141,4 +145,8 @@ In a separate practice copy change the expected first position for `"A"` in `"Sa
 
 [Previous](06-last-start.md) · [Next](08-desk-search.md) · [Course contents](index.md) · [Office conversation 603](../../videos/scripts/meet-umicom/603-search-checks.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the precision for or.
 -->

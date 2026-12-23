@@ -29,11 +29,15 @@ Leave room for the newline and the terminating zero.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_fields/step-4.svg)
 
+**How many places do the line endings use?**
+
+For this exercise, reserve one array element for the newline read from the stream and another for the zero supplied by the reader. Both have to fit in the sixteen elements.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `char text[16];` in `text_fields.c`.
-3. Predict the result of this experiment. Subtract those two bytes from the capacity.
+3. Subtract those two bytes from the capacity.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -139,4 +143,8 @@ Change Sara's quantity to `1` in a separate practice file and use its name in th
 
 [Previous](03-first-pair.md) · [Next](05-locate-answer.md) · [Course contents](index.md) · [Office conversation 584](../../videos/scripts/meet-umicom/584-file-queue.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Subtract those two bytes from the capacity.
 -->

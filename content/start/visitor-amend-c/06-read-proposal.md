@@ -28,11 +28,15 @@ The earlier assignment replaced the first score in the copy. Reading that cell n
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_array/step-6.svg)
 
+**Why read from the original again?**
+
+The first element in the copy has already changed. Reading it now gives you the new value a second time. The corresponding element in the original still contains the value you need.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `copy.value[1] = original.value[0];` in `copy_array.c`.
-3. Predict the result of this experiment. Replace original.value[0] on this line with copy.value[0] in a practice copy. Compare rows zero and one.
+3. Replace original.value[0] on this line with copy.value[0] in a practice copy. Compare rows zero and one.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -149,4 +153,8 @@ Try five followed by three. Look for `Already on the order.` Try five followed b
 
 [Previous](05-audit-change.md) · [Next](07-authorise-change.md) · [Course contents](index.md) · [Office conversation 706](../../videos/scripts/meet-umicom/706-read-proposal.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Replace original.value[0] on this line with copy.value[0] in a practice copy. Compare rows zero and one.
 -->

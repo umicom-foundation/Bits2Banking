@@ -37,21 +37,35 @@ MIT
         if (!fgets(line, sizeof line, stdin)) {
 ~~~
 
-**Sammy** “If the prompt repeats, check for unwanted characters after the number.”
+**Sara** “Why is the flush on the line before the read?”
+
+**Sammy** “The prompt ends with a space. Output can wait in a buffer when there’s no newline. Flushing sends the pending text to the output stream before we ask for a reply.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Locate the flush between the prompt and the input call.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, label the three spaces 0, 1 and 2. Keep the prompt number above the row and mark the next free space below it.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The question can appear on the same line as the typed number.”
 
-**Sammy** “Here’s a question for the next step. What does pressing Enter do?”
+**Sara** “Does flushing the output also clear anything I’ve typed?”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/03-badge-word.md) on screen.*
+**Sammy** “Look at the argument. We passed stdout, the output stream. The next call reads a different stream, stdin. Only the prompt is being sent here.”
+
+*Show this trace on @image1 after the answer.*
+
+~~~text
+printf  →  fflush(stdout)  →  fgets(..., stdin)
+~~~
+
+*Next question on @image1 · What does pressing Enter do?*
+
+*Leave the [written exercise](../../../start/reading-input-c/03-badge-word.md) on screen.*
+
+[Work through the example](../../../start/reading-input-c/03-badge-word.md) · [Previous episode](558-read-keys.md) · [Next episode](560-greeting-line.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -128,4 +142,14 @@ Stage the office conversation “Who dropped Ali from the badge?”
 
 [Work through the example](../../../start/reading-input-c/03-badge-word.md) · [Previous episode](558-read-keys.md) · [Next episode](560-greeting-line.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the prompt repeats, check for unwanted characters after the number.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/reading-input-c/03-badge-word.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does pressing Enter do?”
 -->

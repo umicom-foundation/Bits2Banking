@@ -29,11 +29,15 @@ Adding the scores ignores their order. Exchanging two values preserves their sum
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_array/step-7.svg)
 
+**How can the sums agree if two entries changed?**
+
+An exchange moves numbers between positions and keeps the total. If the position matters, compare the two values on each printed line before looking at either sum.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("%zu     %d       %d\n",` in `copy_array.c`.
-3. Predict the result of this experiment. Add the original column and the copy column separately. Then compare corresponding rows.
+3. Add the original column and the copy column separately. Then compare corresponding rows.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -186,4 +190,8 @@ Leave `chosen.txt` in the folder. Run again and ask to change ticket 2. Confirm.
 
 [Previous](06-read-proposal.md) · [Next](08-confirmed-ticket.md) · [Course contents](index.md) · [Office conversation 707](../../videos/scripts/meet-umicom/707-authorise-change.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Add the original column and the copy column separately. Then compare corresponding rows.
 -->

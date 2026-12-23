@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/named-marks/36-named-viewer.md
 
 PURPOSE:
-Combine browsing, naming and saving in a viewer you can close and reopen.
+Save a set of typed bindings and open a named line in another process.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,103 @@ LICENCE:
 MIT
 -->
 
+# Save two names and use them in a second run
+
+Use a folder without `labels-new.txt`. Give the save command two arguments, `sum=9` and `average=10`. Check that the program reports two saved names and returns zero before you try to reopen one.
+
+## 1. Follow the two branches
+
+In the save branch, the loop begins with argument 2 because argument 1 is the command. All pairs must pass before the output file is created. The open branch reads the saved list and looks up one whole name.
+
+![Inspect labels-new.txt. average=10](../../../assets/illustrations/c-workshop/score-series/named-36-trace.svg)
+
+## 2. Read `label-session.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [listing.h](../../../labs/native/score-series/listing.h) and [listing.c](../../../labs/native/score-series/listing.c) · [line-choice.h](../../../labs/native/score-series/line-choice.h) and [line-choice.c](../../../labs/native/score-series/line-choice.c) · [line-names.h](../../../labs/native/score-series/line-names.h) and [line-names.c](../../../labs/native/score-series/line-names.c) · [read-binding.h](../../../labs/native/score-series/read-binding.h) and [read-binding.c](../../../labs/native/score-series/read-binding.c) · [name-file.h](../../../labs/native/score-series/name-file.h) and [name-file.c](../../../labs/native/score-series/name-file.c)
+
+Input for this exercise · [average-before.txt](../../../labs/native/score-series/average-before.txt)
+
+Save [label-session.c](../../../labs/native/score-series/label-session.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "listing.h"
+#include "read-binding.h"
+#include "name-file.h"
+#include <stdio.h>
+#include <string.h>
+
+int main(int argc, char **argv)
+{
+    struct listing src;
+    if (argc < 3 || !read_listing(ORIGINAL_LISTING, &src))
+        return 2;
+    struct table t = {0};
+    const char *file = "labels-new.txt";
+    if (!strcmp(argv[1], "save")) {
+        for (int i = 2; i < argc; ++i) {
+            struct label item;
+            if (!parse_binding(argv[i], src.count, &item) ||
+                !append_name(&t, item.name, item.line, src.count))
+                return 1;
+        }
+        int status = write_names(file, src.count, &t);
+        if (!status)
+            printf("Saved %zu names\n", t.count);
+        return status;
+    }
+    if (argc == 3 && !strcmp(argv[1], "open")) {
+        size_t bad;
+        int status = load_names(file, src.count, &t, &bad);
+        if (status)
+            return status;
+        size_t i = locate(&t, argv[2]);
+        if (i == t.count)
+            return 1;
+        size_t n = t.rows[i].line;
+        printf("%s -> %zu:%s\n", t.rows[i].name, n, line_at(&src, n));
+        return 0;
+    }
+    return 2;
+}
+```
+
+When the program exits, the table in memory disappears. The file keeps the names, the line numbers and the original listing label. Keep the corresponding copy of `average-before.txt` unchanged.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `label-session.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra label-session.c bounded.c listing.c line-choice.c line-names.c read-binding.c name-file.c -o label-session.exe
+.\label-session.exe save sum=9 average=10
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra label-session.c bounded.c listing.c line-choice.c line-names.c read-binding.c name-file.c -o label-session
+./label-session save sum=9 average=10
+echo $?
+```
+
+![Open a saved name in another run. average -\> 10:    average = d / 3.0;](../../../assets/illustrations/c-workshop/score-series/named-36-result.svg)
+
+After saving, run `.\label-session.exe open average` in PowerShell or `./label-session open average` in Bash. Repeat with `sum`. If the save failed, use a fresh folder and check the source filename before trying again. An earlier file could otherwise be mistaken for a new result.
+
+[Practice guide](../../../simple-steps/share-a-list.md) · [File and compiler reference](../../../wiki/named-marks.md)
+
+[Previous](35-desk-requests.md) · [Episode 348](../../../videos/scripts/meet-umicom/348-named-viewer.md) · [Next](37-compare-a-pair.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Combine browsing, naming and saving in a viewer you can close and reopen.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Save a list and use it in a second session
 
 Close the viewer between the two parts of this exercise. That way you know the second program has to read the names from a file. We’ll use `morning.txt` for this handover. Keep the earlier practice files.
@@ -135,3 +232,5 @@ In the second run type `b`. Expect the north lift because that was your previous
 [Previous](35-desk-requests.md) · [Next](../../../simple-steps/share-a-list.md) · [Course contents](index.md) · [Office conversation 348](../../../videos/scripts/meet-umicom/348-named-viewer.md)
 
 [Next · Combine your list with a colleague’s](37-compare-a-pair.md)
+
+-->

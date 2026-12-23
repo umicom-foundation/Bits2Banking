@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/records/33-csv-picture.md
 
 PURPOSE:
-Check the column order, decode a single-line caption and validate both fields.
+Decode exactly two CSV fields and validate the resulting record.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,163 @@ LICENCE:
 MIT
 -->
 
+# Read a score from two CSV fields
+
+Our reader accepts two fields on one line. The first is a position and the second is a score. We allow quoted digits. A comma inside quotes is still part of the decoded field.
+
+## 1. Decode the text first
+
+Read `"2","73"`. The two fields yield 2 and 73. The function `field` in `columns.c` advances a pointer to the next comma or the end. It checks the destination size before adding each character.
+
+![Two separate checks. 3,"3,3"             3 and 3,3      no](../../../assets/illustrations/c-workshop/score-series/record-33-trace.svg)
+
+## 2. Read `decode-score.c`
+
+Save these supporting files in the same folder. [results.h](../../../labs/native/score-series/results.h) and [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) and [columns.c](../../../labs/native/score-series/columns.c)
+
+Save [decode-score.c](../../../labs/native/score-series/decode-score.c) in the [practice folder](index.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+#include "columns.h"
+
+int main(void)
+{
+    const char *lines[] = {"1,72", "\"2\",\"73\"", "3,", "3,\"3,3\""};
+    for (int i = 0; i < 4; ++i) {
+        struct result row;
+        if (csv_result(lines[i], &row))
+            printf("%d: %d\n", row.position, row.score);
+        else
+            puts("Rejected");
+    }
+    return 0;
+}
+```
+
+The second step prepares a line for the same `accept` function you used for `2: 73`. An empty field fails. The characters `3,3` also fail the digit check even when the quotes are correct. A quoted line break is outside this single-line format.
+
+### How `columns.c` works
+
+Read the private field helper first. Its cursor lets the caller distinguish the comma between the fields from a comma inside quotes. The writer emits one complete row at a time.
+
+#### columns.h
+
+```c
+#ifndef SCORE_COLUMNS_H
+#define SCORE_COLUMNS_H
+
+#include <stdio.h>
+#include "results.h"
+
+/* A record is one line with its line ending already removed.
+   Only successful conversion may change the output. */
+int csv_result(const char *line, struct result *out);
+int write_csv(const struct table *t, FILE *out);
+
+#endif
+```
+
+#### columns.c
+
+```c
+#include "columns.h"
+#include <string.h>
+
+/* Stop at the next delimiter without consuming it. Retain the
+   distinction between an empty field and a missing separator. */
+static int field(const char **cursor, char *out, size_t capacity)
+{
+    const char *p = *cursor;
+    int quoted = *p == '"';
+    size_t n = 0;
+    if (quoted)
+        ++p;
+    for (;;) {
+        if (!quoted && (!*p || *p == ','))
+            break;
+        if (!*p || *p == '\n' || *p == '\r')
+            return 0;
+        if (*p == '"') {
+            if (!quoted)
+                return 0;
+            ++p;
+            if (*p != '"') {
+                if (*p && *p != ',')
+                    return 0;
+                break;
+            }
+        }
+        if (n + 1 >= capacity)
+            return 0;
+        out[n++] = *p++;
+    }
+    out[n] = '\0';
+    *cursor = p;
+    return 1;
+}
+
+int csv_result(const char *line, struct result *out)
+{
+    char position[2], score[4], text[7];
+    if (!field(&line, position, sizeof position) || *line != ',')
+        return 0;
+    ++line;
+    if (!field(&line, score, sizeof score) || *line)
+        return 0;
+    /* The two buffers limit the data to one and three bytes.
+       Reuse the same position and score rules as the plain reader. */
+    int n = snprintf(text, sizeof text, "%s: %s", position, score);
+    return n >= 0 && (size_t)n < sizeof text && accept(text, out);
+}
+
+int write_csv(const struct table *t, FILE *out)
+{
+    if (fputs("position,score\r\n", out) == EOF)
+        return 0;
+    for (int i = 0; i < t->count; ++i)
+        if (fprintf(out, "%d,%d\r\n", t->rows[i].position,
+                    t->rows[i].score) < 0)
+            return 0;
+    return 1;
+}
+```
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `decode-score.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra decode-score.c results.c columns.c -o decode-score.exe
+.\decode-score.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra decode-score.c results.c columns.c -o decode-score
+./decode-score
+echo $?
+```
+
+![Only valid records are displayed. Rejected](../../../assets/illustrations/c-workshop/score-series/record-33-result.svg)
+
+Expect two accepted rows followed by two refusals. Try `"1,100"` and `"1,101"` as two C string literals. If the second passes, check that you carried over the range check from `results.c`.
+
+[Practice guide](../../../simple-steps/check-csv-captions.md) · [File and compiler reference](../../../wiki/picture-records.md)
+
+[Previous](32-csv-quote.md) · [Episode 149](../../../videos/scripts/meet-umicom/149-read-export.md) · [Next](34-csv-return.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Check the column order, decode a single-line caption and validate both fields.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Read a two-column picture export
 
 You have a header, a number and a title. How do you check the punctuation without writing a second set of rules for picture numbers and titles?
@@ -282,3 +439,5 @@ Line three of the second file has no closing mark. Expect status 1. Add the miss
 [Previous](32-csv-quote.md) · [Next · Did the caption survive the trip back?](34-csv-return.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 149](../../../videos/scripts/meet-umicom/149-read-export.md) · [Picture record reference](../../../wiki/picture-records.md)
+
+-->

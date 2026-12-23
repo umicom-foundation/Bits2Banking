@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/488-extra-prints.md
 
 PURPOSE:
-Stage the office conversation “How could all four be right and the order still be wrong?”
+Demonstrate the lesson with extra-topic.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do we find a lesson we never asked for?
+
+**Episode 488** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Reverse the search
+
+*Sara and Sammy look at `extra-topic.c` on the office monitor.*
+
+**Sara** “When I search for each number from the original, forty-nine never comes up. I'd like to know when the second file contains something extra.”
+
+**Sammy** “Start with the numbers in loop-revised.txt. For each one, search loop-outline.txt. Mark a number only when the reference has no matching entry. Check the mark against the full course outline as well.”
+
+## 0:25–1:15 · Reverse the direction
+
+*Show [Reverse the direction](../../../assets/illustrations/c-workshop/score-series/outline-compare-04-trace.svg) on @image1. Point to the file supplying the numbers this time.*
+
+**Sara** “Forty-nine is the break statement. It belongs to the course, but it's the only number in the second file that doesn't appear in the first one.”
+
+**Sammy** “The outer loop now visits the second list. The lookup searches the reference. An extra entry is defined relative to this particular extract. Lesson 49 is a real lesson in the course even though it was outside the four entries we selected.”
+
+**Sara** “If I added the same extra entry twice, would I get two messages?”
+
+## 1:15–2:20 · Identify the additional entry
+
+*Show [Identify the additional entry](../../../assets/illustrations/c-workshop/score-series/outline-compare-04-result.svg) on @image1. Find the same entry in the complete outline.*
+
+**Sammy** “Before reaching this loop both files have to pass the loader. Remember the duplicate exercise. At what stage would we find out about the repeated number?”
+
+**Sara** “The loader would stop at the second occurrence. We only compare files after we've established that every number is unique within its own file.”
+
+**Sammy** “Exchange the two input filenames in the source and build the program again. Which lesson now appears as extra? Compare that result with the number called missing in the previous exercise.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-approvals/04-extra-prints.md) · [Previous episode](487-check-the-words.md) · [Next episode](489-approved-set.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How could all four be right and the order still be wrong?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How could all four be right and the order still be wrong?
 
 **Episode 488** · Target 2:08 · Umicom office
@@ -88,3 +131,5 @@ Load [approval-extra-prints-result.png](../../../assets/illustrations/office-vid
 **Islam.** That eight is missing. And the one we’ve just written tells me fifty five shouldn’t have been in the envelope.
 
 [Work through the example](../../../start/computer-to-c/photo-approvals/04-extra-prints.md) · [Previous episode](487-check-the-words.md) · [Next episode](489-approved-set.md) · [Opening series](index.md)
+
+-->

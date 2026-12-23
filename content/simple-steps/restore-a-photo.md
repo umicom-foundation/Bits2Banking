@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/simple-steps/restore-a-photo.md
 
 PURPOSE:
-Practise recovering a saved photo, checking the guide and retracing the walk.
+Practise the checks taught in open-division.c with the same input and terminal commands.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,61 @@ LICENCE:
 MIT
 -->
 
+# Find a saved division in two versions of a C program
+
+We want to open the statement that calculates the average. Keep the saved mark fixed while you change which version of the program you read.
+
+## 1. Check the bookmark
+
+Main program · [open-division.c](../labs/native/score-series/open-division.c)
+
+Save these supporting files in the same folder. [bounded.h](../labs/native/score-series/bounded.h) and [bounded.c](../labs/native/score-series/bounded.c) · [listing.h](../labs/native/score-series/listing.h) and [listing.c](../labs/native/score-series/listing.c) · [source-mark.h](../labs/native/score-series/source-mark.h) and [source-mark.c](../labs/native/score-series/source-mark.c) · [mark-file.h](../labs/native/score-series/mark-file.h) and [mark-file.c](../labs/native/score-series/mark-file.c)
+
+Input for this exercise · [division-mark.txt](../labs/native/score-series/division-mark.txt) · [average-before.txt](../labs/native/score-series/average-before.txt) · [average-after.txt](../labs/native/score-series/average-after.txt)
+
+Save these files in your [practice folder](../start/computer-to-c/bookmarks/00-files.md). Open `division-mark.txt`. Its first line identifies `average.c`. On the second line, count four spaces before `average`. Neither line has a number in front of it.
+
+## 2. Run the same search twice
+
+Choose one terminal. After a successful compile, run the two commands in order. Change only the name immediately after the executable.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra open-division.c bounded.c listing.c source-mark.c mark-file.c -o open-division.exe
+.\open-division.exe average-before.txt division-mark.txt
+$LASTEXITCODE
+.\open-division.exe average-after.txt division-mark.txt
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra open-division.c bounded.c listing.c source-mark.c mark-file.c -o open-division
+./open-division average-before.txt division-mark.txt
+echo $?
+./open-division average-after.txt division-mark.txt
+echo $?
+```
+
+![Open the same mark twice](../assets/illustrations/c-workshop/score-series/mark-18-result.svg)
+
+## 3. Compare the replies with the files
+
+Both runs should return zero. Match line 10 in the first file with line 11 in the second. The text after the colon should agree, including the spaces.
+
+If both replies show the same number, check that you opened different files. If you get no result, check the order of the filenames. A source listing has many lines. A bookmark must contain just two. Try [a third line in the bookmark](../start/computer-to-c/bookmarks/16-one-more-read.md) to see how the reader detects the difference.
+
+[Worked lesson](../start/computer-to-c/bookmarks/18-reopen-photo.md) · [Episode 289](../videos/scripts/meet-umicom/289-reopen-photo.md) · [Source bookmark lessons](../start/computer-to-c/bookmarks/index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Practise recovering a saved photo, checking the guide and retracing the walk.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Find your photograph after closing the program
 
 ## 1. Start with a fresh folder
@@ -61,3 +116,5 @@ Expect `reception` on the first line and `17` on the second. Neither line tells 
 [Return to the lessons](../start/computer-to-c/bookmarks/index.md) · [Review bookmark terms](../wiki/photo-bookmarks.md)
 
 [Next exercise · Visit photographs in a viewer](../start/computer-to-c/bookmarks/26-viewer-files.md)
+
+-->

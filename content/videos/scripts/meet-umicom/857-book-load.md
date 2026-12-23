@@ -37,21 +37,25 @@ MIT
         if (fscanf(in, "%2d", &value) != 1 || value != a[i]) {
 ~~~
 
-**Sammy** “Line 3 is checked against element 2. The reader then checks for extra text.”
+**Adam** “What stops us comparing a value that was never assigned?”
+
+**Sammy** “The conversion result is checked first. When the expected assignment didn’t happen, the left side of the condition is true. C skips the comparison with the uninitialised variable.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “In the original program change the write loop bound to i + 1 \< n and run in a new folder.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, line up the expected elements with the converted fields. Keep the final check for extra input visible after the loop.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Two values print. The missing third field triggers Mismatch.”
 
-**Sammy** “Here’s a question for the next step. Can the same values appear in reverse order?”
+*Next question on @image1 · Can the same values appear in reverse order?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-book-c/05-book-load.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-book-c/05-book-load.md) on screen.*
+
+[Work through the example](../../../start/visitor-book-c/05-book-load.md) · [Previous episode](856-book-step.md) · [Next episode](858-book-check.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Please don’t lose the list I’ve got open”
 
 [Work through the example](../../../start/visitor-book-c/05-book-load.md) · [Previous episode](856-book-step.md) · [Next episode](858-book-check.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Line 3 is checked against element 2. The reader then checks for extra text.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-book-c/05-book-load.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can the same values appear in reverse order?”
 -->

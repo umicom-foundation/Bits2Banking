@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/233-file-the-slips.md
 
 PURPOSE:
-Stage the office conversation “Where do you put the next slip?”
+Show how to insert names into a sorted array with insert-call.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where should the second printf go?
+
+**Episode 233** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Start at the free element
+
+*Sara and Sammy look at `insert-call.c` on the office monitor.*
+
+**Sara** “Sammy, I've put printf at the top and scanf underneath it. Where am I going to put the last printf? There's no space between them.”
+
+**Sammy** “There's a free place at the end. Let's work backwards from there. Which name would you compare with the new one first?”
+
+## 0:25–1:15 · Insert call 3
+
+*Show [Insert call 3](../../../assets/illustrations/c-workshop/score-series/grow-36-trace.svg) on @image1. Show the free element before shifting the input call.*
+
+**Sara** “The one just above that free place, scanf. It belongs after printf, so I could copy it down. Do I copy its number as well?”
+
+**Sammy** “Yes. Move the whole entry. Otherwise the name will point us to the wrong call. Now look just above the gap you've made. What do you see?”
+
+**Sara** “Another printf. If I moved that down as well, the last call in the program would come before the first one in the index.”
+
+## 1:15–2:20 · Read the sorted index
+
+*Show [Read the sorted index](../../../assets/illustrations/c-workshop/score-series/grow-36-result.svg) on @image1. Compare the two equal names using their call numbers.*
+
+**Sammy** “Have a look at the greater-than sign in the loop. The comparison gives us zero for those two names. What happens to the loop?”
+
+**Sara** “It stops. That leaves a space just after the first printf. Now I can put call three there, and scanf is at the bottom.”
+
+**Sammy** “That's insertion sort. Cover the last two rows and try building the index one entry at a time. After each insertion, check that every name you've placed so far is in order.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/36-file-the-slips.md) · [Previous episode](232-page-slips.md) · [Next episode](234-two-lifts.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where do you put the next slip?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where do you put the next slip?
 
 **Episode 233** · Target 2:18 · Umicom office
@@ -94,3 +137,5 @@ Load [album-file-the-slips-result.png](../../../assets/illustrations/office-vide
 **Sammy.** Would you try the other list for me? I’m curious where you’ll put the door marked A.
 
 [Work through the example](../../../start/computer-to-c/growing/36-file-the-slips.md) · [Previous episode](232-page-slips.md) · [Next episode](234-two-lifts.md) · [Opening series](index.md)
+
+-->

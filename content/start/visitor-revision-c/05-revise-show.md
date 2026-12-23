@@ -66,6 +66,10 @@ int main(void)
 
 Why is there no row beginning with 3? After processing index 2, the update changes `i` to 3. This time `i < count` is false. Changing the comparison to `<=` would let the loop read beyond the array.
 
+**Does the loop reach an index of three?**
+
+Yes. The update takes the index from 2 to 3. The next comparison fails before the body can use `scores[3]`. Draw that last comparison as a separate step with no output row.
+
 [Previous](04-revise-limits.md) · [Contents](index.md) · [Next](06-revise-save.md) · [Video script 889](../../videos/scripts/meet-umicom/889-revise-show.md)
 
 <!-- The original description is retained with the earlier lesson below.

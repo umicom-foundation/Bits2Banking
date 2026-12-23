@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/match-photos/03-four-caption-cards.md
 
 PURPOSE:
-Display each card with both its position and its photo number.
+Compare array positions with the actual numbers in a course extract.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,77 @@ LICENCE:
 MIT
 -->
 
+# Distinguish a lesson number from an array index
+
+**Why is lesson 50 at index 3?**
+
+## 1. Number the positions
+
+Write lessons 41, 42, 43 and 50 in that order. On the left write the position of each entry starting with zero. Cover the lesson numbers. How many steps from the first entry to the last?
+
+![Count from zero. 3           50](../../../assets/illustrations/c-workshop/score-series/outline-key-03-trace.svg)
+
+## 2. Read `topic-index.c`
+
+Save [topic-index.c](../../../labs/native/score-series/topic-index.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    struct topic { int number; char title[64]; };
+    const struct topic rows[] = {
+        {41, "The while Loop"}, {42, "The for Loop"},
+        {43, "Nested loops"}, {50, "The switch Statement"}
+    };
+    for (size_t i = 0; i < sizeof rows / sizeof rows[0]; ++i)
+        printf("Index %zu  Lesson %d\n", i, rows[i].number);
+    return 0;
+}
+```
+
+An index counts positions from the beginning of this array. The course number is stored inside each element. The loop uses the index to select a structure, then reads its number. The gap after 43 has no effect on the array.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `topic-index.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra topic-index.c -o topic-index.exe
+.\topic-index.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra topic-index.c -o topic-index
+./topic-index
+echo $?
+```
+
+**Expected result**
+
+![Read the two columns. Index 3  Lesson 50](../../../assets/illustrations/c-workshop/score-series/outline-key-03-result.svg)
+
+The last index is 3. It contains lesson 50, even though the previous number was 43.
+
+**Try it yourself.** Exchange the first and last initialisers as complete pairs. Save and run again. Check that lesson 50 now appears at index zero. Why would subtracting 41 from a lesson number give an unreliable index?
+
+[Practice guide](../../../simple-steps/match-the-sleeves.md) · [File and compiler reference](../../../wiki/match-photos.md)
+
+[Previous](02-caption-card.md) · [Episode 463](../../../videos/scripts/meet-umicom/463-four-caption-cards.md) · [Next](04-find-one-print.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Display each card with both its position and its photo number.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Tell an array position from a photo number
 
 You can have photo 44 in a tray with just four places. Give each place a small paper label. Leave the photographer’s number on the card.
@@ -87,3 +158,5 @@ Here `sizeof guide` gives the size of the whole array in bytes. Divide by the si
 Move the entry for 44 to the start of the array. Which slot contains Lift lobby now? Look at both the number and the caption on the first line. Never try to read slot 44 in this array.
 
 [Previous](02-caption-card.md) · [Next](04-find-one-print.md) · [Course contents](index.md) · [Office conversation 463](../../../videos/scripts/meet-umicom/463-four-caption-cards.md)
+
+-->

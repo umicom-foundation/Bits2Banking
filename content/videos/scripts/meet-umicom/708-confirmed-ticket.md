@@ -37,13 +37,15 @@ MIT
         printf("%zu     %d       %d\n",
 ~~~
 
-**Sammy** “The copy changes from 72, 73, 33 to 73, 72, 33. The original stays in order.”
+**Adam** “What counts as one change in this loop?”
+
+**Sammy** “Use the same index on both sides of the comparison. Add one to the counter only if that pair differs. Print the counter once after the loop so you see the final total.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Introduce a counter initialised to zero before the loop. Increase it when original.value[i] differs from copy.value[i]. Print it after the loop.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the original and the copy side by side. Draw the pointer only to the selected member and pause after each write.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “If the two leading values become identical, check which row supplies the second assignment.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/08-confirmed-ticket.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-amend-c/08-confirmed-ticket.md) on screen.*
+
+[Work through the example](../../../start/visitor-amend-c/08-confirmed-ticket.md) · [Previous episode](707-authorise-change.md) · [Next episode](709-slip-window.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,12 @@ Stage the office conversation “What did we actually save?”
 
 [Next episode · Which line would you click?](709-slip-window.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The copy changes from 72, 73, 33 to 73, 72, 33. The original stays in order.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-amend-c/08-confirmed-ticket.md) on screen.*
 -->

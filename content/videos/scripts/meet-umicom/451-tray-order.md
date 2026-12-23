@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/451-tray-order.md
 
 PURPOSE:
-Stage the office conversation “Why are these prints in the same order as before?”
+Demonstrate the lesson with stable-utc.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which of two equal readings comes first after sorting?
+
+**Episode 451** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Follow one insertion
+
+*Islam and Sammy look at `stable-utc.c` on the office monitor.*
+
+**Islam** “I want the times in order, but when two of them are equal I'd like to see them in the order I supplied them. Can we keep both?”
+
+**Sammy** “Read the positions from top to bottom. Start with 1479. Insert the first 1370 before it. Now take the second 1370. Slide 1479 to the right. Should you slide the earlier 1370 as well?”
+
+## 0:25–1:15 · Insert the last reading
+
+*Show [Insert the last reading](../../../assets/illustrations/c-workshop/score-series/offsets-07-trace.svg) on @image1. Move the largest position to the right on paper.*
+
+**Islam** “If I move the earlier one as well I'll put the last reading in front of it. I should stop when I meet the same number.”
+
+**Sammy** “Insertion sort moves a record only when its position is greater than the new one. Equal keys keep their previous order. This property is called stability. The assignment moves the original text and the calculated position together.”
+
+**Islam** “What stops the loop reading before the beginning when we insert the smallest entry?”
+
+## 1:15–2:20 · Read the two equal keys
+
+*Show [Read the two equal keys](../../../assets/illustrations/c-workshop/score-series/offsets-07-result.svg) on @image1. Compare the order of the two text fields with the first screen.*
+
+**Sammy** “Follow the variable j down to zero. Look at the left side of the loop condition. Do we need to look at the previous row once that first test fails?”
+
+**Islam** “No. There isn't a previous row at zero. The first test stops us before we try to use it.”
+
+**Sammy** “In a practice copy, change the greater-than comparison to greater than or equal. Compile it again and compare the two lines beginning with 1370. Which has moved? Restore the strict comparison.”
+
+[Follow the written steps](../../../start/computer-to-c/two-cameras/07-tray-order.md) · [Previous episode](450-closest-print.md) · [Next episode](452-morning-proof.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why are these prints in the same order as before?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why are these prints in the same order as before?
 
 **Episode 451** · Target 2:12 · Umicom office
@@ -90,3 +133,5 @@ Load [shoot-tray-order-result.png](../../../assets/illustrations/office-video/sh
 **Sara.** And you know exactly how to put them back now.
 
 [Work through the example](../../../start/computer-to-c/two-cameras/07-tray-order.md) · [Previous episode](450-closest-print.md) · [Next episode](452-morning-proof.md) · [Opening series](index.md)
+
+-->

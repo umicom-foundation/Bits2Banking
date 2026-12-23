@@ -29,11 +29,15 @@ The space skips trailing white space. The character conversion then looks for an
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_array/step-7.svg)
 
+**Why is there a space before the character conversion?**
+
+The space consumes any remaining whitespace. The character conversion then looks for one more non-whitespace byte. Finding even the first digit of an extra number is enough to reject the file.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `if (fscanf(in, " %c", &extra) != EOF || ferror(in)) ok = 0;` in `save_array.c`.
-3. Predict the result of this experiment. Restore the expression. Insert fputs("33", out) after the write loop before closing, for this experiment.
+3. Restore the expression. Insert fputs("33", out) after the write loop before closing, for this experiment.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -123,4 +127,8 @@ Try a second save to the same afternoon name. Explain why the refusal is useful.
 
 [Previous](06-book-check.md) · [Next](08-book-two.md) · [Course contents](index.md) · [Office conversation 859](../../videos/scripts/meet-umicom/859-book-add.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the expression. Insert fputs("33", out) after the write loop before closing, for this experiment.
 -->

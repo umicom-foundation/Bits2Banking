@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/190-combine.md
 
 PURPOSE:
-Stage the office conversation “Where did the picture of the lift go?”
+Show how to combine changes at different positions with merge-scores.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we keep both edits and the current order?
+
+**Episode 190** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Start with the current table
+
+*Sara and Sammy look at `merge-scores.c` on the office monitor.*
+
+**Sara** “Sammy, I'd like to keep the new order, but I need one change from each of these versions. Do I have to choose one whole file?”
+
+**Sammy** “Let's see if the changes affect the same position. Start with the order you want to keep. What's the first position in that table?”
+
+## 0:25–1:15 · Match by position
+
+*Show [Match by position](../../../assets/illustrations/c-workshop/score-series/edit-28-trace.svg) on @image1. Highlight the source of each changed value.*
+
+**Sara** “Position three. It was 72 and it's still 72 here, but the incoming score is 33. So that's the change I want from the other table.”
+
+**Sammy** “Good. We'll make that change in the draft. Now go down one line. Find position one in the original and the incoming table. What do they both say?”
+
+**Sara** “Seventy-two. The current table says 73. That's the one I want to keep. And position two hasn't changed anywhere.”
+
+## 1:15–2:20 · Check the order and scores
+
+*Show [Check the order and scores](../../../assets/illustrations/c-workshop/score-series/edit-28-result.svg) on @image1. Read the left column first and the right column second.*
+
+**Sammy** “Let's print the draft. Check the positions first. Three, one, two. And now read the scores alongside them. Did we keep the two changes you asked for?”
+
+**Sara** “Yes. I've got 33 for position three and 73 for position one. But I only saw you make one assignment inside the loop.”
+
+**Sammy** “That's because we started with a copy of the current table. Your change to position one was already there. Now try making two different changes to position three. Watch where the function stops.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/28-combine.md) · [Previous episode](189-verdict.md) · [Next episode](191-resolution.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where did the picture of the lift go?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where did the picture of the lift go?
 
 **Episode 190** · Target 2:35 · Umicom office
@@ -102,3 +145,5 @@ Load [caption-combine-result.png](../../../assets/illustrations/office-video/cap
 **Sammy.** Exactly. Remember to check what you wanted to keep as well as what you wanted to change.
 
 [Work through the example](../../../start/computer-to-c/editing/28-combine.md) · [Previous episode](189-verdict.md) · [Next episode](191-resolution.md) · [Opening series](index.md)
+
+-->

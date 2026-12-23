@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “The first and absent cases cannot reveal that particular skipped match. The last case can.”
+**Adam** “Do I need to examine the remaining elements once I’ve found the key?”
+
+**Sammy** “This function answers a yes or no question. One matching element proves yes. Counting all matches would be a different task and would require looking further.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Search for 500 instead of 20 in the first call. Count comparisons.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the legal indices above the array. Mark each visited position and hold on the final index before revealing the three flags.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The second comparison succeeds and returns one.”
 
-**Sammy** “Here’s a question for the next step. When is it safe to say the key is absent?”
+*Next question on @image1 · When is it safe to say the key is absent?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/05-limits-again.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-repair-c/05-limits-again.md) on screen.*
+
+[Work through the example](../../../start/visitor-repair-c/05-limits-again.md) · [Previous episode](800-five-included.md) · [Next episode](802-limits-pairs.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Which numbers should we try after a repair?”
 
 [Work through the example](../../../start/visitor-repair-c/05-limits-again.md) · [Previous episode](800-five-included.md) · [Next episode](802-limits-pairs.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first and absent cases cannot reveal that particular skipped match. The last case can.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-repair-c/05-limits-again.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. When is it safe to say the key is absent?”
 -->

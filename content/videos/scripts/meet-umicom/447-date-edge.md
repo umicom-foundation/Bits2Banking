@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/447-date-edge.md
 
 PURPOSE:
-Stage the office conversation “Why is last night’s picture in today’s folder?”
+Demonstrate the lesson with offset-midnight.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where did the twentieth of December come from?
+
+**Episode 447** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Mark midnight on the calculation
+
+*Sara and Sammy look at `offset-midnight.c` on the office monitor.*
+
+**Sara** “Sammy, the date starts on the nineteenth. When I check the answer it says the twentieth. All we did was change the time. How did the date change?”
+
+**Sammy** “Start with 19 December 1996 at sixteen thirty-nine and fifty-seven seconds, with an offset of minus eight hours. The T separates the date and time. Set the 57 seconds aside while you add eight hours. Which part of the result belongs to the following day?”
+
+## 0:25–1:15 · Mark the end of 19 December
+
+*Show [Mark the end of 19 December](../../../assets/illustrations/c-workshop/score-series/offsets-03-trace.svg) on @image1. Keep the seconds visible as the hour crosses midnight.*
+
+**Sara** “It's thirty-nine minutes and fifty-seven seconds past midnight. If I only write down the reading on the clock, I've lost a whole day.”
+
+**Sammy** “Sixteen hours and thirty-nine minutes give 999 minutes. Adding 480 gives 1,479. One complete day accounts for 1,440 of them. The remaining 39 minutes belong to 20 December. The offset contains whole minutes, so the seconds stay at 57.”
+
+**Sara** “Could I just keep adding one to the day whenever that happens?”
+
+## 1:15–2:20 · Read the date as well as the time
+
+*Show [Read the date as well as the time](../../../assets/illustrations/c-workshop/score-series/offsets-03-result.svg) on @image1. Compare the date on the first screen with the final date.*
+
+**Sammy** “What date would that give us if we started on 31 December? Go back to the calendar exercise. Which other two fields would you need to change?”
+
+**Sara** “I'd need January and the following year. This calculation tells me when to advance the date. I still need the calendar to tell me what date comes next.”
+
+**Sammy** “Change the offset to zero. The result should stay on 19 December at 16:39:57. This example adds to the day of the month only because both dates are in December. A month boundary needs a calendar calculation.”
+
+[Follow the written steps](../../../start/computer-to-c/two-cameras/03-date-edge.md) · [Previous episode](446-second-camera.md) · [Next episode](448-check-again.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why is last night’s picture in today’s folder?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why is last night’s picture in today’s folder?
 
 **Episode 447** · Target 2:17 · Umicom office
@@ -92,3 +135,5 @@ Load [shoot-date-edge-result.png](../../../assets/illustrations/office-video/sho
 **Sammy.** And leave the original date there as well so we know where you found it.
 
 [Work through the example](../../../start/computer-to-c/two-cameras/03-date-edge.md) · [Previous episode](446-second-camera.md) · [Next episode](448-check-again.md) · [Opening series](index.md)
+
+-->

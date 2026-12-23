@@ -29,11 +29,15 @@ The box arranges its children vertically. Insertion order decides which child ap
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/toggle_mean/step-2.svg)
 
+**Will moving the result above the button change the calculation?**
+
+Trace the two append calls separately from the signal connection. They place widgets in a vertical box. The callback still receives the same label and reads the same scores.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `gtk_box_append(GTK_BOX(box), button);` in `toggle_mean.c`.
-3. Predict the result of this experiment. Exchange the two append lines. Reopen the window.
+3. Exchange the two append lines. Reopen the window.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -140,4 +144,8 @@ Close the window, run again and use Tab until the button has focus. Press Space.
 
 [Previous](01-review-labels.md) · [Next](03-review-counts.md) · [Course contents](index.md) · [Office conversation 766](../../videos/scripts/meet-umicom/766-review-click.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Exchange the two append lines. Reopen the window.
 -->

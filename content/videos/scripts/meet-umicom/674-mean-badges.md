@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “If each counter reads one, check that you increment the old value.”
+**Sara** “Will the second occurrence overwrite the first count?”
+
+**Sammy** “An increment uses the count already there. On the first visit it changes zero to one. The second visit starts with that one and adds another mark.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Track both occurrences of 72.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, put the input row above the counter array. Use separate pointers for the input position and the counter selected by that value.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The counter changes from zero to one and then two.”
 
-**Sammy** “Here’s a question for the next step. Why is the output in ascending order?”
+*Next question on @image1 · Why is the output in ascending order?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/06-mean-badges.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-counts-c/06-mean-badges.md) on screen.*
+
+[Work through the example](../../../start/visitor-counts-c/06-mean-badges.md) · [Previous episode](673-rebuild-total.md) · [Next episode](675-popular-counts.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Why did C give me exactly two?”
 
 [Work through the example](../../../start/visitor-counts-c/06-mean-badges.md) · [Previous episode](673-rebuild-total.md) · [Next episode](675-popular-counts.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If each counter reads one, check that you increment the old value.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/06-mean-badges.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why is the output in ascending order?”
 -->

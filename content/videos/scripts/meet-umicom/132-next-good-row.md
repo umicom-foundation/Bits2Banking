@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/132-next-good-row.md
 
 PURPOSE:
-Stage the office conversation “Can we recover after a line is too long?”
+Show how to resume after a rejected line with resume-line.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we still read the next score after a long line?
+
+**Episode 132** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Follow the return codes
+
+*Sara and Sammy look at `resume-line.c` on the office monitor.*
+
+**Sara** “Sammy, that second line has too many digits. Why are you still reading it when you already know you can’t use it?”
+
+**Sammy** “Good question. Put your finger over the first six characters. Imagine I gave up at that point. What’s the next character our program would see?”
+
+## 0:25–1:15 · Stop storing and keep reading
+
+*Show [Stop storing and keep reading](../../../assets/illustrations/c-workshop/score-series/record-12-trace.svg) on @image1. Mark the spare byte reserved for zero.*
+
+**Sara** “There’s still a zero, and then the end of the line. Oh, would it try to use that zero as the start of another record?”
+
+**Sammy** “It could. Have a look at the two jobs we’re doing here. We can stop putting characters in the array as soon as we know there’s a problem. But we still have to find where this line ends.”
+
+**Sara** “So you carry on reading until you reach the line feed. Then you tell the program to reject that one line. Where do we start next time?”
+
+## 1:15–2:20 · Recover the third row
+
+*Show [Recover the third row](../../../assets/illustrations/c-workshop/score-series/record-12-result.svg) on @image1. Point to the third row and explain how the loop reached it.*
+
+**Sammy** “Right at the three. Let’s run it and check. I’m particularly interested in what appears immediately after the message in the middle.”
+
+**Sara** “Three, colon, 33. Good. If I put 101 in the middle instead, will I still get a message?”
+
+**Sammy** “Try it. That line fits in the space we’ve allowed. Now we need the other check you wrote earlier. What’s the highest score we agreed to accept?”
+
+[Follow the written steps](../../../start/computer-to-c/records/12-reader.md) · [Previous episode](131-two-line-endings.md) · [Next episode](133-which-line.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we recover after a line is too long?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we recover after a line is too long?
 
 **Episode 132** · Target 2:26 · Umicom office
@@ -92,3 +135,5 @@ Load [row-recover.png](../../../assets/illustrations/office-video/row-recover.pn
 **Sammy.** That’s a useful pair to keep. One just fits and the other is one byte too long.
 
 [Work through the example](../../../start/computer-to-c/records/12-reader.md) · [Previous episode](131-two-line-endings.md) · [Next episode](133-which-line.md) · [Opening series](index.md)
+
+-->

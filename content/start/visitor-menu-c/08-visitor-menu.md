@@ -29,11 +29,15 @@ The condition fails at index zero. The initial counter is still available.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/classify_character/step-8.svg)
 
+**Does an empty string have a first element?**
+
+The array still contains the terminating zero. The first comparison sees it immediately. No branch runs, and the final print uses the initial value of the counter.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Marks: %u\n", marks);` in `classify_character.c`.
-3. Predict the result of this experiment. Use an empty string as the input.
+3. Use an empty string as the input.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -202,4 +206,8 @@ Try this with the original two entries in `visitors.txt`. Before changing the pr
 
 The search in `visitor-menu.c` uses `strcmp`. It asks for the entire name, so it can return an empty result even when the letters are on the screen. Keep this program for exact searches. In [the next exercise](../visitor-search-c/01-part-name.md), use a separate program to ask whether a name contains the text you typed.
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Use an empty string as the input.
 -->

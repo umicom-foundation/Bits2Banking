@@ -37,21 +37,25 @@ MIT
     char text[32];
 ~~~
 
-**Sammy** “The value and label move together through 72, 73 and 72.”
+**Adam** “Would the original value in the setup function tell me what to print?”
+
+**Sammy** “That value only describes the starting point. Read the current control when the signal arrives. The callback then sees the value just confirmed by the user.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Enter 33 in the control and press Enter. Then increase once.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the number control and the result label visible together. Point to the signal connection before changing the control.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The label should settle on 33 and then 34. It uses the current value even after a jump.”
 
-**Sammy** “Here’s a question for the next step. Where is the word Score added?”
+*Next question on @image1 · Where is the word Score added?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/05-group-total.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-review-c/05-group-total.md) on screen.*
+
+[Work through the example](../../../start/visitor-review-c/05-group-total.md) · [Previous episode](688-quantity-note.md) · [Next episode](690-reset-group.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Why are there two numbers in the window?”
 
 [Work through the example](../../../start/visitor-review-c/05-group-total.md) · [Previous episode](688-quantity-note.md) · [Next episode](690-reset-group.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The value and label move together through 72, 73 and 72.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/05-group-total.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Where is the word Score added?”
 -->

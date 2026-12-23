@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/147-title-comma.md
 
 PURPOSE:
-Stage the office conversation “Does this comma start another column?”
+Show how to distinguish a quoted comma from a separator with quoted-comma.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why are there two commas but only two fields?
+
+**Episode 147** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Mark where the quotes open and close
+
+*Sara and Sammy look at `quoted-comma.c` on the office monitor.*
+
+**Sara** “Sammy, what if the text I want to save already has a comma in it? Won’t that start another column?”
+
+**Sammy** “Let’s try it with something you’ve already printed. Do you remember the greeting hello, world? I’d like the number one in the first column and that whole greeting in the second.”
+
+## 0:25–1:15 · Trace the two commas
+
+*Show [Trace the two commas](../../../assets/illustrations/c-workshop/score-series/record-31-trace.svg) on @image1. Follow the first quote before pointing at the second comma.*
+
+**Sara** “I can see two commas. The first one comes after the number. The second one’s right in the middle of the greeting.”
+
+**Sammy** “Right. I’ve put quotation marks around the greeting. Start at the one and move across the line. When you reach the first comma, have you passed a quotation mark yet?”
+
+**Sara** “No. So that’s where the first field ends. Then I go past the opening quote. When I reach the next comma, I’m still inside the quotation marks.”
+
+## 1:15–2:20 · Read the two decisions
+
+*Show [Read the two decisions](../../../assets/illustrations/c-workshop/score-series/record-31-result.svg) on @image1. Match the two indices with the text on the first screen.*
+
+**Sammy** “Exactly. Look at the value we’ve called inside. It changes when we pass a quote. That’s enough to follow these two commas in this example. How many fields did we count?”
+
+**Sara** “Two. Let me take the quotes off the greeting. Now both commas should separate fields. I’d expect three.”
+
+**Sammy** “Try it. Remember to keep the quotation marks that belong to the C string itself. We’re changing the text that goes into the file.”
+
+[Follow the written steps](../../../start/computer-to-c/records/31-csv-comma.md) · [Previous episode](146-empty-column.md) · [Next episode](148-two-quote-marks.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Does this comma start another column?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Does this comma start another column?
 
 **Episode 147** · Target 2:27 · Umicom office
@@ -92,3 +135,5 @@ Load [csv-scan.png](../../../assets/illustrations/office-video/csv-scan.png) as 
 **Sammy.** Quite right. Let’s see how the editor saved it.
 
 [Work through the example](../../../start/computer-to-c/records/31-csv-comma.md) · [Previous episode](146-empty-column.md) · [Next episode](148-two-quote-marks.md) · [Opening series](index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/431-proof-the-pair.md
 
 PURPOSE:
-Stage the office conversation “What should we check before we send those pictures?”
+Demonstrate the lesson with audit-ordinals.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did the file reader accept 59 for leap day?
+
+**Episode 431** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Compare two independent values
+
+*Adam and Sammy look at `audit-ordinals.c` on the office monitor.*
+
+**Adam** “I've deliberately put fifty-nine beside the twenty-ninth of February. It's the wrong answer, but the file reader accepts the row. How do I find that error?”
+
+**Sammy** “Open calendar-wrong.txt beside calendar-checks.txt. Compare the second lines. Calculate the day of the year for 29 February 2024 using January and February. Which of the two numbers agrees with your calculation?”
+
+## 0:25–1:15 · Inspect row two
+
+*Show [Inspect row two](../../../assets/illustrations/c-workshop/score-series/calendar-31-trace.svg) on @image1. Put the two files side by side at the second line.*
+
+**Adam** “Thirty-one plus twenty-nine gives sixty. The other file is one day short. Both numbers are possible somewhere in the year.”
+
+**Sammy** “The file reader checks whether the expected value is within the year. The audit calls ordinal using only the date. If the two values differ it prints the physical row, the saved number and the calculated one. It returns one for any disagreement.”
+
+**Adam** “Could the program just change the file to sixty when it notices the difference?”
+
+## 1:15–2:20 · Read the deliberate failure
+
+*Show [Read the deliberate failure](../../../assets/illustrations/c-workshop/score-series/calendar-31-result.svg) on @image1. Show the reported row and the expected nonzero status.*
+
+**Sammy** “If the calculation were wrong, we'd be changing the reference we use to check it. Read the report first. Which three pieces of information let us investigate without writing anything?”
+
+**Adam** “The line number, the value from the file and the value the program calculated. Now I can check both against the calendar.”
+
+**Sammy** “Run the same executable with calendar-checks.txt instead. The difference count should fall to zero and the exit status should be zero. Keep both inputs so you can repeat the successful and unsuccessful checks.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/31-proof-the-pair.md) · [Previous episode](430-choose-a-pair.md) · [Next episode](432-entrance-proof.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What should we check before we send those pictures?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What should we check before we send those pictures?
 
 **Episode 431** · Target 2:08 · Umicom office
@@ -86,3 +129,5 @@ Load [date-proof-the-pair-result.png](../../../assets/illustrations/office-video
 **Sara.** In that case I’ll give the photographer the copy with the right page numbers and keep this one beside the keyboard.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/31-proof-the-pair.md) · [Previous episode](430-choose-a-pair.md) · [Next episode](432-entrance-proof.md) · [Opening series](index.md)
+
+-->

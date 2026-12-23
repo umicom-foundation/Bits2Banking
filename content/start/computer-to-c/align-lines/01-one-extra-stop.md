@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/align-lines/01-one-extra-stop.md
 
 PURPOSE:
-Explain how one insertion can change several positions in a report.
+Compare positions before and after the nested loops entry is included.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,76 @@ LICENCE:
 MIT
 -->
 
+# Spot an extra lesson in an outline
+
+**Is the last unpaired lesson necessarily the extra one?**
+
+## 1. Compare by position
+
+Write 41, 42 and 50 down one side of the page. Write 41, 42, 43 and 50 beside them. These are lesson numbers from the C outline. Read each pair across the page, then follow lesson 50 from one list to the other.
+
+![Match the lesson numbers. 3           50          43](../../../assets/illustrations/c-workshop/score-series/extra-row-01-trace.svg)
+
+## 2. Read `extra-loop-number.c`
+
+Save [extra-loop-number.c](../../../labs/native/score-series/extra-loop-number.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    const int first[] = {41, 42, 50};
+    const int full[] = {41, 42, 43, 50};
+    size_t n = sizeof first / sizeof first[0];
+    for (size_t i = 0; i < n; ++i)
+        printf("Row %zu  %d  %d\n", i + 1, first[i], full[i]);
+    printf("Unpaired %d\n", full[n]);
+    return 0;
+}
+```
+
+The loop uses the length of the shorter array. These two fixed arrays differ by exactly one entry. The final index `n` is valid in `full`. A line left over at the bottom tells us where pairing stopped. It does not identify which entry was inserted.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `extra-loop-number.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra extra-loop-number.c -o extra-loop-number.exe
+.\extra-loop-number.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra extra-loop-number.c -o extra-loop-number
+./extra-loop-number
+echo $?
+```
+
+**Expected result**
+
+![Read the positional comparison. Unpaired 50](../../../assets/illustrations/c-workshop/score-series/extra-row-01-result.svg)
+
+Lesson 43 is extra even though the last message names lesson 50. The following exercises check both ends of the lists.
+
+**Try it yourself.** Put 43 at the beginning of the longer array and keep the original three numbers in order after it. Compile again. Is the unpaired number still 50? Identify the extra entry by matching the original numbers.
+
+[Practice guide](../../../simple-steps/check-a-visitor-list.md) · [File and compiler reference](../../../wiki/align-lines.md)
+
+[Previous](00-files.md) · [Episode 541](../../../videos/scripts/meet-umicom/541-one-extra-stop.md) · [Next](02-front-agreement.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Explain how one insertion can change several positions in a report.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Compare an edit with its effect on line numbers
 
 The visitor guide lists the stops on a short walk. The receptionist asks you to include the desk between the entrance and the lift. The old report flags three positions. Check whether you really need to replace three signs.
@@ -91,3 +161,5 @@ The dash means the first list has no entry there. Neither Lift nor Ramp was rewr
 Move Desk to the end of the second array. Predict which line number will now appear. How many captions did you add in each version?
 
 [Previous](00-files.md) · [Next](02-front-agreement.md) · [Course contents](index.md) · [Office conversation 541](../../../videos/scripts/meet-umicom/541-one-extra-stop.md)
+
+-->

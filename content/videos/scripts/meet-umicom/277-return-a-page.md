@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/277-return-a-page.md
 
 PURPOSE:
-Stage the office conversation “How do I get the page number as well as the name?”
+Show how to display the line you actually found with show-statement.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can I check that line 12 really prints the result?
+
+**Episode 277** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Read back from the destination
+
+*Adam and Sammy look at `show-statement.c` on the office monitor.*
+
+**Adam** “Sammy, your program says it found the line that prints the result. How do I know it hasn't found the one that asks me for the numbers?”
+
+**Sammy** “Show me the two statements. Let's cover the numbers on the left for a moment. Both start with printf. What can you read inside the first pair of quotation marks?”
+
+## 0:25–1:15 · Distinguish the output calls
+
+*Show [Distinguish the output calls](../../../assets/illustrations/c-workshop/score-series/mark-05-trace.svg) on @image1. Point out the different arguments to the same function.*
+
+**Adam** “Enter three numbers. The other one says the average is, and there's a percent f. That's the one I want to see.”
+
+**Sammy** “Have a look at the revised listing. The blank line went in between the two calls. One call kept its number and the other moved. Which number should come back?”
+
+**Adam** “Twelve. Can we put the statement next to the number? Then I can compare what's on the terminal with what I've got open in the editor.”
+
+## 1:15–2:20 · Check the destination text
+
+*Show [Check the destination text](../../../assets/illustrations/c-workshop/score-series/mark-05-result.svg) on @image1. Trace the displayed text back to the revised listing.*
+
+**Sammy** “That's exactly what we'll do. Once the search reports a single match, we ask the revised listing for that line and print its text. Read the result for me.”
+
+**Adam** “Twelve, then the whole printf statement. Even the percent f has come out. I was expecting an actual average there.”
+
+**Sammy** “We're displaying the source as a string. We haven't asked the average program to run. The percent sign is part of the text we're showing you, just as it appears in the editor.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/05-return-a-page.md) · [Previous episode](276-find-the-print.md) · [Next episode](278-read-the-changes.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do I get the page number as well as the name?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do I get the page number as well as the name?
 
 **Episode 277** · Target 2:12 · Umicom office
@@ -86,3 +129,5 @@ Load [bookmark-return-a-page-result.png](../../../assets/illustrations/office-vi
 **Adam.** Then give me ten seconds and I’ll check the first one as well.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/05-return-a-page.md) · [Previous episode](276-find-the-print.md) · [Next episode](278-read-the-changes.md) · [Opening series](index.md)
+
+-->

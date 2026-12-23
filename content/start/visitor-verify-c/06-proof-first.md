@@ -29,11 +29,15 @@ Once a mismatch is known, further comparisons cannot make the arrays equivalent.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/verify_order/step-6.svg)
 
+**Do I need to keep looking once I’ve found a wrong count?**
+
+One mismatch already disproves the claim. Look at the loop condition again. A false result prevents another pair of full scans on the next iteration.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `for (size_t i = 0; same && i < n; ++i)` in `verify_order.c`.
-3. Predict the result of this experiment. Restore the output and replace 20 with 10 in it. Trace the first input key.
+3. Restore the output and replace 20 with 10 in it. Trace the first input key.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -141,4 +145,8 @@ Try `two.txt` from exercise 1. The reference `R-0137` is missing. Why would it b
 
 [Previous](05-proof-extra.md) · [Next](07-proof-position.md) · [Course contents](index.md) · [Office conversation 794](../../videos/scripts/meet-umicom/794-proof-first.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Restore the output and replace 20 with 10 in it. Trace the first input key.
 -->

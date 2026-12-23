@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/353-remember-east.md
 
 PURPOSE:
-Stage the office conversation “Sammy, what did I call that entrance?”
+Demonstrate the lesson with prefix-pair.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I find average just by typing av?
+
+**Episode 353** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Cover the rest of the name
+
+*Islam and Sammy look at `prefix-pair.c` on the office monitor.*
+
+**Islam** “I saved the division on line ten as average. When I looked for av the program didn't find anything. Surely the first two letters are right?”
+
+**Sammy** “They are. Look at the name average in the list from the last lesson. Cover everything after the letter v. What can you still see, and what have you hidden?”
+
+## 0:25–1:15 · Two ways to compare
+
+*Show [Two ways to compare](../../../assets/illustrations/c-workshop/score-series/fragment-01-trace.svg) on @image1. Point to the e and the end of the shorter string.*
+
+**Islam** “I can see the a and the v. I've hidden five letters, so the two words aren't equal.”
+
+**Sammy** “strcmp compares whole strings. When it reaches the end of av, the longer string still has an e. With strncmp we can ask a different question. Do the first two characters agree? The third argument sets that limit.”
+
+**Islam** “Both lines in the code compare the answer with zero. Why do I see a one when the letters agree?”
+
+## 1:15–2:20 · Read the two answers
+
+*Show [Read the two answers](../../../assets/illustrations/c-workshop/score-series/fragment-01-result.svg) on @image1. Pause on the second answer before changing v to g.*
+
+**Sammy** “Read the whole expression out loud. Is the value returned by the comparison equal to zero? The program prints one for yes and zero for no.”
+
+**Islam** “So the first answer means I haven't entered the whole name. The second says I've got the beginning right.”
+
+**Sammy** “Replace av with ag, save the file and compile it again. Both answers should now be zero. If the second answer is still one, check the second letter in the file you actually compiled.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/01-remember-east.md) · [Previous episode](352-third-copy.md) · [Next episode](354-use-typed-length.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Sammy, what did I call that entrance?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Sammy, what did I call that entrance?
 
 **Episode 353** · Target 2:10 · Umicom office
@@ -96,3 +139,5 @@ Load [find-remember-east-result.png](../../../assets/illustrations/office-video/
 **Islam.** Good. I’ll leave these two letters on the screen for you.
 
 [Work through the example](../../../start/computer-to-c/partial-names/01-remember-east.md) · [Previous episode](352-third-copy.md) · [Next episode](354-use-typed-length.md) · [Opening series](index.md)
+
+-->

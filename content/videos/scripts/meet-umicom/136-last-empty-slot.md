@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/136-last-empty-slot.md
 
 PURPOSE:
-Stage the office conversation “Does a rejected picture take up a place?”
+Show how to keep track of available array space with available.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does a rejected row use a place in the array?
+
+**Episode 136** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Find the next free element
+
+*Islam and Sammy look at `available.c` on the office monitor.*
+
+**Islam** “Sammy, I’m looking at five attempts and I can only see three places in that array. When do we actually run out of room?”
+
+**Sammy** “Let’s follow them one at a time. We start with three empty places. I give you position one and a score of 72. How many are left?”
+
+## 0:25–1:15 · Trace the second attempt
+
+*Show [Trace the second attempt](../../../assets/illustrations/c-workshop/score-series/record-16-trace.svg) on @image1. Keep the marker on the next free slot through the refusal.*
+
+**Islam** “Two. Then you give me 101 for position two. I’d refuse that one. Does the program still move on to the next place?”
+
+**Sammy** “Have a look at the return inside the check. We leave the function there. Can you find the line that adds one to the number we’ve stored?”
+
+**Islam** “It’s further down, after the assignment. So the count stays at one. When you give me the corrected score, I use the place I was going to use before.”
+
+## 1:15–2:20 · Count successful writes
+
+*Show [Count successful writes](../../../assets/illustrations/c-workshop/score-series/record-16-result.svg) on @image1. Compare the two rows where the count does not move.*
+
+**Sammy** “That’s it. We’ve put 73 in the second place. Now we put 33 in the last one. What does the counter tell you?”
+
+**Islam** “We’ve used all three. If we used that count as the next index we’d be outside the array.”
+
+**Sammy** “Exactly. That’s why the capacity check comes before the write. Read the last two lines of the output. The answer to the request has changed, but the number of occupied places hasn’t.”
+
+[Follow the written steps](../../../start/computer-to-c/records/16-capacity.md) · [Previous episode](135-number-twice.md) · [Next episode](137-replace-the-sheet.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Does a rejected picture take up a place?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Does a rejected picture take up a place?
 
 **Episode 136** · Target 2:27 · Umicom office
@@ -98,3 +141,5 @@ Load [shelf-limit.png](../../../assets/illustrations/office-video/shelf-limit.pn
 **Adam.** I’ll put it on the third stand.
 
 [Work through the example](../../../start/computer-to-c/records/16-capacity.md) · [Previous episode](135-number-twice.md) · [Next episode](137-replace-the-sheet.md) · [Opening series](index.md)
+
+-->

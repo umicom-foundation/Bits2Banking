@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/201-four-places.md
 
 PURPOSE:
-Stage the office conversation “Where do I put the fifth photograph?”
+Show how to check whether an array is full with full-array.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I put the next score at index three?
+
+**Episode 201** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Count from zero
+
+*Islam and Sammy look at `full-array.c` on the office monitor.*
+
+**Islam** “Sammy, have a look at the results we saved. There are three of them. I want to put another score underneath. In my editor I just press Enter. What do I do in the program?”
+
+**Sammy** “Before we type anything, point to the first score for me. What's the number just above it, where it says array index?”
+
+## 0:25–1:15 · Count the elements
+
+*Show [Count the elements](../../../assets/illustrations/c-workshop/score-series/grow-01-trace.svg) on @image1. Point to each index and read the score underneath it.*
+
+**Islam** “Zero. Then I've got one and two. Oh, I was looking at the three underneath. That's the original position of the score, isn't it?”
+
+**Sammy** “Exactly. Let's read the scores in the order we've got them. Thirty-three, 72 and 73. We've used three elements. How many did we ask the compiler to give us?”
+
+**Islam** “I can't see a number between the square brackets. I can see the three pairs on the right. Is that where it gets the size from?”
+
+## 1:15–2:20 · Read the last valid index
+
+*Show [Read the last valid index](../../../assets/illustrations/c-workshop/score-series/grow-01-result.svg) on @image1. Stop at index 2 and point to the count on the first line.*
+
+**Sammy** “That's right. Watch what happens when we divide the size of the whole array by the size of one element. There's our capacity. Compare that with the number we've used.”
+
+**Islam** “Both three. So if I try to put something at index three, I'd already be outside the array. Can I make it a little bigger?”
+
+**Sammy** “Yes. Let's give it room for four in the next example. We'll keep these three results exactly as they are and see where the next one goes.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/01-four-places.md) · [Previous episode](200-visitor-proof.md) · [Next episode](202-last-place.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Where do I put the fifth photograph?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Where do I put the fifth photograph?
 
 **Episode 201** · Target 2:11 · Umicom office
@@ -90,3 +133,5 @@ Load [album-four-places-result.png](../../../assets/illustrations/office-video/a
 **Sammy.** Lovely. Keep hold of the new photograph. Let’s try that copy first.
 
 [Work through the example](../../../start/computer-to-c/growing/01-four-places.md) · [Previous episode](200-visitor-proof.md) · [Next episode](202-last-place.md) · [Opening series](index.md)
+
+-->

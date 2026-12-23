@@ -37,21 +37,25 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “Find the letters o and r together in hello, world. Read from that o to the end and then read only the matched letters.”
+**Islam** “What does the star after the full stop stand for?”
+
+**Sammy** “It takes the precision from the next argument. The short key supplies a length of two. The string conversion can therefore write at most two bytes starting at the match.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the precision for or.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the bytes in the original text. Put the key underneath and mark the first complete match, if one exists.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Only two bytes print.”
 
-**Sammy** “Here’s a question for the next step. What does an empty key match?”
+*Next question on @image1 · What does an empty key match?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/07-search-checks.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-search-c/07-search-checks.md) on screen.*
+
+[Work through the example](../../../start/visitor-search-c/07-search-checks.md) · [Previous episode](602-last-start.md) · [Next episode](604-desk-search.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -112,4 +116,14 @@ Stage the office conversation “Why are those letters still highlighted?”
 
 [Work through the example](../../../start/visitor-search-c/07-search-checks.md) · [Previous episode](602-last-start.md) · [Next episode](604-desk-search.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Find the letters o and r together in hello, world. Read from that o to the end and then read only the matched letters.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/07-search-checks.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does an empty key match?”
 -->

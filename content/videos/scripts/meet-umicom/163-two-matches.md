@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/163-two-matches.md
 
 PURPOSE:
-Stage the office conversation “What if two pictures have the same title?”
+Show how to return every position with the same score with all-matches.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which 72 did we find?
+
+**Episode 163** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Save a result for each match
+
+*Islam and Sammy look at `all-matches.c` on the office monitor.*
+
+**Islam** “Sammy, I’ve been looking for the score of 72. The program stops on the first one, but I can see another one further down. How do I get both?”
+
+**Sammy** “Let’s look at what we did in the last program. As soon as we found a hundred we returned from main. What happens to the rest of the loop when we return?”
+
+## 0:25–1:15 · Keep both matching positions
+
+*Show [Keep both matching positions](../../../assets/illustrations/c-workshop/score-series/record-47-trace.svg) on @image1. Stop after the first result and ask whether the search is finished.*
+
+**Islam** “It finishes there. So I’ll have to keep looking after the first match. What should I keep each time I find one?”
+
+**Sammy** “If I just gave you 72 twice, could you tell which records I’d found? Have a look at the other field.”
+
+**Islam** “The position. I’ll store one for the first match. Then I skip the 73. When I get to the other 72 I’ll store three.”
+
+## 1:15–2:20 · Finish the entire search
+
+*Show [Finish the entire search](../../../assets/illustrations/c-workshop/score-series/record-47-result.svg) on @image1. Point to the two distinct positions with the same score.*
+
+**Sammy** “Good. There’s room for three positions in the array. We’ve only put two in it. How many should we display?”
+
+**Islam** “Just the two we’ve actually stored. I can use that count to stop the second loop. What if I read the file in the other order?”
+
+**Sammy** “Let’s try it. You should see position three first this time. The same two records still match. If you want to come back to one of them later, which value would you remember?”
+
+[Follow the written steps](../../../start/computer-to-c/records/47-same-title.md) · [Previous episode](162-nothing-found.md) · [Next episode](164-remember-my-picture.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if two pictures have the same title?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if two pictures have the same title?
 
 **Episode 163** · Target 2:30 · Umicom office
@@ -108,3 +151,5 @@ Load [pick-title.png](../../../assets/illustrations/office-video/pick-title.png)
 **Sammy.** Let’s find out what we need to remember when that happens.
 
 [Work through the example](../../../start/computer-to-c/records/47-same-title.md) · [Previous episode](162-nothing-found.md) · [Next episode](164-remember-my-picture.md) · [Opening series](index.md)
+
+-->

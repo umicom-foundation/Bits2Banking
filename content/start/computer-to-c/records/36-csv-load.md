@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/records/36-csv-load.md
 
 PURPOSE:
-Read an entire CSV sheet and keep the previous one after a failed load.
+Check the header and the full set of positions before accepting a CSV file.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,134 @@ LICENCE:
 MIT
 -->
 
+# Check a complete CSV file
+
+Compare the first column in `scores.csv` and `conflict.csv`. Each score is in range. The second file contains positions 1, 2 and 1. Position 3 never appears.
+
+## 1. Read past the header
+
+The first call checks the column names. Subsequent reads validate the individual records. Each successful addition must use a position that has not already appeared in the candidate table.
+
+![Compare the position columns. 3,33              1,33](../../../assets/illustrations/c-workshop/score-series/record-36-trace.svg)
+
+## 2. Read `load-csv.c`
+
+Save these supporting files in the same folder. [bounded.h](../../../labs/native/score-series/bounded.h) and [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) and [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) and [columns.c](../../../labs/native/score-series/columns.c) · [csvfile.h](../../../labs/native/score-series/csvfile.h) and [csvfile.c](../../../labs/native/score-series/csvfile.c)
+
+Input for this exercise · [scores.csv](../../../labs/native/score-series/scores.csv) · [conflict.csv](../../../labs/native/score-series/conflict.csv)
+
+Save [load-csv.c](../../../labs/native/score-series/load-csv.c) in the [practice folder](index.md), or type the program below and use that filename.
+
+```c
+#include "csvfile.h"
+
+int main(int argc, char **argv)
+{
+    struct table t;
+    if (argc != 2) {
+        puts("Supply one CSV file name");
+        return 2;
+    }
+    int status = load_csv(argv[1], &t);
+    if (status)
+        puts(status == 1 ? "Invalid table" : "File error");
+    else
+        printf("Accepted rows: %d\n", t.count);
+    return status;
+}
+```
+
+The reader accepts one physical line per record, at most 31 data bytes per line and an exact header. It checks the end of the stream and closes the file before assigning the candidate. A header by itself cannot supply the three required records.
+
+### How `csvfile.c` works
+
+The loader checks the header once and calls the row validator for every remaining line. It assigns the table only after the stream has been closed.
+
+#### csvfile.h
+
+```c
+#ifndef SCORE_CSVFILE_H
+#define SCORE_CSVFILE_H
+
+#include "columns.h"
+
+/* Return 0 for success, 1 for invalid input, 2 for a file error. */
+int load_csv(const char *path, struct table *out);
+
+#endif
+```
+
+#### csvfile.c
+
+```c
+#include "bounded.h"
+#include "csvfile.h"
+#include <string.h>
+
+int load_csv(const char *path, struct table *out)
+{
+    FILE *in = fopen(path, "rb");
+    if (!in)
+        return 2;
+    char text[32];
+    int bad = read_line(in, text, sizeof text) != LINE_OK ||
+              strcmp(text, "position,score") != 0;
+    struct table candidate = {0};
+    enum line_state state;
+    while ((state = read_line(in, text, sizeof text)) > LINE_END) {
+        struct result row;
+        if (state != LINE_OK || !csv_result(text, &row) ||
+            !append(&candidate, row))
+            bad = 1;
+    }
+    if (ferror(in) || state == LINE_ERROR)
+        bad = 2;
+    if (fclose(in) != 0)
+        return 2;
+    if (bad)
+        return bad;
+    if (candidate.count != POSITIONS)
+        return 1;
+    *out = candidate;
+    return 0;
+}
+```
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `load-csv.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra load-csv.c bounded.c results.c columns.c csvfile.c -o load-csv.exe
+.\load-csv.exe scores.csv
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra load-csv.c bounded.c results.c columns.c csvfile.c -o load-csv
+./load-csv scores.csv
+echo $?
+```
+
+![Read the complete result. Invalid table](../../../assets/illustrations/c-workshop/score-series/record-36-result.svg)
+
+Try `conflict.csv` in place of `scores.csv`. Expect status 1. A filename that does not exist gives status 2. If a valid file is rejected, check for a byte order mark, a space in the heading or a fourth blank line.
+
+[Practice guide](../../../simple-steps/proof-an-export.md) · [File and compiler reference](../../../wiki/picture-records.md)
+
+[Previous](35-csv-reject.md) · [Episode 152](../../../videos/scripts/meet-umicom/152-file-or-row.md) · [Next](37-csv-content.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Read an entire CSV sheet and keep the previous one after a failed load.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Check the whole CSV list before displaying it
 
 A review of the first three pictures says all the lines are readable. Now someone asks you to open picture 5. Which one?
@@ -183,3 +311,5 @@ You should see `Loaded 3` and three pictures. If the compiler can’t find `find
 [Previous](35-csv-reject.md) · [Next · Can two different files describe the same photographs?](37-csv-content.md) · [Course contents](index.md)
 
 [Read the office conversation for episode 152](../../../videos/scripts/meet-umicom/152-file-or-row.md) · [Picture record reference](../../../wiki/picture-records.md)
+
+-->

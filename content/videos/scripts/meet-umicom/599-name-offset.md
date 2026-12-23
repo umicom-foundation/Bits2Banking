@@ -37,21 +37,25 @@ MIT
     if (!hit) {
 ~~~
 
-**Sammy** “If you see the entire suffix, check the precision in the last format.”
+**Sara** “Which occurrence will I get when there are two matches?”
+
+**Sammy** “Start at the beginning and stop as soon as the whole key matches. The returned pointer points into the original string at the first matching position.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change the key to l.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the bytes in the original text. Put the key underneath and mark the first complete match, if one exists.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The first l is at index 2.”
 
-**Sammy** “Here’s a question for the next step. What if the case differs?”
+*Next question on @image1 · What if the case differs?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/03-name-offset.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-search-c/03-name-offset.md) on screen.*
+
+[Work through the example](../../../start/visitor-search-c/03-name-offset.md) · [Previous episode](598-empty-search.md) · [Next episode](600-mark-name.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Is the A in sixth place or seventh?”
 
 [Work through the example](../../../start/visitor-search-c/03-name-offset.md) · [Previous episode](598-empty-search.md) · [Next episode](600-mark-name.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If you see the entire suffix, check the precision in the last format.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-search-c/03-name-offset.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What if the case differs?”
 -->

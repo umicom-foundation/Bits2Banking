@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/partial-names/00-files.md
 
 PURPOSE:
-Set up the practice folder and supply all photograph data and support code used here.
+Prepare a compiler, one source listing and the files for the search exercises.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,141 @@ LICENCE:
 MIT
 -->
 
+# Prepare the C files for partial name searches
+
+The first twelve programs need a C compiler and a plain text editor. Later examples also use the text of the three-number average program. You can save the files as you come to them.
+
+## 1. Open a terminal
+
+On Windows press the Windows key, type PowerShell and open PowerShell 7. The older screenshot highlights Windows PowerShell, a separate version. On Linux open a terminal running Bash. Start in a folder where you can create files.
+
+![Find PowerShell using Windows Search](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg)
+
+Type `gcc --version` and press Enter. Look for the compiler version on the first line. If you see a message saying GCC is not recognised, [check the compiler location in PowerShell](../../first-workspace/02-find-gcc.md). On Linux check that the GCC package is installed. Use the same terminal for the next step.
+
+## 2. Make a folder
+
+If a folder with this name exists, choose another name and change it in both commands.
+
+**PowerShell on Windows**
+
+```powershell
+New-Item -ItemType Directory -Name c-fragments
+Set-Location -LiteralPath c-fragments
+```
+
+**Bash on Linux**
+
+```bash
+mkdir c-fragments
+cd c-fragments
+```
+
+## 3. Save and run the first example
+
+1. Open a blank document in your editor. The screenshots come from the average exercise. For this lesson use the filename `prefix-pair.c`.
+2. Open [Compare the first two letters of a name](01-remember-east.md). Copy the C program from the include line to the last closing brace, or save the linked file below.
+3. Choose **Save As** and select the folder you created. If your editor offers a file type, choose **All files**. Confirm that the name ends in `.c` without an extra `.txt`.
+
+![An empty C document in Visual Studio Code](../../../assets/screenshots/c-average-empty-editor.png)
+
+Main program · [prefix-pair.c](../../../labs/native/score-series/prefix-pair.c)
+
+Use the Open command to check the file. Keep the editor open beside the terminal.
+
+![Use the Open command in the editor](../../../assets/screenshots/c-average-open-command.png)
+
+Run the first command in the terminal you chose. If the compiler reports an error, check the first line it mentions and try again. When compilation succeeds, use the next command to run the program. The last command prints its exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra prefix-pair.c -o prefix-pair.exe
+.\prefix-pair.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra prefix-pair.c -o prefix-pair
+./prefix-pair
+echo $?
+```
+
+```text
+Whole name: 0
+First two: 1
+```
+
+The exit status should be zero. Here zero means the whole names differ and one means the first two letters agree. If you see the wrong program, check the filename after `-o` in your compiler command.
+
+## 4. Read the original program
+
+Save [average-before.txt](../../../labs/native/score-series/average-before.txt) for lessons that ask for the original source. Leave line 2 empty. These exercises read it as text. Use the [numbered version](../lookup/28-printed-index.md) to check your copy.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    float a, b, c, d, average;
+    printf("Enter three numbers: ");
+    if (scanf("%f %f %f", &a, &b, &c) != 3)
+        return 1;
+    d = a + b + c;
+    average = d / 3.0;
+    printf("The average is %f\n", average);
+    return 0;
+}
+```
+
+Find both calls to `printf`. The first displays a prompt on line 6. The second prints the result on line 11. The assignments on lines 9 and 10 add the inputs and divide their sum by three.
+
+## 5. Add supporting files
+
+From lesson 15 onwards, save the linked support files beside your main program. A header ending in `.h` declares the functions and types. Its partner ending in `.c` contains the function definitions. Use the compiler command for your lesson. Compiling every C file at once would include several different main functions.
+
+If you see a missing header diagnostic, check the folder and spelling. For an undefined reference check the supporting C filenames in the compiler command. The [file and compiler reference](../../../wiki/partial-names.md) lists all forty commands.
+
+## 6. Prepare the saved lists
+
+For lesson 16 save [input-names.txt](../../../labs/native/score-series/input-names.txt) and for lesson 32 save [wrong-listing.txt](../../../labs/native/score-series/wrong-listing.txt). The second file deliberately names a different source. Read both headers before you start.
+
+For lessons 39 and 40, save these two files as plain text in UTF-8 without a byte order mark. A final line ending is fine. Keep each entry on its own line.
+
+### search-terms.txt
+
+[search-terms.txt](../../../labs/native/score-series/search-terms.txt) · four search requests
+
+```text
+put
+IN
+av
+in put
+```
+
+### statement-names.txt
+
+[statement-names.txt](../../../labs/native/score-series/statement-names.txt) · names for four statements
+
+```text
+average-before.txt
+prompt=6
+input=7
+average=10
+output=11
+```
+
+[Previous](index.md) · [Next](01-remember-east.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up the practice folder and supply all photograph data and support code used here.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Set up the partial name search examples
 
 If you have the course files, copy the contents of `labs/native/picture-records` into a new practice folder. In the recording kit these files are in `source`. Keep the originals separate so you can repeat an exercise. If you are typing along, the first program needs just one file. The remaining listings below are here for later.
@@ -1599,3 +1734,5 @@ void desk_command(const struct Album *book, struct Shelf *s,
 ```
 
 [Open the first program](01-remember-east.md)
+
+-->

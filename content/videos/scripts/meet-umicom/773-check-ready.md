@@ -37,21 +37,25 @@ static int mean(const int a[], size_t n, double *out)
 {
 ~~~
 
-**Sammy** “The return value tells us whether an average exists. The pointer gives the function a place to store it.”
+**Islam** “Which answer should the caller read first?”
+
+**Sammy** “Check the integer status first. On success, the function has written the mean through the pointer. On failure, a number left in that location may belong to a previous call.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Find both outputs and mark their types.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the function status beside the output value for each call. Keep the previous value visible when the empty input is rejected.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The status is an int. The average is a double.”
 
-**Sammy** “Here’s a question for the next step. What does an empty input mean?”
+*Next question on @image1 · What does an empty input mean?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-tests-c/01-check-ready.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-tests-c/01-check-ready.md) on screen.*
+
+[Work through the example](../../../start/visitor-tests-c/01-check-ready.md) · [Previous episode](772-window-proof.md) · [Next episode](774-check-failure.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Can we check the rule without opening the windo
 
 [Work through the example](../../../start/visitor-tests-c/01-check-ready.md) · [Previous episode](772-window-proof.md) · [Next episode](774-check-failure.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The return value tells us whether an average exists. The pointer gives the function a place to store it.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-tests-c/01-check-ready.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does an empty input mean?”
 -->

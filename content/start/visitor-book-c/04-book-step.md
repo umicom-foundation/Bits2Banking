@@ -28,11 +28,15 @@ The break ends the loop and the next statement calls fclose. The result is check
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_array/step-4.svg)
 
+**Why is the close on the left of the condition?**
+
+The left side is evaluated first. Even if an earlier write failed, the close is still attempted. Either a bad close or a recorded write failure ends this path.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `if (fclose(out) != 0 || !ok) return 1;` in `save_array.c`.
-3. Predict the result of this experiment. Follow the branch taken if fprintf returns a negative number.
+3. Follow the branch taken if fprintf returns a negative number.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -127,4 +131,8 @@ Put the marker back just above 42. Imagine the second order number also said 41.
 
 [Previous](03-book-heading.md) · [Next](05-book-load.md) · [Course contents](index.md) · [Office conversation 856](../../videos/scripts/meet-umicom/856-book-step.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Follow the branch taken if fprintf returns a negative number.
 -->

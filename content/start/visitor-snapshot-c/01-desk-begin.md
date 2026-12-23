@@ -106,6 +106,10 @@ argc = 1
 
 The one entry is the program name. If your program prints a line after the last argument, check that you wrote `i < argc`. A test using `<=` would let the loop read the null pointer as a string.
 
+**Which entry disappears if I leave out all three scores?**
+
+The entries at positions 1, 2 and 3 disappear together. The terminal still starts the same program, so the entry at position 0 remains.
+
 [Previous](00-practice.md) · [Contents](index.md) · [Video script 869](../../videos/scripts/meet-umicom/869-desk-begin.md) · [Next · How do I pass a filename that contains a space?](02-desk-show.md)
 
 <!-- The original description is retained with the earlier lesson below.

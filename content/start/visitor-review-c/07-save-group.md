@@ -29,11 +29,15 @@ The label takes a copy of the string. The local array only needs to exist while 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_range/step-7.svg)
 
+**Does the label keep a pointer into this local array?**
+
+The label setter copies the text. Once the callback finishes, the local array is no longer available, but the label has its own text to display.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `gtk_label_set_text(GTK_LABEL(data), text);` in `score_range.c`.
-3. Predict the result of this experiment. Select 100. Try to increase it once more. Check the label after the pointer leaves the control.
+3. Select 100. Try to increase it once more. Check the label after the pointer leaves the control.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -198,4 +202,8 @@ Compare line 12 of `review.txt` with line 12 of `pages.txt`. The new file should
 
 [Previous](06-reset-group.md) · [Next](08-check-group.md) · [Course contents](index.md) · [Office conversation 691](../../videos/scripts/meet-umicom/691-save-group.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Select 100. Try to increase it once more. Check the label after the pointer leaves the control.
 -->

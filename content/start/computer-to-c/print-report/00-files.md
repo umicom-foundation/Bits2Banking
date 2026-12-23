@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/print-report/00-files.md
 
 PURPOSE:
-Set up the practice folder and supply the practice times and support code used here.
+Prepare the compiler, first program and input files for the chapter.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,136 @@ LICENCE:
 MIT
 -->
 
+# Prepare the time report exercises
+
+The [previous examples](../two-cameras/index.md) printed the day and the time. Here you will save those values in a new file, open it again and compare every line with the expected result.
+
+## 1. Open a terminal
+
+On Windows press the Windows key, type PowerShell and open PowerShell 7. The older screenshot highlights Windows PowerShell, a separate version. On Linux open a terminal running Bash. Start in a folder where you can create files.
+
+![Find PowerShell using Windows Search](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg)
+
+Type `gcc --version` and press Enter. Look for the compiler version on the first line. If you see a message saying GCC is not recognised, [check the compiler location in PowerShell](../../first-workspace/02-find-gcc.md). On Linux check that the GCC package is installed. Use the same terminal for the next step.
+
+## 2. Make a folder
+
+If a folder with this name exists, choose another name and change it in both commands.
+
+**PowerShell on Windows**
+
+```powershell
+New-Item -ItemType Directory -Name c-time-files
+Set-Location -LiteralPath c-time-files
+```
+
+**Bash on Linux**
+
+```bash
+mkdir c-time-files
+cd c-time-files
+```
+
+## 3. Save and run the first example
+
+1. Open a blank document in your editor. The screenshots come from the average exercise. For this lesson use the filename `utc-layout.c`.
+2. Open [Design one line of a UTC report](01-proof-line.md). Copy the C program from the include line to the last closing brace, or save the linked file below.
+3. Choose **Save As** and select the folder you created. If your editor offers a file type, choose **All files**. Confirm that the name ends in `.c` without an extra `.txt`.
+
+![An empty C document in Visual Studio Code](../../../assets/screenshots/c-average-empty-editor.png)
+
+Main program · [utc-layout.c](../../../labs/native/score-series/utc-layout.c)
+
+Use the Open command to check the file. Keep the editor open beside the terminal.
+
+![Use the Open command in the editor](../../../assets/screenshots/c-average-open-command.png)
+
+Run the first command in the terminal you chose. If the compiler reports an error, check the first line it mentions and try again. When compilation succeeds, use the next command to run the program. The last command prints its exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra utc-layout.c -o utc-layout.exe
+.\utc-layout.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra utc-layout.c -o utc-layout
+./utc-layout
+echo $?
+```
+
+```text
++0 22:50 UTC
++1 00:39 UTC
+```
+
+The last command should print zero. This is the exit status. It appears after the lines printed by the program. If the output is different, check the program name after `-o` and the name you typed to run it.
+
+## 4. Read the example
+
+Each line has a signed day change, a clock reading and the letters UTC. Use a practice folder and a C library that supports exclusive file creation. Choose a new output name for each successful save. If writing fails, keep any partial file separate and try a fresh name.
+
+## 5. Add supporting files
+
+Save each linked file beside your main program. A header ending in `.h` declares functions and types. Its partner ending in `.c` contains the function definitions. Use the compiler command for your lesson. Compiling every C file at once would include several different main functions.
+
+If you see a missing header diagnostic, check the folder and spelling. For an undefined reference check the supporting C filenames in the compiler command. The [file and compiler reference](../../../wiki/print-report.md) lists each command.
+
+## 6. Save the input files
+
+Save each file for your lesson as plain text in UTF-8 without a byte order mark. Keep each entry on its own line. Several files contain a deliberate error so you can check what the program reports. Leave those entries as shown.
+
+### utc-single.txt
+
+[utc-single.txt](../../../labs/native/score-series/utc-single.txt) · one line of output
+
+```text
++0 22:50 UTC
+```
+
+### utc-input.txt
+
+[utc-input.txt](../../../labs/native/score-series/utc-input.txt) · three local readings
+
+```text
+18:50-04:00
+16:39-08:00
+22:50+00:00
+```
+
+### utc-invalid.txt
+
+[utc-invalid.txt](../../../labs/native/score-series/utc-invalid.txt) · invalid offset in row two
+
+```text
+18:50-04:00
+16:39-08:60
+22:50+00:00
+```
+
+### utc-expected.txt
+
+[utc-expected.txt](../../../labs/native/score-series/utc-expected.txt) · expected UTC report
+
+```text
++0 22:50 UTC
++1 00:39 UTC
++0 22:50 UTC
+```
+
+[Previous](index.md) · [Next](01-proof-line.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up the practice folder and supply the practice times and support code used here.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Set up a folder for the print reports
 
 If you have the course files, copy the contents of `labs/native/picture-records` into a new practice folder. In the recording kit these files are in `source`. Keep the originals separate so you can repeat an exercise. If you are typing along, the first program needs just one file. The remaining listings below are here for later.
@@ -448,3 +578,5 @@ int place_print(struct PrintTray *tray, struct PrintRow item)
 ```
 
 [Open the first program](01-proof-line.md)
+
+-->

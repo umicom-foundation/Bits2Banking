@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/396-split-a-copy.md
 
 PURPOSE:
-Stage the office conversation “Can I type both words on one line?”
+Demonstrate the lesson with split-request.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What happens if I press the space bar three times?
+
+**Episode 396** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Locate the next word
+
+*Adam and Sammy look at `split-request.c` on the office monitor.*
+
+**Adam** “I've typed numbers and three with extra spaces between them. I want to keep exactly what I typed. Can we separate the words without changing the text?”
+
+**Sammy** “Write numbers followed by three spaces and then three. Number the positions from zero. Mark where the first word ends and where the second begins. How far apart are those marks?”
+
+## 0:25–1:15 · Count the separators
+
+*Show [Count the separators](../../../assets/illustrations/c-workshop/score-series/prompt-words-04-trace.svg) on @image1. Mark positions seven and ten on the input.*
+
+**Adam** “The first space is at seven. The letter t is at ten. If I skipped only one space I'd land on another space.”
+
+**Sammy** “strcspn counts bytes up to the first space or tab. Starting there, strspn counts consecutive separators. Adding those two distances gives the start of the remaining text. Neither operation writes to the original array.”
+
+**Adam** “How did the first print stop after numbers when there's no ending zero after the s?”
+
+## 1:15–2:20 · Check the original spacing
+
+*Show [Check the original spacing](../../../assets/illustrations/c-workshop/score-series/prompt-words-04-result.svg) on @image1. Hold on the three spaces in the last line.*
+
+**Sammy** “The precision in the print format supplies a limit of seven bytes. The pointer for the next print starts at the t. Compare both readings with the last line.”
+
+**Adam** “All three spaces are still there. We changed how much we printed and where we started reading.”
+
+**Sammy** “Change the three spaces to one tab by typing a backslash and a lowercase t inside the quotation marks. The two displayed words should stay the same. Add a third word to see why the program calls the second part the rest.”
+
+[Follow the written steps](../../../start/computer-to-c/two-words/04-split-a-copy.md) · [Previous episode](395-one-label.md) · [Next episode](397-two-different-words.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I type both words on one line?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I type both words on one line?
 
 **Episode 396** · Target 2:08 · Umicom office
@@ -92,3 +135,5 @@ Load [pair-split-a-copy-result.png](../../../assets/illustrations/office-video/p
 **Sammy.** Exactly. We have to check we found a space before we try to write anything there.
 
 [Work through the example](../../../start/computer-to-c/two-words/04-split-a-copy.md) · [Previous episode](395-one-label.md) · [Next episode](397-two-different-words.md) · [Opening series](index.md)
+
+-->

@@ -37,21 +37,25 @@ MIT
         puts("Expected a decimal integer");
 ~~~
 
-**Sammy** “If the program asks for one index, enter it on the command line after the executable name.”
+**Sara** “Which part tells me that the digit zero really was read?”
+
+**Sammy** “Compare the starting address with the position returned through the end pointer. A valid zero consumes a digit. When no digits are converted the two positions coincide.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Compare the arguments 0 and x.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the exact command line visible. Trace the argument through conversion and bounds checks before highlighting any array element.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Zero selects 72. The letter leads to the decimal integer message.”
 
-**Sammy** “Here’s a question for the next step. What if a number has extra text?”
+*Next question on @image1 · What if a number has extra text?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/03-count-reply.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-confirm-c/03-count-reply.md) on screen.*
+
+[Work through the example](../../../start/visitor-confirm-c/03-count-reply.md) · [Previous episode](750-key-reply.md) · [Next episode](752-phone-note.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Why ask me twice when I typed five?”
 
 [Work through the example](../../../start/visitor-confirm-c/03-count-reply.md) · [Previous episode](750-key-reply.md) · [Next episode](752-phone-note.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the program asks for one index, enter it on the command line after the executable name.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-confirm-c/03-count-reply.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What if a number has extra text?”
 -->

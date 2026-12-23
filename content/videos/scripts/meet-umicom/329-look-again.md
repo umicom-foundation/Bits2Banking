@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/329-look-again.md
 
 PURPOSE:
-Stage the office conversation “Why did the same position open another photograph?”
+Show how to look up the name again after a removal with relocate-label.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can an index still be valid and point to the wrong statement?
+
+**Episode 329** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Compare the old and new positions
+
+*Adam and Sammy look at `relocate-label.c` on the office monitor.*
+
+**Adam** “Sammy, I checked the index before I used it. It's inside the array and the program still showed me the wrong name. Have a look at this.”
+
+**Sammy** “Let's go back to just before the change. You wanted average. Where did you find it in that first row of entries?”
+
+## 0:25–1:15 · Read the same index twice
+
+*Show [Read the same index twice](../../../assets/illustrations/c-workshop/score-series/named-17-trace.svg) on @image1. Keep a finger over index 1 while the names move.*
+
+**Adam** “At index one. Then I removed sum from the beginning. I checked again and one is still less than the number of entries I've got left.”
+
+**Sammy** “Leave your finger on index one while I move the remaining entries across. Which word have you got your finger on now?”
+
+**Adam** “Output. Average is over at zero. So checking that I'm inside the array only tells me I can read that place. It doesn't tell me what's there.”
+
+## 1:15–2:20 · Check the second lookup
+
+*Show [Check the second lookup](../../../assets/illustrations/c-workshop/score-series/named-17-result.svg) on @image1. Read the new index and source line separately.*
+
+**Sammy** “Exactly. Let's print the old index with the name we find there. Then ask for average again. Read the second line of output.”
+
+**Adam** “New index zero, average, line ten. So my source line hasn't moved at all, even though my entry moved inside the table.”
+
+**Sammy** “Try a different removal. Start with the same three names and remove the last one. Find average again. Can you explain why the old position happens to work that time, even though it let you down the first time?”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/17-look-again.md) · [Previous episode](328-close-the-gap.md) · [Next episode](330-undo-one-edit.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did the same position open another photograph?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did the same position open another photograph?
 
 **Episode 329** · Target 2:12 · Umicom office
@@ -88,3 +131,5 @@ Load [names-look-again-result.png](../../../assets/illustrations/office-video/na
 **Adam.** Tell me you couldn’t find it. I don’t want a picture of a different entrance.
 
 [Work through the example](../../../start/computer-to-c/named-marks/17-look-again.md) · [Previous episode](328-close-the-gap.md) · [Next episode](330-undo-one-edit.md) · [Opening series](index.md)
+
+-->

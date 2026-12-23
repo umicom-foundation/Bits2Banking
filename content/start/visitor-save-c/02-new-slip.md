@@ -29,11 +29,15 @@ Exclusive creation fails if the name exists.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/write_table/step-2.svg)
 
+**What difference does the x make in the mode string?**
+
+It requests exclusive creation. If a file by that name already exists, opening it this way fails. Use an empty practice folder for another successful run and keep your first result.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `FILE *f = fopen("table.txt", "wx");` in `write_table.c`.
-3. Predict the result of this experiment. Try a second run in the same folder.
+3. Try a second run in the same folder.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -121,4 +125,8 @@ Read the file from the terminal with `Get-Content -LiteralPath .\single.txt` in 
 
 [Previous](01-two-lines.md) · [Next](03-reopen-slip.md) · [Course contents](index.md) · [Office conversation 678](../../videos/scripts/meet-umicom/678-new-slip.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Try a second run in the same folder.
 -->

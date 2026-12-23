@@ -37,21 +37,25 @@ MIT
         *end = '\0';
 ~~~
 
-**Sammy** “A nonzero exit can mean a line failed the newline check.”
+**Sara** “Could the last word still be in the buffer?”
+
+**Sammy** “Yes. A read can succeed with text just before the end of the file. The separate search for a newline enforces the rule we chose for this exercise. C itself permits a shorter final read.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Remove the newline after BYE! only.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the temporary stream above the text array. Mark the current stream position and the terminator in the array separately.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The first line prints. The second stops the loop with failure.”
 
-**Sammy** “Here’s a question for the next step. Why measure after trimming?”
+*Next question on @image1 · Why measure after trimming?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/06-choose-list.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-files-c/06-choose-list.md) on screen.*
+
+[Work through the example](../../../start/visitor-files-c/06-choose-list.md) · [Previous episode](585-locate-answer.md) · [Next episode](587-keep-list.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Why does a space in the filename make a differe
 
 [Work through the example](../../../start/visitor-files-c/06-choose-list.md) · [Previous episode](585-locate-answer.md) · [Next episode](587-keep-list.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A nonzero exit can mean a line failed the newline check.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-files-c/06-choose-list.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why measure after trimming?”
 -->

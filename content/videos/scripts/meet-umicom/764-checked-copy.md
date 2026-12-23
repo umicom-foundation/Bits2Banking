@@ -37,13 +37,15 @@ MIT
     if (putchar('\n') == EOF || fflush(stdout) != 0) ok = 0;
 ~~~
 
-**Sammy** “The three visible characters are H, I and ! in both rows.”
+**Adam** “If the first close reports a problem, what happens to the second?”
+
+**Sammy** “Each close has its own statement, so both are attempted. Follow the newline after them. It goes to standard output, separate from the contents of the temporary streams.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Find the final newline and mark which stream receives it.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate source and destination columns. Mark the position of each stream before and after each copy.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “A blank display for the original input can mean the destination was still positioned at its end.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/08-checked-copy.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-write-c/08-checked-copy.md) on screen.*
+
+[Work through the example](../../../start/visitor-write-c/08-checked-copy.md) · [Previous episode](763-copy-of-draft.md) · [Next episode](765-review-labels.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,12 @@ Stage the office conversation “Did we check the file we just wrote?”
 
 [Next episode · What do four and five mean?](765-review-labels.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The three visible characters are H, I and ! in both rows.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/08-checked-copy.md) on screen.*
 -->

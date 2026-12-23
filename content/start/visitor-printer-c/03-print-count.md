@@ -29,11 +29,15 @@ static void visit(const int a[], size_t n, Printer print)
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/visit_scores/step-3.svg)
 
+**Would adding parentheses make the first call clearer?**
+
+Parentheses would ask C to call the function there. We want to supply the function itself so the loop can call it later with the current position and score.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `static void visit(const int a[], size_t n, Printer print)` in `visit_scores.c`.
-3. Predict the result of this experiment. Trace the first call from main into visit. Identify which function print designates.
+3. Trace the first call from main into visit. Identify which function print designates.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ In a copy put a second `record(&desk, 3);` just under the first. Keep both predi
 
 [Previous](02-print-select.md) · [Next](04-print-callback.md) · [Course contents](index.md) · [Office conversation 831](../../videos/scripts/meet-umicom/831-print-count.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the first call from main into visit. Identify which function print designates.
 -->

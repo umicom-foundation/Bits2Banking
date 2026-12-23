@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/129-no-final-enter.md
 
 PURPOSE:
-Stage the office conversation “Have we lost the last picture?”
+Show how to count a final line without a newline with last-line.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can a file end just after the last digit?
+
+**Episode 129** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Track unfinished text
+
+*Sara and Sammy look at `last-line.c` on the office monitor.*
+
+**Sara** “Sammy, when I put the cursor after the last 33 and press Enter, have I added another score?”
+
+**Sammy** “Let’s find out. I’ve saved one copy that ends just after the second three and another that ends with a newline. Before we run anything, how many records can you see in each?”
+
+## 0:25–1:15 · Read the last three bytes
+
+*Show [Read the last three bytes](../../../assets/illustrations/c-workshop/score-series/record-09-trace.svg) on @image1. Follow the last digit before looking for a line feed.*
+
+**Sara** “Three in both. But if I just count the newlines in the first copy, I only get two.”
+
+**Sammy** “That’s the bit I want to show you. Watch the little number we’ve called waiting. As soon as we read something after the second newline, we set it to one. Now follow it all the way to the end of the first copy.”
+
+**Sara** “It’s still one. So we add that to the two line breaks and we get three. What happens when we put the last newline back?”
+
+## 1:15–2:20 · Add the pending line
+
+*Show [Add the pending line](../../../assets/illustrations/c-workshop/score-series/record-09-result.svg) on @image1. Point to the two different additions that both give three.*
+
+**Sammy** “We count that break, and we clear waiting. There’s nothing else to count when the file ends. Read the two results side by side.”
+
+**Sara** “Three plus zero and two plus one. I see. What if I just added one every time I reached the end?”
+
+**Sammy** “Try your rule on an empty file. You’d be reporting a line before we’d read a single character. That’s a useful check whenever you’re deciding where to stop.”
+
+[Follow the written steps](../../../start/computer-to-c/records/09-ending.md) · [Previous episode](128-extra-picture.md) · [Next episode](130-hidden-zero.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Have we lost the last picture?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Have we lost the last picture?
 
 **Episode 129** · Target 2:25 · Umicom office
@@ -94,3 +137,5 @@ Load [row-empty.png](../../../assets/illustrations/office-video/row-empty.png) a
 **Sammy.** Good. That’s why we count the lines before we decide whether they make sense. We can point you back to the right one if something’s missing.
 
 [Work through the example](../../../start/computer-to-c/records/09-ending.md) · [Previous episode](128-extra-picture.md) · [Next episode](130-hidden-zero.md) · [Opening series](index.md)
+
+-->

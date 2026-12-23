@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “Returning immediately on equality can stop at the second copy.”
+**Sara** “How can we set the upper bound there without losing a possible answer?”
+
+**Sammy** “That bound itself remains a possible final position. We still have to inspect earlier elements to see if any of them also meet the condition.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the first assignment to hi.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep both equal entries visible. After each probe move one boundary and distinguish the final position from the test for equality.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The new upper bound is 2.”
 
-**Sammy** “Here’s a question for the next step. How far left do we go?”
+*Next question on @image1 · How far left do we go?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/03-scan-prefix.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-prefix-c/03-scan-prefix.md) on screen.*
+
+[Work through the example](../../../start/visitor-prefix-c/03-scan-prefix.md) · [Previous episode](646-prefix-width.md) · [Next episode](648-first-prefix.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Why did the first two names give us nothing?”
 
 [Work through the example](../../../start/visitor-prefix-c/03-scan-prefix.md) · [Previous episode](646-prefix-width.md) · [Next episode](648-first-prefix.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Returning immediately on equality can stop at the second copy.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/03-scan-prefix.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How far left do we go?”
 -->

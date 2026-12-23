@@ -29,11 +29,15 @@ The loop visits the sorted rows. The saved index still identifies a position in 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/rank_scores/step-8.svg)
 
+**Can I put each value back without sorting a second time?**
+
+Use the saved index as the destination in a separate array. Each original position occurs once in this example. Check all three destinations before reading back the sequence.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("%d came from %d\n", rows[i].score, rows[i].index);` in `rank_scores.c`.
-3. Predict the result of this experiment. Place each printed score in an empty three-cell array using the printed index. Use the original data.
+3. Place each printed score in an empty three-cell array using the printed index. Use the original data.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -156,4 +160,8 @@ Take a blank page. Write the reference on the first line, Dana on the second and
 
 [Read a request from a text file](../visitor-register-c/01-read-slip.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Place each printed score in an empty three-cell array using the printed index. Use the original data.
 -->

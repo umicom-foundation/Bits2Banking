@@ -37,21 +37,25 @@ MIT
     b[1] = '!';
 ~~~
 
-**Sammy** “After the edit, the first characters are still equal. The entire strings differ.”
+**Adam** “What if the first characters are already different?”
+
+**Sammy** “That pair settles the comparison. The function needn’t find the length of either string first. If all the earlier characters match, the terminating zeros let it recognise the end.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Compare HI! with BYE! from the left.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw separate arrays including the zero bytes. Mark the first differing position before revealing the comparison result.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “H and B already differ. The nonzero result makes Different true.”
 
-**Sammy** “Here’s a question for the next step. Which character is overwritten?”
+*Next question on @image1 · Which character is overwritten?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/05-field-empty.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-fields-c/05-field-empty.md) on screen.*
+
+[Work through the example](../../../start/visitor-fields-c/05-field-empty.md) · [Previous episode](816-field-format.md) · [Next episode](818-field-range.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Did they enter zero or leave it blank?”
 
 [Work through the example](../../../start/visitor-fields-c/05-field-empty.md) · [Previous episode](816-field-format.md) · [Next episode](818-field-range.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “After the edit, the first characters are still equal. The entire strings differ.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-fields-c/05-field-empty.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which character is overwritten?”
 -->

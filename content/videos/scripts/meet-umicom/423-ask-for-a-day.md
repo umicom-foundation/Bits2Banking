@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/423-ask-for-a-day.md
 
 PURPOSE:
-Stage the office conversation “Can I try the date again without starting over?”
+Demonstrate the lesson with enter-calendar-day.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What if I type one extra character?
+
+**Episode 423** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Count the available bytes
+
+*Islam and Sammy look at `enter-calendar-day.c` on the office monitor.*
+
+**Islam** “I can type a date at the keyboard now. If I put an extra character at the end, will the program quietly use the first ten?”
+
+**Sammy** “Count the characters in 2024-02-29. Add one place for the terminating zero. Look at the size of text in the program. Where is the Enter key handled when the array already holds ten characters?”
+
+## 0:25–1:15 · Allow for the terminator
+
+*Show [Allow for the terminator](../../../assets/illustrations/c-workshop/score-series/calendar-23-trace.svg) on @image1. Count the ten typed characters and reserve the last byte.*
+
+**Islam** “I can see the space for the terminating zero. I thought I'd need another place for the newline, as I would with some other input functions.”
+
+**Sammy** “The earlier read_line function consumes the line ending separately. If another ordinary byte arrives after the ten characters, it rejects the line. The date parser runs only after a complete line has been accepted.”
+
+**Islam** “How can I tell whether the reader stopped because the line was too long or because the date was impossible?”
+
+## 1:15–2:20 · Read the converted fields
+
+*Show [Read the converted fields](../../../assets/illustrations/c-workshop/score-series/calendar-23-result.svg) on @image1. Compare 02 on input with the integer 2 on output.*
+
+**Sammy** “The displayed message is the same in this small example. Follow the two tests inside the condition. Which function gets a chance to run when the reader has already rejected the input?”
+
+**Islam** “The date parser is skipped. I'd inspect the reader's status first if I needed a more specific message.”
+
+**Sammy** “Run the program again with 2024-02-29x. You should see Check date and an exit status of one. Try 2024-02-30 as well. This one fits in the array but fails the calendar check.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/23-ask-for-a-day.md) · [Previous episode](422-date-order-copy.md) · [Next episode](424-visit-viewer.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I try the date again without starting over?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I try the date again without starting over?
 
 **Episode 423** · Target 2:09 · Umicom office
@@ -90,3 +133,5 @@ Load [date-ask-for-a-day-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Yes. Bring the printed guide with you.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/23-ask-for-a-day.md) · [Previous episode](422-date-order-copy.md) · [Next episode](424-visit-viewer.md) · [Opening series](index.md)
+
+-->

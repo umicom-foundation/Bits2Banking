@@ -29,11 +29,15 @@ The pointer refers to existing storage. The next click sees the previous index.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/step_array/step-5.svg)
 
+**How do two separate calls pick up the same position?**
+
+Both receive a pointer to the same structure. A local pointer lasts only for this call. The index it refers to remains in the structure for the next call.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `struct view *state = data;` in `step_array.c`.
-3. Predict the result of this experiment. Click twice and record the values.
+3. Click twice and record the values.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -165,4 +169,8 @@ Try `S` and then `I`. Each gives one match. Both directions should be inactive. 
 
 [Previous](04-row-on-page.md) · [Next](06-page-search.md) · [Course contents](index.md) · [Office conversation 665](../../videos/scripts/meet-umicom/665-page-question.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Click twice and record the values.
 -->

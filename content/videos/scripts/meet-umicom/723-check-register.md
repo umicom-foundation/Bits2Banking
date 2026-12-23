@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “Write 72 over 0, 73 over 1 and 33 over 2. Rearrange the columns in increasing order of the top number. Keep both numbers in each column together.”
+**Islam** “Will equal scores automatically stay in their original order?”
+
+**Sammy** “The library doesn’t promise that. When the scores are equal, compare the saved indices. Each comparison gives zero or one, so the difference supplies an explicit order for the tie.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Change 73 to 72. Evaluate the final subtraction for indices 0 and 1.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep each score beside its original index when moving the rows. Show the saved index and the current position in different columns.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Zero minus one is negative. The two 72s appear in original order.”
 
-**Sammy** “Here’s a question for the next step. Can I recover the original sequence?”
+*Next question on @image1 · Can I recover the original sequence?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/07-check-register.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-reference-c/07-check-register.md) on screen.*
+
+[Work through the example](../../../start/visitor-reference-c/07-check-register.md) · [Previous episode](722-repeated-ref.md) · [Next episode](724-ask-reference.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Does finding Dana mean the list is ready?”
 
 [Work through the example](../../../start/visitor-reference-c/07-check-register.md) · [Previous episode](722-repeated-ref.md) · [Next episode](724-ask-reference.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Write 72 over 0, 73 over 1 and 33 over 2. Rearrange the columns in increasing order of the top number. Keep both numbers in each column together.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-reference-c/07-check-register.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can I recover the original sequence?”
 -->

@@ -37,21 +37,25 @@ MIT
     return 1;
 ~~~
 
-**Sammy** “The two checks answer separate questions. An ordered result can still lose a value.”
+**Adam** “Which pair would we read if we started the loop at zero?”
+
+**Sammy** “The comparison needs the current position and the one before it. At zero there’s no previous element. Starting at one gives us the first complete pair.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Exchange 1 and 5 in the output only.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, place the input above the proposed result. Mark neighbouring pairs for the order check and occurrences for the count check.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The first comparison detects a decrease. The value counts still agree.”
 
-**Sammy** “Here’s a question for the next step. Can equal neighbours be sorted?”
+*Next question on @image1 · Can equal neighbours be sorted?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/02-proof-absent.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-verify-c/02-proof-absent.md) on screen.*
+
+[Work through the example](../../../start/visitor-verify-c/02-proof-absent.md) · [Previous episode](789-proof-size.md) · [Next episode](791-proof-spelling.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Does a missing order mean somebody cancelled it
 
 [Work through the example](../../../start/visitor-verify-c/02-proof-absent.md) · [Previous episode](789-proof-size.md) · [Next episode](791-proof-spelling.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The two checks answer separate questions. An ordered result can still lose a value.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/02-proof-absent.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can equal neighbours be sorted?”
 -->

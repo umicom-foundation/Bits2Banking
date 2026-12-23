@@ -37,21 +37,25 @@ MIT
     gtk_spin_button_set_value(GTK_SPIN_BUTTON(spin), 72);
 ~~~
 
-**Sammy** “Check that the label is connected before the initial value is set.”
+**Sara** “What happens if I change the number from the keyboard?”
+
+**Sammy** “The signal is about the value. Confirm the new value with Enter. When the control’s value changes, the same display function can run without a click on either arrow.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Click the increase control and watch the two displayed numbers together.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the number control and the result label visible together. Point to the signal connection before changing the control.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The number in the spin button and the number in the label advance together.”
 
-**Sammy** “Here’s a question for the next step. Who supplies the first score?”
+*Next question on @image1 · Who supplies the first score?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/03-limit-buttons.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-review-c/03-limit-buttons.md) on screen.*
+
+[Work through the example](../../../start/visitor-review-c/03-limit-buttons.md) · [Previous episode](686-copy-delta.md) · [Next episode](688-quantity-note.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “How can I see which way I can go?”
 
 [Work through the example](../../../start/visitor-review-c/03-limit-buttons.md) · [Previous episode](686-copy-delta.md) · [Next episode](688-quantity-note.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Check that the label is connected before the initial value is set.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/03-limit-buttons.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Who supplies the first score?”
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/two-words/00-files.md
 
 PURPOSE:
-Set up the practice folder and supply all photograph data and support code used here.
+Prepare the compiler, first program and input files for the chapter.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,113 @@ LICENCE:
 MIT
 -->
 
+# Prepare the files for a two-word search
+
+Start by comparing the words in a print statement. The final exercise reads the original program as text.
+
+## 1. Open a terminal
+
+On Windows press the Windows key, type PowerShell and open PowerShell 7. The older screenshot highlights Windows PowerShell, a separate version. On Linux open a terminal running Bash. Start in a folder where you can create files.
+
+![Find PowerShell using Windows Search](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg)
+
+Type `gcc --version` and press Enter. Look for the compiler version on the first line. If you see a message saying GCC is not recognised, [check the compiler location in PowerShell](../../first-workspace/02-find-gcc.md). On Linux check that the GCC package is installed. Use the same terminal for the next step.
+
+## 2. Make a folder
+
+If a folder with this name exists, choose another name and change it in both commands.
+
+**PowerShell on Windows**
+
+```powershell
+New-Item -ItemType Directory -Name c-messages
+Set-Location -LiteralPath c-messages
+```
+
+**Bash on Linux**
+
+```bash
+mkdir c-messages
+cd c-messages
+```
+
+## 3. Save and run the first example
+
+1. Open a blank document in your editor. The screenshots come from the average exercise. For this lesson use the filename `message-order.c`.
+2. Open [Compare a phrase with two separate words](01-word-order.md). Copy the C program from the include line to the last closing brace, or save the linked file below.
+3. Choose **Save As** and select the folder you created. If your editor offers a file type, choose **All files**. Confirm that the name ends in `.c` without an extra `.txt`.
+
+![An empty C document in Visual Studio Code](../../../assets/screenshots/c-average-empty-editor.png)
+
+Main program · [message-order.c](../../../labs/native/score-series/message-order.c)
+
+Use the Open command to check the file. Keep the editor open beside the terminal.
+
+![Use the Open command in the editor](../../../assets/screenshots/c-average-open-command.png)
+
+Run the first command in the terminal you chose. If the compiler reports an error, check the first line it mentions and try again. When compilation succeeds, use the next command to run the program. The last command prints its exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra message-order.c -o message-order.exe
+.\message-order.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra message-order.c -o message-order
+./message-order
+echo $?
+```
+
+```text
+Forward: 1
+Reverse: 0
+Both: 1
+```
+
+The last command should print zero. This is the exit status. It appears after the three lines printed by the program. If the output is different, check the program name after `-o` and the name you typed to run it.
+
+## 4. Read the original program
+
+Save [average-before.txt](../../../labs/native/score-series/average-before.txt) for lessons that ask for the original source. Leave line 2 empty. These exercises read it as text. Use the [numbered version](../lookup/28-printed-index.md) to check your copy.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    float a, b, c, d, average;
+    printf("Enter three numbers: ");
+    if (scanf("%f %f %f", &a, &b, &c) != 3)
+        return 1;
+    d = a + b + c;
+    average = d / 3.0;
+    printf("The average is %f\n", average);
+    return 0;
+}
+```
+
+Find both calls to `printf`. The first displays a prompt on line 6. The second prints the result on line 11. The assignments on lines 9 and 10 add the inputs and divide their sum by three.
+
+## 5. Add supporting files
+
+From lesson 5 onwards some programs use several files. Save each linked file beside your main program. A header ending in `.h` declares functions and types. Its partner ending in `.c` contains the function definitions. Use the compiler command for your lesson. Compiling every C file at once would include several different main functions.
+
+If you see a missing header diagnostic, check the folder and spelling. For an undefined reference check the supporting C filenames in the compiler command. The [file and compiler reference](../../../wiki/two-words.md) lists each command.
+
+[Previous](index.md) · [Next](01-word-order.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up the practice folder and supply all photograph data and support code used here.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Set up the two-word examples
 
 If you have the course files, copy the contents of `labs/native/picture-records` into a new practice folder. In the recording kit these files are in `source`. Keep the originals separate so you can repeat an exercise. If you are typing along, the first program needs just one file. The remaining listings below are here for later.
@@ -1319,3 +1426,5 @@ const char *pick_message(enum Pick result);
 ```
 
 [Open the first program](01-word-order.md)
+
+-->

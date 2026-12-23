@@ -29,11 +29,15 @@ A search that stops at the first match can tell us whether the letter exists. To
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/occurrences/step-2.svg)
 
+**Does the search stop when it finds the first one?**
+
+Look below the comparison. The program records a position and continues scanning. Keep a separate mark for each occurrence until you reach the string terminator.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const char target = 'l';` in `occurrences.c`.
-3. Predict the result of this experiment. Change the search character from 'l' to 'o'. Underline the matching positions on paper before rebuilding.
+3. Change the search character from 'l' to 'o'. Underline the matching positions on paper before rebuilding.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -122,4 +126,8 @@ Change only `wanted` to `"Sam"` and rebuild. Expect zero matches. For a search t
 
 [Previous](01-same-name.md) · [Next](03-match-positions.md) · [Course contents](index.md) · [Office conversation 694](../../videos/scripts/meet-umicom/694-list-every-sam.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change the search character from 'l' to 'o'. Underline the matching positions on paper before rebuilding.
 -->

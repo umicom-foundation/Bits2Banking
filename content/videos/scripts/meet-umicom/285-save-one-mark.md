@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/285-save-one-mark.md
 
 PURPOSE:
-Stage the office conversation “What will be left when I close the program?”
+Show how to save a source bookmark as two lines with write-division.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What do we have to keep when the program closes?
+
+**Episode 285** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Choose the two fields
+
+*Islam and Sammy look at `write-division.c` on the office monitor.*
+
+**Islam** “Sammy, I can go straight to the division while the program's running. If I close this window and come back tomorrow, where will it get that information from?”
+
+**Sammy** “At the moment we'd lose it. Open the structure where we've kept our bookmark. If you had to write down just enough to find that statement again, what would you copy?”
+
+## 0:25–1:15 · Read the file format
+
+*Show [Read the file format](../../../assets/illustrations/c-workshop/score-series/mark-14-trace.svg) on @image1. Trace the two arrays in the structure to the two lines on disk.*
+
+**Islam** “I'd write average dot c so I know which program to look in. Then I'd copy the whole line where we divide by three. Do we need the old number?”
+
+**Sammy** “We've already seen what happens to that number after an edit. Let's write the name on the first line of a new file and the statement on the second. Check the folder first.”
+
+**Islam** “There's nothing called division dash new in here. I can see the letter w where you open the file. What's the x for?”
+
+## 1:15–2:20 · Check the new file
+
+*Show [Check the new file](../../../assets/illustrations/c-workshop/score-series/mark-14-result.svg) on @image1. Open the file after the first run and compare the indentation.*
+
+**Sammy** “It asks for a new file. If that name is already in use, opening it this way should fail. Now read the file back with the PowerShell command on screen.”
+
+**Islam** “There's the name. And there's the division. Even the gap before average is still there. Do we put that gap back when we read it?”
+
+**Sammy** “We keep the spaces as part of the text. I'll put brackets round it in the next display so you can see exactly where the text starts and finishes.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/14-save-one-mark.md) · [Previous episode](284-move-a-bookmark.md) · [Next episode](286-read-one-mark.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What will be left when I close the program?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What will be left when I close the program?
 
 **Episode 285** · Target 2:11 · Umicom office
@@ -90,3 +133,5 @@ Load [saved-save-one-mark-result.png](../../../assets/illustrations/office-video
 **Sammy.** Good. Bring it along to the meeting as well.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/14-save-one-mark.md) · [Previous episode](284-move-a-bookmark.md) · [Next episode](286-read-one-mark.md) · [Opening series](index.md)
+
+-->

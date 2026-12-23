@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/editing/00-files.md
 
 PURPOSE:
-Prepare a local practice folder with the C definitions, support modules and plain-text exercise inputs.
+Set up the single-file examples and identify the supporting files for each later exercise.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,29 +13,184 @@ LICENCE:
 MIT
 -->
 
-# Set up the caption editor
+# Set up the C editing examples
 
-Start with [the C tool setup](../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md) if you haven’t compiled C before. We use the C17 mode from the preceding lessons. Open PowerShell 7 on Windows or a Bash terminal on Ubuntu. Work in a fresh folder away from any real photographs or catalogues.
+## Episodes 165–174
 
-1. Use the commands for your system. If the folder already exists, check what is inside it before continuing. You can skip the first command on a return visit.
-2. Look for the compiler version. If the terminal cannot find the compiler, finish the setup lesson first.
-3. Keep this terminal open. The examples assume it is looking in this folder.
+Each program in this group fits in one C source file. Start with [copy-result.c](../../../labs/native/score-series/copy-result.c). If you are new to C, follow [the compiler setup](../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md) first.
 
-**PowerShell 7**
+1. Open a terminal. Choose the commands for your system. If the folder already exists, skip the first command and check the contents before saving a file.
+2. Look for the compiler version. If you have only `gcc-14`, use that name in place of `gcc` throughout the examples.
+3. Open the same folder in your editor. Save the first program as `copy-result.c`. Check that the name ends in `.c` and has no additional text extension.
+
+**PowerShell on Windows**
 
 ```powershell
-New-Item -ItemType Directory -Path "$HOME\caption-practice"
-Set-Location "$HOME\caption-practice"
+New-Item -ItemType Directory -Path "$HOME\score-edits"
+Set-Location "$HOME\score-edits"
 gcc --version
 ```
 
-**Ubuntu Bash**
+**Bash on Linux**
 
 ```bash
-mkdir -p "$HOME/caption-practice"
-cd "$HOME/caption-practice"
-gcc-14 --version
+mkdir -p "$HOME/score-edits"
+cd "$HOME/score-edits"
+gcc --version
 ```
+
+## Check your first build
+
+Run the compiler command first. If it reports an error, check the file name and the current folder before trying the second line.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra copy-result.c -o copy-result.exe
+.\copy-result.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra copy-result.c -o copy-result
+./copy-result
+echo $?
+```
+
+The first line should give 72 for position 3 and the next line should give 33 for the same position. [Compare your output with the first lesson](01-preview.md). If you get several definitions of `main`, compile just the named source file.
+
+## From episode 175
+
+The next programs share some source files. Work in a new folder called `score-files`. Open that folder in the terminal and editor. Save the main program from its lesson, then save the additional files listed in the same row. Keep the names exactly as shown.
+
+A header ending in `.h` declares the types and functions. A source file ending in `.c` contains code to compile. Use the command from the lesson. A CSV file is a table in plain text. Open it in your text editor to check each comma.
+
+## Choose how to get the files
+
+Use the links below or copy the named files from `content/labs/native/score-series` in a local copy of Bits2Banking. Use the original data files for the first run. For each experiment, save a fresh practice copy so a previous result cannot change the outcome.
+
+| Program | Additional files |
+| --- | --- |
+| [175. type-result.c](11-typing.md) | [bounded.h](../../../labs/native/score-series/bounded.h) · [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) |
+| [176. confirm-word.c](12-confirm.md) | [bounded.h](../../../labs/native/score-series/bounded.h) · [bounded.c](../../../labs/native/score-series/bounded.c) |
+| [177. review-input.c](13-desk.md) | [bounded.h](../../../labs/native/score-series/bounded.h) · [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) · [columns.c](../../../labs/native/score-series/columns.c) · [csvfile.h](../../../labs/native/score-series/csvfile.h) · [csvfile.c](../../../labs/native/score-series/csvfile.c) · [ties.csv](../../../labs/native/score-series/ties.csv) |
+| [178. read-changes.c](14-plan.md) | [bounded.h](../../../labs/native/score-series/bounded.h) · [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [amend.h](../../../labs/native/score-series/amend.h) · [amend.c](../../../labs/native/score-series/amend.c) · [changes.txt](../../../labs/native/score-series/changes.txt) · [duplicate-change.txt](../../../labs/native/score-series/duplicate-change.txt) |
+| [179. stage-changes.c](15-staging.md) | [bounded.h](../../../labs/native/score-series/bounded.h) · [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [amend.h](../../../labs/native/score-series/amend.h) · [amend.c](../../../labs/native/score-series/amend.c) |
+| [180. list-differences.c](16-difference.md) | [bounded.h](../../../labs/native/score-series/bounded.h) · [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) · [columns.c](../../../labs/native/score-series/columns.c) · [csvfile.h](../../../labs/native/score-series/csvfile.h) · [csvfile.c](../../../labs/native/score-series/csvfile.c) · [amend.h](../../../labs/native/score-series/amend.h) · [amend.c](../../../labs/native/score-series/amend.c) · [ties.csv](../../../labs/native/score-series/ties.csv) · [changes.txt](../../../labs/native/score-series/changes.txt) |
+| [181. rehearse-output.c](17-proof-copy.md) | [bounded.h](../../../labs/native/score-series/bounded.h) · [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) · [columns.c](../../../labs/native/score-series/columns.c) |
+| [182. new-score-file.c](18-new-copy.md) | [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) · [columns.c](../../../labs/native/score-series/columns.c) |
+| [183. read-saved.c](19-read-back.md) | [bounded.h](../../../labs/native/score-series/bounded.h) · [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) · [columns.c](../../../labs/native/score-series/columns.c) · [csvfile.h](../../../labs/native/score-series/csvfile.h) · [csvfile.c](../../../labs/native/score-series/csvfile.c) · [score-output.h](../../../labs/native/score-series/score-output.h) · [score-output.c](../../../labs/native/score-series/score-output.c) · [scores.csv](../../../labs/native/score-series/scores.csv) · [moved.csv](../../../labs/native/score-series/moved.csv) |
+| [184. edit-score-file.c](20-editor.md) | [bounded.h](../../../labs/native/score-series/bounded.h) · [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) · [columns.c](../../../labs/native/score-series/columns.c) · [csvfile.h](../../../labs/native/score-series/csvfile.h) · [csvfile.c](../../../labs/native/score-series/csvfile.c) · [amend.h](../../../labs/native/score-series/amend.h) · [amend.c](../../../labs/native/score-series/amend.c) · [score-output.h](../../../labs/native/score-series/score-output.h) · [score-output.c](../../../labs/native/score-series/score-output.c) · [ties.csv](../../../labs/native/score-series/ties.csv) · [changes.txt](../../../labs/native/score-series/changes.txt) |
+| [185. three-scores.c](23-three-copies.md) | [bounded.h](../../../labs/native/score-series/bounded.h) · [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) · [columns.c](../../../labs/native/score-series/columns.c) · [csvfile.h](../../../labs/native/score-series/csvfile.h) · [csvfile.c](../../../labs/native/score-series/csvfile.c) · [ties.csv](../../../labs/native/score-series/ties.csv) · [reordered.csv](../../../labs/native/score-series/reordered.csv) · [scores.csv](../../../labs/native/score-series/scores.csv) |
+| [186. already-applied.c](24-agreement.md) | [resolve-score.h](../../../labs/native/score-series/resolve-score.h) · [resolve-score.c](../../../labs/native/score-series/resolve-score.c) |
+| [187. keep-current.c](25-old-note.md) | [resolve-score.h](../../../labs/native/score-series/resolve-score.h) · [resolve-score.c](../../../labs/native/score-series/resolve-score.c) |
+| [188. missing-position.c](26-missing-id.md) | [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) |
+| [189. explain-action.c](27-verdict.md) | [resolve-score.h](../../../labs/native/score-series/resolve-score.h) · [resolve-score.c](../../../labs/native/score-series/resolve-score.c) |
+| [190. merge-scores.c](28-combine.md) | [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [resolve-score.h](../../../labs/native/score-series/resolve-score.h) · [resolve-score.c](../../../labs/native/score-series/resolve-score.c) |
+| [191. unresolved.c](29-resolution.md) | [resolve-score.h](../../../labs/native/score-series/resolve-score.h) · [resolve-score.c](../../../labs/native/score-series/resolve-score.c) |
+| [192. action-cases.c](30-review-cases.md) | [resolve-score.h](../../../labs/native/score-series/resolve-score.h) · [resolve-score.c](../../../labs/native/score-series/resolve-score.c) |
+| [193. merge-to-file.c](31-final-proof.md) | [bounded.h](../../../labs/native/score-series/bounded.h) · [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) · [columns.c](../../../labs/native/score-series/columns.c) · [csvfile.h](../../../labs/native/score-series/csvfile.h) · [csvfile.c](../../../labs/native/score-series/csvfile.c) · [resolve-score.h](../../../labs/native/score-series/resolve-score.h) · [resolve-score.c](../../../labs/native/score-series/resolve-score.c) · [score-output.h](../../../labs/native/score-series/score-output.h) · [score-output.c](../../../labs/native/score-series/score-output.c) · [ties.csv](../../../labs/native/score-series/ties.csv) · [reordered.csv](../../../labs/native/score-series/reordered.csv) · [scores.csv](../../../labs/native/score-series/scores.csv) · [competing.csv](../../../labs/native/score-series/competing.csv) |
+| [194. display-row.c](33-page-number.md) | [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) |
+| [195. exchange-rows.c](34-swap-pages.md) | [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) |
+| [196. shift-right.c](35-move-cover.md) | [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) |
+| [197. shift-left.c](36-move-back.md) | [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) |
+| [198. place-row.c](37-place-photo.md) | [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [move-result.h](../../../labs/native/score-series/move-result.h) · [move-result.c](../../../labs/native/score-series/move-result.c) |
+| [199. row-cases.c](38-page-cases.md) | [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [move-result.h](../../../labs/native/score-series/move-result.h) · [move-result.c](../../../labs/native/score-series/move-result.c) |
+| [200. save-order.c](39-visitor-proof.md) | [bounded.h](../../../labs/native/score-series/bounded.h) · [bounded.c](../../../labs/native/score-series/bounded.c) · [results.h](../../../labs/native/score-series/results.h) · [results.c](../../../labs/native/score-series/results.c) · [columns.h](../../../labs/native/score-series/columns.h) · [columns.c](../../../labs/native/score-series/columns.c) · [csvfile.h](../../../labs/native/score-series/csvfile.h) · [csvfile.c](../../../labs/native/score-series/csvfile.c) · [move-result.h](../../../labs/native/score-series/move-result.h) · [move-result.c](../../../labs/native/score-series/move-result.c) · [score-output.h](../../../labs/native/score-series/score-output.h) · [score-output.c](../../../labs/native/score-series/score-output.c) · [scores.csv](../../../labs/native/score-series/scores.csv) · [moved.csv](../../../labs/native/score-series/moved.csv) |
+
+## Prepare the requests
+
+These two files use one colon and one space between the position and its score. The second file deliberately gives two answers for the same position.
+
+[changes.txt](../../../labs/native/score-series/changes.txt)
+
+```text
+1: 72
+3: 33
+```
+
+[duplicate-change.txt](../../../labs/native/score-series/duplicate-change.txt)
+
+```text
+3: 33
+3: 73
+```
+
+## Check the competing change
+
+This input changes position 3 to 73. Compare it with the original 72 and the incoming 33 in episode 193.
+
+[competing.csv](../../../labs/native/score-series/competing.csv)
+
+```text
+position,score
+3,73
+1,72
+2,73
+```
+
+[Compiler and file reference](../../../wiki/caption-editor.md) · [Editing lessons](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Prepare a local practice folder with the C definitions, support modules and plain-text exercise inputs.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
+# Set up the C editing examples
+
+## Episodes 165–174
+
+Each program in this group fits in one C source file. Start with [copy-result.c](../../../labs/native/score-series/copy-result.c). If you are new to C, follow [the compiler setup](../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md) first.
+
+1. Open a terminal. Choose the commands for your system. If the folder already exists, skip the first command and check the contents before saving a file.
+2. Look for the compiler version. If you have only `gcc-14`, use that name in place of `gcc` throughout the examples.
+3. Open the same folder in your editor. Save the first program as `copy-result.c`. Check that the name ends in `.c` and has no additional text extension.
+
+**PowerShell on Windows**
+
+```powershell
+New-Item -ItemType Directory -Path "$HOME\score-edits"
+Set-Location "$HOME\score-edits"
+gcc --version
+```
+
+**Bash on Linux**
+
+```bash
+mkdir -p "$HOME/score-edits"
+cd "$HOME/score-edits"
+gcc --version
+```
+
+## Check your first build
+
+Run the compiler command first. If it reports an error, check the file name and the current folder before trying the second line.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra copy-result.c -o copy-result.exe
+.\copy-result.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra copy-result.c -o copy-result
+./copy-result
+echo $?
+```
+
+The first line should give 72 for position 3 and the next line should give 33 for the same position. [Compare your output with the first lesson](01-preview.md). If you get several definitions of `main`, compile just the named source file.
+
+## From episode 175
+
+The next group reads text from the keyboard and works with files. Use a separate practice folder for that group.
 
 ## Choose how to get the files
 
@@ -43,10 +198,7 @@ If you have the Bits2Banking checkout, open `labs/native/picture-records`. Copy 
 
 | Before episode | Add these files to the same folder |
 | --- | --- |
-| 165 | [`record.h`](#recordh). You can [start with two copies](01-preview.md) as soon as you have it. |
-| 168 | [`record.c`](#recordc) |
-| 170 | [`sheet.h`](#sheeth), [`edit.h`](#edith), [`edit.c`](#editc) |
-| 171 | [`sheet.c`](#sheetc), [`row.h`](#rowh), [`row.c`](#rowc), [`csv-picture.h`](#csv-pictureh), [`csv-picture.c`](#csv-picturec), [`csv-sheet.h`](#csv-sheeth), [`csv-sheet.c`](#csv-sheetc), [`exhibit.csv`](#exhibitcsv) and [`moved.csv`](#movedcsv) |
+| 175–177 | [`record.h`](#recordh) · [`record.c`](#recordc) · [`sheet.h`](#sheeth), [`edit.h`](#edith), [`edit.c`](#editc) · [`sheet.c`](#sheetc), [`row.h`](#rowh), [`row.c`](#rowc), [`csv-picture.h`](#csv-pictureh), [`csv-picture.c`](#csv-picturec), [`csv-sheet.h`](#csv-sheeth), [`csv-sheet.c`](#csv-sheetc), [`exhibit.csv`](#exhibitcsv) and [`moved.csv`](#movedcsv) |
 | 177 | [`query.h`](#queryh) and [`query.c`](#queryc) |
 | 178 | [The five text files](#notestxt) for corrections |
 | 179 | [`corrections.h`](#correctionsh) and [`corrections.c`](#correctionsc) |
@@ -941,4 +1093,46 @@ enum SaveStatus save_copy(const char *path, const struct Sheet *sheet)
 }
 ```
 
-[Begin with the first caption](01-preview.md) · [Course contents](index.md)
+[Begin with the score preview](01-preview.md) · [Keyboard input](11-typing.md) · [Course contents](index.md)
+
+
+
+-->
+<!-- Keep the earlier starting link for comparison with the separate keyboard exercises.
+[Begin with the first caption](01-preview.md)
+-->
+
+
+
+<!-- The first ten programs are now self-contained. Keep these earlier setup steps with the support listings for comparison.
+# Set up the caption editor
+
+Start with [the C tool setup](../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md) if you haven’t compiled C before. We use the C17 mode from the preceding lessons. Open PowerShell 7 on Windows or a Bash terminal on Ubuntu. Work in a fresh folder away from any real photographs or catalogues.
+
+1. Use the commands for your system. If the folder already exists, check what is inside it before continuing. You can skip the first command on a return visit.
+2. Look for the compiler version. If the terminal cannot find the compiler, finish the setup lesson first.
+3. Keep this terminal open. The examples assume it is looking in this folder.
+
+**PowerShell 7**
+
+```powershell
+New-Item -ItemType Directory -Path "$HOME\caption-practice"
+Set-Location "$HOME\caption-practice"
+gcc --version
+```
+
+**Ubuntu Bash**
+
+```bash
+mkdir -p "$HOME/caption-practice"
+cd "$HOME/caption-practice"
+gcc-14 --version
+```
+
+
+| 165 | [`record.h`](#recordh). You can [start with two copies](01-preview.md) as soon as you have it. |
+| 168 | [`record.c`](#recordc) |
+| 170 | [`sheet.h`](#sheeth), [`edit.h`](#edith), [`edit.c`](#editc) |
+| 171 | [`sheet.c`](#sheetc), [`row.h`](#rowh), [`row.c`](#rowc), [`csv-picture.h`](#csv-pictureh), [`csv-picture.c`](#csv-picturec), [`csv-sheet.h`](#csv-sheeth), [`csv-sheet.c`](#csv-sheetc), [`exhibit.csv`](#exhibitcsv) and [`moved.csv`](#movedcsv) |
+
+-->

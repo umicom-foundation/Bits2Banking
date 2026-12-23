@@ -29,11 +29,15 @@ The star follows the pointer to its integer. That value is copied before the wri
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/swap_values/step-6.svg)
 
+**Why isn’t the temporary variable a pointer as well?**
+
+We need to preserve the old number before writing a different number at the same address. The star reads the integer at that address. That integer is what we save.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int tmp = *a;` in `swap_values.c`.
-3. Predict the result of this experiment. Read the line once using the arrows and replace \*a with the name it designates.
+3. Read the line once using the arrows and replace \*a with the name it designates.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -123,4 +127,8 @@ Replace `list.entries[0] = list.entries[2];` with `list.entries[0] = list.entrie
 
 [Previous](05-note-spelling.md) · [Next](07-note-outcomes.md) · [Course contents](index.md) · [Office conversation 746](../../videos/scripts/meet-umicom/746-note-lost.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Read the line once using the arrows and replace \*a with the name it designates.
 -->

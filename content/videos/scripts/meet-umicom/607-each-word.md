@@ -37,21 +37,25 @@ MIT
         if (!*s) break;
 ~~~
 
-**Sammy** “Check which characters belong to the separator set before comparing the words.”
+**Sara** “Do we move past the first letter of world?”
+
+**Sammy** “Start at the comma. The comma and the space both belong to the separator set. The w doesn’t. The function returns two and advancing by two leaves the pointer on w.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Start at the comma and count the skipped bytes.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the current pointer. Underline the next group of separators or letters and move the pointer only by the measured length.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Two steps reach w.”
 
-**Sammy** “Here’s a question for the next step. Can the string end with separators?”
+*Next question on @image1 · Can the string end with separators?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/03-each-word.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-words-c/03-each-word.md) on screen.*
+
+[Work through the example](../../../start/visitor-words-c/03-each-word.md) · [Previous episode](606-scan-spaces.md) · [Next episode](608-same-word.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “What happens when somebody types two spaces?”
 
 [Work through the example](../../../start/visitor-words-c/03-each-word.md) · [Previous episode](606-scan-spaces.md) · [Next episode](608-same-word.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Check which characters belong to the separator set before comparing the words.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-words-c/03-each-word.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can the string end with separators?”
 -->

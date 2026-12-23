@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/128-extra-picture.md
 
 PURPOSE:
-Stage the office conversation “How did one long line become two pictures?”
+Show how to recognise a fragment of a line with fragments.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Did the program read two records or one?
+
+**Episode 128** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Reserve the last byte
+
+*Adam and Sammy look at `fragments.c` on the office monitor.*
+
+**Adam** “Hey Sammy, you said this file has three lines. I’ve stopped the program after two reads and I haven’t even seen the second score yet.”
+
+**Sammy** “Let me see the declaration. You’ve given that array five places. Can you read me the first five characters of the file? Include the space as you go.”
+
+## 0:25–1:15 · Five places in the array
+
+*Show [Five places in the array](../../../assets/illustrations/c-workshop/score-series/record-08-trace.svg) on @image1. Point to the last available byte before moving to the second call.*
+
+**Adam** “One, colon, space, seven, two. That’s five. I thought I’d made it just big enough.”
+
+**Sammy** “Where are you going to put the zero byte that tells C where the string ends? Cover the last box in the array with your finger. How many characters can we bring in now?”
+
+**Adam** “Four. So we stop at the seven. The two is still in the file. Is that why I see it on its own in the second pair of brackets?”
+
+## 1:15–2:20 · Two reads of one record
+
+*Show [Two reads of one record](../../../assets/illustrations/c-workshop/score-series/record-08-result.svg) on @image1. Cover the second line, predict it and reveal the last digit.*
+
+**Sammy** “Yes. The next call picks up exactly where the first one stopped. It reads the two and the newline. Look at that little number after each pair of brackets.”
+
+**Adam** “Zero on the first one and one on the second. So it took two reads to finish that first line.”
+
+**Sammy** “Right. Now try six places. Then try seven. See if you can explain why the extra place for the newline makes a difference even after you can see both digits.”
+
+[Follow the written steps](../../../start/computer-to-c/records/08-fragments.md) · [Previous episode](127-first-line-back.md) · [Next episode](129-no-final-enter.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How did one long line become two pictures?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How did one long line become two pictures?
 
 **Episode 128** · Target 2:26 · Umicom office
@@ -96,3 +139,5 @@ Load [row-chunks.png](../../../assets/illustrations/office-video/row-chunks.png)
 **Sara.** I’ll try ten as well and see if it comes through in one go.
 
 [Work through the example](../../../start/computer-to-c/records/08-fragments.md) · [Previous episode](127-first-line-back.md) · [Next episode](129-no-final-enter.md) · [Opening series](index.md)
+
+-->

@@ -29,11 +29,15 @@ The nearest enclosing switch ends. The outer loop continues.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/classify_character/step-7.svg)
 
+**How can the program print the letters after it reaches break?**
+
+Look for the nearest enclosing switch or loop. Here the switch is inside the loop. The break leaves that switch and control reaches the loop’s increment.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `break;` in `classify_character.c`.
-3. Predict the result of this experiment. Put the exclamation mark before HI.
+3. Put the exclamation mark before HI.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -135,4 +139,8 @@ In the sample string only, remove the last `\n` after the last `q`. Compile and 
 
 [Previous](06-reload-list.md) · [Next](08-visitor-menu.md) · [Course contents](index.md) · [Office conversation 595](../../videos/scripts/meet-umicom/595-check-commands.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Put the exclamation mark before HI.
 -->

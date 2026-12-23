@@ -29,11 +29,15 @@ The pointer designates the start of the first matching sequence.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/substring/step-3.svg)
 
+**Which occurrence will I get when there are two matches?**
+
+Start at the beginning and stop as soon as the whole key matches. The returned pointer points into the original string at the first matching position.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `const char *hit = strstr(text, key);` in `substring.c`.
-3. Predict the result of this experiment. Change the key to l.
+3. Change the key to l.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -124,4 +128,8 @@ In the call to `strstr`, use `"lam"`. Expect offset 2 and the text `lam Ali`. Th
 
 [Previous](02-empty-search.md) · [Next](04-mark-name.md) · [Course contents](index.md) · [Office conversation 599](../../videos/scripts/meet-umicom/599-name-offset.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change the key to l.
 -->

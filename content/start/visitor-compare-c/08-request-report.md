@@ -29,11 +29,15 @@ The bounds permit checking through index length minus one. The final increment h
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_arrays/step-8.svg)
 
+**How can I tell a difference at the end from a shorter row?**
+
+At a difference there are still two elements to read. At the end of a shared prefix one length has been reached. Look at both bounds before inspecting the final pair.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `compare(a, m, b, n);` in `compare_arrays.c`.
-3. Predict the result of this experiment. Set b to 72, 73, 73 and restore the original call.
+3. Set b to 72, 73, 73 and restore the original call.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -168,4 +172,8 @@ Read the line for `R-0137` again. Three copies became four. Imagine you had writ
 
 The report shows a difference. It doesn't tell you which request to honour. [Read back the proposed quantity](../visitor-recheck-c/01-note-three.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Set b to 72, 73, 73 and restore the original call.
 -->

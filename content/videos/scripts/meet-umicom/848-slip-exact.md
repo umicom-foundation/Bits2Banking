@@ -37,21 +37,25 @@ MIT
     if (written < 0 || closed != 0) return 1;
 ~~~
 
-**Sammy** “Start in a new folder. Write 72, close the stream, and look at the digits in the file. Compare them with the value obtained after reopening it.”
+**Islam** “Why keep the result of the close if I already checked the write?”
+
+**Sammy** “A stream can hold text in a buffer until closing. Check both results before opening the same path for reading. A failed close can make the saved contents unreliable.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Identify the two results checked before the second open.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the saved text beside the conversion result. Mark which characters the read consumed and leave any unread characters visible.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Both the formatted write and the close must succeed.”
 
-**Sammy** “Here’s a question for the next step. Where does the new read start?”
+*Next question on @image1 · Where does the new read start?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-slip-c/04-slip-exact.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-slip-c/04-slip-exact.md) on screen.*
+
+[Work through the example](../../../start/visitor-slip-c/04-slip-exact.md) · [Previous episode](847-slip-bytes.md) · [Next episode](849-slip-fields.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Both files are ten bytes. Are they the same?”
 
 [Work through the example](../../../start/visitor-slip-c/04-slip-exact.md) · [Previous episode](847-slip-bytes.md) · [Next episode](849-slip-fields.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Start in a new folder. Write 72, close the stream, and look at the digits in the file. Compare them with the value obtained after reopening it.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-slip-c/04-slip-exact.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Where does the new read start?”
 -->

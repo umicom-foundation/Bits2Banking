@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/align-lines/00-files.md
 
 PURPOSE:
-Set up the practice folder and supply the practice files and support code used here.
+Prepare the compiler, first program and input files for the chapter.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,144 @@ LICENCE:
 MIT
 -->
 
+# Prepare the extra line exercises
+
+Comparing by position can flag several rows after a single line is inserted. Start with the lesson numbers and work out which row you could cover to restore the original order. Then check the complete titles in two files.
+
+## 1. Open a terminal
+
+On Windows press the Windows key, type PowerShell and open PowerShell 7. The older screenshot highlights Windows PowerShell, a separate version. On Linux open a terminal running Bash. Start in a folder where you can create files.
+
+![Find PowerShell using Windows Search](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg)
+
+Type `gcc --version` and press Enter. Look for the compiler version on the first line. If you see a message saying GCC is not recognised, [check the compiler location in PowerShell](../../first-workspace/02-find-gcc.md). On Linux check that the GCC package is installed. Use the same terminal for the next step.
+
+## 2. Make a folder
+
+If a folder with this name exists, choose another name and change it in both commands.
+
+**PowerShell on Windows**
+
+```powershell
+New-Item -ItemType Directory -Name c-extra-line
+Set-Location -LiteralPath c-extra-line
+```
+
+**Bash on Linux**
+
+```bash
+mkdir c-extra-line
+cd c-extra-line
+```
+
+## 3. Save and run the first example
+
+1. Open a blank document in your editor. The screenshots come from the average exercise. For this lesson use the filename `extra-loop-number.c`.
+2. Open [Spot an extra lesson in an outline](01-one-extra-stop.md). Copy the C program from the include line to the last closing brace, or save the linked file below.
+3. Choose **Save As** and select the folder you created. If your editor offers a file type, choose **All files**. Confirm that the name ends in `.c` without an extra `.txt`.
+
+![An empty C document in Visual Studio Code](../../../assets/screenshots/c-average-empty-editor.png)
+
+Main program · [extra-loop-number.c](../../../labs/native/score-series/extra-loop-number.c)
+
+Use the Open command to check the file. Keep the editor open beside the terminal.
+
+![Use the Open command in the editor](../../../assets/screenshots/c-average-open-command.png)
+
+Run the first command in the terminal you chose. If the compiler reports an error, check the first line it mentions and try again. When compilation succeeds, use the next command to run the program. The last command prints its exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra extra-loop-number.c -o extra-loop-number.exe
+.\extra-loop-number.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra extra-loop-number.c -o extra-loop-number
+./extra-loop-number
+echo $?
+```
+
+```text
+Row 1  41  41
+Row 2  42  42
+Row 3  50  43
+Unpaired 50
+```
+
+The last command should print zero. This is the exit status. It appears after the lines printed by the program. If the output is different, check the program name after `-o` and the name you typed to run it.
+
+## 4. Read the example
+
+Keep the shorter input first. The examples identify a row or a range of possible rows. They leave the source text untouched. Use the complete comparison from the previous exercises when one additional row cannot account for the differences.
+
+## 5. Add supporting files
+
+Save each linked file beside your main program. A header ending in `.h` declares functions and types. Its partner ending in `.c` contains the function definitions. Use the compiler command for your lesson. Compiling every C file at once would include several different main functions.
+
+If you see a missing header diagnostic, check the folder and spelling. For an undefined reference check the supporting C filenames in the compiler command. The [file and compiler reference](../../../wiki/align-lines.md) lists each command.
+
+## 6. Save the input files
+
+Save each file for your lesson as plain text in UTF-8 without a byte order mark. Keep each entry on its own line. Several files contain a deliberate error so you can check what the program reports. Leave those entries as shown.
+
+### loop-double.txt
+
+[loop-double.txt](../../../labs/native/score-series/loop-double.txt) · lesson 42 appears twice in succession
+
+```text
+41. The while Loop
+42. The for Loop
+42. The for Loop
+43. Nested loops
+50. The switch Statement
+```
+
+### loop-base.txt
+
+[loop-base.txt](../../../labs/native/score-series/loop-base.txt) · three titles without lesson 43
+
+```text
+41. The while Loop
+42. The for Loop
+50. The switch Statement
+```
+
+### loop-outline.txt
+
+[loop-outline.txt](../../../labs/native/score-series/loop-outline.txt) · four entries from the C outline
+
+```text
+41. The while Loop
+42. The for Loop
+43. Nested loops
+50. The switch Statement
+```
+
+### loop-revised.txt
+
+[loop-revised.txt](../../../labs/native/score-series/loop-revised.txt) · one shortened title, one omitted number and one new number
+
+```text
+41. The while
+43. Nested loops
+49. The break Statement
+50. The switch Statement
+```
+
+[Previous](index.md) · [Next](01-one-extra-stop.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Set up the practice folder and supply the practice files and support code used here.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Set up the visitor lists
 
 If you have the course files, copy the contents of `labs/native/picture-records` into a new practice folder. In the recording kit these files are in `source`. Keep the originals separate so you can repeat an exercise. If you are typing along, you can start with just the first C program. The remaining listings below are here for later.
@@ -329,3 +467,5 @@ enum RowResult read_row(FILE *in, struct Row *out);
 ```
 
 [Open the first program](01-one-extra-stop.md)
+
+-->

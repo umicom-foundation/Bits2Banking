@@ -37,13 +37,15 @@ MIT
         size_t mid = lo + (hi - lo) / 2;
 ~~~
 
-**Sammy** “The first occurrence is at position 1 even though we inspect position 2 first.”
+**Adam** “How can the answer be zero if the key isn’t present?”
+
+**Sammy** “Zero is the insertion position before the first element. The separate comparison tells us whether an element there already equals the key.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Try 1 and record the successive upper bounds.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep both equal entries visible. After each probe move one boundary and distinguish the final position from the test for equality.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “Returning immediately on equality can stop at the second copy.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/08-ask-prefix.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-prefix-c/08-ask-prefix.md) on screen.*
+
+[Work through the example](../../../start/visitor-prefix-c/08-ask-prefix.md) · [Previous episode](651-verify-prefix.md) · [Next episode](653-two-rows.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,12 @@ Stage the office conversation “Can I narrow my question without reopening the 
 
 [Next episode · What do we put on the last line?](653-two-rows.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The first occurrence is at position 1 even though we inspect position 2 first.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-prefix-c/08-ask-prefix.md) on screen.*
 -->

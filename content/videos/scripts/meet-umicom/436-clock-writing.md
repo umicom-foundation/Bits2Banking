@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/436-clock-writing.md
 
 PURPOSE:
-Stage the office conversation “Can the camera really say 09:75?”
+Demonstrate the lesson with check-dial.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is a colon in the right place enough to make a valid time?
+
+**Episode 436** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Inspect each position
+
+*Sara and Sammy look at `check-dial.c` on the office monitor.*
+
+**Sara** “I'm checking for five characters with a colon in the middle. It accepts nine sixty. It looks like the right format. Why isn't that enough?”
+
+**Sammy** “Write 09:60 above the indexes zero through four. Check the length and the position of the colon. Now underline the two digits after it. What's the largest minute we can have before the hour changes?”
+
+## 0:25–1:15 · Check the two limits
+
+*Show [Check the two limits](../../../assets/illustrations/c-workshop/score-series/minute-dial-04-trace.svg) on @image1. Put the minute field beside the permitted range.*
+
+**Sara** “Fifty-nine. I can put two digits there and still have a number the clock never displays. I need to check the value after checking the characters.”
+
+**Sammy** “The first check protects the later positions. Next, strspn counts consecutive decimal digits from the start of each field. Once we have two digits in each, we convert them and require an hour below 24 and a minute below 60.”
+
+**Sara** “Why does the program turn down nine oh five when I leave the first zero off? We could read that time perfectly well.”
+
+## 1:15–2:20 · Read all six decisions
+
+*Show [Read all six decisions](../../../assets/illustrations/c-workshop/score-series/minute-dial-04-result.svg) on @image1. Compare the two rejected limits with the last accepted reading.*
+
+**Sammy** “We could. This particular reader expects two digits on each side. If we accepted a single hour digit, where would we need to look for the colon?”
+
+**Sara** “One position earlier. That would change where the minute starts too. So I need to decide which forms I'm going to accept before using fixed positions.”
+
+**Sammy** “Replace the invalid minute with 59. Try a letter in the hour field as well. If the letter gets through, check the two digit counts before looking at the arithmetic.”
+
+[Follow the written steps](../../../start/computer-to-c/camera-clock/04-clock-writing.md) · [Previous episode](435-clock-face.md) · [Next episode](437-clock-desk.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can the camera really say 09:75?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can the camera really say 09:75?
 
 **Episode 436** · Target 2:12 · Umicom office
@@ -96,3 +139,5 @@ Load [clock-clock-writing-result.png](../../../assets/illustrations/office-video
 **Adam.** Yes. It would have given us a very convincing wrong answer.
 
 [Work through the example](../../../start/computer-to-c/camera-clock/04-clock-writing.md) · [Previous episode](435-clock-face.md) · [Next episode](437-clock-desk.md) · [Opening series](index.md)
+
+-->

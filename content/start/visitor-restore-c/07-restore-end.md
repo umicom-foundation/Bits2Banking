@@ -29,11 +29,15 @@ Subtracting the character zero gives the value of a digit. The tens digit contri
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_lines/step-7.svg)
 
+**Why subtract the character zero rather than the number zero?**
+
+The characters for decimal digits have consecutive values in C. Subtracting the character zero gives each digit’s numerical value. Multiply the first by ten and add the second.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `next[i] = 10 * (line[0] - '0') + (line[1] - '0');` in `check_lines.c`.
-3. Predict the result of this experiment. Trace the arithmetic for 73. Group the tens and units on paper.
+3. Trace the arithmetic for 73. Group the tens and units on paper.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -114,4 +118,8 @@ What if the extra line contained a second receipt? Would it be counted? The load
 
 [Previous](06-restore-lines.md) · [Next](08-restore-again.md) · [Course contents](index.md) · [Office conversation 867](../../videos/scripts/meet-umicom/867-restore-end.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the arithmetic for 73. Group the tens and units on paper.
 -->

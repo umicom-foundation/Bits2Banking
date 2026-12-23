@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/491-export-captions.md
 
 PURPOSE:
-Stage the office conversation “Can I save the printer’s order without changing our list?”
+Demonstrate the lesson with export-outline.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we save a new order without accepting a change of wording?
+
+**Episode 491** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Decide what may change
+
+*Sara and Sammy look at `export-outline.c` on the office monitor.*
+
+**Sara** “The two files contain the same four lessons. I want to keep the second order exactly as it is. How can I be sure I haven't changed a title as well?”
+
+**Sammy** “Open loop-order.txt and compare each number with the built-in outline. Check the title belonging to that number, regardless of its position. Choose an unused filename for the new copy.”
+
+## 0:25–1:15 · Check content before writing
+
+*Show [Check content before writing](../../../assets/illustrations/c-workshop/score-series/outline-compare-07-trace.svg) on @image1. Compare the same number in different positions.*
+
+**Sara** “The first two positions are different, but the titles still belong to the same numbers. I'd expect the new file to start with forty-two.”
+
+**Sammy** “The content comparison permits a different order. It refuses missing or extra entries and altered titles. Only a list that passes that comparison reaches the writer. The writer follows the supplied sequence and uses exclusive creation.”
+
+**Sara** “Why don't we use the sequence comparison before we write the file?”
+
+## 1:15–2:20 · Read the first two saved lines
+
+*Show [Read the first two saved lines](../../../assets/illustrations/c-workshop/score-series/outline-compare-07-result.svg) on @image1. Show the first two lines in the saved file.*
+
+**Sammy** “Think about the permission we just gave ourselves to rearrange the lessons. What would the sequence comparison say about the two lists on the screen?”
+
+**Sara** “It would reject the very change I wanted to keep. It makes sense to check content against the course and then check the saved order against my request.”
+
+**Sammy** “Try loop-revised.txt with a new output name. Expect Content differs and no new file. Then repeat the original successful command with its existing destination. Which check refuses the second write?”
+
+[Follow the written steps](../../../start/computer-to-c/photo-approvals/07-export-captions.md) · [Previous episode](490-last-good-list.md) · [Next episode](492-verify-export.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I save the printer’s order without changing our list?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I save the printer’s order without changing our list?
 
 **Episode 491** · Target 2:11 · Umicom office
@@ -88,3 +131,5 @@ Load [approval-export-captions-result.png](../../../assets/illustrations/office-
 **Sammy.** There is. We can open the file we just wrote and compare it with the one we meant to save.
 
 [Work through the example](../../../start/computer-to-c/photo-approvals/07-export-captions.md) · [Previous episode](490-last-good-list.md) · [Next episode](492-verify-export.md) · [Opening series](index.md)
+
+-->

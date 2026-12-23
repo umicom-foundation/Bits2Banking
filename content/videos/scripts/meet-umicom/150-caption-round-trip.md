@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/150-caption-round-trip.md
 
 PURPOSE:
-Stage the office conversation “Did the caption survive the trip back?”
+Show how to read a record back after formatting it with encode-score.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can the spelling change while the number stays the same?
+
+**Episode 150** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Work out the expected output
+
+*Sara and Sammy look at `encode-score.c` on the office monitor.*
+
+**Sara** “Sammy, I saved zero seven three. When I read it back, the zero’s gone. Have we lost part of the score?”
+
+**Sammy** “Let’s put the original text at the top. Now take a look at the two numbers we’ve stored underneath it. What do you see in the score field?”
+
+## 0:25–1:15 · Follow the two integer values
+
+*Show [Follow the two integer values](../../../assets/illustrations/c-workshop/score-series/record-34-trace.svg) on @image1. Point out the leading zero before formatting.*
+
+**Sara** “Seventy-three. We read the digits in decimal. The zero at the front didn’t change the number.”
+
+**Sammy** “Exactly. Once we’ve stored the number, how could the program tell whether we typed a zero in front of it? Did we keep that original spelling anywhere in the record?”
+
+**Sara** “No. We only kept the position and the score. That explains why the formatted line looks different. How do you know the new text will give us the same values?”
+
+## 1:15–2:20 · Check the round trip
+
+*Show [Check the round trip](../../../assets/illustrations/c-workshop/score-series/record-34-result.svg) on @image1. Compare the two strings before revealing the field comparison.*
+
+**Sammy** “That’s what the second call is for. We take the text we’ve just produced, read it into another record and compare the two positions and the two scores.”
+
+**Sara** “So if I want to keep exactly what I typed, I’d need to keep a copy of the text too. Otherwise the two numbers are enough.”
+
+**Sammy** “Right. Try three zeroes as the score. Write down what you expect to see when we print it, then check whether the second record still agrees with the first.”
+
+[Follow the written steps](../../../start/computer-to-c/records/34-csv-return.md) · [Previous episode](149-read-export.md) · [Next episode](151-damaged-caption.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did the caption survive the trip back?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did the caption survive the trip back?
 
 **Episode 150** · Target 2:30 · Umicom office
@@ -90,3 +133,5 @@ Load [csv-back.png](../../../assets/illustrations/office-video/csv-back.png) as 
 [Work through the example](../../../start/computer-to-c/records/34-csv-return.md) · [Previous episode](149-read-export.md) · [Check the exported captions](../../../simple-steps/check-csv-captions.md) · [Opening series](index.md)
 
 [Next episode · Would our reader notice a damaged caption?](151-damaged-caption.md)
+
+-->

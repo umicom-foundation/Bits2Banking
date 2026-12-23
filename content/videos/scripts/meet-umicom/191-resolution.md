@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/191-resolution.md
 
 PURPOSE:
-Stage the office conversation “Who gets to choose the final wording?”
+Show how to keep track of unresolved decisions with unresolved.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Does reviewing one score settle the other one?
+
+**Episode 191** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count the flags
+
+*Adam and Sammy look at `unresolved.c` on the office monitor.*
+
+**Adam** “Sammy, I've finished checking the first score. Why does it still say we're not ready? I thought we'd just dealt with the difference.”
+
+**Sammy** “We dealt with one difference. Let's go back to the two lines we started with. Read out the three values on the first line.”
+
+## 0:25–1:15 · Count each position once
+
+*Show [Count each position once](../../../assets/illustrations/c-workshop/score-series/edit-29-trace.svg) on @image1. Point to the flag that stays set after the first review.*
+
+**Adam** “Seventy-two, 73 and 33. They all differ. And on the other line I've got 73, 72 and 33. They're different as well.”
+
+**Sammy** “Right. We need a decision for each position. I've put a one beside each of them to remind us they're still waiting. What do you get if you add those two flags?”
+
+**Adam** “Two. When I finish checking the first one, I can change its flag to zero. That leaves a one on the second line.”
+
+## 1:15–2:20 · Check after the first decision
+
+*Show [Check after the first decision](../../../assets/illustrations/c-workshop/score-series/edit-29-result.svg) on @image1. Distinguish Ready from the process status.*
+
+**Sammy** “Exactly. If we'd used just one flag for the whole table, clearing it here could have hidden that second decision. Let's run the program up to this point.”
+
+**Adam** “It says one remaining and Ready is zero. So zero there means we still have work to do. What if I clear the second flag as well?”
+
+**Sammy** “Try it after the first assignment. Watch the two answers change in opposite directions. When there are zero decisions left, Ready becomes one. Remember, we've only marked the reviews here. We haven't written any scores.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/29-resolution.md) · [Previous episode](190-combine.md) · [Next episode](192-review-cases.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Who gets to choose the final wording?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Who gets to choose the final wording?
 
 **Episode 191** · Target 2:36 · Umicom office
@@ -96,3 +139,5 @@ Load [caption-resolution-result.png](../../../assets/illustrations/office-video/
 **Sammy.** Good. Let’s make sure the program can still spot the other problems we’ve tried.
 
 [Work through the example](../../../start/computer-to-c/editing/29-resolution.md) · [Previous episode](190-combine.md) · [Next episode](192-review-cases.md) · [Opening series](index.md)
+
+-->

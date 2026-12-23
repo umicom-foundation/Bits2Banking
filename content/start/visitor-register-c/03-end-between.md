@@ -29,11 +29,15 @@ After the write, the file position is at the end. A successful positioning call 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/scan_stream/step-3.svg)
 
+**How can we tell what the first read will see?**
+
+Count from the beginning of the temporary binary stream. Each digit takes one byte and so does the newline in this example. The offset tells us how many of those bytes to pass over.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `fseek(in, 0L, SEEK_SET) == 0) {` in `scan_stream.c`.
-3. Predict the result of this experiment. For this temporary binary stream set the offset to 3L. Count the bytes skipped.
+3. For this temporary binary stream set the offset to 3L. Count the bytes skipped.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -149,4 +153,8 @@ Both reports name line 10. Ask what arrived when the program tried to read that 
 
 [Previous](02-three-lines.md) · [Next](04-absent-count.md) · [Course contents](index.md) · [Office conversation 727](../../videos/scripts/meet-umicom/727-end-between.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. For this temporary binary stream set the offset to 3L. Count the bytes skipped.
 -->

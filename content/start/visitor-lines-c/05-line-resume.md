@@ -29,11 +29,15 @@ The next byte could be a newline or the stream could already be at its end. One 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/line_end/step-5.svg)
 
+**What should I ask for when all four input spaces are full?**
+
+Read one more byte separately. It can be the newline that didn’t fit, a further character, or the end of input. Check for an error before choosing between those cases.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int c = fgetc(in);` in `line_end.c`.
-3. Predict the result of this experiment. Add a final newline after BYE! inside the string.
+3. Add a final newline after BYE! inside the string.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -126,4 +130,8 @@ Choose another filename and add two more digits before the first line feed. Leav
 
 [Previous](04-line-capacity.md) · [Next](06-line-zero.md) · [Course contents](index.md) · [Office conversation 825](../../videos/scripts/meet-umicom/825-line-resume.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Add a final newline after BYE! inside the string.
 -->

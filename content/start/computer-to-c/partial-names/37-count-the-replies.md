@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/partial-names/37-count-the-replies.md
 
 PURPOSE:
-Check the reply and the number of matches together.
+Compare expected and actual match counts for a table of cases.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,84 @@ LICENCE:
 MIT
 -->
 
+# Check the expected number of matches
+
+**How can I tell if a change breaks the search?**
+
+## 1. Write the expected answers first
+
+Use only `input` and `output`. Before you look at the code, write down how many names contain `put`, `in` and `av`. Add an empty request and apply the rule we chose earlier.
+
+![Predict the four counts. empty            0](../../../assets/illustrations/c-workshop/score-series/fragment-37-trace.svg)
+
+## 2. Read `count-results.c`
+
+Save these supporting files in the same folder. [label-matches.h](../../../labs/native/score-series/label-matches.h) and [label-matches.c](../../../labs/native/score-series/label-matches.c) · [line-names.h](../../../labs/native/score-series/line-names.h) and [line-names.c](../../../labs/native/score-series/line-names.c)
+
+Save [count-results.c](../../../labs/native/score-series/count-results.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "label-matches.h"
+#include <stdio.h>
+
+int main(void)
+{
+    struct table t = {{{"input", 7}, {"output", 11}}, 2};
+    struct test { const char *key; size_t expected; };
+    const struct test tests[] = {{"put", 2}, {"in", 1}, {"av", 0}, {"", 0}};
+    int failures = 0;
+    for (size_t i = 0; i < sizeof tests / sizeof tests[0]; ++i) {
+        size_t actual = search_labels(&t, tests[i].key, INSIDE).count;
+        printf("[%s] expected %zu got %zu\n",
+               tests[i].key, tests[i].expected, actual);
+        if (actual != tests[i].expected)
+            ++failures;
+    }
+    return failures != 0;
+}
+```
+
+Each test record stores a search term and the count we expect. The loop compares that count with the result from `search_labels`. A difference increases `failures`. The last expression returns one if any case failed.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `count-results.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra count-results.c label-matches.c line-names.c -o count-results.exe
+.\count-results.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra count-results.c label-matches.c line-names.c -o count-results
+./count-results
+echo $?
+```
+
+**Expected result**
+
+![Compare expected and actual. \[put\] expected 2 got 2](../../../assets/illustrations/c-workshop/score-series/fragment-37-result.svg)
+
+All four pairs of counts should agree and the exit status should be zero. The two empty brackets stand for a deliberately empty key.
+
+**Try it yourself.** Change the expected count for `put` to one and run the example again. The first row should disagree and the exit status should be one. Restore the original expectation after checking that the failure is visible.
+
+[Practice guide](../../../simple-steps/choose-a-bookmark.md) · [File and compiler reference](../../../wiki/partial-names.md)
+
+[Previous](36-unfinished-line.md) · [Episode 389](../../../videos/scripts/meet-umicom/389-count-the-replies.md) · [Next](38-verify-highlights.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Check the reply and the number of matches together.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Turn a sheet of predictions into a C check
 
 An empty search and a search for `roof` both leave us with no rows. Only one is a valid search. A useful check tells those two situations apart.
@@ -103,3 +181,5 @@ The division gives the number of entries in the array. Each trip around the loop
 In the sixth prediction, replace `NEED_TEXT` with `SEARCHED`. You should see `Line 6 got Type part of a name and 0 rows` and one difference. Restore the prediction and add a check for `bay` as a complete word.
 
 [Previous](36-unfinished-line.md) · [Next](38-verify-highlights.md) · [Course contents](index.md) · [Office conversation 389](../../../videos/scripts/meet-umicom/389-count-the-replies.md)
+
+-->

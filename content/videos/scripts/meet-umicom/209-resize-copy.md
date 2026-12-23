@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/209-resize-copy.md
 
 PURPOSE:
-Stage the office conversation “Can we keep the four pictures we’ve already copied?”
+Show how to resize an allocated array with resize-three.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why do we need a second pointer for realloc?
+
+**Episode 209** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Keep the original pointer until success
+
+*Sara and Sammy look at `resize-three.c` on the office monitor.*
+
+**Sara** “Sammy, why can't I just put the answer from realloc straight back into rows? You've given it a second name and then copied it across anyway.”
+
+**Sammy** “Let's follow the two possible answers. We started with three scores in memory. Which variable tells us where to find them at the moment?”
+
+## 0:25–1:15 · Trace a positive size request
+
+*Show [Trace a positive size request](../../../assets/illustrations/c-workshop/score-series/grow-09-trace.svg) on @image1. Follow the two outcomes without reading an old pointer after success.*
+
+**Sara** “Rows. If the request for four works, the function gives us an address to use. I suppose that's the one I'd want to keep.”
+
+**Sammy** “It is. Now suppose that request fails. For the size we're asking for, the original three records are still there. What would you have left in rows if you assigned the answer straight back to it?”
+
+**Sara** “A null pointer. Oh, so I've lost the address I needed to get back to the original three. I couldn't even give that memory back.”
+
+## 1:15–2:20 · Check the retained values
+
+*Show [Check the retained values](../../../assets/illustrations/c-workshop/score-series/grow-09-result.svg) on @image1. Compare the first three records with the original input.*
+
+**Sammy** “Exactly. That's why I'm keeping the answer separately until I've checked it. If it fails, we still have the original. If it succeeds, we use the returned pointer from that point on.”
+
+**Sara** “And all three scores come across with it? I don't have to put them in again?”
+
+**Sammy** “Let's see. I'll fill just the fourth element and print all four. There are the first three in the same order. And there's the hundred. At the end there's one allocation to release.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/09-resize-copy.md) · [Previous episode](208-measure-room.md) · [Next episode](210-plan-space.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we keep the four pictures we’ve already copied?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we keep the four pictures we’ve already copied?
 
 **Episode 209** · Target 2:12 · Umicom office
@@ -86,3 +129,5 @@ Load [album-resize-copy-result.png](../../../assets/illustrations/office-video/a
 **Sammy.** Just before the ramp. Have a look at it before we add the fifth one. That’ll tell us what the resize kept.
 
 [Work through the example](../../../start/computer-to-c/growing/09-resize-copy.md) · [Previous episode](208-measure-room.md) · [Next episode](210-plan-space.md) · [Opening series](index.md)
+
+-->

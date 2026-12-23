@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/141-row-moved.md
 
 PURPOSE:
-Stage the office conversation “Did the picture change or did it move?”
+Show how to find a score after the rows move with original-position.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is the first row still position one?
+
+**Episode 141** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read the two kinds of position
+
+*Sara and Sammy look at `original-position.c` on the office monitor.*
+
+**Sara** “Sammy, I asked for the first score. I’m getting 33. Wasn’t the first one 72?”
+
+**Sammy** “It was. Let me put the two lists side by side. I’ve sorted the one on the right so the lowest score comes first. Which number did we keep with 33 when we moved it?”
+
+## 0:25–1:15 · Find position one
+
+*Show [Find position one](../../../assets/illustrations/c-workshop/score-series/record-21-trace.svg) on @image1. Point to the middle position before reading its score.*
+
+**Sara** “Three. That’s where it was before we sorted anything. So if I ask you for the first row now you’ll give me 33. What do I ask for if I want the original score?”
+
+**Sammy** “Ask me for position one. Run your finger along the middle line on the screen. Stop when you reach the one. Which array index is directly above your finger?”
+
+**Sara** “Index one. That happens to be the same number. If I’d asked for position three instead I’d have stopped at index zero.”
+
+## 1:15–2:20 · Read the matching element
+
+*Show [Read the matching element](../../../assets/illustrations/c-workshop/score-series/record-21-result.svg) on @image1. Read the two answers and identify the question each answers.*
+
+**Sammy** “Good. Let’s try that. Look at the check after the search. If the result is zero, do we carry on or stop?”
+
+**Sara** “We carry on. It’s only a negative result that means we couldn’t find it. So I should see 33 again.”
+
+**Sammy** “Exactly. You’ve just used two different questions to get the same answer. Change the order again and see which question still takes you back to the original 33.”
+
+[Follow the written steps](../../../start/computer-to-c/records/21-find.md) · [Previous episode](140-test-the-reader.md) · [Next episode](142-caption-changed.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did the picture change or did it move?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did the picture change or did it move?
 
 **Episode 141** · Target 2:25 · Umicom office
@@ -90,3 +133,5 @@ Load [compare-id.png](../../../assets/illustrations/office-video/compare-id.png)
 **Sammy.** Exactly. Now have a closer look at picture five for me.
 
 [Work through the example](../../../start/computer-to-c/records/21-find.md) · [Previous episode](140-test-the-reader.md) · [Next episode](142-caption-changed.md) · [Opening series](index.md)
+
+-->

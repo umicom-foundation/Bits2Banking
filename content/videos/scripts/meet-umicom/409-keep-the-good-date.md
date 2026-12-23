@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/409-keep-the-good-date.md
 
 PURPOSE:
-Stage the office conversation “Did that mistake change the date we saved?”
+Demonstrate the lesson with keep-valid-day.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# What happens to my date when a correction fails?
+
+**Episode 409** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Trace the two assignments
+
+*Sara and Sammy look at `keep-valid-day.c` on the office monitor.*
+
+**Sara** “I entered the twenty-ninth of February correctly. Then I tried the thirtieth. If that entry fails, will I have to type the original date again?”
+
+**Sammy** “Write 2024-02-29 beside the variable current. Underneath it, write 2024-02-30 beside candidate. Compare the second day with the length of February in 2024. Which value should we keep?”
+
+## 0:25–1:15 · Keep two separate values
+
+*Show [Keep two separate values](../../../assets/illustrations/c-workshop/score-series/calendar-09-trace.svg) on @image1. Keep the valid date visible while checking the second one.*
+
+**Sara** “We should keep the twenty-ninth. I can see the temporary date is wrong, but it looks as if we've already read all three numbers.”
+
+**Sammy** “parse_day builds a temporary structure. It checks the layout, converts each field and asks valid_day to check the calendar. The assignment through out happens only after those checks succeed. A failed call leaves the previous date alone.”
+
+**Sara** “What would happen if the function wrote each field straight into current as soon as it read it?”
+
+## 1:15–2:20 · Check the date after refusal
+
+*Show [Check the date after refusal](../../../assets/illustrations/c-workshop/score-series/calendar-09-result.svg) on @image1. Read the status and retained date separately.*
+
+**Sammy** “Follow the last assignment in the function. At that point we already know the day is possible. If we wrote the values earlier, what would we have to do after a failure?”
+
+**Sara** “We'd have to put the old date back. It's easier to leave it untouched until we've checked the new one.”
+
+**Sammy** “Change the second request to 2024-04-19. Expect one for acceptance and the new date on the next line. Now try 2024-07-0x. Check that the original February date survives that run.”
+
+[Follow the written steps](../../../start/computer-to-c/photo-dates/09-keep-the-good-date.md) · [Previous episode](408-read-the-digits.md) · [Next episode](410-calendar-cases.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did that mistake change the date we saved?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did that mistake change the date we saved?
 
 **Episode 409** · Target 2:09 · Umicom office
@@ -90,3 +133,5 @@ Load [date-keep-the-good-date-result.png](../../../assets/illustrations/office-v
 **Sara.** I’ll keep the print beside me until we’ve finished the change.
 
 [Work through the example](../../../start/computer-to-c/photo-dates/09-keep-the-good-date.md) · [Previous episode](408-read-the-digits.md) · [Next episode](410-calendar-cases.md) · [Opening series](index.md)
+
+-->

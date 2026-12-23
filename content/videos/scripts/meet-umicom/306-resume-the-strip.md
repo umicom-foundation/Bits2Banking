@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/306-resume-the-strip.md
 
 PURPOSE:
-Stage the office conversation “Will my old bookmark bring back the whole afternoon?”
+Show how to start a new history at a saved statement with resume-division.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why can't I go back after opening a bookmark?
+
+**Episode 306** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Resolve before recording a jump
+
+*Islam and Sammy look at `resume-division.c` on the office monitor.*
+
+**Islam** “Sammy, I opened my saved division and I'm on line eleven. Why can't I go back to ten? That's where I was when I saved it.”
+
+**Sammy** “Let's open the saved file in the editor. Read the first line for me and then tell me what you've got underneath it.”
+
+## 0:25–1:15 · Compare saved and temporary data
+
+*Show [Compare saved and temporary data](../../../assets/illustrations/c-workshop/score-series/mark-36-trace.svg) on @image1. Read both fields and identify the information that was not saved.*
+
+**Islam** “Average dot c, then the statement that divides d by three. Hang on, there's no ten in this file. We didn't put the old number in there.”
+
+**Sammy** “Exactly. We wanted to find the same text after an edit. We've found it in the revised program. Now look at the new history. How many entries have we made in this run?”
+
+**Islam** “Just one. So eleven is the first place I've been to this time. Ten was a line number in the earlier version.”
+
+## 1:15–2:20 · Check the first selection
+
+*Show [Check the first selection](../../../assets/illustrations/c-workshop/score-series/mark-36-result.svg) on @image1. Compare the current line with the number of earlier selections.*
+
+**Sammy** “And if I took you to ten in the revised version, you'd be looking at the addition. Read the two replies on the terminal. Where did we land, and can we go back?”
+
+**Islam** “We found the division on eleven. The zero next to Back means there isn't an earlier visit. It doesn't mean that reopening the bookmark failed.”
+
+**Sammy** “That's right. If you want to visit ten now, choose it as a new selection. Then Back should take you to eleven. You can trace both visits in this new history.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/36-resume-the-strip.md) · [Previous episode](305-protect-forward.md) · [Next episode](307-replay-the-walk.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Will my old bookmark bring back the whole afternoon?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Will my old bookmark bring back the whole afternoon?
 
 **Episode 306** · Target 2:10 · Umicom office
@@ -84,3 +127,5 @@ Load [trail-resume-the-strip-result.png](../../../assets/illustrations/office-vi
 **Sammy.** Exactly. We’ve already got a file with a walk in it. Let’s use that next.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/36-resume-the-strip.md) · [Previous episode](305-protect-forward.md) · [Next episode](307-replay-the-walk.md) · [Opening series](index.md)
+
+-->

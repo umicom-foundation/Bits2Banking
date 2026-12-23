@@ -29,11 +29,15 @@ The shared prefix ends when either array runs out. Unequal lengths rule out equa
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/compare_arrays/step-6.svg)
 
+**Could the shorter row still match everything we’ve checked?**
+
+Yes. Reaching the end of one row proves only that the part we compared was equal. Compare the lengths to decide whether there are unmatched elements left over.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `else if (m != n)` in `compare_arrays.c`.
-3. Predict the result of this experiment. Replace the contents of b with just 72 and 73.
+3. Replace the contents of b with just 72 and 73.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -125,4 +129,8 @@ Append three lines to `later.txt` for `R-0812`, `Kai` and `2`. End the last line
 
 [Previous](05-only-before.md) · [Next](07-account-for-all.md) · [Course contents](index.md) · [Office conversation 738](../../videos/scripts/meet-umicom/738-only-after.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Replace the contents of b with just 72 and 73.
 -->

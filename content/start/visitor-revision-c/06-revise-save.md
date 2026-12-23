@@ -64,6 +64,10 @@ int main(void)
 
 Why pass `length`? A pointer to the first element doesn’t tell the function how many elements follow. The caller must provide a positive count and at least that many readable integers. Here the array has three elements. Never pass zero to this version of `mean`.
 
+**Can the function use `sizeof values` to rediscover the length?**
+
+Inside the function, `values` is a pointer parameter. Its size describes the pointer. The caller has the actual array and passes its length separately. This calculation requires a nonzero length.
+
 [Previous](05-revise-show.md) · [Contents](index.md) · [Next](07-revise-reopen.md) · [Video script 890](../../videos/scripts/meet-umicom/890-revise-save.md)
 
 <!-- The original description is retained with the earlier lesson below.

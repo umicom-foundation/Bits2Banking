@@ -122,6 +122,10 @@ Unread text: x
 
 The number part was readable. The pointer stopped at `x`. Try `x` on its own and compare the two messages. If a valid zero fails, check whether you tested the returned number instead of the end position.
 
+**How can I distinguish `72x` from `x`?**
+
+With `72x`, the end pointer has moved past two digits. It points at `x`. With `x` alone, it hasn’t moved at all. The program tests for no digits first. It checks for leftover text after the range check.
+
 [Previous](03-desk-number.md) · [Contents](index.md) · [Video script 872](../../videos/scripts/meet-umicom/872-desk-summary.md) · [Next · Can a valid integer be an invalid score?](05-desk-backup.md)
 
 <!-- The original description is retained with the earlier lesson below.

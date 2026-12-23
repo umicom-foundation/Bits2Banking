@@ -36,21 +36,25 @@ MIT
 typedef void (*Printer)(size_t, int);
 ~~~
 
-**Sammy** “One pass gives an index and value on each line. The next puts all the values on one line.”
+**Adam** “How do I read those parentheses around the star and the name?”
+
+**Sammy** “The name stands for a pointer to a function. Read the parameter list on the right, then the return type on the left. Both printing functions must fit that description.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Check both function definitions against that description.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, point from the last argument to the selected function. Trace each printed character, including separators and line breaks.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Both take an index followed by an integer and return void.”
 
-**Sammy** “Here’s a question for the next step. Why pass the name without parentheses?”
+*Next question on @image1 · Why pass the name without parentheses?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/02-print-select.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-printer-c/02-print-select.md) on screen.*
+
+[Work through the example](../../../start/visitor-printer-c/02-print-select.md) · [Previous episode](829-print-preview.md) · [Next episode](831-print-count.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -117,4 +121,14 @@ Stage the office conversation “How did the same line print two different messa
 
 [Work through the example](../../../start/visitor-printer-c/02-print-select.md) · [Previous episode](829-print-preview.md) · [Next episode](831-print-count.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “One pass gives an index and value on each line. The next puts all the values on one line.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-printer-c/02-print-select.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why pass the name without parentheses?”
 -->

@@ -29,11 +29,15 @@ The remainder after division by three is always below three for these nonnegativ
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/step_array/step-6.svg)
 
+**Why does adding one sometimes give us zero?**
+
+First add one to the last index. Now divide by the number of elements and keep the remainder. A whole multiple of the length leaves a remainder of zero.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `state->index = (state->index + 1) % n;` in `step_array.c`.
-3. Predict the result of this experiment. Calculate the new index after position 2.
+3. Calculate the new index after position 2.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -128,4 +132,8 @@ Type `A` and move to the second page. Open Alison again. She now appears in the 
 
 [Previous](05-page-question.md) · [Next](07-one-suggestion.md) · [Course contents](index.md) · [Office conversation 666](../../videos/scripts/meet-umicom/666-page-search.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Calculate the new index after position 2.
 -->

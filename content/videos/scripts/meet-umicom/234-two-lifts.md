@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/234-two-lifts.md
 
 PURPOSE:
-Stage the office conversation “Which lift did the visitor mean?”
+Show how to give equal names a predictable order with order-equal.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I rely on qsort to put call one before call three?
+
+**Episode 234** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Use a second comparison
+
+*Islam and Sammy look at `order-equal.c` on the office monitor.*
+
+**Islam** “Sammy, when we wrote our own loop, the first printf stayed ahead of the other one. Will qsort keep them in that order as well?”
+
+**Sammy** “Let's turn the input around first. We've still got the original call numbers. Read the two printf entries in the order we're giving them to the sort.”
+
+## 0:25–1:15 · Compare names, then numbers
+
+*Show [Compare names, then numbers](../../../assets/illustrations/c-workshop/score-series/grow-37-trace.svg) on @image1. Pause when the function names compare equal.*
+
+**Islam** “Three comes before one. Even if the sort left those two alone, we'd still have them in the wrong order. Can we tell it to compare the numbers?”
+
+**Sammy** “We can. Have a look at compare_call. The first comparison uses the names. If they differ, we already know which entry comes first. When do we get down to the last line?”
+
+**Islam** “When the names are the same. Those two expressions in brackets look a little unusual. What happens if the numbers are one and three?”
+
+## 1:15–2:20 · Inspect the first two numbers
+
+*Show [Inspect the first two numbers](../../../assets/illustrations/c-workshop/score-series/grow-37-result.svg) on @image1. Read the call numbers before checking the status.*
+
+**Sammy** “Is one greater than three? No, so the first expression gives us zero. Is one less than three? Yes, so we get one. Now subtract that one from zero.”
+
+**Islam** “That's minus one. So call one belongs before call three. We can decide the order even if the input is reversed.”
+
+**Sammy** “Exactly. If we compared just the names, C would allow either order for those two entries. With the extra comparison we can check the order we actually need.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/37-two-lifts.md) · [Previous episode](233-file-the-slips.md) · [Next episode](235-refresh-slips.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which lift did the visitor mean?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which lift did the visitor mean?
 
 **Episode 234** · Target 2:13 · Umicom office
@@ -88,3 +131,5 @@ Load [album-two-lifts-result.png](../../../assets/illustrations/office-video/alb
 **Sammy.** You would. I’ll leave the numbers on the photographs. They’ll be handy when the photographer sends another edition.
 
 [Work through the example](../../../start/computer-to-c/growing/37-two-lifts.md) · [Previous episode](233-file-the-slips.md) · [Next episode](235-refresh-slips.md) · [Opening series](index.md)
+
+-->

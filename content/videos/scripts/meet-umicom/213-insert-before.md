@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/213-insert-before.md
 
 PURPOSE:
-Stage the office conversation “How do we put the ramp just before the lift?”
+Show how to insert a record between two rows with open-gap.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How can I write into a place that is already occupied?
+
+**Episode 213** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Make the opening first
+
+*Islam and Sammy look at `open-gap.c` on the office monitor.*
+
+**Islam** “Sammy, I want this new result to come just before position one. There's already a score there. If I type over it, I'm going to lose the 72.”
+
+**Sammy** “Let's keep the 72 where it is for a moment. Look at everything from that row to the end. How many records do we need to move?”
+
+## 0:25–1:15 · Trace by original position
+
+*Show [Trace by original position](../../../assets/illustrations/c-workshop/score-series/grow-13-trace.svg) on @image1. Follow the three records to their new indexes.*
+
+**Islam** “The 72, the 73 and the hundred. Three altogether. We've only got four places and they're all in use.”
+
+**Sammy** “Exactly. So we ask for room first. After that's worked, we can shift those three records one place to the right. Have a look at the middle line on the screen.”
+
+**Islam** “I can see position one twice. Did we make a mistake there, or is that the place I'm going to write into?”
+
+## 1:15–2:20 · Check both neighbours
+
+*Show [Check both neighbours](../../../assets/illustrations/c-workshop/score-series/grow-13-result.svg) on @image1. Compare the entries above and below the new result.*
+
+**Sammy** “That's the opening. The copy we want to keep has already moved across. Now we can put position five and its score of zero into the space at index one.”
+
+**Islam** “Let me read them back. Three, five, one, two, four. And the 72's still with position one. What happens if I put the new record right at the end?”
+
+**Sammy** “Then there's nothing to shift. The program can skip that copy altogether. Try it once each way and check the two neighbours around the new result.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/13-insert-before.md) · [Previous episode](212-add-fifth.md) · [Next episode](214-borrow-again.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do we put the ramp just before the lift?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do we put the ramp just before the lift?
 
 **Episode 213** · Target 2:08 · Umicom office
@@ -90,3 +133,5 @@ Load [album-insert-before-result.png](../../../assets/illustrations/office-video
 **Sammy.** Exactly. Remember that number. We’re going to need it again.
 
 [Work through the example](../../../start/computer-to-c/growing/13-insert-before.md) · [Previous episode](212-add-fifth.md) · [Next episode](214-borrow-again.md) · [Opening series](index.md)
+
+-->

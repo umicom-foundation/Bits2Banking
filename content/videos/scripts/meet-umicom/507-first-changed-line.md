@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/507-first-changed-line.md
 
 PURPOSE:
-Stage the office conversation “Which line should I read back to the printer?”
+Demonstrate the lesson with outline-first-change.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do I report a line number I can find in the editor?
+
+**Episode 507** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Use the editor's numbering
+
+*Islam and Sammy look at `outline-first-change.c` on the office monitor.*
+
+**Islam** “Sammy, I want to open the file and go straight to the line that changed. Is that forty-two or two?”
+
+**Sammy** “Which one would you type into the editor's Go to Line box? Look down the left margin. Forty-two is the lesson number in the text. Where is it on the page?”
+
+## 0:25–1:15 · Trace the loop counter
+
+*Show [Trace the loop counter](../../../assets/illustrations/c-workshop/score-series/text-rows-07-trace.svg) on @image1. Keep the line number on screen as you compare the titles.*
+
+**Islam** “On line two. So I need to count the pairs as we read them, even if the first pair agrees.”
+
+**Sammy** “Right. We start our counter at one. Both reads succeed and the strings agree. We reach the end of the loop and the counter goes up by one. Now read the second pair aloud. Stop as soon as the shorter title ends.”
+
+**Islam** “Forty-two, The for. The first file carries on with Loop. Our program prints both lines and gives me a one at the end.”
+
+## 1:15–2:20 · Locate the first changed pair
+
+*Show [Locate the first changed pair](../../../assets/illustrations/c-workshop/score-series/text-rows-07-result.svg) on @image1. Open line two in each file and highlight the missing word.*
+
+**Sammy** “That's the exit status. We've chosen one to tell the caller we found a difference. The line number is printed separately. We can go straight to line two and see what changed.”
+
+**Islam** “Can I say the rest of the file is correct? I can only see one difference on the screen.”
+
+**Sammy** “Look at the break just after the print statements. We stopped there. To see the other path, compare the original file with itself and watch what happens when both reads reach the end.”
+
+[Follow the written steps](../../../start/computer-to-c/compare-lines/07-first-changed-line.md) · [Previous episode](506-read-in-pairs.md) · [Next episode](508-a-shorter-copy.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which line should I read back to the printer?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which line should I read back to the printer?
 
 **Episode 507** · Target 2:10 · Umicom office
@@ -88,3 +131,5 @@ Load [line-first-changed-line-result.png](../../../assets/illustrations/office-v
 **Sammy.** He might. Let’s keep this version for when you only need the first difference.
 
 [Work through the example](../../../start/computer-to-c/compare-lines/07-first-changed-line.md) · [Previous episode](506-read-in-pairs.md) · [Next episode](508-a-shorter-copy.md) · [Opening series](index.md)
+
+-->

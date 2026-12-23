@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/281-whole-number.md
 
 PURPOSE:
-Stage the office conversation “Why did typing 17B bring up photograph 17?”
+Show how to read a complete decimal line number with parse-line-number.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does the program refuse 10x when it starts with 10?
+
+**Episode 281** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check each digit
+
+*Sara and Sammy look at `parse-line-number.c` on the office monitor.*
+
+**Sara** “Sammy, I've typed ten and caught the x key as well. You've got the number you wanted at the beginning. Why won't you take it?”
+
+**Sammy** “Let me cover the x up for a second. Read the first character. It's a one. Now bring the zero down beside it. What's the value we've built up so far?”
+
+## 0:25–1:15 · Trace a rejected request
+
+*Show [Trace a rejected request](../../../assets/illustrations/c-workshop/score-series/mark-09-trace.svg) on @image1. Stop at ten, then uncover the final character.*
+
+**Sara** “Ten. But there's one more character. If we stop here, the terminal would take me to line ten even though I didn't type a valid number.”
+
+**Sammy** “Exactly. The rule here is that every character must be a decimal digit. And we need a line between one and thirteen. Let's see what happens with the last three requests.”
+
+**Sara** “Zero is a digit. I thought that one would be accepted. Is that the difference between checking the characters and checking the value?”
+
+## 1:15–2:20 · Compare valid and invalid requests
+
+*Show [Compare valid and invalid requests](../../../assets/illustrations/c-workshop/score-series/mark-09-result.svg) on @image1. Compare the two limits and explain what the printed ones mean.*
+
+**Sammy** “Yes. Zero passes the digit check, but there's no line zero in the editor. Thirteen is the last line we have. What would the one alongside thirteen mean?”
+
+**Sara** “It means yes, thirteen is allowed. It doesn't mean take me to line one. Would zero followed by one and zero work?”
+
+**Sammy** “Try that spelling. We build the value in tens, so it's still ten. Then put a space at the end and see which check refuses it.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/09-whole-number.md) · [Previous episode](280-which-guide.md) · [Next episode](282-ask-for-photo.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did typing 17B bring up photograph 17?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did typing 17B bring up photograph 17?
 
 **Episode 281** · Target 2:09 · Umicom office
@@ -84,3 +127,5 @@ Load [bookmark-whole-number-result.png](../../../assets/illustrations/office-vid
 **Islam.** I’ll keep the lamp here until we know.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/09-whole-number.md) · [Previous episode](280-which-guide.md) · [Next episode](282-ask-for-photo.md) · [Opening series](index.md)
+
+-->

@@ -37,21 +37,25 @@ MIT
             line[2] != '\n') return 0;
 ~~~
 
-**Sammy** “With complete input the three values move together. With an incomplete line the receiving row remains unchanged.”
+**Adam** “Isn’t seven a valid number?”
+
+**Sammy** “It is a number. This particular format requires two digits on every line. With just one digit the next character is the newline, so the second digit check fails.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Replace just 73 with 7. Point to the second byte on that line.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate rows for the temporary and destination arrays. Leave the destination alone until the final check succeeds.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The newline fails the digit check before any arithmetic takes place.”
 
-**Sammy** “Here’s a question for the next step. Why require a newline at the end?”
+*Next question on @image1 · Why require a newline at the end?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/05-restore-name.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-restore-c/05-restore-name.md) on screen.*
+
+[Work through the example](../../../start/visitor-restore-c/05-restore-name.md) · [Previous episode](864-restore-twice.md) · [Next episode](866-restore-lines.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Why has half the name disappeared?”
 
 [Work through the example](../../../start/visitor-restore-c/05-restore-name.md) · [Previous episode](864-restore-twice.md) · [Next episode](866-restore-lines.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “With complete input the three values move together. With an incomplete line the receiving row remains unchanged.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/05-restore-name.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why require a newline at the end?”
 -->

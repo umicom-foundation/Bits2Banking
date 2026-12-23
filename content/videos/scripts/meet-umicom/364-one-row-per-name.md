@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/364-one-row-per-name.md
 
 PURPOSE:
-Stage the office conversation “Did we save that photograph twice?”
+Demonstrate the lesson with one-name-once.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why are there three letters but only two results?
+
+**Episode 364** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Make two totals
+
+*Sara and Sammy look at `one-name-once.c` on the office monitor.*
+
+**Sara** “I've searched for a. I can see three of them across the list, but there are only two names in the results. Is the program missing one?”
+
+**Sammy** “Write average, scanf and sum on separate lines. Underline every a you find. Next, put a single tick at the start of each line that has at least one underline. Count the marks separately.”
+
+## 0:25–1:15 · Count rows and letters
+
+*Show [Count rows and letters](../../../assets/illustrations/c-workshop/score-series/fragment-12-trace.svg) on @image1. Mark both a characters before ticking the row once.*
+
+**Sara** “I have three underlines and two ticks. The name average accounts for two of the underlines all by itself.”
+
+**Sammy** “The outer loop visits a name once. strchr tells us whether that name qualifies for the list. The inner loop visits each character and counts every a, including the second a in average.”
+
+**Sara** “When the inner loop moves the pointer to the end, does it lose the start of the name?”
+
+## 1:15–2:20 · Keep one result per name
+
+*Show [Keep one result per name](../../../assets/illustrations/c-workshop/score-series/fragment-12-result.svg) on @image1. Read the two totals with their headings.*
+
+**Sammy** “Look at where we set the pointer for that loop. It's a local copy. Moving it doesn't change the pointer stored in the array. Which total would you put above a menu of names?”
+
+**Sara** “Two. If I put three at the top I'd expect a third name that I could select.”
+
+**Sammy** “Change both occurrences of the search character in the program to e. Expect one name and two letters. If only one total changes, compare the letter in the condition with the one passed to strchr.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/12-one-row-per-name.md) · [Previous episode](363-little-word.md) · [Next episode](365-cases-on-paper.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did we save that photograph twice?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did we save that photograph twice?
 
 **Episode 364** · Target 2:11 · Umicom office
@@ -86,3 +129,5 @@ Load [find-one-row-per-name-result.png](../../../assets/illustrations/office-vid
 **Sara.** The number of names. There isn’t a third one to open.
 
 [Work through the example](../../../start/computer-to-c/partial-names/12-one-row-per-name.md) · [Previous episode](363-little-word.md) · [Next episode](365-cases-on-paper.md) · [Opening series](index.md)
+
+-->

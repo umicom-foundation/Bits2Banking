@@ -37,21 +37,25 @@ static void changed(GObject *source, GParamSpec *property, gpointer data)
 {
 ~~~
 
-**Sammy** “Open the list and move from 72 to 73. Read the selected position below the list. Switch back to 72.”
+**Islam** “Does the middle parameter contain the score?”
+
+**Sammy** “It describes the property that sent the notification. This function already knows which property it watches. It reads the selection from the first argument and updates the label through the last.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the three parameters into the function. Identify the one deliberately ignored.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, open the list and point to each label in order. Compare the selected text with the zero-based position below it.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The property parameter is unused. The source supplies the position and data points to the label.”
 
-**Sammy** “Here’s a question for the next step. Will the index stay with a score if I reorder the list?”
+*Next question on @image1 · Will the index stay with a score if I reorder the list?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/07-try-extra.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pick-c/07-try-extra.md) on screen.*
+
+[Work through the example](../../../start/visitor-pick-c/07-try-extra.md) · [Previous episode](714-hold-ticket.md) · [Next episode](716-save-selected.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Why does the list still show three?”
 
 [Work through the example](../../../start/visitor-pick-c/07-try-extra.md) · [Previous episode](714-hold-ticket.md) · [Next episode](716-save-selected.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Open the list and move from 72 to 73. Read the selected position below the list. Switch back to 72.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/07-try-extra.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Will the index stay with a score if I reorder the list?”
 -->

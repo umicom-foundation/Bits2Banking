@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/224-handover-guide.md
 
 PURPOSE:
-Stage the office conversation “Can I send this copy to reception?”
+Show how to calculate the mean from the current count with seven-mean.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why can’t I divide by three any more?
+
+**Episode 224** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check the numerator and denominator
+
+*Sara and Sammy look at `seven-mean.c` on the office monitor.*
+
+**Sara** “Sammy, can we go back to that average we calculated right at the beginning? I've got seven scores in the file now. Where do I change the three to a seven?”
+
+**Sammy** “Before you change it, suppose you open another file tomorrow with a different number of scores. Do you want to keep editing the program?”
+
+## 0:25–1:15 · Trace the seven scores
+
+*Show [Trace the seven scores](../../../assets/illustrations/c-workshop/score-series/grow-24-trace.svg) on @image1. Keep the zero visible when counting the seven scores.*
+
+**Sara** “No, we already keep a count. I could use that. But one of the scores is zero. Do I count that one as well?”
+
+**Sammy** “Yes. Zero gets added to the total like every other score. Let's work through it. The first five add up to 278. Now add the 72 and the 33. What do you get?”
+
+**Sara** “Three hundred and eighty-three. And I've got seven scores. I nearly used the eight at the bottom because that says how much room we've got.”
+
+## 1:15–2:20 · Check the calculation
+
+*Show [Check the calculation](../../../assets/illustrations/c-workshop/score-series/grow-24-result.svg) on @image1. Compare the printed mean with the calculation on paper.*
+
+**Sammy** “That's exactly why we've kept those two numbers separate. Now look at the conversion just before the division. We want to keep the fractional part of the answer.”
+
+**Sara** “I've got 54.71 on the screen. The calculator gives me a few more digits, but the first two after the point agree. Where can I see the seven records?”
+
+**Sammy** “Open the new file. Count the rows underneath the heading, check the last two positions and add up the values independently. That gives you a check on both numbers we divided.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/24-handover-guide.md) · [Previous episode](223-two-arrivals.md) · [Next episode](225-shorter-list.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I send this copy to reception?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I send this copy to reception?
 
 **Episode 224** · Target 2:19 · Umicom office
@@ -94,3 +137,5 @@ Load [album-handover-guide-result.png](../../../assets/illustrations/office-vide
 [Work through the example](../../../start/computer-to-c/growing/24-handover-guide.md) · [Previous episode](223-two-arrivals.md) · [Opening series](index.md)
 
 [Next episode · If the count changes, where does the last picture go?](225-shorter-list.md)
+
+-->

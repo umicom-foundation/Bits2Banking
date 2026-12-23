@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/365-cases-on-paper.md
 
 PURPOSE:
-Stage the office conversation “Does the capital letter make a difference?”
+Demonstrate the lesson with lower-fragment.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Should AvE find average?
+
+**Episode 365** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Keep the original spelling
+
+*Islam and Sammy look at `lower-fragment.c` on the office monitor.*
+
+**Islam** “I typed a capital A without thinking. My saved names are all lowercase. Do I have to change the names in the file to make that search work?”
+
+**Sammy** “Leave the file alone. Write AvE in one row and make a lowercase copy in a second row. Include a space for the terminating zero in both arrays. Which row would you compare with average?”
+
+## 0:25–1:15 · Make a separate copy
+
+*Show [Make a separate copy](../../../assets/illustrations/c-workshop/score-series/fragment-13-trace.svg) on @image1. Indicate the terminator in the last position of each array.*
+
+**Islam** “I'd compare the lowercase copy. The middle v stays the same. Only the two capitals need to change.”
+
+**Sammy** “The function tolower takes one character value at a time. We convert the input byte to unsigned char before passing it in. After the loop we add the terminating zero so the copy is a complete C string.”
+
+**Islam** “I thought a three-letter word only needed three places. Why did we use the size of the original array here?”
+
+## 1:15–2:20 · Check both spellings
+
+*Show [Check both spellings](../../../assets/illustrations/c-workshop/score-series/fragment-13-result.svg) on @image1. Read the original and the copy in the same output line.*
+
+**Sammy** “In this declaration the original is an array containing three letters and an ending zero. Its size includes that fourth position. Which spelling can you still show to the person who typed it?”
+
+**Islam** “AvE exactly as entered. And the copy lets me search the names without changing anything on disk.”
+
+**Sammy** “Change the request to VER. The copy should read ver and the prefix test should fail. To find those letters inside the name, which function would you use? Compare with lesson 7.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/13-cases-on-paper.md) · [Previous episode](364-one-row-per-name.md) · [Next episode](366-space-pending.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Does the capital letter make a difference?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Does the capital letter make a difference?
 
 **Episode 365** · Target 2:11 · Umicom office
@@ -84,3 +127,5 @@ Load [find-cases-on-paper-result.png](../../../assets/illustrations/office-video
 **Sara.** Good. I can leave the phone settings alone then.
 
 [Work through the example](../../../start/computer-to-c/partial-names/13-cases-on-paper.md) · [Previous episode](364-one-row-per-name.md) · [Next episode](366-space-pending.md) · [Opening series](index.md)
+
+-->

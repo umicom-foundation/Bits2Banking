@@ -29,11 +29,15 @@ The loop takes a function as an argument. Each call chooses a different function
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/visit_scores/step-1.svg)
 
+**What stays the same when I change the layout?**
+
+Both calls walk through the same numbers in the same order. Only the function passed at the end changes. Follow where the loop hands it an index and a value.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `visit(a, n, row);` in `visit_scores.c`.
-3. Predict the result of this experiment. Compare the last argument of the two calls in main.
+3. Compare the last argument of the two calls in main.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -114,4 +118,8 @@ Keep the visitor name. Set `requested` to five and rebuild. Count the number of 
 
 [Previous](00-practice.md) · [Next](02-print-select.md) · [Course contents](index.md) · [Office conversation 829](../../videos/scripts/meet-umicom/829-print-preview.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Compare the last argument of the two calls in main.
 -->

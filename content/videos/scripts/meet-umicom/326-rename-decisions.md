@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/326-rename-decisions.md
 
 PURPOSE:
-Stage the office conversation “Why is the same name sometimes all right?”
+Show how to tell a repeated request from a name conflict with rename-replies.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why are there two replies when neither request changes anything?
+
+**Episode 326** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Predict each result
+
+*Adam and Sammy look at `rename-replies.c` on the office monitor.*
+
+**Adam** “Sammy, I tried two changes and ended up with exactly what I started with. Why does the function give me different replies?”
+
+**Sammy** “Let's take the first request. Read me the name you've got already and then the name you've asked the program to give it.”
+
+## 0:25–1:15 · Read the proposed edits
+
+*Show [Read the proposed edits](../../../assets/illustrations/c-workshop/score-series/named-14-trace.svg) on @image1. Point to the two different owners of the original spellings.*
+
+**Adam** “Sum, and then sum again. Well, there's nothing to do there. The second time I asked for average. That's a different word.”
+
+**Sammy** “It is. Now look down one row. If I let you use average for the first entry as well, what would happen when you asked me to open average?”
+
+**Adam** “You wouldn't know whether I meant nine or ten. So the first time I already had what I wanted. The second time you couldn't give it to me.”
+
+## 1:15–2:20 · Check each comparison
+
+*Show [Check each comparison](../../../assets/illustrations/c-workshop/score-series/named-14-result.svg) on @image1. Read the comparison beside each one before checking the first record.*
+
+**Sammy** “That's the difference we're recording. Have a look at the two comparisons in the code and then at the two ones in the output. Are they answering the same question?”
+
+**Adam** “No. One asks whether the name was unchanged. The other asks whether the new name was taken. Both answers are yes.”
+
+**Sammy** “Try changing the name you're looking for to input. We don't have that entry in this table. See which check runs first and decide what you'd want the program to tell you this time.”
+
+[Follow the written steps](../../../start/computer-to-c/named-marks/14-rename-decisions.md) · [Previous episode](325-new-label.md) · [Next episode](327-move-one-mark.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why is the same name sometimes all right?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why is the same name sometimes all right?
 
 **Episode 326** · Target 2:13 · Umicom office
@@ -86,3 +129,5 @@ Load [names-rename-decisions-result.png](../../../assets/illustrations/office-vi
 **Adam.** Ask for west door this time. That’s the name on the card now.
 
 [Work through the example](../../../start/computer-to-c/named-marks/14-rename-decisions.md) · [Previous episode](325-new-label.md) · [Next episode](327-move-one-mark.md) · [Opening series](index.md)
+
+-->

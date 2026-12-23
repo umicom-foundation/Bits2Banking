@@ -37,21 +37,25 @@ MIT
     for (size_t i = 0; i < sizeof scores / sizeof scores[0]; ++i) {
 ~~~
 
-**Sammy** “If each counter reads one, check that you increment the old value.”
+**Sara** “There’s only one zero between the braces. What fills the rest?”
+
+**Sammy** “The first element gets the explicit initialiser. C supplies zero for the remaining integers in this initialised array. That rule matters when we add the first mark to a counter.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Predict the contents before the first loop.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, put the input row above the counter array. Use separate pointers for the input position and the counter selected by that value.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “All counts start at zero.”
 
-**Sammy** “Here’s a question for the next step. How does an input become an index?”
+*Next question on @image1 · How does an input become an index?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/03-quantity-groups.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-counts-c/03-quantity-groups.md) on screen.*
+
+[Work through the example](../../../start/visitor-counts-c/03-quantity-groups.md) · [Previous episode](670-file-quantity.md) · [Next episode](672-request-bars.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Where should I put the next mark?”
 
 [Work through the example](../../../start/visitor-counts-c/03-quantity-groups.md) · [Previous episode](670-file-quantity.md) · [Next episode](672-request-bars.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If each counter reads one, check that you increment the old value.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/03-quantity-groups.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How does an input become an index?”
 -->

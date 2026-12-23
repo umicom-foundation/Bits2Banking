@@ -37,21 +37,25 @@ MIT
     for (size_t i = 0; same && i < n; ++i)
 ~~~
 
-**Sammy** “The two checks answer separate questions. An ordered result can still lose a value.”
+**Adam** “Why check the lengths before checking individual values?”
+
+**Sammy** “If one array contains an extra element it cannot be a rearrangement of the other. The length comparison catches that case before any frequency scan is needed.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Restore the output and append another 500 to it.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, place the input above the proposed result. Mark neighbouring pairs for the order check and occurrences for the count check.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Order holds. The unequal lengths make same false immediately.”
 
-**Sammy** “Here’s a question for the next step. When can the count comparisons stop?”
+*Next question on @image1 · When can the count comparisons stop?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/05-proof-extra.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-verify-c/05-proof-extra.md) on screen.*
+
+[Work through the example](../../../start/visitor-verify-c/05-proof-extra.md) · [Previous episode](792-proof-totals.md) · [Next episode](794-proof-first.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “What can you miss after ticking every box?”
 
 [Work through the example](../../../start/visitor-verify-c/05-proof-extra.md) · [Previous episode](792-proof-totals.md) · [Next episode](794-proof-first.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The two checks answer separate questions. An ordered result can still lose a value.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/05-proof-extra.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. When can the count comparisons stop?”
 -->

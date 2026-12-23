@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/186-agreement.md
 
 PURPOSE:
-Stage the office conversation “What if we both made the same correction?”
+Show how to recognise a change already present with already-applied.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Do we need to apply the same change twice?
+
+**Episode 186** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Name the four outcomes
+
+*Islam and Sammy look at `already-applied.c` on the office monitor.*
+
+**Islam** “Sammy, I was just about to change 72 to 33, but the current file already says 33. Do I need to go through the change again?”
+
+**Sammy** “Let's see. I'll cover the original number for a moment. Tell me what you have in the two columns you can still see.”
+
+## 0:25–1:15 · Compare the two later readings
+
+*Show [Compare the two later readings](../../../assets/illustrations/c-workshop/score-series/edit-24-trace.svg) on @image1. Cover the original score and compare the other two.*
+
+**Islam** “Thirty-three on the left and 33 on the right. They're the same. But if I look at the original score, both of them have changed.”
+
+**Sammy** “They have. And they've arrived at the same answer. That's the first question our function asks. Do the two later readings agree with each other?”
+
+**Islam** “So it doesn't need to work out who got there first. It can just leave the current value alone. Is that what the first return is for?”
+
+## 1:15–2:20 · Check the returned choice
+
+*Show [Check the returned choice](../../../assets/illustrations/c-workshop/score-series/edit-24-result.svg) on @image1. Show that both changed and unchanged values can agree.*
+
+**Sammy** “Exactly. Follow it back to the line that prints the result. We're checking whether the answer we got was Agree. What would you expect if all three numbers were 72?”
+
+**Islam** “I'd still say they agree. Nothing has changed this time, but the two numbers we're looking at are still equal.”
+
+**Sammy** “Let's run both cases. There you are. They give us the same decision for two different reasons. Keep both of those examples handy. They'll come in useful when we check that the function works the way we intended.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/24-agreement.md) · [Previous episode](185-three-copies.md) · [Next episode](187-old-note.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if we both made the same correction?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if we both made the same correction?
 
 **Episode 186** · Target 2:32 · Umicom office
@@ -102,3 +145,5 @@ Load [caption-agreement-result.png](../../../assets/illustrations/office-video/c
 **Sammy.** Good. And while you’re doing that, I’ve got a note here that looks like an instruction to put the old name back. Let’s find out whether it really is.
 
 [Work through the example](../../../start/computer-to-c/editing/24-agreement.md) · [Previous episode](185-three-copies.md) · [Next episode](187-old-note.md) · [Opening series](index.md)
+
+-->

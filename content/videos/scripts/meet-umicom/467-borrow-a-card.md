@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/467-borrow-a-card.md
 
 PURPOSE:
-Stage the office conversation “Can I see the card you found?”
+Demonstrate the lesson with borrow-topic.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# How do we tell whether the pointer refers to a lesson?
+
+**Episode 467** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Compare two searches
+
+*Adam and Sammy look at `borrow-topic.c` on the office monitor.*
+
+**Adam** “Sammy, the function has returned a pointer instead of a title. How do I know there's a lesson at the other end before I try to print it?”
+
+**Sammy** “Look up 50 and then 49 in the four-entry extract. For the first request, point to the matching structure. For the second, leave your finger off the page. What could a function return to represent that second result?”
+
+## 0:25–1:15 · Read the pointer result
+
+*Show [Read the pointer result](../../../assets/illustrations/c-workshop/score-series/outline-key-07-trace.svg) on @image1. Trace the first result to its structure.*
+
+**Adam** “A null pointer. It tells me the search has no entry to give me. It doesn't mean that lesson forty-nine is missing from the full course.”
+
+**Sammy** “The function returns the address of a matching entry or a null pointer. The condition on the pointer checks the pointer before the program uses the arrow operator. The caller reads the existing structure through a pointer to const.”
+
+**Adam** “If the function returns, is the address it found still usable?”
+
+## 1:15–2:20 · Use the two branches
+
+*Show [Use the two branches](../../../assets/illustrations/c-workshop/score-series/outline-key-07-result.svg) on @image1. Point to the branch that avoids reading a missing entry.*
+
+**Sammy** “Look at where the four lessons are defined. The outline exists for the life of this program. Would the same reasoning work for an array created as an ordinary local variable inside the search?”
+
+**Adam** “No. A local array wouldn't survive the return. Here the pointer refers to the outline that was already there when we called the function.”
+
+**Sammy** “Try lesson 41 and then 120. Check both responses against the four entries. Leave the null check in place. Which object owns the title you print when the search succeeds?”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/07-borrow-a-card.md) · [Previous episode](466-conflicting-cards.md) · [Next episode](468-album-caption.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I see the card you found?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I see the card you found?
 
 **Episode 467** · Target 2:07 · Umicom office
@@ -90,3 +133,5 @@ Load [match-borrow-a-card-result.png](../../../assets/illustrations/office-video
 **Sammy.** Exactly. If you want to use that answer later, you need to know how long the original card is going to be there.
 
 [Work through the example](../../../start/computer-to-c/match-photos/07-borrow-a-card.md) · [Previous episode](466-conflicting-cards.md) · [Next episode](468-album-caption.md) · [Opening series](index.md)
+
+-->

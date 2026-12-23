@@ -29,11 +29,15 @@ A shorter key fails the length check even when its letters match.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/word_limits/step-6.svg)
 
+**Wouldn’t the first three characters still match?**
+
+They would. That’s why the length check comes first. The three letters of the shortened key cannot fill the five positions in the word. The second comparison is skipped.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (n == strlen(key) && strncmp(s, key, n) == 0) {` in `word_limits.c`.
-3. Predict the result of this experiment. Search for wor instead.
+3. Search for wor instead.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -139,4 +143,8 @@ Replace the two spaces in the fourth name with one. Leave the expected number un
 
 [Previous](05-case-choice.md) · [Next](07-one-word-prompt.md) · [Course contents](index.md) · [Office conversation 610](../../videos/scripts/meet-umicom/610-check-word.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Search for wor instead.
 -->

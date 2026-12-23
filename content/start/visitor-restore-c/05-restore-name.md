@@ -29,11 +29,15 @@ The second character must be a digit. Logical OR stops as soon as the line is kn
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_lines/step-5.svg)
 
+**Isn’t seven a valid number?**
+
+It is a number. This particular format requires two digits on every line. With just one digit the next character is the newline, so the second digit check fails.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `line[1] < '0' || line[1] > '9' ||` in `check_lines.c`.
-3. Predict the result of this experiment. Replace just 73 with 7. Point to the second byte on that line.
+3. Replace just 73 with 7. Point to the second byte on that line.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -114,4 +118,8 @@ Underline all the bytes after the embedded zero in the first string. Would the q
 
 [Previous](04-restore-twice.md) · [Next](06-restore-lines.md) · [Course contents](index.md) · [Office conversation 865](../../videos/scripts/meet-umicom/865-restore-name.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Replace just 73 with 7. Point to the second byte on that line.
 -->

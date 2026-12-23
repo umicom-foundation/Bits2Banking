@@ -29,11 +29,15 @@ The midpoint sequence differs for the two extreme values.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/search_interval/step-8.svg)
 
+**Does the search begin at a different place for the largest number?**
+
+The initial bounds are the same in both runs. Compare the first position printed, then trace how the first comparison sends the two searches in opposite directions.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("Try %zu\n", mid);` in `search_interval.c`.
-3. Predict the result of this experiment. Run with 1 and then 500.
+3. Run with 1 and then 500.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -168,4 +172,8 @@ If you remember the beginning of a name, tickets 3 and 4 could help. If you reme
 
 [Compare the whole name, the beginning and a match anywhere](../visitor-prefix-c/01-start-of-name.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Run with 1 and then 500.
 -->

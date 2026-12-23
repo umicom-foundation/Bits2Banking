@@ -29,11 +29,15 @@ static int mean(const int a[], size_t n, double *out)
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_mean/step-1.svg)
 
+**Which answer should the caller read first?**
+
+Check the integer status first. On success, the function has written the mean through the pointer. On failure, a number left in that location may belong to a previous call.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `static int mean(const int a[], size_t n, double *out)` in `check_mean.c`.
-3. Predict the result of this experiment. Find both outputs and mark their types.
+3. Find both outputs and mark their types.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -142,4 +146,8 @@ No. This check compares a return value. It never opens a file. To find out wheth
 
 [Previous](00-practice.md) · [Next](02-check-failure.md) · [Course contents](index.md) · [Office conversation 773](../../videos/scripts/meet-umicom/773-check-ready.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Find both outputs and mark their types.
 -->

@@ -29,11 +29,15 @@ The function stores unconfirmed values in a local array. That array is separate 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_lines/step-2.svg)
 
+**Why can’t I see the first two valid scores in the final output?**
+
+They were written to a temporary array inside the function. The copy into the caller’s array starts only after the whole input passes. Follow the early return on the missing line.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int next[3];` in `check_lines.c`.
-3. Predict the result of this experiment. Trace a short file through the loop. Mark the first two cells of next.
+3. Trace a short file through the loop. Mark the first two cells of next.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -114,4 +118,8 @@ On paper put `BOOK 2` and `4` in the same file. Which message should come first?
 
 [Previous](01-restore-empty.md) · [Next](03-restore-cut.md) · [Course contents](index.md) · [Office conversation 862](../../videos/scripts/meet-umicom/862-restore-heading.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace a short file through the loop. Mark the first two cells of next.
 -->

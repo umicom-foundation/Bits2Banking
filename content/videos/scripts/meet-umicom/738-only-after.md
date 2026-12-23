@@ -37,21 +37,25 @@ MIT
         printf("Shared prefix: %zu\n", i);
 ~~~
 
-**Sammy** “If the program reports equality, check whether it compares every position or just the totals.”
+**Sara** “Could the shorter row still match everything we’ve checked?”
+
+**Sammy** “Yes. Reaching the end of one row proves only that the part we compared was equal. Compare the lengths to decide whether there are unmatched elements left over.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Replace the contents of b with just 72 and 73.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, line up the arrays by position. Mark the end of each row and stop at the first mismatch or exhausted input.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Shared prefix is 2. There is no third value in b to print.”
 
-**Sammy** “Here’s a question for the next step. What proves that the two inputs match?”
+*Next question on @image1 · What proves that the two inputs match?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/06-only-after.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-compare-c/06-only-after.md) on screen.*
+
+[Work through the example](../../../start/visitor-compare-c/06-only-after.md) · [Previous episode](737-only-before.md) · [Next episode](739-account-for-all.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “How did we miss Nura?”
 
 [Work through the example](../../../start/visitor-compare-c/06-only-after.md) · [Previous episode](737-only-before.md) · [Next episode](739-account-for-all.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the program reports equality, check whether it compares every position or just the totals.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/06-only-after.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What proves that the two inputs match?”
 -->

@@ -37,21 +37,25 @@ MIT
     for (size_t i = 0; i < length; ++i) {
 ~~~
 
-**Sammy** “If the debugger says there is no such variable, check which function and source line are active.”
+**Sara** “If I can see the initialisation line, can I read the sum already?”
+
+**Sammy** “A debugger often shows the next statement to execute. Step past the initialisation before trusting the variable. Use the displayed source line to decide when to inspect it.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use next until the loop header appears, then print sum.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the debugger prompt and the current source line together. Enter one command at a time and distinguish the next instruction from the last completed one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The total is zero before the first addition.”
 
-**Sammy** “Here’s a question for the next step. Which integer is about to be added?”
+*Next question on @image1 · Which integer is about to be added?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/03-queue-next.md) on screen.*
+*Keep the current debugger session for the next command. Leave the [written exercise](../../../start/visitor-debug-c/03-queue-next.md) on screen.*
+
+[Work through the example](../../../start/visitor-debug-c/03-queue-next.md) · [Previous episode](806-queue-arguments.md) · [Next episode](808-queue-step.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Has the highlighted line run yet?”
 
 [Work through the example](../../../start/visitor-debug-c/03-queue-next.md) · [Previous episode](806-queue-arguments.md) · [Next episode](808-queue-step.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the debugger says there is no such variable, check which function and source line are active.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/03-queue-next.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which integer is about to be added?”
 -->

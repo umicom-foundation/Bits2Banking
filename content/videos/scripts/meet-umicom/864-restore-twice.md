@@ -37,21 +37,25 @@ MIT
         if (line[0] < '0' || line[0] > '9' ||
 ~~~
 
-**Sammy** “Draw two rows of three cells. Leave the receiving row at zero while you check each line. Move the values only after the final read confirms the end.”
+**Islam** “Could I look at the first character to see whether the read succeeded?”
+
+**Sammy** “Use the function’s return value first. After a failed read you have no new string to inspect. This branch leaves the function before checking either digit.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Set the input to the empty string. Trace the first read.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate rows for the temporary and destination arrays. Leave the destination alone until the final check succeeds.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The function returns zero immediately. The receiver remains unchanged.”
 
-**Sammy** “Here’s a question for the next step. How does a one-digit line fail?”
+*Next question on @image1 · How does a one-digit line fail?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/04-restore-twice.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-restore-c/04-restore-twice.md) on screen.*
+
+[Work through the example](../../../start/visitor-restore-c/04-restore-twice.md) · [Previous episode](863-restore-cut.md) · [Next episode](865-restore-name.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Why is number 41 allowed twice on the phone?”
 
 [Work through the example](../../../start/visitor-restore-c/04-restore-twice.md) · [Previous episode](863-restore-cut.md) · [Next episode](865-restore-name.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Draw two rows of three cells. Leave the receiving row at zero while you check each line. Move the values only after the final read confirms the end.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-restore-c/04-restore-twice.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How does a one-digit line fail?”
 -->

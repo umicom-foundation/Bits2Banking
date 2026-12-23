@@ -29,11 +29,15 @@ struct score {
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_rows/step-1.svg)
 
+**Do I need two separate arrays?**
+
+Look inside the braces of the structure declaration. One object contains both members. When you take a copy of that object you get the number and its associated value together.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `struct score {` in `score_rows.c`.
-3. Predict the result of this experiment. Draw two columns for number and value.
+3. Draw two columns for number and value.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -132,4 +136,8 @@ Enter `Alexandra` followed by `Al`. Will the program print `Alexandra`, `Alex` o
 
 [Previous](00-practice.md) · [Next](02-separate-names.md) · [Course contents](index.md) · [Office conversation 573](../../videos/scripts/meet-umicom/573-shared-line.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Draw two columns for number and value.
 -->

@@ -29,11 +29,15 @@ Literal brackets mark each argument boundary. A leading or trailing space is eas
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/show_arguments/step-6.svg)
 
+**How can I tell whether that space was kept?**
+
+Look between the opening bracket and the first visible letter. The brackets come from the format. Any gap inside them is part of the argument and contributes to its byte count.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `printf("%d [%s] %zu bytes\n", i, s, strlen(s));` in `show_arguments.c`.
-3. Predict the result of this experiment. Pass ' HI!' with one leading space between the quotes.
+3. Pass ' HI!' with one leading space between the quotes.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -123,4 +127,8 @@ Run it again with just `register.txt later.txt`. Read the new summary and then t
 
 [Previous](05-desk-lines.md) · [Next](07-desk-predict.md) · [Course contents](index.md) · [Office conversation 786](../../videos/scripts/meet-umicom/786-desk-many.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Pass ' HI!' with one leading space between the quotes.
 -->

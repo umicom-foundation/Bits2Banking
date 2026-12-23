@@ -29,11 +29,15 @@ A failed search returns a null pointer. We must check that result before doing a
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/text_positions/step-4.svg)
 
+**What happens to the print statements further down?**
+
+Follow the return inside the branch. A failed search ends this run before either subtraction. Change both searches together so they continue to look for the same character.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (found == NULL) {` in `text_positions.c`.
-3. Predict the result of this experiment. Change both search characters to uppercase O and rebuild. Check where execution ends.
+3. Change both search characters to uppercase O and rebuild. Check where execution ends.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -140,4 +144,8 @@ The original example shows a row that disappears. This time the number survives 
 
 [Previous](03-choose-row.md) · [Next](05-same-spelling.md) · [Course contents](index.md) · [Office conversation 616](../../videos/scripts/meet-umicom/616-replace-results.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change both search characters to uppercase O and rebuild. Check where execution ends.
 -->

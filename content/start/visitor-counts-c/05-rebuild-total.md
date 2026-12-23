@@ -29,11 +29,15 @@ A score outside the allowed interval cannot index this table.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_counts/step-5.svg)
 
+**Couldn’t we check the range after we increment?**
+
+The increment already reads and writes an array element. If the score lies outside the allowed interval, that access would already be invalid. Check before using the score as an index.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (value < 0 || value > 100) return 1;` in `score_counts.c`.
-3. Predict the result of this experiment. Replace the last input with 101.
+3. Replace the last input with 101.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -129,4 +133,8 @@ Predict what happens if you add just `report.frequency[q]` to `from_groups`. Cha
 
 [Previous](04-request-bars.md) · [Next](06-mean-badges.md) · [Course contents](index.md) · [Office conversation 673](../../videos/scripts/meet-umicom/673-rebuild-total.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Replace the last input with 101.
 -->

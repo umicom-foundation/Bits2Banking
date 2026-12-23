@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/300-same-again.md
 
 PURPOSE:
-Stage the office conversation “Did Back work if the picture stayed the same?”
+Show how to avoid an immediate duplicate in the history with same-line.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# If I ask for line 10 twice, do I have to press Back twice?
+
+**Episode 300** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Choose when to add an entry
+
+*Islam and Sammy look at `same-line.c` on the office monitor.*
+
+**Islam** “Sammy, I've asked for line ten twice. When I press Back am I going to sit here looking at the same line wondering if the key works?”
+
+**Sammy** “Let's see what we keep. Start on nine. Now ask for ten. How many places have we visited so far?”
+
+## 0:25–1:15 · Follow the current line
+
+*Show [Follow the current line](../../../assets/illustrations/c-workshop/score-series/mark-30-trace.svg) on @image1. Pause with the third request and point to the earlier 10.*
+
+**Islam** “Two. And now I've asked for ten again. The number underneath hasn't changed. Have you checked every place we've been to see whether ten is already there?”
+
+**Sammy** “Look at the comparison in the code. We're only asking whether the requested line is the one you're on now. If it is, there's no movement to record.”
+
+**Islam** “So if I go to eleven and come back to ten, you'd keep that second visit because I've actually been somewhere in between.”
+
+## 1:15–2:20 · Compare the two visits to 10
+
+*Show [Compare the two visits to 10](../../../assets/illustrations/c-workshop/score-series/mark-30-result.svg) on @image1. Compare the count at the immediate repeat with the final count.*
+
+**Sammy** “Let's do it. Read the five requests from the top and the number of entries we kept each time. Where did the count stay still?”
+
+**Islam** “Only on the third request. At the end I've got four entries. If I go back once now, I should see eleven, even though ten occurs twice in the list.”
+
+**Sammy** “Exactly. Put the four entries on paper and trace Back all the way to the beginning. You should pass through the earlier visit to ten on your way to nine.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/30-same-again.md) · [Previous episode](299-edge-buttons.md) · [Next episode](301-new-direction.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did Back work if the picture stayed the same?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did Back work if the picture stayed the same?
 
 **Episode 300** · Target 2:19 · Umicom office
@@ -88,3 +131,5 @@ Load [trail-same-again-result.png](../../../assets/illustrations/office-video/tr
 **Islam.** I’ll write those numbers down first.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/30-same-again.md) · [Previous episode](299-edge-buttons.md) · [Next episode](301-new-direction.md) · [Opening series](index.md)
+
+-->

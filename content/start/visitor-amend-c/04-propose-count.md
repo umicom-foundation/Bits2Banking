@@ -28,11 +28,15 @@ The address operator selects the first integer in copy. The pointer gives that s
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/copy_array/step-4.svg)
 
+**Does first hold the score or the address?**
+
+Start with the array member of the copy. The subscript selects one integer. The ampersand takes its address. That’s the value held in the pointer.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int *first = &copy.value[0];` in `copy_array.c`.
-3. Predict the result of this experiment. Follow the expression after the equals sign from copy to value and then to cell zero. Mark that cell with an arrow.
+3. Follow the expression after the equals sign from copy to value and then to cell zero. Mark that cell with an arrow.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -127,4 +131,8 @@ Change `.row = 4` to `.row = 6`. Six requests occupy rows zero to five. All thre
 
 [Previous](03-equal-total.md) · [Next](05-audit-change.md) · [Course contents](index.md) · [Office conversation 704](../../videos/scripts/meet-umicom/704-propose-count.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Follow the expression after the equals sign from copy to value and then to cell zero. Mark that cell with an arrow.
 -->

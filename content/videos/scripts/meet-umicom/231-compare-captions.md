@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/231-compare-captions.md
 
 PURPOSE:
-Stage the office conversation “Why do both captions start with L?”
+Show how to compare two C function names with compare-calls.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which comes first in an index, printf or scanf?
+
+**Episode 231** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Compare the first different characters
+
+*Islam and Sammy look at `compare-calls.c` on the office monitor.*
+
+**Islam** “Sammy, I want to put these two function names in alphabetical order. I can see the p comes before the s. How do you ask C to compare them?”
+
+**Sammy** “Have a look at the first line inside main. The function is called strcmp. What do you think those last three letters stand for?”
+
+## 0:25–1:15 · Find the deciding characters
+
+*Show [Find the deciding characters](../../../assets/illustrations/c-workshop/score-series/grow-34-trace.svg) on @image1. Point at the first character in each name.*
+
+**Islam** “Compare. So if I give it printf and scanf in that order, does it give me the difference between p and s?”
+
+**Sammy** “You might get that difference on your computer. The useful part is the sign. Here the first name comes before the second, so we're looking for a number less than zero.”
+
+**Islam** “Hang on. You've got a one on the screen. I was expecting a negative number. What did you actually print?”
+
+## 1:15–2:20 · Check order and equality
+
+*Show [Check order and equality](../../../assets/illustrations/c-workshop/score-series/grow-34-result.svg) on @image1. Exchange the first two arguments and keep the equality test unchanged.*
+
+**Sammy** “Read the expression after the comma. I asked whether order was less than zero. C gives us one when that's true. What would you expect if I swapped the names around?”
+
+**Islam** “The comparison would go the other way, so that question would give me zero. What about the two identical names underneath?”
+
+**Sammy** “There we test for equality. Compare the two strings, then check whether the result is zero. Change just the last letter in one copy and see which answer changes.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/34-compare-captions.md) · [Previous episode](230-check-positions.md) · [Next episode](232-page-slips.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why do both captions start with L?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why do both captions start with L?
 
 **Episode 231** · Target 2:13 · Umicom office
@@ -92,3 +135,5 @@ Load [album-compare-captions-result.png](../../../assets/illustrations/office-vi
 **Islam.** Which page do I turn to?
 
 [Work through the example](../../../start/computer-to-c/growing/34-compare-captions.md) · [Previous episode](230-check-positions.md) · [Next episode](232-page-slips.md) · [Opening series](index.md)
+
+-->

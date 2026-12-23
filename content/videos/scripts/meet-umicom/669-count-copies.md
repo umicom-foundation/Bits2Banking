@@ -37,21 +37,25 @@ MIT
     unsigned frequency[101] = {0};
 ~~~
 
-**Sammy** “Frequency means the number of occurrences of a value.”
+**Islam** “If I see the same number twice, do I give it a second row?”
+
+**Sammy** “Write the number once. Each time it occurs, put a mark next to that same number. The array of counters will do the same job as those marks.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Tally the four input values on paper.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, put the input row above the counter array. Use separate pointers for the input position and the counter selected by that value.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “There are three distinct scores.”
 
-**Sammy** “Here’s a question for the next step. Why reserve a hundred and one counters?”
+*Next question on @image1 · Why reserve a hundred and one counters?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/01-count-copies.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-counts-c/01-count-copies.md) on screen.*
+
+[Work through the example](../../../start/visitor-counts-c/01-count-copies.md) · [Previous episode](668-paged-file.md) · [Next episode](670-file-quantity.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “How many badges should I print?”
 
 [Work through the example](../../../start/visitor-counts-c/01-count-copies.md) · [Previous episode](668-paged-file.md) · [Next episode](670-file-quantity.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Frequency means the number of occurrences of a value.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/01-count-copies.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why reserve a hundred and one counters?”
 -->

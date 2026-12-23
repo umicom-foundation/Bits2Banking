@@ -37,21 +37,25 @@ MIT
     }
 ~~~
 
-**Sammy** “The second match is at character index 3. The last is at index 10.”
+**Adam** “Which of those two numbers do I use to look back into the text?”
+
+**Sammy** “The number on the left lets you choose a result starting at one. The number on the right is the position in the original text, counted from zero.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Read the line 2 -\> 3 in both directions. Find the array entry that produced it.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, number the characters from zero. Make a separate list of matching indices and number the choices from one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The second result comes from positions[1]. It contains 3, the index in the original text.”
 
-**Sammy** “Here’s a question for the next step. How do I select the last match?”
+*Next question on @image1 · How do I select the last match?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/05-allowed-ticket.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-choice-c/05-allowed-ticket.md) on screen.*
+
+[Work through the example](../../../start/visitor-choice-c/05-allowed-ticket.md) · [Previous episode](696-digit-ticket.md) · [Next episode](698-same-details.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Why can’t I open ticket four?”
 
 [Work through the example](../../../start/visitor-choice-c/05-allowed-ticket.md) · [Previous episode](696-digit-ticket.md) · [Next episode](698-same-details.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The second match is at character index 3. The last is at index 10.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-choice-c/05-allowed-ticket.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do I select the last match?”
 -->

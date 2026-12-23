@@ -37,21 +37,25 @@ MIT
         if (value < 0 || value > 100) return 1;
 ~~~
 
-**Sammy** “Put one mark beside the score for each occurrence in the input. Read the marks back in increasing order of score.”
+**Islam** “Is the position I’m reading the position I’m counting at?”
+
+**Sammy** “First use the loop index to pick an input. Now look at the value you just picked. After the range check, that value selects a different array, the counters.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the final input position.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, put the input row above the counter array. Use separate pointers for the input position and the counter selected by that value.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “Index 3 contains 72. Counter 72 is selected.”
 
-**Sammy** “Here’s a question for the next step. Why check both limits?”
+*Next question on @image1 · Why check both limits?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/04-request-bars.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-counts-c/04-request-bars.md) on screen.*
+
+[Work through the example](../../../start/visitor-counts-c/04-request-bars.md) · [Previous episode](671-quantity-groups.md) · [Next episode](673-rebuild-total.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “What does one mark on a chart stand for?”
 
 [Work through the example](../../../start/visitor-counts-c/04-request-bars.md) · [Previous episode](671-quantity-groups.md) · [Next episode](673-rebuild-total.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Put one mark beside the score for each occurrence in the input. Read the marks back in increasing order of score.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-counts-c/04-request-bars.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why check both limits?”
 -->

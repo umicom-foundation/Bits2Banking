@@ -37,21 +37,25 @@ MIT
     size_t n = sizeof a / sizeof a[0];
 ~~~
 
-**Sammy** “Check that you saved the row before changing its value.”
+**Sara** “How do I know where one record ends?”
+
+**Sammy** “Follow one opening brace to its matching closing brace. Inside you’ll find a number and a score. The outer pair of braces encloses the whole list of records.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Sketch the three pairs before the assignment.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the number and value columns. Keep the saved row separate and mark the assignment before updating any displayed value.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The last pair is 3 and 33.”
 
-**Sammy** “Here’s a question for the next step. How do we count records?”
+*Next question on @image1 · How do we count records?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/03-badge-fields.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-rows-c/03-badge-fields.md) on screen.*
+
+[Work through the example](../../../start/visitor-rows-c/03-badge-fields.md) · [Previous episode](574-separate-names.md) · [Next episode](576-replace-request.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Whose two copies are these?”
 
 [Work through the example](../../../start/visitor-rows-c/03-badge-fields.md) · [Previous episode](574-separate-names.md) · [Next episode](576-replace-request.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Check that you saved the row before changing its value.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-rows-c/03-badge-fields.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do we count records?”
 -->

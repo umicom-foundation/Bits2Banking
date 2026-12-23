@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/editing/29-resolution.md
 
 PURPOSE:
-Resolve one disputed title while keeping the other requests open for checking.
+Keep separate decisions for two conflicting scores.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,78 @@ LICENCE:
 MIT
 -->
 
+# Keep track of unresolved decisions
+
+Use two sets of readings. Both produce `CHECK`. Store a 1 for each position awaiting review. When you review the first position, change only its flag to zero.
+
+## 1. Count the flags
+
+A flag records whether a decision is still needed. The expression `decide(...) == CHECK` produces 1 or 0. Adding the two flags counts unresolved positions. The sum is zero only when neither needs attention.
+
+![Count each position once. After first review        0            1          1](../../../assets/illustrations/c-workshop/score-series/edit-29-trace.svg)
+
+## 2. Read `unresolved.c`
+
+Save these supporting files in the same folder. [resolve-score.h](../../../labs/native/score-series/resolve-score.h) and [resolve-score.c](../../../labs/native/score-series/resolve-score.c)
+
+Save [unresolved.c](../../../labs/native/score-series/unresolved.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include "resolve-score.h"
+#include <stdio.h>
+
+int main(void)
+{
+    int pending[] = {
+        decide(72, 73, 33) == CHECK,
+        decide(73, 72, 33) == CHECK
+    };
+    printf("Before: %d\n", pending[0] + pending[1]);
+    /* Record a review of the first position only. */
+    pending[0] = 0;
+    int left = pending[0] + pending[1];
+    printf("Remaining: %d\nReady: %d\n", left, left == 0);
+    return left != 1;
+}
+```
+
+The line `pending[0] = 0;` represents a completed review of the first position. This example tracks the remaining work. It does not choose a score or write a file.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `unresolved.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra unresolved.c resolve-score.c -o unresolved.exe
+.\unresolved.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra unresolved.c resolve-score.c -o unresolved
+./unresolved
+echo $?
+```
+
+![Check after the first decision. Ready: 0](../../../assets/illustrations/c-workshop/score-series/edit-29-result.svg)
+
+Insert `pending[1] = 0;` after the first assignment. Expect no remaining positions and Ready equal to 1. Update the final check to `return left != 0;` for this variation. If the first review already cleared both, check which elements you wrote.
+
+[Practice guide](../../../simple-steps/check-an-edition.md) · [File and compiler reference](../../../wiki/caption-editor.md)
+
+[Previous](28-combine.md) · [Episode 191](../../../videos/scripts/meet-umicom/191-resolution.md) · [Next](30-review-cases.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Resolve one disputed title while keeping the other requests open for checking.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Record a decision without hiding another conflict
 
 The photographer wants to keep Staff door. Sara’s original request for 12 says West door. Writing Staff door into the old list of notes would hide the record of what she requested. Work on a separate copy of those notes.
@@ -111,3 +183,5 @@ Other requests checked
 Try `request`. The first line should say `12: West door`. Make a separate copy of `later.csv` in your practice folder and call it `another.csv`. Change only picture 8 in that copy to `Side entry`. Use `another.csv` as the program’s second CSV input by editing the file name in the source. Expect `Another question remains`.
 
 [Previous](28-combine.md) · [Next](30-review-cases.md) · [Course contents](index.md) · [Office conversation 191](../../../videos/scripts/meet-umicom/191-resolution.md)
+
+-->

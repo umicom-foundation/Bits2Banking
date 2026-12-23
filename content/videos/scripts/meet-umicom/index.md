@@ -334,615 +334,979 @@ Islam wants to change one line in the report. [Follow the text from the editor t
 - **Episode 125** [Does a space after the last digit matter?](125-caption-edges.md) · 2:20
 - **Episode 126** [Can a rejected score change the saved position?](126-half-a-record.md) · 2:20
 
-- **Episode 127** [Why is there a blank line after every picture?](127-first-line-back.md) · 2:25
-- **Episode 128** [How did one long line become two pictures?](128-extra-picture.md) · 2:26
-- **Episode 129** [Have we lost the last picture?](129-no-final-enter.md) · 2:25
-- **Episode 130** [Why did the caption stop halfway across the screen?](130-hidden-zero.md) · 2:25
-- **Episode 131** [Why is there an extra byte at the end of this line?](131-two-line-endings.md) · 2:25
-- **Episode 132** [Can we recover after a line is too long?](132-next-good-row.md) · 2:26
-- **Episode 133** [Which line should I correct?](133-which-line.md) · 2:27
-- **Episode 134** [Why did all the pictures get the last caption?](134-hold-one-row.md) · 2:25
-- **Episode 135** [What if two pictures have the same ID?](135-number-twice.md) · 2:26
-- **Episode 136** [Does a rejected picture take up a place?](136-last-empty-slot.md) · 2:27
-- **Episode 137** [Should we replace the old sheet when one row fails?](137-replace-the-sheet.md) · 2:27
-- **Episode 138** [How do we check a whole file before accepting it?](138-check-a-file.md) · 2:28
-- **Episode 139** [How do we check both sides of a limit?](139-exactly-enough.md) · 2:25
-- **Episode 140** [Can we check a broken file without damaging our own?](140-test-the-reader.md) · 2:28
-- **Episode 141** [Did the picture change or did it move?](141-row-moved.md) · 2:25
-- **Episode 142** [Which title actually changed?](142-caption-changed.md) · 2:27
-- **Episode 143** [How many pictures arrived and how many went missing?](143-missing-and-new.md) · 2:27
-- **Episode 144** [Can we trust the differences between these two sheets?](144-review-two-files.md) · 2:30
-
-## Captions in a CSV file
-
-[Open the editor’s export](../../../start/computer-to-c/records/29-csv-header.md) and read titles that contain commas and quotation marks.
-
-- **Episode 145** [Why did the editor swap my columns?](145-caption-columns.md) · 2:27
-- **Episode 146** [Where did the empty caption go?](146-empty-column.md) · 2:27
-- **Episode 147** [Does this comma start another column?](147-title-comma.md) · 2:27
-- **Episode 148** [Why are there three quotation marks after the A?](148-two-quote-marks.md) · 2:27
-- **Episode 149** [Can we read the editor’s picture list?](149-read-export.md) · 2:28
-- **Episode 150** [Did the caption survive the trip back?](150-caption-round-trip.md) · 2:30
-
-## Proofing the picture list
-
-[Check a damaged row](../../../start/computer-to-c/records/35-csv-reject.md), compare two lists and see why the cover photograph changed.
-
-- **Episode 151** [Would our reader notice a damaged caption?](151-damaged-caption.md) · 2:28
-- **Episode 152** [Why did every line pass but the whole list fail?](152-file-or-row.md) · 2:28
-- **Episode 153** [Can two different files describe the same photographs?](153-different-files.md) · 2:28
-- **Episode 154** [Why is the wrong picture on the cover?](154-cover-moved.md) · 2:28
-- **Episode 155** [How can we check the writer without trusting the reader?](155-check-the-writer.md) · 2:29
-- **Episode 156** [Is the whole picture list ready to print?](156-proof-before-printing.md) · 2:31
-
-## Finding a picture
-
-[Read the command](../../../start/computer-to-c/records/41-command.md) and search for a number, a full title or a few letters.
-
-- **Episode 157** [Why did my title arrive in two pieces?](157-two-words.md) · 2:28
-- **Episode 158** [Did the reader ask for picture 8 or picture 8x?](158-typed-number.md) · 2:27
-- **Episode 159** [What if I only remember one word of the title?](159-title-fragment.md) · 2:27
-- **Episode 160** [Does a capital D make a difference?](160-capital-door.md) · 2:28
-- **Episode 161** [Can I search the picture list from my terminal?](161-search-the-file.md) · 2:28
-- **Episode 162** [Did the search fail or did it find nothing?](162-nothing-found.md) · 2:31
-
-## Keeping a selection
-
-[Choose a photograph](../../../start/computer-to-c/records/47-same-title.md) and follow its ID when another edition arrives.
-
-- **Episode 163** [What if two pictures have the same title?](163-two-matches.md) · 2:30
-- **Episode 164** [How do I keep the right picture selected?](164-remember-my-picture.md) · 2:31
-
-## Editing the exhibition catalogue
-
-[Make a draft of the cover caption](../../../start/computer-to-c/editing/index.md). Try a change, cancel it, undo an accepted edit and check the file for the printer.
-
-- **Episode 165** [Can I see the change before you make it?](165-preview.md) · 2:42
-- **Episode 166** [Why did both captions change?](166-alias.md) · 2:48
-- **Episode 167** [Where did those extra letters come from?](167-shorter.md) · 2:42
-- **Episode 168** [Can a title look right and still be wrong?](168-fit.md) · 2:34
-- **Episode 169** [Why is the editor asking me to save again?](169-same.md) · 2:38
-- **Episode 170** [If I press Cancel, what has to go back?](170-decision.md) · 2:39
-- **Episode 171** [Did I just rename the wrong photograph?](171-moved-edit.md) · 2:38
-- **Episode 172** [Whose caption are we about to replace?](172-conflict.md) · 2:39
-- **Episode 173** [Can we take that change back?](173-undo.md) · 2:37
-- **Episode 174** [Why did Redo disappear?](174-history.md) · 2:33
-- **Episode 175** [Why did it take only the first word?](175-typing.md) · 2:38
-- **Episode 176** [Does a word beginning with a mean Apply?](176-confirm.md) · 2:34
-- **Episode 177** [Can we edit the cover together?](177-desk.md) · 2:40
-- **Episode 178** [Why has the photographer sent a second list?](178-plan.md) · 2:35
-- **Episode 179** [What if the second picture is missing?](179-staging.md) · 2:33
-- **Episode 180** [Do we really need three new labels?](180-difference.md) · 2:37
-- **Episode 181** [Will a comma split my caption in two?](181-proof-copy.md) · 2:35
-- **Episode 182** [What happens if that file already exists?](182-new-copy.md) · 2:35
-- **Episode 183** [What if all the names are right but the cover is wrong?](183-read-back.md) · 2:35
-- **Episode 184** [Can we go from the correction slip to the finished file?](184-editor.md) · 2:36
-
-## Two editors, one catalogue
-
-[Get the sample files](../../../start/computer-to-c/editing/22-two-editors.md) and follow the corrections from two copies through to a new proof.
-
-- **Episode 185** [Who changed the name of the door?](185-three-copies.md) · 2:36
-- **Episode 186** [What if we both made the same correction?](186-agreement.md) · 2:32
-- **Episode 187** [Did I ask you to put the old title back?](187-old-note.md) · 2:36
-- **Episode 188** [Why can’t you find my photograph?](188-missing-id.md) · 2:33
-- **Episode 189** [Can I see which changes need my attention?](189-verdict.md) · 2:38
-- **Episode 190** [Where did the picture of the lift go?](190-combine.md) · 2:35
-- **Episode 191** [Who gets to choose the final wording?](191-resolution.md) · 2:36
-- **Episode 192** [How do we know we haven’t missed a case?](192-review-cases.md) · 2:36
-- **Episode 193** [Which four pictures are we sending to the printer?](193-final-proof.md) · 2:34
-
-## A visitor guide for reception
-
-[Get the sample files](../../../start/computer-to-c/editing/32-print-order.md) and move the lift to the front while keeping the other pages in order.
-
-- **Episode 194** [Which photograph is on page four?](194-page-number.md) · 2:33
-- **Episode 195** [Is swapping two pictures the same as moving a page?](195-swap-pages.md) · 2:34
-- **Episode 196** [Which picture do we move first?](196-move-cover.md) · 2:34
-- **Episode 197** [Can we move three pictures together?](197-move-back.md) · 2:36
-- **Episode 198** [Can you put the lift on page two?](198-place-photo.md) · 2:36
-- **Episode 199** [Would moving it back prove we got it right?](199-page-cases.md) · 2:34
-- **Episode 200** [Which copy did the printer open?](200-visitor-proof.md) · 2:36
-
-## A fifth photograph for the visitor guide
-
-[Use the practice files](../../../start/computer-to-c/growing/00-files.md) to follow the new photograph from a full array to a seven-page booklet.
-
-- **Episode 201** [Where do I put the fifth photograph?](201-four-places.md) · 2:11
-- **Episode 202** [Why did you write three when this is page four?](202-last-place.md) · 2:18
-- **Episode 203** [Why does it say the sheet is full when I’ve sent the same picture twice?](203-same-number.md) · 2:23
-- **Episode 204** [What happens when I leave the title blank?](204-accept-photo.md) · 2:15
-- **Episode 205** [Can we keep the photograph without changing the sheet?](205-loose-print.md) · 2:19
-- **Episode 206** [If we need five places, why don’t we make five?](206-larger-proof.md) · 2:09
-- **Episode 207** [What if we don’t know the size until the file arrives?](207-request-space.md) · 2:25
-- **Episode 208** [Does sizeof know how many pictures I asked for?](208-measure-room.md) · 2:19
-- **Episode 209** [Can we keep the four pictures we’ve already copied?](209-resize-copy.md) · 2:12
-- **Episode 210** [Why ask for eight places when we only need five?](210-plan-space.md) · 2:14
-- **Episode 211** [Where are the eight photographs?](211-reserve-only.md) · 2:17
-- **Episode 212** [Can we finally put the ramp in the guide?](212-add-fifth.md) · 2:23
-- **Episode 213** [How do we put the ramp just before the lift?](213-insert-before.md) · 2:08
-- **Episode 214** [Why can’t I keep pointing at the lift?](214-borrow-again.md) · 2:12
-- **Episode 215** [Can we try a failed request on purpose?](215-refuse-space.md) · 2:15
-- **Episode 216** [Is counting the pictures enough?](216-unchanged-book.md) · 2:13
-- **Episode 217** [Can the person at reception add a photograph?](217-ask-photo.md) · 2:13
-- **Episode 218** [Why does the old reader stop at the lift?](218-read-five.md) · 2:18
-- **Episode 219** [If the last line is wrong, which file am I looking at?](219-keep-open.md) · 2:07
-- **Episode 220** [Does the comma in the title make another column?](220-save-six.md) · 2:19
-- **Episode 221** [These two files look different. Are the pictures the same?](221-proof-values.md) · 2:11
-- **Episode 222** [Why did my change appear in both copies?](222-independent-draft.md) · 2:16
-- **Episode 223** [Why is the help desk missing when only the second number was wrong?](223-two-arrivals.md) · 2:21
-- **Episode 224** [Can I send this copy to reception?](224-handover-guide.md) · 2:19
-
-## A shorter edition
-
-[Get the sample files](../../../start/computer-to-c/growing/26-short-proof.md) and check which photographs stay in the guide when one is set aside.
-
-- **Episode 225** [If the count changes, where does the last picture go?](225-shorter-list.md) · 2:08
-- **Episode 226** [Why did the lift disappear instead of the loading bay?](226-close-gap.md) · 2:18
-- **Episode 227** [Which door did you mean?](227-select-picture.md) · 2:14
-- **Episode 228** [Why has the ramp gone at the back?](228-space-for-ramp.md) · 2:16
-- **Episode 229** [How did you know where to put it back?](229-put-it-back.md) · 2:12
-- **Episode 230** [Can a wrong guide have the right page count?](230-check-positions.md) · 2:11
-
-## An index for reception
-
-[Get the sample files](../../../start/computer-to-c/growing/33-reception.md) and list the captions without moving the pages.
-
-- **Episode 231** [Why do both captions start with L?](231-compare-captions.md) · 2:13
-- **Episode 232** [How can the fourth page be first?](232-page-slips.md) · 2:11
-- **Episode 233** [Where do you put the next slip?](233-file-the-slips.md) · 2:18
-- **Episode 234** [Which lift did the visitor mean?](234-two-lifts.md) · 2:13
-- **Episode 235** [Why is the index sending me to the wrong page?](235-refresh-slips.md) · 2:15
-- **Episode 236** [What happens to the index when we add the ramp?](236-desk-index.md) · 2:13
-
-## Finding a repeated caption
-
-[Get the sample files](../../../start/computer-to-c/growing/40-find-captions.md) and find every page for a caption.
-
-- **Episode 237** [Why did you only send me one photograph?](237-every-lift.md) · 2:09
-- **Episode 238** [How do I find repeats if I don’t know the title?](238-neighbouring-slips.md) · 2:10
-- **Episode 239** [Do three photographs give us two repeats or three?](239-caption-groups.md) · 2:14
-- **Episode 240** [Which photograph will the library give us?](240-one-answer.md) · 2:16
-- **Episode 241** [We found Lift. Why are you still looking?](241-left-edge.md) · 2:14
-- **Episode 242** [Where does the lift section finish?](242-both-edges.md) · 2:12
-- **Episode 243** [What if both lists say two and one is wrong?](243-check-captions.md) · 2:08
-
-## Finding photographs by caption in C
-
-[Use the practice files](../../../start/computer-to-c/lookup/00-files.md) to answer several visitors using one index.
-
-- **Episode 244** [How can two empty answers be different?](244-missing-position.md) · 2:12
-- **Episode 245** [What happens before the first photograph arrives?](245-empty-guide.md) · 2:15
-- **Episode 246** [Why did my phone find only one lift?](246-capital-letter.md) · 2:10
-- **Episode 247** [Can I type LIFT in capitals?](247-same-key.md) · 2:10
-- **Episode 248** [Why did you sort the same list twice?](248-sort-the-keys.md) · 2:21
-- **Episode 249** [Can we read the original caption back?](249-desk-matches.md) · 2:12
-- **Episode 250** [How many captions need a second look?](250-desk-repeats.md) · 2:08
-- **Episode 251** [Should Lift lobby be on the list too?](251-desk-prefix.md) · 2:09
-- **Episode 252** [What if Lift is the last word?](252-part-of-caption.md) · 2:19
-- **Episode 253** [Do I really have to type those quotation marks?](253-read-caption.md) · 2:16
-- **Episode 254** [Why did the next search start halfway through my last question?](254-try-another.md) · 2:18
-- **Episode 255** [Can I ask a second question without reopening the guide?](255-reception-search.md) · 2:14
-
-## Comparing two print editions
-
-[Get the sample files](../../../start/computer-to-c/lookup/14-compare-editions.md) and follow one picture through a reprint.
-
-- **Episode 256** [Can the list change while the total stays the same?](256-count-editions.md) · 2:14
-- **Episode 257** [Did we lose picture seventeen?](257-follow-the-id.md) · 2:23
-- **Episode 258** [How do we compare two piles without moving the pages?](258-order-the-ids.md) · 2:14
-- **Episode 259** [Which picture numbers stayed on the list?](259-compare-piles.md) · 2:12
-- **Episode 260** [Can we keep our place when a new guide arrives?](260-change-edition.md) · 2:14
-- **Episode 261** [What if the new file uses a number twice?](261-keep-working-guide.md) · 2:13
-
-## Checking a proof with the printer
-
-[Get the sample files](../../../start/computer-to-c/lookup/21-print-check.md) and locate the mistake on the proof.
-
-- **Episode 262** [How can the third picture be on line four?](262-read-the-refusal.md) · 2:12
-- **Episode 263** [How do I find the first eight without scrolling back?](263-remember-a-line.md) · 2:11
-- **Episode 264** [Will any unused number do?](264-check-the-labels.md) · 2:09
-- **Episode 265** [Why has the right picture got the wrong page?](265-keep-id-and-page.md) · 2:09
-- **Episode 266** [Can you tell me where each picture went?](266-pair-the-pages.md) · 2:14
-- **Episode 267** [Can I check a different heading without changing the program?](267-answer-the-printer.md) · 2:09
-
-## Making a printed index
-
-[Get the sample files](../../../start/computer-to-c/lookup/28-printed-index.md) and turn a list of captions into a printed index.
-
-- **Episode 268** [Who changed the capital letters in my index?](268-choose-a-heading.md) · 2:15
-- **Episode 269** [Where do I put the last comma?](269-print-the-gaps.md) · 2:10
-- **Episode 270** [Why can’t we print pages two to five?](270-consecutive-pages.md) · 2:09
-- **Episode 271** [What happens if I run it twice?](271-save-an-index.md) · 2:13
-- **Episode 272** [Can two indexes have six lines and still disagree?](272-check-an-index.md) · 2:08
-
-## Finding bookmarked photographs in C
-
-[Use the practice files](../../../start/computer-to-c/bookmarks/00-files.md) to find an old bookmark in a revised guide.
-
-- **Episode 273** [How did I bookmark the wrong lift?](273-wrong-bookmark.md) · 2:11
-- **Episode 274** [If the first position is zero, why can’t I ask for page zero?](274-page-before-index.md) · 2:09
-- **Episode 275** [Can I close the guide and still keep the bookmark?](275-read-a-mark.md) · 2:10
-- **Episode 276** [The caption has changed. Is this still my photograph?](276-find-the-print.md) · 2:12
-- **Episode 277** [How do I get the page number as well as the name?](277-return-a-page.md) · 2:12
-- **Episode 278** [Did the photograph move, or did somebody rename it?](278-read-the-changes.md) · 2:10
-- **Episode 279** [Has someone taken my photograph out of the guide?](279-missing-print.md) · 2:12
-- **Episode 280** [How did my lift turn into a mixing desk?](280-which-guide.md) · 2:10
-- **Episode 281** [Why did typing 17B bring up photograph 17?](281-whole-number.md) · 2:09
-- **Episode 282** [Can I try the number again without starting over?](282-ask-for-photo.md) · 2:08
-- **Episode 283** [Why did my photographs come back in a different order?](283-saved-order.md) · 2:09
-- **Episode 284** [What if I only wrote down the page number?](284-move-a-bookmark.md) · 2:19
-
-## Saving bookmarks and walks
-
-[Get the sample files](../../../start/computer-to-c/bookmarks/13-saved-files.md) and follow a photograph from a note on disk to a page in the revised guide.
-
-- **Episode 285** [What will be left when I close the program?](285-save-one-mark.md) · 2:11
-- **Episode 286** [Can we read yesterday’s note without opening the guide?](286-read-one-mark.md) · 2:09
-- **Episode 287** [How do you know there’s nothing else in the file?](287-one-more-read.md) · 2:08
-- **Episode 288** [Which number do we keep if the new note is wrong?](288-validate-the-note.md) · 2:07
-- **Episode 289** [Where did my page number come from this morning?](289-reopen-photo.md) · 2:12
-- **Episode 290** [Can a program give the right warning and still be wrong?](290-check-replies.md) · 2:12
-- **Episode 291** [Why would we ask for the same photograph twice?](291-read-the-walk.md) · 2:14
-- **Episode 292** [Do you mean stop three or line three?](292-locate-a-bad-stop.md) · 2:16
-- **Episode 293** [When is a full route too long?](293-eight-stops.md) · 2:15
-- **Episode 294** [How much of the old tour did we lose?](294-keep-the-walk.md) · 2:14
-- **Episode 295** [Why is there a gap on the pocket card?](295-print-the-itinerary.md) · 2:11
-- **Episode 296** [How can we tell which way round the walk was saved?](296-save-the-return.md) · 2:11
-
-## Back and Forward in a photograph viewer
-
-[Get the sample files](../../../start/computer-to-c/bookmarks/26-viewer-files.md) and try the Back and Forward buttons on paper before you program them.
-
-- **Episode 297** [Why did Back skip seven pages?](297-last-view.md) · 2:16
-- **Episode 298** [How can zero mean two different things?](298-empty-view.md) · 2:14
-- **Episode 299** [Which button should light up first?](299-edge-buttons.md) · 2:13
-- **Episode 300** [Did Back work if the picture stayed the same?](300-same-again.md) · 2:19
-- **Episode 301** [What happened to the photograph I could go forward to?](301-new-direction.md) · 2:11
-- **Episode 302** [Where can I put a fifth photograph?](302-recent-four.md) · 2:13
-- **Episode 303** [Why did your Back button move my picture?](303-second-desk.md) · 2:12
-- **Episode 304** [How does the viewer know whether I want a photo or a button?](304-open-a-visit.md) · 2:14
-- **Episode 305** [Can I still go forward after a typing mistake?](305-protect-forward.md) · 2:09
-- **Episode 306** [Will my old bookmark bring back the whole afternoon?](306-resume-the-strip.md) · 2:10
-- **Episode 307** [Why can I only go back three times on a five-stop walk?](307-replay-the-walk.md) · 2:12
-- **Episode 308** [Can I use Back and Forward myself now?](308-photo-console.md) · 2:08
-
-## Save a photograph for tomorrow
-
-[Get the sample files](../../../start/computer-to-c/bookmarks/39-desk-files.md) and add Save and Reopen to the viewer.
-
-- **Episode 309** [Will Save remember the lift or the door?](309-which-visit.md) · 2:15
-- **Episode 310** [What happens if I press Save twice?](310-keep-the-door.md) · 2:15
-- **Episode 311** [Can a bookmark be valid but unavailable here?](311-reopen-at-reception.md) · 2:11
-- **Episode 312** [Can you open my photograph on a fresh screen?](312-bookmark-viewer.md) · 2:16
-
-## Managing named bookmarks in C
-
-[Use the practice files](../../../start/computer-to-c/named-marks/00-files.md) to give each picture a name and open it again tomorrow.
-
-- **Episode 313** [Sammy, whose bookmark am I opening?](313-two-names.md) · 2:15
-- **Episode 314** [Do I need a new print statement for every bookmark?](314-read-the-list.md) · 2:15
-- **Episode 315** [Why did lift open the lift lobby?](315-match-a-name.md) · 2:12
-- **Episode 316** [Why do I keep getting the first photo?](316-missing-name.md) · 2:08
-- **Episode 317** [How did both labels change at once?](317-keep-a-copy.md) · 2:12
-- **Episode 318** [Will twelve letters fit in twelve spaces?](318-name-space.md) · 2:10
-- **Episode 319** [Why can I see two names that look exactly alike?](319-name-rules.md) · 2:11
-- **Episode 320** [Can I reuse the same box for the next name?](320-add-a-card.md) · 2:15
-- **Episode 321** [Which photograph wins if we both call it entrance?](321-same-name.md) · 2:12
-- **Episode 322** [Can I call the same photograph something else?](322-one-photo.md) · 2:15
-- **Episode 323** [What should I do when all four places are taken?](323-full-shelf.md) · 2:14
-- **Episode 324** [What page is my bookmark on today?](324-find-by-label.md) · 2:14
-- **Episode 325** [Can I change entrance to west door without losing the picture?](325-new-label.md) · 2:11
-- **Episode 326** [Why is the same name sometimes all right?](326-rename-decisions.md) · 2:13
-- **Episode 327** [If the meeting point moves, do the drivers move too?](327-move-one-mark.md) · 2:10
-- **Episode 328** [If I take out the middle card, where does the next one go?](328-close-the-gap.md) · 2:10
-- **Episode 329** [Why did the same position open another photograph?](329-look-again.md) · 2:12
-- **Episode 330** [Can you put the list back the way it was?](330-undo-one-edit.md) · 2:11
-- **Episode 331** [Can I type west door with a space in the middle?](331-type-a-name.md) · 2:13
-- **Episode 332** [How does it know where the name finishes?](332-find-an-equals.md) · 2:13
-- **Episode 333** [Is the number seventeen or seventeen B?](333-type-one-card.md) · 2:12
-- **Episode 334** [Do I have to type the photo number again?](334-name-the-view.md) · 2:10
-- **Episode 335** [Can I go back after opening a bookmark?](335-ask-by-name.md) · 2:12
-- **Episode 336** [How do I know which bookmarks are still available?](336-two-requests.md) · 2:12
-- **Episode 337** [Which desk sent me this list?](337-read-the-header.md) · 2:14
-- **Episode 338** [Which line do you want me to correct?](338-problem-line.md) · 2:10
-- **Episode 339** [Did you just replace my good list with half a file?](339-keep-my-list.md) · 2:16
-- **Episode 340** [Will the last digit fit?](340-longest-line.md) · 2:11
-- **Episode 341** [Can I save this list without losing yesterday’s?](341-write-a-list.md) · 2:12
-- **Episode 342** [How do I know both names came back?](342-read-it-back.md) · 2:09
-- **Episode 343** [Why is the first line still there?](343-blank-list.md) · 2:09
-- **Episode 344** [Will my bookmarks work in the pocket guide?](344-check-the-edition.md) · 2:08
-- **Episode 345** [What if I call a bookmark b?](345-open-by-prefix.md) · 2:12
-- **Episode 346** [Can I save the picture I’m looking at?](346-name-on-screen.md) · 2:10
-- **Episode 347** [Can I still go forward after a typing mistake?](347-desk-requests.md) · 2:11
-- **Episode 348** [Will both names be there in the morning?](348-named-viewer.md) · 2:10
-
-## Combining two bookmark lists in C
-
-[Use the practice files](../../../start/computer-to-c/named-marks/00-files.md) to decide which names to keep on a shared list.
-
-- **Episode 349** [Did we both save the same thing?](349-compare-a-pair.md) · 2:09
-- **Episode 350** [Can two more names fit in one space?](350-combine-two-lists.md) · 2:09
-- **Episode 351** [What happened to the first card?](351-stop-at-a-clash.md) · 2:10
-- **Episode 352** [Which copy should I take with me?](352-third-copy.md) · 2:08
-
-## Finding bookmarks by part of a name in C
-
-[Use the practice files](../../../start/computer-to-c/partial-names/00-files.md) to look up a photo when you remember only a few letters.
-
-- **Episode 353** [Sammy, what did I call that entrance?](353-remember-east.md) · 2:10
-- **Episode 354** [Do I have to count the letters myself?](354-use-typed-length.md) · 2:12
-- **Episode 355** [What if the name ends first?](355-shorter-label.md) · 2:09
-- **Episode 356** [Why did every name come up?](356-nothing-typed.md) · 2:08
-- **Episode 357** [Why did the lobby disappear?](357-keep-looking.md) · 2:07
-- **Episode 358** [I pressed two. Why am I looking at a lift?](358-which-card.md) · 2:11
-- **Episode 359** [What if I remember the last word?](359-lift-anywhere.md) · 2:10
-- **Episode 360** [Why does the screen say six when I count seven?](360-where-it-starts.md) · 2:08
-- **Episode 361** [I asked for lift. Why did I get the lobby as well?](361-print-the-hit.md) · 2:08
-- **Episode 362** [Can you show me where you found it?](362-frame-the-match.md) · 2:09
-- **Episode 363** [Does a lift in forklift count?](363-little-word.md) · 2:10
-- **Episode 364** [Did we save that photograph twice?](364-one-row-per-name.md) · 2:11
-- **Episode 365** [Does the capital letter make a difference?](365-cases-on-paper.md) · 2:11
-- **Episode 366** [How did two spaces get in there?](366-space-pending.md) · 2:08
-- **Episode 367** [What will the computer actually look for?](367-search-spelling.md) · 2:06
-- **Episode 368** [Do I have to type the names in again?](368-saved-starts.md) · 2:10
-- **Episode 369** [Which search should I use?](369-three-modes.md) · 2:07
-- **Episode 370** [Why do both answers say seventeen?](370-two-labels-one-photo.md) · 2:09
-- **Episode 371** [Can I type the next search myself?](371-ask-the-list.md) · 2:09
-- **Episode 372** [Can I put two and a question mark?](372-choose-a-line.md) · 2:09
-- **Episode 373** [How did you know I meant the lobby?](373-read-my-choice.md) · 2:09
-- **Episode 374** [Did you move my bookmark?](374-card-moved.md) · 2:08
-- **Episode 375** [What if somebody changed the photo?](375-different-pair.md) · 2:09
-- **Episode 376** [Can we put the lobby on the screen now?](376-open-the-answer.md) · 2:07
-- **Episode 377** [How can you find a name and still have no picture?](377-missing-from-pocket.md) · 2:08
-- **Episode 378** [Can I look something up without losing my way forward?](378-search-and-back.md) · 2:09
-- **Episode 379** [Can the second answer still open after a failed search?](379-clear-old-answers.md) · 2:08
-- **Episode 380** [Can I narrow it down as I type?](380-one-more-letter.md) · 2:07
-- **Episode 381** [How much of the name can you finish for me?](381-finish-the-start.md) · 2:07
-- **Episode 382** [Can we put the names in alphabetical order?](382-sort-the-menu.md) · 2:09
-- **Episode 383** [I typed the whole name. Can it come up first?](383-exact-on-top.md) · 2:07
-- **Episode 384** [Which pictures can I show with this guide?](384-only-this-guide.md) · 2:08
-- **Episode 385** [There’s only one answer. Shall I open it?](385-one-candidate.md) · 2:11
-- **Episode 386** [Can I tell it where to look?](386-request-mark.md) · 2:12
-- **Episode 387** [Do you mean picture two or the second picture?](387-number-or-row.md) · 2:10
-- **Episode 388** [What if I paste too much into the search box?](388-unfinished-line.md) · 2:11
-- **Episode 389** [How do we know the search still works tomorrow?](389-count-the-replies.md) · 2:09
-- **Episode 390** [Are the brackets around the right word?](390-verify-highlights.md) · 2:08
-- **Episode 391** [Why did my choice open your picture?](391-two-readers.md) · 2:08
-- **Episode 392** [Can I find the sign again without knowing its name?](392-search-the-guide.md) · 2:13
-
-## Finding two words on one bookmark in C
-
-[Use the practice files](../../../start/computer-to-c/two-words/00-files.md) to look up a photo when two notes put the words in a different order.
-
-- **Episode 393** [Was it east sign or sign east?](393-word-order.md) · 2:11
-- **Episode 394** [Why did a drawing come up with the signs?](394-sign-or-design.md) · 2:08
-- **Episode 395** [Can the two words be on different labels?](395-one-label.md) · 2:09
-- **Episode 396** [Can I type both words on one line?](396-split-a-copy.md) · 2:08
-- **Episode 397** [How many spaces did I put in there?](397-two-different-words.md) · 2:09
-- **Episode 398** [Why has the yellow box moved?](398-first-word-box.md) · 2:10
-- **Episode 399** [Is the same photograph enough?](399-same-photo-trap.md) · 2:09
-- **Episode 400** [Can you find it from the note on the envelope?](400-find-the-sign.md) · 2:09
-
-## Finding photographs by date in C
-
-[Use the practice files](../../../start/computer-to-c/photo-dates/00-files.md) to look up the pages from one visit and compare two prints.
-
-- **Episode 401** [Sammy, is that March or April?](401-envelope-date.md) · 2:07
-- **Episode 402** [Can we keep the number and the date together?](402-photo-fields.md) · 2:11
-- **Episode 403** [Where did the zero go?](403-date-width.md) · 2:10
-- **Episode 404** [Why did October come before April?](404-october-first.md) · 2:09
-- **Episode 405** [Can the camera have taken that on 31 April?](405-last-day.md) · 2:10
-- **Episode 406** [Why was there a 29 February in that diary?](406-leap-day.md) · 2:12
-- **Episode 407** [Would you accept a date with a letter in it?](407-ten-characters.md) · 2:10
-- **Episode 408** [How do the two digits become thirty one?](408-read-the-digits.md) · 2:08
-- **Episode 409** [Did that mistake change the date we saved?](409-keep-the-good-date.md) · 2:09
-- **Episode 410** [How would we catch a mistake that only happens in February?](410-calendar-cases.md) · 2:08
-- **Episode 411** [Which East entry picture came first?](411-which-print-first.md) · 2:12
-- **Episode 412** [What if the photograph number has three digits?](412-separate-the-number.md) · 2:10
-- **Episode 413** [Two dates for photo eight. Which one do we keep?](413-one-note-per-print.md) · 2:09
-- **Episode 414** [How do we read the dates from the file?](414-read-the-insert.md) · 2:07
-- **Episode 415** [Did the first two lines sneak through?](415-refuse-the-copy.md) · 2:08
-- **Episode 416** [Could you put the date beside East entry?](416-dates-beside-names.md) · 2:10
-- **Episode 417** [Do I put today’s date in the empty spaces?](417-dates-missing.md) · 2:08
-- **Episode 418** [Where does this loose print belong?](418-no-such-page.md) · 2:08
-- **Episode 419** [Did we take anything else that day?](419-one-visit.md) · 2:08
-- **Episode 420** [Does Friday count as well?](420-include-both-days.md) · 2:11
-- **Episode 421** [Which one was the last picture we took?](421-latest-visit.md) · 2:08
-- **Episode 422** [Can I have the dates in order and still keep my original?](422-date-order-copy.md) · 2:09
-- **Episode 423** [Can I try the date again without starting over?](423-ask-for-a-day.md) · 2:09
-- **Episode 424** [Which pages should I print for that visit?](424-visit-viewer.md) · 2:09
-- **Episode 425** [Can we see the two entrances side by side?](425-compare-prints.md) · 2:08
-- **Episode 426** [Is that one day or two?](426-count-midnights.md) · 2:08
-- **Episode 427** [What comes after the last day of March?](427-days-since-january.md) · 2:07
-- **Episode 428** [How far is New Year’s Day from the night before?](428-across-new-year.md) · 2:08
-- **Episode 429** [What would tell us we counted February twice?](429-check-the-gap.md) · 2:08
-- **Episode 430** [What if we’ve got three prints of the lift?](430-choose-a-pair.md) · 2:08
-- **Episode 431** [What should we check before we send those pictures?](431-proof-the-pair.md) · 2:08
-- **Episode 432** [Can I see the entrance before and after?](432-entrance-proof.md) · 2:09
-
-## Reading the camera clock in C
-
-[Use the practice files](../../../start/computer-to-c/camera-clock/00-files.md) to compare two labels and check a night shift.
-
-- **Episode 433** [Which photograph did you take first?](433-camera-label.md) · 2:13
-- **Episode 434** [Why can’t I just take 958 away from 1003?](434-minute-scale.md) · 2:10
-- **Episode 435** [What time is minute 598?](435-clock-face.md) · 2:12
-- **Episode 436** [Can the camera really say 09:75?](436-clock-writing.md) · 2:12
-- **Episode 437** [Where did my last good time go?](437-clock-desk.md) · 2:15
-- **Episode 438** [Did we take both pictures at exactly the same time?](438-same-minute.md) · 2:14
-- **Episode 439** [Why does my answer have a minus sign?](439-signed-gap.md) · 2:14
-- **Episode 440** [Do you want the picture taken at ten as well?](440-clock-window.md) · 2:12
-- **Episode 441** [Is midnight earlier or later?](441-midnight-print.md) · 2:14
-- **Episode 442** [Will a date and a time fit on one line?](442-camera-slip.md) · 2:11
-- **Episode 443** [Why did Thursday end up with Wednesday’s time?](443-confirmed-slip.md) · 2:11
-- **Episode 444** [Can we check the whole night’s photographs before we print them?](444-night-shift.md) · 2:15
-
-## Comparing two cameras in C
-
-[Use the practice files](../../../start/computer-to-c/two-cameras/00-files.md) to put two sets of photographic prints in order.
-
-- **Episode 445** [Why have we got three different times in one photograph?](445-clock-check.md) · 2:17
-- **Episode 446** [Did the sign go up before it arrived?](446-second-camera.md) · 2:17
-- **Episode 447** [Why is last night’s picture in today’s folder?](447-date-edge.md) · 2:17
-- **Episode 448** [Is four minutes still the right correction?](448-check-again.md) · 2:08
-- **Episode 449** [What if I don’t know which camera took it?](449-whose-camera.md) · 2:16
-- **Episode 450** [Which photograph is closest to ten o’clock?](450-closest-print.md) · 2:15
-- **Episode 451** [Why are these prints in the same order as before?](451-tray-order.md) · 2:12
-- **Episode 452** [Can I have the whole list before I send the prints out?](452-morning-proof.md) · 2:19
-
-## Saving a print report in C
-
-[Use the practice files](../../../start/computer-to-c/print-report/00-files.md) to write and check a separate report.
-
-- **Episode 453** [What do you want me to save?](453-proof-line.md) · 2:08
-- **Episode 454** [Why is the sleeve number missing?](454-measure-line.md) · 2:14
-- **Episode 455** [Can I save this without writing over yesterday’s copy?](455-single-proof.md) · 2:13
-- **Episode 456** [How do I know there isn’t a second line?](456-read-the-slip.md) · 2:10
-- **Episode 457** [If the second line is wrong, what happens to the first?](457-hold-the-tray.md) · 2:12
-- **Episode 458** [Can I open the list tomorrow?](458-save-the-tray.md) · 2:16
-- **Episode 459** [How did you find the mistake so quickly?](459-inspect-the-copy.md) · 2:11
-- **Episode 460** [Can I take this copy to the meeting?](460-verified-report.md) · 2:21
-
-## Matching photo numbers to captions in C
-
-[Use the practice files](../../../start/computer-to-c/match-photos/00-files.md) to look up a photograph by number.
-
-- **Episode 461** [Which ten o’clock picture shows the entrance?](461-number-on-the-back.md) · 2:17
-- **Episode 462** [How do I keep the number and the words together?](462-caption-card.md) · 2:12
-- **Episode 463** [Where is photo forty four in a tray of four prints?](463-four-caption-cards.md) · 2:17
-- **Episode 464** [How do I get the computer to look for me?](464-find-one-print.md) · 2:15
-- **Episode 465** [Why have I got two pictures of the same entrance?](465-both-entrances.md) · 2:16
-- **Episode 466** [What if two different pictures both say forty four?](466-conflicting-cards.md) · 2:13
-- **Episode 467** [Can I see the card you found?](467-borrow-a-card.md) · 2:07
-- **Episode 468** [Do I need to write another search for the full guide?](468-album-caption.md) · 2:11
-- **Episode 469** [Can we use the list we’ve already typed?](469-read-the-guide.md) · 2:12
-- **Episode 470** [What’s wrong with typing 44A?](470-number-request.md) · 2:08
-- **Episode 471** [Can I look up another photo without starting again?](471-ask-for-a-print.md) · 2:09
-- **Episode 472** [Is photo 44 on page 44?](472-keep-the-caption.md) · 2:08
-- **Episode 473** [Which print was third when we started?](473-trace-the-print.md) · 2:24
-- **Episode 474** [Where did the number 44 come from?](474-read-one-sleeve.md) · 2:10
-- **Episode 475** [What if I copy only half the label?](475-correct-a-sleeve.md) · 2:10
-- **Episode 476** [Can the same camera take two photos in a minute?](476-two-sleeves.md) · 2:11
-- **Episode 477** [How do I know I have the whole list?](477-original-sheet.md) · 2:08
-- **Episode 478** [What if the two lists have the same length but a different order?](478-compare-the-label.md) · 2:11
-- **Episode 479** [What happens if just one photo has no caption?](479-check-the-set.md) · 2:08
-- **Episode 480** [Which ten o’clock picture shows the entrance?](480-caption-the-report.md) · 2:09
-- **Episode 481** [Can both lookups succeed and both captions be wrong?](481-swapped-numbers.md) · 2:08
-- **Episode 482** [How do we find both mistakes in one pass?](482-check-the-backs.md) · 2:08
-- **Episode 483** [Is Lift short for Lift lobby?](483-approved-wording.md) · 2:11
-- **Episode 484** [Are these the four labels we agreed to print?](484-meeting-labels.md) · 2:11
-
-## Checking a print order in C
-
-[Use the practice files](../../../start/computer-to-c/photo-approvals/00-files.md) to check a reply and read back a new copy.
-
-- **Episode 485** [Do I need to recompile when a caption changes?](485-read-the-note.md) · 2:09
-- **Episode 486** [Do different rows mean different photographs?](486-compare-lists.md) · 2:10
-- **Episode 487** [The entrance is there, so what’s missing?](487-check-the-words.md) · 2:08
-- **Episode 488** [How could all four be right and the order still be wrong?](488-extra-prints.md) · 2:08
-- **Episode 489** [How many things should we ask the printer to check?](489-approved-set.md) · 2:14
-- **Episode 490** [If a new file is rejected, what’s still on my screen?](490-last-good-list.md) · 2:08
-- **Episode 491** [Can I save the printer’s order without changing our list?](491-export-captions.md) · 2:11
-- **Episode 492** [Did we save the right pictures in the right order?](492-verify-export.md) · 2:10
-
-## Testing the caption checker in C
-
-[Use the practice files](../../../start/computer-to-c/caption-tests/00-files.md) to build a small set of tests.
-
-- **Episode 493** [How do I test a C function on its own?](493-one-decision.md) · 2:12
-- **Episode 494** [How can saying no be a pass?](494-a-good-refusal.md) · 2:08
-- **Episode 495** [Which of the three counts did we forget to check?](495-decision-cases.md) · 2:10
-- **Episode 496** [Would one short caption count as two mistakes?](496-one-word-change.md) · 2:11
-- **Episode 497** [Can I test two different photos with the same caption?](497-two-entrance-test.md) · 2:09
-- **Episode 498** [What should stay the same when two photographs change places?](498-turn-the-pair.md) · 2:08
-- **Episode 499** [Did the reader keep the old list when it refused the new one?](499-refuse-and-keep.md) · 2:08
-- **Episode 500** [Can I check all the printer’s replies with one command?](500-caption-checks.md) · 2:10
-
-## Comparing files line by line in C
-
-[Use the practice files](../../../start/computer-to-c/compare-lines/00-files.md) to follow two lists side by side.
-
-- **Episode 501** [Which line do you want me to change?](501-which-line.md) · 2:11
-- **Episode 502** [Can we read both files without touching the originals?](502-open-the-pair.md) · 2:11
-- **Episode 503** [Why is there a gap after the heading?](503-read-the-heading.md) · 2:14
-- **Episode 504** [Can one line take two reads?](504-half-a-heading.md) · 2:09
-- **Episode 505** [When is it safe to count another line?](505-count-whole-lines.md) · 2:12
-- **Episode 506** [How do I keep my place in both files?](506-read-in-pairs.md) · 2:08
-- **Episode 507** [Which line should I read back to the printer?](507-first-changed-line.md) · 2:10
-- **Episode 508** [Why did the program miss the last photograph?](508-a-shorter-copy.md) · 2:08
-- **Episode 509** [Is a blank line the end of the file?](509-an-empty-line.md) · 2:11
-- **Episode 510** [Can we give each outcome a name?](510-paired-read-results.md) · 2:09
-- **Episode 511** [Where exactly does Lift become Left?](511-point-to-the-column.md) · 2:11
-- **Episode 512** [Why do both captions look the same?](512-a-space-apart.md) · 2:13
-- **Episode 513** [What can I print when one line runs out?](513-a-line-ends.md) · 2:11
-- **Episode 514** [Did somebody really change three captions?](514-out-of-step.md) · 2:10
-- **Episode 515** [Which file couldn’t you read?](515-which-input.md) · 2:09
-- **Episode 516** [Can I check the next copy without changing the program?](516-compare-lines.md) · 2:10
-
-## Comparing long lines in C
-
-[Use the practice files](../../../start/computer-to-c/long-lines/00-files.md) to check a longer proof.
-
-- **Episode 517** [Why did the comparison stop at the entrance?](517-beyond-sixteen.md) · 2:11
-- **Episode 518** [How can I read a line that won’t fit?](518-one-byte-forward.md) · 2:11
-- **Episode 519** [Where do I start counting again?](519-count-the-caption.md) · 2:12
-- **Episode 520** [Which caption needs the most room?](520-widest-print.md) · 2:11
-- **Episode 521** [Can you show me just column seventeen?](521-column-on-demand.md) · 2:10
-- **Episode 522** [Did the printer use the same letter?](522-two-long-captions.md) · 2:12
-- **Episode 523** [What happened to the start of the next line?](523-hold-the-short-side.md) · 2:09
-- **Episode 524** [Are there any more pictures on the second sheet?](524-two-more-prints.md) · 2:12
-- **Episode 525** [Can a line finish without a newline?](525-last-letter.md) · 2:12
-- **Episode 526** [Should I report a missing newline?](526-ending-policy.md) · 2:10
-- **Episode 527** [How many lines shall I ask them to check?](527-all-corrections.md) · 2:10
-- **Episode 528** [Can I take a list of corrections to the printer?](528-review-lines.md) · 2:13
-
-## Testing a file comparison in C
-
-[Use the practice files](../../../start/computer-to-c/line-tests/00-files.md) to check the line reader against independent predictions.
-
-- **Episode 529** [How can a difference be a pass?](529-expected-change.md) · 2:08
-- **Episode 530** [What if the program points at the wrong letter?](530-check-the-column.md) · 2:10
-- **Episode 531** [Is a blank line the same as an empty file?](531-blank-against-empty.md) · 2:12
-- **Episode 532** [Will the next photograph still match?](532-after-the-gap.md) · 2:12
-- **Episode 533** [Do I have to write that loop every time?](533-proof-expectations.md) · 2:12
-- **Episode 534** [What changes if I swap the files?](534-reverse-the-proof.md) · 2:13
-- **Episode 535** [Why did the text line up in one editor and move in another?](535-tab-at-the-desk.md) · 2:12
-- **Episode 536** [Where did the rest of the sign go?](536-inside-the-string.md) · 2:13
-- **Episode 537** [If we have found the mistake, why keep reading?](537-read-past-a-change.md) · 2:10
-- **Episode 538** [How can I test a long line without typing it?](538-far-column.md) · 2:10
-- **Episode 539** [Can I keep the rule for line endings in one place?](539-endings-table.md) · 2:10
-- **Episode 540** [Which checks should I keep for the next change?](540-proof-suite.md) · 2:12
-
-## Finding an extra line in C
-
-[Use the practice files](../../../start/computer-to-c/align-lines/00-files.md) to align two visitor lists.
-
-- **Episode 541** [Why are three lines marked when I added only one?](541-one-extra-stop.md) · 2:11
-- **Episode 542** [How much of the old walk can we keep at the start?](542-front-agreement.md) · 2:11
-- **Episode 543** [Do the last two signs still belong together?](543-back-agreement.md) · 2:14
-- **Episode 544** [Can one extra stop explain the whole report?](544-between-the-matches.md) · 2:11
-- **Episode 545** [Which of the two Lift lines was added?](545-which-lift.md) · 2:12
-- **Episode 546** [Why has the answer moved down a line?](546-load-the-walk.md) · 2:09
-- **Episode 547** [How do we test a gap at the very beginning?](547-check-gap-positions.md) · 2:12
-- **Episode 548** [Can I give the printer just one line to check?](548-locate-gap.md) · 2:08
+### Read one complete line
+
+Check how much text one call reads and where the next call begins.
+
+- **Episode 127** [Why is there a blank line after every score?](127-first-line-back.md) · 2:20
+- **Episode 128** [Did the program read two records or one?](128-extra-picture.md) · 2:20
+- **Episode 129** [Can a file end just after the last digit?](129-no-final-enter.md) · 2:20
+- **Episode 130** [Why did the string stop before the last digit?](130-hidden-zero.md) · 2:20
+- **Episode 131** [Why does the same score sometimes use an extra byte?](131-two-line-endings.md) · 2:20
+- **Episode 132** [Can we still read the next score after a long line?](132-next-good-row.md) · 2:20
+
+### Collect three valid scores
+
+Validate each row and require exactly one entry for each position.
+
+- **Episode 133** [Is line two missing or was it rejected?](133-which-line.md) · 2:20
+- **Episode 134** [Why did the first line seem to change?](134-hold-one-row.md) · 2:20
+- **Episode 135** [Can two records use the same position?](135-number-twice.md) · 2:20
+- **Episode 136** [Does a rejected row use a place in the array?](136-last-empty-slot.md) · 2:20
+- **Episode 137** [What if only the last score fails?](137-replace-the-sheet.md) · 2:20
+- **Episode 138** [When is it safe to divide the total by three?](138-check-a-file.md) · 2:20
+
+### Test the limits
+
+Check a boundary and a damaged stream independently.
+
+- **Episode 139** [How can we tell if a boundary check is wrong?](139-exactly-enough.md) · 2:20
+- **Episode 140** [How can we test a zero byte without editing the score file?](140-test-the-reader.md) · 2:20
+
+### Compare two lists
+
+Distinguish a changed score from a change of order.
+
+- **Episode 141** [Is the first row still position one?](141-row-moved.md) · 2:20
+- **Episode 142** [Did a score change or just move?](142-caption-changed.md) · 2:20
+- **Episode 143** [Can both lists have two rows and still have different entries?](143-missing-and-new.md) · 2:20
+- **Episode 144** [Can one row move and change at the same time?](144-review-two-files.md) · 2:20
+
+### Read two CSV fields
+
+Handle commas, quotation marks, empty fields and decimal text.
+
+- **Episode 145** [If both columns contain numbers, which one is the score?](145-caption-columns.md) · 2:20
+- **Episode 146** [Does a comma at the end mean the score is zero?](146-empty-column.md) · 2:20
+- **Episode 147** [Why are there two commas but only two fields?](147-title-comma.md) · 2:20
+- **Episode 148** [Why are the quotation marks doubled?](148-two-quote-marks.md) · 2:20
+- **Episode 149** [If a field is quoted, does that make it a valid score?](149-read-export.md) · 2:20
+- **Episode 150** [Can the spelling change while the number stays the same?](150-caption-round-trip.md) · 2:20
+
+### Check a complete CSV file
+
+Check a whole table and verify an export after closing it.
+
+- **Episode 151** [Could a reader reject every row and still pass our test?](151-damaged-caption.md) · 2:20
+- **Episode 152** [Why did three valid rows fail as a group?](152-file-or-row.md) · 2:20
+- **Episode 153** [Can the rows move and still describe the same values?](153-different-files.md) · 2:20
+- **Episode 154** [Which row moved first?](154-cover-moved.md) · 2:20
+- **Episode 155** [What if the reader and writer make the same mistake?](155-check-the-writer.md) · 2:20
+- **Episode 156** [How do we know the new CSV file can be read back?](156-proof-before-printing.md) · 2:20
+
+### Search from the terminal
+
+Read command arguments, find matches and report a failed search.
+
+- **Episode 157** [Why did the terminal give my program three arguments?](157-two-words.md) · 2:20
+- **Episode 158** [Should the program accept 2x as position two?](158-typed-number.md) · 2:20
+- **Episode 159** [Which scores contain the digit 7?](159-title-fragment.md) · 2:20
+- **Episode 160** [Should Score and score find the same column?](160-capital-door.md) · 2:20
+- **Episode 161** [Where is position one after the file is sorted?](161-search-the-file.md) · 2:20
+- **Episode 162** [Did the program look at all three scores?](162-nothing-found.md) · 2:20
+
+### Keep the selected entry
+
+Use the original position to distinguish two equal scores.
+
+- **Episode 163** [Which 72 did we find?](163-two-matches.md) · 2:20
+- **Episode 164** [How can we find the same 72 after the rows move?](164-remember-my-picture.md) · 2:20
+
+## Editing a record in C
+
+[Open the editing lessons](../../../start/computer-to-c/editing/index.md). Follow one score from a draft to an accepted change and back again.
+
+### Compare a structure with a pointer
+
+Find out which assignment changes the original score and which changes a copy.
+
+- **Episode 165** [Can I see the change before I accept it?](165-preview.md) · 2:20
+- **Episode 166** [Why did the original change as well?](166-alias.md) · 2:20
+
+### Display the complete score
+
+Keep the end of a number in the right place and detect incomplete output.
+
+- **Episode 167** [How did two digits turn into 720?](167-shorter.md) · 2:20
+- **Episode 168** [Could the text say 10 when the score is 100?](168-fit.md) · 2:20
+
+### Check a proposed change
+
+Compare both fields, decide whether to write and locate the record again after sorting.
+
+- **Episode 169** [Do two scores of 72 mean the records match?](169-same.md) · 2:20
+- **Episode 170** [What does Cancel actually have to do?](170-decision.md) · 2:20
+- **Episode 171** [Which 72 will this assignment change?](171-moved-edit.md) · 2:20
+- **Episode 172** [What if the score changed during the review?](172-conflict.md) · 2:20
+
+### Reverse one change
+
+Follow the previous value through Undo, Redo and a new edit.
+
+- **Episode 173** [Can we undo a change twice?](173-undo.md) · 2:20
+- **Episode 174** [Why does a new edit change what I can redo?](174-history.md) · 2:20
+
+## Reading and saving changes
+
+### Read a proposal and a decision
+
+Read a complete row and ask for confirmation before replacing a value.
+
+- **Episode 175** [Why did the input stop at the space?](175-typing.md) · 2:20
+- **Episode 176** [Would the letter A be enough to accept the change?](176-confirm.md) · 2:20
+- **Episode 177** [Where did my change go when I ran the program again?](177-desk.md) · 2:20
+
+### Check the changes together
+
+Reject incomplete requests and report only scores that changed.
+
+- **Episode 178** [Should we keep the first row if the second one is wrong?](178-plan.md) · 2:20
+- **Episode 179** [How can the first score stay at 72 after an assignment?](179-staging.md) · 2:20
+- **Episode 180** [Why did two requests produce just one line?](180-difference.md) · 2:20
+
+### Save and reopen a new file
+
+Compare a new file with the proposed table and keep the original.
+
+- **Episode 181** [Why are there four lines for three scores?](181-proof-copy.md) · 2:20
+- **Episode 182** [What happens if I run the writer twice?](182-new-copy.md) · 2:20
+- **Episode 183** [Can two valid files contain different answers?](183-read-back.md) · 2:20
+- **Episode 184** [When is it safe to say the new file matches?](184-editor.md) · 2:20
+
+### Compare three readings
+
+Use the earlier score to decide what changed in each version.
+
+- **Episode 185** [Which row should I read in each file?](185-three-copies.md) · 2:20
+- **Episode 186** [Do we need to apply the same change twice?](186-agreement.md) · 2:20
+- **Episode 187** [How do we know which value to keep?](187-old-note.md) · 2:20
+- **Episode 188** [Does a missing score mean zero?](188-missing-id.md) · 2:20
+- **Episode 189** [Which two changes need a review?](189-verdict.md) · 2:20
+
+### Keep independent edits
+
+Check a conflict before creating an output file.
+
+- **Episode 190** [Can we keep both edits and the current order?](190-combine.md) · 2:20
+- **Episode 191** [Does reviewing one score settle the other one?](191-resolution.md) · 2:20
+- **Episode 192** [Why do four decisions need five test cases?](192-review-cases.md) · 2:20
+- **Episode 193** [What stops an unresolved score reaching the output file?](193-final-proof.md) · 2:20
+
+### Rearrange the rows
+
+Distinguish a swap from a shift and check which rows overlap.
+
+- **Episode 194** [How can row one hold position three?](194-page-number.md) · 2:20
+- **Episode 195** [Will swapping the first and last rows move the last one to the front?](195-swap-pages.md) · 2:20
+- **Episode 196** [Which row do I copy first?](196-move-cover.md) · 2:20
+- **Episode 197** [Can we move both rows with one library call?](197-move-back.md) · 2:20
+
+### Verify the new order
+
+Try every move for three records. Check the result again after reopening the file.
+
+- **Episode 198** [What stays in place if I move row three to row two?](198-place-photo.md) · 2:20
+- **Episode 199** [Would moving a row back prove the first move worked?](199-page-cases.md) · 2:20
+- **Episode 200** [How do we know we saved the order we asked for?](200-visitor-proof.md) · 2:20
+
+## Growing arrays and looking up C functions
+
+[Prepare the practice folder](../../../start/computer-to-c/growing/00-files.md) and open the [chapter contents](../../../start/computer-to-c/growing/index.md).
+
+### Check the last available element
+
+Work out which indexes are safe to use before adding a fourth score.
+
+- **Episode 201** [Can I put the next score at index three?](201-four-places.md) · 2:20
+- **Episode 202** [Why do we add one after writing the score?](202-last-place.md) · 2:20
+- **Episode 203** [Can an array be full and already contain my record?](203-same-number.md) · 2:20
+- **Episode 204** [What happens when the score is missing?](204-accept-photo.md) · 2:20
+- **Episode 205** [Should the new score count towards the total yet?](205-loose-print.md) · 2:20
+- **Episode 206** [Why did the average change when I added a score?](206-larger-proof.md) · 2:20
+
+### Make room for another record
+
+Calculate the space needed, request it and follow a result when its index changes.
+
+- **Episode 207** [How do we know whether malloc gave us any memory?](207-request-space.md) · 2:20
+- **Episode 208** [Does sizeof tell me how many records I asked for?](208-measure-room.md) · 2:20
+- **Episode 209** [Why do we need a second pointer for realloc?](209-resize-copy.md) · 2:20
+- **Episode 210** [Why reserve eight places for five scores?](210-plan-space.md) · 2:20
+- **Episode 211** [If I have eight places, where are the eight scores?](211-reserve-only.md) · 2:20
+- **Episode 212** [How can a score of zero increase the count?](212-add-fifth.md) · 2:20
+- **Episode 213** [How can I write into a place that is already occupied?](213-insert-before.md) · 2:20
+- **Episode 214** [Can I keep a pointer to the score I selected?](214-borrow-again.md) · 2:20
+
+### Handle a refused request
+
+Check what stays in memory when the request exceeds the limit. Then type a result yourself.
+
+- **Episode 215** [Can we check a refusal without exhausting memory?](215-refuse-space.md) · 2:20
+- **Episode 216** [If the count is right, what else could be wrong?](216-unchanged-book.md) · 2:20
+- **Episode 217** [What should I type to add the fifth score?](217-ask-photo.md) · 2:20
+
+### Read, change and save the scores
+
+Keep the current list while checking a file. Add two results and calculate the new mean.
+
+- **Episode 218** [Why are there six lines but only five results?](218-read-five.md) · 2:20
+- **Episode 219** [Which results survive a bad last line?](219-keep-open.md) · 2:20
+- **Episode 220** [Can we save six scores and keep the original five?](220-save-six.md) · 2:20
+- **Episode 221** [How could six rows still be the wrong answer?](221-proof-values.md) · 2:20
+- **Episode 222** [Why did copying the structure stop working?](222-independent-draft.md) · 2:20
+- **Episode 223** [Can the first addition get through when the second fails?](223-two-arrivals.md) · 2:20
+- **Episode 224** [Why can’t I divide by three any more?](224-handover-guide.md) · 2:20
+
+### Remove and restore a result
+
+Trace the records on either side of a gap. Check all five indexes and two invalid requests.
+
+- **Episode 225** [Does a shorter list immediately use less storage?](225-shorter-list.md) · 2:20
+- **Episode 226** [Which records have to move when I take out the middle one?](226-close-gap.md) · 2:20
+- **Episode 227** [Is position one always the first element?](227-select-picture.md) · 2:20
+- **Episode 228** [Do we need another allocation to replace one record?](228-space-for-ramp.md) · 2:20
+- **Episode 229** [Is putting the score back enough to undo the change?](229-put-it-back.md) · 2:20
+- **Episode 230** [Why are there seven checks for five records?](230-check-positions.md) · 2:20
+
+### Make an index of the average program
+
+Arrange the three calls by name and follow their numbers back to the program.
+
+- **Episode 231** [Which comes first in an index, printf or scanf?](231-compare-captions.md) · 2:20
+- **Episode 232** [Why is printf listed twice in the same program?](232-page-slips.md) · 2:20
+- **Episode 233** [Where should the second printf go?](233-file-the-slips.md) · 2:20
+- **Episode 234** [Can I rely on qsort to put call one before call three?](234-two-lifts.md) · 2:20
+- **Episode 235** [Would the old call numbers still lead us to the right place?](235-refresh-slips.md) · 2:20
+- **Episode 236** [Did sorting the names change the program?](236-desk-index.md) · 2:20
+
+### Find every call to a function
+
+Compare a direct scan with a binary search for the first and last boundaries of a group.
+
+- **Episode 237** [Why did the search miss the line that prints the average?](237-every-lift.md) · 2:20
+- **Episode 238** [Why start the comparison at index one?](238-neighbouring-slips.md) · 2:20
+- **Episode 239** [How can we report printf on just one line?](239-caption-groups.md) · 2:20
+- **Episode 240** [Will bsearch always give me the first printf?](240-one-answer.md) · 2:20
+- **Episode 241** [What makes this search stop at the first printf?](241-left-edge.md) · 2:20
+- **Episode 242** [Why does the loop stop before index two?](242-both-edges.md) · 2:20
+- **Episode 243** [How do we know we found the right two calls?](243-check-captions.md) · 2:20
+
+## Searching function names and C keywords
+
+[Prepare the practice folder](../../../start/computer-to-c/lookup/00-files.md) and open the [chapter contents](../../../start/computer-to-c/lookup/index.md).
+
+### Read a search result
+
+Locate missing names and decide when two spellings are equal.
+
+- **Episode 244** [How can three unsuccessful searches give different answers?](244-missing-position.md) · 2:20
+- **Episode 245** [What does the search do when the length is zero?](245-empty-guide.md) · 2:20
+- **Episode 246** [Will C recognise Printf if I use a capital P?](246-capital-letter.md) · 2:20
+
+### Compare the text in a name
+
+Keep the typed word, prepare a key and look up a complete name or part of it.
+
+- **Episode 247** [Can a search accept PrInTf and still show me what I typed?](247-same-key.md) · 2:20
+- **Episode 248** [Why did SCANF move below printf when I sorted the list?](248-sort-the-keys.md) · 2:20
+- **Episode 249** [If I ask for printf, should fprintf be in the answer?](249-desk-matches.md) · 2:20
+- **Episode 250** [How can two functions account for three calls?](250-desk-repeats.md) · 2:20
+- **Episode 251** [How much of a name do I have to type to find snprintf?](251-desk-prefix.md) · 2:20
+- **Episode 252** [Where does printf start inside snprintf?](252-part-of-caption.md) · 2:20
+
+### Choose a search method
+
+Read a line, recover from an incomplete request and compare three searches.
+
+- **Episode 253** [Is pressing Enter the same as reaching the end of input?](253-read-caption.md) · 2:20
+- **Episode 254** [Can I correct the spelling without restarting the program?](254-try-another.md) · 2:20
+- **Episode 255** [Why does print give us zero, one and four matches?](255-reception-search.md) · 2:20
+
+### Compare C99 and C11 keywords
+
+Check the two tables in order. Account for all 37 earlier keywords and the seven additions.
+
+- **Episode 256** [Did C11 add seven keywords or just seven more lines?](256-count-editions.md) · 2:20
+- **Episode 257** [Does int have the same index in both tables?](257-follow-the-id.md) · 2:20
+- **Episode 258** [Why is equal a problem in a sorted list?](258-order-the-ids.md) · 2:20
+- **Episode 259** [How can we find the new words without searching from the top every time?](259-compare-piles.md) · 2:20
+- **Episode 260** [What will the two lists say about printf?](260-change-edition.md) · 2:20
+- **Episode 261** [What happens to our seven words if the next file ends after six?](261-keep-working-guide.md) · 2:20
+
+### Check the file against the tables
+
+Report a repeated word with both line numbers. Verify a correction and track words through a change in order.
+
+- **Episode 262** [Why was a correctly spelt keyword refused?](262-read-the-refusal.md) · 2:20
+- **Episode 263** [Which line did the second _Alignof repeat?](263-remember-a-line.md) · 2:20
+- **Episode 264** [Can we tell which word is missing just from the duplicate?](264-check-the-labels.md) · 2:20
+- **Episode 265** [If I sort the words, how do I get back to the file?](265-keep-id-and-page.md) · 2:20
+- **Episode 266** [Which word stays on the same line after reversing seven entries?](266-pair-the-pages.md) · 2:20
+- **Episode 267** [Can I change both the file and the search term without recompiling?](267-answer-the-printer.md) · 2:20
+
+### Make a keyword index for the average program
+
+Read the source with line numbers, print an index and check the saved text against the listing.
+
+- **Episode 268** [Why are there two entries for line three?](268-choose-a-heading.md) · 2:20
+- **Episode 269** [How do I put a comma between the numbers without leaving one at the end?](269-print-the-gaps.md) · 2:20
+- **Episode 270** [Why can we write seven to eight but not seven to twelve?](270-consecutive-pages.md) · 2:20
+- **Episode 271** [Can we save the same lines we just displayed?](271-save-an-index.md) · 2:20
+- **Episode 272** [How can both files have five lines and still disagree?](272-check-an-index.md) · 2:20
+
+## Finding your place in a C program
+
+[Prepare the practice folder](../../../start/computer-to-c/bookmarks/00-files.md) and open the [chapter contents](../../../start/computer-to-c/bookmarks/index.md).
+
+### Find a statement after an edit
+
+Compare two listings, save the original text and check whether it identifies just one line.
+
+- **Episode 273** [Why does line 10 show the sum instead of the average?](273-wrong-bookmark.md) · 2:20
+- **Episode 274** [Why do we subtract one before reading a line?](274-page-before-index.md) · 2:20
+- **Episode 275** [Why did the text under my pointer change?](275-read-a-mark.md) · 2:20
+- **Episode 276** [Can we find the division without knowing how far it moved?](276-find-the-print.md) · 2:20
+- **Episode 277** [How can I check that line 12 really prints the result?](277-return-a-page.md) · 2:20
+- **Episode 278** [What if both lines match exactly?](278-read-the-changes.md) · 2:20
+
+### Choose a line by number
+
+Check the input file, the program name and the number typed at the keyboard.
+
+- **Episode 279** [Does no result mean the program searched the file?](279-missing-print.md) · 2:20
+- **Episode 280** [Is the right text enough if I opened a different file?](280-which-guide.md) · 2:20
+- **Episode 281** [Why does the program refuse 10x when it starts with 10?](281-whole-number.md) · 2:20
+- **Episode 282** [What happens between pressing Enter and seeing the statement?](282-ask-for-photo.md) · 2:20
+- **Episode 283** [Can I put the calculation on screen without the rest of the program?](283-saved-order.md) · 2:20
+- **Episode 284** [Why can't I just add one to every saved number?](284-move-a-bookmark.md) · 2:20
+
+### Save one bookmark
+
+Write two lines to a file. Read both fields back and check the new location of the division.
+
+- **Episode 285** [What do we have to keep when the program closes?](285-save-one-mark.md) · 2:20
+- **Episode 286** [Can we tell whether the spaces at the beginning were saved?](286-read-one-mark.md) · 2:20
+- **Episode 287** [Why does a two-line file need a third read?](287-one-more-read.md) · 2:20
+- **Episode 288** [How do we know the rejected file didn't replace the prompt?](288-validate-the-note.md) · 2:20
+- **Episode 289** [Can I use the same bookmark after adding a blank line?](289-reopen-photo.md) · 2:20
+- **Episode 290** [Can a failed search leave a valid number on screen?](290-check-replies.md) · 2:20
+
+### Read several requests
+
+Trace the two returns from main, locate an invalid row and reverse the order of three requests.
+
+- **Episode 291** [Does the program return twice when it runs?](291-read-the-walk.md) · 2:20
+- **Episode 292** [Does row two mean line two in the C program?](292-locate-a-bad-stop.md) · 2:20
+- **Episode 293** [Can the eighth request refer to line twelve?](293-eight-stops.md) · 2:20
+- **Episode 294** [Did the first valid line get through before the error?](294-keep-the-walk.md) · 2:20
+- **Episode 295** [Which line numbers should change after the blank line goes in?](295-print-the-itinerary.md) · 2:20
+- **Episode 296** [Why start the loop at the count if that index is outside the array?](296-save-the-return.md) · 2:20
+
+### Go back and forward
+
+Watch the cursor move through an array. Find out which entries remain after a new selection.
+
+- **Episode 297** [When I go back, do I have to search the file again?](297-last-view.md) · 2:20
+- **Episode 298** [Is the first line already selected when I open the program?](298-empty-view.md) · 2:20
+- **Episode 299** [Why does Forward become available when I go back?](299-edge-buttons.md) · 2:20
+- **Episode 300** [If I ask for line 10 twice, do I have to press Back twice?](300-same-again.md) · 2:20
+- **Episode 301** [What happens to line 11 if I go back and choose line 7?](301-new-direction.md) · 2:20
+- **Episode 302** [Which line drops out when I make a fifth selection?](302-recent-four.md) · 2:20
+
+### Navigate a listing at the terminal
+
+Type a line number and use Back and Forward. Try an invalid request and check what you can still reach.
+
+- **Episode 303** [Will Back in one window move the other one as well?](303-second-desk.md) · 2:20
+- **Episode 304** [Can a typing mistake move me away from the input check?](304-open-a-visit.md) · 2:20
+- **Episode 305** [Does a bad request lose the line I just came from?](305-protect-forward.md) · 2:20
+- **Episode 306** [Why can't I go back after opening a bookmark?](306-resume-the-strip.md) · 2:20
+- **Episode 307** [Why can I go back only three times after five requests?](307-replay-the-walk.md) · 2:20
+- **Episode 308** [Can I go back and forward without restarting the program?](308-photo-console.md) · 2:20
+
+### Close the program and return to the division
+
+Save the current statement. Protect the first file and open the mark in a second run.
+
+- **Episode 309** [Which statement will I save if I just went back?](309-which-visit.md) · 2:20
+- **Episode 310** [If saving fails, is the original still there?](310-keep-the-door.md) · 2:20
+- **Episode 311** [Can a file be valid even when I can't open its bookmark?](311-reopen-at-reception.md) · 2:20
+- **Episode 312** [How does a new run know where I stopped?](312-bookmark-viewer.md) · 2:20
+
+## Finding C statements by name
+
+[Prepare the practice folder](../../../start/computer-to-c/named-marks/00-files.md) and open the [chapter contents](../../../start/computer-to-c/named-marks/index.md).
+
+### Keep a name and a number together
+
+Read two records. Trace a spelling, an array index and the storage for a string.
+
+- **Episode 313** [How can I find the sum and the average without remembering both numbers?](313-two-names.md) · 2:20
+- **Episode 314** [If there are four places, why do I see three lines?](314-read-the-list.md) · 2:20
+- **Episode 315** [Does print match printf?](315-match-a-name.md) · 2:20
+- **Episode 316** [What should a search return when the name is missing?](316-missing-name.md) · 2:20
+- **Episode 317** [Why did the first name change when I typed another one?](317-keep-a-copy.md) · 2:20
+- **Episode 318** [Can nine letters fit in a nine-byte name?](318-name-space.md) · 2:20
+
+### Add a name and open a statement
+
+Decide whether a new name fits. Look up a line and display the expression it contains.
+
+- **Episode 319** [Why does a space after sum matter?](319-name-rules.md) · 2:20
+- **Episode 320** [Where does the next name go?](320-add-a-card.md) · 2:20
+- **Episode 321** [There are two calls to printf. Which one should the name open?](321-same-name.md) · 2:20
+- **Episode 322** [Can two names take me to the same statement?](322-one-photo.md) · 2:20
+- **Episode 323** [Why is line 11 refused when it exists in the source?](323-full-shelf.md) · 2:20
+- **Episode 324** [How can I check that average opens the division?](324-find-by-label.md) · 2:20
+
+### Correct an entry
+
+Change a name or its number, close a gap and restore an earlier table.
+
+- **Episode 325** [If I change division to average, do I have to find the line again?](325-new-label.md) · 2:20
+- **Episode 326** [Why are there two replies when neither request changes anything?](326-rename-decisions.md) · 2:20
+- **Episode 327** [How do I correct a name that points to the wrong printf?](327-move-one-mark.md) · 2:20
+- **Episode 328** [What happens to output when I remove average?](328-close-the-gap.md) · 2:20
+- **Episode 329** [Can an index still be valid and point to the wrong statement?](329-look-again.md) · 2:20
+- **Episode 330** [What exactly do I copy before I change a name?](330-undo-one-edit.md) · 2:20
+
+### Read a request
+
+Type a name, split an argument and follow the selected line after Back.
+
+- **Episode 331** [What happens to the last letter when the name is too long?](331-type-a-name.md) · 2:20
+- **Episode 332** [Where does the name end in average=10?](332-find-an-equals.md) · 2:20
+- **Episode 333** [Why did the program print sum when I typed average=10x?](333-type-one-card.md) · 2:20
+- **Episode 334** [After Back, which line gets the name I type?](334-name-the-view.md) · 2:20
+- **Episode 335** [Can I return to scanf after looking up average?](335-ask-by-name.md) · 2:20
+- **Episode 336** [How do I see which names I can actually open?](336-two-requests.md) · 2:20
+
+### Save a list
+
+Check the header and every row before replacing the table. Read a new file back and compare the entries.
+
+- **Episode 337** [How do we know which version line 10 belongs to?](337-read-the-header.md) · 2:20
+- **Episode 338** [Why does the message say row three when only two names were saved?](338-problem-line.md) · 2:20
+- **Episode 339** [Did the first valid line replace one of my names?](339-keep-my-list.md) · 2:20
+- **Episode 340** [Will both digits fit after an eight-letter name?](340-longest-line.md) · 2:20
+- **Episode 341** [What happens if I run the save command twice?](341-write-a-list.md) · 2:20
+- **Episode 342** [Does getting two names back mean we saved the right two?](342-read-it-back.md) · 2:20
+
+### Reopen a statement
+
+Tell an empty list from a missing file. Name a line in the viewer, then keep two names across runs.
+
+- **Episode 343** [Is an empty list the same as a missing file?](343-blank-list.md) · 2:20
+- **Episode 344** [The shorter program still has a line 6. Is it the same line?](344-check-the-edition.md) · 2:20
+- **Episode 345** [Can I call a bookmark b and still use Back?](345-open-by-prefix.md) · 2:20
+- **Episode 346** [Can I see every name for the division while I read it?](346-name-on-screen.md) · 2:20
+- **Episode 347** [Can I save the line I am on and come back to it by name?](347-desk-requests.md) · 2:20
+- **Episode 348** [How can I open average after closing the program?](348-named-viewer.md) · 2:20
+
+### Combine two lists
+
+Keep a shared entry once, recognise a conflict and compare the saved names with the original C statements.
+
+- **Episode 349** [When do two entries actually disagree?](349-compare-a-pair.md) · 2:20
+- **Episode 350** [Why do two lists of two names give three entries?](350-combine-two-lists.md) · 2:20
+- **Episode 351** [Can a conflict on the last row change the first result?](351-stop-at-a-clash.md) · 2:20
+- **Episode 352** [How do I know the saved names still open the right lines?](352-third-copy.md) · 2:20
+
+## Find a C statement by part of its name
+
+[Prepare the practice folder](../../../start/computer-to-c/partial-names/00-files.md) and open the [chapter contents](../../../start/computer-to-c/partial-names/index.md).
+
+### Compare the beginning of a name
+
+Compare one name first. Then work through the list and number the matches.
+
+- **Episode 353** [Can I find average just by typing av?](353-remember-east.md) · 2:20
+- **Episode 354** [What if I type a third letter?](354-use-typed-length.md) · 2:20
+- **Episode 355** [Why did sums find sum?](355-shorter-label.md) · 2:20
+- **Episode 356** [How can no letters match a name?](356-nothing-typed.md) · 2:20
+- **Episode 357** [Which name should pr find first?](357-keep-looking.md) · 2:20
+- **Episode 358** [Why is the second result at index three?](358-which-card.md) · 2:20
+
+### Find the letters inside a name
+
+Measure the position of a match and show the surrounding text.
+
+- **Episode 359** [What do input and output have in common?](359-lift-anywhere.md) · 2:20
+- **Episode 360** [Does put start at three or four?](360-where-it-starts.md) · 2:20
+- **Episode 361** [Why does the program print verage?](361-print-the-hit.md) · 2:20
+- **Episode 362** [Can we show where the letters were found?](362-frame-the-match.md) · 2:20
+- **Episode 363** [How do I find the second a in average?](363-little-word.md) · 2:20
+- **Episode 364** [Why are there three letters but only two results?](364-one-row-per-name.md) · 2:20
+
+### Prepare a search term
+
+Check the spelling at the keyboard and read names saved in a file.
+
+- **Episode 365** [Should AvE find average?](365-cases-on-paper.md) · 2:20
+- **Episode 366** [Should in put become input?](366-space-pending.md) · 2:20
+- **Episode 367** [When is a search term ready to use?](367-search-spelling.md) · 2:20
+- **Episode 368** [Can we search the names saved in the last chapter?](368-saved-starts.md) · 2:20
+
+### Choose a statement from the results
+
+Follow a numbered choice back to the source, even if the table has moved.
+
+- **Episode 369** [When should put find two names?](369-three-modes.md) · 2:20
+- **Episode 370** [Are these really two different results?](370-two-labels-one-photo.md) · 2:20
+- **Episode 371** [Can I change the search without recompiling?](371-ask-the-list.md) · 2:20
+- **Episode 372** [Why check zero before subtracting one?](372-choose-a-line.md) · 2:20
+- **Episode 373** [Should the program accept 2x as row two?](373-read-my-choice.md) · 2:20
+- **Episode 374** [What if the rows move after I choose one?](374-card-moved.md) · 2:20
+- **Episode 375** [Is the same name enough to reopen a result?](375-different-pair.md) · 2:20
+- **Episode 376** [How do we get from result two to line eleven?](376-open-the-answer.md) · 2:20
+- **Episode 377** [Can a valid name lead to a missing line?](377-missing-from-pocket.md) · 2:20
+- **Episode 378** [What should Back remember after a search?](378-search-and-back.md) · 2:20
+- **Episode 379** [Why can I still select an old result?](379-clear-old-answers.md) · 2:20
+
+### Narrow and order the choices
+
+Find the common beginning and decide when a single result is enough.
+
+- **Episode 380** [How many letters do I need to type?](380-one-more-letter.md) · 2:20
+- **Episode 381** [Can the program finish typing for me?](381-finish-the-start.md) · 2:20
+- **Episode 382** [Can I put printf before prompt?](382-sort-the-menu.md) · 2:20
+- **Episode 383** [Does print mean print or printf?](383-exact-on-top.md) · 2:20
+- **Episode 384** [Why reject two valid line numbers?](384-only-this-guide.md) · 2:20
+- **Episode 385** [When is it safe to skip the menu?](385-one-candidate.md) · 2:20
+
+### Build a keyboard search
+
+Check commands and positions, replay requests and use the complete viewer.
+
+- **Episode 386** [Is the slash part of the name?](386-request-mark.md) · 2:20
+- **Episode 387** [Should I enter 2 or #2?](387-number-or-row.md) · 2:20
+- **Episode 388** [Will the rest of a long word become another search?](388-unfinished-line.md) · 2:20
+- **Episode 389** [How can I tell if a change breaks the search?](389-count-the-replies.md) · 2:20
+- **Episode 390** [Can the count be right and the highlight wrong?](390-verify-highlights.md) · 2:20
+- **Episode 391** [Can I replay my keyboard searches from a file?](391-two-readers.md) · 2:20
+- **Episode 392** [How do I get from put to the line that prints the answer?](392-search-the-guide.md) · 2:20
+
+## Find two words in a C print statement
+
+[Prepare the practice folder](../../../start/computer-to-c/two-words/00-files.md) and open the [chapter contents](../../../start/computer-to-c/two-words/index.md).
+
+### Compare the words in a message
+
+Read the original prompt. Try switching the words around and then look for the two words in different messages.
+
+- **Episode 393** [Does the order of the words matter?](393-word-order.md) · 2:20
+- **Episode 394** [Is age a word in the result message?](394-sign-or-design.md) · 2:20
+- **Episode 395** [Why can't three and average match together?](395-one-label.md) · 2:20
+
+### Read and check the request
+
+Follow the spaces and letters in the input, then decide how much room each word needs.
+
+- **Episode 396** [What happens if I press the space bar three times?](396-split-a-copy.md) · 2:20
+- **Episode 397** [Do three and THREE count as two words?](397-two-different-words.md) · 2:20
+- **Episode 398** [Why do seven letters need eight bytes?](398-first-word-box.md) · 2:20
+
+### Display the matching line
+
+Compare both messages and use the matching line number to read the original statement.
+
+- **Episode 399** [Could two lines accidentally give one answer?](399-same-photo-trap.md) · 2:20
+- **Episode 400** [Can I find the line if I forget the order?](400-find-the-sign.md) · 2:20
+
+## Read and compare calendar dates in C
+
+[Prepare the practice folder](../../../start/computer-to-c/photo-dates/00-files.md) and open the [chapter contents](../../../start/computer-to-c/photo-dates/index.md).
+
+### Read the parts of a date
+
+Identify the three fields, print each one and check how many days the month can have.
+
+- **Episode 401** [Does 07 mean the month or the day?](401-envelope-date.md) · 2:20
+- **Episode 402** [Can I pass a complete date to a function?](402-photo-fields.md) · 2:20
+- **Episode 403** [How do I keep the date ten characters wide?](403-date-width.md) · 2:20
+- **Episode 404** [Why does December come before July on this list?](404-october-first.md) · 2:20
+- **Episode 405** [How does the program know when a month ends?](405-last-day.md) · 2:20
+- **Episode 406** [Why did 2000 have a leap day but 1900 didn't?](406-leap-day.md) · 2:20
+
+### Check a date entered as text
+
+Check the layout, convert the digits and test the date before keeping it.
+
+- **Episode 407** [Can a ten-character date still be wrong?](407-ten-characters.md) · 2:20
+- **Episode 408** [How do the characters zero and seven become 7?](408-read-the-digits.md) · 2:20
+- **Episode 409** [What happens to my date when a correction fails?](409-keep-the-good-date.md) · 2:20
+- **Episode 410** [How can I check the reader without typing every date again?](410-calendar-cases.md) · 2:20
+- **Episode 411** [Is February always earlier than July?](411-which-print-first.md) · 2:20
+
+### Read calendar records from a file
+
+Save a date alongside its expected day number. Find out what happens when the file contains a duplicate or an impossible date.
+
+- **Episode 412** [What does 186 mean after the comma?](412-separate-the-number.md) · 2:20
+- **Episode 413** [Can a number be in range and still be wrong?](413-one-note-per-print.md) · 2:20
+- **Episode 414** [Where does each line go when I open the file?](414-read-the-insert.md) · 2:20
+- **Episode 415** [What if the last line repeats the first one?](415-refuse-the-copy.md) · 2:20
+- **Episode 416** [How do I find the entry for leap day?](416-dates-beside-names.md) · 2:20
+- **Episode 417** [Why didn't the program find 31 January?](417-dates-missing.md) · 2:20
+- **Episode 418** [Why does the reader say row two when only one row passed?](418-no-such-page.md) · 2:20
+
+### Select and sort the dates
+
+Select a range, sort a copy and look up dates from the keyboard.
+
+- **Episode 419** [Why does the search stop after July?](419-one-visit.md) · 2:20
+- **Episode 420** [Do the dates at both ends count?](420-include-both-days.md) · 2:20
+- **Episode 421** [Do I have to sort the whole file to find the latest date?](421-latest-visit.md) · 2:20
+- **Episode 422** [Will sorting change the line numbers in my file?](422-date-order-copy.md) · 2:20
+- **Episode 423** [What if I type one extra character?](423-ask-for-a-day.md) · 2:20
+- **Episode 424** [How do I try another date without reopening the file?](424-visit-viewer.md) · 2:20
+
+### Count elapsed days
+
+Follow the count across February and the end of the year. Check the answer with the dates reversed.
+
+- **Episode 425** [How can day 58 come after day 186?](425-compare-prints.md) · 2:20
+- **Episode 426** [Do I count the starting day as well?](426-count-midnights.md) · 2:20
+- **Episode 427** [How do we know 19 April is day 110?](427-days-since-january.md) · 2:20
+- **Episode 428** [How many days separate July 2024 and February 2026?](428-across-new-year.md) · 2:20
+- **Episode 429** [What should happen when I reverse the dates?](429-check-the-gap.md) · 2:20
+
+### Check the file and print a report
+
+Supply the dates on the command line. Find a day number that looks plausible but fails the calculation.
+
+- **Episode 430** [Can I try another pair without editing the program?](430-choose-a-pair.md) · 2:20
+- **Episode 431** [Why did the file reader accept 59 for leap day?](431-proof-the-pair.md) · 2:20
+- **Episode 432** [Can I trust the interval if a different row is wrong?](432-entrance-proof.md) · 2:20
+
+## Read a clock and measure elapsed minutes in C
+
+[Prepare the practice folder](../../../start/computer-to-c/camera-clock/00-files.md) and open the [chapter contents](../../../start/computer-to-c/camera-clock/index.md).
+
+### Represent a time
+
+Print two fields, convert them to a minute count and check which readings belong on a 24-hour clock.
+
+- **Episode 433** [Why did the clock print 9:5 instead of 09:05?](433-camera-label.md) · 2:20
+- **Episode 434** [Why is 09:05 minute 545?](434-minute-scale.md) · 2:20
+- **Episode 435** [How can I get 09:05 back from 545?](435-clock-face.md) · 2:20
+- **Episode 436** [Is a colon in the right place enough to make a valid time?](436-clock-writing.md) · 2:20
+
+### Read and compare two times
+
+Keep the previous value if input fails. Compare the readings on the same day and interpret the sign of a difference.
+
+- **Episode 437** [What happens to the saved time if I mistype the new one?](437-clock-desk.md) · 2:20
+- **Episode 438** [How do I tell which reading comes first?](438-same-minute.md) · 2:20
+- **Episode 439** [Why do the same two readings give both 45 and minus 45?](439-signed-gap.md) · 2:20
+
+### Cross midnight
+
+Advance the clock and count the minutes on each side of midnight.
+
+- **Episode 440** [What should the clock show an hour after 23:30?](440-clock-window.md) · 2:20
+- **Episode 441** [How can 00:30 be an hour later than 23:30?](441-midnight-print.md) · 2:20
+
+### Read intervals from a file
+
+Check both ends of a time interval. Identify a row that needs attention and keep the last valid pair intact.
+
+- **Episode 442** [Where does the second reading start?](442-camera-slip.md) · 2:20
+- **Episode 443** [Can a bad end time change a valid start?](443-confirmed-slip.md) · 2:20
+- **Episode 444** [How do I find the first incorrect time in a file?](444-night-shift.md) · 2:20
+
+## Compare clock readings in UTC
+
+[Prepare the practice folder](../../../start/computer-to-c/two-cameras/00-files.md) and open the [chapter contents](../../../start/computer-to-c/two-cameras/index.md).
+
+### Read a signed offset
+
+Convert to UTC, follow a change of date and reverse the calculation.
+
+- **Episode 445** [Why do we add four hours when the sign is minus?](445-clock-check.md) · 2:20
+- **Episode 446** [Are these readings four hours apart or simultaneous?](446-second-camera.md) · 2:20
+- **Episode 447** [Where did the twentieth of December come from?](447-date-edge.md) · 2:20
+- **Episode 448** [Why does the return trip have a day change of minus one?](448-check-again.md) · 2:20
+
+### Compare several readings
+
+Check the text, preserve ties and compare three readings supplied together.
+
+- **Episode 449** [Do plus zero and minus zero mean the same thing here?](449-whose-camera.md) · 2:20
+- **Episode 450** [What if two readings are equally close?](450-closest-print.md) · 2:20
+- **Episode 451** [Which of two equal readings comes first after sorting?](451-tray-order.md) · 2:20
+- **Episode 452** [Can we catch a bad argument before printing part of the answer?](452-morning-proof.md) · 2:20
+
+## Save and reopen a UTC report
+
+[Prepare the practice folder](../../../start/computer-to-c/print-report/00-files.md) and open the [chapter contents](../../../start/computer-to-c/print-report/index.md).
+
+### Save and check one line
+
+Choose the fields, count the bytes and check for the end of the file.
+
+- **Episode 453** [Why include the day when the clock already shows the time?](453-proof-line.md) · 2:20
+- **Episode 454** [Why does a twelve-character line need thirteen bytes?](454-measure-line.md) · 2:20
+- **Episode 455** [What happens if I run the save command twice?](455-single-proof.md) · 2:20
+- **Episode 456** [Why read a second time when the report has one line?](456-read-the-slip.md) · 2:20
+
+### Write a complete report
+
+Check the input before creating a report and compare the saved text with its source.
+
+- **Episode 457** [Where do the good rows go when a later row fails?](457-hold-the-tray.md) · 2:20
+- **Episode 458** [Why does the middle row belong to tomorrow?](458-save-the-tray.md) · 2:20
+- **Episode 459** [Could the row count be right and the report still be wrong?](459-inspect-the-copy.md) · 2:20
+- **Episode 460** [When is it safe to say the saved lines match?](460-verified-report.md) · 2:20
+
+## Find a lesson by number in the C outline
+
+[Prepare the practice folder](../../../start/computer-to-c/match-photos/00-files.md) and open the [chapter contents](../../../start/computer-to-c/match-photos/index.md).
+
+### Keep the number and title together
+
+Build an array and trace the first successful lookup.
+
+- **Episode 461** [What does 41 identify in the course?](461-number-on-the-back.md) · 2:20
+- **Episode 462** [How can I pass the number and the title together?](462-caption-card.md) · 2:20
+- **Episode 463** [Why is lesson 50 at index 3?](463-four-caption-cards.md) · 2:20
+- **Episode 464** [When can the search stop?](464-find-one-print.md) · 2:20
+
+### Read a complete course entry
+
+Search the titles, prevent duplicate numbers and read a result through a pointer.
+
+- **Episode 465** [Why does a search for Loop miss Nested loops?](465-both-entrances.md) · 2:20
+- **Episode 466** [How do we keep one entry per number?](466-conflicting-cards.md) · 2:20
+- **Episode 467** [How do we tell whether the pointer refers to a lesson?](467-borrow-a-card.md) · 2:20
+- **Episode 468** [How do I keep the entire title after the number?](468-album-caption.md) · 2:20
+
+### Look up a number from the keyboard
+
+Load a file, check a request and trace the match back to the editor.
+
+- **Episode 469** [How can I check that the program read the file I opened?](469-read-the-guide.md) · 2:20
+- **Episode 470** [Is 49 invalid or just absent from the list?](470-number-request.md) · 2:20
+- **Episode 471** [How do I stop a long entry being mistaken for a shorter number?](471-ask-for-a-print.md) · 2:20
+- **Episode 472** [Why did only one of the printed titles change?](472-keep-the-caption.md) · 2:20
+- **Episode 473** [How do I find the line to open in my editor?](473-trace-the-print.md) · 2:20
+
+### Check each input row
+
+Measure the fields, keep the last valid record and locate a duplicate.
+
+- **Episode 474** [Where did the two characters between the fields go?](474-read-one-sleeve.md) · 2:20
+- **Episode 475** [What if the number is present but the title is empty?](475-correct-a-sleeve.md) · 2:20
+- **Episode 476** [Why does the reader report line three when line one has the same number?](476-two-sleeves.md) · 2:20
+- **Episode 477** [Should the program sort the lessons as it reads them?](477-original-sheet.md) · 2:20
+
+### Select the requested entries
+
+Check each pair and arrange a list without disturbing the original.
+
+- **Episode 478** [Can a valid number have the wrong title?](478-compare-the-label.md) · 2:20
+- **Episode 479** [Should the search stop after the first missing number?](479-check-the-set.md) · 2:20
+- **Episode 480** [Can I ask for the last lesson first?](480-caption-the-report.md) · 2:20
+
+### Verify the whole extract
+
+Distinguish a changed title from a change of order. Check length and sequence.
+
+- **Episode 481** [How can four lookups succeed when two rows are wrong?](481-swapped-numbers.md) · 2:20
+- **Episode 482** [Which line should I compare when two entries change places?](482-check-the-backs.md) · 2:20
+- **Episode 483** [Does The while count as the full lesson title?](483-approved-wording.md) · 2:20
+- **Episode 484** [What has to agree before we accept all four entries?](484-meeting-labels.md) · 2:20
+
+## Compare two files of lesson titles
+
+[Prepare the practice folder](../../../start/computer-to-c/photo-approvals/00-files.md) and open the [chapter contents](../../../start/computer-to-c/photo-approvals/index.md).
+
+### Find the differences
+
+Check positions, then identify missing, changed and additional entries.
+
+- **Episode 485** [Can two files have four rows each and still disagree?](485-read-the-note.md) · 2:20
+- **Episode 486** [Does exchanging two rows count as one change or two?](486-compare-lists.md) · 2:20
+- **Episode 487** [Why is a shorter title counted differently from a missing lesson?](487-check-the-words.md) · 2:20
+- **Episode 488** [How do we find a lesson we never asked for?](488-extra-prints.md) · 2:20
+
+### Verify a saved sequence
+
+Count the changes, protect a previous list and reopen the saved order.
+
+- **Episode 489** [How can one function return all the differences?](489-approved-set.md) · 2:20
+- **Episode 490** [Is an unchanged count enough to prove the old entries survived?](490-last-good-list.md) · 2:20
+- **Episode 491** [Can we save a new order without accepting a change of wording?](491-export-captions.md) · 2:20
+- **Episode 492** [Which file should the saved copy match?](492-verify-export.md) · 2:20
+
+## Test the course comparison functions
+
+[Prepare the practice folder](../../../start/computer-to-c/caption-tests/00-files.md) and open the [chapter contents](../../../start/computer-to-c/caption-tests/index.md).
+
+### Test one decision
+
+Compare an actual answer with a known answer. Isolate each count.
+
+- **Episode 493** [How do I turn a result I can see into a test?](493-one-decision.md) · 2:20
+- **Episode 494** [How can zero mean the check passed?](494-a-good-refusal.md) · 2:20
+- **Episode 495** [Which count did we forget to check?](495-decision-cases.md) · 2:20
+
+### Change one part of a record
+
+Shorten a title, substitute a key and exchange two whole entries.
+
+- **Episode 496** [Is a changed title a missing lesson as well?](496-one-word-change.md) · 2:20
+- **Episode 497** [Can identical titles hide a change of key?](497-two-entrance-test.md) · 2:20
+- **Episode 498** [What should stay the same after a swap?](498-turn-the-pair.md) · 2:20
+
+### Exercise the file reader
+
+Check a failed replacement and compare five input files in one run.
+
+- **Episode 499** [Could the reader put back the wrong version of the list?](499-refuse-and-keep.md) · 2:20
+- **Episode 500** [Which check failed and which file should I open?](500-caption-checks.md) · 2:20
+
+## Compare two text files line by line in C
+
+[Prepare the practice folder](../../../start/computer-to-c/compare-lines/00-files.md) and open the [chapter contents](../../../start/computer-to-c/compare-lines/index.md).
+
+### Read a complete line
+
+Compare two strings, open the inputs and see what happens when a line is longer than the buffer.
+
+- **Episode 501** [If the lesson numbers match, what else could be different?](501-which-line.md) · 2:20
+- **Episode 502** [What happens if only the first file opens?](502-open-the-pair.md) · 2:20
+- **Episode 503** [Why does the first line look a byte longer than its title?](503-read-the-heading.md) · 2:20
+- **Episode 504** [Does a second call to fgets always start on the next line?](504-half-a-heading.md) · 2:20
+- **Episode 505** [Does a blank line count towards the total?](505-count-whole-lines.md) · 2:20
+
+### Read the files together
+
+Keep both results, handle a shorter file and distinguish an empty line from the end.
+
+- **Episode 506** [Can the second read overwrite the first line?](506-read-in-pairs.md) · 2:20
+- **Episode 507** [How do I report a line number I can find in the editor?](507-first-changed-line.md) · 2:20
+- **Episode 508** [How can the program tell which file ended first?](508-a-shorter-copy.md) · 2:20
+- **Episode 509** [What does an empty string tell us after a successful read?](509-an-empty-line.md) · 2:20
+- **Episode 510** [Why check for a read error before checking for the end?](510-paired-read-results.md) · 2:20
+
+### Identify the first different byte
+
+Number the columns, show an extra space and check where a shorter string ends.
+
+- **Episode 511** [Why is index 8 shown as column 9?](511-point-to-the-column.md) · 2:20
+- **Episode 512** [How do we show a difference that looks blank?](512-a-space-apart.md) · 2:20
+- **Episode 513** [Which characters differ when one string is a prefix?](513-a-line-ends.md) · 2:20
+
+### Report what changed
+
+Trace an inserted line, diagnose a rejected read and compare two paths from the terminal.
+
+- **Episode 514** [Did three different pairs really need three edits?](514-out-of-step.md) · 2:20
+- **Episode 515** [Where does reading resume after a rejected line?](515-which-input.md) · 2:20
+- **Episode 516** [Can I change the input files without compiling again?](516-compare-lines.md) · 2:20
+
+## Read and compare longer titles in C
+
+[Prepare the practice folder](../../../start/computer-to-c/long-lines/00-files.md) and open the [chapter contents](../../../start/computer-to-c/long-lines/index.md).
+
+### Measure and store a longer title
+
+Measure the actual entries in the C course, extend an allocation and reuse the space.
+
+- **Episode 517** [Can a valid course title be too long for the reader?](517-beyond-sixteen.md) · 2:20
+- **Episode 518** [Can I measure a title before I allocate space for it?](518-one-byte-forward.md) · 2:20
+- **Episode 519** [Why use a second pointer for realloc?](519-count-the-caption.md) · 2:20
+- **Episode 520** [Why does a shorter line still have a larger buffer?](520-widest-print.md) · 2:20
+
+### Locate a change in a pair of titles
+
+Find a changed letter, an omitted suffix and an unpaired line.
+
+- **Episode 521** [Is the last byte in the array part of the title?](521-column-on-demand.md) · 2:20
+- **Episode 522** [Will the comparison notice one capital letter near the end?](522-two-long-captions.md) · 2:20
+- **Episode 523** [How much text is missing after the word Shared?](523-hold-the-short-side.md) · 2:20
+- **Episode 524** [What happens when the shorter file has no next title?](524-two-more-prints.md) · 2:20
+
+### Read to the end and check the report
+
+Handle a missing newline, count the affected lines and check the exit status.
+
+- **Episode 525** [What if the final title has no newline?](525-last-letter.md) · 2:20
+- **Episode 526** [Can two lines contain the same text and have different endings?](526-ending-policy.md) · 2:20
+- **Episode 527** [If ten bytes are missing, how many lines changed?](527-all-corrections.md) · 2:20
+- **Episode 528** [How can I tell a difference from an incomplete comparison?](528-review-lines.md) · 2:20
+
+## Test a file comparison in C
+
+[Prepare the practice folder](../../../start/computer-to-c/line-tests/00-files.md) and open the [chapter contents](../../../start/computer-to-c/line-tests/index.md).
+
+### Predict before testing
+
+Check a changed letter, an exact column and the first few reads of a file.
+
+- **Episode 529** [Why should a test pass when the titles differ?](529-expected-change.md) · 2:20
+- **Episode 530** [Would the test notice a wrong position?](530-check-the-column.md) · 2:20
+- **Episode 531** [Can two inputs with no letters give different results?](531-blank-against-empty.md) · 2:20
+- **Episode 532** [How do we check that the reader carries on?](532-after-the-gap.md) · 2:20
+
+### Check one condition at a time
+
+Change the order of the strings and test spaces, tabs and an embedded zero.
+
+- **Episode 533** [How do we check several titles with one loop?](533-proof-expectations.md) · 2:20
+- **Episode 534** [Does the first difference move when the inputs change sides?](534-reverse-the-proof.md) · 2:20
+- **Episode 535** [Why can equal lengths still give a different column?](535-tab-at-the-desk.md) · 2:20
+- **Episode 536** [Why does strlen miss part of the test file?](536-inside-the-string.md) · 2:20
+
+### Keep the cases you need
+
+Check a later match, a long title and the ending before bringing named checks together.
+
+- **Episode 537** [How can a test tell whether the loop read the next pair?](537-read-past-a-change.md) · 2:20
+- **Episode 538** [Did the longer title survive the allocation change?](538-far-column.md) · 2:20
+- **Episode 539** [What should stay the same when the line ending changes?](539-endings-table.md) · 2:20
+- **Episode 540** [How will I know which check failed after a change?](540-proof-suite.md) · 2:20
+
+## Find an extra line in a C course outline
+
+[Prepare the practice folder](../../../start/computer-to-c/align-lines/00-files.md) and open the [chapter contents](../../../start/computer-to-c/align-lines/index.md).
+
+### Compare the ends
+
+Find the common beginning and end using the numbers in the C outline.
+
+- **Episode 541** [Is the last unpaired lesson necessarily the extra one?](541-one-extra-stop.md) · 2:20
+- **Episode 542** [Where do the two outlines first disagree?](542-front-agreement.md) · 2:20
+- **Episode 543** [How can the last two lessons agree on different rows?](543-back-agreement.md) · 2:20
+
+### Find the possible rows
+
+Work out a unique answer and then handle two identical entries.
+
+- **Episode 544** [Which row lies between the matching ends?](544-between-the-matches.md) · 2:20
+- **Episode 545** [Can the files tell us which identical line was added?](545-which-lift.md) · 2:20
+
+### Use two files
+
+Keep repeated entries, check the boundary cases and read the filenames at the terminal.
+
+- **Episode 546** [Why keep both copies of a repeated lesson?](546-load-the-walk.md) · 2:20
+- **Episode 547** [What if the extra title is the very first line?](547-check-gap-positions.md) · 2:20
+- **Episode 548** [When can we name one extra line with confidence?](548-locate-gap.md) · 2:20
 
 ## Your first C program on Windows
 
 [Follow the setup lessons](../../../start/first-workspace/index.md) or [compare the two GCC screenshots](../../../start/first-workspace/02-find-gcc.md).
 
-- **Episode 549** [Which PowerShell do I open?](549-open-powershell.md) · 2:11
-- **Episode 550** [I installed GCC yesterday. Where has it gone?](550-find-gcc.md) · 2:13
-- **Episode 551** [Why does the command work in only one window?](551-install-gcc.md) · 2:06
-- **Episode 552** [Why can’t the compiler see what I just typed?](552-save-hello.md) · 2:09
-- **Episode 553** [I saved the new greeting. Why am I seeing the old one?](553-build-run.md) · 2:08
-- **Episode 554** [Why is GCC pointing at a line that looks right?](554-compiler-messages.md) · 2:00
-- **Episode 555** [If GCC already works, why do we need another tool?](555-prepare-gtk.md) · 2:08
-- **Episode 556** [Who calls the function when I click Continue?](556-visitor-window.md) · 2:12
-
-<!-- Connect the clicked signal to a visible change of state. Retain the earlier greeting in source for comparison.
-- **Episode 556** [Who calls the function when I click Continue?](556-visitor-window.md) · 2:07
--->
+- **Episode 549** [Which PowerShell do I open?](549-open-powershell.md) · 2:20
+- **Episode 550** [Does this message mean GCC is missing?](550-find-gcc.md) · 2:20
+- **Episode 551** [Where do I install GCC?](551-install-gcc.md) · 2:20
+- **Episode 552** [Which copy of hello.c will GCC read?](552-save-hello.md) · 2:20
+- **Episode 553** [I saved hello.c. Why hasn’t the output changed?](553-build-run.md) · 2:20
+- **Episode 554** [Why is GCC pointing at return?](554-compiler-messages.md) · 2:20
+- **Episode 555** [How does GCC find GTK 4?](555-prepare-gtk.md) · 2:20
+- **Episode 556** [Who calls the function when I click Continue?](556-visitor-window.md) · 2:20
 
 ## Read and validate three scores in C
 
@@ -2156,6 +2520,28 @@ Islam wants to change one line in the report. [Follow the text from the editor t
 - **Episode 891** [How do we keep the scores after the program ends?](891-revise-reopen.md) · 2:20
 - **Episode 892** [How does the reader know when to stop?](892-revise-repeat.md) · 2:15
 
+## Building a C program in several files
+
+- **Episode 893** [What can GCC check before we write the function?](893-mean-header.md) · 2:40
+- **Episode 894** [Where did the compiler put the calculation?](894-mean-objects.md) · 2:40
+- **Episode 895** [Why did the link fail after both files compiled?](895-mean-link.md) · 2:40
+- **Episode 896** [How do we know we read exactly three scores?](896-mean-reader.md) · 2:40
+- **Episode 897** [How does Make know what to build?](897-mean-make.md) · 2:40
+- **Episode 898** [Will changing one line rebuild both programs?](898-mean-rebuild.md) · 2:40
+- **Episode 899** [What does CMake do before the compiler starts?](899-mean-cmake.md) · 2:40
+- **Episode 900** [How can we tell which program needs the library?](900-mean-shared.md) · 2:40
+
+## Defined data types, typedef, enums and structures
+
+- **Episode 901** [Where did the name size_t come from?](901-score-types.md) · 2:40
+- **Episode 902** [Did typedef create a variable?](902-score-alias.md) · 2:40
+- **Episode 903** [Why does SECOND mean one?](903-score-index.md) · 2:40
+- **Episode 904** [Is an empty set the same as a mean of zero?](904-mean-status.md) · 2:40
+- **Episode 905** [Can we keep the exact answer?](905-fraction.md) · 2:40
+- **Episode 906** [What if I write the denominator first?](906-initialise-members.md) · 2:40
+- **Episode 907** [Will the first fraction change as well?](907-copy-fraction.md) · 2:40
+- **Episode 908** [How can a function give me two pieces of information?](908-return-mean.md) · 2:40
+
 <!-- The two C chapters now use one calculation from input to file handling. Previous links are retained for comparison.
 ## Recover a saved receipt book in C
 
@@ -3083,4 +3469,675 @@ The times include entrances, screen changes and pauses. Read each scene aloud wi
 - **Episode 125** [Does the space at the end count?](125-caption-edges.md) · 2:26
 - **Episode 126** [Why did the old caption get a new number?](126-half-a-record.md) · 2:24
 
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+- **Episode 127** [Why is there a blank line after every picture?](127-first-line-back.md) · 2:25
+- **Episode 128** [How did one long line become two pictures?](128-extra-picture.md) · 2:26
+- **Episode 129** [Have we lost the last picture?](129-no-final-enter.md) · 2:25
+- **Episode 130** [Why did the caption stop halfway across the screen?](130-hidden-zero.md) · 2:25
+- **Episode 131** [Why is there an extra byte at the end of this line?](131-two-line-endings.md) · 2:25
+- **Episode 132** [Can we recover after a line is too long?](132-next-good-row.md) · 2:26
+- **Episode 133** [Which line should I correct?](133-which-line.md) · 2:27
+- **Episode 134** [Why did all the pictures get the last caption?](134-hold-one-row.md) · 2:25
+- **Episode 135** [What if two pictures have the same ID?](135-number-twice.md) · 2:26
+- **Episode 136** [Does a rejected picture take up a place?](136-last-empty-slot.md) · 2:27
+- **Episode 137** [Should we replace the old sheet when one row fails?](137-replace-the-sheet.md) · 2:27
+- **Episode 138** [How do we check a whole file before accepting it?](138-check-a-file.md) · 2:28
+- **Episode 139** [How do we check both sides of a limit?](139-exactly-enough.md) · 2:25
+- **Episode 140** [Can we check a broken file without damaging our own?](140-test-the-reader.md) · 2:28
+- **Episode 141** [Did the picture change or did it move?](141-row-moved.md) · 2:25
+- **Episode 142** [Which title actually changed?](142-caption-changed.md) · 2:27
+- **Episode 143** [How many pictures arrived and how many went missing?](143-missing-and-new.md) · 2:27
+- **Episode 144** [Can we trust the differences between these two sheets?](144-review-two-files.md) · 2:30
+
+## Captions in a CSV file
+
+[Open the editor’s export](../../../start/computer-to-c/records/29-csv-header.md) and read titles that contain commas and quotation marks.
+
+- **Episode 145** [Why did the editor swap my columns?](145-caption-columns.md) · 2:27
+- **Episode 146** [Where did the empty caption go?](146-empty-column.md) · 2:27
+- **Episode 147** [Does this comma start another column?](147-title-comma.md) · 2:27
+- **Episode 148** [Why are there three quotation marks after the A?](148-two-quote-marks.md) · 2:27
+- **Episode 149** [Can we read the editor’s picture list?](149-read-export.md) · 2:28
+- **Episode 150** [Did the caption survive the trip back?](150-caption-round-trip.md) · 2:30
+
+## Proofing the picture list
+
+[Check a damaged row](../../../start/computer-to-c/records/35-csv-reject.md), compare two lists and see why the cover photograph changed.
+
+- **Episode 151** [Would our reader notice a damaged caption?](151-damaged-caption.md) · 2:28
+- **Episode 152** [Why did every line pass but the whole list fail?](152-file-or-row.md) · 2:28
+- **Episode 153** [Can two different files describe the same photographs?](153-different-files.md) · 2:28
+- **Episode 154** [Why is the wrong picture on the cover?](154-cover-moved.md) · 2:28
+- **Episode 155** [How can we check the writer without trusting the reader?](155-check-the-writer.md) · 2:29
+- **Episode 156** [Is the whole picture list ready to print?](156-proof-before-printing.md) · 2:31
+
+## Finding a picture
+
+[Read the command](../../../start/computer-to-c/records/41-command.md) and search for a number, a full title or a few letters.
+
+- **Episode 157** [Why did my title arrive in two pieces?](157-two-words.md) · 2:28
+- **Episode 158** [Did the reader ask for picture 8 or picture 8x?](158-typed-number.md) · 2:27
+- **Episode 159** [What if I only remember one word of the title?](159-title-fragment.md) · 2:27
+- **Episode 160** [Does a capital D make a difference?](160-capital-door.md) · 2:28
+- **Episode 161** [Can I search the picture list from my terminal?](161-search-the-file.md) · 2:28
+- **Episode 162** [Did the search fail or did it find nothing?](162-nothing-found.md) · 2:31
+
+## Keeping a selection
+
+[Choose a photograph](../../../start/computer-to-c/records/47-same-title.md) and follow its ID when another edition arrives.
+
+- **Episode 163** [What if two pictures have the same title?](163-two-matches.md) · 2:30
+- **Episode 164** [How do I keep the right picture selected?](164-remember-my-picture.md) · 2:31
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Editing the exhibition catalogue
+
+[Make a draft of the cover caption](../../../start/computer-to-c/editing/index.md). Try a change, cancel it, undo an accepted edit and check the file for the printer.
+
+- **Episode 165** [Can I see the change before you make it?](165-preview.md) · 2:42
+- **Episode 166** [Why did both captions change?](166-alias.md) · 2:48
+- **Episode 167** [Where did those extra letters come from?](167-shorter.md) · 2:42
+- **Episode 168** [Can a title look right and still be wrong?](168-fit.md) · 2:34
+- **Episode 169** [Why is the editor asking me to save again?](169-same.md) · 2:38
+- **Episode 170** [If I press Cancel, what has to go back?](170-decision.md) · 2:39
+- **Episode 171** [Did I just rename the wrong photograph?](171-moved-edit.md) · 2:38
+- **Episode 172** [Whose caption are we about to replace?](172-conflict.md) · 2:39
+- **Episode 173** [Can we take that change back?](173-undo.md) · 2:37
+- **Episode 174** [Why did Redo disappear?](174-history.md) · 2:33
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+### Keyboard and file exercises
+
+- **Episode 175** [Why did it take only the first word?](175-typing.md) · 2:38
+- **Episode 176** [Does a word beginning with a mean Apply?](176-confirm.md) · 2:34
+- **Episode 177** [Can we edit the cover together?](177-desk.md) · 2:40
+- **Episode 178** [Why has the photographer sent a second list?](178-plan.md) · 2:35
+- **Episode 179** [What if the second picture is missing?](179-staging.md) · 2:33
+- **Episode 180** [Do we really need three new labels?](180-difference.md) · 2:37
+- **Episode 181** [Will a comma split my caption in two?](181-proof-copy.md) · 2:35
+- **Episode 182** [What happens if that file already exists?](182-new-copy.md) · 2:35
+- **Episode 183** [What if all the names are right but the cover is wrong?](183-read-back.md) · 2:35
+- **Episode 184** [Can we go from the correction slip to the finished file?](184-editor.md) · 2:36
+
+## Two editors, one catalogue
+
+[Get the sample files](../../../start/computer-to-c/editing/22-two-editors.md) and follow the corrections from two copies through to a new proof.
+
+- **Episode 185** [Who changed the name of the door?](185-three-copies.md) · 2:36
+- **Episode 186** [What if we both made the same correction?](186-agreement.md) · 2:32
+- **Episode 187** [Did I ask you to put the old title back?](187-old-note.md) · 2:36
+- **Episode 188** [Why can’t you find my photograph?](188-missing-id.md) · 2:33
+- **Episode 189** [Can I see which changes need my attention?](189-verdict.md) · 2:38
+- **Episode 190** [Where did the picture of the lift go?](190-combine.md) · 2:35
+- **Episode 191** [Who gets to choose the final wording?](191-resolution.md) · 2:36
+- **Episode 192** [How do we know we haven’t missed a case?](192-review-cases.md) · 2:36
+- **Episode 193** [Which four pictures are we sending to the printer?](193-final-proof.md) · 2:34
+
+## A visitor guide for reception
+
+[Get the sample files](../../../start/computer-to-c/editing/32-print-order.md) and move the lift to the front while keeping the other pages in order.
+
+- **Episode 194** [Which photograph is on page four?](194-page-number.md) · 2:33
+- **Episode 195** [Is swapping two pictures the same as moving a page?](195-swap-pages.md) · 2:34
+- **Episode 196** [Which picture do we move first?](196-move-cover.md) · 2:34
+- **Episode 197** [Can we move three pictures together?](197-move-back.md) · 2:36
+- **Episode 198** [Can you put the lift on page two?](198-place-photo.md) · 2:36
+- **Episode 199** [Would moving it back prove we got it right?](199-page-cases.md) · 2:34
+- **Episode 200** [Which copy did the printer open?](200-visitor-proof.md) · 2:36
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## A fifth photograph for the visitor guide
+
+[Use the practice files](../../../start/computer-to-c/growing/00-files.md) to follow the new photograph from a full array to a seven-page booklet.
+
+- **Episode 201** [Where do I put the fifth photograph?](201-four-places.md) · 2:11
+- **Episode 202** [Why did you write three when this is page four?](202-last-place.md) · 2:18
+- **Episode 203** [Why does it say the sheet is full when I’ve sent the same picture twice?](203-same-number.md) · 2:23
+- **Episode 204** [What happens when I leave the title blank?](204-accept-photo.md) · 2:15
+- **Episode 205** [Can we keep the photograph without changing the sheet?](205-loose-print.md) · 2:19
+- **Episode 206** [If we need five places, why don’t we make five?](206-larger-proof.md) · 2:09
+- **Episode 207** [What if we don’t know the size until the file arrives?](207-request-space.md) · 2:25
+- **Episode 208** [Does sizeof know how many pictures I asked for?](208-measure-room.md) · 2:19
+- **Episode 209** [Can we keep the four pictures we’ve already copied?](209-resize-copy.md) · 2:12
+- **Episode 210** [Why ask for eight places when we only need five?](210-plan-space.md) · 2:14
+- **Episode 211** [Where are the eight photographs?](211-reserve-only.md) · 2:17
+- **Episode 212** [Can we finally put the ramp in the guide?](212-add-fifth.md) · 2:23
+- **Episode 213** [How do we put the ramp just before the lift?](213-insert-before.md) · 2:08
+- **Episode 214** [Why can’t I keep pointing at the lift?](214-borrow-again.md) · 2:12
+- **Episode 215** [Can we try a failed request on purpose?](215-refuse-space.md) · 2:15
+- **Episode 216** [Is counting the pictures enough?](216-unchanged-book.md) · 2:13
+- **Episode 217** [Can the person at reception add a photograph?](217-ask-photo.md) · 2:13
+- **Episode 218** [Why does the old reader stop at the lift?](218-read-five.md) · 2:18
+- **Episode 219** [If the last line is wrong, which file am I looking at?](219-keep-open.md) · 2:07
+- **Episode 220** [Does the comma in the title make another column?](220-save-six.md) · 2:19
+- **Episode 221** [These two files look different. Are the pictures the same?](221-proof-values.md) · 2:11
+- **Episode 222** [Why did my change appear in both copies?](222-independent-draft.md) · 2:16
+- **Episode 223** [Why is the help desk missing when only the second number was wrong?](223-two-arrivals.md) · 2:21
+- **Episode 224** [Can I send this copy to reception?](224-handover-guide.md) · 2:19
+
+## A shorter edition
+
+[Get the sample files](../../../start/computer-to-c/growing/26-short-proof.md) and check which photographs stay in the guide when one is set aside.
+
+- **Episode 225** [If the count changes, where does the last picture go?](225-shorter-list.md) · 2:08
+- **Episode 226** [Why did the lift disappear instead of the loading bay?](226-close-gap.md) · 2:18
+- **Episode 227** [Which door did you mean?](227-select-picture.md) · 2:14
+- **Episode 228** [Why has the ramp gone at the back?](228-space-for-ramp.md) · 2:16
+- **Episode 229** [How did you know where to put it back?](229-put-it-back.md) · 2:12
+- **Episode 230** [Can a wrong guide have the right page count?](230-check-positions.md) · 2:11
+
+## An index for reception
+
+[Get the sample files](../../../start/computer-to-c/growing/33-reception.md) and list the captions without moving the pages.
+
+- **Episode 231** [Why do both captions start with L?](231-compare-captions.md) · 2:13
+- **Episode 232** [How can the fourth page be first?](232-page-slips.md) · 2:11
+- **Episode 233** [Where do you put the next slip?](233-file-the-slips.md) · 2:18
+- **Episode 234** [Which lift did the visitor mean?](234-two-lifts.md) · 2:13
+- **Episode 235** [Why is the index sending me to the wrong page?](235-refresh-slips.md) · 2:15
+- **Episode 236** [What happens to the index when we add the ramp?](236-desk-index.md) · 2:13
+
+## Finding a repeated caption
+
+[Get the sample files](../../../start/computer-to-c/growing/40-find-captions.md) and find every page for a caption.
+
+- **Episode 237** [Why did you only send me one photograph?](237-every-lift.md) · 2:09
+- **Episode 238** [How do I find repeats if I don’t know the title?](238-neighbouring-slips.md) · 2:10
+- **Episode 239** [Do three photographs give us two repeats or three?](239-caption-groups.md) · 2:14
+- **Episode 240** [Which photograph will the library give us?](240-one-answer.md) · 2:16
+- **Episode 241** [We found Lift. Why are you still looking?](241-left-edge.md) · 2:14
+- **Episode 242** [Where does the lift section finish?](242-both-edges.md) · 2:12
+- **Episode 243** [What if both lists say two and one is wrong?](243-check-captions.md) · 2:08
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Finding photographs by caption in C
+
+[Use the practice files](../../../start/computer-to-c/lookup/00-files.md) to answer several visitors using one index.
+
+- **Episode 244** [How can two empty answers be different?](244-missing-position.md) · 2:12
+- **Episode 245** [What happens before the first photograph arrives?](245-empty-guide.md) · 2:15
+- **Episode 246** [Why did my phone find only one lift?](246-capital-letter.md) · 2:10
+- **Episode 247** [Can I type LIFT in capitals?](247-same-key.md) · 2:10
+- **Episode 248** [Why did you sort the same list twice?](248-sort-the-keys.md) · 2:21
+- **Episode 249** [Can we read the original caption back?](249-desk-matches.md) · 2:12
+- **Episode 250** [How many captions need a second look?](250-desk-repeats.md) · 2:08
+- **Episode 251** [Should Lift lobby be on the list too?](251-desk-prefix.md) · 2:09
+- **Episode 252** [What if Lift is the last word?](252-part-of-caption.md) · 2:19
+- **Episode 253** [Do I really have to type those quotation marks?](253-read-caption.md) · 2:16
+- **Episode 254** [Why did the next search start halfway through my last question?](254-try-another.md) · 2:18
+- **Episode 255** [Can I ask a second question without reopening the guide?](255-reception-search.md) · 2:14
+
+## Comparing two print editions
+
+[Get the sample files](../../../start/computer-to-c/lookup/14-compare-editions.md) and follow one picture through a reprint.
+
+- **Episode 256** [Can the list change while the total stays the same?](256-count-editions.md) · 2:14
+- **Episode 257** [Did we lose picture seventeen?](257-follow-the-id.md) · 2:23
+- **Episode 258** [How do we compare two piles without moving the pages?](258-order-the-ids.md) · 2:14
+- **Episode 259** [Which picture numbers stayed on the list?](259-compare-piles.md) · 2:12
+- **Episode 260** [Can we keep our place when a new guide arrives?](260-change-edition.md) · 2:14
+- **Episode 261** [What if the new file uses a number twice?](261-keep-working-guide.md) · 2:13
+
+## Checking a proof with the printer
+
+[Get the sample files](../../../start/computer-to-c/lookup/21-print-check.md) and locate the mistake on the proof.
+
+- **Episode 262** [How can the third picture be on line four?](262-read-the-refusal.md) · 2:12
+- **Episode 263** [How do I find the first eight without scrolling back?](263-remember-a-line.md) · 2:11
+- **Episode 264** [Will any unused number do?](264-check-the-labels.md) · 2:09
+- **Episode 265** [Why has the right picture got the wrong page?](265-keep-id-and-page.md) · 2:09
+- **Episode 266** [Can you tell me where each picture went?](266-pair-the-pages.md) · 2:14
+- **Episode 267** [Can I check a different heading without changing the program?](267-answer-the-printer.md) · 2:09
+
+## Making a printed index
+
+[Get the sample files](../../../start/computer-to-c/lookup/28-printed-index.md) and turn a list of captions into a printed index.
+
+- **Episode 268** [Who changed the capital letters in my index?](268-choose-a-heading.md) · 2:15
+- **Episode 269** [Where do I put the last comma?](269-print-the-gaps.md) · 2:10
+- **Episode 270** [Why can’t we print pages two to five?](270-consecutive-pages.md) · 2:09
+- **Episode 271** [What happens if I run it twice?](271-save-an-index.md) · 2:13
+- **Episode 272** [Can two indexes have six lines and still disagree?](272-check-an-index.md) · 2:08
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Finding bookmarked photographs in C
+
+[Use the practice files](../../../start/computer-to-c/bookmarks/00-files.md) to find an old bookmark in a revised guide.
+
+- **Episode 273** [How did I bookmark the wrong lift?](273-wrong-bookmark.md) · 2:11
+- **Episode 274** [If the first position is zero, why can’t I ask for page zero?](274-page-before-index.md) · 2:09
+- **Episode 275** [Can I close the guide and still keep the bookmark?](275-read-a-mark.md) · 2:10
+- **Episode 276** [The caption has changed. Is this still my photograph?](276-find-the-print.md) · 2:12
+- **Episode 277** [How do I get the page number as well as the name?](277-return-a-page.md) · 2:12
+- **Episode 278** [Did the photograph move, or did somebody rename it?](278-read-the-changes.md) · 2:10
+- **Episode 279** [Has someone taken my photograph out of the guide?](279-missing-print.md) · 2:12
+- **Episode 280** [How did my lift turn into a mixing desk?](280-which-guide.md) · 2:10
+- **Episode 281** [Why did typing 17B bring up photograph 17?](281-whole-number.md) · 2:09
+- **Episode 282** [Can I try the number again without starting over?](282-ask-for-photo.md) · 2:08
+- **Episode 283** [Why did my photographs come back in a different order?](283-saved-order.md) · 2:09
+- **Episode 284** [What if I only wrote down the page number?](284-move-a-bookmark.md) · 2:19
+
+## Saving bookmarks and walks
+
+[Get the sample files](../../../start/computer-to-c/bookmarks/13-saved-files.md) and follow a photograph from a note on disk to a page in the revised guide.
+
+- **Episode 285** [What will be left when I close the program?](285-save-one-mark.md) · 2:11
+- **Episode 286** [Can we read yesterday’s note without opening the guide?](286-read-one-mark.md) · 2:09
+- **Episode 287** [How do you know there’s nothing else in the file?](287-one-more-read.md) · 2:08
+- **Episode 288** [Which number do we keep if the new note is wrong?](288-validate-the-note.md) · 2:07
+- **Episode 289** [Where did my page number come from this morning?](289-reopen-photo.md) · 2:12
+- **Episode 290** [Can a program give the right warning and still be wrong?](290-check-replies.md) · 2:12
+- **Episode 291** [Why would we ask for the same photograph twice?](291-read-the-walk.md) · 2:14
+- **Episode 292** [Do you mean stop three or line three?](292-locate-a-bad-stop.md) · 2:16
+- **Episode 293** [When is a full route too long?](293-eight-stops.md) · 2:15
+- **Episode 294** [How much of the old tour did we lose?](294-keep-the-walk.md) · 2:14
+- **Episode 295** [Why is there a gap on the pocket card?](295-print-the-itinerary.md) · 2:11
+- **Episode 296** [How can we tell which way round the walk was saved?](296-save-the-return.md) · 2:11
+
+## Back and Forward in a photograph viewer
+
+[Get the sample files](../../../start/computer-to-c/bookmarks/26-viewer-files.md) and try the Back and Forward buttons on paper before you program them.
+
+- **Episode 297** [Why did Back skip seven pages?](297-last-view.md) · 2:16
+- **Episode 298** [How can zero mean two different things?](298-empty-view.md) · 2:14
+- **Episode 299** [Which button should light up first?](299-edge-buttons.md) · 2:13
+- **Episode 300** [Did Back work if the picture stayed the same?](300-same-again.md) · 2:19
+- **Episode 301** [What happened to the photograph I could go forward to?](301-new-direction.md) · 2:11
+- **Episode 302** [Where can I put a fifth photograph?](302-recent-four.md) · 2:13
+- **Episode 303** [Why did your Back button move my picture?](303-second-desk.md) · 2:12
+- **Episode 304** [How does the viewer know whether I want a photo or a button?](304-open-a-visit.md) · 2:14
+- **Episode 305** [Can I still go forward after a typing mistake?](305-protect-forward.md) · 2:09
+- **Episode 306** [Will my old bookmark bring back the whole afternoon?](306-resume-the-strip.md) · 2:10
+- **Episode 307** [Why can I only go back three times on a five-stop walk?](307-replay-the-walk.md) · 2:12
+- **Episode 308** [Can I use Back and Forward myself now?](308-photo-console.md) · 2:08
+
+## Save a photograph for tomorrow
+
+[Get the sample files](../../../start/computer-to-c/bookmarks/39-desk-files.md) and add Save and Reopen to the viewer.
+
+- **Episode 309** [Will Save remember the lift or the door?](309-which-visit.md) · 2:15
+- **Episode 310** [What happens if I press Save twice?](310-keep-the-door.md) · 2:15
+- **Episode 311** [Can a bookmark be valid but unavailable here?](311-reopen-at-reception.md) · 2:11
+- **Episode 312** [Can you open my photograph on a fresh screen?](312-bookmark-viewer.md) · 2:16
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Managing named bookmarks in C
+
+[Use the practice files](../../../start/computer-to-c/named-marks/00-files.md) to give each picture a name and open it again tomorrow.
+
+- **Episode 313** [Sammy, whose bookmark am I opening?](313-two-names.md) · 2:15
+- **Episode 314** [Do I need a new print statement for every bookmark?](314-read-the-list.md) · 2:15
+- **Episode 315** [Why did lift open the lift lobby?](315-match-a-name.md) · 2:12
+- **Episode 316** [Why do I keep getting the first photo?](316-missing-name.md) · 2:08
+- **Episode 317** [How did both labels change at once?](317-keep-a-copy.md) · 2:12
+- **Episode 318** [Will twelve letters fit in twelve spaces?](318-name-space.md) · 2:10
+- **Episode 319** [Why can I see two names that look exactly alike?](319-name-rules.md) · 2:11
+- **Episode 320** [Can I reuse the same box for the next name?](320-add-a-card.md) · 2:15
+- **Episode 321** [Which photograph wins if we both call it entrance?](321-same-name.md) · 2:12
+- **Episode 322** [Can I call the same photograph something else?](322-one-photo.md) · 2:15
+- **Episode 323** [What should I do when all four places are taken?](323-full-shelf.md) · 2:14
+- **Episode 324** [What page is my bookmark on today?](324-find-by-label.md) · 2:14
+- **Episode 325** [Can I change entrance to west door without losing the picture?](325-new-label.md) · 2:11
+- **Episode 326** [Why is the same name sometimes all right?](326-rename-decisions.md) · 2:13
+- **Episode 327** [If the meeting point moves, do the drivers move too?](327-move-one-mark.md) · 2:10
+- **Episode 328** [If I take out the middle card, where does the next one go?](328-close-the-gap.md) · 2:10
+- **Episode 329** [Why did the same position open another photograph?](329-look-again.md) · 2:12
+- **Episode 330** [Can you put the list back the way it was?](330-undo-one-edit.md) · 2:11
+- **Episode 331** [Can I type west door with a space in the middle?](331-type-a-name.md) · 2:13
+- **Episode 332** [How does it know where the name finishes?](332-find-an-equals.md) · 2:13
+- **Episode 333** [Is the number seventeen or seventeen B?](333-type-one-card.md) · 2:12
+- **Episode 334** [Do I have to type the photo number again?](334-name-the-view.md) · 2:10
+- **Episode 335** [Can I go back after opening a bookmark?](335-ask-by-name.md) · 2:12
+- **Episode 336** [How do I know which bookmarks are still available?](336-two-requests.md) · 2:12
+- **Episode 337** [Which desk sent me this list?](337-read-the-header.md) · 2:14
+- **Episode 338** [Which line do you want me to correct?](338-problem-line.md) · 2:10
+- **Episode 339** [Did you just replace my good list with half a file?](339-keep-my-list.md) · 2:16
+- **Episode 340** [Will the last digit fit?](340-longest-line.md) · 2:11
+- **Episode 341** [Can I save this list without losing yesterday’s?](341-write-a-list.md) · 2:12
+- **Episode 342** [How do I know both names came back?](342-read-it-back.md) · 2:09
+- **Episode 343** [Why is the first line still there?](343-blank-list.md) · 2:09
+- **Episode 344** [Will my bookmarks work in the pocket guide?](344-check-the-edition.md) · 2:08
+- **Episode 345** [What if I call a bookmark b?](345-open-by-prefix.md) · 2:12
+- **Episode 346** [Can I save the picture I’m looking at?](346-name-on-screen.md) · 2:10
+- **Episode 347** [Can I still go forward after a typing mistake?](347-desk-requests.md) · 2:11
+- **Episode 348** [Will both names be there in the morning?](348-named-viewer.md) · 2:10
+
+## Combining two bookmark lists in C
+
+[Use the practice files](../../../start/computer-to-c/named-marks/00-files.md) to decide which names to keep on a shared list.
+
+- **Episode 349** [Did we both save the same thing?](349-compare-a-pair.md) · 2:09
+- **Episode 350** [Can two more names fit in one space?](350-combine-two-lists.md) · 2:09
+- **Episode 351** [What happened to the first card?](351-stop-at-a-clash.md) · 2:10
+- **Episode 352** [Which copy should I take with me?](352-third-copy.md) · 2:08
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the source search examples taught in the linked lessons.
+## Finding bookmarks by part of a name in C
+
+[Use the practice files](../../../start/computer-to-c/partial-names/00-files.md) to look up a photo when you remember only a few letters.
+
+- **Episode 353** [Sammy, what did I call that entrance?](353-remember-east.md) · 2:10
+- **Episode 354** [Do I have to count the letters myself?](354-use-typed-length.md) · 2:12
+- **Episode 355** [What if the name ends first?](355-shorter-label.md) · 2:09
+- **Episode 356** [Why did every name come up?](356-nothing-typed.md) · 2:08
+- **Episode 357** [Why did the lobby disappear?](357-keep-looking.md) · 2:07
+- **Episode 358** [I pressed two. Why am I looking at a lift?](358-which-card.md) · 2:11
+- **Episode 359** [What if I remember the last word?](359-lift-anywhere.md) · 2:10
+- **Episode 360** [Why does the screen say six when I count seven?](360-where-it-starts.md) · 2:08
+- **Episode 361** [I asked for lift. Why did I get the lobby as well?](361-print-the-hit.md) · 2:08
+- **Episode 362** [Can you show me where you found it?](362-frame-the-match.md) · 2:09
+- **Episode 363** [Does a lift in forklift count?](363-little-word.md) · 2:10
+- **Episode 364** [Did we save that photograph twice?](364-one-row-per-name.md) · 2:11
+- **Episode 365** [Does the capital letter make a difference?](365-cases-on-paper.md) · 2:11
+- **Episode 366** [How did two spaces get in there?](366-space-pending.md) · 2:08
+- **Episode 367** [What will the computer actually look for?](367-search-spelling.md) · 2:06
+- **Episode 368** [Do I have to type the names in again?](368-saved-starts.md) · 2:10
+- **Episode 369** [Which search should I use?](369-three-modes.md) · 2:07
+- **Episode 370** [Why do both answers say seventeen?](370-two-labels-one-photo.md) · 2:09
+- **Episode 371** [Can I type the next search myself?](371-ask-the-list.md) · 2:09
+- **Episode 372** [Can I put two and a question mark?](372-choose-a-line.md) · 2:09
+- **Episode 373** [How did you know I meant the lobby?](373-read-my-choice.md) · 2:09
+- **Episode 374** [Did you move my bookmark?](374-card-moved.md) · 2:08
+- **Episode 375** [What if somebody changed the photo?](375-different-pair.md) · 2:09
+- **Episode 376** [Can we put the lobby on the screen now?](376-open-the-answer.md) · 2:07
+- **Episode 377** [How can you find a name and still have no picture?](377-missing-from-pocket.md) · 2:08
+- **Episode 378** [Can I look something up without losing my way forward?](378-search-and-back.md) · 2:09
+- **Episode 379** [Can the second answer still open after a failed search?](379-clear-old-answers.md) · 2:08
+- **Episode 380** [Can I narrow it down as I type?](380-one-more-letter.md) · 2:07
+- **Episode 381** [How much of the name can you finish for me?](381-finish-the-start.md) · 2:07
+- **Episode 382** [Can we put the names in alphabetical order?](382-sort-the-menu.md) · 2:09
+- **Episode 383** [I typed the whole name. Can it come up first?](383-exact-on-top.md) · 2:07
+- **Episode 384** [Which pictures can I show with this guide?](384-only-this-guide.md) · 2:08
+- **Episode 385** [There’s only one answer. Shall I open it?](385-one-candidate.md) · 2:11
+- **Episode 386** [Can I tell it where to look?](386-request-mark.md) · 2:12
+- **Episode 387** [Do you mean picture two or the second picture?](387-number-or-row.md) · 2:10
+- **Episode 388** [What if I paste too much into the search box?](388-unfinished-line.md) · 2:11
+- **Episode 389** [How do we know the search still works tomorrow?](389-count-the-replies.md) · 2:09
+- **Episode 390** [Are the brackets around the right word?](390-verify-highlights.md) · 2:08
+- **Episode 391** [Why did my choice open your picture?](391-two-readers.md) · 2:08
+- **Episode 392** [Can I find the sign again without knowing its name?](392-search-the-guide.md) · 2:13
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Finding two words on one bookmark in C
+
+[Use the practice files](../../../start/computer-to-c/two-words/00-files.md) to look up a photo when two notes put the words in a different order.
+
+- **Episode 393** [Was it east sign or sign east?](393-word-order.md) · 2:11
+- **Episode 394** [Why did a drawing come up with the signs?](394-sign-or-design.md) · 2:08
+- **Episode 395** [Can the two words be on different labels?](395-one-label.md) · 2:09
+- **Episode 396** [Can I type both words on one line?](396-split-a-copy.md) · 2:08
+- **Episode 397** [How many spaces did I put in there?](397-two-different-words.md) · 2:09
+- **Episode 398** [Why has the yellow box moved?](398-first-word-box.md) · 2:10
+- **Episode 399** [Is the same photograph enough?](399-same-photo-trap.md) · 2:09
+- **Episode 400** [Can you find it from the note on the envelope?](400-find-the-sign.md) · 2:09
+
+## Finding photographs by date in C
+
+[Use the practice files](../../../start/computer-to-c/photo-dates/00-files.md) to look up the pages from one visit and compare two prints.
+
+- **Episode 401** [Sammy, is that March or April?](401-envelope-date.md) · 2:07
+- **Episode 402** [Can we keep the number and the date together?](402-photo-fields.md) · 2:11
+- **Episode 403** [Where did the zero go?](403-date-width.md) · 2:10
+- **Episode 404** [Why did October come before April?](404-october-first.md) · 2:09
+- **Episode 405** [Can the camera have taken that on 31 April?](405-last-day.md) · 2:10
+- **Episode 406** [Why was there a 29 February in that diary?](406-leap-day.md) · 2:12
+- **Episode 407** [Would you accept a date with a letter in it?](407-ten-characters.md) · 2:10
+- **Episode 408** [How do the two digits become thirty one?](408-read-the-digits.md) · 2:08
+- **Episode 409** [Did that mistake change the date we saved?](409-keep-the-good-date.md) · 2:09
+- **Episode 410** [How would we catch a mistake that only happens in February?](410-calendar-cases.md) · 2:08
+- **Episode 411** [Which East entry picture came first?](411-which-print-first.md) · 2:12
+- **Episode 412** [What if the photograph number has three digits?](412-separate-the-number.md) · 2:10
+- **Episode 413** [Two dates for photo eight. Which one do we keep?](413-one-note-per-print.md) · 2:09
+- **Episode 414** [How do we read the dates from the file?](414-read-the-insert.md) · 2:07
+- **Episode 415** [Did the first two lines sneak through?](415-refuse-the-copy.md) · 2:08
+- **Episode 416** [Could you put the date beside East entry?](416-dates-beside-names.md) · 2:10
+- **Episode 417** [Do I put today’s date in the empty spaces?](417-dates-missing.md) · 2:08
+- **Episode 418** [Where does this loose print belong?](418-no-such-page.md) · 2:08
+- **Episode 419** [Did we take anything else that day?](419-one-visit.md) · 2:08
+- **Episode 420** [Does Friday count as well?](420-include-both-days.md) · 2:11
+- **Episode 421** [Which one was the last picture we took?](421-latest-visit.md) · 2:08
+- **Episode 422** [Can I have the dates in order and still keep my original?](422-date-order-copy.md) · 2:09
+- **Episode 423** [Can I try the date again without starting over?](423-ask-for-a-day.md) · 2:09
+- **Episode 424** [Which pages should I print for that visit?](424-visit-viewer.md) · 2:09
+- **Episode 425** [Can we see the two entrances side by side?](425-compare-prints.md) · 2:08
+- **Episode 426** [Is that one day or two?](426-count-midnights.md) · 2:08
+- **Episode 427** [What comes after the last day of March?](427-days-since-january.md) · 2:07
+- **Episode 428** [How far is New Year’s Day from the night before?](428-across-new-year.md) · 2:08
+- **Episode 429** [What would tell us we counted February twice?](429-check-the-gap.md) · 2:08
+- **Episode 430** [What if we’ve got three prints of the lift?](430-choose-a-pair.md) · 2:08
+- **Episode 431** [What should we check before we send those pictures?](431-proof-the-pair.md) · 2:08
+- **Episode 432** [Can I see the entrance before and after?](432-entrance-proof.md) · 2:09
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Reading the camera clock in C
+
+[Use the practice files](../../../start/computer-to-c/camera-clock/00-files.md) to compare two labels and check a night shift.
+
+- **Episode 433** [Which photograph did you take first?](433-camera-label.md) · 2:13
+- **Episode 434** [Why can’t I just take 958 away from 1003?](434-minute-scale.md) · 2:10
+- **Episode 435** [What time is minute 598?](435-clock-face.md) · 2:12
+- **Episode 436** [Can the camera really say 09:75?](436-clock-writing.md) · 2:12
+- **Episode 437** [Where did my last good time go?](437-clock-desk.md) · 2:15
+- **Episode 438** [Did we take both pictures at exactly the same time?](438-same-minute.md) · 2:14
+- **Episode 439** [Why does my answer have a minus sign?](439-signed-gap.md) · 2:14
+- **Episode 440** [Do you want the picture taken at ten as well?](440-clock-window.md) · 2:12
+- **Episode 441** [Is midnight earlier or later?](441-midnight-print.md) · 2:14
+- **Episode 442** [Will a date and a time fit on one line?](442-camera-slip.md) · 2:11
+- **Episode 443** [Why did Thursday end up with Wednesday’s time?](443-confirmed-slip.md) · 2:11
+- **Episode 444** [Can we check the whole night’s photographs before we print them?](444-night-shift.md) · 2:15
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Comparing two cameras in C
+
+[Use the practice files](../../../start/computer-to-c/two-cameras/00-files.md) to put two sets of photographic prints in order.
+
+- **Episode 445** [Why have we got three different times in one photograph?](445-clock-check.md) · 2:17
+- **Episode 446** [Did the sign go up before it arrived?](446-second-camera.md) · 2:17
+- **Episode 447** [Why is last night’s picture in today’s folder?](447-date-edge.md) · 2:17
+- **Episode 448** [Is four minutes still the right correction?](448-check-again.md) · 2:08
+- **Episode 449** [What if I don’t know which camera took it?](449-whose-camera.md) · 2:16
+- **Episode 450** [Which photograph is closest to ten o’clock?](450-closest-print.md) · 2:15
+- **Episode 451** [Why are these prints in the same order as before?](451-tray-order.md) · 2:12
+- **Episode 452** [Can I have the whole list before I send the prints out?](452-morning-proof.md) · 2:19
+
+## Saving a print report in C
+
+[Use the practice files](../../../start/computer-to-c/print-report/00-files.md) to write and check a separate report.
+
+- **Episode 453** [What do you want me to save?](453-proof-line.md) · 2:08
+- **Episode 454** [Why is the sleeve number missing?](454-measure-line.md) · 2:14
+- **Episode 455** [Can I save this without writing over yesterday’s copy?](455-single-proof.md) · 2:13
+- **Episode 456** [How do I know there isn’t a second line?](456-read-the-slip.md) · 2:10
+- **Episode 457** [If the second line is wrong, what happens to the first?](457-hold-the-tray.md) · 2:12
+- **Episode 458** [Can I open the list tomorrow?](458-save-the-tray.md) · 2:16
+- **Episode 459** [How did you find the mistake so quickly?](459-inspect-the-copy.md) · 2:11
+- **Episode 460** [Can I take this copy to the meeting?](460-verified-report.md) · 2:21
+
+## Matching photo numbers to captions in C
+
+[Use the practice files](../../../start/computer-to-c/match-photos/00-files.md) to look up a photograph by number.
+
+- **Episode 461** [Which ten o’clock picture shows the entrance?](461-number-on-the-back.md) · 2:17
+- **Episode 462** [How do I keep the number and the words together?](462-caption-card.md) · 2:12
+- **Episode 463** [Where is photo forty four in a tray of four prints?](463-four-caption-cards.md) · 2:17
+- **Episode 464** [How do I get the computer to look for me?](464-find-one-print.md) · 2:15
+- **Episode 465** [Why have I got two pictures of the same entrance?](465-both-entrances.md) · 2:16
+- **Episode 466** [What if two different pictures both say forty four?](466-conflicting-cards.md) · 2:13
+- **Episode 467** [Can I see the card you found?](467-borrow-a-card.md) · 2:07
+- **Episode 468** [Do I need to write another search for the full guide?](468-album-caption.md) · 2:11
+- **Episode 469** [Can we use the list we’ve already typed?](469-read-the-guide.md) · 2:12
+- **Episode 470** [What’s wrong with typing 44A?](470-number-request.md) · 2:08
+- **Episode 471** [Can I look up another photo without starting again?](471-ask-for-a-print.md) · 2:09
+- **Episode 472** [Is photo 44 on page 44?](472-keep-the-caption.md) · 2:08
+- **Episode 473** [Which print was third when we started?](473-trace-the-print.md) · 2:24
+- **Episode 474** [Where did the number 44 come from?](474-read-one-sleeve.md) · 2:10
+- **Episode 475** [What if I copy only half the label?](475-correct-a-sleeve.md) · 2:10
+- **Episode 476** [Can the same camera take two photos in a minute?](476-two-sleeves.md) · 2:11
+- **Episode 477** [How do I know I have the whole list?](477-original-sheet.md) · 2:08
+- **Episode 478** [What if the two lists have the same length but a different order?](478-compare-the-label.md) · 2:11
+- **Episode 479** [What happens if just one photo has no caption?](479-check-the-set.md) · 2:08
+- **Episode 480** [Which ten o’clock picture shows the entrance?](480-caption-the-report.md) · 2:09
+- **Episode 481** [Can both lookups succeed and both captions be wrong?](481-swapped-numbers.md) · 2:08
+- **Episode 482** [How do we find both mistakes in one pass?](482-check-the-backs.md) · 2:08
+- **Episode 483** [Is Lift short for Lift lobby?](483-approved-wording.md) · 2:11
+- **Episode 484** [Are these the four labels we agreed to print?](484-meeting-labels.md) · 2:11
+
+## Checking a print order in C
+
+[Use the practice files](../../../start/computer-to-c/photo-approvals/00-files.md) to check a reply and read back a new copy.
+
+- **Episode 485** [Do I need to recompile when a caption changes?](485-read-the-note.md) · 2:09
+- **Episode 486** [Do different rows mean different photographs?](486-compare-lists.md) · 2:10
+- **Episode 487** [The entrance is there, so what’s missing?](487-check-the-words.md) · 2:08
+- **Episode 488** [How could all four be right and the order still be wrong?](488-extra-prints.md) · 2:08
+- **Episode 489** [How many things should we ask the printer to check?](489-approved-set.md) · 2:14
+- **Episode 490** [If a new file is rejected, what’s still on my screen?](490-last-good-list.md) · 2:08
+- **Episode 491** [Can I save the printer’s order without changing our list?](491-export-captions.md) · 2:11
+- **Episode 492** [Did we save the right pictures in the right order?](492-verify-export.md) · 2:10
+
+## Testing the caption checker in C
+
+[Use the practice files](../../../start/computer-to-c/caption-tests/00-files.md) to build a small set of tests.
+
+- **Episode 493** [How do I test a C function on its own?](493-one-decision.md) · 2:12
+- **Episode 494** [How can saying no be a pass?](494-a-good-refusal.md) · 2:08
+- **Episode 495** [Which of the three counts did we forget to check?](495-decision-cases.md) · 2:10
+- **Episode 496** [Would one short caption count as two mistakes?](496-one-word-change.md) · 2:11
+- **Episode 497** [Can I test two different photos with the same caption?](497-two-entrance-test.md) · 2:09
+- **Episode 498** [What should stay the same when two photographs change places?](498-turn-the-pair.md) · 2:08
+- **Episode 499** [Did the reader keep the old list when it refused the new one?](499-refuse-and-keep.md) · 2:08
+- **Episode 500** [Can I check all the printer’s replies with one command?](500-caption-checks.md) · 2:10
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Comparing files line by line in C
+
+[Use the practice files](../../../start/computer-to-c/compare-lines/00-files.md) to follow two lists side by side.
+
+- **Episode 501** [Which line do you want me to change?](501-which-line.md) · 2:11
+- **Episode 502** [Can we read both files without touching the originals?](502-open-the-pair.md) · 2:11
+- **Episode 503** [Why is there a gap after the heading?](503-read-the-heading.md) · 2:14
+- **Episode 504** [Can one line take two reads?](504-half-a-heading.md) · 2:09
+- **Episode 505** [When is it safe to count another line?](505-count-whole-lines.md) · 2:12
+- **Episode 506** [How do I keep my place in both files?](506-read-in-pairs.md) · 2:08
+- **Episode 507** [Which line should I read back to the printer?](507-first-changed-line.md) · 2:10
+- **Episode 508** [Why did the program miss the last photograph?](508-a-shorter-copy.md) · 2:08
+- **Episode 509** [Is a blank line the end of the file?](509-an-empty-line.md) · 2:11
+- **Episode 510** [Can we give each outcome a name?](510-paired-read-results.md) · 2:09
+- **Episode 511** [Where exactly does Lift become Left?](511-point-to-the-column.md) · 2:11
+- **Episode 512** [Why do both captions look the same?](512-a-space-apart.md) · 2:13
+- **Episode 513** [What can I print when one line runs out?](513-a-line-ends.md) · 2:11
+- **Episode 514** [Did somebody really change three captions?](514-out-of-step.md) · 2:10
+- **Episode 515** [Which file couldn’t you read?](515-which-input.md) · 2:09
+- **Episode 516** [Can I check the next copy without changing the program?](516-compare-lines.md) · 2:10
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Comparing long lines in C
+
+[Use the practice files](../../../start/computer-to-c/long-lines/00-files.md) to check a longer proof.
+
+- **Episode 517** [Why did the comparison stop at the entrance?](517-beyond-sixteen.md) · 2:11
+- **Episode 518** [How can I read a line that won’t fit?](518-one-byte-forward.md) · 2:11
+- **Episode 519** [Where do I start counting again?](519-count-the-caption.md) · 2:12
+- **Episode 520** [Which caption needs the most room?](520-widest-print.md) · 2:11
+- **Episode 521** [Can you show me just column seventeen?](521-column-on-demand.md) · 2:10
+- **Episode 522** [Did the printer use the same letter?](522-two-long-captions.md) · 2:12
+- **Episode 523** [What happened to the start of the next line?](523-hold-the-short-side.md) · 2:09
+- **Episode 524** [Are there any more pictures on the second sheet?](524-two-more-prints.md) · 2:12
+- **Episode 525** [Can a line finish without a newline?](525-last-letter.md) · 2:12
+- **Episode 526** [Should I report a missing newline?](526-ending-policy.md) · 2:10
+- **Episode 527** [How many lines shall I ask them to check?](527-all-corrections.md) · 2:10
+- **Episode 528** [Can I take a list of corrections to the printer?](528-review-lines.md) · 2:13
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Testing a file comparison in C
+
+[Use the practice files](../../../start/computer-to-c/line-tests/00-files.md) to check the line reader against independent predictions.
+
+- **Episode 529** [How can a difference be a pass?](529-expected-change.md) · 2:08
+- **Episode 530** [What if the program points at the wrong letter?](530-check-the-column.md) · 2:10
+- **Episode 531** [Is a blank line the same as an empty file?](531-blank-against-empty.md) · 2:12
+- **Episode 532** [Will the next photograph still match?](532-after-the-gap.md) · 2:12
+- **Episode 533** [Do I have to write that loop every time?](533-proof-expectations.md) · 2:12
+- **Episode 534** [What changes if I swap the files?](534-reverse-the-proof.md) · 2:13
+- **Episode 535** [Why did the text line up in one editor and move in another?](535-tab-at-the-desk.md) · 2:12
+- **Episode 536** [Where did the rest of the sign go?](536-inside-the-string.md) · 2:13
+- **Episode 537** [If we have found the mistake, why keep reading?](537-read-past-a-change.md) · 2:10
+- **Episode 538** [How can I test a long line without typing it?](538-far-column.md) · 2:10
+- **Episode 539** [Can I keep the rule for line endings in one place?](539-endings-table.md) · 2:10
+- **Episode 540** [Which checks should I keep for the next change?](540-proof-suite.md) · 2:12
+
+## Finding an extra line in C
+
+[Use the practice files](../../../start/computer-to-c/align-lines/00-files.md) to align two visitor lists.
+
+- **Episode 541** [Why are three lines marked when I added only one?](541-one-extra-stop.md) · 2:11
+- **Episode 542** [How much of the old walk can we keep at the start?](542-front-agreement.md) · 2:11
+- **Episode 543** [Do the last two signs still belong together?](543-back-agreement.md) · 2:14
+- **Episode 544** [Can one extra stop explain the whole report?](544-between-the-matches.md) · 2:11
+- **Episode 545** [Which of the two Lift lines was added?](545-which-lift.md) · 2:12
+- **Episode 546** [Why has the answer moved down a line?](546-load-the-walk.md) · 2:09
+- **Episode 547** [How do we test a gap at the very beginning?](547-check-gap-positions.md) · 2:12
+- **Episode 548** [Can I give the printer just one line to check?](548-locate-gap.md) · 2:08
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Your first C program on Windows
+
+[Follow the setup lessons](../../../start/first-workspace/index.md) or [compare the two GCC screenshots](../../../start/first-workspace/02-find-gcc.md).
+
+- **Episode 549** [Which PowerShell do I open?](549-open-powershell.md) · 2:11
+- **Episode 550** [I installed GCC yesterday. Where has it gone?](550-find-gcc.md) · 2:13
+- **Episode 551** [Why does the command work in only one window?](551-install-gcc.md) · 2:06
+- **Episode 552** [Why can’t the compiler see what I just typed?](552-save-hello.md) · 2:09
+- **Episode 553** [I saved the new greeting. Why am I seeing the old one?](553-build-run.md) · 2:08
+- **Episode 554** [Why is GCC pointing at a line that looks right?](554-compiler-messages.md) · 2:00
+- **Episode 555** [If GCC already works, why do we need another tool?](555-prepare-gtk.md) · 2:08
+- **Episode 556** [Who calls the function when I click Continue?](556-visitor-window.md) · 2:12
+
+
+-->
+<!-- Connect the clicked signal to a visible change of state. Retain the earlier greeting in source for comparison.
+- **Episode 556** [Who calls the function when I click Continue?](556-visitor-window.md) · 2:07
 -->

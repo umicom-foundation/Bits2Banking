@@ -2,10 +2,10 @@
   "schema": "umicom.learning.pack",
   "version": 1,
   "id": "bits2banking.computer-to-c-print-report",
-  "title": "Saving a print report in C",
+  "title": "Save and reopen a UTC report",
   "product": "bits2banking",
   "locale": "en",
-  "revision": 2,
+  "revision": 3,
   "compatibility": {
     "minimum": [
       0,
@@ -21,11 +21,11 @@
   "resources": [
     {
       "id": "resource-e16726804bdfa43c9c7d85cb",
-      "title": "Saving a print report in C",
+      "title": "Save and reopen a UTC report",
       "topic": "computer-to-c-print-report",
       "path": "content/start/computer-to-c/print-report/index.md",
       "kind": "guide",
-      "sha256": "a3a66f55ac18b79c1e60494bf2b76dedc9afe791fe1edaef0b066b1a5161b7a1"
+      "sha256": "9dc6886c988fb1b0d2a5e48c971e91b956b6bdc7997e082a3d3305f97c9fc0de"
     },
     {
       "id": "resource-62016e1f58c0e4a04252be24",
@@ -53,459 +53,443 @@
     },
     {
       "id": "resource-9b624afd2f694159ffc439cc",
-      "title": "Set up a folder for the print reports",
+      "title": "Prepare the time report exercises",
       "topic": "computer-to-c-print-report",
       "path": "content/start/computer-to-c/print-report/00-files.md",
       "kind": "lesson",
-      "sha256": "fbf458cfb6d2e463df6c84492a5644b21da3b43319897ef6013b22f3f59656c8"
+      "sha256": "2b1706cff97886c1dca0b4e3006ddfb079ce199d41417dc3821d5609e93bacb9"
     },
     {
       "id": "resource-3543a6676327d161460ab229",
-      "title": "Plan a line for the saved report",
+      "title": "Design one line of a UTC report",
       "topic": "computer-to-c-print-report",
       "path": "content/start/computer-to-c/print-report/01-proof-line.md",
       "kind": "lesson",
-      "sha256": "8af8979a27755dfb384e5d6314ef2689c7aa5258f63f23dbc733b8ff99863861"
+      "sha256": "3a96062a606e37c75aebc2a2c1a66bfd3fb55d9ea2da3bad05652c5953518b62"
     },
     {
       "id": "resource-56cefd82beb1c6eb9825b09e",
-      "title": "Check that a formatted line fits",
+      "title": "Measure the text before saving it",
       "topic": "computer-to-c-print-report",
       "path": "content/start/computer-to-c/print-report/02-measure-line.md",
       "kind": "lesson",
-      "sha256": "bfceccd3864bd7f1caf25e57b278a6567d933ddd25006628e3b57190ed1b4b32"
+      "sha256": "5ac0e8070d23fefa489e53d3dad8b0a7cb19ebe7445890e141e522e8e78da31d"
     },
     {
       "id": "resource-ecb3dfd58b64c8016454fb97",
-      "title": "Create a new file for one print",
+      "title": "Create a file without replacing an earlier one",
       "topic": "computer-to-c-print-report",
       "path": "content/start/computer-to-c/print-report/03-single-proof.md",
       "kind": "lesson",
-      "sha256": "3b4f243151b034b0e9f7e36bd5b93be7094cd1da05d8f256403fe3674e116d43"
+      "sha256": "d4f23b46a86196b7c27df1c99ac469540011c95c2fab0a85df3f7aaaa699ebfb"
     },
     {
       "id": "resource-a9c85fb8e169c07a60f7fa62",
-      "title": "Check a saved line and the end of the file",
+      "title": "Check one line and the end of the file",
       "topic": "computer-to-c-print-report",
       "path": "content/start/computer-to-c/print-report/04-read-the-slip.md",
       "kind": "lesson",
-      "sha256": "b72f1f2736f55a8d23cf567db20f9b716d227ca0fc89e152f18aae655058ceda"
+      "sha256": "839c13e907a164ce7c7f1e4ca46ed5c6df82cfadde0578110b3021a2ffb63879"
     },
     {
       "id": "resource-afcacd1d090b5de3f1fdb9aa",
-      "title": "Check the input before creating a file",
+      "title": "Validate the input before creating a report",
       "topic": "computer-to-c-print-report",
       "path": "content/start/computer-to-c/print-report/05-hold-the-tray.md",
       "kind": "lesson",
-      "sha256": "232116206dceb589185f44ecdd9559190c03490fc95f5875f212dc1f40ccd857"
+      "sha256": "63c990947e5a103545920f71dd76b9e8965387d54a8acc530bab36479fc28b19"
     },
     {
       "id": "resource-cb8a0060c2e8f06345d4c6a6",
-      "title": "Write the ordered tray to a new report",
+      "title": "Write every validated row in order",
       "topic": "computer-to-c-print-report",
       "path": "content/start/computer-to-c/print-report/06-save-the-tray.md",
       "kind": "lesson",
-      "sha256": "8f3e6e90f9707ce988a84d153ebd36f32a630e9af0841ea12e7175e71fdda9d6"
+      "sha256": "6a3acf29b7f0863c9099d51804f0a9e244f9f9784bd7ab801668699bf387e9cb"
     },
     {
       "id": "resource-fe958187745aa004559a0d2d",
-      "title": "Compare a report with the original labels",
+      "title": "Compare a saved report with its input",
       "topic": "computer-to-c-print-report",
       "path": "content/start/computer-to-c/print-report/07-inspect-the-copy.md",
       "kind": "lesson",
-      "sha256": "933fb84d9f68b65bdf5bfc7c89412f9cc984b5138c2108574fee70bd8884e276"
+      "sha256": "73383648a4632bd71130a704187749796f93c9a422203be278381941bf5f5353"
     },
     {
       "id": "resource-324eff610717899ad1e1cbca",
-      "title": "Save a new report and check it before handing it over",
+      "title": "Create and reopen a UTC report",
       "topic": "computer-to-c-print-report",
       "path": "content/start/computer-to-c/print-report/08-verified-report.md",
       "kind": "lesson",
-      "sha256": "1a5b316fe986e881f6eb2cb826ef145a02f421cdad1d7db27f3f066adedef7e6"
+      "sha256": "b32684fbbe3e676b15ddc846b560ca3b665b9063ff6a8366fb9fd87f7a9789d5"
     },
     {
       "id": "resource-14b8922526df03bed2b9d231",
-      "title": "Take a checked copy to the meeting",
+      "title": "Save and reopen a report of UTC times",
       "topic": "computer-to-c-print-report",
       "path": "content/simple-steps/check-the-report.md",
       "kind": "guide",
-      "sha256": "ee9b1f716ab753b32bcc3cd60dfab8e8f25c4a181ce20e64ea497be8b1120403"
+      "sha256": "644740dd046dd2f65915e3402c200edfb35c5673a7f54863ecb1eb2de15bce3f"
     },
     {
       "id": "resource-3958635566cf2bb3e36a1276",
-      "title": "Print report reference",
+      "title": "Which files do I need for the time report programs?",
       "topic": "computer-to-c-print-report",
       "path": "content/wiki/print-report.md",
       "kind": "guide",
-      "sha256": "b085a5a8bd6bbefacc03f23000293241fa38f207cc446c9f631f00ad9d679a67"
+      "sha256": "61c0450986d4a3e9330d2c09ef2baa4419ae4ddb17eb840deb6580015d708c30"
     },
     {
       "id": "resource-c2cac7cffe2ce343b656edbf",
-      "title": "Office conversation 453 — What do you want me to save?",
+      "title": "Why include the day when the clock already shows the time?",
       "topic": "computer-to-c-print-report",
       "path": "content/videos/scripts/meet-umicom/453-proof-line.md",
       "kind": "guide",
-      "sha256": "e034276d91e5a58f1c417f95f113becffe9b85fd6e5c0259ad0f2286c2494a32"
+      "sha256": "a121841ceb12cb9e279119e71802bac817cc718ff24cf8c15ec717b3f80ea4c2"
     },
     {
       "id": "resource-214ec5e5262f435a76f7634c",
-      "title": "Office conversation 454 — Why is the sleeve number missing?",
+      "title": "Why does a twelve-character line need thirteen bytes?",
       "topic": "computer-to-c-print-report",
       "path": "content/videos/scripts/meet-umicom/454-measure-line.md",
       "kind": "guide",
-      "sha256": "2b08a7b8251e419968d9527ebb448969ad362d63c6c59be016a0432445aa3a12"
+      "sha256": "c478b330125ffc7ed419862804ec3880b8b77df5dfe019031fd5bd07543609e6"
     },
     {
       "id": "resource-69394cc12daceb2ff694bcb5",
-      "title": "Office conversation 455 — Can I save this without writing over yesterday’s copy?",
+      "title": "What happens if I run the save command twice?",
       "topic": "computer-to-c-print-report",
       "path": "content/videos/scripts/meet-umicom/455-single-proof.md",
       "kind": "guide",
-      "sha256": "122c9603dca36115e1cc35758327464806173813721339f218bafaba6b687d1f"
+      "sha256": "ff1c721ff714fa546526f8e8638b12e6d42b3dfb8122b46c8beff160c9da98bf"
     },
     {
       "id": "resource-05b566fd742cc4cb4c29585c",
-      "title": "Office conversation 456 — How do I know there isn’t a second line?",
+      "title": "Why read a second time when the report has one line?",
       "topic": "computer-to-c-print-report",
       "path": "content/videos/scripts/meet-umicom/456-read-the-slip.md",
       "kind": "guide",
-      "sha256": "8e0855f04130fa51449534646d33e01e795fde138ff924e043e43689455ff332"
+      "sha256": "d2ea81ed0e755a61b83f68b9aac9363c64506ac713602ed5ee123c770daba1b0"
     },
     {
       "id": "resource-5bdbd90c7ee0393509710428",
-      "title": "Office conversation 457 — If the second line is wrong, what happens to the first?",
+      "title": "Where do the good rows go when a later row fails?",
       "topic": "computer-to-c-print-report",
       "path": "content/videos/scripts/meet-umicom/457-hold-the-tray.md",
       "kind": "guide",
-      "sha256": "236ad9cc5a9692ec0c33a6b17913bab3fc44855160b82deaf35b95581241a03d"
+      "sha256": "a25c6fbfa20c02c88c7a855b7a00e76b58481d026df3189d8accae885fa5a3bf"
     },
     {
       "id": "resource-9f2985e9a94e975460d99423",
-      "title": "Office conversation 458 — Can I open the list tomorrow?",
+      "title": "Why does the middle row belong to tomorrow?",
       "topic": "computer-to-c-print-report",
       "path": "content/videos/scripts/meet-umicom/458-save-the-tray.md",
       "kind": "guide",
-      "sha256": "ea2a32220eb5058a84ae51449dc597a792211f64d9e38280ec22526d682f040b"
+      "sha256": "944a8f8a7be7e56e7f0d2bcf2d3730c4e8f701c7c3ea336955756191795132dc"
     },
     {
       "id": "resource-1d5dcf48dd68722c943f71c4",
-      "title": "Office conversation 459 — How did you find the mistake so quickly?",
+      "title": "Could the row count be right and the report still be wrong?",
       "topic": "computer-to-c-print-report",
       "path": "content/videos/scripts/meet-umicom/459-inspect-the-copy.md",
       "kind": "guide",
-      "sha256": "16133b5c88e1a2b5cec2b3440c3ddabe8cd285b57c4598375ce0b04b51da0e1f"
+      "sha256": "1cb1084d240ee9201081c380a210da500433fe245c49a27af7b85fafc3a689f8"
     },
     {
       "id": "resource-331f845b7f7a4b5b5fa3d689",
-      "title": "Office conversation 460 — Can I take this copy to the meeting?",
+      "title": "When is it safe to say the saved lines match?",
       "topic": "computer-to-c-print-report",
       "path": "content/videos/scripts/meet-umicom/460-verified-report.md",
       "kind": "guide",
-      "sha256": "a1fd96b8d0e393a5b494709317ece0e9b879d7df6b54809b70759532f298c0eb"
+      "sha256": "6676b9f298adb2d365cd92a9b0899521287b845ea05a8664911d4243563ad6d2"
     },
     {
-      "id": "resource-2aeb325f321ecb4f06e6ba5c",
-      "title": "Which ten o’clock photograph?",
+      "id": "resource-6887d167853671dcc8eb4032",
+      "title": "Keep the day beside the clock",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-proof-line-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-01-trace.svg",
       "kind": "image",
-      "sha256": "2dc2944d064398ecbb9f650a07c08fa8f6c569317d3aafb7dca243e4d3d9e870"
+      "sha256": "3f6c1963d69ceefcc9e81f13d7be10e01f00d015808b4da881a4b9bb3a690ed5"
     },
     {
-      "id": "resource-664072ce0fb6c561af544b05",
-      "title": "Plan one line of text",
+      "id": "resource-2c06202870fe1df7df5dccb9",
+      "title": "Check the alignment",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-proof-line-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-01-result.svg",
       "kind": "image",
-      "sha256": "c2cb6cfde60be0d9c56cab9d21f2f182f110f91f0536b75db174f33d50d8ad25"
+      "sha256": "ad3deb0be49ce48afc5aa71872050f6417d0024b62736b893d5d31f864ebb6b2"
     },
     {
-      "id": "resource-449c650b7d73d5075f18d0fd",
-      "title": "One place short",
+      "id": "resource-c0d70808d6be90e6f687213a",
+      "title": "Count the bytes",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-measure-line-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-02-trace.svg",
       "kind": "image",
-      "sha256": "48a3463d8c7864ae9428eb184de6354d5adcfaf2b292a1c722ba95845cfe71c5"
+      "sha256": "f0d4ff0ceaf45450b5a89e8b1328ff3fabdd3bf61cd20469b17f22228bbbc7cc"
     },
     {
-      "id": "resource-79f8d06804f89896f0e5ffa5",
-      "title": "Read the return value",
+      "id": "resource-c4dc8e81952e45a8d02d5777",
+      "title": "Compare length and capacity",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-measure-line-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-02-result.svg",
       "kind": "image",
-      "sha256": "12077987e067efc76e5c8d1c46cd84715b4ffa028b513e7de045841bbc6f4b1e"
+      "sha256": "63ef6abfaef2968d26278339f4ed0b808ac38fea18c043885419c4492f4db2d9"
     },
     {
-      "id": "resource-4fbb3449a6d0e7bb1802ccd8",
-      "title": "Before the first attempt",
+      "id": "resource-c7b224330fd9207f3b5f279f",
+      "title": "Check the requested path",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-single-proof-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-03-trace.svg",
       "kind": "image",
-      "sha256": "667da763eabc2b1dee69fa5de3373ea4870f61da168bd3d6c24784cc6a940eb3"
+      "sha256": "98aa86913452db206ec7253f57403b9dfa36891a63f9aa9171363c0c3458c3b1"
     },
     {
-      "id": "resource-d374ebcbb20ab712320ec248",
-      "title": "Use the same name twice",
+      "id": "resource-8b39a951e03f19115c1fa6c3",
+      "title": "Inspect the file after the first run",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-single-proof-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-03-result.svg",
       "kind": "image",
-      "sha256": "c3c540279672cd8e46a48162194f507d2531f55872edf295973af7e4baa780d6"
+      "sha256": "fe122a122ef901df806992f0940f225d97893c37e944407faff63a8cfcf3e6bd"
     },
     {
-      "id": "resource-24d5c55e2114d6caabbaa199",
-      "title": "The same first line",
+      "id": "resource-814c13aafe54861bf5f5d5a1",
+      "title": "Check two conditions",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-read-the-slip-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-04-trace.svg",
       "kind": "image",
-      "sha256": "bd8e05797f06e235769f865844110481c2d2bde0275182b88f13b56a41eb9249"
+      "sha256": "19979a26c2f89d5f2bd60cb327adb813cff0c60bf0a69a7c7c9d2dd7d836dc95"
     },
     {
-      "id": "resource-27b2befd009aa18af1563df1",
-      "title": "Ask for another line",
+      "id": "resource-7fdd986307b8f90f0a1c231f",
+      "title": "Read both answers",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-read-the-slip-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-04-result.svg",
       "kind": "image",
-      "sha256": "2d4f832c9a2badcdf72cf4971065fe19f88f853a6ad280a92c00b015337071c9"
+      "sha256": "b3c4f9f4a2e661910bc79d816626132e01d0c9825caafa2fc7e4557c526c0145"
     },
     {
-      "id": "resource-b14e9052b8c7bc4714588a1e",
-      "title": "Keep the first tray",
+      "id": "resource-166f132f226071094f5b70a5",
+      "title": "Compare row two",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-hold-the-tray-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-05-trace.svg",
       "kind": "image",
-      "sha256": "6e0d6d329de35234a8ed643f769897828e3669d69642cac650fd0e0c7abca466"
+      "sha256": "3111e8d774f1d186b322c8365b2c40a5c5869285171504ca1fa3654b9771b038"
     },
     {
-      "id": "resource-91e46f2fcaa4e6b69587f050",
-      "title": "After the second attempt",
+      "id": "resource-d21062e5d7ff64a1cbb17288",
+      "title": "Check the accepted list",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-hold-the-tray-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-05-result.svg",
       "kind": "image",
-      "sha256": "53e846f62e85c3090f92b1ee365a6321cec011c2d1c6c9ef810fb4bc43412118"
+      "sha256": "9b9ff26e3b39f8d530f9d8c0cbe39ecbe03abceef26b2fae236fbdc451efd8b5"
     },
     {
-      "id": "resource-d6855a0fd61551dad6dd3de8",
-      "title": "Two different jobs",
+      "id": "resource-90b6b908275617338647dc9f",
+      "title": "Trace each row",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-save-the-tray-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-06-trace.svg",
       "kind": "image",
-      "sha256": "9995e21e043b4ee0299faecd7faf75466e88eb1b77f2c63d8d8b7f576fa9ce40"
+      "sha256": "1c6475c573783551045cdca39203de63161e0f2e19a837c362e8e9c3b1950d58"
     },
     {
-      "id": "resource-b31cde8ef972ac46d5197747",
-      "title": "Open the saved list",
+      "id": "resource-e28f4c880be9f51007d7263f",
+      "title": "Inspect the new report",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-save-the-tray-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-06-result.svg",
       "kind": "image",
-      "sha256": "7540648e9524487fe4dae56177c03a9afa111dd6ebde2a85a96cc3a5ebf01f2e"
+      "sha256": "bb41fef46b18aafb7471d026a2f1541d5a12e258f18e1af8444d4929d53b4d01"
     },
     {
-      "id": "resource-4a955aad4739a32e43125071",
-      "title": "The same times in both copies",
+      "id": "resource-13ff58c7bc9114868634b93c",
+      "title": "Inspect the changed minute",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-inspect-the-copy-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-07-trace.svg",
       "kind": "image",
-      "sha256": "5ac0d0f2baaa32228a6c3fd5e7e5e69037438effb9494057d62579f2e85ad335"
+      "sha256": "18b9619b05ba9df254359dcb1f9deb53a9754fa3355249a52a145ffdebd3eb5a"
     },
     {
-      "id": "resource-98364ce8dea9e6fcd6b61aa8",
-      "title": "Look up the two sleeves",
+      "id": "resource-4cdc0a992f59f94503fe3c70",
+      "title": "Check the unchanged reference",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-inspect-the-copy-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-07-result.svg",
       "kind": "image",
-      "sha256": "d4b5a77f8436c31d1198af79f2e3279c1d741fa11145289cf6cacf7c5cf0e681"
+      "sha256": "fdddab2650cd5864bee407c93aa40d867862c7d0c11209f0bbc082a78a1e5181"
     },
     {
-      "id": "resource-5a103fac3afb5f269d94010e",
-      "title": "Two names on the command line",
+      "id": "resource-e6e685659bf2dd5de11957a9",
+      "title": "Follow the filenames",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-verified-report-desk.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-08-trace.svg",
       "kind": "image",
-      "sha256": "25fd9e781b00258ce9f9f61856c2a479c6b6914fb2f0a236d50708a3a67e282d"
+      "sha256": "4cba77621855c3eeba96acc9764acd74627ce19db96aed537cc948cdfe05cfd0"
     },
     {
-      "id": "resource-7115bb0ff54052f66cd28dba",
-      "title": "Before handing over the copy",
+      "id": "resource-86870ef8154271b3173679b6",
+      "title": "Check the final confirmation",
       "topic": "computer-to-c-print-report",
-      "path": "content/assets/illustrations/office-video/report-verified-report-result.png",
+      "path": "content/assets/illustrations/c-workshop/score-series/time-file-08-result.svg",
       "kind": "image",
-      "sha256": "a5928477d8ca60e9ff446328912e0cfabbf602ed40d4f392a08ad104d179bbc8"
+      "sha256": "e2e2395cf972be129bf45c205625de6582d424783c79fa0153e31ea2d908bd8c"
     },
     {
-      "id": "resource-c1c7e00eb4de04d6086b387a",
-      "title": "proof-sheet.h — Describe the three steps of preparing, saving and checking a morning print list.",
+      "id": "resource-cd32df355312a0800b11da09",
+      "title": "utc-layout.c — Print the relative day and time side by side in a report.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/proof-sheet.h",
+      "path": "content/labs/native/score-series/utc-layout.c",
       "kind": "example",
-      "sha256": "55e67d4b96b2b0bec07edf4cd150ff7c4bd680587caad47d705e81227b3ecc9a"
+      "sha256": "45625db2675ec899955afba2930fc8689979bea94dda83c4e14fc5ac52c18512"
     },
     {
-      "id": "resource-7b294183618c9b405d477324",
-      "title": "proof-sheet.c — Check a whole tray before saving and compare every row when reopening the report.",
+      "id": "resource-ba1191967353ab9fd9d50b14",
+      "title": "utc-width.c — Detect truncation by comparing the required length with the capacity.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/proof-sheet.c",
+      "path": "content/labs/native/score-series/utc-width.c",
       "kind": "example",
-      "sha256": "25baf446f522f8f42aa0f313d9a575c1ec4481b8f61a1c2e3eda7b2a7ddb55dc"
+      "sha256": "cf0edcc8314ac21c5197f308548627428ea54e344ada8ed66a02388e854c5977"
     },
     {
-      "id": "resource-c1b6ca20c2335776854e2787",
-      "title": "desk-reference.txt — The four expected lines, written directly from the original slips. Keep these as a separate reference.",
+      "id": "resource-1c458b636a4d54ac2a7f1204",
+      "title": "one-utc-row.c — Write a single time to a new file without overwriting an earlier result.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/desk-reference.txt",
+      "path": "content/labs/native/score-series/one-utc-row.c",
       "kind": "example",
-      "sha256": "be30ec38249f2275a77ad48bd7b3bd87bd4f1d3c724b6cb83255977588d000d4"
+      "sha256": "bcd6948198a4964b0bca98b967770e5ee5cf7c9dec37bef7c58d15d83df93a5a"
     },
     {
-      "id": "resource-dba4d108b5534a4b275e1f07",
-      "title": "desk-altered.txt — One source number is wrong even though the two time columns still look right. Use this for the comparison exercise.",
+      "id": "resource-b567529d2999a499bce52b32",
+      "title": "one-utc-check.c — Require one exact report line followed by the end of the stream.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/desk-altered.txt",
+      "path": "content/labs/native/score-series/one-utc-check.c",
       "kind": "example",
-      "sha256": "64fabfc9314235c161a3de87bd8e3c58854cc54a4c912a0d079ac71b466124db"
+      "sha256": "4c127e472b0ef1e104d00be2762c213c92ed5a5c8780259e67b4372b32b260c4"
     },
     {
-      "id": "resource-d94afcf5da416de4a177d632",
-      "title": "proof-line.c — Print a short record containing both times, the camera and the original line number.",
+      "id": "resource-918cc59960c153b001d7a079",
+      "title": "utc-report.h — Describe a short file of times in input order.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/proof-line.c",
+      "path": "content/labs/native/score-series/utc-report.h",
       "kind": "example",
-      "sha256": "f27817c0f5082e3a024c6bbf2913b2ec80ecb997f2363b50791af4bdc61a4b27"
+      "sha256": "08041d911dc50ac022c19539a8c8b0bed2223e26f1f53bf3008c030262e4a5d8"
     },
     {
-      "id": "resource-166a31a082bd28e20c602d00",
-      "title": "measure-line.c — Read the return value of snprintf before using the text it produced.",
+      "id": "resource-d397ae3908f719c33d6c4935",
+      "title": "utc-report.c — Separate complete input validation, exclusive creation and independent readback.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/measure-line.c",
+      "path": "content/labs/native/score-series/utc-report.c",
       "kind": "example",
-      "sha256": "2fdf38a063a73583bc647b0b4dbe8767e44d4e79cc20aa75fa4dbb445b613757"
+      "sha256": "9aae9c7cefc9f35ca92d035666c52633ce9dbe6649a7bf6cda3a2e21cd398787"
     },
     {
-      "id": "resource-dfa037c3b1833cf70d7a64fb",
-      "title": "single-proof.c — Keep an existing file intact and check both the write and the close.",
+      "id": "resource-13d2887d8be5be69807ce4fe",
+      "title": "validate-times.c — Check the complete input before opening any output stream.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/single-proof.c",
+      "path": "content/labs/native/score-series/validate-times.c",
       "kind": "example",
-      "sha256": "6e1685d3d4f012ec93945939ffabc37902c384613239cb69ac855073a1709bb4"
+      "sha256": "fc93475c7ee8d2606588c3834021b31d72b27cd0487ae610a1c5b6bf83ed7015"
     },
     {
-      "id": "resource-e0a5ef194b92d3e7c9c39dc4",
-      "title": "read-the-slip.c — Require exactly one matching line and a normal end of input.",
+      "id": "resource-5089f6627cf7d861a894705f",
+      "title": "write-times.c — Write every validated reading to an unused filename in the original order.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/read-the-slip.c",
+      "path": "content/labs/native/score-series/write-times.c",
       "kind": "example",
-      "sha256": "75502f527c0ce7179cecc9410f87e9bd5e0266f8aa7a4bf9bcf0be8256b4eec0"
+      "sha256": "6bba18efaff80ac5e702faca7b209e59bb39f0045a8f3144494896596ba8a385"
     },
     {
-      "id": "resource-f1f1a492d1f5896948e773dd",
-      "title": "hold-the-tray.c — Load a replacement list into a separate tray and keep the last complete one on failure.",
+      "id": "resource-eab64ee3878732790582a4ec",
+      "title": "verify-times.c — Compare saved lines with the report expected from the input file.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/hold-the-tray.c",
+      "path": "content/labs/native/score-series/verify-times.c",
       "kind": "example",
-      "sha256": "ea9bd63a865a738913576c519ac899147349ace49f25a3ffd08dccb91063ecd0"
+      "sha256": "63f5ced57cf49787b77a3fef460451f4ae840c39dc1f84baa53f1beb1a3f1317"
     },
     {
-      "id": "resource-4ae1773a2857edd5a48b013e",
-      "title": "save-the-tray.c — Save all four confirmed records under a separate filename.",
+      "id": "resource-3af71a0d7756dece4c01f376",
+      "title": "save-times.c — Create and reopen a report before confirming that its lines match.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/save-the-tray.c",
+      "path": "content/labs/native/score-series/save-times.c",
       "kind": "example",
-      "sha256": "e0699f7bf53930eafe4705e720765e38e6ddbcc77a858e9d73a3a35c4a493607"
+      "sha256": "247b66bd331046ad78b0a001ce613bdaaa0680e022f1dc14793d8c67e8dd0191"
     },
     {
-      "id": "resource-0b0649d99ee2ff2a720ba8af",
-      "title": "inspect-the-copy.c — Detect a changed source number even if every time on the page still matches.",
+      "id": "resource-8caca39c050c397b810280f2",
+      "title": "utc-single.txt — one line of output",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/inspect-the-copy.c",
+      "path": "content/labs/native/score-series/utc-single.txt",
       "kind": "example",
-      "sha256": "f659905f408a8624c7bbf4461099e33c212a1df939979644439c78753b2e6518"
+      "sha256": "7329241a1442a9251862c9b889cfb48c7add2f5bc1683ad2942f3f9c5f48c626"
     },
     {
-      "id": "resource-be04aa194960626d8d0ee5d3",
-      "title": "verified-report.c — Accept an input and output filename, then check the saved records against the prepared tray.",
+      "id": "resource-f668767ca366ed65ec585ad2",
+      "title": "utc-input.txt — three local readings",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/verified-report.c",
+      "path": "content/labs/native/score-series/utc-input.txt",
       "kind": "example",
-      "sha256": "9aff361c97f1b04eecc4b4868f2654c2919073287b56ae571d79ba76ddb2ee97"
+      "sha256": "fe86e6dcc3a7780a36ea747bb0845ca2bacf9313d71b77786323efe6ab56d774"
     },
     {
-      "id": "resource-385906d816698e18ee3af782",
-      "title": "morning-shoot.txt — Camera labels",
+      "id": "resource-8c8888a016fcf04c76334703",
+      "title": "utc-invalid.txt — invalid offset in row two",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/morning-shoot.txt",
+      "path": "content/labs/native/score-series/utc-invalid.txt",
       "kind": "example",
-      "sha256": "88880d18503e3e792cc8780c29940866804361c5c3d86cf06adaabdfee670b4f"
+      "sha256": "a957d2836d3c2a5d13a8315085e7e1025c9aa9077c61eeeb9d8a5f8bfaaddabe"
     },
     {
-      "id": "resource-265116c4b8016152a4ae7f48",
-      "title": "unmarked-camera.txt — Camera labels",
+      "id": "resource-921933bf7e8fe662e418088f",
+      "title": "utc-expected.txt — expected UTC report",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/unmarked-camera.txt",
+      "path": "content/labs/native/score-series/utc-expected.txt",
       "kind": "example",
-      "sha256": "4ef6f8e49b4cc93e7297e6cd9405a1213adb1922a9afa6cbe1b4ae0fe29ac034"
+      "sha256": "ac4879c00fb6dfeb4b7197d3c3b452e259a2a6b7f0336220d6153a176e634977"
     },
     {
-      "id": "resource-9735461105580c9e7c1b53ad",
-      "title": "row.h — Line reader",
+      "id": "resource-4aa8e00a81202771a792050a",
+      "title": "bounded.c — Consume a complete LF or CRLF line before returning a rejection to the caller.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/row.h",
+      "path": "content/labs/native/score-series/bounded.c",
       "kind": "example",
-      "sha256": "e493bb913e62a35e1ef448e6bc8e28e426f6964054a4609293bc99f7f251b56a"
+      "sha256": "083f376fb165882cbb449e22075792fc714291dc5ffb02bdda71d5fb908abe42"
     },
     {
-      "id": "resource-36235d0a672f6d9d019d0f7a",
-      "title": "row.c — Line reader",
+      "id": "resource-72d143526daffc0034ab4d6c",
+      "title": "bounded.h — Describe a complete line, a rejected line, end of input and a read error.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/row.c",
+      "path": "content/labs/native/score-series/bounded.h",
       "kind": "example",
-      "sha256": "64c421e23d89b475a8fce10b647a767db647f3881fc1847803e15fa670c648d7"
+      "sha256": "c5858d650abfad31f21d41896ccdeed3086dbf6320165e3bcfbd28a5ea50b416"
     },
     {
-      "id": "resource-c5538eeae3f9b7f6130d9a72",
-      "title": "camera-time.h — Clock reader",
+      "id": "resource-3153e9cfcde84affd99a5951",
+      "title": "minute-dial.c — Convert exactly five time characters before replacing a stored minute.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/camera-time.h",
+      "path": "content/labs/native/score-series/minute-dial.c",
       "kind": "example",
-      "sha256": "f8976eeebbf7aee09bc4a101b97991652f8a495212b7fc2f04ee4c682faf5e33"
+      "sha256": "4691d6895d90b6699106379127bffc7ffa19ba0a35f18e8797cbeadff68076fd"
     },
     {
-      "id": "resource-4bee4e2dee8f9fe54f53cf53",
-      "title": "camera-time.c — Clock reader",
+      "id": "resource-d0dd2cc9e6dd7b6bc84962dd",
+      "title": "minute-dial.h — Share one checked representation for a minute within a day.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/camera-time.c",
+      "path": "content/labs/native/score-series/minute-dial.h",
       "kind": "example",
-      "sha256": "b329aa4632dbf57cbeda70f504e4c94e64c5ae5c355a83ed384e5531acca5f0c"
+      "sha256": "bd4c0448a8d3f33a895d40c6f488fc8dc4a78f1eb5ad5e5f395276c41e26acdd"
     },
     {
-      "id": "resource-89d7ee6014dfadc6b05ea07a",
-      "title": "shoot.h — Print tray support",
+      "id": "resource-c78589450c0bafe65b3c5def",
+      "title": "utc-minute.c — Carry or borrow a day when applying a known signed offset.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/shoot.h",
+      "path": "content/labs/native/score-series/utc-minute.c",
       "kind": "example",
-      "sha256": "6e9395c01765795a030e2ef44d4af7a3426925fd44f3be6582451ab119429be5"
+      "sha256": "6ad1462fdf00c3149607037c032deb02610fefac5e58789da4d2fbb7634aac26"
     },
     {
-      "id": "resource-1e5b43150529388f0f38e869",
-      "title": "shoot.c — Print tray support",
+      "id": "resource-b338518c8c4171accc2b2da8",
+      "title": "utc-minute.h — Represent a UTC minute and its day relative to the supplied local date.",
       "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/shoot.c",
+      "path": "content/labs/native/score-series/utc-minute.h",
       "kind": "example",
-      "sha256": "fb12686b6b3d6a1ea5af70307681926af6e0514516f60d72556d91608dd53d30"
-    },
-    {
-      "id": "resource-6c2e13906ea0eeb16487e343",
-      "title": "print-order.h — Print tray support",
-      "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/print-order.h",
-      "kind": "example",
-      "sha256": "4866c0e316f275f711a6ff9f20bc9f81a4a33cef70e5563c5b1942ff5ee83f44"
-    },
-    {
-      "id": "resource-06a9b7fd8f7f1ec57b1427eb",
-      "title": "print-order.c — Print tray support",
-      "topic": "computer-to-c-print-report",
-      "path": "labs/native/picture-records/print-order.c",
-      "kind": "example",
-      "sha256": "383ae2f1f1272096aacacc096bf2d6515da24623206428175ae3458dbe0b2e51"
+      "sha256": "3aad13bc4dc65ed5bcaaa19e1d377a8d8765e0a43e192ffb1dbacd0cd7e2398f"
     }
   ]
 }

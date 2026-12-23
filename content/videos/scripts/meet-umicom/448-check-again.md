@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/448-check-again.md
 
 PURPOSE:
-Stage the office conversation “Is four minutes still the right correction?”
+Demonstrate the lesson with offset-reverse.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why does the return trip have a day change of minus one?
+
+**Episode 448** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Trace a negative minute
+
+*Islam and Sammy look at `offset-reverse.c` on the office monitor.*
+
+**Islam** “I've converted the December reading to UTC. Can we check our program by starting with the answer and working back to the original time?”
+
+**Sammy** “Use the minute count from 00:39 on 20 December. Take away eight hours. The subtraction gives thirty-nine minus four hundred and eighty, which is −441. Write yesterday's midnight on the left and today's midnight on the right. Where does that place the reading?”
+
+## 0:25–1:15 · Count back from midnight
+
+*Show [Count back from midnight](../../../assets/illustrations/c-workshop/score-series/offsets-04-trace.svg) on @image1. Indicate the midnight that separates the two dates.*
+
+**Islam** “It must be on the nineteenth again. The negative number is measured from the start of the twentieth, so I need a different starting point.”
+
+**Sammy** “The function adds 1,440 to a negative result and records a shift of minus one day. The minute is now 999. The forward conversion advanced one day and the return conversion went back one. The two shifts must cancel.”
+
+**Islam** “Would it be enough to check just the hour and minute at the end?”
+
+## 1:15–2:20 · Check the round trip
+
+*Show [Check the round trip](../../../assets/illustrations/c-workshop/score-series/offsets-04-result.svg) on @image1. Point to the two signs before revealing the net change.*
+
+**Sammy** “Suppose we printed sixteen thirty-nine on the twentieth. The clock would look right. Would it mean we had recovered the time we started with?”
+
+**Islam** “No. We'd still be a day out. That's why I have to check the two shifts as well as comparing the minute counts.”
+
+**Sammy** “Read the final return expression. Change the second call so it uses the original sign again. The check should report a nonzero exit status. Restore the opposite sign before you continue.”
+
+[Follow the written steps](../../../start/computer-to-c/two-cameras/04-check-again.md) · [Previous episode](447-date-edge.md) · [Next episode](449-whose-camera.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Is four minutes still the right correction?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Is four minutes still the right correction?
 
 **Episode 448** · Target 2:08 · Umicom office
@@ -94,3 +137,5 @@ Load [shoot-check-again-result.png](../../../assets/illustrations/office-video/s
 **Islam.** Good. I’ve still got both of them.
 
 [Work through the example](../../../start/computer-to-c/two-cameras/04-check-again.md) · [Previous episode](447-date-edge.md) · [Next episode](449-whose-camera.md) · [Opening series](index.md)
+
+-->

@@ -38,6 +38,32 @@ Read the code before running it. Each lesson changes one part of the calculation
 
 [Review and practise](check-changes.md) · [Learning C](../../lessons/learning-c/index.md)
 
+## Building a C program in several files
+
+Once you can read the scores back, use one function to calculate the mean in two programs. Begin with the header. Each step uses the files you saved in the previous one.
+
+1. [What does main need to know about mean?](09-mean-header.md) · [Episode 893](../../videos/scripts/meet-umicom/893-mean-header.md)
+2. [What does gcc -c produce?](10-mean-objects.md) · [Episode 894](../../videos/scripts/meet-umicom/894-mean-objects.md)
+3. [Why does the linker still need mean?](11-mean-link.md) · [Episode 895](../../videos/scripts/meet-umicom/895-mean-link.md)
+4. [Can the file reader use the same calculation?](12-mean-reader.md) · [Episode 896](../../videos/scripts/meet-umicom/896-mean-reader.md)
+5. [How does Make build two programs?](13-mean-make.md) · [Episode 897](../../videos/scripts/meet-umicom/897-mean-make.md)
+6. [Which files need to be rebuilt?](14-mean-rebuild.md) · [Episode 898](../../videos/scripts/meet-umicom/898-mean-rebuild.md)
+7. [How does CMake describe a library?](15-mean-cmake.md) · [Episode 899](../../videos/scripts/meet-umicom/899-mean-cmake.md)
+8. [When does a program need its shared library?](16-mean-shared.md) · [Episode 900](../../videos/scripts/meet-umicom/900-mean-shared.md)
+
+## Defined data types, typedef, enums and structures
+
+What did we lose when we printed the average to two decimal places? Keep the sum and the count together, compare two fractions and return the result of a calculation to another function. Each program uses the same three scores.
+
+1. [Where does the type name size_t come from?](17-score-types.md) · [Episode 901](../../videos/scripts/meet-umicom/901-score-types.md)
+2. [What does typedef give us?](18-score-alias.md) · [Episode 902](../../videos/scripts/meet-umicom/902-score-alias.md)
+3. [How does an enum name an array position?](19-score-index.md) · [Episode 903](../../videos/scripts/meet-umicom/903-score-index.md)
+4. [What should happen when the count is zero?](20-mean-status.md) · [Episode 904](../../videos/scripts/meet-umicom/904-mean-status.md)
+5. [How can we keep the fraction 178/3?](21-fraction.md) · [Episode 905](../../videos/scripts/meet-umicom/905-fraction.md)
+6. [How do we set structure members by name?](22-initialise-members.md) · [Episode 906](../../videos/scripts/meet-umicom/906-initialise-members.md)
+7. [Does changing a copy change the original?](23-copy-fraction.md) · [Episode 907](../../videos/scripts/meet-umicom/907-copy-fraction.md)
+8. [Can a function return a status and a mean?](24-return-mean.md) · [Episode 908](../../videos/scripts/meet-umicom/908-return-mean.md)
+
 <!-- The original description is retained with the earlier lesson below.
 
 Identify a receipt by number, check the old details and save an approved correction separately.

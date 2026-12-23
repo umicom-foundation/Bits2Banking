@@ -37,21 +37,25 @@ MIT
     int ok = 1;
 ~~~
 
-**Sammy** “If creation fails, keep the old file and try a fresh folder.”
+**Sara** “Does that message tell us the file already exists?”
+
+**Sammy** “It tells us the open failed. In this particular second run we can see the existing file. In another folder, check that the location exists and allows file creation too.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace the second run through the first condition.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the working folder and the terminal together. Keep the first file intact. Use a fresh folder whenever the exercise calls for a new file.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “No write uses the null pointer.”
 
-**Sammy** “Here’s a question for the next step. How many rows should appear?”
+*Next question on @image1 · How many rows should appear?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/03-reopen-slip.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-save-c/03-reopen-slip.md) on screen.*
+
+[Work through the example](../../../start/visitor-save-c/03-reopen-slip.md) · [Previous episode](678-new-slip.md) · [Next episode](680-save-pair.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Does opening the file prove we saved the right 
 
 [Work through the example](../../../start/visitor-save-c/03-reopen-slip.md) · [Previous episode](678-new-slip.md) · [Next episode](680-save-pair.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If creation fails, keep the old file and try a fresh folder.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-save-c/03-reopen-slip.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How many rows should appear?”
 -->

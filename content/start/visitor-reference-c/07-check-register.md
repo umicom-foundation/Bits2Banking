@@ -29,11 +29,15 @@ If both tests fail the scores are equal. The saved indices then determine the or
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/rank_scores/step-7.svg)
 
+**Will equal scores automatically stay in their original order?**
+
+The library doesn’t promise that. When the scores are equal, compare the saved indices. Each comparison gives zero or one, so the difference supplies an explicit order for the tie.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `return (a->index > b->index) - (a->index < b->index);` in `rank_scores.c`.
-3. Predict the result of this experiment. Change 73 to 72. Evaluate the final subtraction for indices 0 and 1.
+3. Change 73 to 72. Evaluate the final subtraction for indices 0 and 1.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -128,4 +132,8 @@ In the trial called `broken`, use `'9'` in place of `'X'`. The new value `R-9042
 
 [Previous](06-repeated-ref.md) · [Next](08-ask-reference.md) · [Course contents](index.md) · [Office conversation 723](../../videos/scripts/meet-umicom/723-check-register.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change 73 to 72. Evaluate the final subtraction for indices 0 and 1.
 -->

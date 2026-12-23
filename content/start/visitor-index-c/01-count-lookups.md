@@ -29,11 +29,15 @@ Discarding half relies on knowing which side contains larger values.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/search_interval/step-1.svg)
 
+**Why can’t I do this with the unsorted list?**
+
+A single comparison lets us discard several positions only because we know the order. If a smaller number could be anywhere, crossing out one side could lose the key.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int a[] = {1, 5, 10, 20, 50, 100, 500};` in `search_interval.c`.
-3. Predict the result of this experiment. Check each adjacent pair.
+3. Check each adjacent pair.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -132,4 +136,8 @@ Swap Adam and Sara in the initial list. Run the four questions again. Which answ
 
 [Previous](00-practice.md) · [Next](02-check-order.md) · [Course contents](index.md) · [Office conversation 637](../../videos/scripts/meet-umicom/637-count-lookups.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Check each adjacent pair.
 -->

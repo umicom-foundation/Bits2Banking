@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “Open the window with the value at 72. Click the plus control once, then the minus control once. Look below the control after each click.”
+**Islam** “Does the label keep a pointer into this local array?”
+
+**Sammy** “The label setter copies the text. Once the callback finishes, the local array is no longer available, but the label has its own text to display.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Select 100. Try to increase it once more. Check the label after the pointer leaves the control.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the number control and the result label visible together. Point to the signal connection before changing the control.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The display stays at 100. The upper limit prevents an additional increment.”
 
-**Sammy** “Here’s a question for the next step. How can I check both boundaries?”
+*Next question on @image1 · How can I check both boundaries?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/07-save-group.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-review-c/07-save-group.md) on screen.*
+
+[Work through the example](../../../start/visitor-review-c/07-save-group.md) · [Previous episode](690-reset-group.md) · [Next episode](692-check-group.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “When does the proposal become a saved file?”
 
 [Work through the example](../../../start/visitor-review-c/07-save-group.md) · [Previous episode](690-reset-group.md) · [Next episode](692-check-group.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Open the window with the value at 72. Click the plus control once, then the minus control once. Look below the control after each click.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-review-c/07-save-group.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How can I check both boundaries?”
 -->

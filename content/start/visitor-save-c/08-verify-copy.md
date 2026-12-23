@@ -29,11 +29,15 @@ The final two expressions use the same condition.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/write_table/step-8.svg)
 
+**Why does a true value give the system a zero?**
+
+The variable records whether the work succeeded. The return expression translates that answer into the program’s exit convention. Read the message first, then check the status before starting another command.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `return ok ? 0 : 1;` in `write_table.c`.
-3. Predict the result of this experiment. Compare the message and exit code for a fresh file.
+3. Compare the message and exit code for a fresh file.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -152,4 +156,8 @@ Which action might create a file? Only Save. Moving through the quantities shoul
 
 [Start with two choices in a window](../visitor-review-c/01-copy-step.md).
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Compare the message and exit code for a fresh file.
 -->

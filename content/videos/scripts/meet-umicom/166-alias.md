@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/166-alias.md
 
 PURPOSE:
-Stage the office conversation “Why did both captions change?”
+Show how to follow a pointer to a score with point-to-result.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did the original change as well?
+
+**Episode 166** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count the objects
+
+*Adam and Sammy look at `point-to-result.c` on the office monitor.*
+
+**Adam** “Hey Sammy, I've just tried your example. I changed one score, and now the last two lines both say 33. How have I managed to change it twice?”
+
+**Sammy** “Show me the line you changed. Ah, you've put an ampersand in front of current. Let's follow that line together. Where do you think the second score is being kept?”
+
+## 0:25–1:15 · Follow the address
+
+*Show [Follow the address](../../../assets/illustrations/c-workshop/score-series/edit-02-trace.svg) on @image1. Trace the arrow from the pointer to the current record.*
+
+**Adam** “I thought it was in alias. You've got before, current and alias on the screen. I was expecting three scores.”
+
+**Sammy** “We've got three names. Let's count the actual records. Here's the copy called before. Here's the original called current. And what's at the other end of this arrow?”
+
+**Adam** “Current again. So when I follow the arrow and change the score, I'm actually changing the original. What happens to before?”
+
+## 1:15–2:20 · Read through both names
+
+*Show [Read through both names](../../../assets/illustrations/c-workshop/score-series/edit-02-result.svg) on @image1. Compare the last two lines with the copy.*
+
+**Sammy** “Let's find out. Read the first line. That's the separate copy we made before the assignment. Now compare the next two. One uses the name current. The other follows the pointer.”
+
+**Adam** “Both show 33. And before still says 72. If I point the arrow at before instead, will that be the one that changes?”
+
+**Sammy** “Yes. Change just that address and try it. Leave the final check alone for a moment. When it reports a difference, see if you can explain exactly which value it was expecting.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/02-alias.md) · [Previous episode](165-preview.md) · [Next episode](167-shorter.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did both captions change?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did both captions change?
 
 **Episode 166** · Target 2:48 · Umicom office
@@ -106,3 +149,5 @@ Load [caption-alias-result.png](../../../assets/illustrations/office-video/capti
 **Sammy.** Give that a go. And when you’ve done it, try a shorter name. See what happens to all the letters you didn’t touch.
 
 [Work through the example](../../../start/computer-to-c/editing/02-alias.md) · [Previous episode](165-preview.md) · [Next episode](167-shorter.md) · [Opening series](index.md)
+
+-->

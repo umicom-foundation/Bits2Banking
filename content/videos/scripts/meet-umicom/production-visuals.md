@@ -334,615 +334,905 @@ Use the first image to ask the question. Load the second into the same screen sl
 | [125. Does a space after the last digit matter?](125-caption-edges.md) | [0:25 · Use brackets to see the space](../../../assets/illustrations/c-workshop/score-series/record-05-trace.svg) | [1:15 · Compare the boundaries](../../../assets/illustrations/c-workshop/score-series/record-05-result.svg) |
 | [126. Can a rejected score change the saved position?](126-half-a-record.md) | [0:25 · Check before assignment](../../../assets/illustrations/c-workshop/score-series/record-06-trace.svg) | [1:15 · Check both outcomes](../../../assets/illustrations/c-workshop/score-series/record-06-result.svg) |
 
-## Read complete lines from a file
+## Read one complete line
 
 | Script | First screen | Second screen |
 | --- | --- | --- |
-| [127. Why is there a blank line after every picture?](127-first-line-back.md) | [0:26 · Count the moves](../../../assets/illustrations/office-video/row-double.png) | [1:10 · Give one function the job](../../../assets/illustrations/office-video/row-single.png) |
-| [128. How did one long line become two pictures?](128-extra-picture.md) | [0:27 · Six places](../../../assets/illustrations/office-video/row-frags.png) | [1:13 · Read again](../../../assets/illustrations/office-video/row-chunks.png) |
-| [129. Have we lost the last picture?](129-no-final-enter.md) | [0:27 · The last letter](../../../assets/illustrations/office-video/row-tail.png) | [1:11 · What is waiting?](../../../assets/illustrations/office-video/row-empty.png) |
-| [130. Why did the caption stop halfway across the screen?](130-hidden-zero.md) | [0:27 · Find column seven](../../../assets/illustrations/office-video/row-hidden.png) | [1:11 · Measure the same input twice](../../../assets/illustrations/office-video/row-counted.png) |
-| [131. Why is there an extra byte at the end of this line?](131-two-line-endings.md) | [0:27 · The invisible ending](../../../assets/illustrations/office-video/row-breaks.png) | [1:12 · The order matters](../../../assets/illustrations/office-video/row-bare.png) |
-| [132. Can we recover after a line is too long?](132-next-good-row.md) | [0:28 · A full buffer](../../../assets/illustrations/office-video/row-limit.png) | [1:13 · Find the next boundary](../../../assets/illustrations/office-video/row-recover.png) |
-| [133. Which line should I correct?](133-which-line.md) | [0:27 · Two different numbers](../../../assets/illustrations/office-video/inspect-marks.png) | [1:12 · Read past the problem](../../../assets/illustrations/office-video/inspect-terminal.png) |
-| [134. Why did all the pictures get the last caption?](134-hold-one-row.md) | [0:27 · The same piece of paper](../../../assets/illustrations/office-video/store-reuse.png) | [1:13 · Put the words on the notes](../../../assets/illustrations/office-video/store-copy.png) |
-| [135. What if two pictures have the same ID?](135-number-twice.md) | [0:28 · A valid line can still clash](../../../assets/illustrations/office-video/identity-two.png) | [1:12 · Remember where you found it](../../../assets/illustrations/office-video/identity-report.png) |
-| [136. Does a rejected picture take up a place?](136-last-empty-slot.md) | [0:26 · Two counters](../../../assets/illustrations/office-video/shelf-free.png) | [1:12 · Look before writing](../../../assets/illustrations/office-video/shelf-limit.png) |
-| [137. Should we replace the old sheet when one row fails?](137-replace-the-sheet.md) | [0:26 · Keep the old pair visible](../../../assets/illustrations/office-video/stage-candidate.png) | [1:11 · One decision for both](../../../assets/illustrations/office-video/stage-retain.png) |
-| [138. How do we check a whole file before accepting it?](138-check-a-file.md) | [0:27 · When is a file ready?](../../../assets/illustrations/office-video/load-decision.png) | [1:14 · Which picture survives?](../../../assets/illustrations/office-video/load-close.png) |
-| [139. How do we check both sides of a limit?](139-exactly-enough.md) | [0:26 · Choose a pair of cases](../../../assets/illustrations/office-video/test-near.png) | [1:11 · What stayed on screen?](../../../assets/illustrations/office-video/test-keep.png) |
-| [140. Can we check a broken file without damaging our own?](140-test-the-reader.md) | [0:28 · Write the exact bytes](../../../assets/illustrations/office-video/test-octets.png) | [1:13 · Six lines, seven reads](../../../assets/illustrations/office-video/test-read.png) |
-| [141. Did the picture change or did it move?](141-row-moved.md) | [0:27 · Compare the third rows](../../../assets/illustrations/office-video/compare-index.png) | [1:12 · Follow the ID](../../../assets/illustrations/office-video/compare-id.png) |
-| [142. Which title actually changed?](142-caption-changed.md) | [0:27 · Read the last character](../../../assets/illustrations/office-video/compare-title.png) | [1:11 · Read the comparison result](../../../assets/illustrations/office-video/compare-diff.png) |
-| [143. How many pictures arrived and how many went missing?](143-missing-and-new.md) | [0:27 · Start from yesterday](../../../assets/illustrations/office-video/compare-two.png) | [1:13 · Start from today](../../../assets/illustrations/office-video/compare-both.png) |
-| [144. Can we trust the differences between these two sheets?](144-review-two-files.md) | [0:28 · A reason to stop](../../../assets/illustrations/office-video/compare-gate.png) | [1:13 · The corrected edition](../../../assets/illustrations/office-video/compare-report.png) |
+| [127. Why is there a blank line after every score?](127-first-line-back.md) | [0:25 · One line in memory](../../../assets/illustrations/c-workshop/score-series/record-07-trace.svg) | [1:15 · Compare the same input](../../../assets/illustrations/c-workshop/score-series/record-07-result.svg) |
+| [128. Did the program read two records or one?](128-extra-picture.md) | [0:25 · Five places in the array](../../../assets/illustrations/c-workshop/score-series/record-08-trace.svg) | [1:15 · Two reads of one record](../../../assets/illustrations/c-workshop/score-series/record-08-result.svg) |
+| [129. Can a file end just after the last digit?](129-no-final-enter.md) | [0:25 · Read the last three bytes](../../../assets/illustrations/c-workshop/score-series/record-09-trace.svg) | [1:15 · Add the pending line](../../../assets/illustrations/c-workshop/score-series/record-09-result.svg) |
+| [130. Why did the string stop before the last digit?](130-hidden-zero.md) | [0:25 · Seven bytes in storage](../../../assets/illustrations/c-workshop/score-series/record-10-trace.svg) | [1:15 · Measure two different lengths](../../../assets/illustrations/c-workshop/score-series/record-10-result.svg) |
+| [131. Why does the same score sometimes use an extra byte?](131-two-line-endings.md) | [0:25 · Keep the five data bytes](../../../assets/illustrations/c-workshop/score-series/record-11-trace.svg) | [1:15 · Measure each suffix](../../../assets/illustrations/c-workshop/score-series/record-11-result.svg) |
+| [132. Can we still read the next score after a long line?](132-next-good-row.md) | [0:25 · Stop storing and keep reading](../../../assets/illustrations/c-workshop/score-series/record-12-trace.svg) | [1:15 · Recover the third row](../../../assets/illustrations/c-workshop/score-series/record-12-result.svg) |
 
-## Reading and writing CSV captions
+## Collect three valid scores
 
 | Script | First screen | Second screen |
 | --- | --- | --- |
-| [145. Why did the editor swap my columns?](145-caption-columns.md) | [0:27 · Two ways to arrange a table](../../../assets/illustrations/office-video/csv-order.png) | [1:13 · Read the heading exactly](../../../assets/illustrations/office-video/csv-heading.png) |
-| [146. Where did the empty caption go?](146-empty-column.md) | [0:28 · Draw the empty box](../../../assets/illustrations/office-video/csv-empty.png) | [1:13 · Two commas together](../../../assets/illustrations/office-video/csv-count.png) |
-| [147. Does this comma start another column?](147-title-comma.md) | [0:27 · Read the quoted title](../../../assets/illustrations/office-video/csv-quoted.png) | [1:12 · Give each comma a job](../../../assets/illustrations/office-video/csv-scan.png) |
-| [148. Why are there three quotation marks after the A?](148-two-quote-marks.md) | [0:27 · Separate the outer marks](../../../assets/illustrations/office-video/csv-door.png) | [1:12 · Look one place ahead](../../../assets/illustrations/office-video/csv-close.png) |
-| [149. Can we read the editor’s picture list?](149-read-export.md) | [0:27 · Get back to familiar text](../../../assets/illustrations/office-video/csv-field.png) | [1:13 · A file with a mistake](../../../assets/illustrations/office-video/csv-checked.png) |
-| [150. Did the caption survive the trip back?](150-caption-round-trip.md) | [0:28 · One picture goes out and comes back](../../../assets/illustrations/office-video/csv-out.png) | [1:13 · Try the longest one](../../../assets/illustrations/office-video/csv-back.png) |
+| [133. Is line two missing or was it rejected?](133-which-line.md) | [0:25 · Count every input line](../../../assets/illustrations/c-workshop/score-series/record-13-trace.svg) | [1:15 · Find the failing input](../../../assets/illustrations/c-workshop/score-series/record-13-result.svg) |
+| [134. Why did the first line seem to change?](134-hold-one-row.md) | [0:25 · One buffer and two records](../../../assets/illustrations/c-workshop/score-series/record-14-trace.svg) | [1:15 · Follow the pointer twice](../../../assets/illustrations/c-workshop/score-series/record-14-result.svg) |
+| [135. Can two records use the same position?](135-number-twice.md) | [0:25 · Which field has to be unique?](../../../assets/illustrations/c-workshop/score-series/record-15-trace.svg) | [1:15 · A match at index zero](../../../assets/illustrations/c-workshop/score-series/record-15-result.svg) |
+| [136. Does a rejected row use a place in the array?](136-last-empty-slot.md) | [0:25 · Trace the second attempt](../../../assets/illustrations/c-workshop/score-series/record-16-trace.svg) | [1:15 · Count successful writes](../../../assets/illustrations/c-workshop/score-series/record-16-result.svg) |
+| [137. What if only the last score fails?](137-replace-the-sheet.md) | [0:25 · Stop before the assignment](../../../assets/illustrations/c-workshop/score-series/record-17-trace.svg) | [1:15 · Check the first score afterwards](../../../assets/illustrations/c-workshop/score-series/record-17-result.svg) |
+| [138. When is it safe to divide the total by three?](138-check-a-file.md) | [0:25 · Trace the three accepted scores](../../../assets/illustrations/c-workshop/score-series/record-18-trace.svg) | [1:15 · Calculate after validation](../../../assets/illustrations/c-workshop/score-series/record-18-result.svg) |
 
-## Whole picture lists and cover checks
-
-| Script | First screen | Second screen |
-| --- | --- | --- |
-| [151. Would our reader notice a damaged caption?](151-damaged-caption.md) | [0:26 · Type the mistake yourself](../../../assets/illustrations/office-video/reject-fields.png) | [1:12 · Start from a known picture](../../../assets/illustrations/office-video/reject-proof.png) |
-| [152. Why did every line pass but the whole list fail?](152-file-or-row.md) | [0:28 · Read the lines aloud](../../../assets/illustrations/office-video/csv-repeat.png) | [1:12 · Hold the new list separately](../../../assets/illustrations/office-video/csv-import.png) |
-| [153. Can two different files describe the same photographs?](153-different-files.md) | [0:27 · Read the sign](../../../assets/illustrations/office-video/content-files.png) | [1:12 · Compare the pictures](../../../assets/illustrations/office-video/content-match.png) |
-| [154. Why is the wrong picture on the cover?](154-cover-moved.md) | [0:27 · Find the first picture](../../../assets/illustrations/office-video/cover-files.png) | [1:12 · Give the designer a position](../../../assets/illustrations/office-video/cover-compare.png) |
-| [155. How can we check the writer without trusting the reader?](155-check-the-writer.md) | [0:28 · Count before writing](../../../assets/illustrations/office-video/golden-line.png) | [1:14 · Ask for one more byte](../../../assets/illustrations/office-video/golden-count.png) |
-| [156. Is the whole picture list ready to print?](156-proof-before-printing.md) | [0:28 · Write the heading once](../../../assets/illustrations/office-video/proof-path.png) | [1:14 · Check the result before printing](../../../assets/illustrations/office-video/proof-sheet.png) |
-
-## Finding a catalogue entry
+## Test the limits
 
 | Script | First screen | Second screen |
 | --- | --- | --- |
-| [157. Why did my title arrive in two pieces?](157-two-words.md) | [0:26 · Show what arrived](../../../assets/illustrations/office-video/args-split.png) | [1:12 · Keep the space](../../../assets/illustrations/office-video/args-one.png) |
-| [158. Did the reader ask for picture 8 or picture 8x?](158-typed-number.md) | [0:28 · Read the whole request](../../../assets/illustrations/office-video/typed-input.png) | [1:13 · Make a number from three characters](../../../assets/illustrations/office-video/typed-test.png) |
-| [159. What if I only remember one word of the title?](159-title-fragment.md) | [0:27 · Where does the word begin?](../../../assets/illustrations/office-video/title-whole.png) | [1:13 · Ask both questions](../../../assets/illustrations/office-video/title-part.png) |
-| [160. Does a capital D make a difference?](160-capital-door.md) | [0:28 · Find both photographs](../../../assets/illustrations/office-video/search-case.png) | [1:13 · Compare one pair at a time](../../../assets/illustrations/office-video/search-walk.png) |
-| [161. Can I search the picture list from my terminal?](161-search-the-file.md) | [0:27 · Tell the program what to look for](../../../assets/illustrations/office-video/query-help.png) | [1:12 · Keep the results in order](../../../assets/illustrations/office-video/query-result.png) |
-| [162. Did the search fail or did it find nothing?](162-nothing-found.md) | [0:27 · Four possible outcomes](../../../assets/illustrations/office-video/query-states.png) | [1:13 · Read the code straight away](../../../assets/illustrations/office-video/query-exit.png) |
+| [139. How can we tell if a boundary check is wrong?](139-exactly-enough.md) | [0:25 · Choose the boundary cases](../../../assets/illustrations/c-workshop/score-series/record-19-trace.svg) | [1:15 · Change one expectation](../../../assets/illustrations/c-workshop/score-series/record-19-result.svg) |
+| [140. How can we test a zero byte without editing the score file?](140-test-the-reader.md) | [0:25 · Two rows in the temporary stream](../../../assets/illustrations/c-workshop/score-series/record-20-trace.svg) | [1:15 · Check the next successful read](../../../assets/illustrations/c-workshop/score-series/record-20-result.svg) |
 
-## Keeping the right photograph selected
+## Compare two lists
 
 | Script | First screen | Second screen |
 | --- | --- | --- |
-| [163. What if two pictures have the same title?](163-two-matches.md) | [0:28 · One title, two numbers](../../../assets/illustrations/office-video/pick-pair.png) | [1:14 · Leave the choice open](../../../assets/illustrations/office-video/pick-title.png) |
-| [164. How do I keep the right picture selected?](164-remember-my-picture.md) | [0:28 · Look at the third position](../../../assets/illustrations/office-video/pick-shift.png) | [1:13 · What if it disappears?](../../../assets/illustrations/office-video/pick-gone.png) |
+| [141. Is the first row still position one?](141-row-moved.md) | [0:25 · Find position one](../../../assets/illustrations/c-workshop/score-series/record-21-trace.svg) | [1:15 · Read the matching element](../../../assets/illustrations/c-workshop/score-series/record-21-result.svg) |
+| [142. Did a score change or just move?](142-caption-changed.md) | [0:25 · Pair records by position](../../../assets/illustrations/c-workshop/score-series/record-22-trace.svg) | [1:15 · Report the changed value](../../../assets/illustrations/c-workshop/score-series/record-22-result.svg) |
+| [143. Can both lists have two rows and still have different entries?](143-missing-and-new.md) | [0:25 · Reverse the search](../../../assets/illustrations/c-workshop/score-series/record-23-trace.svg) | [1:15 · Check both directions](../../../assets/illustrations/c-workshop/score-series/record-23-result.svg) |
+| [144. Can one row move and change at the same time?](144-review-two-files.md) | [0:25 · Follow each position](../../../assets/illustrations/c-workshop/score-series/record-24-trace.svg) | [1:15 · Count moves independently](../../../assets/illustrations/c-workshop/score-series/record-24-result.svg) |
 
-## Proofs and corrections
+## Read two CSV fields
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [165 · Can I see the change before you make it?](165-preview.md) | [0:35 · Which letter should change?](../../../assets/illustrations/office-video/caption-preview-desk.png) | [1:35 · Two captions for one photograph](../../../assets/illustrations/office-video/caption-preview-result.png) |
-| [166 · Why did both captions change?](166-alias.md) | [0:37 · How many pictures are in memory?](../../../assets/illustrations/office-video/caption-alias-desk.png) | [1:26 · A write through the pointer](../../../assets/illustrations/office-video/caption-alias-result.png) |
-| [167 · Where did those extra letters come from?](167-shorter.md) | [0:33 · Four new letters over an old label](../../../assets/illustrations/office-video/caption-shorter-desk.png) | [1:39 · Stop after the k](../../../assets/illustrations/office-video/caption-shorter-result.png) |
-| [168 · Can a title look right and still be wrong?](168-fit.md) | [0:31 · The last place on the label](../../../assets/illustrations/office-video/caption-fit-desk.png) | [1:33 · Three requests for picture 12](../../../assets/illustrations/office-video/caption-fit-result.png) |
-| [169 · Why is the editor asking me to save again?](169-same.md) | [0:36 · Is there anything to save?](../../../assets/illustrations/office-video/caption-same-desk.png) | [1:36 · Two checks for equality](../../../assets/illustrations/office-video/caption-same-result.png) |
-| [170 · If I press Cancel, what has to go back?](170-decision.md) | [0:33 · The caption proof](../../../assets/illustrations/office-video/caption-decision-desk.png) | [1:19 · Two runs of the same program](../../../assets/illustrations/office-video/caption-decision-result.png) |
-| [171 · Did I just rename the wrong photograph?](171-moved-edit.md) | [0:30 · Follow ID 12 across the page](../../../assets/illustrations/office-video/caption-moved-edit-desk.png) | [1:17 · Only the first caption changes](../../../assets/illustrations/office-video/caption-moved-edit-result.png) |
-| [172 · Whose caption are we about to replace?](172-conflict.md) | [0:30 · Three captions for one picture](../../../assets/illustrations/office-video/caption-conflict-desk.png) | [1:11 · A new decision is needed](../../../assets/illustrations/office-video/caption-conflict-result.png) |
-| [173 · Can we take that change back?](173-undo.md) | [0:31 · Read the change in both directions](../../../assets/illustrations/office-video/caption-undo-desk.png) | [1:17 · Check before going back](../../../assets/illustrations/office-video/caption-undo-result.png) |
-| [174 · Why did Redo disappear?](174-history.md) | [0:28 · One step to remember](../../../assets/illustrations/office-video/caption-history-desk.png) | [1:11 · A different choice](../../../assets/illustrations/office-video/caption-history-result.png) |
-| [175 · Why did it take only the first word?](175-typing.md) | [0:31 · One line with two words](../../../assets/illustrations/office-video/caption-typing-desk.png) | [1:23 · Two occasions to stop](../../../assets/illustrations/office-video/caption-typing-result.png) |
-| [176 · Does a word beginning with a mean Apply?](176-confirm.md) | [0:35 · Wait for a complete answer](../../../assets/illustrations/office-video/caption-confirm-desk.png) | [1:22 · Two different endings](../../../assets/illustrations/office-video/caption-confirm-result.png) |
-| [177 · Can we edit the cover together?](177-desk.md) | [0:32 · Select the picture before typing](../../../assets/illustrations/office-video/caption-desk-desk.png) | [1:34 · What survives a second run?](../../../assets/illustrations/office-video/caption-desk-result.png) |
-| [178 · Why has the photographer sent a second list?](178-plan.md) | [0:36 · A shorter list arrives](../../../assets/illustrations/office-video/caption-plan-desk.png) | [1:34 · The photograph nobody mentioned](../../../assets/illustrations/office-video/caption-plan-result.png) |
-| [179 · What if the second picture is missing?](179-staging.md) | [0:33 · The first change succeeds in the draft](../../../assets/illustrations/office-video/caption-staging-desk.png) | [1:13 · There is no picture 99](../../../assets/illustrations/office-video/caption-staging-result.png) |
-| [180 · Do we really need three new labels?](180-difference.md) | [0:30 · A request can repeat the old caption](../../../assets/illustrations/office-video/caption-difference-desk.png) | [1:10 · A smaller print order](../../../assets/illustrations/office-video/caption-difference-result.png) |
-| [181 · Will a comma split my caption in two?](181-proof-copy.md) | [0:27 · Where is the second column?](../../../assets/illustrations/office-video/caption-proof-copy-desk.png) | [1:10 · Read the proof from the beginning](../../../assets/illustrations/office-video/caption-proof-copy-result.png) |
-| [182 · What happens if that file already exists?](182-new-copy.md) | [0:33 · Give the new list its own name](../../../assets/illustrations/office-video/caption-new-copy-desk.png) | [1:15 · A name already in use](../../../assets/illustrations/office-video/caption-new-copy-result.png) |
-| [183 · What if all the names are right but the cover is wrong?](183-read-back.md) | [0:33 · Three correct names, two possible covers](../../../assets/illustrations/office-video/caption-read-back-desk.png) | [1:13 · Point to the first difference](../../../assets/illustrations/office-video/caption-read-back-result.png) |
-| [184 · Can we go from the correction slip to the finished file?](184-editor.md) | [0:28 · Two changes to review](../../../assets/illustrations/office-video/caption-editor-desk.png) | [1:11 · Which message means the job is finished?](../../../assets/illustrations/office-video/caption-editor-result.png) |
+| [145. If both columns contain numbers, which one is the score?](145-caption-columns.md) | [0:25 · Two interpretations of one row](../../../assets/illustrations/c-workshop/score-series/record-29-trace.svg) | [1:15 · Compare the whole header](../../../assets/illustrations/c-workshop/score-series/record-29-result.svg) |
+| [146. Does a comma at the end mean the score is zero?](146-empty-column.md) | [0:25 · Count characters in each field](../../../assets/illustrations/c-workshop/score-series/record-30-trace.svg) | [1:15 · Keep the empty field](../../../assets/illustrations/c-workshop/score-series/record-30-result.svg) |
+| [147. Why are there two commas but only two fields?](147-title-comma.md) | [0:25 · Trace the two commas](../../../assets/illustrations/c-workshop/score-series/record-31-trace.svg) | [1:15 · Read the two decisions](../../../assets/illustrations/c-workshop/score-series/record-31-result.svg) |
+| [148. Why are the quotation marks doubled?](148-two-quote-marks.md) | [0:25 · Read the stored CSV characters](../../../assets/illustrations/c-workshop/score-series/record-32-trace.svg) | [1:15 · Print the decoded field](../../../assets/illustrations/c-workshop/score-series/record-32-result.svg) |
+| [149. If a field is quoted, does that make it a valid score?](149-read-export.md) | [0:25 · Two separate checks](../../../assets/illustrations/c-workshop/score-series/record-33-trace.svg) | [1:15 · Only valid records are displayed](../../../assets/illustrations/c-workshop/score-series/record-33-result.svg) |
+| [150. Can the spelling change while the number stays the same?](150-caption-round-trip.md) | [0:25 · Follow the two integer values](../../../assets/illustrations/c-workshop/score-series/record-34-trace.svg) | [1:15 · Check the round trip](../../../assets/illustrations/c-workshop/score-series/record-34-result.svg) |
 
-## Two editors, one catalogue
+## Check a complete CSV file
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [185 · Who changed the name of the door?](185-three-copies.md) | [0:36 · Two labels arrive](../../../assets/illustrations/office-video/caption-three-copies-desk.png) | [1:18 · Bring back the original](../../../assets/illustrations/office-video/caption-three-copies-result.png) |
-| [186 · What if we both made the same correction?](186-agreement.md) | [0:32 · Two separate corrections](../../../assets/illustrations/office-video/caption-agreement-desk.png) | [1:14 · Is the request already satisfied?](../../../assets/illustrations/office-video/caption-agreement-result.png) |
-| [187 · Did I ask you to put the old title back?](187-old-note.md) | [0:36 · Read the dates on the papers](../../../assets/illustrations/office-video/caption-old-note-desk.png) | [1:38 · An unchanged note](../../../assets/illustrations/office-video/caption-old-note-result.png) |
-| [188 · Why can’t you find my photograph?](188-missing-id.md) | [0:33 · Which list contained the picture?](../../../assets/illustrations/office-video/caption-missing-id-desk.png) | [1:24 · Two useful replies](../../../assets/illustrations/office-video/caption-missing-id-result.png) |
-| [189 · Can I see which changes need my attention?](189-verdict.md) | [0:37 · Three requests, four photographs](../../../assets/illustrations/office-video/caption-verdict-desk.png) | [1:20 · Read every reply](../../../assets/illustrations/office-video/caption-verdict-result.png) |
-| [190 · Where did the picture of the lift go?](190-combine.md) | [0:34 · Which sheet should we keep?](../../../assets/illustrations/office-video/caption-combine-desk.png) | [1:18 · A single caption needs work](../../../assets/illustrations/office-video/caption-combine-result.png) |
-| [191 · Who gets to choose the final wording?](191-resolution.md) | [0:35 · One decision for picture 12](../../../assets/illustrations/office-video/caption-resolution-desk.png) | [1:30 · What happens to the other notes?](../../../assets/illustrations/office-video/caption-resolution-result.png) |
-| [192 · How do we know we haven’t missed a case?](192-review-cases.md) | [0:29 · Six questions on paper](../../../assets/illustrations/office-video/caption-review-cases-desk.png) | [1:22 · Give the checker one wrong answer](../../../assets/illustrations/office-video/caption-review-cases-result.png) |
-| [193 · Which four pictures are we sending to the printer?](193-final-proof.md) | [0:40 · Check the whole order](../../../assets/illustrations/office-video/caption-final-proof-desk.png) | [1:20 · A second proof is enough](../../../assets/illustrations/office-video/caption-final-proof-result.png) |
+| [151. Could a reader reject every row and still pass our test?](151-damaged-caption.md) | [0:25 · Test rejection and acceptance](../../../assets/illustrations/c-workshop/score-series/record-35-trace.svg) | [1:15 · Check the test itself](../../../assets/illustrations/c-workshop/score-series/record-35-result.svg) |
+| [152. Why did three valid rows fail as a group?](152-file-or-row.md) | [0:25 · Compare the position columns](../../../assets/illustrations/c-workshop/score-series/record-36-trace.svg) | [1:15 · Read the complete result](../../../assets/illustrations/c-workshop/score-series/record-36-result.svg) |
+| [153. Can the rows move and still describe the same values?](153-different-files.md) | [0:25 · Compare the values by key](../../../assets/illustrations/c-workshop/score-series/record-37-trace.svg) | [1:15 · Change only the second input](../../../assets/illustrations/c-workshop/score-series/record-37-result.svg) |
+| [154. Which row moved first?](154-cover-moved.md) | [0:25 · Compare row one with row one](../../../assets/illustrations/c-workshop/score-series/record-38-trace.svg) | [1:15 · Report the first mismatch](../../../assets/illustrations/c-workshop/score-series/record-38-result.svg) |
+| [155. What if the reader and writer make the same mistake?](155-check-the-writer.md) | [0:25 · Count the line endings](../../../assets/illustrations/c-workshop/score-series/record-39-trace.svg) | [1:15 · Keep the length and change a digit](../../../assets/illustrations/c-workshop/score-series/record-39-result.svg) |
+| [156. How do we know the new CSV file can be read back?](156-proof-before-printing.md) | [0:25 · Read the new file after closing](../../../assets/illustrations/c-workshop/score-series/record-40-trace.svg) | [1:15 · Verify before reporting success](../../../assets/illustrations/c-workshop/score-series/record-40-result.svg) |
 
-## A visitor guide for reception
+## Search from the terminal
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [194 · Which photograph is on page four?](194-page-number.md) | [0:39 · A second booklet for reception](../../../assets/illustrations/office-video/caption-page-number-desk.png) | [1:25 · How far from the first picture?](../../../assets/illustrations/office-video/caption-page-number-result.png) |
-| [195 · Is swapping two pictures the same as moving a page?](195-swap-pages.md) | [0:31 · Both covers say Lift](../../../assets/illustrations/office-video/caption-swap-pages-desk.png) | [1:22 · Keep one picture aside](../../../assets/illustrations/office-video/caption-swap-pages-result.png) |
-| [196 · Which picture do we move first?](196-move-cover.md) | [0:30 · Start beside the free place](../../../assets/illustrations/office-video/caption-move-cover-desk.png) | [1:25 · Check all four positions](../../../assets/illustrations/office-video/caption-move-cover-result.png) |
-| [197 · Can we move three pictures together?](197-move-back.md) | [0:37 · The two ranges overlap](../../../assets/illustrations/office-video/caption-move-back-desk.png) | [1:32 · How much do we move?](../../../assets/illustrations/office-video/caption-move-back-result.png) |
-| [198 · Can you put the lift on page two?](198-place-photo.md) | [0:35 · Only two neighbours move](../../../assets/illustrations/office-video/caption-place-photo-desk.png) | [1:26 · Translate the request](../../../assets/illustrations/office-video/caption-place-photo-result.png) |
-| [199 · Would moving it back prove we got it right?](199-page-cases.md) | [0:37 · Put Lift in the empty frame](../../../assets/illustrations/office-video/caption-page-cases-desk.png) | [1:32 · Sixteen requests](../../../assets/illustrations/office-video/caption-page-cases-result.png) |
-| [200 · Which copy did the printer open?](200-visitor-proof.md) | [0:36 · Check the name above the list](../../../assets/illustrations/office-video/caption-visitor-proof-desk.png) | [1:22 · Open the saved copy again](../../../assets/illustrations/office-video/caption-visitor-proof-result.png) |
+| [157. Why did the terminal give my program three arguments?](157-two-words.md) | [0:25 · Group the words](../../../assets/illustrations/c-workshop/score-series/record-41-trace.svg) | [1:15 · Remove the quotation marks](../../../assets/illustrations/c-workshop/score-series/record-41-result.svg) |
+| [158. Should the program accept 2x as position two?](158-typed-number.md) | [0:25 · Check the whole argument](../../../assets/illustrations/c-workshop/score-series/record-42-trace.svg) | [1:15 · Try the same first digit](../../../assets/illustrations/c-workshop/score-series/record-42-result.svg) |
+| [159. Which scores contain the digit 7?](159-title-fragment.md) | [0:25 · Find a sequence inside a string](../../../assets/illustrations/c-workshop/score-series/record-43-trace.svg) | [1:15 · Count records once](../../../assets/illustrations/c-workshop/score-series/record-43-result.svg) |
+| [160. Should Score and score find the same column?](160-capital-door.md) | [0:25 · Compare letters and length](../../../assets/illustrations/c-workshop/score-series/record-44-trace.svg) | [1:15 · Compare two rules](../../../assets/illustrations/c-workshop/score-series/record-44-result.svg) |
+| [161. Where is position one after the file is sorted?](161-search-the-file.md) | [0:25 · Search by the saved position](../../../assets/illustrations/c-workshop/score-series/record-45-trace.svg) | [1:15 · Read all three numbers](../../../assets/illustrations/c-workshop/score-series/record-45-result.svg) |
+| [162. Did the program look at all three scores?](162-nothing-found.md) | [0:25 · Choose the right answer](../../../assets/illustrations/c-workshop/score-series/record-46-trace.svg) | [1:15 · Read the message and the status](../../../assets/illustrations/c-workshop/score-series/record-46-result.svg) |
 
-## Adding photographs to a full guide
+## Keep the selected entry
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [201 · Where do I put the fifth photograph?](201-four-places.md) | [0:33 · One new photograph](../../../assets/illustrations/office-video/album-four-places-desk.png) | [1:13 · Count and capacity](../../../assets/illustrations/office-video/album-four-places-result.png) |
-| [202 · Why did you write three when this is page four?](202-last-place.md) | [0:28 · The first unused place](../../../assets/illustrations/office-video/album-last-place-desk.png) | [1:21 · Store first, then count](../../../assets/illustrations/office-video/album-last-place-result.png) |
-| [203 · Why does it say the sheet is full when I’ve sent the same picture twice?](203-same-number.md) | [0:40 · Read the ID before the count](../../../assets/illustrations/office-video/album-same-number-desk.png) | [1:25 · Three replies from a full sheet](../../../assets/illustrations/office-video/album-same-number-result.png) |
-| [204 · What happens when I leave the title blank?](204-accept-photo.md) | [0:29 · A title is missing](../../../assets/illustrations/office-video/album-accept-photo-desk.png) | [1:15 · The complete line](../../../assets/illustrations/office-video/album-accept-photo-result.png) |
-| [205 · Can we keep the photograph without changing the sheet?](205-loose-print.md) | [0:32 · What have we accepted?](../../../assets/illustrations/office-video/album-loose-print-desk.png) | [1:19 · A second photograph arrives](../../../assets/illustrations/office-video/album-loose-print-result.png) |
-| [206 · If we need five places, why don’t we make five?](206-larger-proof.md) | [0:32 · Leave the first sheet intact](../../../assets/illustrations/office-video/album-larger-proof-desk.png) | [1:13 · The fifth record fits](../../../assets/illustrations/office-video/album-larger-proof-result.png) |
-| [207 · What if we don’t know the size until the file arrives?](207-request-space.md) | [0:32 · One extra photograph](../../../assets/illustrations/office-video/album-request-space-desk.png) | [1:16 · What did malloc return?](../../../assets/illustrations/office-video/album-request-space-result.png) |
-| [208 · Does sizeof know how many pictures I asked for?](208-measure-room.md) | [0:32 · Three different questions](../../../assets/illustrations/office-video/album-measure-room-desk.png) | [1:19 · Check before multiplying](../../../assets/illustrations/office-video/album-measure-room-result.png) |
-| [209 · Can we keep the four pictures we’ve already copied?](209-resize-copy.md) | [0:29 · Which one can change size?](../../../assets/illustrations/office-video/album-resize-copy-desk.png) | [1:16 · Keep the answer separately](../../../assets/illustrations/office-video/album-resize-copy-result.png) |
-| [210 · Why ask for eight places when we only need five?](210-plan-space.md) | [0:30 · How often do we ask?](../../../assets/illustrations/office-video/album-plan-space-desk.png) | [1:24 · One request, three arrivals](../../../assets/illustrations/office-video/album-plan-space-result.png) |
-| [211 · Where are the eight photographs?](211-reserve-only.md) | [0:39 · An album starts empty](../../../assets/illustrations/office-video/album-reserve-only-desk.png) | [1:24 · Before and after release](../../../assets/illustrations/office-video/album-reserve-only-result.png) |
-| [212 · Can we finally put the ramp in the guide?](212-add-fifth.md) | [0:31 · The fifth call](../../../assets/illustrations/office-video/album-add-fifth-desk.png) | [1:17 · The ramp joins the guide](../../../assets/illustrations/office-video/album-add-fifth-result.png) |
-| [213 · How do we put the ramp just before the lift?](213-insert-before.md) | [0:33 · Leave the first three alone](../../../assets/illustrations/office-video/album-insert-before-desk.png) | [1:14 · How many records move?](../../../assets/illustrations/office-video/album-insert-before-result.png) |
-| [214 · Why can’t I keep pointing at the lift?](214-borrow-again.md) | [0:21 · A finger on index 3](../../../assets/illustrations/office-video/album-borrow-again-desk.png) | [1:20 · Search the current album](../../../assets/illustrations/office-video/album-borrow-again-result.png) |
-| [215 · Can we try a failed request on purpose?](215-refuse-space.md) | [0:29 · How many different IDs exist?](../../../assets/illustrations/office-video/album-refuse-space-desk.png) | [1:13 · Read the number with its label](../../../assets/illustrations/office-video/album-refuse-space-result.png) |
-| [216 · Is counting the pictures enough?](216-unchanged-book.md) | [0:29 · Same count, different caption](../../../assets/illustrations/office-video/album-unchanged-book-desk.png) | [1:19 · Three refusal checks](../../../assets/illustrations/office-video/album-unchanged-book-result.png) |
-| [217 · Can the person at reception add a photograph?](217-ask-photo.md) | [0:29 · A prompt for reception](../../../assets/illustrations/office-video/album-ask-photo-desk.png) | [1:03 · Start again with the original](../../../assets/illustrations/office-video/album-ask-photo-result.png) |
-| [218 · Why does the old reader stop at the lift?](218-read-five.md) | [0:36 · Count the heading once](../../../assets/illustrations/office-video/album-read-five-desk.png) | [1:11 · All five photographs](../../../assets/illustrations/office-video/album-read-five-result.png) |
-| [219 · If the last line is wrong, which file am I looking at?](219-keep-open.md) | [0:30 · Which number belongs to Lift?](../../../assets/illustrations/office-video/album-keep-open-desk.png) | [1:12 · Keep the open album](../../../assets/illustrations/office-video/album-keep-open-result.png) |
-| [220 · Does the comma in the title make another column?](220-save-six.md) | [0:37 · Which comma belongs to the title?](../../../assets/illustrations/office-video/album-save-six-desk.png) | [1:13 · Look in the new file](../../../assets/illustrations/office-video/album-save-six-result.png) |
-| [221 · These two files look different. Are the pictures the same?](221-proof-values.md) | [0:31 · A difference on paper](../../../assets/illustrations/office-video/album-proof-values-desk.png) | [1:22 · Compare what the reader found](../../../assets/illustrations/office-video/album-proof-values-result.png) |
-| [222 · Why did my change appear in both copies?](222-independent-draft.md) | [0:27 · What does an album hold?](../../../assets/illustrations/office-video/album-independent-draft-desk.png) | [1:19 · Two independent blocks](../../../assets/illustrations/office-video/album-independent-draft-result.png) |
-| [223 · Why is the help desk missing when only the second number was wrong?](223-two-arrivals.md) | [0:43 · Look across both files](../../../assets/illustrations/office-video/album-two-arrivals-desk.png) | [1:23 · Either both pages or neither](../../../assets/illustrations/office-video/album-two-arrivals-result.png) |
-| [224 · Can I send this copy to reception?](224-handover-guide.md) | [0:31 · What will the visitor read?](../../../assets/illustrations/office-video/album-handover-guide-desk.png) | [1:09 · The guide for reception](../../../assets/illustrations/office-video/album-handover-guide-result.png) |
+| [163. Which 72 did we find?](163-two-matches.md) | [0:25 · Keep both matching positions](../../../assets/illustrations/c-workshop/score-series/record-47-trace.svg) | [1:15 · Finish the entire search](../../../assets/illustrations/c-workshop/score-series/record-47-result.svg) |
+| [164. How can we find the same 72 after the rows move?](164-remember-my-picture.md) | [0:25 · Track position three](../../../assets/illustrations/c-workshop/score-series/record-48-trace.svg) | [1:15 · Find the saved position again](../../../assets/illustrations/c-workshop/score-series/record-48-result.svg) |
 
-## A shorter edition
+## Compare a structure with a pointer
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [225 · If the count changes, where does the last picture go?](225-shorter-list.md) | [0:25 · The original stays open](../../../assets/illustrations/office-video/album-shorter-list-desk.png) | [1:07 · Three pictures, four places](../../../assets/illustrations/office-video/album-shorter-list-result.png) |
-| [226 · Why did the lift disappear instead of the loading bay?](226-close-gap.md) | [0:27 · Keep the lift](../../../assets/illustrations/office-video/album-close-gap-desk.png) | [1:10 · Move towards the front](../../../assets/illustrations/office-video/album-close-gap-result.png) |
-| [227 · Which door did you mean?](227-select-picture.md) | [0:27 · Which entrance?](../../../assets/illustrations/office-video/album-select-picture-desk.png) | [1:02 · Move three records together](../../../assets/illustrations/office-video/album-select-picture-result.png) |
-| [228 · Why has the ramp gone at the back?](228-space-for-ramp.md) | [0:33 · A new back page](../../../assets/illustrations/office-video/album-space-for-ramp-desk.png) | [1:17 · Check the printed order](../../../assets/illustrations/office-video/album-space-for-ramp-result.png) |
-| [229 · How did you know where to put it back?](229-put-it-back.md) | [0:29 · Before you put it back](../../../assets/illustrations/office-video/album-put-it-back-desk.png) | [1:01 · Start at the free end](../../../assets/illustrations/office-video/album-put-it-back-result.png) |
-| [230 · Can a wrong guide have the right page count?](230-check-positions.md) | [0:30 · Predict the remaining IDs](../../../assets/illustrations/office-video/album-check-positions-desk.png) | [1:03 · When the count reaches zero](../../../assets/illustrations/office-video/album-check-positions-result.png) |
+| [165. Can I see the change before I accept it?](165-preview.md) | [0:25 · Copy both fields](../../../assets/illustrations/c-workshop/score-series/edit-01-trace.svg) | [1:15 · Read the two structures](../../../assets/illustrations/c-workshop/score-series/edit-01-result.svg) |
+| [166. Why did the original change as well?](166-alias.md) | [0:25 · Follow the address](../../../assets/illustrations/c-workshop/score-series/edit-02-trace.svg) | [1:15 · Read through both names](../../../assets/illustrations/c-workshop/score-series/edit-02-result.svg) |
 
-## An index for reception
+## Display the complete score
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [231 · Why do both captions start with L?](231-compare-captions.md) | [0:32 · File these under L](../../../assets/illustrations/office-video/album-compare-captions-desk.png) | [1:02 · What the result tells us](../../../assets/illustrations/office-video/album-compare-captions-result.png) |
-| [232 · How can the fourth page be first?](232-page-slips.md) | [0:32 · Make two slips](../../../assets/illustrations/office-video/album-page-slips-desk.png) | [1:02 · An index and a guide](../../../assets/illustrations/office-video/album-page-slips-result.png) |
-| [233 · Where do you put the next slip?](233-file-the-slips.md) | [0:31 · Find a place for Lift](../../../assets/illustrations/office-video/album-file-the-slips-desk.png) | [1:05 · Where was it filed?](../../../assets/illustrations/office-video/album-file-the-slips-result.png) |
-| [234 · Which lift did the visitor mean?](234-two-lifts.md) | [0:37 · Two photographs named Lift](../../../assets/illustrations/office-video/album-two-lifts-desk.png) | [1:10 · Use the printed page to break a tie](../../../assets/illustrations/office-video/album-two-lifts-result.png) |
-| [235 · Why is the index sending me to the wrong page?](235-refresh-slips.md) | [0:35 · A page that no longer exists](../../../assets/illustrations/office-video/album-refresh-slips-desk.png) | [1:00 · Make the slips again](../../../assets/illustrations/office-video/album-refresh-slips-result.png) |
-| [236 · What happens to the index when we add the ramp?](236-desk-index.md) | [0:32 · Five pictures need five slips](../../../assets/illustrations/office-video/album-desk-index-desk.png) | [1:03 · Follow the ramp entry](../../../assets/illustrations/office-video/album-desk-index-result.png) |
+| [167. How did two digits turn into 720?](167-shorter.md) | [0:25 · Locate the old digit](../../../assets/illustrations/c-workshop/score-series/edit-03-trace.svg) | [1:15 · Read up to the first zero byte](../../../assets/illustrations/c-workshop/score-series/edit-03-result.svg) |
+| [168. Could the text say 10 when the score is 100?](168-fit.md) | [0:25 · Three digits need four bytes](../../../assets/illustrations/c-workshop/score-series/edit-04-trace.svg) | [1:15 · Reject the shortened output](../../../assets/illustrations/c-workshop/score-series/edit-04-result.svg) |
 
-## Finding a repeated caption
+## Check a proposed change
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [237 · Why did you only send me one photograph?](237-every-lift.md) | [0:38 · Which pages mention Lift?](../../../assets/illustrations/office-video/album-every-lift-desk.png) | [1:13 · Two matches for one caption](../../../assets/illustrations/office-video/album-every-lift-result.png) |
-| [238 · How do I find repeats if I don’t know the title?](238-neighbouring-slips.md) | [0:32 · Read down each column](../../../assets/illustrations/office-video/album-neighbouring-slips-desk.png) | [1:13 · Slide the comparison down](../../../assets/illustrations/office-video/album-neighbouring-slips-result.png) |
-| [239 · Do three photographs give us two repeats or three?](239-caption-groups.md) | [0:32 · Count the pictures or the pairs?](../../../assets/illustrations/office-video/album-caption-groups-desk.png) | [1:15 · Mark the whole group](../../../assets/illustrations/office-video/album-caption-groups-result.png) |
-| [240 · Which photograph will the library give us?](240-one-answer.md) | [0:38 · What did the caller ask?](../../../assets/illustrations/office-video/album-one-answer-desk.png) | [1:24 · Either page can be returned](../../../assets/illustrations/office-video/album-one-answer-result.png) |
-| [241 · We found Lift. Why are you still looking?](241-left-edge.md) | [0:35 · Start in the middle](../../../assets/illustrations/office-video/album-left-edge-desk.png) | [1:10 · The first possible match](../../../assets/illustrations/office-video/album-left-edge-result.png) |
-| [242 · Where does the lift section finish?](242-both-edges.md) | [0:38 · Stop before West door](../../../assets/illustrations/office-video/album-both-edges-desk.png) | [1:17 · Give the caller both pages](../../../assets/illustrations/office-video/album-both-edges-result.png) |
-| [243 · What if both lists say two and one is wrong?](243-check-captions.md) | [0:35 · Two lines on each report](../../../assets/illustrations/office-video/album-check-captions-desk.png) | [1:14 · What does OK mean?](../../../assets/illustrations/office-video/album-check-captions-result.png) |
+| [169. Do two scores of 72 mean the records match?](169-same.md) | [0:25 · Keep one difference per check](../../../assets/illustrations/c-workshop/score-series/edit-05-trace.svg) | [1:15 · Read one answer per comparison](../../../assets/illustrations/c-workshop/score-series/edit-05-result.svg) |
+| [170. What does Cancel actually have to do?](170-decision.md) | [0:25 · Find the only write](../../../assets/illustrations/c-workshop/score-series/edit-06-trace.svg) | [1:15 · Separate a decision from program status](../../../assets/illustrations/c-workshop/score-series/edit-06-result.svg) |
+| [171. Which 72 will this assignment change?](171-moved-edit.md) | [0:25 · Locate the original position](../../../assets/illustrations/c-workshop/score-series/edit-07-trace.svg) | [1:15 · Compare both rows that held 72](../../../assets/illustrations/c-workshop/score-series/edit-07-result.svg) |
+| [172. What if the score changed during the review?](172-conflict.md) | [0:25 · Compare what was reviewed](../../../assets/illustrations/c-workshop/score-series/edit-08-trace.svg) | [1:15 · Keep the latest value](../../../assets/illustrations/c-workshop/score-series/edit-08-result.svg) |
 
-## A caption search at reception
+## Reverse one change
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [244 · How can two empty answers be different?](244-missing-position.md) | [0:34 · Mark the empty spaces](../../../assets/illustrations/office-video/desk-missing-position-desk.png) | [1:05 · Check the positions too](../../../assets/illustrations/office-video/desk-missing-position-result.png) |
-| [245 · What happens before the first photograph arrives?](245-empty-guide.md) | [0:31 · Before the first photograph](../../../assets/illustrations/office-video/desk-empty-guide-desk.png) | [1:02 · Read up to the round bracket](../../../assets/illustrations/office-video/desk-empty-guide-result.png) |
-| [246 · Why did my phone find only one lift?](246-capital-letter.md) | [0:36 · Look at the first letter](../../../assets/illustrations/office-video/desk-capital-letter-desk.png) | [1:16 · Two totals for the same request](../../../assets/illustrations/office-video/desk-capital-letter-result.png) |
-| [247 · Can I type LIFT in capitals?](247-same-key.md) | [0:38 · Apply the same rule twice](../../../assets/illustrations/office-video/desk-same-key-desk.png) | [1:08 · Which question can we use?](../../../assets/illustrations/office-video/desk-same-key-result.png) |
-| [248 · Why did you sort the same list twice?](248-sort-the-keys.md) | [0:35 · Are these keys in order?](../../../assets/illustrations/office-video/desk-sort-the-keys-desk.png) | [1:15 · Sort the copies](../../../assets/illustrations/office-video/desk-sort-the-keys-result.png) |
-| [249 · Can we read the original caption back?](249-desk-matches.md) | [0:36 · Read the original through its page number](../../../assets/illustrations/office-video/desk-desk-matches-desk.png) | [1:14 · Three whole titles match](../../../assets/illustrations/office-video/desk-desk-matches-result.png) |
-| [250 · How many captions need a second look?](250-desk-repeats.md) | [0:36 · Sort the headings into groups](../../../assets/illustrations/office-video/desk-desk-repeats-desk.png) | [1:14 · How many lines will she review?](../../../assets/illustrations/office-video/desk-desk-repeats-result.png) |
-| [251 · Should Lift lobby be on the list too?](251-desk-prefix.md) | [0:36 · Read just the beginning](../../../assets/illustrations/office-video/desk-desk-prefix-desk.png) | [1:12 · How much does the caller remember?](../../../assets/illustrations/office-video/desk-desk-prefix-result.png) |
-| [252 · What if Lift is the last word?](252-part-of-caption.md) | [0:38 · Count from the start of Bay lift](../../../assets/illustrations/office-video/desk-part-of-caption-desk.png) | [1:14 · Where did the letters begin?](../../../assets/illustrations/office-video/desk-part-of-caption-result.png) |
-| [253 · Do I really have to type those quotation marks?](253-read-caption.md) | [0:36 · When do you type the name?](../../../assets/illustrations/office-video/desk-read-caption-desk.png) | [1:11 · Read one line](../../../assets/illustrations/office-video/desk-read-caption-result.png) |
-| [254 · Why did the next search start halfway through my last question?](254-try-another.md) | [0:34 · Finish reading the line](../../../assets/illustrations/office-video/desk-try-another-desk.png) | [1:21 · A fresh request](../../../assets/illustrations/office-video/desk-try-another-result.png) |
-| [255 · Can I ask a second question without reopening the guide?](255-reception-search.md) | [0:33 · Keep the guide open](../../../assets/illustrations/office-video/desk-reception-search-desk.png) | [1:08 · One edition, three requests](../../../assets/illustrations/office-video/desk-reception-search-result.png) |
+| [173. Can we undo a change twice?](173-undo.md) | [0:25 · Save before assigning](../../../assets/illustrations/c-workshop/score-series/edit-09-trace.svg) | [1:15 · Check the second request](../../../assets/illustrations/c-workshop/score-series/edit-09-result.svg) |
+| [174. Why does a new edit change what I can redo?](174-history.md) | [0:25 · Follow the available direction](../../../assets/illustrations/c-workshop/score-series/edit-10-trace.svg) | [1:15 · Try Redo after another edit](../../../assets/illustrations/c-workshop/score-series/edit-10-result.svg) |
 
-## Comparing two print editions
+## Read a proposal and a decision
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [256 · Can the list change while the total stays the same?](256-count-editions.md) | [0:34 · Open both copies at page 4](../../../assets/illustrations/office-video/edition-count-editions-desk.png) | [1:09 · Same total, different pictures](../../../assets/illustrations/office-video/edition-count-editions-result.png) |
-| [257 · Did we lose picture seventeen?](257-follow-the-id.md) | [0:35 · Use the number on the print](../../../assets/illustrations/office-video/edition-follow-the-id-desk.png) | [1:11 · Where did the picture go?](../../../assets/illustrations/office-video/edition-follow-the-id-result.png) |
-| [258 · How do we compare two piles without moving the pages?](258-order-the-ids.md) | [0:41 · Keep the guide in page order](../../../assets/illustrations/office-video/edition-order-the-ids-desk.png) | [1:13 · Check both rows](../../../assets/illustrations/office-video/edition-order-the-ids-result.png) |
-| [259 · Which picture numbers stayed on the list?](259-compare-piles.md) | [0:38 · Which finger moves?](../../../assets/illustrations/office-video/edition-compare-piles-desk.png) | [1:12 · Who is still waiting?](../../../assets/illustrations/office-video/edition-compare-piles-result.png) |
-| [260 · Can we keep our place when a new guide arrives?](260-change-edition.md) | [0:41 · Save a value before the change](../../../assets/illustrations/office-video/edition-change-edition-desk.png) | [1:09 · Find picture 42 again](../../../assets/illustrations/office-video/edition-change-edition-result.png) |
-| [261 · What if the new file uses a number twice?](261-keep-working-guide.md) | [0:32 · Same caption or same number?](../../../assets/illustrations/office-video/edition-keep-working-guide-desk.png) | [1:07 · What does reception still have?](../../../assets/illustrations/office-video/edition-keep-working-guide-result.png) |
+| [175. Why did the input stop at the space?](175-typing.md) | [0:25 · Locate the separator](../../../assets/illustrations/c-workshop/score-series/edit-11-trace.svg) | [1:15 · Check a complete row](../../../assets/illustrations/c-workshop/score-series/edit-11-result.svg) |
+| [176. Would the letter A be enough to accept the change?](176-confirm.md) | [0:25 · Look beyond the first letter](../../../assets/illustrations/c-workshop/score-series/edit-12-trace.svg) | [1:15 · Try the shorter answer](../../../assets/illustrations/c-workshop/score-series/edit-12-result.svg) |
+| [177. Where did my change go when I ran the program again?](177-desk.md) | [0:25 · Follow the values](../../../assets/illustrations/c-workshop/score-series/edit-13-trace.svg) | [1:15 · Check the preview](../../../assets/illustrations/c-workshop/score-series/edit-13-result.svg) |
 
-## Checking a proof with the printer
+## Check the changes together
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [262 · How can the third picture be on line four?](262-read-the-refusal.md) | [0:36 · Count the heading too](../../../assets/illustrations/office-video/proof-read-the-refusal-desk.png) | [1:12 · What can we tell the editor?](../../../assets/illustrations/office-video/proof-read-the-refusal-result.png) |
-| [263 · How do I find the first eight without scrolling back?](263-remember-a-line.md) | [0:37 · Where did the ID first appear?](../../../assets/illustrations/office-video/proof-remember-a-line-desk.png) | [1:16 · Look before you write](../../../assets/illustrations/office-video/proof-remember-a-line-result.png) |
-| [264 · Will any unused number do?](264-check-the-labels.md) | [0:38 · Turn the photographs over](../../../assets/illustrations/office-video/proof-check-the-labels-desk.png) | [1:08 · Check the corrected proof](../../../assets/illustrations/office-video/proof-check-the-labels-result.png) |
-| [265 · Why has the right picture got the wrong page?](265-keep-id-and-page.md) | [0:33 · Keep both numbers together](../../../assets/illustrations/office-video/proof-keep-id-and-page-desk.png) | [1:13 · Read the page on the same line](../../../assets/illustrations/office-video/proof-keep-id-and-page-result.png) |
-| [266 · Can you tell me where each picture went?](266-pair-the-pages.md) | [0:39 · Give each ID one row](../../../assets/illustrations/office-video/proof-pair-the-pages-desk.png) | [1:13 · Lift in two editions](../../../assets/illustrations/office-video/proof-pair-the-pages-result.png) |
-| [267 · Can I check a different heading without changing the program?](267-answer-the-printer.md) | [0:33 · Send one caption](../../../assets/illustrations/office-video/proof-answer-the-printer-desk.png) | [1:09 · East entry](../../../assets/illustrations/office-video/proof-answer-the-printer-result.png) |
+| [178. Should we keep the first row if the second one is wrong?](178-plan.md) | [0:25 · Check the two inputs](../../../assets/illustrations/c-workshop/score-series/edit-14-trace.svg) | [1:15 · Read both requests](../../../assets/illustrations/c-workshop/score-series/edit-14-result.svg) |
+| [179. How can the first score stay at 72 after an assignment?](179-staging.md) | [0:25 · Follow the first score](../../../assets/illustrations/c-workshop/score-series/edit-15-trace.svg) | [1:15 · Check the caller’s table](../../../assets/illustrations/c-workshop/score-series/edit-15-result.svg) |
+| [180. Why did two requests produce just one line?](180-difference.md) | [0:25 · Compare the scores](../../../assets/illustrations/c-workshop/score-series/edit-16-trace.svg) | [1:15 · Check the difference report](../../../assets/illustrations/c-workshop/score-series/edit-16-result.svg) |
 
-## Making a printed index
+## Save and reopen a new file
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [268 · Who changed the capital letters in my index?](268-choose-a-heading.md) | [0:42 · Which copy is for printing?](../../../assets/illustrations/office-video/print-choose-a-heading-desk.png) | [1:20 · One line for each heading](../../../assets/illustrations/office-video/print-choose-a-heading-result.png) |
-| [269 · Where do I put the last comma?](269-print-the-gaps.md) | [0:34 · Put the comma between pages](../../../assets/illustrations/office-video/print-print-the-gaps-desk.png) | [1:07 · Begin again at each heading](../../../assets/illustrations/office-video/print-print-the-gaps-result.png) |
-| [270 · Why can’t we print pages two to five?](270-consecutive-pages.md) | [0:40 · Which page is missing?](../../../assets/illustrations/office-video/print-consecutive-pages-desk.png) | [1:14 · Stop at each gap](../../../assets/illustrations/office-video/print-consecutive-pages-result.png) |
-| [271 · What happens if I run it twice?](271-save-an-index.md) | [0:37 · Ask for a new file](../../../assets/illustrations/office-video/print-save-an-index-desk.png) | [1:13 · Try the same name twice](../../../assets/illustrations/office-video/print-save-an-index-result.png) |
-| [272 · Can two indexes have six lines and still disagree?](272-check-an-index.md) | [0:36 · Line 3 · Count every space](../../../assets/illustrations/office-video/print-check-an-index-desk.png) | [1:09 · Go back to the photographs](../../../assets/illustrations/office-video/print-check-an-index-result.png) |
+| [181. Why are there four lines for three scores?](181-proof-copy.md) | [0:25 · Count the header once](../../../assets/illustrations/c-workshop/score-series/edit-17-trace.svg) | [1:15 · Check the count](../../../assets/illustrations/c-workshop/score-series/edit-17-result.svg) |
+| [182. What happens if I run the writer twice?](182-new-copy.md) | [0:25 · Check before opening](../../../assets/illustrations/c-workshop/score-series/edit-18-trace.svg) | [1:15 · Compare both attempts](../../../assets/illustrations/c-workshop/score-series/edit-18-result.svg) |
+| [183. Can two valid files contain different answers?](183-read-back.md) | [0:25 · Check one index at a time](../../../assets/illustrations/c-workshop/score-series/edit-19-trace.svg) | [1:15 · Distinguish a mismatch from a read error](../../../assets/illustrations/c-workshop/score-series/edit-19-result.svg) |
+| [184. When is it safe to say the new file matches?](184-editor.md) | [0:25 · Trace the three files](../../../assets/illustrations/c-workshop/score-series/edit-20-trace.svg) | [1:15 · Check the last row](../../../assets/illustrations/c-workshop/score-series/edit-20-result.svg) |
 
-## Following a bookmark
+## Compare three readings
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [273 · How did I bookmark the wrong lift?](273-wrong-bookmark.md) | [0:40 · Two copies open at page 4](../../../assets/illustrations/office-video/bookmark-wrong-bookmark-desk.png) | [1:13 · Find the number on the ribbon](../../../assets/illustrations/office-video/bookmark-wrong-bookmark-result.png) |
-| [274 · If the first position is zero, why can’t I ask for page zero?](274-page-before-index.md) | [0:37 · One page, two numbers](../../../assets/illustrations/office-video/bookmark-page-before-index-desk.png) | [1:17 · Check the request first](../../../assets/illustrations/office-video/bookmark-page-before-index-result.png) |
-| [275 · Can I close the guide and still keep the bookmark?](275-read-a-mark.md) | [0:33 · Make a copy](../../../assets/illustrations/office-video/bookmark-read-a-mark-desk.png) | [1:11 · Read it after closing](../../../assets/illustrations/office-video/bookmark-read-a-mark-result.png) |
-| [276 · The caption has changed. Is this still my photograph?](276-find-the-print.md) | [0:37 · Read only the IDs](../../../assets/illustrations/office-video/bookmark-find-the-print-desk.png) | [1:14 · Check before reading](../../../assets/illustrations/office-video/bookmark-find-the-print-result.png) |
-| [277 · How do I get the page number as well as the name?](277-return-a-page.md) | [0:33 · Count while looking](../../../assets/illustrations/office-video/bookmark-return-a-page-desk.png) | [1:15 · Hand over a complete answer](../../../assets/illustrations/office-video/bookmark-return-a-page-result.png) |
-| [278 · Did the photograph move, or did somebody rename it?](278-read-the-changes.md) | [0:37 · Two questions about each ID](../../../assets/illustrations/office-video/bookmark-read-the-changes-desk.png) | [1:09 · What belongs on the new slip?](../../../assets/illustrations/office-video/bookmark-read-the-changes-result.png) |
-| [279 · Has someone taken my photograph out of the guide?](279-missing-print.md) | [0:36 · Which copy did you open?](../../../assets/illustrations/office-video/bookmark-missing-print-desk.png) | [1:12 · Three different replies](../../../assets/illustrations/office-video/bookmark-missing-print-result.png) |
-| [280 · How did my lift turn into a mixing desk?](280-which-guide.md) | [0:34 · Both prints say 17](../../../assets/illustrations/office-video/bookmark-which-guide-desk.png) | [1:11 · Check the collection first](../../../assets/illustrations/office-video/bookmark-which-guide-result.png) |
-| [281 · Why did typing 17B bring up photograph 17?](281-whole-number.md) | [0:37 · Check every character](../../../assets/illustrations/office-video/bookmark-whole-number-desk.png) | [1:16 · The old number is still there](../../../assets/illustrations/office-video/bookmark-whole-number-result.png) |
-| [282 · Can I try the number again without starting over?](282-ask-for-photo.md) | [0:37 · Read the reply before retrying](../../../assets/illustrations/office-video/bookmark-ask-for-photo-desk.png) | [1:08 · The next line is a new request](../../../assets/illustrations/office-video/bookmark-ask-for-photo-result.png) |
-| [283 · Why did my photographs come back in a different order?](283-saved-order.md) | [0:35 · Follow Adam’s list](../../../assets/illustrations/office-video/bookmark-saved-order-desk.png) | [1:14 · Stop 3 stays on the list](../../../assets/illustrations/office-video/bookmark-saved-order-result.png) |
-| [284 · What if I only wrote down the page number?](284-move-a-bookmark.md) | [0:38 · Begin in the original](../../../assets/illustrations/office-video/bookmark-move-a-bookmark-desk.png) | [1:14 · One bookmark in two editions](../../../assets/illustrations/office-video/bookmark-move-a-bookmark-result.png) |
+| [185. Which row should I read in each file?](185-three-copies.md) | [0:25 · Separate row and position](../../../assets/illustrations/c-workshop/score-series/edit-23-trace.svg) | [1:15 · Compare one record across files](../../../assets/illustrations/c-workshop/score-series/edit-23-result.svg) |
+| [186. Do we need to apply the same change twice?](186-agreement.md) | [0:25 · Compare the two later readings](../../../assets/illustrations/c-workshop/score-series/edit-24-trace.svg) | [1:15 · Check the returned choice](../../../assets/illustrations/c-workshop/score-series/edit-24-result.svg) |
+| [187. How do we know which value to keep?](187-old-note.md) | [0:25 · Find the unchanged side](../../../assets/illustrations/c-workshop/score-series/edit-25-trace.svg) | [1:15 · Inspect both decisions](../../../assets/illustrations/c-workshop/score-series/edit-25-result.svg) |
+| [188. Does a missing score mean zero?](188-missing-id.md) | [0:25 · Compare presence before values](../../../assets/illustrations/c-workshop/score-series/edit-26-trace.svg) | [1:15 · Read the presence report](../../../assets/illustrations/c-workshop/score-series/edit-26-result.svg) |
+| [189. Which two changes need a review?](189-verdict.md) | [0:25 · Read the three values in order](../../../assets/illustrations/c-workshop/score-series/edit-27-trace.svg) | [1:15 · Display the decision](../../../assets/illustrations/c-workshop/score-series/edit-27-result.svg) |
 
-## Saving bookmarks and walks
+## Keep independent edits
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [285 · What will be left when I close the program?](285-save-one-mark.md) | [0:38 · What goes into the file?](../../../assets/illustrations/office-video/saved-save-one-mark-desk.png) | [1:13 · Run it twice](../../../assets/illustrations/office-video/saved-save-one-mark-result.png) |
-| [286 · Can we read yesterday’s note without opening the guide?](286-read-one-mark.md) | [0:38 · One row at a time](../../../assets/illustrations/office-video/saved-read-one-mark-desk.png) | [1:22 · Where does the text end?](../../../assets/illustrations/office-video/saved-read-one-mark-result.png) |
-| [287 · How do you know there’s nothing else in the file?](287-one-more-read.md) | [0:31 · Look below the second line](../../../assets/illustrations/office-video/saved-one-more-read-desk.png) | [1:04 · An empty line is still a line](../../../assets/illustrations/office-video/saved-one-more-read-result.png) |
-| [288 · Which number do we keep if the new note is wrong?](288-validate-the-note.md) | [0:37 · Try a new number on paper](../../../assets/illustrations/office-video/saved-validate-the-note-desk.png) | [1:08 · One file can replace the number](../../../assets/illustrations/office-video/saved-validate-the-note-result.png) |
-| [289 · Where did my page number come from this morning?](289-reopen-photo.md) | [0:28 · Two files, one answer](../../../assets/illustrations/office-video/saved-reopen-photo-desk.png) | [0:58 · The edition supplies the page](../../../assets/illustrations/office-video/saved-reopen-photo-result.png) |
-| [290 · Can a program give the right warning and still be wrong?](290-check-replies.md) | [0:22 · Predict two things](../../../assets/illustrations/office-video/saved-check-replies-desk.png) | [0:58 · Spot the changed prediction](../../../assets/illustrations/office-video/saved-check-replies-result.png) |
-| [291 · Why would we ask for the same photograph twice?](291-read-the-walk.md) | [0:33 · Follow each visit](../../../assets/illustrations/office-video/saved-read-the-walk-desk.png) | [1:10 · Count visits in the terminal](../../../assets/illustrations/office-video/saved-read-the-walk-result.png) |
-| [292 · Do you mean stop three or line three?](292-locate-a-bad-stop.md) | [0:30 · Which line should we edit?](../../../assets/illustrations/office-video/saved-locate-a-bad-stop-desk.png) | [1:05 · Where should the cursor go?](../../../assets/illustrations/office-video/saved-locate-a-bad-stop-result.png) |
-| [293 · When is a full route too long?](293-eight-stops.md) | [0:25 · The card has eight places](../../../assets/illustrations/office-video/saved-eight-stops-desk.png) | [1:02 · Read once more](../../../assets/illustrations/office-video/saved-eight-stops-result.png) |
-| [294 · How much of the old tour did we lose?](294-keep-the-walk.md) | [0:31 · Use a separate sheet](../../../assets/illustrations/office-video/saved-keep-the-walk-desk.png) | [1:02 · Which route is in use?](../../../assets/illustrations/office-video/saved-keep-the-walk-result.png) |
-| [295 · Why is there a gap on the pocket card?](295-print-the-itinerary.md) | [0:39 · Find the page in each guide](../../../assets/illustrations/office-video/saved-print-the-itinerary-desk.png) | [1:11 · One row for every visit](../../../assets/illustrations/office-video/saved-print-the-itinerary-result.png) |
-| [296 · How can we tell which way round the walk was saved?](296-save-the-return.md) | [0:29 · Read from the other end](../../../assets/illustrations/office-video/saved-save-the-return-desk.png) | [1:03 · Compare the middle stops](../../../assets/illustrations/office-video/saved-save-the-return-result.png) |
+| [190. Can we keep both edits and the current order?](190-combine.md) | [0:25 · Match by position](../../../assets/illustrations/c-workshop/score-series/edit-28-trace.svg) | [1:15 · Check the order and scores](../../../assets/illustrations/c-workshop/score-series/edit-28-result.svg) |
+| [191. Does reviewing one score settle the other one?](191-resolution.md) | [0:25 · Count each position once](../../../assets/illustrations/c-workshop/score-series/edit-29-trace.svg) | [1:15 · Check after the first decision](../../../assets/illustrations/c-workshop/score-series/edit-29-result.svg) |
+| [192. Why do four decisions need five test cases?](192-review-cases.md) | [0:25 · Separate two ways to agree](../../../assets/illustrations/c-workshop/score-series/edit-30-trace.svg) | [1:15 · Read a deliberate failure](../../../assets/illustrations/c-workshop/score-series/edit-30-result.svg) |
+| [193. What stops an unresolved score reaching the output file?](193-final-proof.md) | [0:25 · Trace the first position](../../../assets/illustrations/c-workshop/score-series/edit-31-trace.svg) | [1:15 · Compare the two runs](../../../assets/illustrations/c-workshop/score-series/edit-31-result.svg) |
 
-## Back and Forward in a photograph viewer
+## Rearrange the rows
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [297 · Why did Back skip seven pages?](297-last-view.md) | [0:42 · Three visits in order](../../../assets/illustrations/office-video/trail-last-view-desk.png) | [1:15 · Read the numbers under the clip](../../../assets/illustrations/office-video/trail-last-view-result.png) |
-| [298 · How can zero mean two different things?](298-empty-view.md) | [0:29 · First visit](../../../assets/illustrations/office-video/trail-empty-view-desk.png) | [1:05 · What can we display?](../../../assets/illustrations/office-video/trail-empty-view-result.png) |
-| [299 · Which button should light up first?](299-edge-buttons.md) | [0:36 · Where can I go?](../../../assets/illustrations/office-video/trail-edge-buttons-desk.png) | [1:08 · Read the four replies](../../../assets/illustrations/office-video/trail-edge-buttons-result.png) |
-| [300 · Did Back work if the picture stayed the same?](300-same-again.md) | [0:29 · Two cards for photograph 17](../../../assets/illustrations/office-video/trail-same-again-desk.png) | [1:09 · Use the counter](../../../assets/illustrations/office-video/trail-same-again-result.png) |
-| [301 · What happened to the photograph I could go forward to?](301-new-direction.md) | [0:33 · Before opening the ramp](../../../assets/illustrations/office-video/trail-new-direction-desk.png) | [1:08 · A different path](../../../assets/illustrations/office-video/trail-new-direction-result.png) |
-| [302 · Where can I put a fifth photograph?](302-recent-four.md) | [0:34 · The four places are full](../../../assets/illustrations/office-video/trail-recent-four-desk.png) | [1:10 · Move the retained visits left](../../../assets/illustrations/office-video/trail-recent-four-result.png) |
-| [303 · Why did your Back button move my picture?](303-second-desk.md) | [0:25 · Two names for one strip](../../../assets/illustrations/office-video/trail-second-desk-desk.png) | [1:06 · Two independent positions](../../../assets/illustrations/office-video/trail-second-desk-result.png) |
-| [304 · How does the viewer know whether I want a photo or a button?](304-open-a-visit.md) | [0:38 · Decide what to do](../../../assets/illustrations/office-video/trail-open-a-visit-desk.png) | [1:14 · A page for every request](../../../assets/illustrations/office-video/trail-open-a-visit-result.png) |
-| [305 · Can I still go forward after a typing mistake?](305-protect-forward.md) | [0:30 · Separate the two questions](../../../assets/illustrations/office-video/trail-protect-forward-desk.png) | [1:06 · Try Forward after each refusal](../../../assets/illustrations/office-video/trail-protect-forward-result.png) |
-| [306 · Will my old bookmark bring back the whole afternoon?](306-resume-the-strip.md) | [0:30 · What was saved?](../../../assets/illustrations/office-video/trail-resume-the-strip-desk.png) | [1:10 · The first visit today](../../../assets/illustrations/office-video/trail-resume-the-strip-result.png) |
-| [307 · Why can I only go back three times on a five-stop walk?](307-replay-the-walk.md) | [0:31 · The last four visits](../../../assets/illustrations/office-video/trail-replay-the-walk-desk.png) | [1:04 · How far can we go back?](../../../assets/illustrations/office-video/trail-replay-the-walk-result.png) |
-| [308 · Can I use Back and Forward myself now?](308-photo-console.md) | [0:35 · Type one request per line](../../../assets/illustrations/office-video/trail-photo-console-desk.png) | [1:07 · Compare two endings](../../../assets/illustrations/office-video/trail-photo-console-result.png) |
+| [194. How can row one hold position three?](194-page-number.md) | [0:25 · Distinguish three numbers](../../../assets/illustrations/c-workshop/score-series/edit-33-trace.svg) | [1:15 · Check the first and last rows](../../../assets/illustrations/c-workshop/score-series/edit-33-result.svg) |
+| [195. Will swapping the first and last rows move the last one to the front?](195-swap-pages.md) | [0:25 · Keep the first record available](../../../assets/illustrations/c-workshop/score-series/edit-34-trace.svg) | [1:15 · Inspect the middle row](../../../assets/illustrations/c-workshop/score-series/edit-34-result.svg) |
+| [196. Which row do I copy first?](196-move-cover.md) | [0:25 · Trace the shift by original position](../../../assets/illustrations/c-workshop/score-series/edit-35-trace.svg) | [1:15 · Check the two shifted positions](../../../assets/illustrations/c-workshop/score-series/edit-35-result.svg) |
+| [197. Can we move both rows with one library call?](197-move-back.md) | [0:25 · Mark the shared index](../../../assets/illustrations/c-workshop/score-series/edit-36-trace.svg) | [1:15 · Read the restored order](../../../assets/illustrations/c-workshop/score-series/edit-36-result.svg) |
 
-## Save a photograph for tomorrow
+## Verify the new order
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [309 · Will Save remember the lift or the door?](309-which-visit.md) | [0:43 · Save the visible photograph](../../../assets/illustrations/office-video/note-which-visit-desk.png) | [1:16 · Preview before writing](../../../assets/illustrations/office-video/note-which-visit-result.png) |
-| [310 · What happens if I press Save twice?](310-keep-the-door.md) | [0:32 · A single filename](../../../assets/illustrations/office-video/note-keep-the-door-desk.png) | [1:04 · Read back the note](../../../assets/illustrations/office-video/note-keep-the-door-result.png) |
-| [311 · Can a bookmark be valid but unavailable here?](311-reopen-at-reception.md) | [0:34 · Three notes at reception](../../../assets/illustrations/office-video/note-reopen-at-reception-desk.png) | [1:11 · Check Forward on a copy](../../../assets/illustrations/office-video/note-reopen-at-reception-result.png) |
-| [312 · Can you open my photograph on a fresh screen?](312-bookmark-viewer.md) | [0:32 · First session](../../../assets/illustrations/office-video/note-bookmark-viewer-desk.png) | [1:02 · Start the program again](../../../assets/illustrations/office-video/note-bookmark-viewer-result.png) |
+| [198. What stays in place if I move row three to row two?](198-place-photo.md) | [0:25 · Mark the rows involved](../../../assets/illustrations/c-workshop/score-series/edit-37-trace.svg) | [1:15 · Check the unchanged row](../../../assets/illustrations/c-workshop/score-series/edit-37-result.svg) |
+| [199. Would moving a row back prove the first move worked?](199-page-cases.md) | [0:25 · Predict the order independently](../../../assets/illustrations/c-workshop/score-series/edit-38-trace.svg) | [1:15 · Check the failure report](../../../assets/illustrations/c-workshop/score-series/edit-38-result.svg) |
+| [200. How do we know we saved the order we asked for?](200-visitor-proof.md) | [0:25 · Follow both comparisons](../../../assets/illustrations/c-workshop/score-series/edit-39-trace.svg) | [1:15 · Read the new file](../../../assets/illustrations/c-workshop/score-series/edit-39-result.svg) |
 
-## Managing named bookmarks
+## Check the last available element
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [313 · Sammy, whose bookmark am I opening?](313-two-names.md) | [0:33 · Two jobs, two bookmarks](../../../assets/illustrations/office-video/names-two-names-desk.png) | [1:05 · Read a member with a dot](../../../assets/illustrations/office-video/names-two-names-result.png) |
-| [314 · Do I need a new print statement for every bookmark?](314-read-the-list.md) | [0:36 · Read the occupied places](../../../assets/illustrations/office-video/names-read-the-list-desk.png) | [1:11 · The third pass through the loop](../../../assets/illustrations/office-video/names-read-the-list-result.png) |
-| [315 · Why did lift open the lift lobby?](315-match-a-name.md) | [0:31 · Look after the fourth letter](../../../assets/illustrations/office-video/names-match-a-name-desk.png) | [1:05 · Three comparisons](../../../assets/illustrations/office-video/names-match-a-name-result.png) |
-| [316 · Why do I keep getting the first photo?](316-missing-name.md) | [0:32 · Three names and a stopping point](../../../assets/illustrations/office-video/names-missing-name-desk.png) | [1:07 · Check a missing name](../../../assets/illustrations/office-video/names-missing-name-result.png) |
-| [317 · How did both labels change at once?](317-keep-a-copy.md) | [0:31 · The address and the copy](../../../assets/illustrations/office-video/names-keep-a-copy-desk.png) | [1:09 · Read before and after](../../../assets/illustrations/office-video/names-keep-a-copy-result.png) |
-| [318 · Will twelve letters fit in twelve spaces?](318-name-space.md) | [0:31 · A place for the end marker](../../../assets/illustrations/office-video/names-name-space-desk.png) | [1:16 · One extra letter](../../../assets/illustrations/office-video/names-name-space-result.png) |
-| [319 · Why can I see two names that look exactly alike?](319-name-rules.md) | [0:28 · Find the extra space](../../../assets/illustrations/office-video/names-name-rules-desk.png) | [1:04 · Choose a spelling](../../../assets/illustrations/office-video/names-name-rules-result.png) |
-| [320 · Can I reuse the same box for the next name?](320-add-a-card.md) | [0:33 · Fill from the left](../../../assets/illustrations/office-video/names-add-a-card-desk.png) | [1:18 · Follow the count](../../../assets/illustrations/office-video/names-add-a-card-result.png) |
-| [321 · Which photograph wins if we both call it entrance?](321-same-name.md) | [0:30 · One name requested twice](../../../assets/illustrations/office-video/names-same-name-desk.png) | [1:06 · Check the original after a refusal](../../../assets/illustrations/office-video/names-same-name-result.png) |
-| [322 · Can I call the same photograph something else?](322-one-photo.md) | [0:35 · Read by picture number](../../../assets/illustrations/office-video/names-one-photo-desk.png) | [1:12 · Keep searching after a match](../../../assets/illustrations/office-video/names-one-photo-result.png) |
-| [323 · What should I do when all four places are taken?](323-full-shelf.md) | [0:31 · The last available place](../../../assets/illustrations/office-video/names-full-shelf-desk.png) | [1:05 · Two reasons for saying no](../../../assets/illustrations/office-video/names-full-shelf-result.png) |
-| [324 · What page is my bookmark on today?](324-find-by-label.md) | [0:35 · Follow the label to a page](../../../assets/illustrations/office-video/names-find-by-label-desk.png) | [1:12 · Check both copies](../../../assets/illustrations/office-video/names-find-by-label-result.png) |
-| [325 · Can I change entrance to west door without losing the picture?](325-new-label.md) | [0:36 · Change the label, keep the photo](../../../assets/illustrations/office-video/names-new-label-desk.png) | [1:15 · After the rename](../../../assets/illustrations/office-video/names-new-label-result.png) |
-| [326 · Why is the same name sometimes all right?](326-rename-decisions.md) | [0:33 · Which card owns the name?](../../../assets/illustrations/office-video/names-rename-decisions-desk.png) | [1:07 · Four attempts to rename west](../../../assets/illustrations/office-video/names-rename-decisions-result.png) |
-| [327 · If the meeting point moves, do the drivers move too?](327-move-one-mark.md) | [0:35 · One photograph, two uses](../../../assets/illustrations/office-video/names-move-one-mark-desk.png) | [1:14 · Move just one bookmark](../../../assets/illustrations/office-video/names-move-one-mark-result.png) |
-| [328 · If I take out the middle card, where does the next one go?](328-close-the-gap.md) | [0:31 · The gap is at position 1](../../../assets/illustrations/office-video/names-close-the-gap-desk.png) | [1:10 · After sliding two cards left](../../../assets/illustrations/office-video/names-close-the-gap-result.png) |
-| [329 · Why did the same position open another photograph?](329-look-again.md) | [0:31 · Watch position 1](../../../assets/illustrations/office-video/names-look-again-desk.png) | [1:10 · Ask for ramp again](../../../assets/illustrations/office-video/names-look-again-result.png) |
-| [330 · Can you put the list back the way it was?](330-undo-one-edit.md) | [0:31 · Before the second request](../../../assets/illustrations/office-video/names-undo-one-edit-desk.png) | [1:06 · One step back](../../../assets/illustrations/office-video/names-undo-one-edit-result.png) |
-| [331 · Can I type west door with a space in the middle?](331-type-a-name.md) | [0:32 · Wait for Enter](../../../assets/illustrations/office-video/names-type-a-name-desk.png) | [1:03 · Two limits on the same text](../../../assets/illustrations/office-video/names-type-a-name-result.png) |
-| [332 · How does it know where the name finishes?](332-find-an-equals.md) | [0:37 · Where does the name finish?](../../../assets/illustrations/office-video/names-find-an-equals-desk.png) | [1:11 · What follows the first separator?](../../../assets/illustrations/office-video/names-find-an-equals-result.png) |
-| [333 · Is the number seventeen or seventeen B?](333-type-one-card.md) | [0:31 · Check both parts](../../../assets/illustrations/office-video/names-type-one-card-desk.png) | [1:05 · Try window again](../../../assets/illustrations/office-video/names-type-one-card-result.png) |
-| [334 · Do I have to type the photo number again?](334-name-the-view.md) | [0:34 · Choose the visible photograph](../../../assets/illustrations/office-video/names-name-the-view-desk.png) | [1:12 · A name from the keyboard](../../../assets/illustrations/office-video/names-name-the-view-result.png) |
-| [335 · Can I go back after opening a bookmark?](335-ask-by-name.md) | [0:34 · A name and a history](../../../assets/illustrations/office-video/names-ask-by-name-desk.png) | [1:09 · One press of Back](../../../assets/illustrations/office-video/names-ask-by-name-result.png) |
-| [336 · How do I know which bookmarks are still available?](336-two-requests.md) | [0:31 · List the choices](../../../assets/illustrations/office-video/names-two-requests-desk.png) | [1:12 · Ask for help and try again](../../../assets/illustrations/office-video/names-two-requests-result.png) |
-| [337 · Which desk sent me this list?](337-read-the-header.md) | [0:33 · Look above the number](../../../assets/illustrations/office-video/names-read-the-header-desk.png) | [1:05 · The first line decides which guide](../../../assets/illustrations/office-video/names-read-the-header-result.png) |
-| [338 · Which line do you want me to correct?](338-problem-line.md) | [0:37 · A heading above the cards](../../../assets/illustrations/office-video/names-problem-line-desk.png) | [1:13 · What needs correcting?](../../../assets/illustrations/office-video/names-problem-line-result.png) |
-| [339 · Did you just replace my good list with half a file?](339-keep-my-list.md) | [0:32 · Do the work on another sheet](../../../assets/illustrations/office-video/names-keep-my-list-desk.png) | [1:14 · Which list survives?](../../../assets/illustrations/office-video/names-keep-my-list-result.png) |
-| [340 · Will the last digit fit?](340-longest-line.md) | [0:35 · How much fits on one line?](../../../assets/illustrations/office-video/names-longest-line-desk.png) | [1:03 · One letter too many](../../../assets/illustrations/office-video/names-longest-line-result.png) |
-| [341 · Can I save this list without losing yesterday’s?](341-write-a-list.md) | [0:34 · A new file for the two names](../../../assets/illustrations/office-video/names-write-a-list-desk.png) | [1:08 · A second request for the same file](../../../assets/illustrations/office-video/names-write-a-list-result.png) |
-| [342 · How do I know both names came back?](342-read-it-back.md) | [0:30 · Could you spot the swap?](../../../assets/illustrations/office-video/names-read-it-back-desk.png) | [1:04 · Change one expectation](../../../assets/illustrations/office-video/names-read-it-back-result.png) |
-| [343 · Why is the first line still there?](343-blank-list.md) | [0:24 · Which list can replace ours?](../../../assets/illustrations/office-video/names-blank-list-desk.png) | [0:59 · Start with one bookmark](../../../assets/illustrations/office-video/names-blank-list-result.png) |
-| [344 · Will my bookmarks work in the pocket guide?](344-check-the-edition.md) | [0:32 · Match the photograph numbers](../../../assets/illustrations/office-video/names-check-the-edition-desk.png) | [0:59 · Check all three names](../../../assets/illustrations/office-video/names-check-the-edition-result.png) |
-| [345 · What if I call a bookmark b?](345-open-by-prefix.md) | [0:38 · Two ways to use b](../../../assets/illustrations/office-video/names-open-by-prefix-desk.png) | [1:15 · Start at the west door](../../../assets/illustrations/office-video/names-open-by-prefix-result.png) |
-| [346 · Can I save the picture I’m looking at?](346-name-on-screen.md) | [0:41 · Save the current photo](../../../assets/illustrations/office-video/names-name-on-screen-desk.png) | [1:18 · Can the ramp use the same name?](../../../assets/illustrations/office-video/names-name-on-screen-result.png) |
-| [347 · Can I still go forward after a typing mistake?](347-desk-requests.md) | [0:35 · A letter is missing](../../../assets/illustrations/office-video/names-desk-requests-desk.png) | [1:09 · Which way can we go?](../../../assets/illustrations/office-video/names-desk-requests-result.png) |
-| [348 · Will both names be there in the morning?](348-named-viewer.md) | [0:32 · Before you leave](../../../assets/illustrations/office-video/names-named-viewer-desk.png) | [1:00 · A fresh start](../../../assets/illustrations/office-video/names-named-viewer-result.png) |
+| [201. Can I put the next score at index three?](201-four-places.md) | [0:25 · Count the elements](../../../assets/illustrations/c-workshop/score-series/grow-01-trace.svg) | [1:15 · Read the last valid index](../../../assets/illustrations/c-workshop/score-series/grow-01-result.svg) |
+| [202. Why do we add one after writing the score?](202-last-place.md) | [0:25 · Find the next index](../../../assets/illustrations/c-workshop/score-series/grow-02-trace.svg) | [1:15 · Check the order of operations](../../../assets/illustrations/c-workshop/score-series/grow-02-result.svg) |
+| [203. Can an array be full and already contain my record?](203-same-number.md) | [0:25 · Follow the two requests](../../../assets/illustrations/c-workshop/score-series/grow-03-trace.svg) | [1:15 · Check both answers](../../../assets/illustrations/c-workshop/score-series/grow-03-result.svg) |
+| [204. What happens when the score is missing?](204-accept-photo.md) | [0:25 · Trace a missing field](../../../assets/illustrations/c-workshop/score-series/grow-04-trace.svg) | [1:15 · Compare the stored record](../../../assets/illustrations/c-workshop/score-series/grow-04-result.svg) |
+| [205. Should the new score count towards the total yet?](205-loose-print.md) | [0:25 · Separate the two objects](../../../assets/illustrations/c-workshop/score-series/grow-05-trace.svg) | [1:15 · Check the two outputs](../../../assets/illustrations/c-workshop/score-series/grow-05-result.svg) |
+| [206. Why did the average change when I added a score?](206-larger-proof.md) | [0:25 · Compare the loop bounds](../../../assets/illustrations/c-workshop/score-series/grow-06-trace.svg) | [1:15 · Check the fraction](../../../assets/illustrations/c-workshop/score-series/grow-06-result.svg) |
 
-## Combining two bookmark lists
+## Make room for another record
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [349 · Did we both save the same thing?](349-compare-a-pair.md) | [0:35 · Two details to compare](../../../assets/illustrations/office-video/names-compare-a-pair-desk.png) | [1:07 · What would you do?](../../../assets/illustrations/office-video/names-compare-a-pair-result.png) |
-| [350 · Can two more names fit in one space?](350-combine-two-lists.md) | [0:34 · Three saved and two incoming](../../../assets/illustrations/office-video/names-combine-two-lists-desk.png) | [1:09 · Offer the same list twice](../../../assets/illustrations/office-video/names-combine-two-lists-result.png) |
-| [351 · What happened to the first card?](351-stop-at-a-clash.md) | [0:31 · Compare both lists before accepting them](../../../assets/illustrations/office-video/names-stop-at-a-clash-desk.png) | [1:03 · Where is east now?](../../../assets/illustrations/office-video/names-stop-at-a-clash-result.png) |
-| [352 · Which copy should I take with me?](352-third-copy.md) | [0:39 · Which file travels?](../../../assets/illustrations/office-video/names-third-copy-desk.png) | [1:14 · Read the new file again](../../../assets/illustrations/office-video/names-third-copy-result.png) |
+| [207. How do we know whether malloc gave us any memory?](207-request-space.md) | [0:25 · Follow the returned pointer](../../../assets/illustrations/c-workshop/score-series/grow-07-trace.svg) | [1:15 · Inspect the last element](../../../assets/illustrations/c-workshop/score-series/grow-07-result.svg) |
+| [208. Does sizeof tell me how many records I asked for?](208-measure-room.md) | [0:25 · Calculate a safe count](../../../assets/illustrations/c-workshop/score-series/grow-08-trace.svg) | [1:15 · Read one possible result](../../../assets/illustrations/c-workshop/score-series/grow-08-result.svg) |
+| [209. Why do we need a second pointer for realloc?](209-resize-copy.md) | [0:25 · Trace a positive size request](../../../assets/illustrations/c-workshop/score-series/grow-09-trace.svg) | [1:15 · Check the retained values](../../../assets/illustrations/c-workshop/score-series/grow-09-result.svg) |
+| [210. Why reserve eight places for five scores?](210-plan-space.md) | [0:25 · Plan without allocating](../../../assets/illustrations/c-workshop/score-series/grow-10-trace.svg) | [1:15 · Read the four decisions](../../../assets/illustrations/c-workshop/score-series/grow-10-result.svg) |
+| [211. If I have eight places, where are the eight scores?](211-reserve-only.md) | [0:25 · Track the list fields](../../../assets/illustrations/c-workshop/score-series/grow-11-trace.svg) | [1:15 · Check before and after release](../../../assets/illustrations/c-workshop/score-series/grow-11-result.svg) |
+| [212. How can a score of zero increase the count?](212-add-fifth.md) | [0:25 · Trace the fifth result](../../../assets/illustrations/c-workshop/score-series/grow-12-trace.svg) | [1:15 · Look at both numbers](../../../assets/illustrations/c-workshop/score-series/grow-12-result.svg) |
+| [213. How can I write into a place that is already occupied?](213-insert-before.md) | [0:25 · Trace by original position](../../../assets/illustrations/c-workshop/score-series/grow-13-trace.svg) | [1:15 · Check both neighbours](../../../assets/illustrations/c-workshop/score-series/grow-13-result.svg) |
+| [214. Can I keep a pointer to the score I selected?](214-borrow-again.md) | [0:25 · Keep the key and repeat the lookup](../../../assets/illustrations/c-workshop/score-series/grow-14-trace.svg) | [1:15 · Check the selected score](../../../assets/illustrations/c-workshop/score-series/grow-14-result.svg) |
 
-## Finding a photo by part of a bookmark name
+## Handle a refused request
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [353 · Sammy, what did I call that entrance?](353-remember-east.md) | [0:40 · Which east did you mean?](../../../assets/illustrations/office-video/find-remember-east-desk.png) | [1:12 · Two questions about one name](../../../assets/illustrations/office-video/find-remember-east-result.png) |
-| [354 · Do I have to count the letters myself?](354-use-typed-length.md) | [0:39 · How long is ea?](../../../assets/illustrations/office-video/find-use-typed-length-desk.png) | [1:11 · Compare with east entry](../../../assets/illustrations/office-video/find-use-typed-length-result.png) |
-| [355 · What if the name ends first?](355-shorter-label.md) | [0:37 · The short name ends here](../../../assets/illustrations/office-video/find-shorter-label-desk.png) | [1:10 · Which names begin with east e?](../../../assets/illustrations/office-video/find-shorter-label-result.png) |
-| [356 · Why did every name come up?](356-nothing-typed.md) | [0:37 · Nothing to compare](../../../assets/illustrations/office-video/find-nothing-typed-desk.png) | [1:11 · Two ways to ask](../../../assets/illustrations/office-video/find-nothing-typed-result.png) |
-| [357 · Why did the lobby disappear?](357-keep-looking.md) | [0:35 · Keep going past the lift](../../../assets/illustrations/office-video/find-keep-looking-desk.png) | [1:04 · Four names read, two printed](../../../assets/illustrations/office-video/find-keep-looking-result.png) |
-| [358 · I pressed two. Why am I looking at a lift?](358-which-card.md) | [0:33 · Where did the answers come from?](../../../assets/illustrations/office-video/find-which-card-desk.png) | [1:01 · Move the lobby and search again](../../../assets/illustrations/office-video/find-which-card-result.png) |
-| [359 · What if I remember the last word?](359-lift-anywhere.md) | [0:37 · Look beyond the first word](../../../assets/illustrations/office-video/find-lift-anywhere-desk.png) | [1:07 · Where the two searches differ](../../../assets/illustrations/office-video/find-lift-anywhere-result.png) |
-| [360 · Why does the screen say six when I count seven?](360-where-it-starts.md) | [0:34 · Count moves from the first letter](../../../assets/illustrations/office-video/find-where-it-starts-desk.png) | [1:04 · One letter, two ways to count](../../../assets/illustrations/office-video/find-where-it-starts-result.png) |
-| [361 · I asked for lift. Why did I get the lobby as well?](361-print-the-hit.md) | [0:37 · The saved text continues](../../../assets/illustrations/office-video/find-print-the-hit-desk.png) | [1:10 · One pointer, two print requests](../../../assets/illustrations/office-video/find-print-the-hit-result.png) |
-| [362 · Can you show me where you found it?](362-frame-the-match.md) | [0:36 · Which b goes inside?](../../../assets/illustrations/office-video/find-frame-the-match-desk.png) | [1:15 · Add brackets as you print](../../../assets/illustrations/office-video/find-frame-the-match-result.png) |
-| [363 · Does a lift in forklift count?](363-little-word.md) | [0:35 · The same four letters](../../../assets/illustrations/office-video/find-little-word-desk.png) | [1:04 · Look after the first occurrence](../../../assets/illustrations/office-video/find-little-word-result.png) |
-| [364 · Did we save that photograph twice?](364-one-row-per-name.md) | [0:33 · Count the highlighted groups](../../../assets/illustrations/office-video/find-one-row-per-name-desk.png) | [1:09 · Two useful totals](../../../assets/illustrations/office-video/find-one-row-per-name-result.png) |
-| [365 · Does the capital letter make a difference?](365-cases-on-paper.md) | [0:39 · The same distance in both rows](../../../assets/illustrations/office-video/find-cases-on-paper-desk.png) | [1:13 · What did we search for?](../../../assets/illustrations/office-video/find-cases-on-paper-result.png) |
-| [366 · How did two spaces get in there?](366-space-pending.md) | [0:33 · Should we write a space yet?](../../../assets/illustrations/office-video/find-space-pending-desk.png) | [1:08 · Read between the brackets](../../../assets/illustrations/office-video/find-space-pending-result.png) |
-| [367 · What will the computer actually look for?](367-search-spelling.md) | [0:32 · Prepare the search text](../../../assets/illustrations/office-video/find-search-spelling-desk.png) | [1:05 · Which requests need attention?](../../../assets/illustrations/office-video/find-search-spelling-result.png) |
-| [368 · Do I have to type the names in again?](368-saved-starts.md) | [0:36 · Read the list from disk](../../../assets/illustrations/office-video/find-saved-starts-desk.png) | [1:15 · Search for the first word](../../../assets/illustrations/office-video/find-saved-starts-result.png) |
-| [369 · Which search should I use?](369-three-modes.md) | [0:37 · Ask about the same four labels](../../../assets/illustrations/office-video/find-three-modes-desk.png) | [1:08 · Three different questions](../../../assets/illustrations/office-video/find-three-modes-result.png) |
-| [370 · Why do both answers say seventeen?](370-two-labels-one-photo.md) | [0:33 · Three names in the guide](../../../assets/illustrations/office-video/find-two-labels-one-photo-desk.png) | [1:03 · Count a photograph once](../../../assets/illustrations/office-video/find-two-labels-one-photo-result.png) |
-| [371 · Can I type the next search myself?](371-ask-the-list.md) | [0:32 · Wait until the line is complete](../../../assets/illustrations/office-video/find-ask-the-list-desk.png) | [1:03 · Try four requests](../../../assets/illustrations/office-video/find-ask-the-list-result.png) |
-| [372 · Can I put two and a question mark?](372-choose-a-line.md) | [0:34 · Read the entire request](../../../assets/illustrations/office-video/find-choose-a-line-desk.png) | [1:03 · Numbers on each side](../../../assets/illustrations/office-video/find-choose-a-line-result.png) |
-| [373 · How did you know I meant the lobby?](373-read-my-choice.md) | [0:36 · A copy of the two choices](../../../assets/illustrations/office-video/find-read-my-choice-desk.png) | [1:09 · Check before projecting](../../../assets/illustrations/office-video/find-read-my-choice-result.png) |
-| [374 · Did you move my bookmark?](374-card-moved.md) | [0:35 · Close the gap on the desk](../../../assets/illustrations/office-video/find-card-moved-desk.png) | [1:06 · Follow choice two](../../../assets/illustrations/office-video/find-card-moved-result.png) |
-| [375 · What if somebody changed the photo?](375-different-pair.md) | [0:35 · Keep the old choice in view](../../../assets/illustrations/office-video/find-different-pair-desk.png) | [1:08 · Three independent desks](../../../assets/illustrations/office-video/find-different-pair-result.png) |
-| [376 · Can we put the lobby on the screen now?](376-open-the-answer.md) | [0:33 · Choose a name, then find the number](../../../assets/illustrations/office-video/find-open-the-answer-desk.png) | [1:04 · Three numbers for one photograph](../../../assets/illustrations/office-video/find-open-the-answer-result.png) |
-| [377 · How can you find a name and still have no picture?](377-missing-from-pocket.md) | [0:38 · The name is on one list](../../../assets/illustrations/office-video/find-missing-from-pocket-desk.png) | [1:09 · What stays on screen?](../../../assets/illustrations/office-video/find-missing-from-pocket-result.png) |
-| [378 · Can I look something up without losing my way forward?](378-search-and-back.md) | [0:32 · Look up east after Back](../../../assets/illustrations/office-video/find-search-and-back-desk.png) | [1:03 · Choose a different next photo](../../../assets/illustrations/office-video/find-search-and-back-result.png) |
-| [379 · Can the second answer still open after a failed search?](379-clear-old-answers.md) | [0:38 · Whose second choice is it?](../../../assets/illustrations/office-video/find-clear-old-answers-desk.png) | [1:12 · Different jobs, different counts](../../../assets/illustrations/office-video/find-clear-old-answers-result.png) |
-| [380 · Can I narrow it down as I type?](380-one-more-letter.md) | [0:32 · Where can you see an e?](../../../assets/illustrations/office-video/find-one-more-letter-desk.png) | [1:08 · Longer, then shorter](../../../assets/illustrations/office-video/find-one-more-letter-result.png) |
-| [381 · How much of the name can you finish for me?](381-finish-the-start.md) | [0:29 · Stop before guessing](../../../assets/illustrations/office-video/find-finish-the-start-desk.png) | [0:59 · What could we offer?](../../../assets/illustrations/office-video/find-finish-the-start-result.png) |
-| [382 · Can we put the names in alphabetical order?](382-sort-the-menu.md) | [0:39 · Insert the next label](../../../assets/illustrations/office-video/find-sort-the-menu-desk.png) | [1:08 · Keep the number with the name](../../../assets/illustrations/office-video/find-sort-the-menu-result.png) |
-| [383 · I typed the whole name. Can it come up first?](383-exact-on-top.md) | [0:34 · Start with the sorted menu](../../../assets/illustrations/office-video/find-exact-on-top-desk.png) | [1:05 · What did the reader type?](../../../assets/illustrations/office-video/find-exact-on-top-result.png) |
-| [384 · Which pictures can I show with this guide?](384-only-this-guide.md) | [0:30 · Check the guide by number](../../../assets/illustrations/office-video/find-only-this-guide-desk.png) | [1:04 · What remains on the desk?](../../../assets/illustrations/office-video/find-only-this-guide-result.png) |
-| [385 · There’s only one answer. Shall I open it?](385-one-candidate.md) | [0:42 · One name in the borrowed list](../../../assets/illustrations/office-video/find-one-candidate-desk.png) | [1:09 · Who changed the picture?](../../../assets/illustrations/office-video/find-one-candidate-result.png) |
-| [386 · Can I tell it where to look?](386-request-mark.md) | [0:30 · Read a request in two parts](../../../assets/illustrations/office-video/find-request-mark-desk.png) | [1:12 · How many names contain li?](../../../assets/illustrations/office-video/find-request-mark-result.png) |
-| [387 · Do you mean picture two or the second picture?](387-number-or-row.md) | [0:28 · What did reception circle?](../../../assets/illustrations/office-video/find-number-or-row-desk.png) | [1:13 · Try all three requests](../../../assets/illustrations/office-video/find-number-or-row-result.png) |
-| [388 · What if I paste too much into the search box?](388-unfinished-line.md) | [0:33 · The line that did not fit](../../../assets/illustrations/office-video/find-unfinished-line-desk.png) | [1:15 · Start a fresh list](../../../assets/illustrations/office-video/find-unfinished-line-result.png) |
-| [389 · How do we know the search still works tomorrow?](389-count-the-replies.md) | [0:34 · Two ways to get zero](../../../assets/illustrations/office-video/find-count-the-replies-desk.png) | [1:14 · Try a deliberately wrong prediction](../../../assets/illustrations/office-video/find-count-the-replies-result.png) |
-| [390 · Are the brackets around the right word?](390-verify-highlights.md) | [0:34 · Include the space after bay](../../../assets/illustrations/office-video/find-verify-highlights-desk.png) | [1:08 · Which highlight moves with photo 9?](../../../assets/illustrations/office-video/find-verify-highlights-result.png) |
-| [391 · Why did my choice open your picture?](391-two-readers.md) | [0:41 · Two people, two lists](../../../assets/illustrations/office-video/find-two-readers-desk.png) | [1:10 · One guide on the desk](../../../assets/illustrations/office-video/find-two-readers-result.png) |
-| [392 · Can I find the sign again without knowing its name?](392-search-the-guide.md) | [0:35 · Start outside](../../../assets/illustrations/office-video/find-search-the-guide-desk.png) | [1:07 · Return to the entrance](../../../assets/illustrations/office-video/find-search-the-guide-result.png) |
+| [215. Can we check a refusal without exhausting memory?](215-refuse-space.md) | [0:25 · Trace the limit](../../../assets/illustrations/c-workshop/score-series/grow-15-trace.svg) | [1:15 · Read the expected refusal](../../../assets/illustrations/c-workshop/score-series/grow-15-result.svg) |
+| [216. If the count is right, what else could be wrong?](216-unchanged-book.md) | [0:25 · Check more than the count](../../../assets/illustrations/c-workshop/score-series/grow-16-trace.svg) | [1:15 · Try one wrong expectation](../../../assets/illustrations/c-workshop/score-series/grow-16-result.svg) |
+| [217. What should I type to add the fifth score?](217-ask-photo.md) | [0:25 · Check each part of the request](../../../assets/illustrations/c-workshop/score-series/grow-17-trace.svg) | [1:15 · Type a complete row](../../../assets/illustrations/c-workshop/score-series/grow-17-result.svg) |
 
-## Finding two words on one bookmark
+## Read, change and save the scores
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [393 · Was it east sign or sign east?](393-word-order.md) | [0:39 · Read the name along one line](../../../assets/illustrations/office-video/pair-word-order-desk.png) | [1:06 · Put the clues on separate strips](../../../assets/illustrations/office-video/pair-word-order-result.png) |
-| [394 · Why did a drawing come up with the signs?](394-sign-or-design.md) | [0:36 · Four letters at the end](../../../assets/illustrations/office-video/pair-sign-or-design-desk.png) | [1:07 · Where did picture 8 go?](../../../assets/illustrations/office-video/pair-sign-or-design-result.png) |
-| [395 · Can the two words be on different labels?](395-one-label.md) | [0:39 · Five lines from four cards](../../../assets/illustrations/office-video/pair-one-label-desk.png) | [1:09 · Keep the left name still](../../../assets/illustrations/office-video/pair-one-label-result.png) |
-| [396 · Can I type both words on one line?](396-split-a-copy.md) | [0:39 · Which box do we change?](../../../assets/illustrations/office-video/pair-split-a-copy-desk.png) | [1:16 · Read the copy from two places](../../../assets/illustrations/office-video/pair-split-a-copy-result.png) |
-| [397 · How many spaces did I put in there?](397-two-different-words.md) | [0:30 · How many gaps remain?](../../../assets/illustrations/office-video/pair-two-different-words-desk.png) | [1:10 · When zero has different meanings](../../../assets/illustrations/office-video/pair-two-different-words-result.png) |
-| [398 · Why has the yellow box moved?](398-first-word-box.md) | [0:38 · Ask for sign first](../../../assets/illustrations/office-video/pair-first-word-box-desk.png) | [1:09 · Ask for east first](../../../assets/illustrations/office-video/pair-first-word-box-result.png) |
-| [399 · Is the same photograph enough?](399-same-photo-trap.md) | [0:37 · Two notes on photo 8](../../../assets/illustrations/office-video/pair-same-photo-trap-desk.png) | [1:05 · Look for one complete name](../../../assets/illustrations/office-video/pair-same-photo-trap-result.png) |
-| [400 · Can you find it from the note on the envelope?](400-find-the-sign.md) | [0:31 · Read the words on the envelope](../../../assets/illustrations/office-video/pair-find-the-sign-desk.png) | [1:05 · Check the answer before sending](../../../assets/illustrations/office-video/pair-find-the-sign-result.png) |
+| [218. Why are there six lines but only five results?](218-read-five.md) | [0:25 · Separate the header](../../../assets/illustrations/c-workshop/score-series/grow-18-trace.svg) | [1:15 · Read the last record](../../../assets/illustrations/c-workshop/score-series/grow-18-result.svg) |
+| [219. Which results survive a bad last line?](219-keep-open.md) | [0:25 · Follow the two lists](../../../assets/illustrations/c-workshop/score-series/grow-19-trace.svg) | [1:15 · Read both status values](../../../assets/illustrations/c-workshop/score-series/grow-19-result.svg) |
+| [220. Can we save six scores and keep the original five?](220-save-six.md) | [0:25 · Check the two positions](../../../assets/illustrations/c-workshop/score-series/grow-20-trace.svg) | [1:15 · Inspect the saved file](../../../assets/illustrations/c-workshop/score-series/grow-20-result.svg) |
+| [221. How could six rows still be the wrong answer?](221-proof-values.md) | [0:25 · Find a single changed field](../../../assets/illustrations/c-workshop/score-series/grow-21-trace.svg) | [1:15 · Check the mismatch](../../../assets/illustrations/c-workshop/score-series/grow-21-result.svg) |
+| [222. Why did copying the structure stop working?](222-independent-draft.md) | [0:25 · Compare the two allocations](../../../assets/illustrations/c-workshop/score-series/grow-22-trace.svg) | [1:15 · Read each first element](../../../assets/illustrations/c-workshop/score-series/grow-22-result.svg) |
+| [223. Can the first addition get through when the second fails?](223-two-arrivals.md) | [0:25 · Follow the pair](../../../assets/illustrations/c-workshop/score-series/grow-23-trace.svg) | [1:15 · Compare the two counts](../../../assets/illustrations/c-workshop/score-series/grow-23-result.svg) |
+| [224. Why can’t I divide by three any more?](224-handover-guide.md) | [0:25 · Trace the seven scores](../../../assets/illustrations/c-workshop/score-series/grow-24-trace.svg) | [1:15 · Check the calculation](../../../assets/illustrations/c-workshop/score-series/grow-24-result.svg) |
 
-## Finding photographs by date
+## Remove and restore a result
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [401 · Sammy, is that March or April?](401-envelope-date.md) | [0:38 · Two readings of 03/04/2024](../../../assets/illustrations/office-video/date-envelope-date-desk.png) | [1:10 · Write the date on the envelope](../../../assets/illustrations/office-video/date-envelope-date-result.png) |
-| [402 · Can we keep the number and the date together?](402-photo-fields.md) | [0:25 · Keep each print with its date](../../../assets/illustrations/office-video/date-photo-fields-desk.png) | [1:01 · Read one part of each card](../../../assets/illustrations/office-video/date-photo-fields-result.png) |
-| [403 · Where did the zero go?](403-date-width.md) | [0:35 · Make the space visible](../../../assets/illustrations/office-video/date-date-width-desk.png) | [1:13 · The value remains four](../../../assets/illustrations/office-video/date-date-width-result.png) |
-| [404 · Why did October come before April?](404-october-first.md) | [0:35 · Compare one character at a time](../../../assets/illustrations/office-video/date-october-first-desk.png) | [1:09 · Put the zero back](../../../assets/illustrations/office-video/date-october-first-result.png) |
-| [405 · Can the camera have taken that on 31 April?](405-last-day.md) | [0:40 · Turn the page after 30 April](../../../assets/illustrations/office-video/date-last-day-desk.png) | [1:16 · Look up April safely](../../../assets/illustrations/office-video/date-last-day-result.png) |
-| [406 · Why was there a 29 February in that diary?](406-leap-day.md) | [0:31 · Look for the extra day](../../../assets/illustrations/office-video/date-leap-day-desk.png) | [1:09 · Which rule decides?](../../../assets/illustrations/office-video/date-leap-day-result.png) |
-| [407 · Would you accept a date with a letter in it?](407-ten-characters.md) | [0:36 · Count both dashes](../../../assets/illustrations/office-video/date-ten-characters-desk.png) | [1:11 · Check the writing first](../../../assets/illustrations/office-video/date-ten-characters-result.png) |
-| [408 · How do the two digits become thirty one?](408-read-the-digits.md) | [0:36 · Read the day](../../../assets/illustrations/office-video/date-read-the-digits-desk.png) | [1:06 · Read two places from position 5](../../../assets/illustrations/office-video/date-read-the-digits-result.png) |
-| [409 · Did that mistake change the date we saved?](409-keep-the-good-date.md) | [0:41 · Which card can we change?](../../../assets/illustrations/office-video/date-keep-the-good-date-desk.png) | [1:09 · What remains after each attempt?](../../../assets/illustrations/office-video/date-keep-the-good-date-result.png) |
-| [410 · How would we catch a mistake that only happens in February?](410-calendar-cases.md) | [0:32 · One day makes a difference](../../../assets/illustrations/office-video/date-calendar-cases-desk.png) | [1:03 · A prediction worth checking](../../../assets/illustrations/office-video/date-calendar-cases-result.png) |
-| [411 · Which East entry picture came first?](411-which-print-first.md) | [0:35 · Read across until the figures differ](../../../assets/illustrations/office-video/date-which-print-first-desk.png) | [1:07 · When the year and month agree](../../../assets/illustrations/office-video/date-which-print-first-result.png) |
-| [412 · What if the photograph number has three digits?](412-separate-the-number.md) | [0:44 · The number changes width](../../../assets/illustrations/office-video/date-separate-the-number-desk.png) | [1:08 · Read each half separately](../../../assets/illustrations/office-video/date-separate-the-number-result.png) |
-| [413 · Two dates for photo eight. Which one do we keep?](413-one-note-per-print.md) | [0:37 · Which part repeats?](../../../assets/illustrations/office-video/date-one-note-per-print-desk.png) | [1:18 · Two cards stay on the list](../../../assets/illustrations/office-video/date-one-note-per-print-result.png) |
-| [414 · How do we read the dates from the file?](414-read-the-insert.md) | [0:34 · Check the ends of the file](../../../assets/illustrations/office-video/date-read-the-insert-desk.png) | [1:14 · The fourth line is still fourth](../../../assets/illustrations/office-video/date-read-the-insert-result.png) |
-| [415 · Did the first two lines sneak through?](415-refuse-the-copy.md) | [0:36 · What could change on line 1?](../../../assets/illustrations/office-video/date-refuse-the-copy-desk.png) | [1:14 · After line 3 is refused](../../../assets/illustrations/office-video/date-refuse-the-copy-result.png) |
-| [416 · Could you put the date beside East entry?](416-dates-beside-names.md) | [0:30 · Follow 55 to the second note](../../../assets/illustrations/office-video/date-dates-beside-names-desk.png) | [1:03 · Read both dates at once](../../../assets/illustrations/office-video/date-dates-beside-names-result.png) |
-| [417 · Do I put today’s date in the empty spaces?](417-dates-missing.md) | [0:41 · Check each picture against the dates](../../../assets/illustrations/office-video/date-dates-missing-desk.png) | [1:14 · Ask the photographer for four dates](../../../assets/illustrations/office-video/date-dates-missing-result.png) |
-| [418 · Where does this loose print belong?](418-no-such-page.md) | [0:32 · Start with the date insert](../../../assets/illustrations/office-video/date-no-such-page-desk.png) | [1:09 · Return a page only on success](../../../assets/illustrations/office-video/date-no-such-page-result.png) |
-| [419 · Did we take anything else that day?](419-one-visit.md) | [0:33 · Follow the dates down the insert](../../../assets/illustrations/office-video/date-one-visit-desk.png) | [1:05 · Finish the whole sheet](../../../assets/illustrations/office-video/date-one-visit-result.png) |
-| [420 · Does Friday count as well?](420-include-both-days.md) | [0:39 · Keep the two days you circled](../../../assets/illustrations/office-video/date-include-both-days-desk.png) | [1:10 · Which dates survive?](../../../assets/illustrations/office-video/date-include-both-days-result.png) |
-| [421 · Which one was the last picture we took?](421-latest-visit.md) | [0:36 · The latest day seen so far](../../../assets/illustrations/office-video/date-latest-visit-desk.png) | [1:04 · Go back for every match](../../../assets/illustrations/office-video/date-latest-visit-result.png) |
-| [422 · Can I have the dates in order and still keep my original?](422-date-order-copy.md) | [0:34 · Make room for February](../../../assets/illustrations/office-video/date-date-order-copy-desk.png) | [1:11 · Two ways to read the first four](../../../assets/illustrations/office-video/date-date-order-copy-result.png) |
-| [423 · Can I try the date again without starting over?](423-ask-for-a-day.md) | [0:34 · Leave the terminal open](../../../assets/illustrations/office-video/date-ask-for-a-day-desk.png) | [1:10 · Where does the loop go?](../../../assets/illustrations/office-video/date-ask-for-a-day-result.png) |
-| [424 · Which pages should I print for that visit?](424-visit-viewer.md) | [0:36 · Find both pictures from April 3](../../../assets/illustrations/office-video/date-visit-viewer-desk.png) | [1:10 · Which East entry did you want?](../../../assets/illustrations/office-video/date-visit-viewer-result.png) |
-| [425 · Can we see the two entrances side by side?](425-compare-prints.md) | [0:37 · Two separate cards](../../../assets/illustrations/office-video/date-compare-prints-desk.png) | [1:10 · Place the March print first](../../../assets/illustrations/office-video/date-compare-prints-result.png) |
-| [426 · Is that one day or two?](426-count-midnights.md) | [0:37 · One change of day](../../../assets/illustrations/office-video/date-count-midnights-desk.png) | [1:06 · What are you counting?](../../../assets/illustrations/office-video/date-count-midnights-result.png) |
-| [427 · What comes after the last day of March?](427-days-since-january.md) | [0:34 · How far have we counted?](../../../assets/illustrations/office-video/date-days-since-january-desk.png) | [1:05 · Measure from the same starting point](../../../assets/illustrations/office-video/date-days-since-january-result.png) |
-| [428 · How far is New Year’s Day from the night before?](428-across-new-year.md) | [0:32 · A new diary starts](../../../assets/illustrations/office-video/date-across-new-year-desk.png) | [1:15 · Two ways to number a day](../../../assets/illustrations/office-video/date-across-new-year-result.png) |
-| [429 · What would tell us we counted February twice?](429-check-the-gap.md) | [0:37 · A mistake can cancel out](../../../assets/illustrations/office-video/date-check-the-gap-desk.png) | [1:10 · Put the extra day between the dates](../../../assets/illustrations/office-video/date-check-the-gap-result.png) |
-| [430 · What if we’ve got three prints of the lift?](430-choose-a-pair.md) | [0:29 · Three ways of writing a caption](../../../assets/illustrations/office-video/date-choose-a-pair-desk.png) | [1:04 · Count both columns](../../../assets/illustrations/office-video/date-choose-a-pair-result.png) |
-| [431 · What should we check before we send those pictures?](431-proof-the-pair.md) | [0:34 · What belongs on each side?](../../../assets/illustrations/office-video/date-proof-the-pair-desk.png) | [1:05 · Keep the same gap and change a page](../../../assets/illustrations/office-video/date-proof-the-pair-result.png) |
-| [432 · Can I see the entrance before and after?](432-entrance-proof.md) | [0:28 · Two prints for East entry](../../../assets/illustrations/office-video/date-entrance-proof-desk.png) | [1:09 · Know when to ask for a choice](../../../assets/illustrations/office-video/date-entrance-proof-result.png) |
+| [225. Does a shorter list immediately use less storage?](225-shorter-list.md) | [0:25 · Read the active range](../../../assets/illustrations/c-workshop/score-series/grow-27-trace.svg) | [1:15 · Check the shorter list](../../../assets/illustrations/c-workshop/score-series/grow-27-result.svg) |
+| [226. Which records have to move when I take out the middle one?](226-close-gap.md) | [0:25 · Count the rows to move](../../../assets/illustrations/c-workshop/score-series/grow-28-trace.svg) | [1:15 · Inspect the saved row](../../../assets/illustrations/c-workshop/score-series/grow-28-result.svg) |
+| [227. Is position one always the first element?](227-select-picture.md) | [0:25 · Find the position field](../../../assets/illustrations/c-workshop/score-series/grow-29-trace.svg) | [1:15 · Check the count after removal](../../../assets/illustrations/c-workshop/score-series/grow-29-result.svg) |
+| [228. Do we need another allocation to replace one record?](228-space-for-ramp.md) | [0:25 · Reuse the last free element](../../../assets/illustrations/c-workshop/score-series/grow-30-trace.svg) | [1:15 · Read both measurements](../../../assets/illustrations/c-workshop/score-series/grow-30-result.svg) |
+| [229. Is putting the score back enough to undo the change?](229-put-it-back.md) | [0:25 · Compare two ways to put it back](../../../assets/illustrations/c-workshop/score-series/grow-31-trace.svg) | [1:15 · Check the original order](../../../assets/illustrations/c-workshop/score-series/grow-31-result.svg) |
+| [230. Why are there seven checks for five records?](230-check-positions.md) | [0:25 · Count the cases](../../../assets/illustrations/c-workshop/score-series/grow-32-trace.svg) | [1:15 · Try a deliberately wrong count](../../../assets/illustrations/c-workshop/score-series/grow-32-result.svg) |
 
-## Reading the camera clock
+## Make an index of the average program
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [433 · Which photograph did you take first?](433-camera-label.md) | [0:31 · Turn over the two photographs](../../../assets/illustrations/office-video/clock-camera-label-desk.png) | [1:18 · Read the hour first](../../../assets/illustrations/office-video/clock-camera-label-result.png) |
-| [434 · Why can’t I just take 958 away from 1003?](434-minute-scale.md) | [0:26 · Follow the minute hand](../../../assets/illustrations/office-video/clock-minute-scale-desk.png) | [1:16 · Count from midnight](../../../assets/illustrations/office-video/clock-minute-scale-result.png) |
-| [435 · What time is minute 598?](435-clock-face.md) | [0:39 · Recover the first label](../../../assets/illustrations/office-video/clock-clock-face-desk.png) | [1:05 · Two calculations for a label](../../../assets/illustrations/office-video/clock-clock-face-result.png) |
-| [436 · Can the camera really say 09:75?](436-clock-writing.md) | [0:35 · Which part needs attention?](../../../assets/illustrations/office-video/clock-clock-writing-desk.png) | [1:22 · Check each value](../../../assets/illustrations/office-video/clock-clock-writing-result.png) |
-| [437 · Where did my last good time go?](437-clock-desk.md) | [0:32 · Hold on to the confirmed time](../../../assets/illustrations/office-video/clock-clock-desk-desk.png) | [1:20 · The most recent good reading](../../../assets/illustrations/office-video/clock-clock-desk-result.png) |
-| [438 · Did we take both pictures at exactly the same time?](438-same-minute.md) | [0:34 · Two labels without seconds](../../../assets/illustrations/office-video/clock-same-minute-desk.png) | [1:21 · Turn the pair round](../../../assets/illustrations/office-video/clock-same-minute-result.png) |
-| [439 · Why does my answer have a minus sign?](439-signed-gap.md) | [0:29 · Read the proof from left to right](../../../assets/illustrations/office-video/clock-signed-gap-desk.png) | [1:06 · Keep the sign](../../../assets/illustrations/office-video/clock-signed-gap-result.png) |
-| [440 · Do you want the picture taken at ten as well?](440-clock-window.md) | [0:30 · Agree on the dividing minute](../../../assets/illustrations/office-video/clock-clock-window-desk.png) | [1:21 · Try the edges](../../../assets/illustrations/office-video/clock-clock-window-result.png) |
-| [441 · Is midnight earlier or later?](441-midnight-print.md) | [0:31 · Uncover the dates](../../../assets/illustrations/office-video/clock-midnight-print-desk.png) | [1:13 · Split at midnight](../../../assets/illustrations/office-video/clock-midnight-print-result.png) |
-| [442 · Will a date and a time fit on one line?](442-camera-slip.md) | [0:35 · One line with a space](../../../assets/illustrations/office-video/clock-camera-slip-desk.png) | [1:17 · After replacing the space](../../../assets/illustrations/office-video/clock-camera-slip-result.png) |
-| [443 · Why did Thursday end up with Wednesday’s time?](443-confirmed-slip.md) | [0:37 · Keep both versions](../../../assets/illustrations/office-video/clock-confirmed-slip-desk.png) | [1:19 · Replace both fields together](../../../assets/illustrations/office-video/clock-confirmed-slip-result.png) |
-| [444 · Can we check the whole night’s photographs before we print them?](444-night-shift.md) | [0:36 · Move down one line at a time](../../../assets/illustrations/office-video/clock-night-shift-desk.png) | [1:07 · Check the last three lines](../../../assets/illustrations/office-video/clock-night-shift-result.png) |
+| [231. Which comes first in an index, printf or scanf?](231-compare-captions.md) | [0:25 · Find the deciding characters](../../../assets/illustrations/c-workshop/score-series/grow-34-trace.svg) | [1:15 · Check order and equality](../../../assets/illustrations/c-workshop/score-series/grow-34-result.svg) |
+| [232. Why is printf listed twice in the same program?](232-page-slips.md) | [0:25 · Read the original sequence](../../../assets/illustrations/c-workshop/score-series/grow-35-trace.svg) | [1:15 · Keep both occurrences](../../../assets/illustrations/c-workshop/score-series/grow-35-result.svg) |
+| [233. Where should the second printf go?](233-file-the-slips.md) | [0:25 · Insert call 3](../../../assets/illustrations/c-workshop/score-series/grow-36-trace.svg) | [1:15 · Read the sorted index](../../../assets/illustrations/c-workshop/score-series/grow-36-result.svg) |
+| [234. Can I rely on qsort to put call one before call three?](234-two-lifts.md) | [0:25 · Compare names, then numbers](../../../assets/illustrations/c-workshop/score-series/grow-37-trace.svg) | [1:15 · Inspect the first two numbers](../../../assets/illustrations/c-workshop/score-series/grow-37-result.svg) |
+| [235. Would the old call numbers still lead us to the right place?](235-refresh-slips.md) | [0:25 · Compare the two source lists](../../../assets/illustrations/c-workshop/score-series/grow-38-trace.svg) | [1:15 · Find the first output again](../../../assets/illustrations/c-workshop/score-series/grow-38-result.svg) |
+| [236. Did sorting the names change the program?](236-desk-index.md) | [0:25 · Trace the second printf](../../../assets/illustrations/c-workshop/score-series/grow-39-trace.svg) | [1:15 · Compare both columns](../../../assets/illustrations/c-workshop/score-series/grow-39-result.svg) |
 
-## Comparing two cameras
+## Find every call to a function
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [445 · Why have we got three different times in one photograph?](445-clock-check.md) | [0:33 · One clock at reception](../../../assets/illustrations/office-video/shoot-clock-check-desk.png) | [1:16 · Reference minus camera](../../../assets/illustrations/office-video/shoot-clock-check-result.png) |
-| [446 · Did the sign go up before it arrived?](446-second-camera.md) | [0:33 · Check the camera letters](../../../assets/illustrations/office-video/shoot-second-camera-desk.png) | [1:19 · Keep the original beside the copy](../../../assets/illustrations/office-video/shoot-second-camera-result.png) |
-| [447 · Why is last night’s picture in today’s folder?](447-date-edge.md) | [0:30 · Start on Thursday](../../../assets/illustrations/office-video/shoot-date-edge-desk.png) | [1:21 · Keep the day with the time](../../../assets/illustrations/office-video/shoot-date-edge-result.png) |
-| [448 · Is four minutes still the right correction?](448-check-again.md) | [0:34 · Cover the second reading](../../../assets/illustrations/office-video/shoot-check-again-desk.png) | [1:15 · Compare the two checks](../../../assets/illustrations/office-video/shoot-check-again-result.png) |
-| [449 · What if I don’t know which camera took it?](449-whose-camera.md) | [0:33 · One morning, two checked cameras](../../../assets/illustrations/office-video/shoot-whose-camera-desk.png) | [1:22 · Check the corrected minute](../../../assets/illustrations/office-video/shoot-whose-camera-result.png) |
-| [450 · Which photograph is closest to ten o’clock?](450-closest-print.md) | [0:32 · Find the distance from ten](../../../assets/illustrations/office-video/shoot-closest-print-desk.png) | [1:18 · Return the original labels](../../../assets/illustrations/office-video/shoot-closest-print-result.png) |
-| [451 · Why are these prints in the same order as before?](451-tray-order.md) | [0:37 · Make room for number 3](../../../assets/illustrations/office-video/shoot-tray-order-desk.png) | [1:18 · Follow the sleeve numbers](../../../assets/illustrations/office-video/shoot-tray-order-result.png) |
-| [452 · Can I have the whole list before I send the prints out?](452-morning-proof.md) | [0:42 · Check the morning list](../../../assets/illustrations/office-video/shoot-morning-proof-desk.png) | [1:18 · Find the photograph on line three](../../../assets/illustrations/office-video/shoot-morning-proof-result.png) |
+| [237. Why did the search miss the line that prints the average?](237-every-lift.md) | [0:25 · Trace the direct search](../../../assets/illustrations/c-workshop/score-series/grow-41-trace.svg) | [1:15 · Check both matches](../../../assets/illustrations/c-workshop/score-series/grow-41-result.svg) |
+| [238. Why start the comparison at index one?](238-neighbouring-slips.md) | [0:25 · Compare two pairs](../../../assets/illustrations/c-workshop/score-series/grow-42-trace.svg) | [1:15 · Read the two original call numbers](../../../assets/illustrations/c-workshop/score-series/grow-42-result.svg) |
+| [239. How can we report printf on just one line?](239-caption-groups.md) | [0:25 · Mark the group boundaries](../../../assets/illustrations/c-workshop/score-series/grow-43-trace.svg) | [1:15 · Read the summary](../../../assets/illustrations/c-workshop/score-series/grow-43-result.svg) |
+| [240. Will bsearch always give me the first printf?](240-one-answer.md) | [0:25 · Identify the valid answers](../../../assets/illustrations/c-workshop/score-series/grow-44-trace.svg) | [1:15 · Read one possible run](../../../assets/illustrations/c-workshop/score-series/grow-44-result.svg) |
+| [241. What makes this search stop at the first printf?](241-left-edge.md) | [0:25 · Follow the left boundary](../../../assets/illustrations/c-workshop/score-series/grow-45-trace.svg) | [1:15 · Check the first occurrence](../../../assets/illustrations/c-workshop/score-series/grow-45-result.svg) |
+| [242. Why does the loop stop before index two?](242-both-edges.md) | [0:25 · Mark the two boundaries](../../../assets/illustrations/c-workshop/score-series/grow-46-trace.svg) | [1:15 · Read every call number](../../../assets/illustrations/c-workshop/score-series/grow-46-result.svg) |
+| [243. How do we know we found the right two calls?](243-check-captions.md) | [0:25 · Compare every result](../../../assets/illustrations/c-workshop/score-series/grow-47-trace.svg) | [1:15 · Check the five requests](../../../assets/illustrations/c-workshop/score-series/grow-47-result.svg) |
 
-## Saving a print report
+## Read a search result
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [453 · What do you want me to save?](453-proof-line.md) | [0:39 · Which ten o’clock photograph?](../../../assets/illustrations/office-video/report-proof-line-desk.png) | [1:13 · Plan one line of text](../../../assets/illustrations/office-video/report-proof-line-result.png) |
-| [454 · Why is the sleeve number missing?](454-measure-line.md) | [0:31 · One place short](../../../assets/illustrations/office-video/report-measure-line-desk.png) | [1:03 · Read the return value](../../../assets/illustrations/office-video/report-measure-line-result.png) |
-| [455 · Can I save this without writing over yesterday’s copy?](455-single-proof.md) | [0:41 · Before the first attempt](../../../assets/illustrations/office-video/report-single-proof-desk.png) | [1:16 · Use the same name twice](../../../assets/illustrations/office-video/report-single-proof-result.png) |
-| [456 · How do I know there isn’t a second line?](456-read-the-slip.md) | [0:32 · The same first line](../../../assets/illustrations/office-video/report-read-the-slip-desk.png) | [1:06 · Ask for another line](../../../assets/illustrations/office-video/report-read-the-slip-result.png) |
-| [457 · If the second line is wrong, what happens to the first?](457-hold-the-tray.md) | [0:34 · Keep the first tray](../../../assets/illustrations/office-video/report-hold-the-tray-desk.png) | [1:09 · After the second attempt](../../../assets/illustrations/office-video/report-hold-the-tray-result.png) |
-| [458 · Can I open the list tomorrow?](458-save-the-tray.md) | [0:37 · Two different jobs](../../../assets/illustrations/office-video/report-save-the-tray-desk.png) | [1:10 · Open the saved list](../../../assets/illustrations/office-video/report-save-the-tray-result.png) |
-| [459 · How did you find the mistake so quickly?](459-inspect-the-copy.md) | [0:37 · The same times in both copies](../../../assets/illustrations/office-video/report-inspect-the-copy-desk.png) | [1:07 · Look up the two sleeves](../../../assets/illustrations/office-video/report-inspect-the-copy-result.png) |
-| [460 · Can I take this copy to the meeting?](460-verified-report.md) | [0:35 · Two names on the command line](../../../assets/illustrations/office-video/report-verified-report-desk.png) | [1:13 · Before handing over the copy](../../../assets/illustrations/office-video/report-verified-report-result.png) |
+| [244. How can three unsuccessful searches give different answers?](244-missing-position.md) | [0:25 · Mark the gaps](../../../assets/illustrations/c-workshop/score-series/lookup-01-trace.svg) | [1:15 · Compare three empty ranges](../../../assets/illustrations/c-workshop/score-series/lookup-01-result.svg) |
+| [245. What does the search do when the length is zero?](245-empty-guide.md) | [0:25 · Read only the stated length](../../../assets/illustrations/c-workshop/score-series/lookup-02-trace.svg) | [1:15 · Follow the upper boundary](../../../assets/illustrations/c-workshop/score-series/lookup-02-result.svg) |
+| [246. Will C recognise Printf if I use a capital P?](246-capital-letter.md) | [0:25 · Compare the first character](../../../assets/illustrations/c-workshop/score-series/lookup-03-trace.svg) | [1:15 · Read the three comparisons](../../../assets/illustrations/c-workshop/score-series/lookup-03-result.svg) |
 
-## Match photo numbers to captions
+## Compare the text in a name
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [461 · Which ten o’clock picture shows the entrance?](461-number-on-the-back.md) | [0:38 · Two entries at ten](../../../assets/illustrations/office-video/match-number-on-the-back-desk.png) | [1:22 · Turn the photographs over](../../../assets/illustrations/office-video/match-number-on-the-back-result.png) |
-| [462 · How do I keep the number and the words together?](462-caption-card.md) | [0:37 · Describe one card](../../../assets/illustrations/office-video/match-caption-card-desk.png) | [1:12 · Choose a complete card](../../../assets/illustrations/office-video/match-caption-card-result.png) |
-| [463 · Where is photo forty four in a tray of four prints?](463-four-caption-cards.md) | [0:33 · Four places on the desk](../../../assets/illustrations/office-video/match-four-caption-cards-desk.png) | [1:16 · Two numbers on the same row](../../../assets/illustrations/office-video/match-four-caption-cards-result.png) |
-| [464 · How do I get the computer to look for me?](464-find-one-print.md) | [0:38 · Keep the request still](../../../assets/illustrations/office-video/match-find-one-print-desk.png) | [1:12 · Where the search stops](../../../assets/illustrations/office-video/match-find-one-print-result.png) |
-| [465 · Why have I got two pictures of the same entrance?](465-both-entrances.md) | [0:37 · Look above the door](../../../assets/illustrations/office-video/match-both-entrances-desk.png) | [1:19 · Find the two visits](../../../assets/illustrations/office-video/match-both-entrances-result.png) |
-| [466 · What if two different pictures both say forty four?](466-conflicting-cards.md) | [0:32 · A suspect pair](../../../assets/illustrations/office-video/match-conflicting-cards-desk.png) | [1:06 · Three kinds of reply](../../../assets/illustrations/office-video/match-conflicting-cards-result.png) |
-| [467 · Can I see the card you found?](467-borrow-a-card.md) | [0:32 · Where the cards live](../../../assets/illustrations/office-video/match-borrow-a-card-desk.png) | [1:08 · Check the returned pointer](../../../assets/illustrations/office-video/match-borrow-a-card-result.png) |
-| [468 · Do I need to write another search for the full guide?](468-album-caption.md) | [0:38 · Match the field names](../../../assets/illustrations/office-video/match-album-caption-desk.png) | [1:13 · One number per picture](../../../assets/illustrations/office-video/match-album-caption-result.png) |
-| [469 · Can we use the list we’ve already typed?](469-read-the-guide.md) | [0:34 · Count pictures below the heading](../../../assets/illustrations/office-video/match-read-the-guide-desk.png) | [1:14 · A separate practice file](../../../assets/illustrations/office-video/match-read-the-guide-result.png) |
-| [470 · What’s wrong with typing 44A?](470-number-request.md) | [0:37 · Read the complete request](../../../assets/illustrations/office-video/match-number-request-desk.png) | [1:12 · Make a trailing space visible](../../../assets/illustrations/office-video/match-number-request-result.png) |
-| [471 · Can I look up another photo without starting again?](471-ask-for-a-print.md) | [0:34 · One guide, several requests](../../../assets/illustrations/office-video/match-ask-for-a-print-desk.png) | [1:05 · Four requests in one session](../../../assets/illustrations/office-video/match-ask-for-a-print-result.png) |
-| [472 · Is photo 44 on page 44?](472-keep-the-caption.md) | [0:33 · Count from the first picture](../../../assets/illustrations/office-video/match-keep-the-caption-desk.png) | [1:04 · What goes on the note?](../../../assets/illustrations/office-video/match-keep-the-caption-result.png) |
-| [473 · Which print was third when we started?](473-trace-the-print.md) | [0:32 · Find the same camera reading](../../../assets/illustrations/office-video/match-trace-the-print-desk.png) | [1:11 · Keep the original line with the print](../../../assets/illustrations/office-video/match-trace-the-print-result.png) |
-| [474 · Where did the number 44 come from?](474-read-one-sleeve.md) | [0:31 · Read the label on the sleeve](../../../assets/illustrations/office-video/match-read-one-sleeve-desk.png) | [1:01 · One line goes to two readers](../../../assets/illustrations/office-video/match-read-one-sleeve-result.png) |
-| [475 · What if I copy only half the label?](475-correct-a-sleeve.md) | [0:45 · Keep the last complete label](../../../assets/illustrations/office-video/match-correct-a-sleeve-desk.png) | [1:15 · Read the message before the number](../../../assets/illustrations/office-video/match-correct-a-sleeve-result.png) |
-| [476 · Can the same camera take two photos in a minute?](476-two-sleeves.md) | [0:38 · What has been repeated?](../../../assets/illustrations/office-video/match-two-sleeves-desk.png) | [1:08 · Watch the total](../../../assets/illustrations/office-video/match-two-sleeves-result.png) |
-| [477 · How do I know I have the whole list?](477-original-sheet.md) | [0:32 · One line for each sleeve](../../../assets/illustrations/office-video/match-original-sheet-desk.png) | [1:09 · Two different endings](../../../assets/illustrations/office-video/match-original-sheet-result.png) |
-| [478 · What if the two lists have the same length but a different order?](478-compare-the-label.md) | [0:33 · Check line three on both sheets](../../../assets/illustrations/office-video/match-compare-the-label-desk.png) | [1:16 · Use the sheet in original order](../../../assets/illustrations/office-video/match-compare-the-label-result.png) |
-| [479 · What happens if just one photo has no caption?](479-check-the-set.md) | [0:44 · Four requests for the guide](../../../assets/illustrations/office-video/match-check-the-set-desk.png) | [1:19 · Report every missing number](../../../assets/illustrations/office-video/match-check-the-set-result.png) |
-| [480 · Which ten o’clock picture shows the entrance?](480-caption-the-report.md) | [0:35 · Trace the second print](../../../assets/illustrations/office-video/match-caption-the-report-desk.png) | [1:08 · Which photograph shows the entrance?](../../../assets/illustrations/office-video/match-caption-the-report-result.png) |
-| [481 · Can both lookups succeed and both captions be wrong?](481-swapped-numbers.md) | [0:34 · Check the subjects first](../../../assets/illustrations/office-video/match-swapped-numbers-desk.png) | [1:16 · Two successful searches, two wrong labels](../../../assets/illustrations/office-video/match-swapped-numbers-result.png) |
-| [482 · How do we find both mistakes in one pass?](482-check-the-backs.md) | [0:39 · Read the backs in original order](../../../assets/illustrations/office-video/match-check-the-backs-desk.png) | [1:10 · Show only the differences](../../../assets/illustrations/office-video/match-check-the-backs-result.png) |
-| [483 · Is Lift short for Lift lobby?](483-approved-wording.md) | [0:30 · Read beyond the first four letters](../../../assets/illustrations/office-video/match-approved-wording-desk.png) | [1:01 · Compare only after a match](../../../assets/illustrations/office-video/match-approved-wording-result.png) |
-| [484 · Are these the four labels we agreed to print?](484-meeting-labels.md) | [0:32 · Check the second label](../../../assets/illustrations/office-video/match-meeting-labels-desk.png) | [1:08 · Hold the labels until the numbers agree](../../../assets/illustrations/office-video/match-meeting-labels-result.png) |
+| [247. Can a search accept PrInTf and still show me what I typed?](247-same-key.md) | [0:25 · Keep the input](../../../assets/illustrations/c-workshop/score-series/lookup-04-trace.svg) | [1:15 · Check both spellings](../../../assets/illustrations/c-workshop/score-series/lookup-04-result.svg) |
+| [248. Why did SCANF move below printf when I sorted the list?](248-sort-the-keys.md) | [0:25 · Pair the two spellings](../../../assets/illustrations/c-workshop/score-series/lookup-05-trace.svg) | [1:15 · Read both fields after sorting](../../../assets/illustrations/c-workshop/score-series/lookup-05-result.svg) |
+| [249. If I ask for printf, should fprintf be in the answer?](249-desk-matches.md) | [0:25 · Compare the whole name](../../../assets/illustrations/c-workshop/score-series/lookup-06-trace.svg) | [1:15 · Read an exact result](../../../assets/illustrations/c-workshop/score-series/lookup-06-result.svg) |
+| [250. How can two functions account for three calls?](250-desk-repeats.md) | [0:25 · Count one name at a time](../../../assets/illustrations/c-workshop/score-series/lookup-07-trace.svg) | [1:15 · Check both totals](../../../assets/illustrations/c-workshop/score-series/lookup-07-result.svg) |
+| [251. How much of a name do I have to type to find snprintf?](251-desk-prefix.md) | [0:25 · Narrow the prefix](../../../assets/illustrations/c-workshop/score-series/lookup-08-trace.svg) | [1:15 · Check two letters](../../../assets/illustrations/c-workshop/score-series/lookup-08-result.svg) |
+| [252. Where does printf start inside snprintf?](252-part-of-caption.md) | [0:25 · Count the leading letters](../../../assets/illustrations/c-workshop/score-series/lookup-09-trace.svg) | [1:15 · Check every offset](../../../assets/illustrations/c-workshop/score-series/lookup-09-result.svg) |
 
-## Check the printer’s reply
+## Choose a search method
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [485 · Do I need to recompile when a caption changes?](485-read-the-note.md) | [0:40 · Open the approval file as text](../../../assets/illustrations/office-video/approval-read-the-note-desk.png) | [1:12 · The filename follows the command](../../../assets/illustrations/office-video/approval-read-the-note-result.png) |
-| [486 · Do different rows mean different photographs?](486-compare-lists.md) | [0:33 · Compare the same position](../../../assets/illustrations/office-video/approval-compare-lists-desk.png) | [1:05 · What have we established?](../../../assets/illustrations/office-video/approval-compare-lists-result.png) |
-| [487 · The entrance is there, so what’s missing?](487-check-the-words.md) | [0:33 · Which entrance did we approve?](../../../assets/illustrations/office-video/approval-check-the-words-desk.png) | [1:05 · Read both kinds of difference](../../../assets/illustrations/office-video/approval-check-the-words-result.png) |
-| [488 · How could all four be right and the order still be wrong?](488-extra-prints.md) | [0:27 · Start with the printer’s reply](../../../assets/illustrations/office-video/approval-extra-prints-desk.png) | [1:07 · Which print is left over?](../../../assets/illustrations/office-video/approval-extra-prints-result.png) |
-| [489 · How many things should we ask the printer to check?](489-approved-set.md) | [0:35 · Keep three separate counts](../../../assets/illustrations/office-video/approval-approved-set-desk.png) | [1:09 · Count the caption change once](../../../assets/illustrations/office-video/approval-approved-set-result.png) |
-| [490 · If a new file is rejected, what’s still on my screen?](490-last-good-list.md) | [0:34 · Why the replacement stops](../../../assets/illustrations/office-video/approval-last-good-list-desk.png) | [1:06 · Which file is on display?](../../../assets/illustrations/office-video/approval-last-good-list-result.png) |
-| [491 · Can I save the printer’s order without changing our list?](491-export-captions.md) | [0:34 · Which order goes to the printer?](../../../assets/illustrations/office-video/approval-export-captions-desk.png) | [1:04 · A new file for the checked copy](../../../assets/illustrations/office-video/approval-export-captions-result.png) |
-| [492 · Did we save the right pictures in the right order?](492-verify-export.md) | [0:34 · When does order matter?](../../../assets/illustrations/office-video/approval-verify-export-desk.png) | [1:10 · Read the fields, then compare](../../../assets/illustrations/office-video/approval-verify-export-result.png) |
+| [253. Is pressing Enter the same as reaching the end of input?](253-read-caption.md) | [0:25 · Read the keyboard states](../../../assets/illustrations/c-workshop/score-series/lookup-10-trace.svg) | [1:15 · Try two runs](../../../assets/illustrations/c-workshop/score-series/lookup-10-result.svg) |
+| [254. Can I correct the spelling without restarting the program?](254-try-another.md) | [0:25 · Decide whether to ask again](../../../assets/illustrations/c-workshop/score-series/lookup-11-trace.svg) | [1:15 · Correct the search](../../../assets/illustrations/c-workshop/score-series/lookup-11-result.svg) |
+| [255. Why does print give us zero, one and four matches?](255-reception-search.md) | [0:25 · Compare the rules](../../../assets/illustrations/c-workshop/score-series/lookup-12-trace.svg) | [1:15 · Read the counts in order](../../../assets/illustrations/c-workshop/score-series/lookup-12-result.svg) |
 
-## Test the caption checker
+## Compare C99 and C11 keywords
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [493 · How do I test a C function on its own?](493-one-decision.md) | [0:42 · One question for the function](../../../assets/illustrations/office-video/test-one-decision-desk.png) | [1:10 · Who supplied each answer?](../../../assets/illustrations/office-video/test-one-decision-result.png) |
-| [494 · How can saying no be a pass?](494-a-good-refusal.md) | [0:34 · One picture is missing](../../../assets/illustrations/office-video/test-a-good-refusal-desk.png) | [1:02 · Change just the prediction](../../../assets/illustrations/office-video/test-a-good-refusal-result.png) |
-| [495 · Which of the three counts did we forget to check?](495-decision-cases.md) | [0:46 · Change one count at a time](../../../assets/illustrations/office-video/test-decision-cases-desk.png) | [1:16 · Keep the name beside the result](../../../assets/illustrations/office-video/test-decision-cases-result.png) |
-| [496 · Would one short caption count as two mistakes?](496-one-word-change.md) | [0:44 · Two copies of photo 44](../../../assets/illustrations/office-video/test-one-word-change-desk.png) | [1:21 · Check the counts as well as the decision](../../../assets/illustrations/office-video/test-one-word-change-result.png) |
-| [497 · Can I test two different photos with the same caption?](497-two-entrance-test.md) | [0:35 · Use the same words for both photographs](../../../assets/illustrations/office-video/test-two-entrance-test-desk.png) | [1:17 · Keep the three counts in order](../../../assets/illustrations/office-video/test-two-entrance-test-result.png) |
-| [498 · What should stay the same when two photographs change places?](498-turn-the-pair.md) | [0:35 · Keep each caption with its photograph](../../../assets/illustrations/office-video/test-turn-the-pair-desk.png) | [1:05 · One change, two predictions](../../../assets/illustrations/office-video/test-turn-the-pair-result.png) |
-| [499 · Did the reader keep the old list when it refused the new one?](499-refuse-and-keep.md) | [0:35 · Keep two independent copies](../../../assets/illustrations/office-video/test-refuse-and-keep-desk.png) | [1:09 · A refusal needs a reason](../../../assets/illustrations/office-video/test-refuse-and-keep-result.png) |
-| [500 · Can I check all the printer’s replies with one command?](500-caption-checks.md) | [0:39 · Predict the result for each readable file](../../../assets/illustrations/office-video/test-caption-checks-desk.png) | [1:09 · A passing test can find a bad reply](../../../assets/illustrations/office-video/test-caption-checks-result.png) |
+| [256. Did C11 add seven keywords or just seven more lines?](256-count-editions.md) | [0:25 · Read a declaration](../../../assets/illustrations/c-workshop/score-series/lookup-15-trace.svg) | [1:15 · Compare table lengths](../../../assets/illustrations/c-workshop/score-series/lookup-15-result.svg) |
+| [257. Does int have the same index in both tables?](257-follow-the-id.md) | [0:25 · Read the local order](../../../assets/illustrations/c-workshop/score-series/lookup-16-trace.svg) | [1:15 · Follow the word](../../../assets/illustrations/c-workshop/score-series/lookup-16-result.svg) |
+| [258. Why is equal a problem in a sorted list?](258-order-the-ids.md) | [0:25 · Read the sign](../../../assets/illustrations/c-workshop/score-series/lookup-17-trace.svg) | [1:15 · Check both tables](../../../assets/illustrations/c-workshop/score-series/lookup-17-result.svg) |
+| [259. How can we find the new words without searching from the top every time?](259-compare-piles.md) | [0:25 · Keep the first C99 word in place](../../../assets/illustrations/c-workshop/score-series/lookup-18-trace.svg) | [1:15 · Read the seven additions](../../../assets/illustrations/c-workshop/score-series/lookup-18-result.svg) |
+| [260. What will the two lists say about printf?](260-change-edition.md) | [0:25 · Separate the three questions](../../../assets/illustrations/c-workshop/score-series/lookup-19-trace.svg) | [1:15 · Try a library name](../../../assets/illustrations/c-workshop/score-series/lookup-19-result.svg) |
+| [261. What happens to our seven words if the next file ends after six?](261-keep-working-guide.md) | [0:25 · Check before replacing](../../../assets/illustrations/c-workshop/score-series/lookup-20-trace.svg) | [1:15 · Check the retained count](../../../assets/illustrations/c-workshop/score-series/lookup-20-result.svg) |
 
-## Comparing files line by line in C
+## Check the file against the tables
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [501 · Which line do you want me to change?](501-which-line.md) | [0:37 · Read the two copies together](../../../assets/illustrations/office-video/line-which-line-desk.png) | [1:15 · Which number should Islam give the printer?](../../../assets/illustrations/office-video/line-which-line-result.png) |
-| [502 · Can we read both files without touching the originals?](502-open-the-pair.md) | [0:37 · Two files, two places to read](../../../assets/illustrations/office-video/line-open-the-pair-desk.png) | [1:14 · If the second name is wrong](../../../assets/illustrations/office-video/line-open-the-pair-result.png) |
-| [503 · Why is there a gap after the heading?](503-read-the-heading.md) | [0:36 · Eight visible characters](../../../assets/illustrations/office-video/line-read-the-heading-desk.png) | [1:22 · Let the program show the ending](../../../assets/illustrations/office-video/line-read-the-heading-result.png) |
-| [504 · Can one line take two reads?](504-half-a-heading.md) | [0:35 · Six places in the buffer](../../../assets/illustrations/office-video/line-half-a-heading-desk.png) | [1:12 · One heading in two pieces](../../../assets/illustrations/office-video/line-half-a-heading-result.png) |
-| [505 · When is it safe to count another line?](505-count-whole-lines.md) | [0:41 · What did the reader give us?](../../../assets/illustrations/office-video/line-count-whole-lines-desk.png) | [1:25 · Count each complete line once](../../../assets/illustrations/office-video/line-count-whole-lines-result.png) |
-| [506 · How do I keep my place in both files?](506-read-in-pairs.md) | [0:32 · Keep both lines until you compare them](../../../assets/illustrations/office-video/line-read-in-pairs-desk.png) | [1:06 · Check the headings](../../../assets/illustrations/office-video/line-read-in-pairs-result.png) |
-| [507 · Which line should I read back to the printer?](507-first-changed-line.md) | [0:36 · Move down only after a match](../../../assets/illustrations/office-video/line-first-changed-line-desk.png) | [1:02 · Give the printer the actual words](../../../assets/illustrations/office-video/line-first-changed-line-result.png) |
-| [508 · Why did the program miss the last photograph?](508-a-shorter-copy.md) | [0:33 · After the fourth pair](../../../assets/illustrations/office-video/line-a-shorter-copy-desk.png) | [1:19 · Which stream still has text?](../../../assets/illustrations/office-video/line-a-shorter-copy-result.png) |
-| [509 · Is a blank line the end of the file?](509-an-empty-line.md) | [0:31 · Can you put the cursor on line three?](../../../assets/illustrations/office-video/line-an-empty-line-desk.png) | [1:06 · Empty line or end of file?](../../../assets/illustrations/office-video/line-an-empty-line-result.png) |
-| [510 · Can we give each outcome a name?](510-paired-read-results.md) | [0:39 · Name the outcome of one pair](../../../assets/illustrations/office-video/line-paired-read-results-desk.png) | [1:11 · The line after the change](../../../assets/illustrations/office-video/line-paired-read-results-result.png) |
-| [511 · Where exactly does Lift become Left?](511-point-to-the-column.md) | [0:31 · Turn left or take the lift?](../../../assets/illustrations/office-video/line-point-to-the-column-desk.png) | [1:06 · The editor and the array](../../../assets/illustrations/office-video/line-point-to-the-column-result.png) |
-| [512 · Why do both captions look the same?](512-a-space-apart.md) | [0:37 · Where did the extra space go?](../../../assets/illustrations/office-video/line-a-space-apart-desk.png) | [1:23 · Name a character you cannot see](../../../assets/illustrations/office-video/line-a-space-apart-result.png) |
-| [513 · What can I print when one line runs out?](513-a-line-ends.md) | [0:31 · What occupies column eight?](../../../assets/illustrations/office-video/line-a-line-ends-desk.png) | [1:20 · The line ends but the file continues](../../../assets/illustrations/office-video/line-a-line-ends-result.png) |
-| [514 · Did somebody really change three captions?](514-out-of-step.md) | [0:32 · Follow the lift down one place](../../../assets/illustrations/office-video/line-out-of-step-desk.png) | [1:17 · What did we count?](../../../assets/illustrations/office-video/line-out-of-step-result.png) |
-| [515 · Which file couldn’t you read?](515-which-input.md) | [0:34 · Which reader had a problem?](../../../assets/illustrations/office-video/line-which-input-desk.png) | [1:06 · A useful message has a filename](../../../assets/illustrations/office-video/line-which-input-result.png) |
-| [516 · Can I check the next copy without changing the program?](516-compare-lines.md) | [0:35 · Read the command in order](../../../assets/illustrations/office-video/line-compare-lines-desk.png) | [1:10 · Read the first difference back](../../../assets/illustrations/office-video/line-compare-lines-result.png) |
+| [262. Why was a correctly spelt keyword refused?](262-read-the-refusal.md) | [0:25 · Check the third line](../../../assets/illustrations/c-workshop/score-series/lookup-22-trace.svg) | [1:15 · Compare the two inputs](../../../assets/illustrations/c-workshop/score-series/lookup-22-result.svg) |
+| [263. Which line did the second _Alignof repeat?](263-remember-a-line.md) | [0:25 · Trace the repeated spelling](../../../assets/illustrations/c-workshop/score-series/lookup-23-trace.svg) | [1:15 · Read the pair](../../../assets/illustrations/c-workshop/score-series/lookup-23-result.svg) |
+| [264. Can we tell which word is missing just from the duplicate?](264-check-the-labels.md) | [0:25 · Compare the same line](../../../assets/illustrations/c-workshop/score-series/lookup-24-trace.svg) | [1:15 · Read before editing](../../../assets/illustrations/c-workshop/score-series/lookup-24-result.svg) |
+| [265. If I sort the words, how do I get back to the file?](265-keep-id-and-page.md) | [0:25 · Keep two numbers](../../../assets/illustrations/c-workshop/score-series/lookup-25-trace.svg) | [1:15 · Read the file references](../../../assets/illustrations/c-workshop/score-series/lookup-25-result.svg) |
+| [266. Which word stays on the same line after reversing seven entries?](266-pair-the-pages.md) | [0:25 · Trace the middle word](../../../assets/illustrations/c-workshop/score-series/lookup-26-trace.svg) | [1:15 · Compare the two orders](../../../assets/illustrations/c-workshop/score-series/lookup-26-result.svg) |
+| [267. Can I change both the file and the search term without recompiling?](267-answer-the-printer.md) | [0:25 · Separate the arguments](../../../assets/illustrations/c-workshop/score-series/lookup-27-trace.svg) | [1:15 · Read the line numbers](../../../assets/illustrations/c-workshop/score-series/lookup-27-result.svg) |
 
-## Comparing long lines in C
+## Make a keyword index for the average program
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [517 · Why did the comparison stop at the entrance?](517-beyond-sixteen.md) | [0:32 · Where is the first change?](../../../assets/illustrations/office-video/proofs-beyond-sixteen-desk.png) | [1:02 · Three answers about one line](../../../assets/illustrations/office-video/proofs-beyond-sixteen-result.png) |
-| [518 · How can I read a line that won’t fit?](518-one-byte-forward.md) | [0:33 · Read past the final e](../../../assets/illustrations/office-video/proofs-one-byte-forward-desk.png) | [1:03 · What comes after the line feed?](../../../assets/illustrations/office-video/proofs-one-byte-forward-result.png) |
-| [519 · Where do I start counting again?](519-count-the-caption.md) | [0:38 · Finish the line once](../../../assets/illustrations/office-video/proofs-count-the-caption-desk.png) | [1:12 · Read the widths from top to bottom](../../../assets/illustrations/office-video/proofs-count-the-caption-result.png) |
-| [520 · Which caption needs the most room?](520-widest-print.md) | [0:28 · Two corridors, one width](../../../assets/illustrations/office-video/proofs-widest-print-desk.png) | [1:02 · Which line survives the tie?](../../../assets/illustrations/office-video/proofs-widest-print-result.png) |
-| [521 · Can you show me just column seventeen?](521-column-on-demand.md) | [0:36 · Give both numbers](../../../assets/illustrations/office-video/proofs-column-on-demand-desk.png) | [1:22 · A space has a position](../../../assets/illustrations/office-video/proofs-column-on-demand-result.png) |
-| [522 · Did the printer use the same letter?](522-two-long-captions.md) | [0:32 · A difference you cannot hear](../../../assets/illustrations/office-video/proofs-two-long-captions-desk.png) | [1:02 · Keep the first unequal pair](../../../assets/illustrations/office-video/proofs-two-long-captions-result.png) |
-| [523 · What happened to the start of the next line?](523-hold-the-short-side.md) | [0:33 · Wait at the end of the shorter line](../../../assets/illustrations/office-video/proofs-hold-the-short-side-desk.png) | [1:05 · Does line three still agree?](../../../assets/illustrations/office-video/proofs-hold-the-short-side-result.png) |
-| [524 · Are there any more pictures on the second sheet?](524-two-more-prints.md) | [0:31 · Carry on past the ramp](../../../assets/illustrations/office-video/proofs-two-more-prints-desk.png) | [1:06 · When can we stop?](../../../assets/illustrations/office-video/proofs-two-more-prints-result.png) |
-| [525 · Can a line finish without a newline?](525-last-letter.md) | [0:35 · After the last letter](../../../assets/illustrations/office-video/proofs-last-letter-desk.png) | [1:19 · Finish the line exactly once](../../../assets/illustrations/office-video/proofs-last-letter-result.png) |
-| [526 · Should I report a missing newline?](526-ending-policy.md) | [0:35 · What happens if another caption follows?](../../../assets/illustrations/office-video/proofs-ending-policy-desk.png) | [1:24 · The rule for this job](../../../assets/illustrations/office-video/proofs-ending-policy-result.png) |
-| [527 · How many lines shall I ask them to check?](527-all-corrections.md) | [0:36 · Mark the margin once per line](../../../assets/illustrations/office-video/proofs-all-corrections-desk.png) | [1:22 · Which number goes on the phone slip?](../../../assets/illustrations/office-video/proofs-all-corrections-result.png) |
-| [528 · Can I take a list of corrections to the printer?](528-review-lines.md) | [0:32 · Keep the order of the two files](../../../assets/illustrations/office-video/proofs-review-lines-desk.png) | [1:16 · Read all the way across](../../../assets/illustrations/office-video/proofs-review-lines-result.png) |
+| [268. Why are there two entries for line three?](268-choose-a-heading.md) | [0:25 · Read the declaration](../../../assets/illustrations/c-workshop/score-series/lookup-29-trace.svg) | [1:15 · Follow the occurrence list](../../../assets/illustrations/c-workshop/score-series/lookup-29-result.svg) |
+| [269. How do I put a comma between the numbers without leaving one at the end?](269-print-the-gaps.md) | [0:25 · Build the fourth row](../../../assets/illustrations/c-workshop/score-series/lookup-30-trace.svg) | [1:15 · Check the punctuation](../../../assets/illustrations/c-workshop/score-series/lookup-30-result.svg) |
+| [270. Why can we write seven to eight but not seven to twelve?](270-consecutive-pages.md) | [0:25 · Trace the source lines](../../../assets/illustrations/c-workshop/score-series/lookup-31-trace.svg) | [1:15 · Read the final range](../../../assets/illustrations/c-workshop/score-series/lookup-31-result.svg) |
+| [271. Can we save the same lines we just displayed?](271-save-an-index.md) | [0:25 · Follow the output stream](../../../assets/illustrations/c-workshop/score-series/lookup-32-trace.svg) | [1:15 · Keep the first file](../../../assets/illustrations/c-workshop/score-series/lookup-32-result.svg) |
+| [272. How can both files have five lines and still disagree?](272-check-an-index.md) | [0:25 · Compare row four](../../../assets/illustrations/c-workshop/score-series/lookup-33-trace.svg) | [1:15 · Read the first disagreement](../../../assets/illustrations/c-workshop/score-series/lookup-33-result.svg) |
 
-## Testing a file comparison in C
+## Find a statement after an edit
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [529 · How can a difference be a pass?](529-expected-change.md) | [0:33 · What are you checking?](../../../assets/illustrations/office-video/checks-expected-change-desk.png) | [1:14 · Both answers can be right](../../../assets/illustrations/office-video/checks-expected-change-result.png) |
-| [530 · What if the program points at the wrong letter?](530-check-the-column.md) | [0:28 · Give the printer a column](../../../assets/illustrations/office-video/checks-check-the-column-desk.png) | [1:19 · Can you tell what went wrong?](../../../assets/illustrations/office-video/checks-check-the-column-result.png) |
-| [531 · Is a blank line the same as an empty file?](531-blank-against-empty.md) | [0:36 · Two blank editor windows](../../../assets/illustrations/office-video/checks-blank-against-empty-desk.png) | [1:30 · Ask again after the first reply](../../../assets/illustrations/office-video/checks-blank-against-empty-result.png) |
-| [532 · Will the next photograph still match?](532-after-the-gap.md) | [0:37 · Give each call an answer](../../../assets/illustrations/office-video/checks-after-the-gap-desk.png) | [1:09 · After changing ramp to Ramp](../../../assets/illustrations/office-video/checks-after-the-gap-result.png) |
-| [533 · Do I have to write that loop every time?](533-proof-expectations.md) | [0:50 · Write only the three predictions](../../../assets/illustrations/office-video/checks-proof-expectations-desk.png) | [1:20 · Who checks for the end?](../../../assets/illustrations/office-video/checks-proof-expectations-result.png) |
-| [534 · What changes if I swap the files?](534-reverse-the-proof.md) | [0:34 · Put the longer file on each side](../../../assets/illustrations/office-video/checks-reverse-the-proof-desk.png) | [1:16 · Predict what will move](../../../assets/illustrations/office-video/checks-reverse-the-proof-result.png) |
-| [535 · Why did the text line up in one editor and move in another?](535-tab-at-the-desk.md) | [0:37 · What did the editor save?](../../../assets/illustrations/office-video/checks-tab-at-the-desk-desk.png) | [1:27 · Change one tab to two spaces](../../../assets/illustrations/office-video/checks-tab-at-the-desk-result.png) |
-| [536 · Where did the rest of the sign go?](536-inside-the-string.md) | [0:40 · Two zeros with different jobs](../../../assets/illustrations/office-video/checks-inside-the-string-desk.png) | [1:15 · Which size reaches the reader?](../../../assets/illustrations/office-video/checks-inside-the-string-result.png) |
-| [537 · If we have found the mistake, why keep reading?](537-read-past-a-change.md) | [0:33 · Keep reading after column three](../../../assets/illustrations/office-video/checks-read-past-a-change-desk.png) | [1:09 · What can you report?](../../../assets/illustrations/office-video/checks-read-past-a-change-result.png) |
-| [538 · How can I test a long line without typing it?](538-far-column.md) | [0:32 · Practise with three spaces](../../../assets/illustrations/office-video/checks-far-column-desk.png) | [1:06 · Where does the change belong?](../../../assets/illustrations/office-video/checks-far-column-result.png) |
-| [539 · Can I keep the rule for line endings in one place?](539-endings-table.md) | [0:45 · Keep the letters the same](../../../assets/illustrations/office-video/checks-endings-table-desk.png) | [1:17 · After one wrong prediction](../../../assets/illustrations/office-video/checks-endings-table-result.png) |
-| [540 · Which checks should I keep for the next change?](540-proof-suite.md) | [0:45 · Which old problem might come back?](../../../assets/illustrations/office-video/checks-proof-suite-desk.png) | [1:19 · Read the count before you finish](../../../assets/illustrations/office-video/checks-proof-suite-result.png) |
+| [273. Why does line 10 show the sum instead of the average?](273-wrong-bookmark.md) | [0:25 · Follow the division](../../../assets/illustrations/c-workshop/score-series/mark-01-trace.svg) | [1:15 · Compare the same line number](../../../assets/illustrations/c-workshop/score-series/mark-01-result.svg) |
+| [274. Why do we subtract one before reading a line?](274-page-before-index.md) | [0:25 · Number the boxes](../../../assets/illustrations/c-workshop/score-series/mark-02-trace.svg) | [1:15 · Check the limits](../../../assets/illustrations/c-workshop/score-series/mark-02-result.svg) |
+| [275. Why did the text under my pointer change?](275-read-a-mark.md) | [0:25 · Follow each place in memory](../../../assets/illustrations/c-workshop/score-series/mark-03-trace.svg) | [1:15 · Read the copy and the current row](../../../assets/illustrations/c-workshop/score-series/mark-03-result.svg) |
+| [276. Can we find the division without knowing how far it moved?](276-find-the-print.md) | [0:25 · Compare the complete text](../../../assets/illustrations/c-workshop/score-series/mark-04-trace.svg) | [1:15 · Read the unique location](../../../assets/illustrations/c-workshop/score-series/mark-04-result.svg) |
+| [277. How can I check that line 12 really prints the result?](277-return-a-page.md) | [0:25 · Distinguish the output calls](../../../assets/illustrations/c-workshop/score-series/mark-05-trace.svg) | [1:15 · Check the destination text](../../../assets/illustrations/c-workshop/score-series/mark-05-result.svg) |
+| [278. What if both lines match exactly?](278-read-the-changes.md) | [0:25 · Read both matches](../../../assets/illustrations/c-workshop/score-series/mark-06-trace.svg) | [1:15 · Check the unchanged number](../../../assets/illustrations/c-workshop/score-series/mark-06-result.svg) |
 
-## Finding an extra line in C
+## Choose a line by number
 
-| Recording | First screen | Second screen |
+| Script | First screen | Second screen |
 | --- | --- | --- |
-| [541 · Why are three lines marked when I added only one?](541-one-extra-stop.md) | [0:53 · Compare without moving either sheet](../../../assets/illustrations/office-video/walk-one-extra-stop-desk.png) | [1:25 · What do the three marks mean?](../../../assets/illustrations/office-video/walk-one-extra-stop-result.png) |
-| [542 · How much of the old walk can we keep at the start?](542-front-agreement.md) | [0:36 · Read down from the top](../../../assets/illustrations/office-video/walk-front-agreement-desk.png) | [1:11 · One count, two ways to read it](../../../assets/illustrations/office-video/walk-front-agreement-result.png) |
-| [543 · Do the last two signs still belong together?](543-back-agreement.md) | [0:33 · Line up the bottom edges](../../../assets/illustrations/office-video/walk-back-agreement-desk.png) | [1:21 · Keep the printed positions](../../../assets/illustrations/office-video/walk-back-agreement-result.png) |
-| [544 · Can one extra stop explain the whole report?](544-between-the-matches.md) | [0:49 · Leave a gap on the old sheet](../../../assets/illustrations/office-video/walk-between-the-matches-desk.png) | [1:22 · How many stops can come first?](../../../assets/illustrations/office-video/walk-between-the-matches-result.png) |
-| [545 · Which of the two Lift lines was added?](545-which-lift.md) | [0:31 · Cover either occurrence](../../../assets/illustrations/office-video/walk-which-lift-desk.png) | [0:59 · One extra stop, two explanations](../../../assets/illustrations/office-video/walk-which-lift-result.png) |
-| [546 · Why has the answer moved down a line?](546-load-the-walk.md) | [0:30 · Count from the heading](../../../assets/illustrations/office-video/walk-load-the-walk-desk.png) | [1:01 · A complete short list](../../../assets/illustrations/office-video/walk-load-the-walk-result.png) |
-| [547 · How do we test a gap at the very beginning?](547-check-gap-positions.md) | [0:41 · No entries on the first sheet](../../../assets/illustrations/office-video/walk-check-gap-positions-desk.png) | [1:16 · Test both ends of the range](../../../assets/illustrations/office-video/walk-check-gap-positions-result.png) |
-| [548 · Can I give the printer just one line to check?](548-locate-gap.md) | [0:26 · Read the filename and the line](../../../assets/illustrations/office-video/walk-locate-gap-desk.png) | [1:15 · Which reply should you send?](../../../assets/illustrations/office-video/walk-locate-gap-result.png) |
+| [279. Does no result mean the program searched the file?](279-missing-print.md) | [0:25 · Decide which question to ask](../../../assets/illustrations/c-workshop/score-series/mark-07-trace.svg) | [1:15 · Compare the outcomes](../../../assets/illustrations/c-workshop/score-series/mark-07-result.svg) |
+| [280. Is the right text enough if I opened a different file?](280-which-guide.md) | [0:25 · Check both fields](../../../assets/illustrations/c-workshop/score-series/mark-08-trace.svg) | [1:15 · Use the correct source](../../../assets/illustrations/c-workshop/score-series/mark-08-result.svg) |
+| [281. Why does the program refuse 10x when it starts with 10?](281-whole-number.md) | [0:25 · Trace a rejected request](../../../assets/illustrations/c-workshop/score-series/mark-09-trace.svg) | [1:15 · Compare valid and invalid requests](../../../assets/illustrations/c-workshop/score-series/mark-09-result.svg) |
+| [282. What happens between pressing Enter and seeing the statement?](282-ask-for-photo.md) | [0:25 · Follow the input](../../../assets/illustrations/c-workshop/score-series/mark-10-trace.svg) | [1:15 · Check the two runs](../../../assets/illustrations/c-workshop/score-series/mark-10-result.svg) |
+| [283. Can I put the calculation on screen without the rest of the program?](283-saved-order.md) | [0:25 · Follow the first request](../../../assets/illustrations/c-workshop/score-series/mark-11-trace.svg) | [1:15 · Read the three statements](../../../assets/illustrations/c-workshop/score-series/mark-11-result.svg) |
+| [284. Why can't I just add one to every saved number?](284-move-a-bookmark.md) | [0:25 · Trace the effect of one edit](../../../assets/illustrations/c-workshop/score-series/mark-12-trace.svg) | [1:15 · Compare both sides of the edit](../../../assets/illustrations/c-workshop/score-series/mark-12-result.svg) |
+
+## Save one bookmark
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [285. What do we have to keep when the program closes?](285-save-one-mark.md) | [0:25 · Read the file format](../../../assets/illustrations/c-workshop/score-series/mark-14-trace.svg) | [1:15 · Check the new file](../../../assets/illustrations/c-workshop/score-series/mark-14-result.svg) |
+| [286. Can we tell whether the spaces at the beginning were saved?](286-read-one-mark.md) | [0:25 · Count from the opening bracket](../../../assets/illustrations/c-workshop/score-series/mark-15-trace.svg) | [1:15 · Check the two fields](../../../assets/illustrations/c-workshop/score-series/mark-15-result.svg) |
+| [287. Why does a two-line file need a third read?](287-one-more-read.md) | [0:25 · Compare the third read](../../../assets/illustrations/c-workshop/score-series/mark-16-trace.svg) | [1:15 · Check both file statuses](../../../assets/illustrations/c-workshop/score-series/mark-16-result.svg) |
+| [288. How do we know the rejected file didn't replace the prompt?](288-validate-the-note.md) | [0:25 · Compare both fields](../../../assets/illustrations/c-workshop/score-series/mark-17-trace.svg) | [1:15 · Check the original mark](../../../assets/illustrations/c-workshop/score-series/mark-17-result.svg) |
+| [289. Can I use the same bookmark after adding a blank line?](289-reopen-photo.md) | [0:25 · Keep the mark fixed](../../../assets/illustrations/c-workshop/score-series/mark-18-trace.svg) | [1:15 · Open the same mark twice](../../../assets/illustrations/c-workshop/score-series/mark-18-result.svg) |
+| [290. Can a failed search leave a valid number on screen?](290-check-replies.md) | [0:25 · Keep two measurements](../../../assets/illustrations/c-workshop/score-series/mark-19-trace.svg) | [1:15 · Check both replies](../../../assets/illustrations/c-workshop/score-series/mark-19-result.svg) |
+
+## Read several requests
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [291. Does the program return twice when it runs?](291-read-the-walk.md) | [0:25 · Trace the decision](../../../assets/illustrations/c-workshop/score-series/mark-20-trace.svg) | [1:15 · Inspect the statements](../../../assets/illustrations/c-workshop/score-series/mark-20-result.svg) |
+| [292. Does row two mean line two in the C program?](292-locate-a-bad-stop.md) | [0:25 · Locate the error](../../../assets/illustrations/c-workshop/score-series/mark-21-trace.svg) | [1:15 · Compare two requests](../../../assets/illustrations/c-workshop/score-series/mark-21-result.svg) |
+| [293. Can the eighth request refer to line twelve?](293-eight-stops.md) | [0:25 · Check capacity and value](../../../assets/illustrations/c-workshop/score-series/mark-22-trace.svg) | [1:15 · Read the boundary results](../../../assets/illustrations/c-workshop/score-series/mark-22-result.svg) |
+| [294. Did the first valid line get through before the error?](294-keep-the-walk.md) | [0:25 · Trace the first row](../../../assets/illustrations/c-workshop/score-series/mark-23-trace.svg) | [1:15 · Check all three numbers](../../../assets/illustrations/c-workshop/score-series/mark-23-result.svg) |
+| [295. Which line numbers should change after the blank line goes in?](295-print-the-itinerary.md) | [0:25 · Mark both sides of the edit](../../../assets/illustrations/c-workshop/score-series/mark-24-trace.svg) | [1:15 · Compare the five destinations](../../../assets/illustrations/c-workshop/score-series/mark-24-result.svg) |
+| [296. Why start the loop at the count if that index is outside the array?](296-save-the-return.md) | [0:25 · Trace the loop](../../../assets/illustrations/c-workshop/score-series/mark-25-trace.svg) | [1:15 · Read the saved order](../../../assets/illustrations/c-workshop/score-series/mark-25-result.svg) |
+
+## Go back and forward
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [297. When I go back, do I have to search the file again?](297-last-view.md) | [0:25 · Read the cursor](../../../assets/illustrations/c-workshop/score-series/mark-27-trace.svg) | [1:15 · Move back one entry](../../../assets/illustrations/c-workshop/score-series/mark-27-result.svg) |
+| [298. Is the first line already selected when I open the program?](298-empty-view.md) | [0:25 · Compare empty and first](../../../assets/illustrations/c-workshop/score-series/mark-28-trace.svg) | [1:15 · Try Back before a jump](../../../assets/illustrations/c-workshop/score-series/mark-28-result.svg) |
+| [299. Why does Forward become available when I go back?](299-edge-buttons.md) | [0:25 · Mark the neighbours](../../../assets/illustrations/c-workshop/score-series/mark-29-trace.svg) | [1:15 · Read each pair of flags](../../../assets/illustrations/c-workshop/score-series/mark-29-result.svg) |
+| [300. If I ask for line 10 twice, do I have to press Back twice?](300-same-again.md) | [0:25 · Follow the current line](../../../assets/illustrations/c-workshop/score-series/mark-30-trace.svg) | [1:15 · Compare the two visits to 10](../../../assets/illustrations/c-workshop/score-series/mark-30-result.svg) |
+| [301. What happens to line 11 if I go back and choose line 7?](301-new-direction.md) | [0:25 · Choose another destination](../../../assets/illustrations/c-workshop/score-series/mark-31-trace.svg) | [1:15 · Check Forward availability](../../../assets/illustrations/c-workshop/score-series/mark-31-result.svg) |
+| [302. Which line drops out when I make a fifth selection?](302-recent-four.md) | [0:25 · Make room for line 11](../../../assets/illustrations/c-workshop/score-series/mark-32-trace.svg) | [1:15 · Read the retained entries](../../../assets/illustrations/c-workshop/score-series/mark-32-result.svg) |
+
+## Navigate a listing at the terminal
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [303. Will Back in one window move the other one as well?](303-second-desk.md) | [0:25 · Read two independent cursors](../../../assets/illustrations/c-workshop/score-series/mark-33-trace.svg) | [1:15 · Check both selections](../../../assets/illustrations/c-workshop/score-series/mark-33-result.svg) |
+| [304. Can a typing mistake move me away from the input check?](304-open-a-visit.md) | [0:25 · Follow a typed number](../../../assets/illustrations/c-workshop/score-series/mark-34-trace.svg) | [1:15 · Read the selected statement](../../../assets/illustrations/c-workshop/score-series/mark-34-result.svg) |
+| [305. Does a bad request lose the line I just came from?](305-protect-forward.md) | [0:25 · Protect the forward entry](../../../assets/illustrations/c-workshop/score-series/mark-35-trace.svg) | [1:15 · Check the movement](../../../assets/illustrations/c-workshop/score-series/mark-35-result.svg) |
+| [306. Why can't I go back after opening a bookmark?](306-resume-the-strip.md) | [0:25 · Compare saved and temporary data](../../../assets/illustrations/c-workshop/score-series/mark-36-trace.svg) | [1:15 · Check the first selection](../../../assets/illustrations/c-workshop/score-series/mark-36-result.svg) |
+| [307. Why can I go back only three times after five requests?](307-replay-the-walk.md) | [0:25 · Count the transitions](../../../assets/illustrations/c-workshop/score-series/mark-37-trace.svg) | [1:15 · Read the reverse order](../../../assets/illustrations/c-workshop/score-series/mark-37-result.svg) |
+| [308. Can I go back and forward without restarting the program?](308-photo-console.md) | [0:25 · Try the commands](../../../assets/illustrations/c-workshop/score-series/mark-38-trace.svg) | [1:15 · Read the viewer output](../../../assets/illustrations/c-workshop/score-series/mark-38-result.svg) |
+
+## Close the program and return to the division
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [309. Which statement will I save if I just went back?](309-which-visit.md) | [0:25 · Choose the right slot](../../../assets/illustrations/c-workshop/score-series/mark-40-trace.svg) | [1:15 · Read the saved expression](../../../assets/illustrations/c-workshop/score-series/mark-40-result.svg) |
+| [310. If saving fails, is the original still there?](310-keep-the-door.md) | [0:25 · Check the two attempts](../../../assets/illustrations/c-workshop/score-series/mark-41-trace.svg) | [1:15 · Verify the retained file](../../../assets/illustrations/c-workshop/score-series/mark-41-result.svg) |
+| [311. Can a file be valid even when I can't open its bookmark?](311-reopen-at-reception.md) | [0:25 · Compare the sixth line](../../../assets/illustrations/c-workshop/score-series/mark-42-trace.svg) | [1:15 · Check the current selection](../../../assets/illustrations/c-workshop/score-series/mark-42-result.svg) |
+| [312. How does a new run know where I stopped?](312-bookmark-viewer.md) | [0:25 · Follow the file between runs](../../../assets/illustrations/c-workshop/score-series/mark-43-trace.svg) | [1:15 · Open the saved statement](../../../assets/illustrations/c-workshop/score-series/mark-43-result.svg) |
+
+## Keep a name and a number together
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [313. How can I find the sum and the average without remembering both numbers?](313-two-names.md) | [0:25 · Read the original source](../../../assets/illustrations/c-workshop/score-series/named-01-trace.svg) | [1:15 · Check both records](../../../assets/illustrations/c-workshop/score-series/named-01-result.svg) |
+| [314. If there are four places, why do I see three lines?](314-read-the-list.md) | [0:25 · Trace the loop](../../../assets/illustrations/c-workshop/score-series/named-02-trace.svg) | [1:15 · Read the three occupied entries](../../../assets/illustrations/c-workshop/score-series/named-02-result.svg) |
+| [315. Does print match printf?](315-match-a-name.md) | [0:25 · Find the first difference](../../../assets/illustrations/c-workshop/score-series/named-03-trace.svg) | [1:15 · Read the equality check](../../../assets/illustrations/c-workshop/score-series/named-03-result.svg) |
+| [316. What should a search return when the name is missing?](316-missing-name.md) | [0:25 · Follow two requests](../../../assets/illustrations/c-workshop/score-series/named-04-trace.svg) | [1:15 · Check the first entry and a miss](../../../assets/illustrations/c-workshop/score-series/named-04-result.svg) |
+| [317. Why did the first name change when I typed another one?](317-keep-a-copy.md) | [0:25 · Follow the two storage locations](../../../assets/illustrations/c-workshop/score-series/named-05-trace.svg) | [1:15 · Compare the two strings](../../../assets/illustrations/c-workshop/score-series/named-05-result.svg) |
+| [318. Can nine letters fit in a nine-byte name?](318-name-space.md) | [0:25 · Fill a nine-byte array](../../../assets/illustrations/c-workshop/score-series/named-06-trace.svg) | [1:15 · Check the three lengths](../../../assets/illustrations/c-workshop/score-series/named-06-result.svg) |
+
+## Add a name and open a statement
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [319. Why does a space after sum matter?](319-name-rules.md) | [0:25 · Check the invisible difference](../../../assets/illustrations/c-workshop/score-series/named-07-trace.svg) | [1:15 · Read the six decisions](../../../assets/illustrations/c-workshop/score-series/named-07-result.svg) |
+| [320. Where does the next name go?](320-add-a-card.md) | [0:25 · Find the next free position](../../../assets/illustrations/c-workshop/score-series/named-08-trace.svg) | [1:15 · Read the inserted record](../../../assets/illustrations/c-workshop/score-series/named-08-result.svg) |
+| [321. There are two calls to printf. Which one should the name open?](321-same-name.md) | [0:25 · Read both output calls](../../../assets/illustrations/c-workshop/score-series/named-09-trace.svg) | [1:15 · Check the value after refusal](../../../assets/illustrations/c-workshop/score-series/named-09-result.svg) |
+| [322. Can two names take me to the same statement?](322-one-photo.md) | [0:25 · Scan all three rows](../../../assets/illustrations/c-workshop/score-series/named-10-trace.svg) | [1:15 · Count the names for line 10](../../../assets/illustrations/c-workshop/score-series/named-10-result.svg) |
+| [323. Why is line 11 refused when it exists in the source?](323-full-shelf.md) | [0:25 · Count the occupied entries](../../../assets/illustrations/c-workshop/score-series/named-11-trace.svg) | [1:15 · Read the count after each request](../../../assets/illustrations/c-workshop/score-series/named-11-result.svg) |
+| [324. How can I check that average opens the division?](324-find-by-label.md) | [0:25 · Follow a name to its statement](../../../assets/illustrations/c-workshop/score-series/named-12-trace.svg) | [1:15 · Read the selected source](../../../assets/illustrations/c-workshop/score-series/named-12-result.svg) |
+
+## Correct an entry
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [325. If I change division to average, do I have to find the line again?](325-new-label.md) | [0:25 · Compare the same row](../../../assets/illustrations/c-workshop/score-series/named-13-trace.svg) | [1:15 · Check the new spelling](../../../assets/illustrations/c-workshop/score-series/named-13-result.svg) |
+| [326. Why are there two replies when neither request changes anything?](326-rename-decisions.md) | [0:25 · Read the proposed edits](../../../assets/illustrations/c-workshop/score-series/named-14-trace.svg) | [1:15 · Check each comparison](../../../assets/illustrations/c-workshop/score-series/named-14-result.svg) |
+| [327. How do I correct a name that points to the wrong printf?](327-move-one-mark.md) | [0:25 · Choose the right output](../../../assets/illustrations/c-workshop/score-series/named-15-trace.svg) | [1:15 · Inspect the saved number](../../../assets/illustrations/c-workshop/score-series/named-15-result.svg) |
+| [328. What happens to output when I remove average?](328-close-the-gap.md) | [0:25 · Move the whole entry](../../../assets/illustrations/c-workshop/score-series/named-16-trace.svg) | [1:15 · Read the remaining entries](../../../assets/illustrations/c-workshop/score-series/named-16-result.svg) |
+| [329. Can an index still be valid and point to the wrong statement?](329-look-again.md) | [0:25 · Read the same index twice](../../../assets/illustrations/c-workshop/score-series/named-17-trace.svg) | [1:15 · Check the second lookup](../../../assets/illustrations/c-workshop/score-series/named-17-result.svg) |
+| [330. What exactly do I copy before I change a name?](330-undo-one-edit.md) | [0:25 · Follow the saved table](../../../assets/illustrations/c-workshop/score-series/named-18-trace.svg) | [1:15 · Read the three states](../../../assets/illustrations/c-workshop/score-series/named-18-result.svg) |
+
+## Read a request
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [331. What happens to the last letter when the name is too long?](331-type-a-name.md) | [0:25 · Find the end of the first request](../../../assets/illustrations/c-workshop/score-series/named-19-trace.svg) | [1:15 · Try again in the same run](../../../assets/illustrations/c-workshop/score-series/named-19-result.svg) |
+| [332. Where does the name end in average=10?](332-find-an-equals.md) | [0:25 · Find both parts](../../../assets/illustrations/c-workshop/score-series/named-20-trace.svg) | [1:15 · Display the two fields](../../../assets/illustrations/c-workshop/score-series/named-20-result.svg) |
+| [333. Why did the program print sum when I typed average=10x?](333-type-one-card.md) | [0:25 · Check the proposed replacement](../../../assets/illustrations/c-workshop/score-series/named-21-trace.svg) | [1:15 · Compare failure with success](../../../assets/illustrations/c-workshop/score-series/named-21-result.svg) |
+| [334. After Back, which line gets the name I type?](334-name-the-view.md) | [0:25 · Follow Back before naming](../../../assets/illustrations/c-workshop/score-series/named-22-trace.svg) | [1:15 · Read the stored number](../../../assets/illustrations/c-workshop/score-series/named-22-result.svg) |
+| [335. Can I return to scanf after looking up average?](335-ask-by-name.md) | [0:25 · Connect the name and history](../../../assets/illustrations/c-workshop/score-series/named-23-trace.svg) | [1:15 · Check both destinations](../../../assets/illustrations/c-workshop/score-series/named-23-result.svg) |
+| [336. How do I see which names I can actually open?](336-two-requests.md) | [0:25 · Read the available choices](../../../assets/illustrations/c-workshop/score-series/named-24-trace.svg) | [1:15 · Retry an unknown name](../../../assets/illustrations/c-workshop/score-series/named-24-result.svg) |
+
+## Save a list
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [337. How do we know which version line 10 belongs to?](337-read-the-header.md) | [0:25 · Compare the two headers](../../../assets/illustrations/c-workshop/score-series/named-25-trace.svg) | [1:15 · Check the first physical row](../../../assets/illustrations/c-workshop/score-series/named-25-result.svg) |
+| [338. Why does the message say row three when only two names were saved?](338-problem-line.md) | [0:25 · Count every row](../../../assets/illustrations/c-workshop/score-series/named-26-trace.svg) | [1:15 · Separate the two replies](../../../assets/illustrations/c-workshop/score-series/named-26-result.svg) |
+| [339. Did the first valid line replace one of my names?](339-keep-my-list.md) | [0:25 · Inspect the partial read](../../../assets/illustrations/c-workshop/score-series/named-27-trace.svg) | [1:15 · Check both retained entries](../../../assets/illustrations/c-workshop/score-series/named-27-result.svg) |
+| [340. Will both digits fit after an eight-letter name?](340-longest-line.md) | [0:25 · Count twelve bytes](../../../assets/illustrations/c-workshop/score-series/named-28-trace.svg) | [1:15 · Read the longest allowed row](../../../assets/illustrations/c-workshop/score-series/named-28-result.svg) |
+| [341. What happens if I run the save command twice?](341-write-a-list.md) | [0:25 · Inspect the intended output](../../../assets/illustrations/c-workshop/score-series/named-29-trace.svg) | [1:15 · Try the same destination twice](../../../assets/illustrations/c-workshop/score-series/named-29-result.svg) |
+| [342. Does getting two names back mean we saved the right two?](342-read-it-back.md) | [0:25 · Compare corresponding entries](../../../assets/illustrations/c-workshop/score-series/named-30-trace.svg) | [1:15 · Read the comparison](../../../assets/illustrations/c-workshop/score-series/named-30-result.svg) |
+
+## Reopen a statement
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [343. Is an empty list the same as a missing file?](343-blank-list.md) | [0:25 · Compare three different inputs](../../../assets/illustrations/c-workshop/score-series/named-31-trace.svg) | [1:15 · Read the count only after success](../../../assets/illustrations/c-workshop/score-series/named-31-result.svg) |
+| [344. The shorter program still has a line 6. Is it the same line?](344-check-the-edition.md) | [0:25 · Read the two versions](../../../assets/illustrations/c-workshop/score-series/named-32-trace.svg) | [1:15 · Follow the two names](../../../assets/illustrations/c-workshop/score-series/named-32-result.svg) |
+| [345. Can I call a bookmark b and still use Back?](345-open-by-prefix.md) | [0:25 · Read the prefix](../../../assets/illustrations/c-workshop/score-series/named-33-trace.svg) | [1:15 · Compare two arguments](../../../assets/illustrations/c-workshop/score-series/named-33-result.svg) |
+| [346. Can I see every name for the division while I read it?](346-name-on-screen.md) | [0:25 · Connect each matching name](../../../assets/illustrations/c-workshop/score-series/named-34-trace.svg) | [1:15 · Read the statement and its labels](../../../assets/illustrations/c-workshop/score-series/named-34-result.svg) |
+| [347. Can I save the line I am on and come back to it by name?](347-desk-requests.md) | [0:25 · Type one command per line](../../../assets/illustrations/c-workshop/score-series/named-35-trace.svg) | [1:15 · Read the selected output](../../../assets/illustrations/c-workshop/score-series/named-35-result.svg) |
+| [348. How can I open average after closing the program?](348-named-viewer.md) | [0:25 · Inspect labels-new.txt](../../../assets/illustrations/c-workshop/score-series/named-36-trace.svg) | [1:15 · Open a saved name in another run](../../../assets/illustrations/c-workshop/score-series/named-36-result.svg) |
+
+## Combine two lists
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [349. When do two entries actually disagree?](349-compare-a-pair.md) | [0:25 · Compare the fields](../../../assets/illustrations/c-workshop/score-series/named-37-trace.svg) | [1:15 · Compare two valid requests](../../../assets/illustrations/c-workshop/score-series/named-37-result.svg) |
+| [350. Why do two lists of two names give three entries?](350-combine-two-lists.md) | [0:25 · Read the two lists](../../../assets/illustrations/c-workshop/score-series/named-38-trace.svg) | [1:15 · Check the combined order](../../../assets/illustrations/c-workshop/score-series/named-38-result.svg) |
+| [351. Can a conflict on the last row change the first result?](351-stop-at-a-clash.md) | [0:25 · Stop at the last entry](../../../assets/illustrations/c-workshop/score-series/named-39-trace.svg) | [1:15 · Check all the original entries](../../../assets/illustrations/c-workshop/score-series/named-39-result.svg) |
+| [352. How do I know the saved names still open the right lines?](352-third-copy.md) | [0:25 · Compare the three statements](../../../assets/illustrations/c-workshop/score-series/named-40-trace.svg) | [1:15 · Read the reopened source](../../../assets/illustrations/c-workshop/score-series/named-40-result.svg) |
+
+## Compare the beginning of a name
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [353. Can I find average just by typing av?](353-remember-east.md) | [0:25 · Two ways to compare](../../../assets/illustrations/c-workshop/score-series/fragment-01-trace.svg) | [1:15 · Read the two answers](../../../assets/illustrations/c-workshop/score-series/fragment-01-result.svg) |
+| [354. What if I type a third letter?](354-use-typed-length.md) | [0:25 · Measure each request](../../../assets/illustrations/c-workshop/score-series/fragment-02-trace.svg) | [1:15 · Read length and match](../../../assets/illustrations/c-workshop/score-series/fragment-02-result.svg) |
+| [355. Why did sums find sum?](355-shorter-label.md) | [0:25 · Compare the fourth position](../../../assets/illustrations/c-workshop/score-series/fragment-03-trace.svg) | [1:15 · Compare the two limits](../../../assets/illustrations/c-workshop/score-series/fragment-03-result.svg) |
+| [356. How can no letters match a name?](356-nothing-typed.md) | [0:25 · An empty string](../../../assets/illustrations/c-workshop/score-series/fragment-04-trace.svg) | [1:15 · Read both decisions](../../../assets/illustrations/c-workshop/score-series/fragment-04-result.svg) |
+| [357. Which name should pr find first?](357-keep-looking.md) | [0:25 · Follow the prefix pr](../../../assets/illustrations/c-workshop/score-series/fragment-05-trace.svg) | [1:15 · Read all the results](../../../assets/illustrations/c-workshop/score-series/fragment-05-result.svg) |
+| [358. Why is the second result at index three?](358-which-card.md) | [0:25 · Filter four stored names](../../../assets/illustrations/c-workshop/score-series/fragment-06-trace.svg) | [1:15 · Read the row and its index](../../../assets/illustrations/c-workshop/score-series/fragment-06-result.svg) |
+
+## Find the letters inside a name
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [359. What do input and output have in common?](359-lift-anywhere.md) | [0:25 · Look beyond the first letter](../../../assets/illustrations/c-workshop/score-series/fragment-07-trace.svg) | [1:15 · Only matching names appear](../../../assets/illustrations/c-workshop/score-series/fragment-07-result.svg) |
+| [360. Does put start at three or four?](360-where-it-starts.md) | [0:25 · Count bytes from zero](../../../assets/illustrations/c-workshop/score-series/fragment-08-trace.svg) | [1:15 · Read the same position twice](../../../assets/illustrations/c-workshop/score-series/fragment-08-result.svg) |
+| [361. Why does the program print verage?](361-print-the-hit.md) | [0:25 · Start both readings at v](../../../assets/illustrations/c-workshop/score-series/fragment-09-trace.svg) | [1:15 · Compare two formats](../../../assets/illustrations/c-workshop/score-series/fragment-09-result.svg) |
+| [362. Can we show where the letters were found?](362-frame-the-match.md) | [0:25 · Split at the match](../../../assets/illustrations/c-workshop/score-series/fragment-10-trace.svg) | [1:15 · Keep the whole name visible](../../../assets/illustrations/c-workshop/score-series/fragment-10-result.svg) |
+| [363. How do I find the second a in average?](363-little-word.md) | [0:25 · Keep the original scale](../../../assets/illustrations/c-workshop/score-series/fragment-11-trace.svg) | [1:15 · Read the two positions](../../../assets/illustrations/c-workshop/score-series/fragment-11-result.svg) |
+| [364. Why are there three letters but only two results?](364-one-row-per-name.md) | [0:25 · Count rows and letters](../../../assets/illustrations/c-workshop/score-series/fragment-12-trace.svg) | [1:15 · Keep one result per name](../../../assets/illustrations/c-workshop/score-series/fragment-12-result.svg) |
+
+## Prepare a search term
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [365. Should AvE find average?](365-cases-on-paper.md) | [0:25 · Make a separate copy](../../../assets/illustrations/c-workshop/score-series/fragment-13-trace.svg) | [1:15 · Check both spellings](../../../assets/illustrations/c-workshop/score-series/fragment-13-result.svg) |
+| [366. Should in put become input?](366-space-pending.md) | [0:25 · Mark the half-open range](../../../assets/illustrations/c-workshop/score-series/fragment-14-trace.svg) | [1:15 · Inspect the inner space](../../../assets/illustrations/c-workshop/score-series/fragment-14-result.svg) |
+| [367. When is a search term ready to use?](367-search-spelling.md) | [0:25 · Check a proposed key](../../../assets/illustrations/c-workshop/score-series/fragment-15-trace.svg) | [1:15 · Compare five requests](../../../assets/illustrations/c-workshop/score-series/fragment-15-result.svg) |
+| [368. Can we search the names saved in the last chapter?](368-saved-starts.md) | [0:25 · Open input-names.txt](../../../assets/illustrations/c-workshop/score-series/fragment-16-trace.svg) | [1:15 · Look up the input statement](../../../assets/illustrations/c-workshop/score-series/fragment-16-result.svg) |
+
+## Choose a statement from the results
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [369. When should put find two names?](369-three-modes.md) | [0:25 · Decide which rule applies](../../../assets/illustrations/c-workshop/score-series/fragment-17-trace.svg) | [1:15 · Read the counts in order](../../../assets/illustrations/c-workshop/score-series/fragment-17-result.svg) |
+| [370. Are these really two different results?](370-two-labels-one-photo.md) | [0:25 · One line with two labels](../../../assets/illustrations/c-workshop/score-series/fragment-18-trace.svg) | [1:15 · Read both saved names](../../../assets/illustrations/c-workshop/score-series/fragment-18-result.svg) |
+| [371. Can I change the search without recompiling?](371-ask-the-list.md) | [0:25 · Enter a term in the terminal](../../../assets/illustrations/c-workshop/score-series/fragment-19-trace.svg) | [1:15 · Compare the two names](../../../assets/illustrations/c-workshop/score-series/fragment-19-result.svg) |
+| [372. Why check zero before subtracting one?](372-choose-a-line.md) | [0:25 · Check the boundaries](../../../assets/illustrations/c-workshop/score-series/fragment-20-trace.svg) | [1:15 · Try all four numbers](../../../assets/illustrations/c-workshop/score-series/fragment-20-result.svg) |
+| [373. Should the program accept 2x as row two?](373-read-my-choice.md) | [0:25 · Decide which requests are valid](../../../assets/illustrations/c-workshop/score-series/fragment-21-trace.svg) | [1:15 · Compare five choices](../../../assets/illustrations/c-workshop/score-series/fragment-21-result.svg) |
+| [374. What if the rows move after I choose one?](374-card-moved.md) | [0:25 · Swap only the original table](../../../assets/illustrations/c-workshop/score-series/fragment-22-trace.svg) | [1:15 · Check the selected pair](../../../assets/illustrations/c-workshop/score-series/fragment-22-result.svg) |
+| [375. Is the same name enough to reopen a result?](375-different-pair.md) | [0:25 · Read the two calls](../../../assets/illustrations/c-workshop/score-series/fragment-23-trace.svg) | [1:15 · Refuse a changed target](../../../assets/illustrations/c-workshop/score-series/fragment-23-result.svg) |
+| [376. How do we get from result two to line eleven?](376-open-the-answer.md) | [0:25 · Follow row two](../../../assets/illustrations/c-workshop/score-series/fragment-24-trace.svg) | [1:15 · Display the source as text](../../../assets/illustrations/c-workshop/score-series/fragment-24-result.svg) |
+| [377. Can a valid name lead to a missing line?](377-missing-from-pocket.md) | [0:25 · Inspect the two structures](../../../assets/illustrations/c-workshop/score-series/fragment-25-trace.svg) | [1:15 · Check both conditions](../../../assets/illustrations/c-workshop/score-series/fragment-25-result.svg) |
+| [378. What should Back remember after a search?](378-search-and-back.md) | [0:25 · Separate visits and choices](../../../assets/illustrations/c-workshop/score-series/fragment-26-trace.svg) | [1:15 · Follow the history cursor](../../../assets/illustrations/c-workshop/score-series/fragment-26-result.svg) |
+| [379. Why can I still select an old result?](379-clear-old-answers.md) | [0:25 · Predict when row two exists](../../../assets/illustrations/c-workshop/score-series/fragment-27-trace.svg) | [1:15 · Read one search at a time](../../../assets/illustrations/c-workshop/score-series/fragment-27-result.svg) |
+
+## Narrow and order the choices
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [380. How many letters do I need to type?](380-one-more-letter.md) | [0:25 · Compare the third letters](../../../assets/illustrations/c-workshop/score-series/fragment-28-trace.svg) | [1:15 · Watch the count drop](../../../assets/illustrations/c-workshop/score-series/fragment-28-result.svg) |
+| [381. Can the program finish typing for me?](381-finish-the-start.md) | [0:25 · Stop before the first difference](../../../assets/illustrations/c-workshop/score-series/fragment-29-trace.svg) | [1:15 · Complete one extra letter](../../../assets/illustrations/c-workshop/score-series/fragment-29-result.svg) |
+| [382. Can I put printf before prompt?](382-sort-the-menu.md) | [0:25 · Sort a copy](../../../assets/illustrations/c-workshop/score-series/fragment-30-trace.svg) | [1:15 · Check the original order](../../../assets/illustrations/c-workshop/score-series/fragment-30-result.svg) |
+| [383. Does print mean print or printf?](383-exact-on-top.md) | [0:25 · Find the complete name](../../../assets/illustrations/c-workshop/score-series/fragment-31-trace.svg) | [1:15 · Check the new first row](../../../assets/illustrations/c-workshop/score-series/fragment-31-result.svg) |
+| [384. Why reject two valid line numbers?](384-only-this-guide.md) | [0:25 · Inspect wrong-listing.txt](../../../assets/illustrations/c-workshop/score-series/fragment-32-trace.svg) | [1:15 · Locate the rejection](../../../assets/illustrations/c-workshop/score-series/fragment-32-result.svg) |
+| [385. When is it safe to skip the menu?](385-one-candidate.md) | [0:25 · Choose an action](../../../assets/illustrations/c-workshop/score-series/fragment-33-trace.svg) | [1:15 · Read the three branches](../../../assets/illustrations/c-workshop/score-series/fragment-33-result.svg) |
+
+## Build a keyboard search
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [386. Is the slash part of the name?](386-request-mark.md) | [0:25 · Separate command and term](../../../assets/illustrations/c-workshop/score-series/fragment-34-trace.svg) | [1:15 · Read four command forms](../../../assets/illustrations/c-workshop/score-series/fragment-34-result.svg) |
+| [387. Should I enter 2 or #2?](387-number-or-row.md) | [0:25 · Read the two number systems](../../../assets/illustrations/c-workshop/score-series/fragment-35-trace.svg) | [1:15 · Compare the same digits](../../../assets/illustrations/c-workshop/score-series/fragment-35-result.svg) |
+| [388. Will the rest of a long word become another search?](388-unfinished-line.md) | [0:25 · Fit four letters and a terminator](../../../assets/illustrations/c-workshop/score-series/fragment-36-trace.svg) | [1:15 · Discard one invalid request](../../../assets/illustrations/c-workshop/score-series/fragment-36-result.svg) |
+| [389. How can I tell if a change breaks the search?](389-count-the-replies.md) | [0:25 · Predict the four counts](../../../assets/illustrations/c-workshop/score-series/fragment-37-trace.svg) | [1:15 · Compare expected and actual](../../../assets/illustrations/c-workshop/score-series/fragment-37-result.svg) |
+| [390. Can the count be right and the highlight wrong?](390-verify-highlights.md) | [0:25 · Mark the start of put](../../../assets/illustrations/c-workshop/score-series/fragment-38-trace.svg) | [1:15 · Check the offsets](../../../assets/illustrations/c-workshop/score-series/fragment-38-result.svg) |
+| [391. Can I replay my keyboard searches from a file?](391-two-readers.md) | [0:25 · Read search-terms.txt](../../../assets/illustrations/c-workshop/score-series/fragment-39-trace.svg) | [1:15 · Compare the four replies](../../../assets/illustrations/c-workshop/score-series/fragment-39-result.svg) |
+| [392. How do I get from put to the line that prints the answer?](392-search-the-guide.md) | [0:25 · Choose the second result](../../../assets/illustrations/c-workshop/score-series/fragment-40-trace.svg) | [1:15 · Check the line and clear the menu](../../../assets/illustrations/c-workshop/score-series/fragment-40-result.svg) |
+
+## Compare the words in a message
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [393. Does the order of the words matter?](393-word-order.md) | [0:25 · Read the original prompt](../../../assets/illustrations/c-workshop/score-series/prompt-words-01-trace.svg) | [1:15 · Compare the three questions](../../../assets/illustrations/c-workshop/score-series/prompt-words-01-result.svg) |
+| [394. Is age a word in the result message?](394-sign-or-design.md) | [0:25 · Look just before the match](../../../assets/illustrations/c-workshop/score-series/prompt-words-02-trace.svg) | [1:15 · See the difference](../../../assets/illustrations/c-workshop/score-series/prompt-words-02-result.svg) |
+| [395. Why can't three and average match together?](395-one-label.md) | [0:25 · Compare the two messages](../../../assets/illustrations/c-workshop/score-series/prompt-words-03-trace.svg) | [1:15 · Check both rows independently](../../../assets/illustrations/c-workshop/score-series/prompt-words-03-result.svg) |
+
+## Read and check the request
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [396. What happens if I press the space bar three times?](396-split-a-copy.md) | [0:25 · Count the separators](../../../assets/illustrations/c-workshop/score-series/prompt-words-04-trace.svg) | [1:15 · Check the original spacing](../../../assets/illustrations/c-workshop/score-series/prompt-words-04-result.svg) |
+| [397. Do three and THREE count as two words?](397-two-different-words.md) | [0:25 · Check the lowercase copies](../../../assets/illustrations/c-workshop/score-series/prompt-words-05-trace.svg) | [1:15 · Compare the four requests](../../../assets/illustrations/c-workshop/score-series/prompt-words-05-result.svg) |
+| [398. Why do seven letters need eight bytes?](398-first-word-box.md) | [0:25 · Count the eight bytes](../../../assets/illustrations/c-workshop/score-series/prompt-words-06-trace.svg) | [1:15 · Keep the last valid request](../../../assets/illustrations/c-workshop/score-series/prompt-words-06-result.svg) |
+
+## Display the matching line
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [399. Could two lines accidentally give one answer?](399-same-photo-trap.md) | [0:25 · Keep the flags local](../../../assets/illustrations/c-workshop/score-series/prompt-words-07-trace.svg) | [1:15 · Read prompt then result](../../../assets/illustrations/c-workshop/score-series/prompt-words-07-result.svg) |
+| [400. Can I find the line if I forget the order?](400-find-the-sign.md) | [0:25 · Match the words in one message](../../../assets/illustrations/c-workshop/score-series/prompt-words-08-trace.svg) | [1:15 · Read the statement on line eleven](../../../assets/illustrations/c-workshop/score-series/prompt-words-08-result.svg) |
+
+## Read the parts of a date
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [401. Does 07 mean the month or the day?](401-envelope-date.md) | [0:25 · Read from left to right](../../../assets/illustrations/c-workshop/score-series/calendar-01-trace.svg) | [1:15 · Check the three values](../../../assets/illustrations/c-workshop/score-series/calendar-01-result.svg) |
+| [402. Can I pass a complete date to a function?](402-photo-fields.md) | [0:25 · Place each value under its member](../../../assets/illustrations/c-workshop/score-series/calendar-02-trace.svg) | [1:15 · Read month before day](../../../assets/illustrations/c-workshop/score-series/calendar-02-result.svg) |
+| [403. How do I keep the date ten characters wide?](403-date-width.md) | [0:25 · Count digits and separators](../../../assets/illustrations/c-workshop/score-series/calendar-03-trace.svg) | [1:15 · See what minimum width means](../../../assets/illustrations/c-workshop/score-series/calendar-03-result.svg) |
+| [404. Why does December come before July on this list?](404-october-first.md) | [0:25 · Compare digits in position](../../../assets/illustrations/c-workshop/score-series/calendar-04-trace.svg) | [1:15 · Read the ordering test](../../../assets/illustrations/c-workshop/score-series/calendar-04-result.svg) |
+| [405. How does the program know when a month ends?](405-last-day.md) | [0:25 · Match a month with its position](../../../assets/illustrations/c-workshop/score-series/calendar-05-trace.svg) | [1:15 · Check the edge of the array](../../../assets/illustrations/c-workshop/score-series/calendar-05-result.svg) |
+| [406. Why did 2000 have a leap day but 1900 didn't?](406-leap-day.md) | [0:25 · Follow the tests in order](../../../assets/illustrations/c-workshop/score-series/calendar-06-trace.svg) | [1:15 · Check February in four years](../../../assets/illustrations/c-workshop/score-series/calendar-06-result.svg) |
+
+## Check a date entered as text
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [407. Can a ten-character date still be wrong?](407-ten-characters.md) | [0:25 · Mark the two separators](../../../assets/illustrations/c-workshop/score-series/calendar-07-trace.svg) | [1:15 · Check the limits of this test](../../../assets/illustrations/c-workshop/score-series/calendar-07-result.svg) |
+| [408. How do the characters zero and seven become 7?](408-read-the-digits.md) | [0:25 · Convert two positions](../../../assets/illustrations/c-workshop/score-series/calendar-08-trace.svg) | [1:15 · Read two fields and an invalid pair](../../../assets/illustrations/c-workshop/score-series/calendar-08-result.svg) |
+| [409. What happens to my date when a correction fails?](409-keep-the-good-date.md) | [0:25 · Keep two separate values](../../../assets/illustrations/c-workshop/score-series/calendar-09-trace.svg) | [1:15 · Check the date after refusal](../../../assets/illustrations/c-workshop/score-series/calendar-09-result.svg) |
+| [410. How can I check the reader without typing every date again?](410-calendar-cases.md) | [0:25 · Predict the reader response](../../../assets/illustrations/c-workshop/score-series/calendar-10-trace.svg) | [1:15 · Read the failure count](../../../assets/illustrations/c-workshop/score-series/calendar-10-result.svg) |
+| [411. Is February always earlier than July?](411-which-print-first.md) | [0:25 · Compare the year first](../../../assets/illustrations/c-workshop/score-series/calendar-11-trace.svg) | [1:15 · Reverse the comparison](../../../assets/illustrations/c-workshop/score-series/calendar-11-result.svg) |
+
+## Read calendar records from a file
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [412. What does 186 mean after the comma?](412-separate-the-number.md) | [0:25 · Find the separator](../../../assets/illustrations/c-workshop/score-series/calendar-12-trace.svg) | [1:15 · Print both parts and the original](../../../assets/illustrations/c-workshop/score-series/calendar-12-result.svg) |
+| [413. Can a number be in range and still be wrong?](413-one-note-per-print.md) | [0:25 · Check a proposed record](../../../assets/illustrations/c-workshop/score-series/calendar-13-trace.svg) | [1:15 · Display the two fields](../../../assets/illustrations/c-workshop/score-series/calendar-13-result.svg) |
+| [414. Where does each line go when I open the file?](414-read-the-insert.md) | [0:25 · Open calendar-checks.txt](../../../assets/illustrations/c-workshop/score-series/calendar-14-trace.svg) | [1:15 · Compare the order after reading](../../../assets/illustrations/c-workshop/score-series/calendar-14-result.svg) |
+| [415. What if the last line repeats the first one?](415-refuse-the-copy.md) | [0:25 · Trace the repeated date](../../../assets/illustrations/c-workshop/score-series/calendar-15-trace.svg) | [1:15 · Check the old list after the error](../../../assets/illustrations/c-workshop/score-series/calendar-15-result.svg) |
+| [416. How do I find the entry for leap day?](416-dates-beside-names.md) | [0:25 · Match all three fields](../../../assets/illustrations/c-workshop/score-series/calendar-16-trace.svg) | [1:15 · Read the matching record](../../../assets/illustrations/c-workshop/score-series/calendar-16-result.svg) |
+| [417. Why didn't the program find 31 January?](417-dates-missing.md) | [0:25 · Check validity and membership](../../../assets/illustrations/c-workshop/score-series/calendar-17-trace.svg) | [1:15 · Read the two replies](../../../assets/illustrations/c-workshop/score-series/calendar-17-result.svg) |
+| [418. Why does the reader say row two when only one row passed?](418-no-such-page.md) | [0:25 · Locate the invalid date](../../../assets/illustrations/c-workshop/score-series/calendar-18-trace.svg) | [1:15 · Distinguish a row from a count](../../../assets/illustrations/c-workshop/score-series/calendar-18-result.svg) |
+
+## Select and sort the dates
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [419. Why does the search stop after July?](419-one-visit.md) | [0:25 · Read every year in file order](../../../assets/illustrations/c-workshop/score-series/calendar-19-trace.svg) | [1:15 · Check the selected rows](../../../assets/illustrations/c-workshop/score-series/calendar-19-result.svg) |
+| [420. Do the dates at both ends count?](420-include-both-days.md) | [0:25 · Include the two boundary dates](../../../assets/illustrations/c-workshop/score-series/calendar-20-trace.svg) | [1:15 · Keep the order of the file](../../../assets/illustrations/c-workshop/score-series/calendar-20-result.svg) |
+| [421. Do I have to sort the whole file to find the latest date?](421-latest-visit.md) | [0:25 · Track the best position so far](../../../assets/illustrations/c-workshop/score-series/calendar-21-trace.svg) | [1:15 · Read the selected file row](../../../assets/illustrations/c-workshop/score-series/calendar-21-result.svg) |
+| [422. Will sorting change the line numbers in my file?](422-date-order-copy.md) | [0:25 · Compare two orders](../../../assets/illustrations/c-workshop/score-series/calendar-22-trace.svg) | [1:15 · Check the original after sorting](../../../assets/illustrations/c-workshop/score-series/calendar-22-result.svg) |
+| [423. What if I type one extra character?](423-ask-for-a-day.md) | [0:25 · Allow for the terminator](../../../assets/illustrations/c-workshop/score-series/calendar-23-trace.svg) | [1:15 · Read the converted fields](../../../assets/illustrations/c-workshop/score-series/calendar-23-result.svg) |
+| [424. How do I try another date without reopening the file?](424-visit-viewer.md) | [0:25 · Prepare the three requests](../../../assets/illustrations/c-workshop/score-series/calendar-24-trace.svg) | [1:15 · Check the three replies](../../../assets/illustrations/c-workshop/score-series/calendar-24-result.svg) |
+
+## Count elapsed days
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [425. How can day 58 come after day 186?](425-compare-prints.md) | [0:25 · Keep the year beside the ordinal](../../../assets/illustrations/c-workshop/score-series/calendar-25-trace.svg) | [1:15 · Check two different statements](../../../assets/illustrations/c-workshop/score-series/calendar-25-result.svg) |
+| [426. Do I count the starting day as well?](426-count-midnights.md) | [0:25 · Count the steps between dates](../../../assets/illustrations/c-workshop/score-series/calendar-26-trace.svg) | [1:15 · Compare the two totals](../../../assets/illustrations/c-workshop/score-series/calendar-26-result.svg) |
+| [427. How do we know 19 April is day 110?](427-days-since-january.md) | [0:25 · Add the completed months](../../../assets/illustrations/c-workshop/score-series/calendar-27-trace.svg) | [1:15 · Trace the running total](../../../assets/illustrations/c-workshop/score-series/calendar-27-result.svg) |
+| [428. How many days separate July 2024 and February 2026?](428-across-new-year.md) | [0:25 · Divide the interval at year ends](../../../assets/illustrations/c-workshop/score-series/calendar-28-trace.svg) | [1:15 · Check the three contributions](../../../assets/illustrations/c-workshop/score-series/calendar-28-result.svg) |
+| [429. What should happen when I reverse the dates?](429-check-the-gap.md) | [0:25 · Set the expected direction](../../../assets/illustrations/c-workshop/score-series/calendar-29-trace.svg) | [1:15 · Check five intervals](../../../assets/illustrations/c-workshop/score-series/calendar-29-result.svg) |
+
+## Check the file and print a report
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [430. Can I try another pair without editing the program?](430-choose-a-pair.md) | [0:25 · Read the argument positions](../../../assets/illustrations/c-workshop/score-series/calendar-30-trace.svg) | [1:15 · Check the signed result](../../../assets/illustrations/c-workshop/score-series/calendar-30-result.svg) |
+| [431. Why did the file reader accept 59 for leap day?](431-proof-the-pair.md) | [0:25 · Inspect row two](../../../assets/illustrations/c-workshop/score-series/calendar-31-trace.svg) | [1:15 · Read the deliberate failure](../../../assets/illustrations/c-workshop/score-series/calendar-31-result.svg) |
+| [432. Can I trust the interval if a different row is wrong?](432-entrance-proof.md) | [0:25 · Check the whole file](../../../assets/illustrations/c-workshop/score-series/calendar-32-trace.svg) | [1:15 · Read the completed report](../../../assets/illustrations/c-workshop/score-series/calendar-32-result.svg) |
+
+## Represent a time
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [433. Why did the clock print 9:5 instead of 09:05?](433-camera-label.md) | [0:25 · Read the digits in pairs](../../../assets/illustrations/c-workshop/score-series/minute-dial-01-trace.svg) | [1:15 · Read the same values twice](../../../assets/illustrations/c-workshop/score-series/minute-dial-01-result.svg) |
+| [434. Why is 09:05 minute 545?](434-minute-scale.md) | [0:25 · Count the complete hours](../../../assets/illustrations/c-workshop/score-series/minute-dial-02-trace.svg) | [1:15 · Compare the two counts](../../../assets/illustrations/c-workshop/score-series/minute-dial-02-result.svg) |
+| [435. How can I get 09:05 back from 545?](435-clock-face.md) | [0:25 · Divide one count two ways](../../../assets/illustrations/c-workshop/score-series/minute-dial-03-trace.svg) | [1:15 · Read the clock again](../../../assets/illustrations/c-workshop/score-series/minute-dial-03-result.svg) |
+| [436. Is a colon in the right place enough to make a valid time?](436-clock-writing.md) | [0:25 · Check the two limits](../../../assets/illustrations/c-workshop/score-series/minute-dial-04-trace.svg) | [1:15 · Read all six decisions](../../../assets/illustrations/c-workshop/score-series/minute-dial-04-result.svg) |
+
+## Read and compare two times
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [437. What happens to the saved time if I mistype the new one?](437-clock-desk.md) | [0:25 · Follow the two separate values](../../../assets/illustrations/c-workshop/score-series/minute-dial-05-trace.svg) | [1:15 · Read the replacement](../../../assets/illustrations/c-workshop/score-series/minute-dial-05-result.svg) |
+| [438. How do I tell which reading comes first?](438-same-minute.md) | [0:25 · Use the same starting point](../../../assets/illustrations/c-workshop/score-series/minute-dial-06-trace.svg) | [1:15 · Compare the two integers](../../../assets/illustrations/c-workshop/score-series/minute-dial-06-result.svg) |
+| [439. Why do the same two readings give both 45 and minus 45?](439-signed-gap.md) | [0:25 · Mark the direction](../../../assets/illustrations/c-workshop/score-series/minute-dial-07-trace.svg) | [1:15 · Compare the signs](../../../assets/illustrations/c-workshop/score-series/minute-dial-07-result.svg) |
+
+## Cross midnight
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [440. What should the clock show an hour after 23:30?](440-clock-window.md) | [0:25 · Cross the day boundary](../../../assets/illustrations/c-workshop/score-series/minute-dial-08-trace.svg) | [1:15 · Read the day and the clock](../../../assets/illustrations/c-workshop/score-series/minute-dial-08-result.svg) |
+| [441. How can 00:30 be an hour later than 23:30?](441-midnight-print.md) | [0:25 · Separate the two days](../../../assets/illustrations/c-workshop/score-series/minute-dial-09-trace.svg) | [1:15 · Check the result in two ways](../../../assets/illustrations/c-workshop/score-series/minute-dial-09-result.svg) |
+
+## Read intervals from a file
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [442. Where does the second reading start?](442-camera-slip.md) | [0:25 · Locate the separator](../../../assets/illustrations/c-workshop/score-series/minute-dial-10-trace.svg) | [1:15 · Read the original and the two counts](../../../assets/illustrations/c-workshop/score-series/minute-dial-10-result.svg) |
+| [443. Can a bad end time change a valid start?](443-confirmed-slip.md) | [0:25 · Trace the temporary pair](../../../assets/illustrations/c-workshop/score-series/minute-dial-11-trace.svg) | [1:15 · Check both saved values](../../../assets/illustrations/c-workshop/score-series/minute-dial-11-result.svg) |
+| [444. How do I find the first incorrect time in a file?](444-night-shift.md) | [0:25 · Check the source lines](../../../assets/illustrations/c-workshop/score-series/minute-dial-12-trace.svg) | [1:15 · Read the interval report](../../../assets/illustrations/c-workshop/score-series/minute-dial-12-result.svg) |
+
+## Read a signed offset
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [445. Why do we add four hours when the sign is minus?](445-clock-check.md) | [0:25 · Read the offset separately](../../../assets/illustrations/c-workshop/score-series/offsets-01-trace.svg) | [1:15 · Check the sign in the arithmetic](../../../assets/illustrations/c-workshop/score-series/offsets-01-result.svg) |
+| [446. Are these readings four hours apart or simultaneous?](446-second-camera.md) | [0:25 · Choose a common reference](../../../assets/illustrations/c-workshop/score-series/offsets-02-trace.svg) | [1:15 · Compare the differences](../../../assets/illustrations/c-workshop/score-series/offsets-02-result.svg) |
+| [447. Where did the twentieth of December come from?](447-date-edge.md) | [0:25 · Mark the end of 19 December](../../../assets/illustrations/c-workshop/score-series/offsets-03-trace.svg) | [1:15 · Read the date as well as the time](../../../assets/illustrations/c-workshop/score-series/offsets-03-result.svg) |
+| [448. Why does the return trip have a day change of minus one?](448-check-again.md) | [0:25 · Count back from midnight](../../../assets/illustrations/c-workshop/score-series/offsets-04-trace.svg) | [1:15 · Check the round trip](../../../assets/illustrations/c-workshop/score-series/offsets-04-result.svg) |
+
+## Compare several readings
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [449. Do plus zero and minus zero mean the same thing here?](449-whose-camera.md) | [0:25 · Read two separate fields](../../../assets/illustrations/c-workshop/score-series/offsets-05-trace.svg) | [1:15 · Compare four input strings](../../../assets/illustrations/c-workshop/score-series/offsets-05-result.svg) |
+| [450. What if two readings are equally close?](450-closest-print.md) | [0:25 · Measure from minute 1370](../../../assets/illustrations/c-workshop/score-series/offsets-06-trace.svg) | [1:15 · Keep both exact matches](../../../assets/illustrations/c-workshop/score-series/offsets-06-result.svg) |
+| [451. Which of two equal readings comes first after sorting?](451-tray-order.md) | [0:25 · Insert the last reading](../../../assets/illustrations/c-workshop/score-series/offsets-07-trace.svg) | [1:15 · Read the two equal keys](../../../assets/illustrations/c-workshop/score-series/offsets-07-result.svg) |
+| [452. Can we catch a bad argument before printing part of the answer?](452-morning-proof.md) | [0:25 · Map the arguments](../../../assets/illustrations/c-workshop/score-series/offsets-08-trace.svg) | [1:15 · Compare the three converted readings](../../../assets/illustrations/c-workshop/score-series/offsets-08-result.svg) |
+
+## Save and check one line
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [453. Why include the day when the clock already shows the time?](453-proof-line.md) | [0:25 · Keep the day beside the clock](../../../assets/illustrations/c-workshop/score-series/time-file-01-trace.svg) | [1:15 · Check the alignment](../../../assets/illustrations/c-workshop/score-series/time-file-01-result.svg) |
+| [454. Why does a twelve-character line need thirteen bytes?](454-measure-line.md) | [0:25 · Count the bytes](../../../assets/illustrations/c-workshop/score-series/time-file-02-trace.svg) | [1:15 · Compare length and capacity](../../../assets/illustrations/c-workshop/score-series/time-file-02-result.svg) |
+| [455. What happens if I run the save command twice?](455-single-proof.md) | [0:25 · Check the requested path](../../../assets/illustrations/c-workshop/score-series/time-file-03-trace.svg) | [1:15 · Inspect the file after the first run](../../../assets/illustrations/c-workshop/score-series/time-file-03-result.svg) |
+| [456. Why read a second time when the report has one line?](456-read-the-slip.md) | [0:25 · Check two conditions](../../../assets/illustrations/c-workshop/score-series/time-file-04-trace.svg) | [1:15 · Read both answers](../../../assets/illustrations/c-workshop/score-series/time-file-04-result.svg) |
+
+## Write a complete report
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [457. Where do the good rows go when a later row fails?](457-hold-the-tray.md) | [0:25 · Compare row two](../../../assets/illustrations/c-workshop/score-series/time-file-05-trace.svg) | [1:15 · Check the accepted list](../../../assets/illustrations/c-workshop/score-series/time-file-05-result.svg) |
+| [458. Why does the middle row belong to tomorrow?](458-save-the-tray.md) | [0:25 · Trace each row](../../../assets/illustrations/c-workshop/score-series/time-file-06-trace.svg) | [1:15 · Inspect the new report](../../../assets/illustrations/c-workshop/score-series/time-file-06-result.svg) |
+| [459. Could the row count be right and the report still be wrong?](459-inspect-the-copy.md) | [0:25 · Inspect the changed minute](../../../assets/illustrations/c-workshop/score-series/time-file-07-trace.svg) | [1:15 · Check the unchanged reference](../../../assets/illustrations/c-workshop/score-series/time-file-07-result.svg) |
+| [460. When is it safe to say the saved lines match?](460-verified-report.md) | [0:25 · Follow the filenames](../../../assets/illustrations/c-workshop/score-series/time-file-08-trace.svg) | [1:15 · Check the final confirmation](../../../assets/illustrations/c-workshop/score-series/time-file-08-result.svg) |
+
+## Keep the number and title together
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [461. What does 41 identify in the course?](461-number-on-the-back.md) | [0:25 · Read the course entries](../../../assets/illustrations/c-workshop/score-series/outline-key-01-trace.svg) | [1:15 · Read the first entry in two parts](../../../assets/illustrations/c-workshop/score-series/outline-key-01-result.svg) |
+| [462. How can I pass the number and the title together?](462-caption-card.md) | [0:25 · Identify the members](../../../assets/illustrations/c-workshop/score-series/outline-key-02-trace.svg) | [1:15 · Compare with the outline](../../../assets/illustrations/c-workshop/score-series/outline-key-02-result.svg) |
+| [463. Why is lesson 50 at index 3?](463-four-caption-cards.md) | [0:25 · Count from zero](../../../assets/illustrations/c-workshop/score-series/outline-key-03-trace.svg) | [1:15 · Read the two columns](../../../assets/illustrations/c-workshop/score-series/outline-key-03-result.svg) |
+| [464. When can the search stop?](464-find-one-print.md) | [0:25 · Look for 43](../../../assets/illustrations/c-workshop/score-series/outline-key-04-trace.svg) | [1:15 · Read the trace](../../../assets/illustrations/c-workshop/score-series/outline-key-04-result.svg) |
+
+## Read a complete course entry
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [465. Why does a search for Loop miss Nested loops?](465-both-entrances.md) | [0:25 · Look at the first letter](../../../assets/illustrations/c-workshop/score-series/outline-key-05-trace.svg) | [1:15 · Read all the matches](../../../assets/illustrations/c-workshop/score-series/outline-key-05-result.svg) |
+| [466. How do we keep one entry per number?](466-conflicting-cards.md) | [0:25 · Check before storing](../../../assets/illustrations/c-workshop/score-series/outline-key-06-trace.svg) | [1:15 · Compare return values and size](../../../assets/illustrations/c-workshop/score-series/outline-key-06-result.svg) |
+| [467. How do we tell whether the pointer refers to a lesson?](467-borrow-a-card.md) | [0:25 · Read the pointer result](../../../assets/illustrations/c-workshop/score-series/outline-key-07-trace.svg) | [1:15 · Use the two branches](../../../assets/illustrations/c-workshop/score-series/outline-key-07-result.svg) |
+| [468. How do I keep the entire title after the number?](468-album-caption.md) | [0:25 · Mark the separator](../../../assets/illustrations/c-workshop/score-series/outline-key-08-trace.svg) | [1:15 · Inspect the parsed members](../../../assets/illustrations/c-workshop/score-series/outline-key-08-result.svg) |
+
+## Look up a number from the keyboard
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [469. How can I check that the program read the file I opened?](469-read-the-guide.md) | [0:25 · Read the saved extract](../../../assets/illustrations/c-workshop/score-series/outline-key-09-trace.svg) | [1:15 · Check the first result](../../../assets/illustrations/c-workshop/score-series/outline-key-09-result.svg) |
+| [470. Is 49 invalid or just absent from the list?](470-number-request.md) | [0:25 · Separate validity from membership](../../../assets/illustrations/c-workshop/score-series/outline-key-10-trace.svg) | [1:15 · Read the seven classifications](../../../assets/illustrations/c-workshop/score-series/outline-key-10-result.svg) |
+| [471. How do I stop a long entry being mistaken for a shorter number?](471-ask-for-a-print.md) | [0:25 · Check the input capacity](../../../assets/illustrations/c-workshop/score-series/outline-key-11-trace.svg) | [1:15 · Read the keyboard response](../../../assets/illustrations/c-workshop/score-series/outline-key-11-result.svg) |
+| [472. Why did only one of the printed titles change?](472-keep-the-caption.md) | [0:25 · Follow the address](../../../assets/illustrations/c-workshop/score-series/outline-key-12-trace.svg) | [1:15 · Compare the two titles](../../../assets/illustrations/c-workshop/score-series/outline-key-12-result.svg) |
+| [473. How do I find the line to open in my editor?](473-trace-the-print.md) | [0:25 · Map positions to editor lines](../../../assets/illustrations/c-workshop/score-series/outline-key-13-trace.svg) | [1:15 · Read all three numbers](../../../assets/illustrations/c-workshop/score-series/outline-key-13-result.svg) |
+
+## Check each input row
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [474. Where did the two characters between the fields go?](474-read-one-sleeve.md) | [0:25 · Account for every character](../../../assets/illustrations/c-workshop/score-series/outline-key-14-trace.svg) | [1:15 · Check the original row](../../../assets/illustrations/c-workshop/score-series/outline-key-14-result.svg) |
+| [475. What if the number is present but the title is empty?](475-correct-a-sleeve.md) | [0:25 · Check a partial replacement](../../../assets/illustrations/c-workshop/score-series/outline-key-15-trace.svg) | [1:15 · Inspect the saved entry](../../../assets/illustrations/c-workshop/score-series/outline-key-15-result.svg) |
+| [476. Why does the reader report line three when line one has the same number?](476-two-sleeves.md) | [0:25 · Check the next number](../../../assets/illustrations/c-workshop/score-series/outline-key-16-trace.svg) | [1:15 · Separate reader status from program status](../../../assets/illustrations/c-workshop/score-series/outline-key-16-result.svg) |
+| [477. Should the program sort the lessons as it reads them?](477-original-sheet.md) | [0:25 · Read the input as supplied](../../../assets/illustrations/c-workshop/score-series/outline-key-17-trace.svg) | [1:15 · Compare row and lesson](../../../assets/illustrations/c-workshop/score-series/outline-key-17-result.svg) |
+
+## Select the requested entries
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [478. Can a valid number have the wrong title?](478-compare-the-label.md) | [0:25 · Compare with one reference](../../../assets/illustrations/c-workshop/score-series/outline-key-18-trace.svg) | [1:15 · Compare both candidates](../../../assets/illustrations/c-workshop/score-series/outline-key-18-result.svg) |
+| [479. Should the search stop after the first missing number?](479-check-the-set.md) | [0:25 · Mark the requests](../../../assets/illustrations/c-workshop/score-series/outline-key-19-trace.svg) | [1:15 · Check the complete list of misses](../../../assets/illustrations/c-workshop/score-series/outline-key-19-result.svg) |
+| [480. Can I ask for the last lesson first?](480-caption-the-report.md) | [0:25 · Connect each request to a position](../../../assets/illustrations/c-workshop/score-series/outline-key-20-trace.svg) | [1:15 · Read the requested sequence](../../../assets/illustrations/c-workshop/score-series/outline-key-20-result.svg) |
+
+## Verify the whole extract
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [481. How can four lookups succeed when two rows are wrong?](481-swapped-numbers.md) | [0:25 · Keep the numbers fixed](../../../assets/illustrations/c-workshop/score-series/outline-key-21-trace.svg) | [1:15 · Read the two counters](../../../assets/illustrations/c-workshop/score-series/outline-key-21-result.svg) |
+| [482. Which line should I compare when two entries change places?](482-check-the-backs.md) | [0:25 · Compare by position](../../../assets/illustrations/c-workshop/score-series/outline-key-22-trace.svg) | [1:15 · Open the first differing line](../../../assets/illustrations/c-workshop/score-series/outline-key-22-result.svg) |
+| [483. Does The while count as the full lesson title?](483-approved-wording.md) | [0:25 · Mark the end of the prefix](../../../assets/illustrations/c-workshop/score-series/outline-key-23-trace.svg) | [1:15 · Compare two questions](../../../assets/illustrations/c-workshop/score-series/outline-key-23-result.svg) |
+| [484. What has to agree before we accept all four entries?](484-meeting-labels.md) | [0:25 · Check every field in order](../../../assets/illustrations/c-workshop/score-series/outline-key-24-trace.svg) | [1:15 · Check the complete extract](../../../assets/illustrations/c-workshop/score-series/outline-key-24-result.svg) |
+
+## Find the differences
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [485. Can two files have four rows each and still disagree?](485-read-the-note.md) | [0:25 · Read the numbers in order](../../../assets/illustrations/c-workshop/score-series/outline-compare-01-trace.svg) | [1:15 · Check what the program measured](../../../assets/illustrations/c-workshop/score-series/outline-compare-01-result.svg) |
+| [486. Does exchanging two rows count as one change or two?](486-compare-lists.md) | [0:25 · Compare the two positions](../../../assets/illustrations/c-workshop/score-series/outline-compare-02-trace.svg) | [1:15 · Count the affected rows](../../../assets/illustrations/c-workshop/score-series/outline-compare-02-result.svg) |
+| [487. Why is a shorter title counted differently from a missing lesson?](487-check-the-words.md) | [0:25 · Follow each number](../../../assets/illustrations/c-workshop/score-series/outline-compare-03-trace.svg) | [1:15 · Read the two diagnoses](../../../assets/illustrations/c-workshop/score-series/outline-compare-03-result.svg) |
+| [488. How do we find a lesson we never asked for?](488-extra-prints.md) | [0:25 · Reverse the direction](../../../assets/illustrations/c-workshop/score-series/outline-compare-04-trace.svg) | [1:15 · Identify the additional entry](../../../assets/illustrations/c-workshop/score-series/outline-compare-04-result.svg) |
+
+## Verify a saved sequence
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [489. How can one function return all the differences?](489-approved-set.md) | [0:25 · Make a tally](../../../assets/illustrations/c-workshop/score-series/outline-compare-05-trace.svg) | [1:15 · Read the three counts and two decisions](../../../assets/illustrations/c-workshop/score-series/outline-compare-05-result.svg) |
+| [490. Is an unchanged count enough to prove the old entries survived?](490-last-good-list.md) | [0:25 · Keep a separate copy](../../../assets/illustrations/c-workshop/score-series/outline-compare-06-trace.svg) | [1:15 · Inspect the refusal and the saved list](../../../assets/illustrations/c-workshop/score-series/outline-compare-06-result.svg) |
+| [491. Can we save a new order without accepting a change of wording?](491-export-captions.md) | [0:25 · Check content before writing](../../../assets/illustrations/c-workshop/score-series/outline-compare-07-trace.svg) | [1:15 · Read the first two saved lines](../../../assets/illustrations/c-workshop/score-series/outline-compare-07-result.svg) |
+| [492. Which file should the saved copy match?](492-verify-export.md) | [0:25 · Trace the two comparisons](../../../assets/illustrations/c-workshop/score-series/outline-compare-08-trace.svg) | [1:15 · Read back every entry](../../../assets/illustrations/c-workshop/score-series/outline-compare-08-result.svg) |
+
+## Test one decision
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [493. How do I turn a result I can see into a test?](493-one-decision.md) | [0:25 · Start with a known case](../../../assets/illustrations/c-workshop/score-series/outline-test-01-trace.svg) | [1:15 · Check the decision and the status](../../../assets/illustrations/c-workshop/score-series/outline-test-01-result.svg) |
+| [494. How can zero mean the check passed?](494-a-good-refusal.md) | [0:25 · Separate the two decisions](../../../assets/illustrations/c-workshop/score-series/outline-test-02-trace.svg) | [1:15 · Identify each result](../../../assets/illustrations/c-workshop/score-series/outline-test-02-result.svg) |
+| [495. Which count did we forget to check?](495-decision-cases.md) | [0:25 · Isolate the three inputs](../../../assets/illustrations/c-workshop/score-series/outline-test-03-trace.svg) | [1:15 · Read the failure count](../../../assets/illustrations/c-workshop/score-series/outline-test-03-result.svg) |
+
+## Change one part of a record
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [496. Is a changed title a missing lesson as well?](496-one-word-change.md) | [0:25 · Change one field](../../../assets/illustrations/c-workshop/score-series/outline-test-04-trace.svg) | [1:15 · Check the classification](../../../assets/illustrations/c-workshop/score-series/outline-test-04-result.svg) |
+| [497. Can identical titles hide a change of key?](497-two-entrance-test.md) | [0:25 · Hold the words constant](../../../assets/illustrations/c-workshop/score-series/outline-test-05-trace.svg) | [1:15 · Check both directions](../../../assets/illustrations/c-workshop/score-series/outline-test-05-result.svg) |
+| [498. What should stay the same after a swap?](498-turn-the-pair.md) | [0:25 · Trace the temporary variable](../../../assets/illustrations/c-workshop/score-series/outline-test-06-trace.svg) | [1:15 · Read both decisions](../../../assets/illustrations/c-workshop/score-series/outline-test-06-result.svg) |
+
+## Exercise the file reader
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [499. Could the reader put back the wrong version of the list?](499-refuse-and-keep.md) | [0:25 · Protect the current order](../../../assets/illustrations/c-workshop/score-series/outline-test-07-trace.svg) | [1:15 · Check the first entry and the rest](../../../assets/illustrations/c-workshop/score-series/outline-test-07-result.svg) |
+| [500. Which check failed and which file should I open?](500-caption-checks.md) | [0:25 · Compare the five expectations](../../../assets/illustrations/c-workshop/score-series/outline-test-08-trace.svg) | [1:15 · Read the five decisions](../../../assets/illustrations/c-workshop/score-series/outline-test-08-result.svg) |
+
+## Read a complete line
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [501. If the lesson numbers match, what else could be different?](501-which-line.md) | [0:25 · Read the first eight bytes](../../../assets/illustrations/c-workshop/score-series/text-rows-01-trace.svg) | [1:15 · Compare the whole string](../../../assets/illustrations/c-workshop/score-series/text-rows-01-result.svg) |
+| [502. What happens if only the first file opens?](502-open-the-pair.md) | [0:25 · Follow the two open calls](../../../assets/illustrations/c-workshop/score-series/text-rows-02-trace.svg) | [1:15 · Check both closes](../../../assets/illustrations/c-workshop/score-series/text-rows-02-result.svg) |
+| [503. Why does the first line look a byte longer than its title?](503-read-the-heading.md) | [0:25 · Locate the line ending](../../../assets/illustrations/c-workshop/score-series/text-rows-03-trace.svg) | [1:15 · Measure the content](../../../assets/illustrations/c-workshop/score-series/text-rows-03-result.svg) |
+| [504. Does a second call to fgets always start on the next line?](504-half-a-heading.md) | [0:25 · Divide the first line into pieces](../../../assets/illustrations/c-workshop/score-series/text-rows-04-trace.svg) | [1:15 · Two reads of one line](../../../assets/illustrations/c-workshop/score-series/text-rows-04-result.svg) |
+| [505. Does a blank line count towards the total?](505-count-whole-lines.md) | [0:25 · Number the lines in each file](../../../assets/illustrations/c-workshop/score-series/text-rows-05-trace.svg) | [1:15 · Count the original first](../../../assets/illustrations/c-workshop/score-series/text-rows-05-result.svg) |
+
+## Read the files together
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [506. Can the second read overwrite the first line?](506-read-in-pairs.md) | [0:25 · Trace each destination](../../../assets/illustrations/c-workshop/score-series/text-rows-06-trace.svg) | [1:15 · Read both copies](../../../assets/illustrations/c-workshop/score-series/text-rows-06-result.svg) |
+| [507. How do I report a line number I can find in the editor?](507-first-changed-line.md) | [0:25 · Trace the loop counter](../../../assets/illustrations/c-workshop/score-series/text-rows-07-trace.svg) | [1:15 · Locate the first changed pair](../../../assets/illustrations/c-workshop/score-series/text-rows-07-result.svg) |
+| [508. How can the program tell which file ended first?](508-a-shorter-copy.md) | [0:25 · Read the fourth pair](../../../assets/illustrations/c-workshop/score-series/text-rows-08-trace.svg) | [1:15 · Identify the shorter copy](../../../assets/illustrations/c-workshop/score-series/text-rows-08-result.svg) |
+| [509. What does an empty string tell us after a successful read?](509-an-empty-line.md) | [0:25 · Read the result before the length](../../../assets/illustrations/c-workshop/score-series/text-rows-09-trace.svg) | [1:15 · Continue after an empty string](../../../assets/illustrations/c-workshop/score-series/text-rows-09-result.svg) |
+| [510. Why check for a read error before checking for the end?](510-paired-read-results.md) | [0:25 · Decide what the pair means](../../../assets/illustrations/c-workshop/score-series/text-rows-10-trace.svg) | [1:15 · Classify consecutive reads](../../../assets/illustrations/c-workshop/score-series/text-rows-10-result.svg) |
+
+## Identify the first different byte
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [511. Why is index 8 shown as column 9?](511-point-to-the-column.md) | [0:25 · Count the same position twice](../../../assets/illustrations/c-workshop/score-series/text-rows-11-trace.svg) | [1:15 · Compare the first different letters](../../../assets/illustrations/c-workshop/score-series/text-rows-11-result.svg) |
+| [512. How do we show a difference that looks blank?](512-a-space-apart.md) | [0:25 · Replace spaces with dots on paper](../../../assets/illustrations/c-workshop/score-series/text-rows-12-trace.svg) | [1:15 · Give the space a label](../../../assets/illustrations/c-workshop/score-series/text-rows-12-result.svg) |
+| [513. Which characters differ when one string is a prefix?](513-a-line-ends.md) | [0:25 · Look just after the shared prefix](../../../assets/illustrations/c-workshop/score-series/text-rows-13-trace.svg) | [1:15 · Display the two different bytes](../../../assets/illustrations/c-workshop/score-series/text-rows-13-result.svg) |
+
+## Report what changed
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [514. Did three different pairs really need three edits?](514-out-of-step.md) | [0:25 · Compare by position](../../../assets/illustrations/c-workshop/score-series/text-rows-14-trace.svg) | [1:15 · Count the pairs that disagree](../../../assets/illustrations/c-workshop/score-series/text-rows-14-result.svg) |
+| [515. Where does reading resume after a rejected line?](515-which-input.md) | [0:25 · Reserve one byte for zero](../../../assets/illustrations/c-workshop/score-series/text-rows-15-trace.svg) | [1:15 · Read again after rejection](../../../assets/illustrations/c-workshop/score-series/text-rows-15-result.svg) |
+| [516. Can I change the input files without compiling again?](516-compare-lines.md) | [0:25 · Predict the first difference](../../../assets/illustrations/c-workshop/score-series/text-rows-16-trace.svg) | [1:15 · Read the line, column and status](../../../assets/illustrations/c-workshop/score-series/text-rows-16-result.svg) |
+
+## Measure and store a longer title
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [517. Can a valid course title be too long for the reader?](517-beyond-sixteen.md) | [0:25 · Reserve space for the terminator](../../../assets/illustrations/c-workshop/score-series/wide-text-01-trace.svg) | [1:15 · Read past a rejection](../../../assets/illustrations/c-workshop/score-series/wide-text-01-result.svg) |
+| [518. Can I measure a title before I allocate space for it?](518-one-byte-forward.md) | [0:25 · Trace the first three bytes](../../../assets/illustrations/c-workshop/score-series/wide-text-02-trace.svg) | [1:15 · Read the lengths](../../../assets/illustrations/c-workshop/score-series/wide-text-02-result.svg) |
+| [519. Why use a second pointer for realloc?](519-count-the-caption.md) | [0:25 · Keep the original pointer until success](../../../assets/illustrations/c-workshop/score-series/wide-text-03-trace.svg) | [1:15 · Restore the rest of the title](../../../assets/illustrations/c-workshop/score-series/wide-text-03-result.svg) |
+| [520. Why does a shorter line still have a larger buffer?](520-widest-print.md) | [0:25 · Trace the growth decisions](../../../assets/illustrations/c-workshop/score-series/wide-text-04-trace.svg) | [1:15 · Read size and capacity separately](../../../assets/illustrations/c-workshop/score-series/wide-text-04-result.svg) |
+
+## Locate a change in a pair of titles
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [521. Is the last byte in the array part of the title?](521-column-on-demand.md) | [0:25 · Number the last word](../../../assets/illustrations/c-workshop/score-series/wide-text-05-trace.svg) | [1:15 · Check both ends of the word](../../../assets/illustrations/c-workshop/score-series/wide-text-05-result.svg) |
+| [522. Will the comparison notice one capital letter near the end?](522-two-long-captions.md) | [0:25 · Read beyond the earlier limit](../../../assets/illustrations/c-workshop/score-series/wide-text-06-trace.svg) | [1:15 · Compare the same position in both files](../../../assets/illustrations/c-workshop/score-series/wide-text-06-result.svg) |
+| [523. How much text is missing after the word Shared?](523-hold-the-short-side.md) | [0:25 · Check the two conditions](../../../assets/illustrations/c-workshop/score-series/wide-text-07-trace.svg) | [1:15 · Print the missing part](../../../assets/illustrations/c-workshop/score-series/wide-text-07-result.svg) |
+| [524. What happens when the shorter file has no next title?](524-two-more-prints.md) | [0:25 · Count the available inputs](../../../assets/illustrations/c-workshop/score-series/wide-text-08-trace.svg) | [1:15 · Read the three counts](../../../assets/illustrations/c-workshop/score-series/wide-text-08-result.svg) |
+
+## Read to the end and check the report
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [525. What if the final title has no newline?](525-last-letter.md) | [0:25 · Trace the final two reads](../../../assets/illustrations/c-workshop/score-series/wide-text-09-trace.svg) | [1:15 · Check the last letter](../../../assets/illustrations/c-workshop/score-series/wide-text-09-result.svg) |
+| [526. Can two lines contain the same text and have different endings?](526-ending-policy.md) | [0:25 · Write the same title twice](../../../assets/illustrations/c-workshop/score-series/wide-text-10-trace.svg) | [1:15 · Choose what counts as equal](../../../assets/illustrations/c-workshop/score-series/wide-text-10-result.svg) |
+| [527. If ten bytes are missing, how many lines changed?](527-all-corrections.md) | [0:25 · Mark lines with different text](../../../assets/illustrations/c-workshop/score-series/wide-text-11-trace.svg) | [1:15 · Read both positions](../../../assets/illustrations/c-workshop/score-series/wide-text-11-result.svg) |
+| [528. How can I tell a difference from an incomplete comparison?](528-review-lines.md) | [0:25 · Choose one result per position](../../../assets/illustrations/c-workshop/score-series/wide-text-12-trace.svg) | [1:15 · Read the total before the status](../../../assets/illustrations/c-workshop/score-series/wide-text-12-result.svg) |
+
+## Predict before testing
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [529. Why should a test pass when the titles differ?](529-expected-change.md) | [0:25 · Separate the two questions](../../../assets/illustrations/c-workshop/score-series/reader-check-01-trace.svg) | [1:15 · Check the decision](../../../assets/illustrations/c-workshop/score-series/reader-check-01-result.svg) |
+| [530. Would the test notice a wrong position?](530-check-the-column.md) | [0:25 · Count the prefix](../../../assets/illustrations/c-workshop/score-series/reader-check-02-trace.svg) | [1:15 · Compare the two numbers](../../../assets/illustrations/c-workshop/score-series/reader-check-02-result.svg) |
+| [531. Can two inputs with no letters give different results?](531-blank-against-empty.md) | [0:25 · Keep the inputs distinct](../../../assets/illustrations/c-workshop/score-series/reader-check-03-trace.svg) | [1:15 · Check both predictions](../../../assets/illustrations/c-workshop/score-series/reader-check-03-result.svg) |
+| [532. How do we check that the reader carries on?](532-after-the-gap.md) | [0:25 · Plan three reads](../../../assets/illustrations/c-workshop/score-series/reader-check-04-trace.svg) | [1:15 · Record the three answers](../../../assets/illustrations/c-workshop/score-series/reader-check-04-result.svg) |
+
+## Check one condition at a time
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [533. How do we check several titles with one loop?](533-proof-expectations.md) | [0:25 · Choose three different cases](../../../assets/illustrations/c-workshop/score-series/reader-check-05-trace.svg) | [1:15 · Follow the table](../../../assets/illustrations/c-workshop/score-series/reader-check-05-result.svg) |
+| [534. Does the first difference move when the inputs change sides?](534-reverse-the-proof.md) | [0:25 · Look at the first unequal byte](../../../assets/illustrations/c-workshop/score-series/reader-check-06-trace.svg) | [1:15 · Read the two positions](../../../assets/illustrations/c-workshop/score-series/reader-check-06-result.svg) |
+| [535. Why can equal lengths still give a different column?](535-tab-at-the-desk.md) | [0:25 · Compare bytes rather than screen width](../../../assets/illustrations/c-workshop/score-series/reader-check-07-trace.svg) | [1:15 · Read the lengths and the position](../../../assets/illustrations/c-workshop/score-series/reader-check-07-result.svg) |
+| [536. Why does strlen miss part of the test file?](536-inside-the-string.md) | [0:25 · Count what reaches the stream](../../../assets/illustrations/c-workshop/score-series/reader-check-08-trace.svg) | [1:15 · Check the actual sample size](../../../assets/illustrations/c-workshop/score-series/reader-check-08-result.svg) |
+
+## Keep the cases you need
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [537. How can a test tell whether the loop read the next pair?](537-read-past-a-change.md) | [0:25 · Plan two different results](../../../assets/illustrations/c-workshop/score-series/reader-check-09-trace.svg) | [1:15 · Read the second answer](../../../assets/illustrations/c-workshop/score-series/reader-check-09-result.svg) |
+| [538. Did the longer title survive the allocation change?](538-far-column.md) | [0:25 · Trace the changed byte](../../../assets/illustrations/c-workshop/score-series/reader-check-10-trace.svg) | [1:15 · Check length before content](../../../assets/illustrations/c-workshop/score-series/reader-check-10-result.svg) |
+| [539. What should stay the same when the line ending changes?](539-endings-table.md) | [0:25 · Separate text from its ending](../../../assets/illustrations/c-workshop/score-series/reader-check-11-trace.svg) | [1:15 · Run all three cases](../../../assets/illustrations/c-workshop/score-series/reader-check-11-result.svg) |
+| [540. How will I know which check failed after a change?](540-proof-suite.md) | [0:25 · Group the seven checks](../../../assets/illustrations/c-workshop/score-series/reader-check-12-trace.svg) | [1:15 · Inspect the named results](../../../assets/illustrations/c-workshop/score-series/reader-check-12-result.svg) |
+
+## Compare the ends
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [541. Is the last unpaired lesson necessarily the extra one?](541-one-extra-stop.md) | [0:25 · Match the lesson numbers](../../../assets/illustrations/c-workshop/score-series/extra-row-01-trace.svg) | [1:15 · Read the positional comparison](../../../assets/illustrations/c-workshop/score-series/extra-row-01-result.svg) |
+| [542. Where do the two outlines first disagree?](542-front-agreement.md) | [0:25 · Keep a running count](../../../assets/illustrations/c-workshop/score-series/extra-row-02-trace.svg) | [1:15 · Read the next pair](../../../assets/illustrations/c-workshop/score-series/extra-row-02-result.svg) |
+| [543. How can the last two lessons agree on different rows?](543-back-agreement.md) | [0:25 · Use separate last indices](../../../assets/illustrations/c-workshop/score-series/extra-row-03-trace.svg) | [1:15 · Check the common suffix](../../../assets/illustrations/c-workshop/score-series/extra-row-03-result.svg) |
+
+## Find the possible rows
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [544. Which row lies between the matching ends?](544-between-the-matches.md) | [0:25 · Find the inclusive limits](../../../assets/illustrations/c-workshop/score-series/extra-row-04-trace.svg) | [1:15 · Read the one possible title](../../../assets/illustrations/c-workshop/score-series/extra-row-04-result.svg) |
+| [545. Can the files tell us which identical line was added?](545-which-lift.md) | [0:25 · Match from each end](../../../assets/illustrations/c-workshop/score-series/extra-row-05-trace.svg) | [1:15 · Keep both answers](../../../assets/illustrations/c-workshop/score-series/extra-row-05-result.svg) |
+
+## Use two files
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [546. Why keep both copies of a repeated lesson?](546-load-the-walk.md) | [0:25 · Keep the physical row positions](../../../assets/illustrations/c-workshop/score-series/extra-row-06-trace.svg) | [1:15 · Inspect every stored line](../../../assets/illustrations/c-workshop/score-series/extra-row-06-result.svg) |
+| [547. What if the extra title is the very first line?](547-check-gap-positions.md) | [0:25 · Predict the interval](../../../assets/illustrations/c-workshop/score-series/extra-row-07-trace.svg) | [1:15 · Check both limits](../../../assets/illustrations/c-workshop/score-series/extra-row-07-result.svg) |
+| [548. When can we name one extra line with confidence?](548-locate-gap.md) | [0:25 · Check the order of the files](../../../assets/illustrations/c-workshop/score-series/extra-row-08-trace.svg) | [1:15 · Read the unique result](../../../assets/illustrations/c-workshop/score-series/extra-row-08-result.svg) |
 
 ## Your first C program on Windows
 
 | Recording | First screen | Second screen |
 | --- | --- | --- |
-| [549 · Which PowerShell do I open?](549-open-powershell.md) | [0:26 · Windows Search showing two PowerShell choices](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg) | [1:05 · PowerShell displays the version columns](../../../assets/screenshots/windows-powershell-version.png) |
-| [550 · I installed GCC yesterday. Where has it gone?](550-find-gcc.md) | [0:25 · PowerShell cannot recognise gcc](../../../assets/screenshots/windows-gcc-not-found.png) | [1:15 · PowerShell finds UCRT64 GCC and prints the compiler version](../../../assets/screenshots/windows-gcc-found.png) |
-| [551 · Why does the command work in only one window?](551-install-gcc.md) | [0:31 · Separate jobs for UCRT64 and PowerShell](../../../assets/illustrations/first-programs/two-shells.png) | [1:20 · A PowerShell check for the exact compiler file](../../../assets/illustrations/first-programs/check-gcc-file.png) |
-| [552 · Why can’t the compiler see what I just typed?](552-save-hello.md) | [0:27 · The empty editing area in Visual Studio Code](../../../assets/screenshots/c-average-empty-editor.png) | [1:05 · Get-Content displays the saved greeting](../../../assets/illustrations/first-programs/saved-source.png) |
-| [553 · I saved the new greeting. Why am I seeing the old one?](553-build-run.md) | [0:29 · A source file containing the original greeting](../../../assets/illustrations/first-programs/saved-source.png) | [1:11 · A successful compile followed by a separate run](../../../assets/illustrations/first-programs/compiled-hello.png) |
-| [554 · Why is GCC pointing at a line that looks right?](554-compiler-messages.md) | [0:26 · GCC reports a missing semicolon near return](../../../assets/illustrations/first-programs/syntax-error.png) | [1:05 · The complete puts instruction with its semicolon](../../../assets/illustrations/first-programs/saved-source.png) |
-| [555 · If GCC already works, why do we need another tool?](555-prepare-gtk.md) | [0:28 · A terminal greeting produced by the first C program](../../../assets/illustrations/first-programs/compiled-hello.png) | [1:13 · GCC and pkg-config share a UCRT64 folder](../../../assets/illustrations/first-programs/tools-together.png) |
-| [556 · Who calls the function when I click Continue?](556-visitor-window.md) | [0:30 · The GTK window opens with the label Ready and a Continue button.](../../../assets/illustrations/c-arguments/hello-wait.png) | [1:16 · The callback replaces Ready with Hello, World! and dims the Continue button.](../../../assets/illustrations/c-arguments/hello-click.png) |
+| [549 · Which PowerShell do I open?](549-open-powershell.md) | [0:25 · The two PowerShell entries](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg) | [1:15 · The version table](../../../assets/screenshots/windows-powershell-version.png) |
+| [550 · Does this message mean GCC is missing?](550-find-gcc.md) | [0:25 · PowerShell cannot find gcc](../../../assets/screenshots/windows-gcc-not-found.png) | [1:15 · The UCRT64 compiler and its version](../../../assets/screenshots/windows-gcc-found.png) |
+| [551 · Where do I install GCC?](551-install-gcc.md) | [0:25 · A folder can exist without gcc.exe](../../../assets/illustrations/first-programs/missing-compiler.png) | [1:15 · Bash and PowerShell side by side](../../../assets/illustrations/first-programs/two-shells.png) |
+| [552 · Which copy of hello.c will GCC read?](552-save-hello.md) | [0:25 · The saved C source](../../../assets/illustrations/first-programs/saved-source.png) | [1:15 · The editor and the file on disk](../../../assets/illustrations/first-programs/before-save.svg) |
+| [553 · I saved hello.c. Why hasn’t the output changed?](553-build-run.md) | [0:25 · The first successful build](../../../assets/illustrations/first-programs/compiled-hello.png) | [1:15 · Two programs built from hello.c](../../../assets/illustrations/first-programs/two-hello-programs.svg) |
+| [554 · Why is GCC pointing at return?](554-compiler-messages.md) | [0:25 · The first compiler diagnostic](../../../assets/illustrations/first-programs/syntax-error.png) | [1:15 · A check and a full build](../../../assets/illustrations/first-programs/syntax-or-build.png) |
+| [555 · How does GCC find GTK 4?](555-prepare-gtk.md) | [0:25 · The two UCRT64 applications](../../../assets/illustrations/first-programs/tools-together.png) | [1:15 · Check the programs before the package](../../../assets/illustrations/first-programs/gtk-which-tool.png) |
+| [556 · Who calls the function when I click Continue?](556-visitor-window.md) | [0:25 · The initial label and button](../../../assets/illustrations/c-arguments/hello-wait.png) | [1:15 · The label after the click](../../../assets/illustrations/c-arguments/hello-click.png) |
 
 ## Read and validate three scores in C
 
@@ -2135,7 +2425,7 @@ Use the first image to ask the question. Load the second into the same screen sl
 | Video script | First screen | Second screen |
 | --- | --- | --- |
 | [877 · What is a C program?](877-recover-set.md) | [0:38 · Three inputs are added, the sum is divided by three and the result is displayed.](../../../assets/illustrations/c-average/average-source-before.png) | [1:18 · The editor opens average.c. PowerShell can run the compiled average.exe.](../../../assets/illustrations/c-average/average-source-after.png) |
-| [878 · Where did I save average.c?](878-recover-list.md) | [0:32 · The editor shows the header, comment, main function, variables, prompt and input statement.](../../../assets/illustrations/c-average/average-editor-before.png) | [1:18 · PowerShell finds average.c and reads its first line.](../../../assets/illustrations/c-average/average-editor-after.png) |
+| [878 · Where did I save average.c?](878-recover-list.md) | 0:00 · [PowerShell](../../../assets/screenshots/c-average-open-command.png) and [the empty editor tab](../../../assets/screenshots/c-average-empty-editor.png)<br>[0:32 · The editor shows the header, comment, main function, variables, prompt and input statement.](../../../assets/illustrations/c-average/average-editor-before.png) | [1:18 · PowerShell finds average.c and reads its first line.](../../../assets/illustrations/c-average/average-editor-after.png) |
 | [879 · Why is main below the first line?](879-recover-where.md) | [0:27 · The highlighted line is int main(void), just above the opening brace.](../../../assets/illustrations/c-average/average-main-before.png) | [1:12 · An outer pair encloses main. The inner pair encloses the early return.](../../../assets/illustrations/c-average/average-main-after.png) |
 | [880 · Three numbers and five variables](880-recover-paper.md) | [0:28 · The highlighted declaration gives a, b, c, d and average the type float.](../../../assets/illustrations/c-average/average-variables-before.png) | [1:12 · The input function stores a, b and c. The program calculates d and average.](../../../assets/illustrations/c-average/average-variables-after.png) |
 | [881 · Which words will printf display?](881-recover-count.md) | [0:26 · The printf call ends its prompt with a colon and a space.](../../../assets/illustrations/c-average/average-printf-before.png) | [1:07 · printf combines the text, the number supplied by average and a newline.](../../../assets/illustrations/c-average/average-printf-after.png) |
@@ -2155,6 +2445,22 @@ Use the first image to ask the question. Load the second into the same screen sl
 | [890 · Why pass the length with the array?](890-revise-save.md) | [0:34 · The caller supplies scores and length. The function receives values and count.](../../../assets/illustrations/c-average/scores-mean-before.png) | [1:16 · The function sums three scores, divides by their count and returns the mean to main.](../../../assets/illustrations/c-average/scores-mean-after.png) |
 | [891 · How do we keep the scores after the program ends?](891-revise-reopen.md) | [0:35 · The second score is written to the second line of scores.txt.](../../../assets/illustrations/c-average/scores-save-before.png) | [1:16 · PowerShell lists the saved values 72, 73 and 33, one per line.](../../../assets/illustrations/c-average/scores-save-after.png) |
 | [892 · How does the reader know when to stop?](892-revise-repeat.md) | [0:35 · Only a successful conversion contributes to the sum. Zero and EOF end the loop.](../../../assets/illustrations/c-average/scores-read-before.png) | [1:17 · The saved scores produce a count of three and a mean displayed as 59.33.](../../../assets/illustrations/c-average/scores-read-after.png) |
+| [893 · What can GCC check before we write the function?](893-mean-header.md) | [0:36 · The prototype in mean.h declares two parameters and a double result.](../../../assets/illustrations/c-separate-build/mean-header-step.svg) | [1:24 · PowerShell checks main.c and returns to the prompt without producing a program.](../../../assets/illustrations/c-separate-build/mean-header-result.svg) |
+| [894 · Where did the compiler put the calculation?](894-mean-objects.md) | [0:36 · In mean.c the function body adds three scores and divides the total by count.](../../../assets/illustrations/c-separate-build/mean-objects-step.svg) | [1:24 · GCC produces caller.o from main.c and calculation.o from mean.c.](../../../assets/illustrations/c-separate-build/mean-objects-result.svg) |
+| [895 · Why did the link fail after both files compiled?](895-mean-link.md) | [0:36 · The link with caller.o alone leaves the reference to mean unresolved.](../../../assets/illustrations/c-separate-build/mean-link-step.svg) | [1:24 · The corrected link uses both objects. The array program displays Mean = 59.33.](../../../assets/illustrations/c-separate-build/mean-link-result.svg) |
+| [896 · How do we know we read exactly three scores?](896-mean-reader.md) | [0:36 · The count check protects the array. A separate character read checks for extra input.](../../../assets/illustrations/c-separate-build/mean-reader-step.svg) | [1:24 · The reader links with calculation.o and reports three scores with the same mean.](../../../assets/illustrations/c-separate-build/mean-reader-result.svg) |
+| [897 · How does Make know what to build?](897-mean-make.md) | [0:36 · The rule for main.o names main.c and mean.h as prerequisites.](../../../assets/illustrations/c-separate-build/mean-make-step.svg) | [1:24 · Make compiles mean.c once and uses mean.o in two link commands.](../../../assets/illustrations/c-separate-build/mean-make-result.svg) |
+| [898 · Will changing one line rebuild both programs?](898-mean-rebuild.md) | [0:36 · The common header feeds all three compilations. Both executables depend on mean.o.](../../../assets/illustrations/c-separate-build/mean-rebuild-step.svg) | [1:24 · Only main.o and average.exe need new commands after the format change.](../../../assets/illustrations/c-separate-build/mean-rebuild-result.svg) |
+| [899 · What does CMake do before the compiler starts?](899-mean-cmake.md) | [0:36 · CMake gives the mean library to the average and read_scores targets.](../../../assets/illustrations/c-separate-build/mean-cmake-step.svg) | [1:24 · The static build directory holds libmean.a and both program files.](../../../assets/illustrations/c-separate-build/mean-cmake-result.svg) |
+| [900 · How can we tell which program needs the library?](900-mean-shared.md) | [0:36 · MinGW produces an archive in build-static and a DLL with its import library in build-shared.](../../../assets/illustrations/c-separate-build/mean-shared-step.svg) | [1:24 · On Linux only the shared build lists libmean.so in its required libraries.](../../../assets/illustrations/c-separate-build/mean-shared-result.svg) |
+| [901 · Where did the name size_t come from?](901-score-types.md) | [0:36 · The standard header provides size_t. The count comes from dividing two sizes.](../../../assets/illustrations/c-defined-types/score-types-step.svg) | [1:24 · PowerShell shows a count of three and the mean 59.33.](../../../assets/illustrations/c-defined-types/score-types-result.svg) |
+| [902 · Did typedef create a variable?](902-score-alias.md) | [0:36 · Score is another name for int. The variable selected receives the score at index one.](../../../assets/illustrations/c-defined-types/score-alias-step.svg) | [1:24 · Selected and original both contain 73. The alias and int have the same size.](../../../assets/illustrations/c-defined-types/score-alias-result.svg) |
+| [903 · Why does SECOND mean one?](903-score-index.md) | [0:36 · FIRST, SECOND and THIRD name indices 0, 1 and 2. They select 72, 73 and 33.](../../../assets/illustrations/c-defined-types/score-index-step.svg) | [1:24 · The last index is 2. The count is 3. SECOND selects the score 73.](../../../assets/illustrations/c-defined-types/score-index-result.svg) |
+| [904 · Is an empty set the same as a mean of zero?](904-mean-status.md) | [0:36 · Zero scores take the MEAN_EMPTY branch. Three scores take the MEAN_READY branch.](../../../assets/illustrations/c-defined-types/mean-status-step.svg) | [1:24 · An empty input produces No scores. The three original scores produce Mean = 59.33.](../../../assets/illustrations/c-defined-types/mean-status-result.svg) |
+| [905 · Can we keep the exact answer?](905-fraction.md) | [0:36 · The numerator 178 and denominator 3 belong to the same struct fraction object named mean.](../../../assets/illustrations/c-defined-types/fraction-step.svg) | [1:24 · The original fraction 178/3 appears above the rounded decimal 59.33.](../../../assets/illustrations/c-defined-types/fraction-result.svg) |
+| [906 · What if I write the denominator first?](906-initialise-members.md) | [0:36 · The complete fraction names both members. The partial initialiser names only the numerator.](../../../assets/illustrations/c-defined-types/initialise-members-step.svg) | [1:24 · The complete fraction is 178/3. The missing denominator is zero and division is refused.](../../../assets/illustrations/c-defined-types/initialise-members-result.svg) |
+| [907 · Will the first fraction change as well?](907-copy-fraction.md) | [0:36 · Both fractions begin at 145/2. The first stays at 145/2 and the copy changes to 178/3.](../../../assets/illustrations/c-defined-types/copy-fraction-step.svg) | [1:24 · The first fraction stays at 145/2 while the second becomes 178/3.](../../../assets/illustrations/c-defined-types/copy-fraction-result.svg) |
+| [908 · How can a function give me two pieces of information?](908-return-mean.md) | [0:36 · MeanResult groups an enumeration member called status and a double member called value.](../../../assets/illustrations/c-defined-types/return-mean-step.svg) | [1:24 · The first call supplies a count of zero. The second supplies three and returns the mean 59.33.](../../../assets/illustrations/c-defined-types/return-mean-result.svg) |
 
 <!-- The two C chapters now use one calculation from input to file handling. Previous links are retained for comparison.
 ## Recover a saved receipt book in C
@@ -2312,5 +2618,680 @@ Use the first image to ask the question. Load the second into the same screen sl
 | [124. Can 007 and 7 mean the same picture?](124-which-ids.md) | [0:28 · Read the number](../../../assets/illustrations/office-video/id-spelling.png) | [1:10 · Try the edges](../../../assets/illustrations/office-video/id-edges.png) |
 | [125. Does the space at the end count?](125-caption-edges.md) | [0:27 · Give the spaces an edge](../../../assets/illustrations/office-video/title-outside.png) | [1:10 · Eleven boxes and one more](../../../assets/illustrations/office-video/title-last.png) |
 | [126. Why did the old caption get a new number?](126-half-a-record.md) | [0:28 · Retrace the edit](../../../assets/illustrations/office-video/commit-old.png) | [1:14 · Give the proposed record its own space](../../../assets/illustrations/office-video/commit-one.png) |
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Read complete lines from a file
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [127. Why is there a blank line after every picture?](127-first-line-back.md) | [0:26 · Count the moves](../../../assets/illustrations/office-video/row-double.png) | [1:10 · Give one function the job](../../../assets/illustrations/office-video/row-single.png) |
+| [128. How did one long line become two pictures?](128-extra-picture.md) | [0:27 · Six places](../../../assets/illustrations/office-video/row-frags.png) | [1:13 · Read again](../../../assets/illustrations/office-video/row-chunks.png) |
+| [129. Have we lost the last picture?](129-no-final-enter.md) | [0:27 · The last letter](../../../assets/illustrations/office-video/row-tail.png) | [1:11 · What is waiting?](../../../assets/illustrations/office-video/row-empty.png) |
+| [130. Why did the caption stop halfway across the screen?](130-hidden-zero.md) | [0:27 · Find column seven](../../../assets/illustrations/office-video/row-hidden.png) | [1:11 · Measure the same input twice](../../../assets/illustrations/office-video/row-counted.png) |
+| [131. Why is there an extra byte at the end of this line?](131-two-line-endings.md) | [0:27 · The invisible ending](../../../assets/illustrations/office-video/row-breaks.png) | [1:12 · The order matters](../../../assets/illustrations/office-video/row-bare.png) |
+| [132. Can we recover after a line is too long?](132-next-good-row.md) | [0:28 · A full buffer](../../../assets/illustrations/office-video/row-limit.png) | [1:13 · Find the next boundary](../../../assets/illustrations/office-video/row-recover.png) |
+| [133. Which line should I correct?](133-which-line.md) | [0:27 · Two different numbers](../../../assets/illustrations/office-video/inspect-marks.png) | [1:12 · Read past the problem](../../../assets/illustrations/office-video/inspect-terminal.png) |
+| [134. Why did all the pictures get the last caption?](134-hold-one-row.md) | [0:27 · The same piece of paper](../../../assets/illustrations/office-video/store-reuse.png) | [1:13 · Put the words on the notes](../../../assets/illustrations/office-video/store-copy.png) |
+| [135. What if two pictures have the same ID?](135-number-twice.md) | [0:28 · A valid line can still clash](../../../assets/illustrations/office-video/identity-two.png) | [1:12 · Remember where you found it](../../../assets/illustrations/office-video/identity-report.png) |
+| [136. Does a rejected picture take up a place?](136-last-empty-slot.md) | [0:26 · Two counters](../../../assets/illustrations/office-video/shelf-free.png) | [1:12 · Look before writing](../../../assets/illustrations/office-video/shelf-limit.png) |
+| [137. Should we replace the old sheet when one row fails?](137-replace-the-sheet.md) | [0:26 · Keep the old pair visible](../../../assets/illustrations/office-video/stage-candidate.png) | [1:11 · One decision for both](../../../assets/illustrations/office-video/stage-retain.png) |
+| [138. How do we check a whole file before accepting it?](138-check-a-file.md) | [0:27 · When is a file ready?](../../../assets/illustrations/office-video/load-decision.png) | [1:14 · Which picture survives?](../../../assets/illustrations/office-video/load-close.png) |
+| [139. How do we check both sides of a limit?](139-exactly-enough.md) | [0:26 · Choose a pair of cases](../../../assets/illustrations/office-video/test-near.png) | [1:11 · What stayed on screen?](../../../assets/illustrations/office-video/test-keep.png) |
+| [140. Can we check a broken file without damaging our own?](140-test-the-reader.md) | [0:28 · Write the exact bytes](../../../assets/illustrations/office-video/test-octets.png) | [1:13 · Six lines, seven reads](../../../assets/illustrations/office-video/test-read.png) |
+| [141. Did the picture change or did it move?](141-row-moved.md) | [0:27 · Compare the third rows](../../../assets/illustrations/office-video/compare-index.png) | [1:12 · Follow the ID](../../../assets/illustrations/office-video/compare-id.png) |
+| [142. Which title actually changed?](142-caption-changed.md) | [0:27 · Read the last character](../../../assets/illustrations/office-video/compare-title.png) | [1:11 · Read the comparison result](../../../assets/illustrations/office-video/compare-diff.png) |
+| [143. How many pictures arrived and how many went missing?](143-missing-and-new.md) | [0:27 · Start from yesterday](../../../assets/illustrations/office-video/compare-two.png) | [1:13 · Start from today](../../../assets/illustrations/office-video/compare-both.png) |
+| [144. Can we trust the differences between these two sheets?](144-review-two-files.md) | [0:28 · A reason to stop](../../../assets/illustrations/office-video/compare-gate.png) | [1:13 · The corrected edition](../../../assets/illustrations/office-video/compare-report.png) |
+
+## Reading and writing CSV captions
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [145. Why did the editor swap my columns?](145-caption-columns.md) | [0:27 · Two ways to arrange a table](../../../assets/illustrations/office-video/csv-order.png) | [1:13 · Read the heading exactly](../../../assets/illustrations/office-video/csv-heading.png) |
+| [146. Where did the empty caption go?](146-empty-column.md) | [0:28 · Draw the empty box](../../../assets/illustrations/office-video/csv-empty.png) | [1:13 · Two commas together](../../../assets/illustrations/office-video/csv-count.png) |
+| [147. Does this comma start another column?](147-title-comma.md) | [0:27 · Read the quoted title](../../../assets/illustrations/office-video/csv-quoted.png) | [1:12 · Give each comma a job](../../../assets/illustrations/office-video/csv-scan.png) |
+| [148. Why are there three quotation marks after the A?](148-two-quote-marks.md) | [0:27 · Separate the outer marks](../../../assets/illustrations/office-video/csv-door.png) | [1:12 · Look one place ahead](../../../assets/illustrations/office-video/csv-close.png) |
+| [149. Can we read the editor’s picture list?](149-read-export.md) | [0:27 · Get back to familiar text](../../../assets/illustrations/office-video/csv-field.png) | [1:13 · A file with a mistake](../../../assets/illustrations/office-video/csv-checked.png) |
+| [150. Did the caption survive the trip back?](150-caption-round-trip.md) | [0:28 · One picture goes out and comes back](../../../assets/illustrations/office-video/csv-out.png) | [1:13 · Try the longest one](../../../assets/illustrations/office-video/csv-back.png) |
+
+## Whole picture lists and cover checks
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [151. Would our reader notice a damaged caption?](151-damaged-caption.md) | [0:26 · Type the mistake yourself](../../../assets/illustrations/office-video/reject-fields.png) | [1:12 · Start from a known picture](../../../assets/illustrations/office-video/reject-proof.png) |
+| [152. Why did every line pass but the whole list fail?](152-file-or-row.md) | [0:28 · Read the lines aloud](../../../assets/illustrations/office-video/csv-repeat.png) | [1:12 · Hold the new list separately](../../../assets/illustrations/office-video/csv-import.png) |
+| [153. Can two different files describe the same photographs?](153-different-files.md) | [0:27 · Read the sign](../../../assets/illustrations/office-video/content-files.png) | [1:12 · Compare the pictures](../../../assets/illustrations/office-video/content-match.png) |
+| [154. Why is the wrong picture on the cover?](154-cover-moved.md) | [0:27 · Find the first picture](../../../assets/illustrations/office-video/cover-files.png) | [1:12 · Give the designer a position](../../../assets/illustrations/office-video/cover-compare.png) |
+| [155. How can we check the writer without trusting the reader?](155-check-the-writer.md) | [0:28 · Count before writing](../../../assets/illustrations/office-video/golden-line.png) | [1:14 · Ask for one more byte](../../../assets/illustrations/office-video/golden-count.png) |
+| [156. Is the whole picture list ready to print?](156-proof-before-printing.md) | [0:28 · Write the heading once](../../../assets/illustrations/office-video/proof-path.png) | [1:14 · Check the result before printing](../../../assets/illustrations/office-video/proof-sheet.png) |
+
+## Finding a catalogue entry
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [157. Why did my title arrive in two pieces?](157-two-words.md) | [0:26 · Show what arrived](../../../assets/illustrations/office-video/args-split.png) | [1:12 · Keep the space](../../../assets/illustrations/office-video/args-one.png) |
+| [158. Did the reader ask for picture 8 or picture 8x?](158-typed-number.md) | [0:28 · Read the whole request](../../../assets/illustrations/office-video/typed-input.png) | [1:13 · Make a number from three characters](../../../assets/illustrations/office-video/typed-test.png) |
+| [159. What if I only remember one word of the title?](159-title-fragment.md) | [0:27 · Where does the word begin?](../../../assets/illustrations/office-video/title-whole.png) | [1:13 · Ask both questions](../../../assets/illustrations/office-video/title-part.png) |
+| [160. Does a capital D make a difference?](160-capital-door.md) | [0:28 · Find both photographs](../../../assets/illustrations/office-video/search-case.png) | [1:13 · Compare one pair at a time](../../../assets/illustrations/office-video/search-walk.png) |
+| [161. Can I search the picture list from my terminal?](161-search-the-file.md) | [0:27 · Tell the program what to look for](../../../assets/illustrations/office-video/query-help.png) | [1:12 · Keep the results in order](../../../assets/illustrations/office-video/query-result.png) |
+| [162. Did the search fail or did it find nothing?](162-nothing-found.md) | [0:27 · Four possible outcomes](../../../assets/illustrations/office-video/query-states.png) | [1:13 · Read the code straight away](../../../assets/illustrations/office-video/query-exit.png) |
+
+## Keeping the right photograph selected
+
+| Script | First screen | Second screen |
+| --- | --- | --- |
+| [163. What if two pictures have the same title?](163-two-matches.md) | [0:28 · One title, two numbers](../../../assets/illustrations/office-video/pick-pair.png) | [1:14 · Leave the choice open](../../../assets/illustrations/office-video/pick-title.png) |
+| [164. How do I keep the right picture selected?](164-remember-my-picture.md) | [0:28 · Look at the third position](../../../assets/illustrations/office-video/pick-shift.png) | [1:13 · What if it disappears?](../../../assets/illustrations/office-video/pick-gone.png) |
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Proofs and corrections
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [165 · Can I see the change before you make it?](165-preview.md) | [0:35 · Which letter should change?](../../../assets/illustrations/office-video/caption-preview-desk.png) | [1:35 · Two captions for one photograph](../../../assets/illustrations/office-video/caption-preview-result.png) |
+| [166 · Why did both captions change?](166-alias.md) | [0:37 · How many pictures are in memory?](../../../assets/illustrations/office-video/caption-alias-desk.png) | [1:26 · A write through the pointer](../../../assets/illustrations/office-video/caption-alias-result.png) |
+| [167 · Where did those extra letters come from?](167-shorter.md) | [0:33 · Four new letters over an old label](../../../assets/illustrations/office-video/caption-shorter-desk.png) | [1:39 · Stop after the k](../../../assets/illustrations/office-video/caption-shorter-result.png) |
+| [168 · Can a title look right and still be wrong?](168-fit.md) | [0:31 · The last place on the label](../../../assets/illustrations/office-video/caption-fit-desk.png) | [1:33 · Three requests for picture 12](../../../assets/illustrations/office-video/caption-fit-result.png) |
+| [169 · Why is the editor asking me to save again?](169-same.md) | [0:36 · Is there anything to save?](../../../assets/illustrations/office-video/caption-same-desk.png) | [1:36 · Two checks for equality](../../../assets/illustrations/office-video/caption-same-result.png) |
+| [170 · If I press Cancel, what has to go back?](170-decision.md) | [0:33 · The caption proof](../../../assets/illustrations/office-video/caption-decision-desk.png) | [1:19 · Two runs of the same program](../../../assets/illustrations/office-video/caption-decision-result.png) |
+| [171 · Did I just rename the wrong photograph?](171-moved-edit.md) | [0:30 · Follow ID 12 across the page](../../../assets/illustrations/office-video/caption-moved-edit-desk.png) | [1:17 · Only the first caption changes](../../../assets/illustrations/office-video/caption-moved-edit-result.png) |
+| [172 · Whose caption are we about to replace?](172-conflict.md) | [0:30 · Three captions for one picture](../../../assets/illustrations/office-video/caption-conflict-desk.png) | [1:11 · A new decision is needed](../../../assets/illustrations/office-video/caption-conflict-result.png) |
+| [173 · Can we take that change back?](173-undo.md) | [0:31 · Read the change in both directions](../../../assets/illustrations/office-video/caption-undo-desk.png) | [1:17 · Check before going back](../../../assets/illustrations/office-video/caption-undo-result.png) |
+| [174 · Why did Redo disappear?](174-history.md) | [0:28 · One step to remember](../../../assets/illustrations/office-video/caption-history-desk.png) | [1:11 · A different choice](../../../assets/illustrations/office-video/caption-history-result.png) |
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Keyboard and file exercises
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+
+| [175 · Why did it take only the first word?](175-typing.md) | [0:31 · One line with two words](../../../assets/illustrations/office-video/caption-typing-desk.png) | [1:23 · Two occasions to stop](../../../assets/illustrations/office-video/caption-typing-result.png) |
+| [176 · Does a word beginning with a mean Apply?](176-confirm.md) | [0:35 · Wait for a complete answer](../../../assets/illustrations/office-video/caption-confirm-desk.png) | [1:22 · Two different endings](../../../assets/illustrations/office-video/caption-confirm-result.png) |
+| [177 · Can we edit the cover together?](177-desk.md) | [0:32 · Select the picture before typing](../../../assets/illustrations/office-video/caption-desk-desk.png) | [1:34 · What survives a second run?](../../../assets/illustrations/office-video/caption-desk-result.png) |
+| [178 · Why has the photographer sent a second list?](178-plan.md) | [0:36 · A shorter list arrives](../../../assets/illustrations/office-video/caption-plan-desk.png) | [1:34 · The photograph nobody mentioned](../../../assets/illustrations/office-video/caption-plan-result.png) |
+| [179 · What if the second picture is missing?](179-staging.md) | [0:33 · The first change succeeds in the draft](../../../assets/illustrations/office-video/caption-staging-desk.png) | [1:13 · There is no picture 99](../../../assets/illustrations/office-video/caption-staging-result.png) |
+| [180 · Do we really need three new labels?](180-difference.md) | [0:30 · A request can repeat the old caption](../../../assets/illustrations/office-video/caption-difference-desk.png) | [1:10 · A smaller print order](../../../assets/illustrations/office-video/caption-difference-result.png) |
+| [181 · Will a comma split my caption in two?](181-proof-copy.md) | [0:27 · Where is the second column?](../../../assets/illustrations/office-video/caption-proof-copy-desk.png) | [1:10 · Read the proof from the beginning](../../../assets/illustrations/office-video/caption-proof-copy-result.png) |
+| [182 · What happens if that file already exists?](182-new-copy.md) | [0:33 · Give the new list its own name](../../../assets/illustrations/office-video/caption-new-copy-desk.png) | [1:15 · A name already in use](../../../assets/illustrations/office-video/caption-new-copy-result.png) |
+| [183 · What if all the names are right but the cover is wrong?](183-read-back.md) | [0:33 · Three correct names, two possible covers](../../../assets/illustrations/office-video/caption-read-back-desk.png) | [1:13 · Point to the first difference](../../../assets/illustrations/office-video/caption-read-back-result.png) |
+| [184 · Can we go from the correction slip to the finished file?](184-editor.md) | [0:28 · Two changes to review](../../../assets/illustrations/office-video/caption-editor-desk.png) | [1:11 · Which message means the job is finished?](../../../assets/illustrations/office-video/caption-editor-result.png) |
+
+## Two editors, one catalogue
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [185 · Who changed the name of the door?](185-three-copies.md) | [0:36 · Two labels arrive](../../../assets/illustrations/office-video/caption-three-copies-desk.png) | [1:18 · Bring back the original](../../../assets/illustrations/office-video/caption-three-copies-result.png) |
+| [186 · What if we both made the same correction?](186-agreement.md) | [0:32 · Two separate corrections](../../../assets/illustrations/office-video/caption-agreement-desk.png) | [1:14 · Is the request already satisfied?](../../../assets/illustrations/office-video/caption-agreement-result.png) |
+| [187 · Did I ask you to put the old title back?](187-old-note.md) | [0:36 · Read the dates on the papers](../../../assets/illustrations/office-video/caption-old-note-desk.png) | [1:38 · An unchanged note](../../../assets/illustrations/office-video/caption-old-note-result.png) |
+| [188 · Why can’t you find my photograph?](188-missing-id.md) | [0:33 · Which list contained the picture?](../../../assets/illustrations/office-video/caption-missing-id-desk.png) | [1:24 · Two useful replies](../../../assets/illustrations/office-video/caption-missing-id-result.png) |
+| [189 · Can I see which changes need my attention?](189-verdict.md) | [0:37 · Three requests, four photographs](../../../assets/illustrations/office-video/caption-verdict-desk.png) | [1:20 · Read every reply](../../../assets/illustrations/office-video/caption-verdict-result.png) |
+| [190 · Where did the picture of the lift go?](190-combine.md) | [0:34 · Which sheet should we keep?](../../../assets/illustrations/office-video/caption-combine-desk.png) | [1:18 · A single caption needs work](../../../assets/illustrations/office-video/caption-combine-result.png) |
+| [191 · Who gets to choose the final wording?](191-resolution.md) | [0:35 · One decision for picture 12](../../../assets/illustrations/office-video/caption-resolution-desk.png) | [1:30 · What happens to the other notes?](../../../assets/illustrations/office-video/caption-resolution-result.png) |
+| [192 · How do we know we haven’t missed a case?](192-review-cases.md) | [0:29 · Six questions on paper](../../../assets/illustrations/office-video/caption-review-cases-desk.png) | [1:22 · Give the checker one wrong answer](../../../assets/illustrations/office-video/caption-review-cases-result.png) |
+| [193 · Which four pictures are we sending to the printer?](193-final-proof.md) | [0:40 · Check the whole order](../../../assets/illustrations/office-video/caption-final-proof-desk.png) | [1:20 · A second proof is enough](../../../assets/illustrations/office-video/caption-final-proof-result.png) |
+
+## A visitor guide for reception
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [194 · Which photograph is on page four?](194-page-number.md) | [0:39 · A second booklet for reception](../../../assets/illustrations/office-video/caption-page-number-desk.png) | [1:25 · How far from the first picture?](../../../assets/illustrations/office-video/caption-page-number-result.png) |
+| [195 · Is swapping two pictures the same as moving a page?](195-swap-pages.md) | [0:31 · Both covers say Lift](../../../assets/illustrations/office-video/caption-swap-pages-desk.png) | [1:22 · Keep one picture aside](../../../assets/illustrations/office-video/caption-swap-pages-result.png) |
+| [196 · Which picture do we move first?](196-move-cover.md) | [0:30 · Start beside the free place](../../../assets/illustrations/office-video/caption-move-cover-desk.png) | [1:25 · Check all four positions](../../../assets/illustrations/office-video/caption-move-cover-result.png) |
+| [197 · Can we move three pictures together?](197-move-back.md) | [0:37 · The two ranges overlap](../../../assets/illustrations/office-video/caption-move-back-desk.png) | [1:32 · How much do we move?](../../../assets/illustrations/office-video/caption-move-back-result.png) |
+| [198 · Can you put the lift on page two?](198-place-photo.md) | [0:35 · Only two neighbours move](../../../assets/illustrations/office-video/caption-place-photo-desk.png) | [1:26 · Translate the request](../../../assets/illustrations/office-video/caption-place-photo-result.png) |
+| [199 · Would moving it back prove we got it right?](199-page-cases.md) | [0:37 · Put Lift in the empty frame](../../../assets/illustrations/office-video/caption-page-cases-desk.png) | [1:32 · Sixteen requests](../../../assets/illustrations/office-video/caption-page-cases-result.png) |
+| [200 · Which copy did the printer open?](200-visitor-proof.md) | [0:36 · Check the name above the list](../../../assets/illustrations/office-video/caption-visitor-proof-desk.png) | [1:22 · Open the saved copy again](../../../assets/illustrations/office-video/caption-visitor-proof-result.png) |
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Adding photographs to a full guide
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [201 · Where do I put the fifth photograph?](201-four-places.md) | [0:33 · One new photograph](../../../assets/illustrations/office-video/album-four-places-desk.png) | [1:13 · Count and capacity](../../../assets/illustrations/office-video/album-four-places-result.png) |
+| [202 · Why did you write three when this is page four?](202-last-place.md) | [0:28 · The first unused place](../../../assets/illustrations/office-video/album-last-place-desk.png) | [1:21 · Store first, then count](../../../assets/illustrations/office-video/album-last-place-result.png) |
+| [203 · Why does it say the sheet is full when I’ve sent the same picture twice?](203-same-number.md) | [0:40 · Read the ID before the count](../../../assets/illustrations/office-video/album-same-number-desk.png) | [1:25 · Three replies from a full sheet](../../../assets/illustrations/office-video/album-same-number-result.png) |
+| [204 · What happens when I leave the title blank?](204-accept-photo.md) | [0:29 · A title is missing](../../../assets/illustrations/office-video/album-accept-photo-desk.png) | [1:15 · The complete line](../../../assets/illustrations/office-video/album-accept-photo-result.png) |
+| [205 · Can we keep the photograph without changing the sheet?](205-loose-print.md) | [0:32 · What have we accepted?](../../../assets/illustrations/office-video/album-loose-print-desk.png) | [1:19 · A second photograph arrives](../../../assets/illustrations/office-video/album-loose-print-result.png) |
+| [206 · If we need five places, why don’t we make five?](206-larger-proof.md) | [0:32 · Leave the first sheet intact](../../../assets/illustrations/office-video/album-larger-proof-desk.png) | [1:13 · The fifth record fits](../../../assets/illustrations/office-video/album-larger-proof-result.png) |
+| [207 · What if we don’t know the size until the file arrives?](207-request-space.md) | [0:32 · One extra photograph](../../../assets/illustrations/office-video/album-request-space-desk.png) | [1:16 · What did malloc return?](../../../assets/illustrations/office-video/album-request-space-result.png) |
+| [208 · Does sizeof know how many pictures I asked for?](208-measure-room.md) | [0:32 · Three different questions](../../../assets/illustrations/office-video/album-measure-room-desk.png) | [1:19 · Check before multiplying](../../../assets/illustrations/office-video/album-measure-room-result.png) |
+| [209 · Can we keep the four pictures we’ve already copied?](209-resize-copy.md) | [0:29 · Which one can change size?](../../../assets/illustrations/office-video/album-resize-copy-desk.png) | [1:16 · Keep the answer separately](../../../assets/illustrations/office-video/album-resize-copy-result.png) |
+| [210 · Why ask for eight places when we only need five?](210-plan-space.md) | [0:30 · How often do we ask?](../../../assets/illustrations/office-video/album-plan-space-desk.png) | [1:24 · One request, three arrivals](../../../assets/illustrations/office-video/album-plan-space-result.png) |
+| [211 · Where are the eight photographs?](211-reserve-only.md) | [0:39 · An album starts empty](../../../assets/illustrations/office-video/album-reserve-only-desk.png) | [1:24 · Before and after release](../../../assets/illustrations/office-video/album-reserve-only-result.png) |
+| [212 · Can we finally put the ramp in the guide?](212-add-fifth.md) | [0:31 · The fifth call](../../../assets/illustrations/office-video/album-add-fifth-desk.png) | [1:17 · The ramp joins the guide](../../../assets/illustrations/office-video/album-add-fifth-result.png) |
+| [213 · How do we put the ramp just before the lift?](213-insert-before.md) | [0:33 · Leave the first three alone](../../../assets/illustrations/office-video/album-insert-before-desk.png) | [1:14 · How many records move?](../../../assets/illustrations/office-video/album-insert-before-result.png) |
+| [214 · Why can’t I keep pointing at the lift?](214-borrow-again.md) | [0:21 · A finger on index 3](../../../assets/illustrations/office-video/album-borrow-again-desk.png) | [1:20 · Search the current album](../../../assets/illustrations/office-video/album-borrow-again-result.png) |
+| [215 · Can we try a failed request on purpose?](215-refuse-space.md) | [0:29 · How many different IDs exist?](../../../assets/illustrations/office-video/album-refuse-space-desk.png) | [1:13 · Read the number with its label](../../../assets/illustrations/office-video/album-refuse-space-result.png) |
+| [216 · Is counting the pictures enough?](216-unchanged-book.md) | [0:29 · Same count, different caption](../../../assets/illustrations/office-video/album-unchanged-book-desk.png) | [1:19 · Three refusal checks](../../../assets/illustrations/office-video/album-unchanged-book-result.png) |
+| [217 · Can the person at reception add a photograph?](217-ask-photo.md) | [0:29 · A prompt for reception](../../../assets/illustrations/office-video/album-ask-photo-desk.png) | [1:03 · Start again with the original](../../../assets/illustrations/office-video/album-ask-photo-result.png) |
+| [218 · Why does the old reader stop at the lift?](218-read-five.md) | [0:36 · Count the heading once](../../../assets/illustrations/office-video/album-read-five-desk.png) | [1:11 · All five photographs](../../../assets/illustrations/office-video/album-read-five-result.png) |
+| [219 · If the last line is wrong, which file am I looking at?](219-keep-open.md) | [0:30 · Which number belongs to Lift?](../../../assets/illustrations/office-video/album-keep-open-desk.png) | [1:12 · Keep the open album](../../../assets/illustrations/office-video/album-keep-open-result.png) |
+| [220 · Does the comma in the title make another column?](220-save-six.md) | [0:37 · Which comma belongs to the title?](../../../assets/illustrations/office-video/album-save-six-desk.png) | [1:13 · Look in the new file](../../../assets/illustrations/office-video/album-save-six-result.png) |
+| [221 · These two files look different. Are the pictures the same?](221-proof-values.md) | [0:31 · A difference on paper](../../../assets/illustrations/office-video/album-proof-values-desk.png) | [1:22 · Compare what the reader found](../../../assets/illustrations/office-video/album-proof-values-result.png) |
+| [222 · Why did my change appear in both copies?](222-independent-draft.md) | [0:27 · What does an album hold?](../../../assets/illustrations/office-video/album-independent-draft-desk.png) | [1:19 · Two independent blocks](../../../assets/illustrations/office-video/album-independent-draft-result.png) |
+| [223 · Why is the help desk missing when only the second number was wrong?](223-two-arrivals.md) | [0:43 · Look across both files](../../../assets/illustrations/office-video/album-two-arrivals-desk.png) | [1:23 · Either both pages or neither](../../../assets/illustrations/office-video/album-two-arrivals-result.png) |
+| [224 · Can I send this copy to reception?](224-handover-guide.md) | [0:31 · What will the visitor read?](../../../assets/illustrations/office-video/album-handover-guide-desk.png) | [1:09 · The guide for reception](../../../assets/illustrations/office-video/album-handover-guide-result.png) |
+
+## A shorter edition
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [225 · If the count changes, where does the last picture go?](225-shorter-list.md) | [0:25 · The original stays open](../../../assets/illustrations/office-video/album-shorter-list-desk.png) | [1:07 · Three pictures, four places](../../../assets/illustrations/office-video/album-shorter-list-result.png) |
+| [226 · Why did the lift disappear instead of the loading bay?](226-close-gap.md) | [0:27 · Keep the lift](../../../assets/illustrations/office-video/album-close-gap-desk.png) | [1:10 · Move towards the front](../../../assets/illustrations/office-video/album-close-gap-result.png) |
+| [227 · Which door did you mean?](227-select-picture.md) | [0:27 · Which entrance?](../../../assets/illustrations/office-video/album-select-picture-desk.png) | [1:02 · Move three records together](../../../assets/illustrations/office-video/album-select-picture-result.png) |
+| [228 · Why has the ramp gone at the back?](228-space-for-ramp.md) | [0:33 · A new back page](../../../assets/illustrations/office-video/album-space-for-ramp-desk.png) | [1:17 · Check the printed order](../../../assets/illustrations/office-video/album-space-for-ramp-result.png) |
+| [229 · How did you know where to put it back?](229-put-it-back.md) | [0:29 · Before you put it back](../../../assets/illustrations/office-video/album-put-it-back-desk.png) | [1:01 · Start at the free end](../../../assets/illustrations/office-video/album-put-it-back-result.png) |
+| [230 · Can a wrong guide have the right page count?](230-check-positions.md) | [0:30 · Predict the remaining IDs](../../../assets/illustrations/office-video/album-check-positions-desk.png) | [1:03 · When the count reaches zero](../../../assets/illustrations/office-video/album-check-positions-result.png) |
+
+## An index for reception
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [231 · Why do both captions start with L?](231-compare-captions.md) | [0:32 · File these under L](../../../assets/illustrations/office-video/album-compare-captions-desk.png) | [1:02 · What the result tells us](../../../assets/illustrations/office-video/album-compare-captions-result.png) |
+| [232 · How can the fourth page be first?](232-page-slips.md) | [0:32 · Make two slips](../../../assets/illustrations/office-video/album-page-slips-desk.png) | [1:02 · An index and a guide](../../../assets/illustrations/office-video/album-page-slips-result.png) |
+| [233 · Where do you put the next slip?](233-file-the-slips.md) | [0:31 · Find a place for Lift](../../../assets/illustrations/office-video/album-file-the-slips-desk.png) | [1:05 · Where was it filed?](../../../assets/illustrations/office-video/album-file-the-slips-result.png) |
+| [234 · Which lift did the visitor mean?](234-two-lifts.md) | [0:37 · Two photographs named Lift](../../../assets/illustrations/office-video/album-two-lifts-desk.png) | [1:10 · Use the printed page to break a tie](../../../assets/illustrations/office-video/album-two-lifts-result.png) |
+| [235 · Why is the index sending me to the wrong page?](235-refresh-slips.md) | [0:35 · A page that no longer exists](../../../assets/illustrations/office-video/album-refresh-slips-desk.png) | [1:00 · Make the slips again](../../../assets/illustrations/office-video/album-refresh-slips-result.png) |
+| [236 · What happens to the index when we add the ramp?](236-desk-index.md) | [0:32 · Five pictures need five slips](../../../assets/illustrations/office-video/album-desk-index-desk.png) | [1:03 · Follow the ramp entry](../../../assets/illustrations/office-video/album-desk-index-result.png) |
+
+## Finding a repeated caption
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [237 · Why did you only send me one photograph?](237-every-lift.md) | [0:38 · Which pages mention Lift?](../../../assets/illustrations/office-video/album-every-lift-desk.png) | [1:13 · Two matches for one caption](../../../assets/illustrations/office-video/album-every-lift-result.png) |
+| [238 · How do I find repeats if I don’t know the title?](238-neighbouring-slips.md) | [0:32 · Read down each column](../../../assets/illustrations/office-video/album-neighbouring-slips-desk.png) | [1:13 · Slide the comparison down](../../../assets/illustrations/office-video/album-neighbouring-slips-result.png) |
+| [239 · Do three photographs give us two repeats or three?](239-caption-groups.md) | [0:32 · Count the pictures or the pairs?](../../../assets/illustrations/office-video/album-caption-groups-desk.png) | [1:15 · Mark the whole group](../../../assets/illustrations/office-video/album-caption-groups-result.png) |
+| [240 · Which photograph will the library give us?](240-one-answer.md) | [0:38 · What did the caller ask?](../../../assets/illustrations/office-video/album-one-answer-desk.png) | [1:24 · Either page can be returned](../../../assets/illustrations/office-video/album-one-answer-result.png) |
+| [241 · We found Lift. Why are you still looking?](241-left-edge.md) | [0:35 · Start in the middle](../../../assets/illustrations/office-video/album-left-edge-desk.png) | [1:10 · The first possible match](../../../assets/illustrations/office-video/album-left-edge-result.png) |
+| [242 · Where does the lift section finish?](242-both-edges.md) | [0:38 · Stop before West door](../../../assets/illustrations/office-video/album-both-edges-desk.png) | [1:17 · Give the caller both pages](../../../assets/illustrations/office-video/album-both-edges-result.png) |
+| [243 · What if both lists say two and one is wrong?](243-check-captions.md) | [0:35 · Two lines on each report](../../../assets/illustrations/office-video/album-check-captions-desk.png) | [1:14 · What does OK mean?](../../../assets/illustrations/office-video/album-check-captions-result.png) |
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## A caption search at reception
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [244 · How can two empty answers be different?](244-missing-position.md) | [0:34 · Mark the empty spaces](../../../assets/illustrations/office-video/desk-missing-position-desk.png) | [1:05 · Check the positions too](../../../assets/illustrations/office-video/desk-missing-position-result.png) |
+| [245 · What happens before the first photograph arrives?](245-empty-guide.md) | [0:31 · Before the first photograph](../../../assets/illustrations/office-video/desk-empty-guide-desk.png) | [1:02 · Read up to the round bracket](../../../assets/illustrations/office-video/desk-empty-guide-result.png) |
+| [246 · Why did my phone find only one lift?](246-capital-letter.md) | [0:36 · Look at the first letter](../../../assets/illustrations/office-video/desk-capital-letter-desk.png) | [1:16 · Two totals for the same request](../../../assets/illustrations/office-video/desk-capital-letter-result.png) |
+| [247 · Can I type LIFT in capitals?](247-same-key.md) | [0:38 · Apply the same rule twice](../../../assets/illustrations/office-video/desk-same-key-desk.png) | [1:08 · Which question can we use?](../../../assets/illustrations/office-video/desk-same-key-result.png) |
+| [248 · Why did you sort the same list twice?](248-sort-the-keys.md) | [0:35 · Are these keys in order?](../../../assets/illustrations/office-video/desk-sort-the-keys-desk.png) | [1:15 · Sort the copies](../../../assets/illustrations/office-video/desk-sort-the-keys-result.png) |
+| [249 · Can we read the original caption back?](249-desk-matches.md) | [0:36 · Read the original through its page number](../../../assets/illustrations/office-video/desk-desk-matches-desk.png) | [1:14 · Three whole titles match](../../../assets/illustrations/office-video/desk-desk-matches-result.png) |
+| [250 · How many captions need a second look?](250-desk-repeats.md) | [0:36 · Sort the headings into groups](../../../assets/illustrations/office-video/desk-desk-repeats-desk.png) | [1:14 · How many lines will she review?](../../../assets/illustrations/office-video/desk-desk-repeats-result.png) |
+| [251 · Should Lift lobby be on the list too?](251-desk-prefix.md) | [0:36 · Read just the beginning](../../../assets/illustrations/office-video/desk-desk-prefix-desk.png) | [1:12 · How much does the caller remember?](../../../assets/illustrations/office-video/desk-desk-prefix-result.png) |
+| [252 · What if Lift is the last word?](252-part-of-caption.md) | [0:38 · Count from the start of Bay lift](../../../assets/illustrations/office-video/desk-part-of-caption-desk.png) | [1:14 · Where did the letters begin?](../../../assets/illustrations/office-video/desk-part-of-caption-result.png) |
+| [253 · Do I really have to type those quotation marks?](253-read-caption.md) | [0:36 · When do you type the name?](../../../assets/illustrations/office-video/desk-read-caption-desk.png) | [1:11 · Read one line](../../../assets/illustrations/office-video/desk-read-caption-result.png) |
+| [254 · Why did the next search start halfway through my last question?](254-try-another.md) | [0:34 · Finish reading the line](../../../assets/illustrations/office-video/desk-try-another-desk.png) | [1:21 · A fresh request](../../../assets/illustrations/office-video/desk-try-another-result.png) |
+| [255 · Can I ask a second question without reopening the guide?](255-reception-search.md) | [0:33 · Keep the guide open](../../../assets/illustrations/office-video/desk-reception-search-desk.png) | [1:08 · One edition, three requests](../../../assets/illustrations/office-video/desk-reception-search-result.png) |
+
+## Comparing two print editions
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [256 · Can the list change while the total stays the same?](256-count-editions.md) | [0:34 · Open both copies at page 4](../../../assets/illustrations/office-video/edition-count-editions-desk.png) | [1:09 · Same total, different pictures](../../../assets/illustrations/office-video/edition-count-editions-result.png) |
+| [257 · Did we lose picture seventeen?](257-follow-the-id.md) | [0:35 · Use the number on the print](../../../assets/illustrations/office-video/edition-follow-the-id-desk.png) | [1:11 · Where did the picture go?](../../../assets/illustrations/office-video/edition-follow-the-id-result.png) |
+| [258 · How do we compare two piles without moving the pages?](258-order-the-ids.md) | [0:41 · Keep the guide in page order](../../../assets/illustrations/office-video/edition-order-the-ids-desk.png) | [1:13 · Check both rows](../../../assets/illustrations/office-video/edition-order-the-ids-result.png) |
+| [259 · Which picture numbers stayed on the list?](259-compare-piles.md) | [0:38 · Which finger moves?](../../../assets/illustrations/office-video/edition-compare-piles-desk.png) | [1:12 · Who is still waiting?](../../../assets/illustrations/office-video/edition-compare-piles-result.png) |
+| [260 · Can we keep our place when a new guide arrives?](260-change-edition.md) | [0:41 · Save a value before the change](../../../assets/illustrations/office-video/edition-change-edition-desk.png) | [1:09 · Find picture 42 again](../../../assets/illustrations/office-video/edition-change-edition-result.png) |
+| [261 · What if the new file uses a number twice?](261-keep-working-guide.md) | [0:32 · Same caption or same number?](../../../assets/illustrations/office-video/edition-keep-working-guide-desk.png) | [1:07 · What does reception still have?](../../../assets/illustrations/office-video/edition-keep-working-guide-result.png) |
+
+## Checking a proof with the printer
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [262 · How can the third picture be on line four?](262-read-the-refusal.md) | [0:36 · Count the heading too](../../../assets/illustrations/office-video/proof-read-the-refusal-desk.png) | [1:12 · What can we tell the editor?](../../../assets/illustrations/office-video/proof-read-the-refusal-result.png) |
+| [263 · How do I find the first eight without scrolling back?](263-remember-a-line.md) | [0:37 · Where did the ID first appear?](../../../assets/illustrations/office-video/proof-remember-a-line-desk.png) | [1:16 · Look before you write](../../../assets/illustrations/office-video/proof-remember-a-line-result.png) |
+| [264 · Will any unused number do?](264-check-the-labels.md) | [0:38 · Turn the photographs over](../../../assets/illustrations/office-video/proof-check-the-labels-desk.png) | [1:08 · Check the corrected proof](../../../assets/illustrations/office-video/proof-check-the-labels-result.png) |
+| [265 · Why has the right picture got the wrong page?](265-keep-id-and-page.md) | [0:33 · Keep both numbers together](../../../assets/illustrations/office-video/proof-keep-id-and-page-desk.png) | [1:13 · Read the page on the same line](../../../assets/illustrations/office-video/proof-keep-id-and-page-result.png) |
+| [266 · Can you tell me where each picture went?](266-pair-the-pages.md) | [0:39 · Give each ID one row](../../../assets/illustrations/office-video/proof-pair-the-pages-desk.png) | [1:13 · Lift in two editions](../../../assets/illustrations/office-video/proof-pair-the-pages-result.png) |
+| [267 · Can I check a different heading without changing the program?](267-answer-the-printer.md) | [0:33 · Send one caption](../../../assets/illustrations/office-video/proof-answer-the-printer-desk.png) | [1:09 · East entry](../../../assets/illustrations/office-video/proof-answer-the-printer-result.png) |
+
+## Making a printed index
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [268 · Who changed the capital letters in my index?](268-choose-a-heading.md) | [0:42 · Which copy is for printing?](../../../assets/illustrations/office-video/print-choose-a-heading-desk.png) | [1:20 · One line for each heading](../../../assets/illustrations/office-video/print-choose-a-heading-result.png) |
+| [269 · Where do I put the last comma?](269-print-the-gaps.md) | [0:34 · Put the comma between pages](../../../assets/illustrations/office-video/print-print-the-gaps-desk.png) | [1:07 · Begin again at each heading](../../../assets/illustrations/office-video/print-print-the-gaps-result.png) |
+| [270 · Why can’t we print pages two to five?](270-consecutive-pages.md) | [0:40 · Which page is missing?](../../../assets/illustrations/office-video/print-consecutive-pages-desk.png) | [1:14 · Stop at each gap](../../../assets/illustrations/office-video/print-consecutive-pages-result.png) |
+| [271 · What happens if I run it twice?](271-save-an-index.md) | [0:37 · Ask for a new file](../../../assets/illustrations/office-video/print-save-an-index-desk.png) | [1:13 · Try the same name twice](../../../assets/illustrations/office-video/print-save-an-index-result.png) |
+| [272 · Can two indexes have six lines and still disagree?](272-check-an-index.md) | [0:36 · Line 3 · Count every space](../../../assets/illustrations/office-video/print-check-an-index-desk.png) | [1:09 · Go back to the photographs](../../../assets/illustrations/office-video/print-check-an-index-result.png) |
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Following a bookmark
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [273 · How did I bookmark the wrong lift?](273-wrong-bookmark.md) | [0:40 · Two copies open at page 4](../../../assets/illustrations/office-video/bookmark-wrong-bookmark-desk.png) | [1:13 · Find the number on the ribbon](../../../assets/illustrations/office-video/bookmark-wrong-bookmark-result.png) |
+| [274 · If the first position is zero, why can’t I ask for page zero?](274-page-before-index.md) | [0:37 · One page, two numbers](../../../assets/illustrations/office-video/bookmark-page-before-index-desk.png) | [1:17 · Check the request first](../../../assets/illustrations/office-video/bookmark-page-before-index-result.png) |
+| [275 · Can I close the guide and still keep the bookmark?](275-read-a-mark.md) | [0:33 · Make a copy](../../../assets/illustrations/office-video/bookmark-read-a-mark-desk.png) | [1:11 · Read it after closing](../../../assets/illustrations/office-video/bookmark-read-a-mark-result.png) |
+| [276 · The caption has changed. Is this still my photograph?](276-find-the-print.md) | [0:37 · Read only the IDs](../../../assets/illustrations/office-video/bookmark-find-the-print-desk.png) | [1:14 · Check before reading](../../../assets/illustrations/office-video/bookmark-find-the-print-result.png) |
+| [277 · How do I get the page number as well as the name?](277-return-a-page.md) | [0:33 · Count while looking](../../../assets/illustrations/office-video/bookmark-return-a-page-desk.png) | [1:15 · Hand over a complete answer](../../../assets/illustrations/office-video/bookmark-return-a-page-result.png) |
+| [278 · Did the photograph move, or did somebody rename it?](278-read-the-changes.md) | [0:37 · Two questions about each ID](../../../assets/illustrations/office-video/bookmark-read-the-changes-desk.png) | [1:09 · What belongs on the new slip?](../../../assets/illustrations/office-video/bookmark-read-the-changes-result.png) |
+| [279 · Has someone taken my photograph out of the guide?](279-missing-print.md) | [0:36 · Which copy did you open?](../../../assets/illustrations/office-video/bookmark-missing-print-desk.png) | [1:12 · Three different replies](../../../assets/illustrations/office-video/bookmark-missing-print-result.png) |
+| [280 · How did my lift turn into a mixing desk?](280-which-guide.md) | [0:34 · Both prints say 17](../../../assets/illustrations/office-video/bookmark-which-guide-desk.png) | [1:11 · Check the collection first](../../../assets/illustrations/office-video/bookmark-which-guide-result.png) |
+| [281 · Why did typing 17B bring up photograph 17?](281-whole-number.md) | [0:37 · Check every character](../../../assets/illustrations/office-video/bookmark-whole-number-desk.png) | [1:16 · The old number is still there](../../../assets/illustrations/office-video/bookmark-whole-number-result.png) |
+| [282 · Can I try the number again without starting over?](282-ask-for-photo.md) | [0:37 · Read the reply before retrying](../../../assets/illustrations/office-video/bookmark-ask-for-photo-desk.png) | [1:08 · The next line is a new request](../../../assets/illustrations/office-video/bookmark-ask-for-photo-result.png) |
+| [283 · Why did my photographs come back in a different order?](283-saved-order.md) | [0:35 · Follow Adam’s list](../../../assets/illustrations/office-video/bookmark-saved-order-desk.png) | [1:14 · Stop 3 stays on the list](../../../assets/illustrations/office-video/bookmark-saved-order-result.png) |
+| [284 · What if I only wrote down the page number?](284-move-a-bookmark.md) | [0:38 · Begin in the original](../../../assets/illustrations/office-video/bookmark-move-a-bookmark-desk.png) | [1:14 · One bookmark in two editions](../../../assets/illustrations/office-video/bookmark-move-a-bookmark-result.png) |
+
+## Saving bookmarks and walks
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [285 · What will be left when I close the program?](285-save-one-mark.md) | [0:38 · What goes into the file?](../../../assets/illustrations/office-video/saved-save-one-mark-desk.png) | [1:13 · Run it twice](../../../assets/illustrations/office-video/saved-save-one-mark-result.png) |
+| [286 · Can we read yesterday’s note without opening the guide?](286-read-one-mark.md) | [0:38 · One row at a time](../../../assets/illustrations/office-video/saved-read-one-mark-desk.png) | [1:22 · Where does the text end?](../../../assets/illustrations/office-video/saved-read-one-mark-result.png) |
+| [287 · How do you know there’s nothing else in the file?](287-one-more-read.md) | [0:31 · Look below the second line](../../../assets/illustrations/office-video/saved-one-more-read-desk.png) | [1:04 · An empty line is still a line](../../../assets/illustrations/office-video/saved-one-more-read-result.png) |
+| [288 · Which number do we keep if the new note is wrong?](288-validate-the-note.md) | [0:37 · Try a new number on paper](../../../assets/illustrations/office-video/saved-validate-the-note-desk.png) | [1:08 · One file can replace the number](../../../assets/illustrations/office-video/saved-validate-the-note-result.png) |
+| [289 · Where did my page number come from this morning?](289-reopen-photo.md) | [0:28 · Two files, one answer](../../../assets/illustrations/office-video/saved-reopen-photo-desk.png) | [0:58 · The edition supplies the page](../../../assets/illustrations/office-video/saved-reopen-photo-result.png) |
+| [290 · Can a program give the right warning and still be wrong?](290-check-replies.md) | [0:22 · Predict two things](../../../assets/illustrations/office-video/saved-check-replies-desk.png) | [0:58 · Spot the changed prediction](../../../assets/illustrations/office-video/saved-check-replies-result.png) |
+| [291 · Why would we ask for the same photograph twice?](291-read-the-walk.md) | [0:33 · Follow each visit](../../../assets/illustrations/office-video/saved-read-the-walk-desk.png) | [1:10 · Count visits in the terminal](../../../assets/illustrations/office-video/saved-read-the-walk-result.png) |
+| [292 · Do you mean stop three or line three?](292-locate-a-bad-stop.md) | [0:30 · Which line should we edit?](../../../assets/illustrations/office-video/saved-locate-a-bad-stop-desk.png) | [1:05 · Where should the cursor go?](../../../assets/illustrations/office-video/saved-locate-a-bad-stop-result.png) |
+| [293 · When is a full route too long?](293-eight-stops.md) | [0:25 · The card has eight places](../../../assets/illustrations/office-video/saved-eight-stops-desk.png) | [1:02 · Read once more](../../../assets/illustrations/office-video/saved-eight-stops-result.png) |
+| [294 · How much of the old tour did we lose?](294-keep-the-walk.md) | [0:31 · Use a separate sheet](../../../assets/illustrations/office-video/saved-keep-the-walk-desk.png) | [1:02 · Which route is in use?](../../../assets/illustrations/office-video/saved-keep-the-walk-result.png) |
+| [295 · Why is there a gap on the pocket card?](295-print-the-itinerary.md) | [0:39 · Find the page in each guide](../../../assets/illustrations/office-video/saved-print-the-itinerary-desk.png) | [1:11 · One row for every visit](../../../assets/illustrations/office-video/saved-print-the-itinerary-result.png) |
+| [296 · How can we tell which way round the walk was saved?](296-save-the-return.md) | [0:29 · Read from the other end](../../../assets/illustrations/office-video/saved-save-the-return-desk.png) | [1:03 · Compare the middle stops](../../../assets/illustrations/office-video/saved-save-the-return-result.png) |
+
+## Back and Forward in a photograph viewer
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [297 · Why did Back skip seven pages?](297-last-view.md) | [0:42 · Three visits in order](../../../assets/illustrations/office-video/trail-last-view-desk.png) | [1:15 · Read the numbers under the clip](../../../assets/illustrations/office-video/trail-last-view-result.png) |
+| [298 · How can zero mean two different things?](298-empty-view.md) | [0:29 · First visit](../../../assets/illustrations/office-video/trail-empty-view-desk.png) | [1:05 · What can we display?](../../../assets/illustrations/office-video/trail-empty-view-result.png) |
+| [299 · Which button should light up first?](299-edge-buttons.md) | [0:36 · Where can I go?](../../../assets/illustrations/office-video/trail-edge-buttons-desk.png) | [1:08 · Read the four replies](../../../assets/illustrations/office-video/trail-edge-buttons-result.png) |
+| [300 · Did Back work if the picture stayed the same?](300-same-again.md) | [0:29 · Two cards for photograph 17](../../../assets/illustrations/office-video/trail-same-again-desk.png) | [1:09 · Use the counter](../../../assets/illustrations/office-video/trail-same-again-result.png) |
+| [301 · What happened to the photograph I could go forward to?](301-new-direction.md) | [0:33 · Before opening the ramp](../../../assets/illustrations/office-video/trail-new-direction-desk.png) | [1:08 · A different path](../../../assets/illustrations/office-video/trail-new-direction-result.png) |
+| [302 · Where can I put a fifth photograph?](302-recent-four.md) | [0:34 · The four places are full](../../../assets/illustrations/office-video/trail-recent-four-desk.png) | [1:10 · Move the retained visits left](../../../assets/illustrations/office-video/trail-recent-four-result.png) |
+| [303 · Why did your Back button move my picture?](303-second-desk.md) | [0:25 · Two names for one strip](../../../assets/illustrations/office-video/trail-second-desk-desk.png) | [1:06 · Two independent positions](../../../assets/illustrations/office-video/trail-second-desk-result.png) |
+| [304 · How does the viewer know whether I want a photo or a button?](304-open-a-visit.md) | [0:38 · Decide what to do](../../../assets/illustrations/office-video/trail-open-a-visit-desk.png) | [1:14 · A page for every request](../../../assets/illustrations/office-video/trail-open-a-visit-result.png) |
+| [305 · Can I still go forward after a typing mistake?](305-protect-forward.md) | [0:30 · Separate the two questions](../../../assets/illustrations/office-video/trail-protect-forward-desk.png) | [1:06 · Try Forward after each refusal](../../../assets/illustrations/office-video/trail-protect-forward-result.png) |
+| [306 · Will my old bookmark bring back the whole afternoon?](306-resume-the-strip.md) | [0:30 · What was saved?](../../../assets/illustrations/office-video/trail-resume-the-strip-desk.png) | [1:10 · The first visit today](../../../assets/illustrations/office-video/trail-resume-the-strip-result.png) |
+| [307 · Why can I only go back three times on a five-stop walk?](307-replay-the-walk.md) | [0:31 · The last four visits](../../../assets/illustrations/office-video/trail-replay-the-walk-desk.png) | [1:04 · How far can we go back?](../../../assets/illustrations/office-video/trail-replay-the-walk-result.png) |
+| [308 · Can I use Back and Forward myself now?](308-photo-console.md) | [0:35 · Type one request per line](../../../assets/illustrations/office-video/trail-photo-console-desk.png) | [1:07 · Compare two endings](../../../assets/illustrations/office-video/trail-photo-console-result.png) |
+
+## Save a photograph for tomorrow
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [309 · Will Save remember the lift or the door?](309-which-visit.md) | [0:43 · Save the visible photograph](../../../assets/illustrations/office-video/note-which-visit-desk.png) | [1:16 · Preview before writing](../../../assets/illustrations/office-video/note-which-visit-result.png) |
+| [310 · What happens if I press Save twice?](310-keep-the-door.md) | [0:32 · A single filename](../../../assets/illustrations/office-video/note-keep-the-door-desk.png) | [1:04 · Read back the note](../../../assets/illustrations/office-video/note-keep-the-door-result.png) |
+| [311 · Can a bookmark be valid but unavailable here?](311-reopen-at-reception.md) | [0:34 · Three notes at reception](../../../assets/illustrations/office-video/note-reopen-at-reception-desk.png) | [1:11 · Check Forward on a copy](../../../assets/illustrations/office-video/note-reopen-at-reception-result.png) |
+| [312 · Can you open my photograph on a fresh screen?](312-bookmark-viewer.md) | [0:32 · First session](../../../assets/illustrations/office-video/note-bookmark-viewer-desk.png) | [1:02 · Start the program again](../../../assets/illustrations/office-video/note-bookmark-viewer-result.png) |
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the integer, mean and text examples taught in the linked lessons.
+## Managing named bookmarks
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [313 · Sammy, whose bookmark am I opening?](313-two-names.md) | [0:33 · Two jobs, two bookmarks](../../../assets/illustrations/office-video/names-two-names-desk.png) | [1:05 · Read a member with a dot](../../../assets/illustrations/office-video/names-two-names-result.png) |
+| [314 · Do I need a new print statement for every bookmark?](314-read-the-list.md) | [0:36 · Read the occupied places](../../../assets/illustrations/office-video/names-read-the-list-desk.png) | [1:11 · The third pass through the loop](../../../assets/illustrations/office-video/names-read-the-list-result.png) |
+| [315 · Why did lift open the lift lobby?](315-match-a-name.md) | [0:31 · Look after the fourth letter](../../../assets/illustrations/office-video/names-match-a-name-desk.png) | [1:05 · Three comparisons](../../../assets/illustrations/office-video/names-match-a-name-result.png) |
+| [316 · Why do I keep getting the first photo?](316-missing-name.md) | [0:32 · Three names and a stopping point](../../../assets/illustrations/office-video/names-missing-name-desk.png) | [1:07 · Check a missing name](../../../assets/illustrations/office-video/names-missing-name-result.png) |
+| [317 · How did both labels change at once?](317-keep-a-copy.md) | [0:31 · The address and the copy](../../../assets/illustrations/office-video/names-keep-a-copy-desk.png) | [1:09 · Read before and after](../../../assets/illustrations/office-video/names-keep-a-copy-result.png) |
+| [318 · Will twelve letters fit in twelve spaces?](318-name-space.md) | [0:31 · A place for the end marker](../../../assets/illustrations/office-video/names-name-space-desk.png) | [1:16 · One extra letter](../../../assets/illustrations/office-video/names-name-space-result.png) |
+| [319 · Why can I see two names that look exactly alike?](319-name-rules.md) | [0:28 · Find the extra space](../../../assets/illustrations/office-video/names-name-rules-desk.png) | [1:04 · Choose a spelling](../../../assets/illustrations/office-video/names-name-rules-result.png) |
+| [320 · Can I reuse the same box for the next name?](320-add-a-card.md) | [0:33 · Fill from the left](../../../assets/illustrations/office-video/names-add-a-card-desk.png) | [1:18 · Follow the count](../../../assets/illustrations/office-video/names-add-a-card-result.png) |
+| [321 · Which photograph wins if we both call it entrance?](321-same-name.md) | [0:30 · One name requested twice](../../../assets/illustrations/office-video/names-same-name-desk.png) | [1:06 · Check the original after a refusal](../../../assets/illustrations/office-video/names-same-name-result.png) |
+| [322 · Can I call the same photograph something else?](322-one-photo.md) | [0:35 · Read by picture number](../../../assets/illustrations/office-video/names-one-photo-desk.png) | [1:12 · Keep searching after a match](../../../assets/illustrations/office-video/names-one-photo-result.png) |
+| [323 · What should I do when all four places are taken?](323-full-shelf.md) | [0:31 · The last available place](../../../assets/illustrations/office-video/names-full-shelf-desk.png) | [1:05 · Two reasons for saying no](../../../assets/illustrations/office-video/names-full-shelf-result.png) |
+| [324 · What page is my bookmark on today?](324-find-by-label.md) | [0:35 · Follow the label to a page](../../../assets/illustrations/office-video/names-find-by-label-desk.png) | [1:12 · Check both copies](../../../assets/illustrations/office-video/names-find-by-label-result.png) |
+| [325 · Can I change entrance to west door without losing the picture?](325-new-label.md) | [0:36 · Change the label, keep the photo](../../../assets/illustrations/office-video/names-new-label-desk.png) | [1:15 · After the rename](../../../assets/illustrations/office-video/names-new-label-result.png) |
+| [326 · Why is the same name sometimes all right?](326-rename-decisions.md) | [0:33 · Which card owns the name?](../../../assets/illustrations/office-video/names-rename-decisions-desk.png) | [1:07 · Four attempts to rename west](../../../assets/illustrations/office-video/names-rename-decisions-result.png) |
+| [327 · If the meeting point moves, do the drivers move too?](327-move-one-mark.md) | [0:35 · One photograph, two uses](../../../assets/illustrations/office-video/names-move-one-mark-desk.png) | [1:14 · Move just one bookmark](../../../assets/illustrations/office-video/names-move-one-mark-result.png) |
+| [328 · If I take out the middle card, where does the next one go?](328-close-the-gap.md) | [0:31 · The gap is at position 1](../../../assets/illustrations/office-video/names-close-the-gap-desk.png) | [1:10 · After sliding two cards left](../../../assets/illustrations/office-video/names-close-the-gap-result.png) |
+| [329 · Why did the same position open another photograph?](329-look-again.md) | [0:31 · Watch position 1](../../../assets/illustrations/office-video/names-look-again-desk.png) | [1:10 · Ask for ramp again](../../../assets/illustrations/office-video/names-look-again-result.png) |
+| [330 · Can you put the list back the way it was?](330-undo-one-edit.md) | [0:31 · Before the second request](../../../assets/illustrations/office-video/names-undo-one-edit-desk.png) | [1:06 · One step back](../../../assets/illustrations/office-video/names-undo-one-edit-result.png) |
+| [331 · Can I type west door with a space in the middle?](331-type-a-name.md) | [0:32 · Wait for Enter](../../../assets/illustrations/office-video/names-type-a-name-desk.png) | [1:03 · Two limits on the same text](../../../assets/illustrations/office-video/names-type-a-name-result.png) |
+| [332 · How does it know where the name finishes?](332-find-an-equals.md) | [0:37 · Where does the name finish?](../../../assets/illustrations/office-video/names-find-an-equals-desk.png) | [1:11 · What follows the first separator?](../../../assets/illustrations/office-video/names-find-an-equals-result.png) |
+| [333 · Is the number seventeen or seventeen B?](333-type-one-card.md) | [0:31 · Check both parts](../../../assets/illustrations/office-video/names-type-one-card-desk.png) | [1:05 · Try window again](../../../assets/illustrations/office-video/names-type-one-card-result.png) |
+| [334 · Do I have to type the photo number again?](334-name-the-view.md) | [0:34 · Choose the visible photograph](../../../assets/illustrations/office-video/names-name-the-view-desk.png) | [1:12 · A name from the keyboard](../../../assets/illustrations/office-video/names-name-the-view-result.png) |
+| [335 · Can I go back after opening a bookmark?](335-ask-by-name.md) | [0:34 · A name and a history](../../../assets/illustrations/office-video/names-ask-by-name-desk.png) | [1:09 · One press of Back](../../../assets/illustrations/office-video/names-ask-by-name-result.png) |
+| [336 · How do I know which bookmarks are still available?](336-two-requests.md) | [0:31 · List the choices](../../../assets/illustrations/office-video/names-two-requests-desk.png) | [1:12 · Ask for help and try again](../../../assets/illustrations/office-video/names-two-requests-result.png) |
+| [337 · Which desk sent me this list?](337-read-the-header.md) | [0:33 · Look above the number](../../../assets/illustrations/office-video/names-read-the-header-desk.png) | [1:05 · The first line decides which guide](../../../assets/illustrations/office-video/names-read-the-header-result.png) |
+| [338 · Which line do you want me to correct?](338-problem-line.md) | [0:37 · A heading above the cards](../../../assets/illustrations/office-video/names-problem-line-desk.png) | [1:13 · What needs correcting?](../../../assets/illustrations/office-video/names-problem-line-result.png) |
+| [339 · Did you just replace my good list with half a file?](339-keep-my-list.md) | [0:32 · Do the work on another sheet](../../../assets/illustrations/office-video/names-keep-my-list-desk.png) | [1:14 · Which list survives?](../../../assets/illustrations/office-video/names-keep-my-list-result.png) |
+| [340 · Will the last digit fit?](340-longest-line.md) | [0:35 · How much fits on one line?](../../../assets/illustrations/office-video/names-longest-line-desk.png) | [1:03 · One letter too many](../../../assets/illustrations/office-video/names-longest-line-result.png) |
+| [341 · Can I save this list without losing yesterday’s?](341-write-a-list.md) | [0:34 · A new file for the two names](../../../assets/illustrations/office-video/names-write-a-list-desk.png) | [1:08 · A second request for the same file](../../../assets/illustrations/office-video/names-write-a-list-result.png) |
+| [342 · How do I know both names came back?](342-read-it-back.md) | [0:30 · Could you spot the swap?](../../../assets/illustrations/office-video/names-read-it-back-desk.png) | [1:04 · Change one expectation](../../../assets/illustrations/office-video/names-read-it-back-result.png) |
+| [343 · Why is the first line still there?](343-blank-list.md) | [0:24 · Which list can replace ours?](../../../assets/illustrations/office-video/names-blank-list-desk.png) | [0:59 · Start with one bookmark](../../../assets/illustrations/office-video/names-blank-list-result.png) |
+| [344 · Will my bookmarks work in the pocket guide?](344-check-the-edition.md) | [0:32 · Match the photograph numbers](../../../assets/illustrations/office-video/names-check-the-edition-desk.png) | [0:59 · Check all three names](../../../assets/illustrations/office-video/names-check-the-edition-result.png) |
+| [345 · What if I call a bookmark b?](345-open-by-prefix.md) | [0:38 · Two ways to use b](../../../assets/illustrations/office-video/names-open-by-prefix-desk.png) | [1:15 · Start at the west door](../../../assets/illustrations/office-video/names-open-by-prefix-result.png) |
+| [346 · Can I save the picture I’m looking at?](346-name-on-screen.md) | [0:41 · Save the current photo](../../../assets/illustrations/office-video/names-name-on-screen-desk.png) | [1:18 · Can the ramp use the same name?](../../../assets/illustrations/office-video/names-name-on-screen-result.png) |
+| [347 · Can I still go forward after a typing mistake?](347-desk-requests.md) | [0:35 · A letter is missing](../../../assets/illustrations/office-video/names-desk-requests-desk.png) | [1:09 · Which way can we go?](../../../assets/illustrations/office-video/names-desk-requests-result.png) |
+| [348 · Will both names be there in the morning?](348-named-viewer.md) | [0:32 · Before you leave](../../../assets/illustrations/office-video/names-named-viewer-desk.png) | [1:00 · A fresh start](../../../assets/illustrations/office-video/names-named-viewer-result.png) |
+
+## Combining two bookmark lists
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [349 · Did we both save the same thing?](349-compare-a-pair.md) | [0:35 · Two details to compare](../../../assets/illustrations/office-video/names-compare-a-pair-desk.png) | [1:07 · What would you do?](../../../assets/illustrations/office-video/names-compare-a-pair-result.png) |
+| [350 · Can two more names fit in one space?](350-combine-two-lists.md) | [0:34 · Three saved and two incoming](../../../assets/illustrations/office-video/names-combine-two-lists-desk.png) | [1:09 · Offer the same list twice](../../../assets/illustrations/office-video/names-combine-two-lists-result.png) |
+| [351 · What happened to the first card?](351-stop-at-a-clash.md) | [0:31 · Compare both lists before accepting them](../../../assets/illustrations/office-video/names-stop-at-a-clash-desk.png) | [1:03 · Where is east now?](../../../assets/illustrations/office-video/names-stop-at-a-clash-result.png) |
+| [352 · Which copy should I take with me?](352-third-copy.md) | [0:39 · Which file travels?](../../../assets/illustrations/office-video/names-third-copy-desk.png) | [1:14 · Read the new file again](../../../assets/illustrations/office-video/names-third-copy-result.png) |
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the source search examples taught in the linked lessons.
+## Finding a photo by part of a bookmark name
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [353 · Sammy, what did I call that entrance?](353-remember-east.md) | [0:40 · Which east did you mean?](../../../assets/illustrations/office-video/find-remember-east-desk.png) | [1:12 · Two questions about one name](../../../assets/illustrations/office-video/find-remember-east-result.png) |
+| [354 · Do I have to count the letters myself?](354-use-typed-length.md) | [0:39 · How long is ea?](../../../assets/illustrations/office-video/find-use-typed-length-desk.png) | [1:11 · Compare with east entry](../../../assets/illustrations/office-video/find-use-typed-length-result.png) |
+| [355 · What if the name ends first?](355-shorter-label.md) | [0:37 · The short name ends here](../../../assets/illustrations/office-video/find-shorter-label-desk.png) | [1:10 · Which names begin with east e?](../../../assets/illustrations/office-video/find-shorter-label-result.png) |
+| [356 · Why did every name come up?](356-nothing-typed.md) | [0:37 · Nothing to compare](../../../assets/illustrations/office-video/find-nothing-typed-desk.png) | [1:11 · Two ways to ask](../../../assets/illustrations/office-video/find-nothing-typed-result.png) |
+| [357 · Why did the lobby disappear?](357-keep-looking.md) | [0:35 · Keep going past the lift](../../../assets/illustrations/office-video/find-keep-looking-desk.png) | [1:04 · Four names read, two printed](../../../assets/illustrations/office-video/find-keep-looking-result.png) |
+| [358 · I pressed two. Why am I looking at a lift?](358-which-card.md) | [0:33 · Where did the answers come from?](../../../assets/illustrations/office-video/find-which-card-desk.png) | [1:01 · Move the lobby and search again](../../../assets/illustrations/office-video/find-which-card-result.png) |
+| [359 · What if I remember the last word?](359-lift-anywhere.md) | [0:37 · Look beyond the first word](../../../assets/illustrations/office-video/find-lift-anywhere-desk.png) | [1:07 · Where the two searches differ](../../../assets/illustrations/office-video/find-lift-anywhere-result.png) |
+| [360 · Why does the screen say six when I count seven?](360-where-it-starts.md) | [0:34 · Count moves from the first letter](../../../assets/illustrations/office-video/find-where-it-starts-desk.png) | [1:04 · One letter, two ways to count](../../../assets/illustrations/office-video/find-where-it-starts-result.png) |
+| [361 · I asked for lift. Why did I get the lobby as well?](361-print-the-hit.md) | [0:37 · The saved text continues](../../../assets/illustrations/office-video/find-print-the-hit-desk.png) | [1:10 · One pointer, two print requests](../../../assets/illustrations/office-video/find-print-the-hit-result.png) |
+| [362 · Can you show me where you found it?](362-frame-the-match.md) | [0:36 · Which b goes inside?](../../../assets/illustrations/office-video/find-frame-the-match-desk.png) | [1:15 · Add brackets as you print](../../../assets/illustrations/office-video/find-frame-the-match-result.png) |
+| [363 · Does a lift in forklift count?](363-little-word.md) | [0:35 · The same four letters](../../../assets/illustrations/office-video/find-little-word-desk.png) | [1:04 · Look after the first occurrence](../../../assets/illustrations/office-video/find-little-word-result.png) |
+| [364 · Did we save that photograph twice?](364-one-row-per-name.md) | [0:33 · Count the highlighted groups](../../../assets/illustrations/office-video/find-one-row-per-name-desk.png) | [1:09 · Two useful totals](../../../assets/illustrations/office-video/find-one-row-per-name-result.png) |
+| [365 · Does the capital letter make a difference?](365-cases-on-paper.md) | [0:39 · The same distance in both rows](../../../assets/illustrations/office-video/find-cases-on-paper-desk.png) | [1:13 · What did we search for?](../../../assets/illustrations/office-video/find-cases-on-paper-result.png) |
+| [366 · How did two spaces get in there?](366-space-pending.md) | [0:33 · Should we write a space yet?](../../../assets/illustrations/office-video/find-space-pending-desk.png) | [1:08 · Read between the brackets](../../../assets/illustrations/office-video/find-space-pending-result.png) |
+| [367 · What will the computer actually look for?](367-search-spelling.md) | [0:32 · Prepare the search text](../../../assets/illustrations/office-video/find-search-spelling-desk.png) | [1:05 · Which requests need attention?](../../../assets/illustrations/office-video/find-search-spelling-result.png) |
+| [368 · Do I have to type the names in again?](368-saved-starts.md) | [0:36 · Read the list from disk](../../../assets/illustrations/office-video/find-saved-starts-desk.png) | [1:15 · Search for the first word](../../../assets/illustrations/office-video/find-saved-starts-result.png) |
+| [369 · Which search should I use?](369-three-modes.md) | [0:37 · Ask about the same four labels](../../../assets/illustrations/office-video/find-three-modes-desk.png) | [1:08 · Three different questions](../../../assets/illustrations/office-video/find-three-modes-result.png) |
+| [370 · Why do both answers say seventeen?](370-two-labels-one-photo.md) | [0:33 · Three names in the guide](../../../assets/illustrations/office-video/find-two-labels-one-photo-desk.png) | [1:03 · Count a photograph once](../../../assets/illustrations/office-video/find-two-labels-one-photo-result.png) |
+| [371 · Can I type the next search myself?](371-ask-the-list.md) | [0:32 · Wait until the line is complete](../../../assets/illustrations/office-video/find-ask-the-list-desk.png) | [1:03 · Try four requests](../../../assets/illustrations/office-video/find-ask-the-list-result.png) |
+| [372 · Can I put two and a question mark?](372-choose-a-line.md) | [0:34 · Read the entire request](../../../assets/illustrations/office-video/find-choose-a-line-desk.png) | [1:03 · Numbers on each side](../../../assets/illustrations/office-video/find-choose-a-line-result.png) |
+| [373 · How did you know I meant the lobby?](373-read-my-choice.md) | [0:36 · A copy of the two choices](../../../assets/illustrations/office-video/find-read-my-choice-desk.png) | [1:09 · Check before projecting](../../../assets/illustrations/office-video/find-read-my-choice-result.png) |
+| [374 · Did you move my bookmark?](374-card-moved.md) | [0:35 · Close the gap on the desk](../../../assets/illustrations/office-video/find-card-moved-desk.png) | [1:06 · Follow choice two](../../../assets/illustrations/office-video/find-card-moved-result.png) |
+| [375 · What if somebody changed the photo?](375-different-pair.md) | [0:35 · Keep the old choice in view](../../../assets/illustrations/office-video/find-different-pair-desk.png) | [1:08 · Three independent desks](../../../assets/illustrations/office-video/find-different-pair-result.png) |
+| [376 · Can we put the lobby on the screen now?](376-open-the-answer.md) | [0:33 · Choose a name, then find the number](../../../assets/illustrations/office-video/find-open-the-answer-desk.png) | [1:04 · Three numbers for one photograph](../../../assets/illustrations/office-video/find-open-the-answer-result.png) |
+| [377 · How can you find a name and still have no picture?](377-missing-from-pocket.md) | [0:38 · The name is on one list](../../../assets/illustrations/office-video/find-missing-from-pocket-desk.png) | [1:09 · What stays on screen?](../../../assets/illustrations/office-video/find-missing-from-pocket-result.png) |
+| [378 · Can I look something up without losing my way forward?](378-search-and-back.md) | [0:32 · Look up east after Back](../../../assets/illustrations/office-video/find-search-and-back-desk.png) | [1:03 · Choose a different next photo](../../../assets/illustrations/office-video/find-search-and-back-result.png) |
+| [379 · Can the second answer still open after a failed search?](379-clear-old-answers.md) | [0:38 · Whose second choice is it?](../../../assets/illustrations/office-video/find-clear-old-answers-desk.png) | [1:12 · Different jobs, different counts](../../../assets/illustrations/office-video/find-clear-old-answers-result.png) |
+| [380 · Can I narrow it down as I type?](380-one-more-letter.md) | [0:32 · Where can you see an e?](../../../assets/illustrations/office-video/find-one-more-letter-desk.png) | [1:08 · Longer, then shorter](../../../assets/illustrations/office-video/find-one-more-letter-result.png) |
+| [381 · How much of the name can you finish for me?](381-finish-the-start.md) | [0:29 · Stop before guessing](../../../assets/illustrations/office-video/find-finish-the-start-desk.png) | [0:59 · What could we offer?](../../../assets/illustrations/office-video/find-finish-the-start-result.png) |
+| [382 · Can we put the names in alphabetical order?](382-sort-the-menu.md) | [0:39 · Insert the next label](../../../assets/illustrations/office-video/find-sort-the-menu-desk.png) | [1:08 · Keep the number with the name](../../../assets/illustrations/office-video/find-sort-the-menu-result.png) |
+| [383 · I typed the whole name. Can it come up first?](383-exact-on-top.md) | [0:34 · Start with the sorted menu](../../../assets/illustrations/office-video/find-exact-on-top-desk.png) | [1:05 · What did the reader type?](../../../assets/illustrations/office-video/find-exact-on-top-result.png) |
+| [384 · Which pictures can I show with this guide?](384-only-this-guide.md) | [0:30 · Check the guide by number](../../../assets/illustrations/office-video/find-only-this-guide-desk.png) | [1:04 · What remains on the desk?](../../../assets/illustrations/office-video/find-only-this-guide-result.png) |
+| [385 · There’s only one answer. Shall I open it?](385-one-candidate.md) | [0:42 · One name in the borrowed list](../../../assets/illustrations/office-video/find-one-candidate-desk.png) | [1:09 · Who changed the picture?](../../../assets/illustrations/office-video/find-one-candidate-result.png) |
+| [386 · Can I tell it where to look?](386-request-mark.md) | [0:30 · Read a request in two parts](../../../assets/illustrations/office-video/find-request-mark-desk.png) | [1:12 · How many names contain li?](../../../assets/illustrations/office-video/find-request-mark-result.png) |
+| [387 · Do you mean picture two or the second picture?](387-number-or-row.md) | [0:28 · What did reception circle?](../../../assets/illustrations/office-video/find-number-or-row-desk.png) | [1:13 · Try all three requests](../../../assets/illustrations/office-video/find-number-or-row-result.png) |
+| [388 · What if I paste too much into the search box?](388-unfinished-line.md) | [0:33 · The line that did not fit](../../../assets/illustrations/office-video/find-unfinished-line-desk.png) | [1:15 · Start a fresh list](../../../assets/illustrations/office-video/find-unfinished-line-result.png) |
+| [389 · How do we know the search still works tomorrow?](389-count-the-replies.md) | [0:34 · Two ways to get zero](../../../assets/illustrations/office-video/find-count-the-replies-desk.png) | [1:14 · Try a deliberately wrong prediction](../../../assets/illustrations/office-video/find-count-the-replies-result.png) |
+| [390 · Are the brackets around the right word?](390-verify-highlights.md) | [0:34 · Include the space after bay](../../../assets/illustrations/office-video/find-verify-highlights-desk.png) | [1:08 · Which highlight moves with photo 9?](../../../assets/illustrations/office-video/find-verify-highlights-result.png) |
+| [391 · Why did my choice open your picture?](391-two-readers.md) | [0:41 · Two people, two lists](../../../assets/illustrations/office-video/find-two-readers-desk.png) | [1:10 · One guide on the desk](../../../assets/illustrations/office-video/find-two-readers-result.png) |
+| [392 · Can I find the sign again without knowing its name?](392-search-the-guide.md) | [0:35 · Start outside](../../../assets/illustrations/office-video/find-search-the-guide-desk.png) | [1:07 · Return to the entrance](../../../assets/illustrations/office-video/find-search-the-guide-result.png) |
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Finding two words on one bookmark
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [393 · Was it east sign or sign east?](393-word-order.md) | [0:39 · Read the name along one line](../../../assets/illustrations/office-video/pair-word-order-desk.png) | [1:06 · Put the clues on separate strips](../../../assets/illustrations/office-video/pair-word-order-result.png) |
+| [394 · Why did a drawing come up with the signs?](394-sign-or-design.md) | [0:36 · Four letters at the end](../../../assets/illustrations/office-video/pair-sign-or-design-desk.png) | [1:07 · Where did picture 8 go?](../../../assets/illustrations/office-video/pair-sign-or-design-result.png) |
+| [395 · Can the two words be on different labels?](395-one-label.md) | [0:39 · Five lines from four cards](../../../assets/illustrations/office-video/pair-one-label-desk.png) | [1:09 · Keep the left name still](../../../assets/illustrations/office-video/pair-one-label-result.png) |
+| [396 · Can I type both words on one line?](396-split-a-copy.md) | [0:39 · Which box do we change?](../../../assets/illustrations/office-video/pair-split-a-copy-desk.png) | [1:16 · Read the copy from two places](../../../assets/illustrations/office-video/pair-split-a-copy-result.png) |
+| [397 · How many spaces did I put in there?](397-two-different-words.md) | [0:30 · How many gaps remain?](../../../assets/illustrations/office-video/pair-two-different-words-desk.png) | [1:10 · When zero has different meanings](../../../assets/illustrations/office-video/pair-two-different-words-result.png) |
+| [398 · Why has the yellow box moved?](398-first-word-box.md) | [0:38 · Ask for sign first](../../../assets/illustrations/office-video/pair-first-word-box-desk.png) | [1:09 · Ask for east first](../../../assets/illustrations/office-video/pair-first-word-box-result.png) |
+| [399 · Is the same photograph enough?](399-same-photo-trap.md) | [0:37 · Two notes on photo 8](../../../assets/illustrations/office-video/pair-same-photo-trap-desk.png) | [1:05 · Look for one complete name](../../../assets/illustrations/office-video/pair-same-photo-trap-result.png) |
+| [400 · Can you find it from the note on the envelope?](400-find-the-sign.md) | [0:31 · Read the words on the envelope](../../../assets/illustrations/office-video/pair-find-the-sign-desk.png) | [1:05 · Check the answer before sending](../../../assets/illustrations/office-video/pair-find-the-sign-result.png) |
+
+## Finding photographs by date
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [401 · Sammy, is that March or April?](401-envelope-date.md) | [0:38 · Two readings of 03/04/2024](../../../assets/illustrations/office-video/date-envelope-date-desk.png) | [1:10 · Write the date on the envelope](../../../assets/illustrations/office-video/date-envelope-date-result.png) |
+| [402 · Can we keep the number and the date together?](402-photo-fields.md) | [0:25 · Keep each print with its date](../../../assets/illustrations/office-video/date-photo-fields-desk.png) | [1:01 · Read one part of each card](../../../assets/illustrations/office-video/date-photo-fields-result.png) |
+| [403 · Where did the zero go?](403-date-width.md) | [0:35 · Make the space visible](../../../assets/illustrations/office-video/date-date-width-desk.png) | [1:13 · The value remains four](../../../assets/illustrations/office-video/date-date-width-result.png) |
+| [404 · Why did October come before April?](404-october-first.md) | [0:35 · Compare one character at a time](../../../assets/illustrations/office-video/date-october-first-desk.png) | [1:09 · Put the zero back](../../../assets/illustrations/office-video/date-october-first-result.png) |
+| [405 · Can the camera have taken that on 31 April?](405-last-day.md) | [0:40 · Turn the page after 30 April](../../../assets/illustrations/office-video/date-last-day-desk.png) | [1:16 · Look up April safely](../../../assets/illustrations/office-video/date-last-day-result.png) |
+| [406 · Why was there a 29 February in that diary?](406-leap-day.md) | [0:31 · Look for the extra day](../../../assets/illustrations/office-video/date-leap-day-desk.png) | [1:09 · Which rule decides?](../../../assets/illustrations/office-video/date-leap-day-result.png) |
+| [407 · Would you accept a date with a letter in it?](407-ten-characters.md) | [0:36 · Count both dashes](../../../assets/illustrations/office-video/date-ten-characters-desk.png) | [1:11 · Check the writing first](../../../assets/illustrations/office-video/date-ten-characters-result.png) |
+| [408 · How do the two digits become thirty one?](408-read-the-digits.md) | [0:36 · Read the day](../../../assets/illustrations/office-video/date-read-the-digits-desk.png) | [1:06 · Read two places from position 5](../../../assets/illustrations/office-video/date-read-the-digits-result.png) |
+| [409 · Did that mistake change the date we saved?](409-keep-the-good-date.md) | [0:41 · Which card can we change?](../../../assets/illustrations/office-video/date-keep-the-good-date-desk.png) | [1:09 · What remains after each attempt?](../../../assets/illustrations/office-video/date-keep-the-good-date-result.png) |
+| [410 · How would we catch a mistake that only happens in February?](410-calendar-cases.md) | [0:32 · One day makes a difference](../../../assets/illustrations/office-video/date-calendar-cases-desk.png) | [1:03 · A prediction worth checking](../../../assets/illustrations/office-video/date-calendar-cases-result.png) |
+| [411 · Which East entry picture came first?](411-which-print-first.md) | [0:35 · Read across until the figures differ](../../../assets/illustrations/office-video/date-which-print-first-desk.png) | [1:07 · When the year and month agree](../../../assets/illustrations/office-video/date-which-print-first-result.png) |
+| [412 · What if the photograph number has three digits?](412-separate-the-number.md) | [0:44 · The number changes width](../../../assets/illustrations/office-video/date-separate-the-number-desk.png) | [1:08 · Read each half separately](../../../assets/illustrations/office-video/date-separate-the-number-result.png) |
+| [413 · Two dates for photo eight. Which one do we keep?](413-one-note-per-print.md) | [0:37 · Which part repeats?](../../../assets/illustrations/office-video/date-one-note-per-print-desk.png) | [1:18 · Two cards stay on the list](../../../assets/illustrations/office-video/date-one-note-per-print-result.png) |
+| [414 · How do we read the dates from the file?](414-read-the-insert.md) | [0:34 · Check the ends of the file](../../../assets/illustrations/office-video/date-read-the-insert-desk.png) | [1:14 · The fourth line is still fourth](../../../assets/illustrations/office-video/date-read-the-insert-result.png) |
+| [415 · Did the first two lines sneak through?](415-refuse-the-copy.md) | [0:36 · What could change on line 1?](../../../assets/illustrations/office-video/date-refuse-the-copy-desk.png) | [1:14 · After line 3 is refused](../../../assets/illustrations/office-video/date-refuse-the-copy-result.png) |
+| [416 · Could you put the date beside East entry?](416-dates-beside-names.md) | [0:30 · Follow 55 to the second note](../../../assets/illustrations/office-video/date-dates-beside-names-desk.png) | [1:03 · Read both dates at once](../../../assets/illustrations/office-video/date-dates-beside-names-result.png) |
+| [417 · Do I put today’s date in the empty spaces?](417-dates-missing.md) | [0:41 · Check each picture against the dates](../../../assets/illustrations/office-video/date-dates-missing-desk.png) | [1:14 · Ask the photographer for four dates](../../../assets/illustrations/office-video/date-dates-missing-result.png) |
+| [418 · Where does this loose print belong?](418-no-such-page.md) | [0:32 · Start with the date insert](../../../assets/illustrations/office-video/date-no-such-page-desk.png) | [1:09 · Return a page only on success](../../../assets/illustrations/office-video/date-no-such-page-result.png) |
+| [419 · Did we take anything else that day?](419-one-visit.md) | [0:33 · Follow the dates down the insert](../../../assets/illustrations/office-video/date-one-visit-desk.png) | [1:05 · Finish the whole sheet](../../../assets/illustrations/office-video/date-one-visit-result.png) |
+| [420 · Does Friday count as well?](420-include-both-days.md) | [0:39 · Keep the two days you circled](../../../assets/illustrations/office-video/date-include-both-days-desk.png) | [1:10 · Which dates survive?](../../../assets/illustrations/office-video/date-include-both-days-result.png) |
+| [421 · Which one was the last picture we took?](421-latest-visit.md) | [0:36 · The latest day seen so far](../../../assets/illustrations/office-video/date-latest-visit-desk.png) | [1:04 · Go back for every match](../../../assets/illustrations/office-video/date-latest-visit-result.png) |
+| [422 · Can I have the dates in order and still keep my original?](422-date-order-copy.md) | [0:34 · Make room for February](../../../assets/illustrations/office-video/date-date-order-copy-desk.png) | [1:11 · Two ways to read the first four](../../../assets/illustrations/office-video/date-date-order-copy-result.png) |
+| [423 · Can I try the date again without starting over?](423-ask-for-a-day.md) | [0:34 · Leave the terminal open](../../../assets/illustrations/office-video/date-ask-for-a-day-desk.png) | [1:10 · Where does the loop go?](../../../assets/illustrations/office-video/date-ask-for-a-day-result.png) |
+| [424 · Which pages should I print for that visit?](424-visit-viewer.md) | [0:36 · Find both pictures from April 3](../../../assets/illustrations/office-video/date-visit-viewer-desk.png) | [1:10 · Which East entry did you want?](../../../assets/illustrations/office-video/date-visit-viewer-result.png) |
+| [425 · Can we see the two entrances side by side?](425-compare-prints.md) | [0:37 · Two separate cards](../../../assets/illustrations/office-video/date-compare-prints-desk.png) | [1:10 · Place the March print first](../../../assets/illustrations/office-video/date-compare-prints-result.png) |
+| [426 · Is that one day or two?](426-count-midnights.md) | [0:37 · One change of day](../../../assets/illustrations/office-video/date-count-midnights-desk.png) | [1:06 · What are you counting?](../../../assets/illustrations/office-video/date-count-midnights-result.png) |
+| [427 · What comes after the last day of March?](427-days-since-january.md) | [0:34 · How far have we counted?](../../../assets/illustrations/office-video/date-days-since-january-desk.png) | [1:05 · Measure from the same starting point](../../../assets/illustrations/office-video/date-days-since-january-result.png) |
+| [428 · How far is New Year’s Day from the night before?](428-across-new-year.md) | [0:32 · A new diary starts](../../../assets/illustrations/office-video/date-across-new-year-desk.png) | [1:15 · Two ways to number a day](../../../assets/illustrations/office-video/date-across-new-year-result.png) |
+| [429 · What would tell us we counted February twice?](429-check-the-gap.md) | [0:37 · A mistake can cancel out](../../../assets/illustrations/office-video/date-check-the-gap-desk.png) | [1:10 · Put the extra day between the dates](../../../assets/illustrations/office-video/date-check-the-gap-result.png) |
+| [430 · What if we’ve got three prints of the lift?](430-choose-a-pair.md) | [0:29 · Three ways of writing a caption](../../../assets/illustrations/office-video/date-choose-a-pair-desk.png) | [1:04 · Count both columns](../../../assets/illustrations/office-video/date-choose-a-pair-result.png) |
+| [431 · What should we check before we send those pictures?](431-proof-the-pair.md) | [0:34 · What belongs on each side?](../../../assets/illustrations/office-video/date-proof-the-pair-desk.png) | [1:05 · Keep the same gap and change a page](../../../assets/illustrations/office-video/date-proof-the-pair-result.png) |
+| [432 · Can I see the entrance before and after?](432-entrance-proof.md) | [0:28 · Two prints for East entry](../../../assets/illustrations/office-video/date-entrance-proof-desk.png) | [1:09 · Know when to ask for a choice](../../../assets/illustrations/office-video/date-entrance-proof-result.png) |
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Reading the camera clock
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [433 · Which photograph did you take first?](433-camera-label.md) | [0:31 · Turn over the two photographs](../../../assets/illustrations/office-video/clock-camera-label-desk.png) | [1:18 · Read the hour first](../../../assets/illustrations/office-video/clock-camera-label-result.png) |
+| [434 · Why can’t I just take 958 away from 1003?](434-minute-scale.md) | [0:26 · Follow the minute hand](../../../assets/illustrations/office-video/clock-minute-scale-desk.png) | [1:16 · Count from midnight](../../../assets/illustrations/office-video/clock-minute-scale-result.png) |
+| [435 · What time is minute 598?](435-clock-face.md) | [0:39 · Recover the first label](../../../assets/illustrations/office-video/clock-clock-face-desk.png) | [1:05 · Two calculations for a label](../../../assets/illustrations/office-video/clock-clock-face-result.png) |
+| [436 · Can the camera really say 09:75?](436-clock-writing.md) | [0:35 · Which part needs attention?](../../../assets/illustrations/office-video/clock-clock-writing-desk.png) | [1:22 · Check each value](../../../assets/illustrations/office-video/clock-clock-writing-result.png) |
+| [437 · Where did my last good time go?](437-clock-desk.md) | [0:32 · Hold on to the confirmed time](../../../assets/illustrations/office-video/clock-clock-desk-desk.png) | [1:20 · The most recent good reading](../../../assets/illustrations/office-video/clock-clock-desk-result.png) |
+| [438 · Did we take both pictures at exactly the same time?](438-same-minute.md) | [0:34 · Two labels without seconds](../../../assets/illustrations/office-video/clock-same-minute-desk.png) | [1:21 · Turn the pair round](../../../assets/illustrations/office-video/clock-same-minute-result.png) |
+| [439 · Why does my answer have a minus sign?](439-signed-gap.md) | [0:29 · Read the proof from left to right](../../../assets/illustrations/office-video/clock-signed-gap-desk.png) | [1:06 · Keep the sign](../../../assets/illustrations/office-video/clock-signed-gap-result.png) |
+| [440 · Do you want the picture taken at ten as well?](440-clock-window.md) | [0:30 · Agree on the dividing minute](../../../assets/illustrations/office-video/clock-clock-window-desk.png) | [1:21 · Try the edges](../../../assets/illustrations/office-video/clock-clock-window-result.png) |
+| [441 · Is midnight earlier or later?](441-midnight-print.md) | [0:31 · Uncover the dates](../../../assets/illustrations/office-video/clock-midnight-print-desk.png) | [1:13 · Split at midnight](../../../assets/illustrations/office-video/clock-midnight-print-result.png) |
+| [442 · Will a date and a time fit on one line?](442-camera-slip.md) | [0:35 · One line with a space](../../../assets/illustrations/office-video/clock-camera-slip-desk.png) | [1:17 · After replacing the space](../../../assets/illustrations/office-video/clock-camera-slip-result.png) |
+| [443 · Why did Thursday end up with Wednesday’s time?](443-confirmed-slip.md) | [0:37 · Keep both versions](../../../assets/illustrations/office-video/clock-confirmed-slip-desk.png) | [1:19 · Replace both fields together](../../../assets/illustrations/office-video/clock-confirmed-slip-result.png) |
+| [444 · Can we check the whole night’s photographs before we print them?](444-night-shift.md) | [0:36 · Move down one line at a time](../../../assets/illustrations/office-video/clock-night-shift-desk.png) | [1:07 · Check the last three lines](../../../assets/illustrations/office-video/clock-night-shift-result.png) |
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Comparing two cameras
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [445 · Why have we got three different times in one photograph?](445-clock-check.md) | [0:33 · One clock at reception](../../../assets/illustrations/office-video/shoot-clock-check-desk.png) | [1:16 · Reference minus camera](../../../assets/illustrations/office-video/shoot-clock-check-result.png) |
+| [446 · Did the sign go up before it arrived?](446-second-camera.md) | [0:33 · Check the camera letters](../../../assets/illustrations/office-video/shoot-second-camera-desk.png) | [1:19 · Keep the original beside the copy](../../../assets/illustrations/office-video/shoot-second-camera-result.png) |
+| [447 · Why is last night’s picture in today’s folder?](447-date-edge.md) | [0:30 · Start on Thursday](../../../assets/illustrations/office-video/shoot-date-edge-desk.png) | [1:21 · Keep the day with the time](../../../assets/illustrations/office-video/shoot-date-edge-result.png) |
+| [448 · Is four minutes still the right correction?](448-check-again.md) | [0:34 · Cover the second reading](../../../assets/illustrations/office-video/shoot-check-again-desk.png) | [1:15 · Compare the two checks](../../../assets/illustrations/office-video/shoot-check-again-result.png) |
+| [449 · What if I don’t know which camera took it?](449-whose-camera.md) | [0:33 · One morning, two checked cameras](../../../assets/illustrations/office-video/shoot-whose-camera-desk.png) | [1:22 · Check the corrected minute](../../../assets/illustrations/office-video/shoot-whose-camera-result.png) |
+| [450 · Which photograph is closest to ten o’clock?](450-closest-print.md) | [0:32 · Find the distance from ten](../../../assets/illustrations/office-video/shoot-closest-print-desk.png) | [1:18 · Return the original labels](../../../assets/illustrations/office-video/shoot-closest-print-result.png) |
+| [451 · Why are these prints in the same order as before?](451-tray-order.md) | [0:37 · Make room for number 3](../../../assets/illustrations/office-video/shoot-tray-order-desk.png) | [1:18 · Follow the sleeve numbers](../../../assets/illustrations/office-video/shoot-tray-order-result.png) |
+| [452 · Can I have the whole list before I send the prints out?](452-morning-proof.md) | [0:42 · Check the morning list](../../../assets/illustrations/office-video/shoot-morning-proof-desk.png) | [1:18 · Find the photograph on line three](../../../assets/illustrations/office-video/shoot-morning-proof-result.png) |
+
+## Saving a print report
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [453 · What do you want me to save?](453-proof-line.md) | [0:39 · Which ten o’clock photograph?](../../../assets/illustrations/office-video/report-proof-line-desk.png) | [1:13 · Plan one line of text](../../../assets/illustrations/office-video/report-proof-line-result.png) |
+| [454 · Why is the sleeve number missing?](454-measure-line.md) | [0:31 · One place short](../../../assets/illustrations/office-video/report-measure-line-desk.png) | [1:03 · Read the return value](../../../assets/illustrations/office-video/report-measure-line-result.png) |
+| [455 · Can I save this without writing over yesterday’s copy?](455-single-proof.md) | [0:41 · Before the first attempt](../../../assets/illustrations/office-video/report-single-proof-desk.png) | [1:16 · Use the same name twice](../../../assets/illustrations/office-video/report-single-proof-result.png) |
+| [456 · How do I know there isn’t a second line?](456-read-the-slip.md) | [0:32 · The same first line](../../../assets/illustrations/office-video/report-read-the-slip-desk.png) | [1:06 · Ask for another line](../../../assets/illustrations/office-video/report-read-the-slip-result.png) |
+| [457 · If the second line is wrong, what happens to the first?](457-hold-the-tray.md) | [0:34 · Keep the first tray](../../../assets/illustrations/office-video/report-hold-the-tray-desk.png) | [1:09 · After the second attempt](../../../assets/illustrations/office-video/report-hold-the-tray-result.png) |
+| [458 · Can I open the list tomorrow?](458-save-the-tray.md) | [0:37 · Two different jobs](../../../assets/illustrations/office-video/report-save-the-tray-desk.png) | [1:10 · Open the saved list](../../../assets/illustrations/office-video/report-save-the-tray-result.png) |
+| [459 · How did you find the mistake so quickly?](459-inspect-the-copy.md) | [0:37 · The same times in both copies](../../../assets/illustrations/office-video/report-inspect-the-copy-desk.png) | [1:07 · Look up the two sleeves](../../../assets/illustrations/office-video/report-inspect-the-copy-result.png) |
+| [460 · Can I take this copy to the meeting?](460-verified-report.md) | [0:35 · Two names on the command line](../../../assets/illustrations/office-video/report-verified-report-desk.png) | [1:13 · Before handing over the copy](../../../assets/illustrations/office-video/report-verified-report-result.png) |
+
+## Match photo numbers to captions
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [461 · Which ten o’clock picture shows the entrance?](461-number-on-the-back.md) | [0:38 · Two entries at ten](../../../assets/illustrations/office-video/match-number-on-the-back-desk.png) | [1:22 · Turn the photographs over](../../../assets/illustrations/office-video/match-number-on-the-back-result.png) |
+| [462 · How do I keep the number and the words together?](462-caption-card.md) | [0:37 · Describe one card](../../../assets/illustrations/office-video/match-caption-card-desk.png) | [1:12 · Choose a complete card](../../../assets/illustrations/office-video/match-caption-card-result.png) |
+| [463 · Where is photo forty four in a tray of four prints?](463-four-caption-cards.md) | [0:33 · Four places on the desk](../../../assets/illustrations/office-video/match-four-caption-cards-desk.png) | [1:16 · Two numbers on the same row](../../../assets/illustrations/office-video/match-four-caption-cards-result.png) |
+| [464 · How do I get the computer to look for me?](464-find-one-print.md) | [0:38 · Keep the request still](../../../assets/illustrations/office-video/match-find-one-print-desk.png) | [1:12 · Where the search stops](../../../assets/illustrations/office-video/match-find-one-print-result.png) |
+| [465 · Why have I got two pictures of the same entrance?](465-both-entrances.md) | [0:37 · Look above the door](../../../assets/illustrations/office-video/match-both-entrances-desk.png) | [1:19 · Find the two visits](../../../assets/illustrations/office-video/match-both-entrances-result.png) |
+| [466 · What if two different pictures both say forty four?](466-conflicting-cards.md) | [0:32 · A suspect pair](../../../assets/illustrations/office-video/match-conflicting-cards-desk.png) | [1:06 · Three kinds of reply](../../../assets/illustrations/office-video/match-conflicting-cards-result.png) |
+| [467 · Can I see the card you found?](467-borrow-a-card.md) | [0:32 · Where the cards live](../../../assets/illustrations/office-video/match-borrow-a-card-desk.png) | [1:08 · Check the returned pointer](../../../assets/illustrations/office-video/match-borrow-a-card-result.png) |
+| [468 · Do I need to write another search for the full guide?](468-album-caption.md) | [0:38 · Match the field names](../../../assets/illustrations/office-video/match-album-caption-desk.png) | [1:13 · One number per picture](../../../assets/illustrations/office-video/match-album-caption-result.png) |
+| [469 · Can we use the list we’ve already typed?](469-read-the-guide.md) | [0:34 · Count pictures below the heading](../../../assets/illustrations/office-video/match-read-the-guide-desk.png) | [1:14 · A separate practice file](../../../assets/illustrations/office-video/match-read-the-guide-result.png) |
+| [470 · What’s wrong with typing 44A?](470-number-request.md) | [0:37 · Read the complete request](../../../assets/illustrations/office-video/match-number-request-desk.png) | [1:12 · Make a trailing space visible](../../../assets/illustrations/office-video/match-number-request-result.png) |
+| [471 · Can I look up another photo without starting again?](471-ask-for-a-print.md) | [0:34 · One guide, several requests](../../../assets/illustrations/office-video/match-ask-for-a-print-desk.png) | [1:05 · Four requests in one session](../../../assets/illustrations/office-video/match-ask-for-a-print-result.png) |
+| [472 · Is photo 44 on page 44?](472-keep-the-caption.md) | [0:33 · Count from the first picture](../../../assets/illustrations/office-video/match-keep-the-caption-desk.png) | [1:04 · What goes on the note?](../../../assets/illustrations/office-video/match-keep-the-caption-result.png) |
+| [473 · Which print was third when we started?](473-trace-the-print.md) | [0:32 · Find the same camera reading](../../../assets/illustrations/office-video/match-trace-the-print-desk.png) | [1:11 · Keep the original line with the print](../../../assets/illustrations/office-video/match-trace-the-print-result.png) |
+| [474 · Where did the number 44 come from?](474-read-one-sleeve.md) | [0:31 · Read the label on the sleeve](../../../assets/illustrations/office-video/match-read-one-sleeve-desk.png) | [1:01 · One line goes to two readers](../../../assets/illustrations/office-video/match-read-one-sleeve-result.png) |
+| [475 · What if I copy only half the label?](475-correct-a-sleeve.md) | [0:45 · Keep the last complete label](../../../assets/illustrations/office-video/match-correct-a-sleeve-desk.png) | [1:15 · Read the message before the number](../../../assets/illustrations/office-video/match-correct-a-sleeve-result.png) |
+| [476 · Can the same camera take two photos in a minute?](476-two-sleeves.md) | [0:38 · What has been repeated?](../../../assets/illustrations/office-video/match-two-sleeves-desk.png) | [1:08 · Watch the total](../../../assets/illustrations/office-video/match-two-sleeves-result.png) |
+| [477 · How do I know I have the whole list?](477-original-sheet.md) | [0:32 · One line for each sleeve](../../../assets/illustrations/office-video/match-original-sheet-desk.png) | [1:09 · Two different endings](../../../assets/illustrations/office-video/match-original-sheet-result.png) |
+| [478 · What if the two lists have the same length but a different order?](478-compare-the-label.md) | [0:33 · Check line three on both sheets](../../../assets/illustrations/office-video/match-compare-the-label-desk.png) | [1:16 · Use the sheet in original order](../../../assets/illustrations/office-video/match-compare-the-label-result.png) |
+| [479 · What happens if just one photo has no caption?](479-check-the-set.md) | [0:44 · Four requests for the guide](../../../assets/illustrations/office-video/match-check-the-set-desk.png) | [1:19 · Report every missing number](../../../assets/illustrations/office-video/match-check-the-set-result.png) |
+| [480 · Which ten o’clock picture shows the entrance?](480-caption-the-report.md) | [0:35 · Trace the second print](../../../assets/illustrations/office-video/match-caption-the-report-desk.png) | [1:08 · Which photograph shows the entrance?](../../../assets/illustrations/office-video/match-caption-the-report-result.png) |
+| [481 · Can both lookups succeed and both captions be wrong?](481-swapped-numbers.md) | [0:34 · Check the subjects first](../../../assets/illustrations/office-video/match-swapped-numbers-desk.png) | [1:16 · Two successful searches, two wrong labels](../../../assets/illustrations/office-video/match-swapped-numbers-result.png) |
+| [482 · How do we find both mistakes in one pass?](482-check-the-backs.md) | [0:39 · Read the backs in original order](../../../assets/illustrations/office-video/match-check-the-backs-desk.png) | [1:10 · Show only the differences](../../../assets/illustrations/office-video/match-check-the-backs-result.png) |
+| [483 · Is Lift short for Lift lobby?](483-approved-wording.md) | [0:30 · Read beyond the first four letters](../../../assets/illustrations/office-video/match-approved-wording-desk.png) | [1:01 · Compare only after a match](../../../assets/illustrations/office-video/match-approved-wording-result.png) |
+| [484 · Are these the four labels we agreed to print?](484-meeting-labels.md) | [0:32 · Check the second label](../../../assets/illustrations/office-video/match-meeting-labels-desk.png) | [1:08 · Hold the labels until the numbers agree](../../../assets/illustrations/office-video/match-meeting-labels-result.png) |
+
+## Check the printer’s reply
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [485 · Do I need to recompile when a caption changes?](485-read-the-note.md) | [0:40 · Open the approval file as text](../../../assets/illustrations/office-video/approval-read-the-note-desk.png) | [1:12 · The filename follows the command](../../../assets/illustrations/office-video/approval-read-the-note-result.png) |
+| [486 · Do different rows mean different photographs?](486-compare-lists.md) | [0:33 · Compare the same position](../../../assets/illustrations/office-video/approval-compare-lists-desk.png) | [1:05 · What have we established?](../../../assets/illustrations/office-video/approval-compare-lists-result.png) |
+| [487 · The entrance is there, so what’s missing?](487-check-the-words.md) | [0:33 · Which entrance did we approve?](../../../assets/illustrations/office-video/approval-check-the-words-desk.png) | [1:05 · Read both kinds of difference](../../../assets/illustrations/office-video/approval-check-the-words-result.png) |
+| [488 · How could all four be right and the order still be wrong?](488-extra-prints.md) | [0:27 · Start with the printer’s reply](../../../assets/illustrations/office-video/approval-extra-prints-desk.png) | [1:07 · Which print is left over?](../../../assets/illustrations/office-video/approval-extra-prints-result.png) |
+| [489 · How many things should we ask the printer to check?](489-approved-set.md) | [0:35 · Keep three separate counts](../../../assets/illustrations/office-video/approval-approved-set-desk.png) | [1:09 · Count the caption change once](../../../assets/illustrations/office-video/approval-approved-set-result.png) |
+| [490 · If a new file is rejected, what’s still on my screen?](490-last-good-list.md) | [0:34 · Why the replacement stops](../../../assets/illustrations/office-video/approval-last-good-list-desk.png) | [1:06 · Which file is on display?](../../../assets/illustrations/office-video/approval-last-good-list-result.png) |
+| [491 · Can I save the printer’s order without changing our list?](491-export-captions.md) | [0:34 · Which order goes to the printer?](../../../assets/illustrations/office-video/approval-export-captions-desk.png) | [1:04 · A new file for the checked copy](../../../assets/illustrations/office-video/approval-export-captions-result.png) |
+| [492 · Did we save the right pictures in the right order?](492-verify-export.md) | [0:34 · When does order matter?](../../../assets/illustrations/office-video/approval-verify-export-desk.png) | [1:10 · Read the fields, then compare](../../../assets/illustrations/office-video/approval-verify-export-result.png) |
+
+## Test the caption checker
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [493 · How do I test a C function on its own?](493-one-decision.md) | [0:42 · One question for the function](../../../assets/illustrations/office-video/test-one-decision-desk.png) | [1:10 · Who supplied each answer?](../../../assets/illustrations/office-video/test-one-decision-result.png) |
+| [494 · How can saying no be a pass?](494-a-good-refusal.md) | [0:34 · One picture is missing](../../../assets/illustrations/office-video/test-a-good-refusal-desk.png) | [1:02 · Change just the prediction](../../../assets/illustrations/office-video/test-a-good-refusal-result.png) |
+| [495 · Which of the three counts did we forget to check?](495-decision-cases.md) | [0:46 · Change one count at a time](../../../assets/illustrations/office-video/test-decision-cases-desk.png) | [1:16 · Keep the name beside the result](../../../assets/illustrations/office-video/test-decision-cases-result.png) |
+| [496 · Would one short caption count as two mistakes?](496-one-word-change.md) | [0:44 · Two copies of photo 44](../../../assets/illustrations/office-video/test-one-word-change-desk.png) | [1:21 · Check the counts as well as the decision](../../../assets/illustrations/office-video/test-one-word-change-result.png) |
+| [497 · Can I test two different photos with the same caption?](497-two-entrance-test.md) | [0:35 · Use the same words for both photographs](../../../assets/illustrations/office-video/test-two-entrance-test-desk.png) | [1:17 · Keep the three counts in order](../../../assets/illustrations/office-video/test-two-entrance-test-result.png) |
+| [498 · What should stay the same when two photographs change places?](498-turn-the-pair.md) | [0:35 · Keep each caption with its photograph](../../../assets/illustrations/office-video/test-turn-the-pair-desk.png) | [1:05 · One change, two predictions](../../../assets/illustrations/office-video/test-turn-the-pair-result.png) |
+| [499 · Did the reader keep the old list when it refused the new one?](499-refuse-and-keep.md) | [0:35 · Keep two independent copies](../../../assets/illustrations/office-video/test-refuse-and-keep-desk.png) | [1:09 · A refusal needs a reason](../../../assets/illustrations/office-video/test-refuse-and-keep-result.png) |
+| [500 · Can I check all the printer’s replies with one command?](500-caption-checks.md) | [0:39 · Predict the result for each readable file](../../../assets/illustrations/office-video/test-caption-checks-desk.png) | [1:09 · A passing test can find a bad reply](../../../assets/illustrations/office-video/test-caption-checks-result.png) |
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Comparing files line by line in C
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [501 · Which line do you want me to change?](501-which-line.md) | [0:37 · Read the two copies together](../../../assets/illustrations/office-video/line-which-line-desk.png) | [1:15 · Which number should Islam give the printer?](../../../assets/illustrations/office-video/line-which-line-result.png) |
+| [502 · Can we read both files without touching the originals?](502-open-the-pair.md) | [0:37 · Two files, two places to read](../../../assets/illustrations/office-video/line-open-the-pair-desk.png) | [1:14 · If the second name is wrong](../../../assets/illustrations/office-video/line-open-the-pair-result.png) |
+| [503 · Why is there a gap after the heading?](503-read-the-heading.md) | [0:36 · Eight visible characters](../../../assets/illustrations/office-video/line-read-the-heading-desk.png) | [1:22 · Let the program show the ending](../../../assets/illustrations/office-video/line-read-the-heading-result.png) |
+| [504 · Can one line take two reads?](504-half-a-heading.md) | [0:35 · Six places in the buffer](../../../assets/illustrations/office-video/line-half-a-heading-desk.png) | [1:12 · One heading in two pieces](../../../assets/illustrations/office-video/line-half-a-heading-result.png) |
+| [505 · When is it safe to count another line?](505-count-whole-lines.md) | [0:41 · What did the reader give us?](../../../assets/illustrations/office-video/line-count-whole-lines-desk.png) | [1:25 · Count each complete line once](../../../assets/illustrations/office-video/line-count-whole-lines-result.png) |
+| [506 · How do I keep my place in both files?](506-read-in-pairs.md) | [0:32 · Keep both lines until you compare them](../../../assets/illustrations/office-video/line-read-in-pairs-desk.png) | [1:06 · Check the headings](../../../assets/illustrations/office-video/line-read-in-pairs-result.png) |
+| [507 · Which line should I read back to the printer?](507-first-changed-line.md) | [0:36 · Move down only after a match](../../../assets/illustrations/office-video/line-first-changed-line-desk.png) | [1:02 · Give the printer the actual words](../../../assets/illustrations/office-video/line-first-changed-line-result.png) |
+| [508 · Why did the program miss the last photograph?](508-a-shorter-copy.md) | [0:33 · After the fourth pair](../../../assets/illustrations/office-video/line-a-shorter-copy-desk.png) | [1:19 · Which stream still has text?](../../../assets/illustrations/office-video/line-a-shorter-copy-result.png) |
+| [509 · Is a blank line the end of the file?](509-an-empty-line.md) | [0:31 · Can you put the cursor on line three?](../../../assets/illustrations/office-video/line-an-empty-line-desk.png) | [1:06 · Empty line or end of file?](../../../assets/illustrations/office-video/line-an-empty-line-result.png) |
+| [510 · Can we give each outcome a name?](510-paired-read-results.md) | [0:39 · Name the outcome of one pair](../../../assets/illustrations/office-video/line-paired-read-results-desk.png) | [1:11 · The line after the change](../../../assets/illustrations/office-video/line-paired-read-results-result.png) |
+| [511 · Where exactly does Lift become Left?](511-point-to-the-column.md) | [0:31 · Turn left or take the lift?](../../../assets/illustrations/office-video/line-point-to-the-column-desk.png) | [1:06 · The editor and the array](../../../assets/illustrations/office-video/line-point-to-the-column-result.png) |
+| [512 · Why do both captions look the same?](512-a-space-apart.md) | [0:37 · Where did the extra space go?](../../../assets/illustrations/office-video/line-a-space-apart-desk.png) | [1:23 · Name a character you cannot see](../../../assets/illustrations/office-video/line-a-space-apart-result.png) |
+| [513 · What can I print when one line runs out?](513-a-line-ends.md) | [0:31 · What occupies column eight?](../../../assets/illustrations/office-video/line-a-line-ends-desk.png) | [1:20 · The line ends but the file continues](../../../assets/illustrations/office-video/line-a-line-ends-result.png) |
+| [514 · Did somebody really change three captions?](514-out-of-step.md) | [0:32 · Follow the lift down one place](../../../assets/illustrations/office-video/line-out-of-step-desk.png) | [1:17 · What did we count?](../../../assets/illustrations/office-video/line-out-of-step-result.png) |
+| [515 · Which file couldn’t you read?](515-which-input.md) | [0:34 · Which reader had a problem?](../../../assets/illustrations/office-video/line-which-input-desk.png) | [1:06 · A useful message has a filename](../../../assets/illustrations/office-video/line-which-input-result.png) |
+| [516 · Can I check the next copy without changing the program?](516-compare-lines.md) | [0:35 · Read the command in order](../../../assets/illustrations/office-video/line-compare-lines-desk.png) | [1:10 · Read the first difference back](../../../assets/illustrations/office-video/line-compare-lines-result.png) |
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Comparing long lines in C
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [517 · Why did the comparison stop at the entrance?](517-beyond-sixteen.md) | [0:32 · Where is the first change?](../../../assets/illustrations/office-video/proofs-beyond-sixteen-desk.png) | [1:02 · Three answers about one line](../../../assets/illustrations/office-video/proofs-beyond-sixteen-result.png) |
+| [518 · How can I read a line that won’t fit?](518-one-byte-forward.md) | [0:33 · Read past the final e](../../../assets/illustrations/office-video/proofs-one-byte-forward-desk.png) | [1:03 · What comes after the line feed?](../../../assets/illustrations/office-video/proofs-one-byte-forward-result.png) |
+| [519 · Where do I start counting again?](519-count-the-caption.md) | [0:38 · Finish the line once](../../../assets/illustrations/office-video/proofs-count-the-caption-desk.png) | [1:12 · Read the widths from top to bottom](../../../assets/illustrations/office-video/proofs-count-the-caption-result.png) |
+| [520 · Which caption needs the most room?](520-widest-print.md) | [0:28 · Two corridors, one width](../../../assets/illustrations/office-video/proofs-widest-print-desk.png) | [1:02 · Which line survives the tie?](../../../assets/illustrations/office-video/proofs-widest-print-result.png) |
+| [521 · Can you show me just column seventeen?](521-column-on-demand.md) | [0:36 · Give both numbers](../../../assets/illustrations/office-video/proofs-column-on-demand-desk.png) | [1:22 · A space has a position](../../../assets/illustrations/office-video/proofs-column-on-demand-result.png) |
+| [522 · Did the printer use the same letter?](522-two-long-captions.md) | [0:32 · A difference you cannot hear](../../../assets/illustrations/office-video/proofs-two-long-captions-desk.png) | [1:02 · Keep the first unequal pair](../../../assets/illustrations/office-video/proofs-two-long-captions-result.png) |
+| [523 · What happened to the start of the next line?](523-hold-the-short-side.md) | [0:33 · Wait at the end of the shorter line](../../../assets/illustrations/office-video/proofs-hold-the-short-side-desk.png) | [1:05 · Does line three still agree?](../../../assets/illustrations/office-video/proofs-hold-the-short-side-result.png) |
+| [524 · Are there any more pictures on the second sheet?](524-two-more-prints.md) | [0:31 · Carry on past the ramp](../../../assets/illustrations/office-video/proofs-two-more-prints-desk.png) | [1:06 · When can we stop?](../../../assets/illustrations/office-video/proofs-two-more-prints-result.png) |
+| [525 · Can a line finish without a newline?](525-last-letter.md) | [0:35 · After the last letter](../../../assets/illustrations/office-video/proofs-last-letter-desk.png) | [1:19 · Finish the line exactly once](../../../assets/illustrations/office-video/proofs-last-letter-result.png) |
+| [526 · Should I report a missing newline?](526-ending-policy.md) | [0:35 · What happens if another caption follows?](../../../assets/illustrations/office-video/proofs-ending-policy-desk.png) | [1:24 · The rule for this job](../../../assets/illustrations/office-video/proofs-ending-policy-result.png) |
+| [527 · How many lines shall I ask them to check?](527-all-corrections.md) | [0:36 · Mark the margin once per line](../../../assets/illustrations/office-video/proofs-all-corrections-desk.png) | [1:22 · Which number goes on the phone slip?](../../../assets/illustrations/office-video/proofs-all-corrections-result.png) |
+| [528 · Can I take a list of corrections to the printer?](528-review-lines.md) | [0:32 · Keep the order of the two files](../../../assets/illustrations/office-video/proofs-review-lines-desk.png) | [1:16 · Read all the way across](../../../assets/illustrations/office-video/proofs-review-lines-result.png) |
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Testing a file comparison in C
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [529 · How can a difference be a pass?](529-expected-change.md) | [0:33 · What are you checking?](../../../assets/illustrations/office-video/checks-expected-change-desk.png) | [1:14 · Both answers can be right](../../../assets/illustrations/office-video/checks-expected-change-result.png) |
+| [530 · What if the program points at the wrong letter?](530-check-the-column.md) | [0:28 · Give the printer a column](../../../assets/illustrations/office-video/checks-check-the-column-desk.png) | [1:19 · Can you tell what went wrong?](../../../assets/illustrations/office-video/checks-check-the-column-result.png) |
+| [531 · Is a blank line the same as an empty file?](531-blank-against-empty.md) | [0:36 · Two blank editor windows](../../../assets/illustrations/office-video/checks-blank-against-empty-desk.png) | [1:30 · Ask again after the first reply](../../../assets/illustrations/office-video/checks-blank-against-empty-result.png) |
+| [532 · Will the next photograph still match?](532-after-the-gap.md) | [0:37 · Give each call an answer](../../../assets/illustrations/office-video/checks-after-the-gap-desk.png) | [1:09 · After changing ramp to Ramp](../../../assets/illustrations/office-video/checks-after-the-gap-result.png) |
+| [533 · Do I have to write that loop every time?](533-proof-expectations.md) | [0:50 · Write only the three predictions](../../../assets/illustrations/office-video/checks-proof-expectations-desk.png) | [1:20 · Who checks for the end?](../../../assets/illustrations/office-video/checks-proof-expectations-result.png) |
+| [534 · What changes if I swap the files?](534-reverse-the-proof.md) | [0:34 · Put the longer file on each side](../../../assets/illustrations/office-video/checks-reverse-the-proof-desk.png) | [1:16 · Predict what will move](../../../assets/illustrations/office-video/checks-reverse-the-proof-result.png) |
+| [535 · Why did the text line up in one editor and move in another?](535-tab-at-the-desk.md) | [0:37 · What did the editor save?](../../../assets/illustrations/office-video/checks-tab-at-the-desk-desk.png) | [1:27 · Change one tab to two spaces](../../../assets/illustrations/office-video/checks-tab-at-the-desk-result.png) |
+| [536 · Where did the rest of the sign go?](536-inside-the-string.md) | [0:40 · Two zeros with different jobs](../../../assets/illustrations/office-video/checks-inside-the-string-desk.png) | [1:15 · Which size reaches the reader?](../../../assets/illustrations/office-video/checks-inside-the-string-result.png) |
+| [537 · If we have found the mistake, why keep reading?](537-read-past-a-change.md) | [0:33 · Keep reading after column three](../../../assets/illustrations/office-video/checks-read-past-a-change-desk.png) | [1:09 · What can you report?](../../../assets/illustrations/office-video/checks-read-past-a-change-result.png) |
+| [538 · How can I test a long line without typing it?](538-far-column.md) | [0:32 · Practise with three spaces](../../../assets/illustrations/office-video/checks-far-column-desk.png) | [1:06 · Where does the change belong?](../../../assets/illustrations/office-video/checks-far-column-result.png) |
+| [539 · Can I keep the rule for line endings in one place?](539-endings-table.md) | [0:45 · Keep the letters the same](../../../assets/illustrations/office-video/checks-endings-table-desk.png) | [1:17 · After one wrong prediction](../../../assets/illustrations/office-video/checks-endings-table-result.png) |
+| [540 · Which checks should I keep for the next change?](540-proof-suite.md) | [0:45 · Which old problem might come back?](../../../assets/illustrations/office-video/checks-proof-suite-desk.png) | [1:19 · Read the count before you finish](../../../assets/illustrations/office-video/checks-proof-suite-result.png) |
+
+## Finding an extra line in C
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [541 · Why are three lines marked when I added only one?](541-one-extra-stop.md) | [0:53 · Compare without moving either sheet](../../../assets/illustrations/office-video/walk-one-extra-stop-desk.png) | [1:25 · What do the three marks mean?](../../../assets/illustrations/office-video/walk-one-extra-stop-result.png) |
+| [542 · How much of the old walk can we keep at the start?](542-front-agreement.md) | [0:36 · Read down from the top](../../../assets/illustrations/office-video/walk-front-agreement-desk.png) | [1:11 · One count, two ways to read it](../../../assets/illustrations/office-video/walk-front-agreement-result.png) |
+| [543 · Do the last two signs still belong together?](543-back-agreement.md) | [0:33 · Line up the bottom edges](../../../assets/illustrations/office-video/walk-back-agreement-desk.png) | [1:21 · Keep the printed positions](../../../assets/illustrations/office-video/walk-back-agreement-result.png) |
+| [544 · Can one extra stop explain the whole report?](544-between-the-matches.md) | [0:49 · Leave a gap on the old sheet](../../../assets/illustrations/office-video/walk-between-the-matches-desk.png) | [1:22 · How many stops can come first?](../../../assets/illustrations/office-video/walk-between-the-matches-result.png) |
+| [545 · Which of the two Lift lines was added?](545-which-lift.md) | [0:31 · Cover either occurrence](../../../assets/illustrations/office-video/walk-which-lift-desk.png) | [0:59 · One extra stop, two explanations](../../../assets/illustrations/office-video/walk-which-lift-result.png) |
+| [546 · Why has the answer moved down a line?](546-load-the-walk.md) | [0:30 · Count from the heading](../../../assets/illustrations/office-video/walk-load-the-walk-desk.png) | [1:01 · A complete short list](../../../assets/illustrations/office-video/walk-load-the-walk-result.png) |
+| [547 · How do we test a gap at the very beginning?](547-check-gap-positions.md) | [0:41 · No entries on the first sheet](../../../assets/illustrations/office-video/walk-check-gap-positions-desk.png) | [1:16 · Test both ends of the range](../../../assets/illustrations/office-video/walk-check-gap-positions-result.png) |
+| [548 · Can I give the printer just one line to check?](548-locate-gap.md) | [0:26 · Read the filename and the line](../../../assets/illustrations/office-video/walk-locate-gap-desk.png) | [1:15 · Which reply should you send?](../../../assets/illustrations/office-video/walk-locate-gap-result.png) |
+
+
+-->
+
+<!-- These earlier entries remain available for comparison. The active sequence follows the examples taught in the linked lessons.
+## Your first C program on Windows
+
+| Recording | First screen | Second screen |
+| --- | --- | --- |
+| [549 · Which PowerShell do I open?](549-open-powershell.md) | [0:26 · Windows Search showing two PowerShell choices](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg) | [1:05 · PowerShell displays the version columns](../../../assets/screenshots/windows-powershell-version.png) |
+| [550 · I installed GCC yesterday. Where has it gone?](550-find-gcc.md) | [0:25 · PowerShell cannot recognise gcc](../../../assets/screenshots/windows-gcc-not-found.png) | [1:15 · PowerShell finds UCRT64 GCC and prints the compiler version](../../../assets/screenshots/windows-gcc-found.png) |
+| [551 · Why does the command work in only one window?](551-install-gcc.md) | [0:31 · Separate jobs for UCRT64 and PowerShell](../../../assets/illustrations/first-programs/two-shells.png) | [1:20 · A PowerShell check for the exact compiler file](../../../assets/illustrations/first-programs/check-gcc-file.png) |
+| [552 · Why can’t the compiler see what I just typed?](552-save-hello.md) | [0:27 · The empty editing area in Visual Studio Code](../../../assets/screenshots/c-average-empty-editor.png) | [1:05 · Get-Content displays the saved greeting](../../../assets/illustrations/first-programs/saved-source.png) |
+| [553 · I saved the new greeting. Why am I seeing the old one?](553-build-run.md) | [0:29 · A source file containing the original greeting](../../../assets/illustrations/first-programs/saved-source.png) | [1:11 · A successful compile followed by a separate run](../../../assets/illustrations/first-programs/compiled-hello.png) |
+| [554 · Why is GCC pointing at a line that looks right?](554-compiler-messages.md) | [0:26 · GCC reports a missing semicolon near return](../../../assets/illustrations/first-programs/syntax-error.png) | [1:05 · The complete puts instruction with its semicolon](../../../assets/illustrations/first-programs/saved-source.png) |
+| [555 · If GCC already works, why do we need another tool?](555-prepare-gtk.md) | [0:28 · A terminal greeting produced by the first C program](../../../assets/illustrations/first-programs/compiled-hello.png) | [1:13 · GCC and pkg-config share a UCRT64 folder](../../../assets/illustrations/first-programs/tools-together.png) |
+| [556 · Who calls the function when I click Continue?](556-visitor-window.md) | [0:30 · The GTK window opens with the label Ready and a Continue button.](../../../assets/illustrations/c-arguments/hello-wait.png) | [1:16 · The callback replaces Ready with Hello, World! and dims the Continue button.](../../../assets/illustrations/c-arguments/hello-click.png) |
+
 
 -->

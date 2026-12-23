@@ -29,11 +29,15 @@ Equality returns immediately from main.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/search_interval/step-6.svg)
 
+**Where is the equality test?**
+
+The first condition rules out a smaller value. The second rules out a larger one. For these integers, equality is the only possibility left when neither condition holds.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `else { printf("Found %zu\n", mid); return 0; }` in `search_interval.c`.
-3. Predict the result of this experiment. Trace the third comparison.
+3. Trace the third comparison.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -122,4 +126,8 @@ Replace `"Alina Noor"` with `"Sara"` in this sample. Compare the ticket numbers 
 
 [Previous](05-all-equal.md) · [Next](07-check-directory.md) · [Course contents](index.md) · [Office conversation 642](../../videos/scripts/meet-umicom/642-file-positions.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Trace the third comparison.
 -->

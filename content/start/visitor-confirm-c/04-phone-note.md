@@ -29,11 +29,15 @@ The end pointer marks the first unused character. We require the entire remainde
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/validate_index/step-4.svg)
 
+**Is a plus sign treated the same way as a trailing letter?**
+
+An optional sign can appear before the decimal digits. A letter after them is left unconsumed. Check the character at the stopping position before using the number.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `if (end == argv[1] || *end != '\0') {` in `validate_index.c`.
-3. Predict the result of this experiment. Try 1x and then +1. Trace the stopping point in each string.
+3. Try 1x and then +1. Trace the stopping point in each string.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -146,4 +150,8 @@ Try `R-9999`. The program should stop after `No such slip.` Next try `R-0137` fo
 
 [Previous](03-count-reply.md) · [Next](05-later-slip.md) · [Course contents](index.md) · [Office conversation 752](../../videos/scripts/meet-umicom/752-phone-note.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Try 1x and then +1. Trace the stopping point in each string.
 -->

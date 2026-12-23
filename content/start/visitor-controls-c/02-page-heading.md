@@ -29,11 +29,15 @@ The allocation zeroes the stored bytes. The integer field begins at zero.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/step_array/step-2.svg)
 
+**I can’t see a separate assignment of zero. Where does it happen?**
+
+Look at the zero on the end of the allocation function’s name. The allocated bytes start at zero. The integer index therefore begins at zero, and we assign the label pointer separately.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `struct view *state = g_new0(struct view, 1);` in `step_array.c`.
-3. Predict the result of this experiment. Find the initial label that corresponds to index zero.
+3. Find the initial label that corresponds to index zero.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -147,4 +151,8 @@ Change 5 to 2. Run again. Both buttons should be inactive because both visitors 
 
 [Previous](01-button-pair.md) · [Next](03-page-labels.md) · [Course contents](index.md) · [Office conversation 662](../../videos/scripts/meet-umicom/662-page-heading.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Find the initial label that corresponds to index zero.
 -->

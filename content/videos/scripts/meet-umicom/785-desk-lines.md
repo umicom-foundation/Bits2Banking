@@ -37,21 +37,25 @@ MIT
         printf("%d [%s] %zu bytes\n", i, s, strlen(s));
 ~~~
 
-**Sammy** “HI! has three bytes and BYE! has four in ASCII.”
+**Adam** “Will the quotation marks appear inside the argument?”
+
+**Sammy** “The shell uses those quotes to keep the space in a single argument. In this example the quotes themselves are removed. Check how many result lines you get.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use 'hello, world' as one quoted argument.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the exact command before pressing Enter. Match each argument to one printed row and keep spaces inside the brackets visible.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The brackets contain both words and the space. The program reports 12 bytes for this ASCII text.”
 
-**Sammy** “Here’s a question for the next step. What do the square brackets reveal?”
+*Next question on @image1 · What do the square brackets reveal?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/05-desk-lines.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-command-c/05-desk-lines.md) on screen.*
+
+[Work through the example](../../../start/visitor-command-c/05-desk-lines.md) · [Previous episode](784-desk-read.md) · [Next episode](786-desk-many.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “How can a program point to a line that isn't th
 
 [Work through the example](../../../start/visitor-command-c/05-desk-lines.md) · [Previous episode](784-desk-read.md) · [Next episode](786-desk-many.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “HI! has three bytes and BYE! has four in ASCII.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-command-c/05-desk-lines.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What do the square brackets reveal?”
 -->

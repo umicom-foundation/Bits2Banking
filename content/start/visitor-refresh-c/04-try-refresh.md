@@ -29,11 +29,15 @@ The clicked signal is connected to show.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/refresh_score/step-4.svg)
 
+**Which of these four arguments says what will happen?**
+
+Read the name inside the callback macro. It points to the function called show. The signal name tells GTK when to call it, and the final argument supplies the label.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `g_signal_connect(button, "clicked", G_CALLBACK(show), label);` in `refresh_score.c`.
-3. Predict the result of this experiment. Activate the button once.
+3. Activate the button once.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -128,4 +132,8 @@ In the practice file change line 6 to `1x`. Save it and run again. Look for a wa
 
 [Previous](03-enable-clear.md) · [Next](05-check-name-lines.md) · [Course contents](index.md) · [Office conversation 632](../../videos/scripts/meet-umicom/632-try-refresh.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Activate the button once.
 -->

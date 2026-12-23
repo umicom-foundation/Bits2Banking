@@ -37,21 +37,25 @@ MIT
     size_t n = sizeof scores / sizeof scores[0];
 ~~~
 
-**Sammy** “If you see 59.00, check whether division happened before conversion to double.”
+**Sara** “Does adding integers to a double really make a difference?”
+
+**Sammy** “All three scores add to a whole number. The difference appears at division. With a floating-point sum the quotient retains its fractional part before the display rounds it.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Work out the quotient to three places and then check the option.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, hold the unchecked and checked views in sequence. Trace the return on the unchecked path separately from the division on the checked path.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The label shows 59.33 in a locale with a decimal point.”
 
-**Sammy** “Here’s a question for the next step. Can we show another decimal place?”
+*Next question on @image1 · Can we show another decimal place?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-approval-c/06-review-reread.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-approval-c/06-review-reread.md) on screen.*
+
+[Work through the example](../../../start/visitor-approval-c/06-review-reread.md) · [Previous episode](769-review-open.md) · [Next episode](771-review-again.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Is my window showing an old number?”
 
 [Work through the example](../../../start/visitor-approval-c/06-review-reread.md) · [Previous episode](769-review-open.md) · [Next episode](771-review-again.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If you see 59.00, check whether division happened before conversion to double.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-approval-c/06-review-reread.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can we show another decimal place?”
 -->

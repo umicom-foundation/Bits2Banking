@@ -29,11 +29,15 @@ The file name is relative to the process working directory. Running from a diffe
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/save_score/step-1.svg)
 
+**Which folder should I open in the editor?**
+
+Look at the terminal’s working folder when you start the program. A relative name is resolved there. Check the singular filename carefully because a later exercise uses a different name.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Use a fresh folder each time you run this program. Keep the earlier file for comparison.
 2. Find `const char *path = "score.txt";` in `save_score.c`.
-3. Predict the result of this experiment. Check the current directory before running. Locate score.txt there afterwards.
+3. Check the current directory before running. Locate score.txt there afterwards.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -122,4 +126,8 @@ Run the program a second time in the same folder. It should report that it could
 
 [Previous](00-practice.md) · [Next](02-slip-open.md) · [Course contents](index.md) · [Office conversation 845](../../videos/scripts/meet-umicom/845-slip-create.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Check the current directory before running. Locate score.txt there afterwards.
 -->

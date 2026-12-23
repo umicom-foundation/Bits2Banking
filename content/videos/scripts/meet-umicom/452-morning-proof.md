@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/452-morning-proof.md
 
 PURPOSE:
-Stage the office conversation “Can I have the whole list before I send the prints out?”
+Demonstrate the lesson with utc-arguments.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we catch a bad argument before printing part of the answer?
+
+**Episode 452** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Count the arguments
+
+*Adam and Sammy look at `utc-arguments.c` on the office monitor.*
+
+**Adam** “If I enter three times together and the last one's wrong, I'd like to know which one to correct before I start using the results.”
+
+**Sammy** “Find the program name in the run command. Read the next three entries aloud. Each contains a local reading and its signed offset with no spaces inside. The program name counts towards argc too.”
+
+## 0:25–1:15 · Map the arguments
+
+*Show [Map the arguments](../../../assets/illustrations/c-workshop/score-series/offsets-08-trace.svg) on @image1. Point out the sign inside each argument.*
+
+**Adam** “I count four entries in all. The program name is at zero and the last reading is at three. The array holding the answers starts at zero as well.”
+
+**Sammy** “The first loop converts all three arguments. A bad reading ends the program with its position. The second loop runs only after every conversion succeeds. Day zero is the supplied local day and day plus one is the following day.”
+
+**Adam** “Why do we use i plus one in one place and just i in the other?”
+
+## 1:15–2:20 · Compare the three converted readings
+
+*Show [Compare the three converted readings](../../../assets/illustrations/c-workshop/score-series/offsets-08-result.svg) on @image1. Read the day column before comparing the clock faces.*
+
+**Sammy** “Use the first pass as a check. When i is zero, where is the first reading on the command line? And which space in our result array is free?”
+
+**Adam** “The reading is at one and the first free space is at zero. That difference stays the same on every pass.”
+
+**Sammy** “Change the final entry to 22:50-00:00. Expect Check reading 3 and status one. You should see no converted rows. Restore the plus sign and compare all three lines again.”
+
+[Follow the written steps](../../../start/computer-to-c/two-cameras/08-morning-proof.md) · [Previous episode](451-tray-order.md) · [Next episode](453-proof-line.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can I have the whole list before I send the prints out?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can I have the whole list before I send the prints out?
 
 **Episode 452** · Target 2:19 · Umicom office
@@ -88,3 +131,5 @@ Load [shoot-morning-proof-result.png](../../../assets/illustrations/office-video
 [Work through the example](../../../start/computer-to-c/two-cameras/08-morning-proof.md) · [Previous episode](451-tray-order.md) · [Opening series](index.md)
 
 [Next episode · What do you want me to save?](453-proof-line.md)
+
+-->

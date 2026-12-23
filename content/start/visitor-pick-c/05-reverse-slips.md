@@ -29,11 +29,15 @@ A label describes what you see. An index identifies one entry in this list.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/select_index/step-5.svg)
 
+**Why can I see the same number at two different positions?**
+
+The menu stores separate entries even when their text is identical. The selected position identifies which entry you chose. Reading the displayed text alone loses that distinction.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `guint pos = gtk_drop_down_get_selected(GTK_DROP_DOWN(source));` in `select_index.c`.
-3. Predict the result of this experiment. Replace the second label with 72. Choose the first 72 and then the second.
+3. Replace the second label with 72. Choose the first 72 and then the second.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -182,4 +186,8 @@ Reverse the order twice and click ticket 2 each time. Look for `Ticket 2 has 1.`
 
 [Previous](04-file-shortlist.md) · [Next](06-hold-ticket.md) · [Course contents](index.md) · [Office conversation 713](../../videos/scripts/meet-umicom/713-reverse-slips.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Replace the second label with 72. Choose the first 72 and then the second.
 -->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/482-check-the-backs.md
 
 PURPOSE:
-Stage the office conversation “How do we find both mistakes in one pass?”
+Demonstrate the lesson with outline-order.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which line should I compare when two entries change places?
+
+**Episode 482** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Line up the two lists
+
+*Sara and Sammy look at `outline-order.c` on the office monitor.*
+
+**Sara** “I swapped two whole entries and all the titles still match their numbers. I want to open the first line that's in the wrong position. How do I find it?”
+
+**Sammy** “Use loop-order.txt and the original outline. Compare the first number on the left with the first number on the right. Continue only while the numbers agree and both lists have another row.”
+
+## 0:25–1:15 · Compare by position
+
+*Show [Compare by position](../../../assets/illustrations/c-workshop/score-series/outline-key-22-trace.svg) on @image1. Place one finger at the same row in each list.*
+
+**Sara** “I can stop straight away. Row one starts with forty-two. The reference starts with forty-one. So I know which line to open.”
+
+**Sammy** “The two bounds checks come before the array accesses. The loop stops at a difference or the end of either list. If both still have an entry, the program prints the position and the two numbers. Otherwise it compares the lengths.”
+
+**Sara** “Why doesn't the program also tell me that row two has changed?”
+
+## 1:15–2:20 · Open the first differing line
+
+*Show [Open the first differing line](../../../assets/illustrations/c-workshop/score-series/outline-key-22-result.svg) on @image1. Read the two numbers in their labelled order.*
+
+**Sammy** “Check what happens when the condition first becomes false. Does the loop move to the next position? What value does the index have when we print the result?”
+
+**Sara** “It stays at zero. The program adds one to give me the line number. Finding all the differences would need a loop that continued past a mismatch.”
+
+**Sammy** “Use a copy of the original with its last line omitted. The common entries all agree. Check for Different lengths. Where would the loop try to read if we forgot to check the shorter list?”
+
+[Follow the written steps](../../../start/computer-to-c/match-photos/22-check-the-backs.md) · [Previous episode](481-swapped-numbers.md) · [Next episode](483-approved-wording.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How do we find both mistakes in one pass?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How do we find both mistakes in one pass?
 
 **Episode 482** · Target 2:08 · Umicom office
@@ -90,3 +133,5 @@ Load [match-check-the-backs-result.png](../../../assets/illustrations/office-vid
 **Sara.** We’ve got the earlier picture of the same entrance. I want the one with the sign.
 
 [Work through the example](../../../start/computer-to-c/match-photos/22-check-the-backs.md) · [Previous episode](481-swapped-numbers.md) · [Next episode](483-approved-wording.md) · [Opening series](index.md)
+
+-->

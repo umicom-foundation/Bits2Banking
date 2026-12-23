@@ -29,11 +29,15 @@ The formatter writes text into a local array. The size argument limits how much 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_range/step-6.svg)
 
+**Can I change the wording without altering the number?**
+
+Look inside the format string. Its fixed characters appear exactly as written. The integer conversion brings in the current value. Edit just the fixed text to separate those two jobs.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `g_snprintf(text, sizeof text, "Score: %d", score);` in `score_range.c`.
-3. Predict the result of this experiment. Change the label format from Score: %d to %d. Leave the score itself unchanged.
+3. Change the label format from Score: %d to %d. Leave the score itself unchanged.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -176,4 +180,8 @@ Go straight to five and press Reset. Try **One more** once. If you see two and s
 
 [Previous](05-group-total.md) · [Next](07-save-group.md) · [Course contents](index.md) · [Office conversation 690](../../videos/scripts/meet-umicom/690-reset-group.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change the label format from Score: %d to %d. Leave the score itself unchanged.
 -->

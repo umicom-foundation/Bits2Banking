@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/compare-lines/01-which-line.md
 
 PURPOSE:
-Compare the text at the same position in two lists.
+Compare two complete course entries with the same lesson number.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,76 @@ LICENCE:
 MIT
 -->
 
+# Compare two complete lines
+
+**If the lesson numbers match, what else could be different?**
+
+## 1. Read past the lesson number
+
+Write `41. The while Loop` and `41. The for Loop` on separate lines. Cover the first eight characters of both lines. Read the next letter in each title.
+
+![Read the first eight bytes. Shared   41. The \[space\]](../../../assets/illustrations/c-workshop/score-series/text-rows-01-trace.svg)
+
+## 2. Read `outline-literal.c`
+
+Save [outline-literal.c](../../../labs/native/score-series/outline-literal.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+    const char original[] = "41. The while Loop";
+    const char second[] = "41. The for Loop";
+    printf("First   %s\n", original);
+    printf("Second  %s\n", second);
+    printf("Equal   %d\n", strcmp(original, second) == 0);
+    return 0;
+}
+```
+
+The library function `strcmp` compares two strings. It returns zero when their contents agree. The expression `strcmp(original, second) == 0` gives one for equal strings and zero for different strings. A nonzero result from `strcmp` tells you the order by its sign. It does not tell you how many letters differ.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `outline-literal.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra outline-literal.c -o outline-literal.exe
+.\outline-literal.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra outline-literal.c -o outline-literal
+./outline-literal
+echo $?
+```
+
+**Expected result**
+
+![Compare the whole string. Equal   0](../../../assets/illustrations/c-workshop/score-series/text-rows-01-result.svg)
+
+The last zero means the statement “these lines are equal” is false. Both entries start with 41.
+
+**Try it yourself.** Put `while` back into the second title. Recompile. Predict both the return value of `strcmp` and the number following `Equal`. Why are those two numbers different?
+
+[Practice guide](../../../simple-steps/compare-two-copies.md) · [File and compiler reference](../../../wiki/compare-lines.md)
+
+[Previous](00-files.md) · [Episode 501](../../../videos/scripts/meet-umicom/501-which-line.md) · [Next](02-open-the-pair.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Compare the text at the same position in two lists.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Find the first line that differs
 
 Islam has the photographer’s list on one screen and the printer’s copy on another. She knows a word is missing. The printer is on the phone and needs the line number.
@@ -88,3 +158,5 @@ The heading occupies position 0 in each array and line 1 on the screen. `strcmp`
 In `copy` restore the word `lobby`. Compile again. Expect `Same lines`. Now change only the capital S in Side ramp to a small s in the copy. Which line will the printer need?
 
 [Previous](00-files.md) · [Next](02-open-the-pair.md) · [Course contents](index.md) · [Office conversation 501](../../../videos/scripts/meet-umicom/501-which-line.md)
+
+-->

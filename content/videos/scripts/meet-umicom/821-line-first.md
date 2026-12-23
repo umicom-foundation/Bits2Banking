@@ -37,21 +37,25 @@ MIT
              fseek(in, 0L, SEEK_SET) == 0;
 ~~~
 
-**Sammy** “The embedded newline separates two groups of text. The second group ends at the file boundary.”
+**Islam** “Is the newline written as two characters because I can see a backslash and a letter?”
+
+**Sammy** “In this C literal those two source characters describe one newline. Count it once when you trace this temporary binary stream. There’s no second newline after the final exclamation mark.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Count the bytes in each group without the separator.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, show the five buffer cells. Keep any separate lookahead byte outside those cells and mark where the string ends.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “HI! has three bytes and BYE! has four on an ASCII system.”
 
-**Sammy** “Here’s a question for the next step. Why can five bytes hold only four input bytes?”
+*Next question on @image1 · Why can five bytes hold only four input bytes?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-lines-c/01-line-first.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-lines-c/01-line-first.md) on screen.*
+
+[Work through the example](../../../start/visitor-lines-c/01-line-first.md) · [Previous episode](820-field-cases.md) · [Next episode](822-line-blank.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -116,4 +120,14 @@ Stage the office conversation “Where did the second byte go?”
 
 [Work through the example](../../../start/visitor-lines-c/01-line-first.md) · [Previous episode](820-field-cases.md) · [Next episode](822-line-blank.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The embedded newline separates two groups of text. The second group ends at the file boundary.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-lines-c/01-line-first.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Why can five bytes hold only four input bytes?”
 -->

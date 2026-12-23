@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/492-verify-export.md
 
 PURPOSE:
-Stage the office conversation “Did we save the right pictures in the right order?”
+Demonstrate the lesson with verify-exported-topics.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Which file should the saved copy match?
+
+**Episode 492** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Choose the right reference
+
+*Islam and Sammy look at `verify-exported-topics.c` on the office monitor.*
+
+**Islam** “I reopened the file and compared it with the original outline. It tells me the first two entries are out of order. That's exactly how I asked to save them.”
+
+**Sammy** “Write down the three lists involved. The outline tells you which numbers and titles are allowed. The input file tells you the requested order. The new file is the one you need to verify. Which two must agree position by position?”
+
+## 0:25–1:15 · Trace the two comparisons
+
+*Show [Trace the two comparisons](../../../assets/illustrations/c-workshop/score-series/outline-compare-08-trace.svg) on @image1. Connect the reference to the request and the request to the saved copy.*
+
+**Islam** “The request and the saved copy. I was comparing the right entries with the wrong list. No wonder I thought the order was wrong.”
+
+**Sammy** “Before writing, the content check compares the input against the outline. After writing, the sequence check compares the reopened copy against the input. The reader checks the entries as records, so different line endings can represent the same list.”
+
+**Islam** “If a file uses a different line ending, does that mean this check has missed something?”
+
+## 1:15–2:20 · Read back every entry
+
+*Show [Read back every entry](../../../assets/illustrations/c-workshop/score-series/outline-compare-08-result.svg) on @image1. Point to the checked sequence after the file has been reopened.*
+
+**Sammy** “Look at how the line reader handles the end of each row. Which fields are still available once the reader has built the structure?”
+
+**Islam** “Just the lesson number and title. We've checked the records and their order. If I wanted to check every byte of the file I'd need a different comparison.”
+
+**Sammy** “Use loop-revised.txt and another unused output name. Confirm that the content check stops the export. For the valid case open the saved copy and read the first two entries. Which one should appear first?”
+
+[Follow the written steps](../../../start/computer-to-c/photo-approvals/08-verify-export.md) · [Previous episode](491-export-captions.md) · [Next episode](493-one-decision.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Did we save the right pictures in the right order?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Did we save the right pictures in the right order?
 
 **Episode 492** · Target 2:10 · Umicom office
@@ -92,3 +135,5 @@ Load [approval-verify-export-result.png](../../../assets/illustrations/office-vi
 [Work through the example](../../../start/computer-to-c/photo-approvals/08-verify-export.md) · [Previous episode](491-export-captions.md) · [Opening series](index.md)
 
 [Next episode · How do I test a C function on its own?](493-one-decision.md)
+
+-->

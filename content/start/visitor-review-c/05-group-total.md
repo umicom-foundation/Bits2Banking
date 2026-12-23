@@ -29,11 +29,15 @@ The callback receives the control that emitted the signal. Reading it gives the 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_range/step-5.svg)
 
+**Would the original value in the setup function tell me what to print?**
+
+That value only describes the starting point. Read the current control when the signal arrives. The callback then sees the value just confirmed by the user.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `int score = gtk_spin_button_get_value_as_int(spin);` in `score_range.c`.
-3. Predict the result of this experiment. Enter 33 in the control and press Enter. Then increase once.
+3. Enter 33 in the control and press Enter. Then increase once.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -165,4 +169,8 @@ Try three, two, then three again. The totals should read eighteen, seventeen and
 
 [Previous](04-quantity-note.md) · [Next](06-reset-group.md) · [Course contents](index.md) · [Office conversation 689](../../videos/scripts/meet-umicom/689-group-total.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Enter 33 in the control and press Enter. Then increase once.
 -->

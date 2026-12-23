@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/205-loose-print.md
 
 PURPOSE:
-Stage the office conversation “Can we keep the photograph without changing the sheet?”
+Show how to keep a proposed result separate with pending-result.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Should the new score count towards the total yet?
+
+**Episode 205** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Follow the loop
+
+*Adam and Sammy look at `pending-result.c` on the office monitor.*
+
+**Adam** “Hey Sammy, I've got a hundred ready to go in. I can see it printed at the bottom. Why hasn't the total gone up by a hundred?”
+
+**Sammy** “Let's work it out together. Look at the loop that adds the scores. When it starts at zero, which score does it pick up first?”
+
+## 0:25–1:15 · Separate the two objects
+
+*Show [Separate the two objects](../../../assets/illustrations/c-workshop/score-series/grow-05-trace.svg) on @image1. Draw a line between the array and the proposed result.*
+
+**Adam** “Thirty-three. Then 72. That's a hundred and five. Add the 73 and I get a hundred and seventy-eight. That's exactly what it's showing me.”
+
+**Sammy** “Good. Now find the hundred. What's the name we've given to the place where we're keeping that record?”
+
+**Adam** “Pending. I thought as soon as we read it, it became part of the list. But I can't see pending anywhere inside the loop.”
+
+## 1:15–2:20 · Check the two outputs
+
+*Show [Check the two outputs](../../../assets/illustrations/c-workshop/score-series/grow-05-result.svg) on @image1. Change the pending score and leave the total in view.*
+
+**Sammy** “That's right. We've checked that the position and the score make sense. We've also kept them somewhere we can read them. We still haven't put them into the array we're adding up.”
+
+**Adam** “What happens if I change that hundred to zero? The total should stay the same either way. How would I know whether it actually read the zero?”
+
+**Sammy** “Look at the second line. Run the program once with a hundred and once with zero. Compare both lines. You'll see exactly which value the new input affects. Next we'll give that score a place in the calculation.”
+
+[Follow the written steps](../../../start/computer-to-c/growing/05-loose-print.md) · [Previous episode](204-accept-photo.md) · [Next episode](206-larger-proof.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we keep the photograph without changing the sheet?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we keep the photograph without changing the sheet?
 
 **Episode 205** · Target 2:19 · Umicom office
@@ -92,3 +135,5 @@ Load [album-loose-print-result.png](../../../assets/illustrations/office-video/a
 **Islam.** I’ll keep both originals. That box only lasts while your program is running.
 
 [Work through the example](../../../start/computer-to-c/growing/05-loose-print.md) · [Previous episode](204-accept-photo.md) · [Next episode](206-larger-proof.md) · [Opening series](index.md)
+
+-->

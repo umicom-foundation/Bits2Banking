@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/368-saved-starts.md
 
 PURPOSE:
-Stage the office conversation “Do I have to type the names in again?”
+Demonstrate the lesson with saved-prefix.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can we search the names saved in the last chapter?
+
+**Episode 368** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Read the file before the loop
+
+*Islam and Sammy look at `saved-prefix.c` on the office monitor.*
+
+**Islam** “We've been typing the names straight into our C programs. I've already got prompt and input saved. Can we read those names and search them instead?”
+
+**Sammy** “Open input-names.txt beside average-before.txt. Read the first row of the names file. Now find the two entries underneath it. Look at source lines six and seven before deciding which name should match in.”
+
+## 0:25–1:15 · Open input-names.txt
+
+*Show [Open input-names.txt](../../../assets/illustrations/c-workshop/score-series/fragment-16-trace.svg) on @image1. Point out the filename above the two saved entries.*
+
+**Islam** “The first row tells me which program the names belong to. Line six asks for the numbers. Line seven is where scanf reads them.”
+
+**Sammy** “read_listing gives us the actual line count. We pass that limit to load_names so it can check every saved number. Only when loading succeeds does the loop compare the first two letters of each name.”
+
+**Islam** “The file has three rows, but I can see only two records. Will the filename ever show up in the results?”
+
+## 1:15–2:20 · Look up the input statement
+
+*Show [Look up the input statement](../../../assets/illustrations/c-workshop/score-series/fragment-16-result.svg) on @image1. Trace the seven back to the scanf call.*
+
+**Sammy** “No. The reader checks the first row separately. Only the name and number pairs go into the array. What should the program print when we run it with those two letters?”
+
+**Islam** “Input and seven. The seven refers to a line in the C program even though the entry is on the third row of the names file.”
+
+**Sammy** “Change the prefix from in to pr. Expect prompt -> 6. If the program stops before printing a name, check the exit status. One means invalid records and two can mean that the source or names file could not be read.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/16-saved-starts.md) · [Previous episode](367-search-spelling.md) · [Next episode](369-three-modes.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Do I have to type the names in again?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Do I have to type the names in again?
 
 **Episode 368** · Target 2:10 · Umicom office
@@ -86,3 +129,5 @@ Load [find-saved-starts-result.png](../../../assets/illustrations/office-video/f
 **Islam.** All four names are still there.
 
 [Work through the example](../../../start/computer-to-c/partial-names/16-saved-starts.md) · [Previous episode](367-search-spelling.md) · [Next episode](369-three-modes.md) · [Opening series](index.md)
+
+-->

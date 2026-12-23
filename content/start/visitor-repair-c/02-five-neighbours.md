@@ -29,11 +29,15 @@ An early match never exercises the end of the loop. A final match must reach the
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/last_item/step-2.svg)
 
+**How can the command still find the first number if I’ve broken the loop?**
+
+The shorter loop still visits the start. Only a value that needs the omitted position exposes this mistake. Read all three results before deciding which condition needs repair.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int last = contains(a, n, 50);` in `last_item.c`.
-3. Predict the result of this experiment. Change the loop condition to i + 1 \< n. Run all three checks.
+3. Change the loop condition to i + 1 \< n. Run all three checks.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -130,4 +134,8 @@ Before the summary, add `failures += check(1, 1);` and `failures += check(0, 0);
 
 [Previous](01-five-refused.md) · [Next](03-trace-five.md) · [Course contents](index.md) · [Office conversation 798](../../videos/scripts/meet-umicom/798-five-neighbours.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Change the loop condition to i + 1 \< n. Run all three checks.
 -->

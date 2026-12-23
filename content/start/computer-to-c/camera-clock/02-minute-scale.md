@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/start/computer-to-c/camera-clock/02-minute-scale.md
 
 PURPOSE:
-Express both readings in minutes from the same starting point.
+Convert a clock reading to the number of minutes since midnight.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,74 @@ LICENCE:
 MIT
 -->
 
+# Count minutes from midnight
+
+**Why is 09:05 minute 545?**
+
+## 1. Choose one unit
+
+Set midnight to zero. At one in the morning, one complete hour has gone by. Mark the number of minutes beside it. Now move the clock forward another eight complete hours and stop at exactly nine.
+
+![Count the complete hours. 09:00      9 x 60 = 540](../../../assets/illustrations/c-workshop/score-series/minute-dial-02-trace.svg)
+
+## 2. Read `minute-index.c`
+
+Save [minute-index.c](../../../labs/native/score-series/minute-index.c) in your [practice folder](00-files.md), or type the program below and use that filename.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    int hour = 9, minute = 5;
+    int complete = hour * 60;
+    printf("Complete hours: %d minutes\n", complete);
+    printf("Since midnight: %d minutes\n", complete + minute);
+    return 0;
+}
+```
+
+Every hour contributes 60 minutes. The expression `hour * 60` converts all nine complete hours to minutes. We can now add the five minutes after nine because both quantities use the same unit.
+
+## 3. Build and check the result
+
+Choose one terminal in the folder containing `minute-index.c`. Run the compiler command first. If it reports an error, correct it before running the program. The last command shows the exit status. Expect zero for the demonstration unless the lesson specifies otherwise.
+
+**PowerShell on Windows**
+
+```powershell
+gcc -std=c17 -Wall -Wextra minute-index.c -o minute-index.exe
+.\minute-index.exe
+$LASTEXITCODE
+```
+
+**Bash on Linux**
+
+```bash
+gcc -std=c17 -Wall -Wextra minute-index.c -o minute-index
+./minute-index
+echo $?
+```
+
+**Expected result**
+
+![Compare the two counts. Since midnight: 545 minutes](../../../assets/illustrations/c-workshop/score-series/minute-dial-02-result.svg)
+
+Nine complete hours give 540 minutes. The five minutes after the hour bring the count to 545.
+
+**Try it yourself.** Work out the count for 13:55. Write the multiplication first, then the addition. Change the initial values in the program and check for 780 minutes on the first line and 835 on the second.
+
+[Practice guide](../../../simple-steps/check-a-night.md) · [File and compiler reference](../../../wiki/camera-clock.md)
+
+[Previous](01-camera-label.md) · [Episode 434](../../../videos/scripts/meet-umicom/434-minute-scale.md) · [Next](03-clock-face.md) · [Course contents](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Express both readings in minutes from the same starting point.
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Count minutes from midnight
 
 Adam gets 45 when he subtracts 958 from 1003. Watch a clock go from 09:59 to 10:00. It takes just one minute to make that change.
@@ -82,3 +150,5 @@ The function counts complete hours first. Nine of them give 540 minutes. The ext
 Change the readings to `09:59` and `10:00`. The totals should be 599 and 600. Then try `00:00` and `00:01`. Both differences should be one.
 
 [Previous](01-camera-label.md) · [Next](03-clock-face.md) · [Course contents](index.md) · [Office conversation 434](../../../videos/scripts/meet-umicom/434-minute-scale.md)
+
+-->

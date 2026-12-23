@@ -37,21 +37,25 @@ MIT
         sum += values[i];
 ~~~
 
-**Sammy** “If the debugger says there is no such variable, check which function and source line are active.”
+**Sara** “Is the second addition always exactly two debugger commands away?”
+
+**Sammy** “The stops depend on how the source lines map to the compiled instructions. Follow the displayed line until you reach the addition again. Confirm the new index before reading the element.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Step to the second addition. Inspect i and values[i] again.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the debugger prompt and the current source line together. Enter one command at a time and distinguish the next instruction from the last completed one.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “The index is 1 and the selected element is 73.”
 
-**Sammy** “Here’s a question for the next step. How do I check the value before the function returns?”
+*Next question on @image1 · How do I check the value before the function returns?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/06-queue-condition.md) on screen.*
+*Keep the current debugger session for the next command. Leave the [written exercise](../../../start/visitor-debug-c/06-queue-condition.md) on screen.*
+
+[Work through the example](../../../start/visitor-debug-c/06-queue-condition.md) · [Previous episode](809-queue-caller.md) · [Next episode](811-queue-watch.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “Can I stop on one particular visitor?”
 
 [Work through the example](../../../start/visitor-debug-c/06-queue-condition.md) · [Previous episode](809-queue-caller.md) · [Next episode](811-queue-watch.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “If the debugger says there is no such variable, check which function and source line are active.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-debug-c/06-queue-condition.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How do I check the value before the function returns?”
 -->

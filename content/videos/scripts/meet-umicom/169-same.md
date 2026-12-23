@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/169-same.md
 
 PURPOSE:
-Stage the office conversation “Why is the editor asking me to save again?”
+Show how to compare both fields before an edit with compare-result.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Do two scores of 72 mean the records match?
+
+**Episode 169** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Check one condition at a time
+
+*Sara and Sammy look at `compare-result.c` on the office monitor.*
+
+**Sara** “Sammy, I'm comparing two records and the program says they're the same. I can see a 72 in both of them, but one says position one and the other says three.”
+
+**Sammy** “Let's go back to the question we're asking. Are we trying to find everyone with a particular score, or are we checking whether this whole record is unchanged?”
+
+## 0:25–1:15 · Keep one difference per check
+
+*Show [Keep one difference per check](../../../assets/illustrations/c-workshop/score-series/edit-05-trace.svg) on @image1. Cover the score column and identify the change in position.*
+
+**Sara** “The whole record. I want to know whether the copy I've got in front of me still matches the one I selected.”
+
+**Sammy** “Right. Let's start with a copy we haven't touched. Check the positions. Now check the scores. Both comparisons agree. Look at the two ampersands between them. We need both answers to be yes.”
+
+**Sara** “I'll change the position to one and leave the score alone. The second comparison still agrees, but the first one doesn't. So I should get zero.”
+
+## 1:15–2:20 · Read one answer per comparison
+
+*Show [Read one answer per comparison](../../../assets/illustrations/c-workshop/score-series/edit-05-result.svg) on @image1. Reveal the final comparison after the draft has been reset.*
+
+**Sammy** “Let's run it. There you are. Now, before we change the score, why do you think I've copied the original into the draft again?”
+
+**Sara** “Because otherwise I'd have two differences. I wouldn't know whether changing the score on its own was enough to give me zero.”
+
+**Sammy** “Precisely. Try taking the position check out for a moment. The middle answer will change. That one line of output tells you which mistake the shorter comparison would have missed.”
+
+[Follow the written steps](../../../start/computer-to-c/editing/05-same.md) · [Previous episode](168-fit.md) · [Next episode](170-decision.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why is the editor asking me to save again?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why is the editor asking me to save again?
 
 **Episode 169** · Target 2:38 · Umicom office
@@ -98,3 +141,5 @@ Load [caption-same-result.png](../../../assets/illustrations/office-video/captio
 **Sammy.** That’s right. You can type all afternoon. At the end of it, show me what’s actually changed. That’s the bit I want to review.
 
 [Work through the example](../../../start/computer-to-c/editing/05-same.md) · [Previous episode](168-fit.md) · [Next episode](170-decision.md) · [Opening series](index.md)
+
+-->

@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/144-review-two-files.md
 
 PURPOSE:
-Stage the office conversation “Can we trust the differences between these two sheets?”
+Show how to compare two complete score files with compare-files.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can one row move and change at the same time?
+
+**Episode 144** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Draw the matches first
+
+*Sara and Sammy look at `compare-files.c` on the office monitor.*
+
+**Sara** “Sammy, you’ve got three records on the screen. The report says three moved and one changed. That sounds like four records.”
+
+**Sammy** “Let’s check the one you’re pointing at. Position one used to be right at the top. Where is it now?”
+
+## 0:25–1:15 · Follow each position
+
+*Show [Follow each position](../../../assets/illustrations/c-workshop/score-series/record-24-trace.svg) on @image1. Mark the row where both columns changed.*
+
+**Sara** “It’s on the second row. And the score’s gone up from 72 to 73. Oh, so I’ve already counted that one twice.”
+
+**Sammy** “Yes. You’ve answered two questions about it. Look at the two comparisons inside the loop. The first compares the places in the arrays. What does the second one compare?”
+
+**Sara** “The old score with the new one. The other two positions have moved as well, but their scores haven’t changed. That makes three moves and one change.”
+
+## 1:15–2:20 · Count moves independently
+
+*Show [Count moves independently](../../../assets/illustrations/c-workshop/score-series/record-24-result.svg) on @image1. Read both counts before showing the identical-file check.*
+
+**Sammy** “Exactly. Now give the program the original file twice. What do you expect, and what would you see if you gave it the file with the repeated position?”
+
+**Sara** “With the original twice, both counts should be zero. With the repeated position I don’t think I can even decide which rows to match.”
+
+**Sammy** “That’s right. We check both files first. If the comparison can’t go ahead, we say so. Two zeroes would have told you we’d checked the records and found them identical.”
+
+[Follow the written steps](../../../start/computer-to-c/records/24-reconcile.md) · [Previous episode](143-missing-and-new.md) · [Next episode](145-caption-columns.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Can we trust the differences between these two sheets?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Can we trust the differences between these two sheets?
 
 **Episode 144** · Target 2:30 · Umicom office
@@ -96,3 +139,5 @@ Load [compare-report.png](../../../assets/illustrations/office-video/compare-rep
 [Work through the example](../../../start/computer-to-c/records/24-reconcile.md) · [Previous episode](143-missing-and-new.md) · [Compare two sheets](../../../simple-steps/compare-picture-files.md) · [Opening series](index.md)
 
 [Next episode · Why did the editor swap my columns?](145-caption-columns.md)
+
+-->

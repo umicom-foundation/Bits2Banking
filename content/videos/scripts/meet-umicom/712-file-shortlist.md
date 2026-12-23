@@ -37,21 +37,25 @@ MIT
     changed(G_OBJECT(menu), NULL, label);
 ~~~
 
-**Sammy** “Open the list and move from 72 to 73. Read the selected position below the list. Switch back to 72.”
+**Islam** “What if I open the menu and close it without choosing a different item?”
+
+**Sammy** “The connection watches the selected property. Simply opening the list gives us no new position. Choose a different item so you can see the change in the label.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Select the second score and then the first. Read the index after each change.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, open the list and point to each label in order. Compare the selected text with the zero-based position below it.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The index goes to 1 and then 0. No loop in the application has to poll the menu.”
 
-**Sammy** “Here’s a question for the next step. How can I distinguish equal labels?”
+*Next question on @image1 · How can I distinguish equal labels?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/04-file-shortlist.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-pick-c/04-file-shortlist.md) on screen.*
+
+[Work through the example](../../../start/visitor-pick-c/04-file-shortlist.md) · [Previous episode](711-clear-slip.md) · [Next episode](713-reverse-slips.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “Where did the other four requests go?”
 
 [Work through the example](../../../start/visitor-pick-c/04-file-shortlist.md) · [Previous episode](711-clear-slip.md) · [Next episode](713-reverse-slips.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Open the list and move from 72 to 73. Read the selected position below the list. Switch back to 72.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-pick-c/04-file-shortlist.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. How can I distinguish equal labels?”
 -->

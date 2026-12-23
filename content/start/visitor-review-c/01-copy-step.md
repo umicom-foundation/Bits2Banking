@@ -29,11 +29,15 @@ A spin button lets you change a number with small steps. The first two arguments
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_range/step-1.svg)
 
+**Which argument makes the arrows move one unit at a time?**
+
+Read the three values in order. The first two set the lower and upper limits. The third sets the step. The initial score is supplied in a separate call.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. Close the window before recompiling. Open the program again after each change.
 2. Find `GtkWidget *spin = gtk_spin_button_new_with_range(0, 100, 1);` in `score_range.c`.
-3. Predict the result of this experiment. Point to 0, 100 and 1 in the construction line. Predict the value one step above 72.
+3. Point to 0, 100 and 1 in the construction line. Predict the value one step above 72.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -161,4 +165,8 @@ Click **Keep one**. Close the window while two is selected and open it again. Yo
 
 [Previous](00-practice.md) · [Next](02-copy-delta.md) · [Course contents](index.md) · [Office conversation 685](../../videos/scripts/meet-umicom/685-copy-step.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Point to 0, 100 and 1 in the construction line. Predict the value one step above 72.
 -->

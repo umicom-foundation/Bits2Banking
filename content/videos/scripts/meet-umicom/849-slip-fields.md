@@ -37,21 +37,25 @@ MIT
     if (!in) return 1;
 ~~~
 
-**Sammy** “The stored characters are converted back to the integer 72.”
+**Adam** “Does the read continue from the position reached by the writer?”
+
+**Sammy** “The writer has been closed. A new read stream starts at the beginning of this file. Both calls use the same path, but each successful open creates its own stream.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Follow the file name used by each call to fopen.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, keep the saved text beside the conversion result. Mark which characters the read consumed and leave any unread characters visible.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “Both calls use the same path. The second stream starts before the first digit.”
 
-**Sammy** “Here’s a question for the next step. What does the field width limit?”
+*Next question on @image1 · What does the field width limit?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-slip-c/05-slip-fields.md) on screen.*
+*Keep any file you created. Begin a fresh run in an empty folder unless you are checking an existing file. Leave the [written exercise](../../../start/visitor-slip-c/05-slip-fields.md) on screen.*
+
+[Work through the example](../../../start/visitor-slip-c/05-slip-fields.md) · [Previous episode](848-slip-exact.md) · [Next episode](850-slip-digits.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “Why is there a gap in the middle of my label?�
 
 [Work through the example](../../../start/visitor-slip-c/05-slip-fields.md) · [Previous episode](848-slip-exact.md) · [Next episode](850-slip-digits.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The stored characters are converted back to the integer 72.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-slip-c/05-slip-fields.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. What does the field width limit?”
 -->

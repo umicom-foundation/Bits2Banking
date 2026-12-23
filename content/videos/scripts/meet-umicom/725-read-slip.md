@@ -37,21 +37,25 @@ MIT
     if (!in) return 1;
 ~~~
 
-**Sammy** “A temporary stream lets us write known values and read them back in one run. The pointer is null if creation fails.”
+**Islam** “Why doesn’t the program wait for me to type the scores?”
+
+**Sammy** “Look at the first argument of the input call. It reads from a temporary stream. This program supplies the text itself before going back to read it.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Find the first return. Trace which operations would be skipped if the stream could not open.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, mark the unread part of the stream. Display the conversion result separately from the value assigned, and count only successful assignments.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The program exits before writing or reading.”
 
-**Sammy** “Here’s a question for the next step. Where does each number end?”
+*Next question on @image1 · Where does each number end?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/01-read-slip.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-register-c/01-read-slip.md) on screen.*
+
+[Work through the example](../../../start/visitor-register-c/01-read-slip.md) · [Previous episode](724-ask-reference.md) · [Next episode](726-three-lines.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “How do I read yesterday’s requests?”
 
 [Work through the example](../../../start/visitor-register-c/01-read-slip.md) · [Previous episode](724-ask-reference.md) · [Next episode](726-three-lines.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A temporary stream lets us write known values and read them back in one run. The pointer is null if creation fails.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-register-c/01-read-slip.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Where does each number end?”
 -->

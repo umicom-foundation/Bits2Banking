@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/549-open-powershell.md
 
 PURPOSE:
-Stage the office conversation “Which PowerShell do I open?”
+Demonstrate Open PowerShell and read the prompt with the same commands and screen details as the written steps.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,51 @@ LICENCE:
 MIT
 -->
 
+# Which PowerShell do I open?
+
+**Episode 549** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Windows Search
+
+**Islam** “Sammy, I’ve typed PowerShell in the search box. They both say PowerShell. Have I installed it twice?”
+
+**Sammy** “Have a look at the first word on each line. One says Windows PowerShell. The other just says PowerShell. Windows can have both. I’ll show you how to tell which one you’ve opened.”
+
+## 0:25–1:15 · Find PowerShell
+
+*Show [The two PowerShell entries](../../../assets/screenshots/windows-search-powershell-choices-update38.jpeg) on @image1. Point to the two names in Windows Search. Open PowerShell and wait for the prompt.*
+
+**Islam** “I’ve clicked PowerShell. Mine says PS, then a folder and a little arrow. Am I supposed to type that as well?”
+
+**Sammy** “No, that’s the prompt. When you see it, you can start typing. Let me put the command on the screen. Start with the dollar sign. Type PSVersionTable, a full stop and PSVersion. Press Enter once.”
+
+~~~powershell
+$PSVersionTable.PSVersion
+~~~
+
+## 1:15–2:20 · Read across the row
+
+*Show [The version table](../../../assets/screenshots/windows-powershell-version.png) on @image1. Read Major, Minor and Patch across one row. Switch to the live terminal for the last command.*
+
+**Islam** “I’ve got seven, seven and one. Is that the same thing as version seven?”
+
+**Sammy** “Yes. The first number tells us we’re using PowerShell seven. The next two tell us which release. If yours starts with five, go back to Start and look for the other entry. The written lesson shows how to install seven if it’s missing.”
+
+**Islam** “The folder on my screen is different. Will that change the answer?”
+
+**Sammy** “Try it. Type Get-Location and press Enter. That tells us where we’re working. Now press the up arrow twice to bring back the version command. Press Enter again. Same version. We’ll use that folder information when we look for your C file.”
+
+[Work through the example](../../../start/first-workspace/01-open-powershell.md) · [Previous episode](548-locate-gap.md) · [Next episode](550-find-gcc.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which PowerShell do I open?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which PowerShell do I open?
 
 **Episode 549** · Target 2:11 · Umicom office
@@ -72,3 +117,5 @@ MIT
 **Sammy.** Please do. Otherwise the first thing everybody sees is the one bit you’ve just spent five minutes trying to find.
 
 [Work through the example](../../../start/first-workspace/01-open-powershell.md) · [Previous episode](548-locate-gap.md) · [Next episode](550-find-gcc.md) · [Opening series](index.md)
+
+-->

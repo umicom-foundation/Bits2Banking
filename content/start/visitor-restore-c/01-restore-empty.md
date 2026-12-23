@@ -29,11 +29,15 @@ The receiving array starts with three zeroes. A failed load must leave all three
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_lines/step-1.svg)
 
+**Why begin with three zeros if the next step reads three scores?**
+
+Those zeros make the original state visible. Check whether a failed read leaves all three untouched. A partially changed result would tell us that a write reached the destination too soon.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `int a[3] = {0};` in `check_lines.c`.
-3. Predict the result of this experiment. Omit the last score and its newline from the input string.
+3. Omit the last score and its newline from the input string.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -114,4 +118,8 @@ Find `sizeof blank - 1`. The C string has a terminating zero that must stay out 
 
 [Previous](00-practice.md) · [Next](02-restore-heading.md) · [Course contents](index.md) · [Office conversation 861](../../videos/scripts/meet-umicom/861-restore-empty.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Omit the last score and its newline from the input string.
 -->

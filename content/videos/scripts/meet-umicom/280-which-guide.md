@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/280-which-guide.md
 
 PURPOSE:
-Stage the office conversation “How did my lift turn into a mixing desk?”
+Show how to keep the source name with the statement with source-label.c.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Is the right text enough if I opened a different file?
+
+**Episode 280** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image4 Adam
+
+## 0:00–0:25 · Check the label first
+
+*Adam and Sammy look at `source-label.c` on the office monitor.*
+
+**Adam** “Sammy, suppose I've got two C files open. Can I end up in the wrong one even if the statement I'm looking for is exactly right?”
+
+**Sammy** “Let's keep the text on the screen and change just one thing. Above the division I've written average dot c. That's the name we saved with the statement. Read the name I'm passing in first.”
+
+## 0:25–1:15 · Check both fields
+
+*Show [Check both fields](../../../assets/illustrations/c-workshop/score-series/mark-08-trace.svg) on @image1. Keep the listing fixed while changing only the source label.*
+
+**Adam** “Count dot c. Are we opening that file to see whether it also contains a division?”
+
+**Sammy** “No. These names are labels in this example. We've already got the listing in memory. Before searching through it we compare the name supplied by the caller with the one in our bookmark.”
+
+**Adam** “So even with the right text sitting there in front of us, the first answer should be no. Can we try it with the original name?”
+
+## 1:15–2:20 · Use the correct source
+
+*Show [Use the correct source](../../../assets/illustrations/c-workshop/score-series/mark-08-result.svg) on @image1. Point to the first result and explain why it has no line number.*
+
+**Sammy** “Yes. Watch the two results. The zero on the first row means the labels didn't agree. On the second row, which two things can you now check against the editor?”
+
+**Adam** “The name of the program and the line number. It's average dot c, line eleven. Could two different folders both have a file with that name?”
+
+**Sammy** “They could. Our exercise assumes the label identifies one source. In an editor with two such files you'd need more information to tell them apart, such as the folder each came from.”
+
+[Follow the written steps](../../../start/computer-to-c/bookmarks/08-which-guide.md) · [Previous episode](279-missing-print.md) · [Next episode](281-whole-number.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “How did my lift turn into a mixing desk?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # How did my lift turn into a mixing desk?
 
 **Episode 280** · Target 2:10 · Umicom office
@@ -92,3 +135,5 @@ Load [bookmark-which-guide-result.png](../../../assets/illustrations/office-vide
 **Sammy.** All right. Let me finish the guide first.
 
 [Work through the example](../../../start/computer-to-c/bookmarks/08-which-guide.md) · [Previous episode](279-missing-print.md) · [Next episode](281-whole-number.md) · [Opening series](index.md)
+
+-->

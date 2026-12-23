@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “Write the two arrays one above the other. Compare the first column, then the second. Stop at the first difference.”
+**Islam** “What has to be true before that final message appears?”
+
+**Sammy** “We didn’t find a differing pair while both rows had elements. We also failed to find a difference in length. Together those two facts cover every position.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use the original a for both arguments and pass m both times.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, line up the arrays by position. Mark the end of each row and stop at the first mismatch or exhausted input.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “The program prints Equal.”
 
-**Sammy** “Here’s a question for the next step. Can the difference be at the last element?”
+*Next question on @image1 · Can the difference be at the last element?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/07-account-for-all.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-compare-c/07-account-for-all.md) on screen.*
+
+[Work through the example](../../../start/visitor-compare-c/07-account-for-all.md) · [Previous episode](738-only-after.md) · [Next episode](740-request-report.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “How do six slips make four requests?”
 
 [Work through the example](../../../start/visitor-compare-c/07-account-for-all.md) · [Previous episode](738-only-after.md) · [Next episode](740-request-report.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Write the two arrays one above the other. Compare the first column, then the second. Stop at the first difference.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-compare-c/07-account-for-all.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Can the difference be at the last element?”
 -->

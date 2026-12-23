@@ -37,13 +37,15 @@ MIT
     return 0;
 ~~~
 
-**Sammy** “The exclamation mark is the only one counted here.”
+**Adam** “Does an empty string have a first element?”
+
+**Sammy** “The array still contains the terminating zero. The first comparison sees it immediately. No branch runs, and the final print uses the initial value of the counter.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use an empty string as the input.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, follow each character to its case label. Write the running count beside the switch and point to the instruction reached after each break.*
 
 ## 1:40–2:10 · Check the answer
 
@@ -51,7 +53,9 @@ MIT
 
 **Sammy** “Check that both punctuation cases lead to a single increment.”
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/08-visitor-menu.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-menu-c/08-visitor-menu.md) on screen.*
+
+[Work through the example](../../../start/visitor-menu-c/08-visitor-menu.md) · [Previous episode](595-check-commands.md) · [Next episode](597-part-name.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,12 @@ Stage the office conversation “Can I correct the file while the desk is still 
 
 [Next episode · I can see Ali on the list. Why can’t the computer find it?](597-part-name.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The exclamation mark is the only one counted here.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-menu-c/08-visitor-menu.md) on screen.*
 -->

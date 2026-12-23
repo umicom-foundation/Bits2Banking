@@ -29,11 +29,15 @@ The format requires two digits and a newline. A successful fgets also appends a 
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/check_lines/step-3.svg)
 
+**Which of those four bytes actually come from the stream?**
+
+The two digits and the newline are input. The reader adds a zero to terminate the string. Point to the third position to check whether the newline arrived.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `char line[4];` in `check_lines.c`.
-3. Predict the result of this experiment. Sketch a four-cell buffer for the first original line.
+3. Sketch a four-cell buffer for the first original line.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -112,4 +116,8 @@ On paper add `3` and a line feed. Which check comes next? It is the check for `E
 
 [Previous](02-restore-heading.md) · [Next](04-restore-twice.md) · [Course contents](index.md) · [Office conversation 863](../../videos/scripts/meet-umicom/863-restore-cut.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Sketch a four-cell buffer for the first original line.
 -->

@@ -37,21 +37,25 @@ MIT
 }
 ~~~
 
-**Sammy** “A blank display for the original input can mean the destination was still positioned at its end.”
+**Sara** “Would copying nothing count as a successful copy?”
+
+**Sammy** “It can. An empty source has no bytes to transfer. The read stops immediately. If the stream’s error indicator is clear, reaching the end is a normal result.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Use an empty string. Decide whether the copy function should report success.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, use separate source and destination columns. Mark the position of each stream before and after each copy.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “A clean empty input succeeds and copies zero bytes.”
 
-**Sammy** “Here’s a question for the next step. Which stream do we display?”
+*Next question on @image1 · Which stream do we display?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/06-copy-order.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-write-c/06-copy-order.md) on screen.*
+
+[Work through the example](../../../start/visitor-write-c/06-copy-order.md) · [Previous episode](761-open-written.md) · [Next episode](763-copy-of-draft.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -118,4 +122,14 @@ Stage the office conversation “How can I find the order and still fail the che
 
 [Work through the example](../../../start/visitor-write-c/06-copy-order.md) · [Previous episode](761-open-written.md) · [Next episode](763-copy-of-draft.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “A blank display for the original input can mean the destination was still positioned at its end.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-write-c/06-copy-order.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Which stream do we display?”
 -->

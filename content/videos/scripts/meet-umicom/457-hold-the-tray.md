@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/457-hold-the-tray.md
 
 PURPOSE:
-Stage the office conversation “If the second line is wrong, what happens to the first?”
+Demonstrate the lesson with validate-times.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Where do the good rows go when a later row fails?
+
+**Episode 457** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image3 Islam
+
+## 0:00–0:25 · Inspect the proposed rows
+
+*Islam and Sammy look at `validate-times.c` on the office monitor.*
+
+**Islam** “The first reading is correct and the second one has an invalid offset. If I stop on line two, can the first reading still appear in the report?”
+
+**Sammy** “Open utc-input.txt and utc-invalid.txt side by side. Find the second offset in each. Read its minute field. Which file would you accept if the whole list has to be valid before you display a single result?”
+
+## 0:25–1:15 · Compare row two
+
+*Show [Compare row two](../../../assets/illustrations/c-workshop/score-series/time-file-05-trace.svg) on @image1. Underline the last two characters of each line.*
+
+**Islam** “The file ending in sixty has to be refused. I can see why we'd want to check everything first. Otherwise a short report might look like the complete one.”
+
+**Sammy** “The loader builds a temporary list with room for three readings. Each complete line must pass the offset check. Only after reaching the end and closing the input successfully does it assign the new list to the caller.”
+
+**Islam** “If a reading is already in the temporary list, why doesn't that change the number we print at the end?”
+
+## 1:15–2:20 · Check the accepted list
+
+*Show [Check the accepted list](../../../assets/illustrations/c-workshop/score-series/time-file-05-result.svg) on @image1. Describe the count as the number of accepted rows.*
+
+**Sammy** “Find the assignment through the output pointer. Follow the return after an invalid row. Does that path reach the assignment?”
+
+**Islam** “No. It returns with the error. The list in the main program was empty to begin with, so the number of stored readings is still zero.”
+
+**Sammy** “Run the command with utc-invalid.txt. Expect status one and zero stored readings. Check the original file again. If a valid file also fails, look for a blank fourth row or an extra space around a time.”
+
+[Follow the written steps](../../../start/computer-to-c/print-report/05-hold-the-tray.md) · [Previous episode](456-read-the-slip.md) · [Next episode](458-save-the-tray.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “If the second line is wrong, what happens to the first?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # If the second line is wrong, what happens to the first?
 
 **Episode 457** · Target 2:12 · Umicom office
@@ -92,3 +135,5 @@ Load [report-hold-the-tray-result.png](../../../assets/illustrations/office-vide
 **Islam.** In the meantime I’ve still got a complete set to work with.
 
 [Work through the example](../../../start/computer-to-c/print-report/05-hold-the-tray.md) · [Previous episode](456-read-the-slip.md) · [Next episode](458-save-the-tray.md) · [Opening series](index.md)
+
+-->

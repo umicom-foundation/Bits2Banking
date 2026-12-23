@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/391-two-readers.md
 
 PURPOSE:
-Stage the office conversation “Why did my choice open your picture?”
+Demonstrate the lesson with repeat-query.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Can I replay my keyboard searches from a file?
+
+**Episode 391** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Identify the input stream
+
+*Sara and Sammy look at `repeat-query.c` on the office monitor.*
+
+**Sara** “I've written the requests I want to try in a text file. Will I need another copy of the loop to read them from there?”
+
+**Sammy** “Open search-terms.txt. Read each line as if you were typing it and pressing Enter. Now look at the parameter named in in report_matches. Which part of the program chooses where the lines come from?”
+
+## 0:25–1:15 · Read search-terms.txt
+
+*Show [Read search-terms.txt](../../../assets/illustrations/c-workshop/score-series/fragment-39-trace.svg) on @image1. Show each request on a separate line.*
+
+**Sara** “The main program chooses the stream. I thought the function that did the searching would have to know the filename as well.”
+
+**Sammy** “The main program uses stdin when there's no filename. With a filename it opens that file and passes the resulting stream to the same function. The caller closes the file it opened and checks for an output error.”
+
+**Sara** “If the function reads all the way to the end, shouldn't it also close the file before it returns?”
+
+## 1:15–2:20 · Compare the four replies
+
+*Show [Compare the four replies](../../../assets/illustrations/c-workshop/score-series/fragment-39-result.svg) on @image1. Match the final message with the space inside the last request.*
+
+**Sammy** “Think about the run that uses the keyboard. In that case the same function is borrowing the standard input stream. Which part knows whether it actually opened a file?”
+
+**Sara** “The caller. It can close its own file after the search and leave the keyboard stream alone for other input.”
+
+**Sammy** “Run the executable without the filename. Enter the same four lines and finish with Ctrl+Z then Enter on Windows, or Ctrl+D on an empty line in a Linux terminal. Compare the replies, ignoring the characters echoed by the terminal.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/39-two-readers.md) · [Previous episode](390-verify-highlights.md) · [Next episode](392-search-the-guide.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Why did my choice open your picture?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Why did my choice open your picture?
 
 **Episode 391** · Target 2:08 · Umicom office
@@ -92,3 +135,5 @@ Load [find-two-readers-result.png](../../../assets/illustrations/office-video/fi
 **Sammy.** Let’s try it. Watch the number beside Islam’s name.
 
 [Work through the example](../../../start/computer-to-c/partial-names/39-two-readers.md) · [Previous episode](390-verify-highlights.md) · [Next episode](392-search-the-guide.md) · [Opening series](index.md)
+
+-->

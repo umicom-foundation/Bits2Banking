@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/433-camera-label.md
 
 PURPOSE:
-Stage the office conversation “Which photograph did you take first?”
+Demonstrate the lesson with show-reading.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Why did the clock print 9:5 instead of 09:05?
+
+**Episode 433** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Read the two fields
+
+*Sara and Sammy look at `show-reading.c` on the office monitor.*
+
+**Sara** “Sammy, I gave the program nine for the hour and five for the minutes. The values look right, but the result doesn't look like a clock.”
+
+**Sammy** “Write the time five minutes past nine in the morning. Draw a box around the hour and another around the minutes. In the 24-hour form 09:05, how many places do we allow for each field?”
+
+## 0:25–1:15 · Read the digits in pairs
+
+*Show [Read the digits in pairs](../../../assets/illustrations/c-workshop/score-series/minute-dial-01-trace.svg) on @image1. Point to the two positions on each side of the colon.*
+
+**Sara** “Two places for each one. The hour already made sense to me as nine. It's the missing zero before the five that made me stop.”
+
+**Sammy** “The first call to printf prints each integer using the digits it needs. In the second call, percent zero two d asks for at least two positions and uses a zero to fill a spare position. The colon is plain text between the fields.”
+
+**Sara** “Has that second print statement changed what's in the two variables?”
+
+## 1:15–2:20 · Read the same values twice
+
+*Show [Read the same values twice](../../../assets/illustrations/c-workshop/score-series/minute-dial-01-result.svg) on @image1. Keep both lines on screen and compare the minutes.*
+
+**Sammy** “Let's check. Add another copy of the first print statement after the second. If we had changed the integers, what would that last line look like?”
+
+**Sara** “I get the short version again. The zeros belong to the way we display the time. The values in memory are still nine and five.”
+
+**Sammy** “Change the time to 13:55. Save the program and compile it again. Predict which call will print a leading zero this time. Check both lines before changing the time back.”
+
+[Follow the written steps](../../../start/computer-to-c/camera-clock/01-camera-label.md) · [Previous episode](432-entrance-proof.md) · [Next episode](434-minute-scale.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “Which photograph did you take first?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # Which photograph did you take first?
 
 **Episode 433** · Target 2:13 · Umicom office
@@ -90,3 +133,5 @@ Load [clock-camera-label-result.png](../../../assets/illustrations/office-video/
 **Islam.** Fair point. I did stop for a coffee.
 
 [Work through the example](../../../start/computer-to-c/camera-clock/01-camera-label.md) · [Previous episode](432-entrance-proof.md) · [Next episode](434-minute-scale.md) · [Opening series](index.md)
+
+-->

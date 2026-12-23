@@ -37,21 +37,25 @@ MIT
     g_object_set_data_full(G_OBJECT(win), "view", state, g_free);
 ~~~
 
-**Sammy** “The display cycles through 73 and 33 and returns to 72.”
+**Adam** “I can’t see a separate assignment of zero. Where does it happen?”
+
+**Sammy** “Look at the zero on the end of the allocation function’s name. The allocated bytes start at zero. The integer index therefore begins at zero, and we assign the label pointer separately.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Find the initial label that corresponds to index zero.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, record the index beside the visible label. Advance one click at a time and pause on the last index before the wrap to zero.*
 
 ## 1:40–2:10 · Check the answer
 
 **Adam** “The first visible score is 72.”
 
-**Sammy** “Here’s a question for the next step. Who releases the structure?”
+*Next question on @image1 · Who releases the structure?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/02-page-heading.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-controls-c/02-page-heading.md) on screen.*
+
+[Work through the example](../../../start/visitor-controls-c/02-page-heading.md) · [Previous episode](661-button-pair.md) · [Next episode](663-page-labels.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -120,4 +124,14 @@ Stage the office conversation “When should the Next button stop working?”
 
 [Work through the example](../../../start/visitor-controls-c/02-page-heading.md) · [Previous episode](661-button-pair.md) · [Next episode](663-page-labels.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “The display cycles through 73 and 33 and returns to 72.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-controls-c/02-page-heading.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Who releases the structure?”
 -->

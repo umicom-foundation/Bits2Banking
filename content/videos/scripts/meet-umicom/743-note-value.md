@@ -37,21 +37,25 @@ MIT
     a = b;
 ~~~
 
-**Sammy** “Check for an ampersand in the call and a dereference in the assignment.”
+**Sara** “What would happen if I just wrote one assignment after the other?”
+
+**Sammy** “After the first assignment the two parameters hold the same number. Save the original first value before that happens so you still have it for the second assignment.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Trace a = b and then b = tmp. Compare your numbers with the first line.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, draw the caller’s variables separately from the parameters. Use arrows for pointers and record the saved integer before each exchange.*
 
 ## 1:40–2:10 · Check the answer
 
 **Sara** “Inside the function a is 2 and b is 1.”
 
-**Sammy** “Here’s a question for the next step. Where did the exchange go?”
+*Next question on @image1 · Where did the exchange go?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/03-note-value.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-recheck-c/03-note-value.md) on screen.*
+
+[Work through the example](../../../start/visitor-recheck-c/03-note-value.md) · [Previous episode](742-note-now.md) · [Next episode](744-note-position.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -122,4 +126,14 @@ Stage the office conversation “Can a pointer remember yesterday’s order?”
 
 [Work through the example](../../../start/visitor-recheck-c/03-note-value.md) · [Previous episode](742-note-now.md) · [Next episode](744-note-position.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Check for an ampersand in the call and a dereference in the assignment.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-recheck-c/03-note-value.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Where did the exchange go?”
 -->

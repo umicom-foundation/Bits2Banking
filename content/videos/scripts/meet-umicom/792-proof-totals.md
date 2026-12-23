@@ -37,21 +37,25 @@ static size_t frequency(const int a[], size_t n, int value)
 {
 ~~~
 
-**Sammy** “Put a tick beside each adjacent pair that is in order. Then match every occurrence in the original sequence with one in the result.”
+**Islam** “Why can’t I just check whether each number is present?”
+
+**Sammy** “Presence answers yes even if a number appears too often. Count its occurrences in both arrays. Compare those counts to detect a missing or duplicated copy.”
 
 ## 1:00–1:40 · Work through the example
 
 **Sammy** “Using the duplicate output, count the ones on each side.”
 
-*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+*On @image1, place the input above the proposed result. Mark neighbouring pairs for the order check and occurrences for the count check.*
 
 ## 1:40–2:10 · Check the answer
 
 **Islam** “There is one in the input and two in the output.”
 
-**Sammy** “Here’s a question for the next step. Could an extra value go unnoticed?”
+*Next question on @image1 · Could an extra value go unnoticed?*
 
-*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/04-proof-totals.md) on screen.*
+*Leave the [written exercise](../../../start/visitor-verify-c/04-proof-totals.md) on screen.*
+
+[Work through the example](../../../start/visitor-verify-c/04-proof-totals.md) · [Previous episode](791-proof-spelling.md) · [Next episode](793-proof-extra.md) · [Opening series](index.md)
 
 <!-- The original description is retained with the earlier lesson below.
 
@@ -124,4 +128,14 @@ Stage the office conversation “How can six badges be the wrong answer?”
 
 [Work through the example](../../../start/visitor-verify-c/04-proof-totals.md) · [Previous episode](791-proof-spelling.md) · [Next episode](793-proof-extra.md) · [Opening series](index.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+**Sammy** “Put a tick beside each adjacent pair that is in order. Then match every occurrence in the original sequence with one in the result.”
+
+*On @image1 show the steps in the editor, debugger or terminal. For a paper trace, annotate the values in order. Pause before revealing the answer. Show the actual result of the demonstration separately from the original screen.*
+
+*Restore the original program for the next demonstration. Leave the [written exercise](../../../start/visitor-verify-c/04-proof-totals.md) on screen.*
+
+**Sammy** “Here’s a question for the next step. Could an extra value go unnoticed?”
 -->

@@ -29,11 +29,15 @@ The subscript selects a row and the dot selects its member.
 
 ![Code excerpt with the line for this step highlighted](../../assets/illustrations/c-workshop/score_rows/step-6.svg)
 
+**Why doesn’t the number change as well?**
+
+Read left to right. The subscript chooses the second record. The name after the dot narrows the assignment to its value member. Compare that with assigning an entire structure.
+
 ## Try it
 
 1. Use the unchanged [complete program](00-practice.md) as your starting point. If you edit the program, save it and repeat the compile command before running it again.
 2. Find `a[1].value = 72;` in `score_rows.c`.
-3. Predict the result of this experiment. Identify the field left alone in that row.
+3. Identify the field left alone in that row.
 4. Compare your prediction with the relevant value or message.
 
 ## Check your reasoning
@@ -131,4 +135,8 @@ Try `Alexandra`, `alex` and `Alex ` with a trailing space. Expect 1, 0 and 0 mat
 
 [Previous](05-two-requests.md) · [Next](07-ticket-edit.md) · [Course contents](index.md) · [Office conversation 578](../../videos/scripts/meet-umicom/578-matching-names.md)
 
+-->
+
+<!-- Keep the previous wording here for comparison. The visible explanation follows the exact expression in the accompanying C listing.
+3. Predict the result of this experiment. Identify the field left alone in that row.
 -->

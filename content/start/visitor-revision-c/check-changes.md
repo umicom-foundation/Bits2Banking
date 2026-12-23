@@ -38,6 +38,10 @@ If you read the same scores in reverse order, will the mean change? No. A matchi
 
 A file that ends after two scores can be readable and still be incomplete. The reader checks the count as well as the stream. It accepts spaces and newlines between values. To enforce a specific layout, read complete lines and validate each one.
 
+## Build the two programs together
+
+The array example and the reader use the same three scores. [Start with the header](09-mean-header.md) to see how they can also use the same calculation. If you already work with several source files, continue to command-line arguments.
+
 [Next · Read command-line arguments](../visitor-snapshot-c/index.md) · [Return to Learning C](../../lessons/learning-c/index.md)
 
 [Previous](08-revise-repeat.md) · [Contents](index.md)

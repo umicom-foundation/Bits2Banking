@@ -3,7 +3,7 @@ Umicom Bits2Banking
 File: content/videos/scripts/meet-umicom/388-unfinished-line.md
 
 PURPOSE:
-Stage the office conversation “What if I paste too much into the search box?”
+Demonstrate the lesson with read-fragment.c and two annotated screens.
 
 AUTHOR AND ORGANISATION:
 Sammy Hegab
@@ -13,6 +13,49 @@ LICENCE:
 MIT
 -->
 
+# Will the rest of a long word become another search?
+
+**Episode 388** · Target 2:20 with the demonstration · Umicom office
+
+**Image references** @image1 screen · @image2 Sammy · @image5 Sara
+
+## 0:00–0:25 · Reserve space for the ending zero
+
+*Sara and Sammy look at `read-fragment.c` on the office monitor.*
+
+**Sara** “I'm using a very small input array and I typed average. If only four letters fit, what happens to the last three?”
+
+**Sammy** “Draw five boxes. Leave the last one for the terminating zero. Try to fit average into the four remaining places. On a new line write put. That's the next request we want to read.”
+
+## 0:25–1:15 · Fit four letters and a terminator
+
+*Show [Fit four letters and a terminator](../../../assets/illustrations/c-workshop/score-series/fragment-36-trace.svg) on @image1. Cover the last three letters and mark the end of the line.*
+
+**Sara** “I could fit a, v, e and r. That leaves a, g and e. I don't remember pressing Enter between the r and the next a.”
+
+**Sammy** “The bounded reader keeps reading to the end of a rejected line. It reports LINE_BAD for the overlong input. The loop then starts again with the next complete line. We only display the buffer after a successful read.”
+
+**Sara** “So if we stopped reading as soon as the array filled up, could the next call start in the middle of the same word?”
+
+## 1:15–2:20 · Discard one invalid request
+
+*Show [Discard one invalid request](../../../assets/illustrations/c-workshop/score-series/fragment-36-result.svg) on @image1. Point out that age never appears as a separate request.*
+
+**Sammy** “Yes. Look at the loop in the reader. Once it knows the line is bad it can stop storing characters, but when should it stop reading them?”
+
+**Sara** “At the end of that line. Then the next call starts with the p in put, exactly where I started typing the next request.”
+
+**Sammy** “Replace average with aver and repeat the two-line demonstration. This time both entries should fit. If you see age as a separate entry in the first run, check where the reader stops consuming input.”
+
+[Follow the written steps](../../../start/computer-to-c/partial-names/36-unfinished-line.md) · [Previous episode](387-number-or-row.md) · [Next episode](389-count-the-replies.md) · [Opening series](index.md)
+
+<!-- The original description is retained with the earlier lesson below.
+
+Stage the office conversation “What if I paste too much into the search box?”
+
+
+-->
+<!-- The worked program above connects this step to the chapter exercise. The previous edition is retained here for review.
 # What if I paste too much into the search box?
 
 **Episode 388** · Target 2:11 · Umicom office
@@ -88,3 +131,5 @@ Load [find-unfinished-line-result.png](../../../assets/illustrations/office-vide
 **Sammy.** We read right up to the end of your line, even after we knew it wouldn’t fit. Otherwise the next time round you’d be wondering who typed those letters.
 
 [Work through the example](../../../start/computer-to-c/partial-names/36-unfinished-line.md) · [Previous episode](387-number-or-row.md) · [Next episode](389-count-the-replies.md) · [Opening series](index.md)
+
+-->
