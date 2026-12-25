@@ -133,3 +133,5 @@ class InvalidSizeWebTest {
 ```
 
 [Previous script](../008/script.md) · [Lesson index](../index.md) · [Spring Framework course](../../../../../lessons/04-web/learning-spring-framework/index.md)
+
+[Next script · Find a missing request parameter](../010/script.md)

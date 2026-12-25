@@ -136,3 +136,5 @@ public class Lesson160 {
 ```
 
 [Previous script](../159/script.md) · [Lesson index](../index.md) · [Compare the five programs](../../../learning-c/practical/index.md) · [Java course](../../../../../lessons/03-native-code/learning-java/index.md)
+
+[Next script · Count overlapping pairs](../161/script.md)

@@ -53,3 +53,24 @@ In each lesson the terminal command displays the CSV. The calculations underneat
 | D | Exported payment of 7000 pence absent from the forecast. | Source record and originating reference. |
 
 Write a short handover after lesson 26. Include the agreed scope, the two net figures, the reference that matched and each unresolved item. Keep observations separate from possible explanations.
+
+## Cash balances and timing
+
+Calculate closing cash and show why a payment can leave a shortfall earlier in the day.
+
+1. [027 · Rebuild the projected closing balance](027/lesson.md) · [Video script](027/script.md)
+2. [028 · Check the lowest balance within the period](028/lesson.md) · [Video script](028/script.md)
+
+[All practical courses](../../../../lessons/practical-courses/index.md)
+
+## Carry the closing balance into the next day
+
+[Lesson 029](029/lesson.md) · [Recording script](029/script.md) · [daily.csv](029/daily.csv)
+
+## Compare a cash forecast with recorded movements
+
+[Lesson 030](030/lesson.md) · [Recording script](030/script.md) · [timing.csv](030/timing.csv)
+
+## Separate daily movement from a carried difference
+
+[Lesson 031](031/lesson.md) · [Recording script](031/script.md) · [variance.csv](031/variance.csv)

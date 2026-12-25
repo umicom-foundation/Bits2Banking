@@ -43,3 +43,24 @@ For every row multiply the first answer by seven and add the days left. The resu
 | [012 · Find the days left over](012/lesson.md) | [Script 012](012/script.md) | [remaining.uc](012/remaining.uc) |
 | [013 · Distinguish zero from an invalid input](013/lesson.md) | [Script 013](013/script.md) | [checked-weeks.uc](013/checked-weeks.uc) |
 | [014 · Count weeks needed to cover every day](014/lesson.md) | [Script 014](014/script.md) | [weeks-needed.uc](014/weeks-needed.uc) |
+
+## Preview C functions
+
+Pass one input to a C function, then compare the remainders returned for two different inputs.
+
+1. [015 · Preview an ordinary C function](015/lesson.md) · [Video script](015/script.md)
+2. [016 · Compare two calls to the same function](016/lesson.md) · [Video script](016/script.md)
+
+[All practical courses](../../../../lessons/practical-courses/index.md)
+
+## Compile once and supply two inputs
+
+[Lesson 017](017/lesson.md) · [Recording script](017/script.md) · [weeks.c](017/weeks.c)
+
+## Check several arguments in one Umicom C run
+
+[Lesson 018](018/lesson.md) · [Recording script](018/script.md) · [minutes.c](018/minutes.c)
+
+## Compare a profile with input coverage
+
+[Lesson 019](019/lesson.md) · [Recording script](019/script.md) · [Use minutes.c from lesson 018](018/minutes.c)

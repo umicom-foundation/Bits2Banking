@@ -508,3 +508,24 @@ Use the editor mock-up for @image1. Keep the result covered while the question i
 [Return to the C++ course](../../../../lessons/03-native-code/learning-cpp/index.md) · [C demonstrations](../../learning-c/outline/index.md)
 
 [D](../../learning-d/practical/index.md) · [C++](index.md) · [Java](../../learning-java/practical/index.md) · [Python](../../learning-python/practical/index.md)
+
+## Phrase matches and substrings
+
+Save word positions and use a substring length to keep each match inside its original boundaries.
+
+1. [161 · Count overlapping pairs](161/lesson.md) · [Video script](161/script.md)
+2. [162 · Highlight an exact match in the original line](162/lesson.md) · [Video script](162/script.md)
+
+[All practical courses](../../../../lessons/practical-courses/index.md)
+
+## Search a C++ line with a string view
+
+[Lesson 163](163/lesson.md) · [Recording script](163/script.md) · [lesson163.cpp](163/lesson163.cpp)
+
+## Select neighbouring lines with C++ string views
+
+[Lesson 164](164/lesson.md) · [Recording script](164/script.md) · [lesson164.cpp](164/lesson164.cpp)
+
+## Keep a previous line as a C++ string view
+
+[Lesson 165](165/lesson.md) · [Recording script](165/script.md) · [lesson165.cpp](165/lesson165.cpp)

@@ -508,3 +508,24 @@ Use the editor mock-up for @image1. Keep the result covered while the question i
 [Return to the Python course](../../../../lessons/02-programming/learning-python/index.md) · [C demonstrations](../../learning-c/outline/index.md)
 
 [D](../../learning-d/practical/index.md) · [C++](../../learning-cpp/practical/index.md) · [Java](../../learning-java/practical/index.md) · [Python](index.md)
+
+## Find and mark whole words
+
+Keep the previous word across loop iterations and join pieces of a line without adding spaces.
+
+1. [161 · Count overlapping pairs](161/lesson.md) · [Video script](161/script.md)
+2. [162 · Highlight an exact match in the original line](162/lesson.md) · [Video script](162/script.md)
+
+[All practical courses](../../../../lessons/practical-courses/index.md)
+
+## Number matching lines in Python
+
+[Lesson 163](163/lesson.md) · [Recording script](163/script.md) · [lesson163.py](163/lesson163.py)
+
+## Add one following line to a Python report
+
+[Lesson 164](164/lesson.md) · [Recording script](164/script.md) · [lesson164.py](164/lesson164.py)
+
+## Keep the previous Python line with its number
+
+[Lesson 165](165/lesson.md) · [Recording script](165/script.md) · [lesson165.py](165/lesson165.py)

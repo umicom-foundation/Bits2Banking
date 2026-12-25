@@ -66,3 +66,24 @@ Use the first run in each lesson for this table. Read `$LASTEXITCODE` in PowerSh
 | [002 · Keep the original after a refused resize](002/lesson.md) | [Script 002](002/script.md) | [refusal.c](002/refusal.c) |
 | [003 · Trace a successful copy and resize](003/lesson.md) | [Script 003](003/script.md) | [shrink.c](003/shrink.c) |
 | [004 · Release the last buffer before closing its owner](004/lesson.md) | [Script 004](004/script.md) | [release.c](004/release.c) |
+
+## Allocation slots and reuse
+
+Find out why a small allocation can fail, then release a block and reuse its slot.
+
+1. [005 · Reach the block limit before the byte limit](005/lesson.md) · [Video script](005/script.md)
+2. [006 · Reuse a free allocation slot](006/lesson.md) · [Video script](006/script.md)
+
+[All practical courses](../../../../lessons/practical-courses/index.md)
+
+## Resize a buffer with one occupied slot
+
+[Lesson 007](007/lesson.md) · [Recording script](007/script.md) · [slot.c](007/slot.c)
+
+## Inspect a refused resize without losing the buffer
+
+[Lesson 008](008/lesson.md) · [Recording script](008/script.md) · [invalid.c](008/invalid.c)
+
+## Retry a resize after a capacity refusal
+
+[Lesson 009](009/lesson.md) · [Recording script](009/script.md) · [retry.c](009/retry.c)

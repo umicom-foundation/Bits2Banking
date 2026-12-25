@@ -141,3 +141,5 @@ int main()
 ```
 
 [Previous script](../159/script.md) · [Lesson index](../index.md) · [Compare the five programs](../../../learning-c/practical/index.md) · [C++ course](../../../../../lessons/03-native-code/learning-cpp/index.md)
+
+[Next script · Count overlapping pairs](../161/script.md)

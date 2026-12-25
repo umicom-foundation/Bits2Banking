@@ -125,3 +125,5 @@ No. A single status check can’t tell us that. It tells us how the caller sees 
 If a valid case gives 400, check both parameter names. A missing required parameter can produce the same status as the two cases here.
 
 [Previous lesson](../008/lesson.md) · [Lesson index](../index.md) · [Spring Framework course](../../../../../lessons/04-web/learning-spring-framework/index.md)
+
+[Next lesson · Find a missing request parameter](../010/lesson.md)

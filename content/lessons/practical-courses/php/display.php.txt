@@ -1,0 +1,20 @@
+<?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/lessons/practical-courses/php/display.php.txt
+ *
+ * PURPOSE:
+ *   Print text that contains an HTML tag.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+$text = '<b>7</b>';
+echo htmlspecialchars(
+    $text, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'
+), PHP_EOL;

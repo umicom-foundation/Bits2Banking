@@ -1,0 +1,22 @@
+<?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/lessons/practical-courses/zend-framework/02/field.php.txt
+ *
+ * PURPOSE:
+ *   Encode a quoted HTML attribute.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+use Laminas\Escaper\Escaper;
+require __DIR__ . '/vendor/autoload.php';
+$encoder = new Escaper('utf-8');
+$text = 'Reading "7"';
+echo '<input readonly value="',
+     $encoder->escapeHtmlAttr($text), '">';

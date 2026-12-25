@@ -245,3 +245,24 @@ Use the editor mock-up for @image1. Keep the result covered while the question i
 [Look up a D keyword](../../../../lessons/03-native-code/d-keyword-reference/index.md) · [Return to the D course](../../../../lessons/03-native-code/learning-d/index.md) · [C demonstrations](../../learning-c/outline/index.md)
 
 [D](index.md) · [C++](../../learning-cpp/practical/index.md) · [Java](../../learning-java/practical/index.md) · [Python](../../learning-python/practical/index.md)
+
+## Word pairs and slices
+
+Compare slices of the source line and write each matching word with its punctuation intact.
+
+1. [089 · Count overlapping pairs](089/lesson.md) · [Video script](089/script.md)
+2. [090 · Highlight an exact match in the original line](090/lesson.md) · [Video script](090/script.md)
+
+[All practical courses](../../../../lessons/practical-courses/index.md)
+
+## Return from a D search on the first hit
+
+[Lesson 091](091/lesson.md) · [Recording script](091/script.md) · [lesson91.d](091/lesson91.d)
+
+## Carry a match between D loop iterations
+
+[Lesson 092](092/lesson.md) · [Recording script](092/script.md) · [lesson92.d](092/lesson92.d)
+
+## Keep a previous string during a D search
+
+[Lesson 093](093/lesson.md) · [Recording script](093/script.md) · [lesson93.d](093/lesson93.d)

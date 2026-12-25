@@ -80,3 +80,34 @@ For another comparison, follow the same [ASCII letter test in C, Umicom C and RV
 - Use a line made of spaces and digits. The first two programs should print no words. The last two should report zero matches.
 - Use `expected value`. The two words start in columns 1 and 10. A search for the phrase should report column 1.
 - Use `expected other value`. Both words occur, but the word between them breaks the pair.
+
+## Word pairs and punctuation
+
+Find overlapping matches, then mark complete words while keeping commas and spaces.
+
+1. [125 · Count overlapping pairs](125/lesson.md) · [Video script](125/script.md)
+2. [126 · Highlight an exact match in the original line](126/lesson.md) · [Video script](126/script.md)
+
+[All practical courses](../../../../lessons/practical-courses/index.md)
+
+### Compare the same search in five languages
+
+Use `value value value` to check the starting columns in the first example. For the second, look at the comma after the first match in `[value], expected [value]`.
+
+- C · [Count pairs](125/lesson.md) · [Highlight words](126/lesson.md)
+- D · [Count pairs](../../learning-d/practical/089/lesson.md) · [Highlight words](../../learning-d/practical/090/lesson.md)
+- C++ · [Count pairs](../../learning-cpp/practical/161/lesson.md) · [Highlight words](../../learning-cpp/practical/162/lesson.md)
+- Java · [Count pairs](../../learning-java/practical/161/lesson.md) · [Highlight words](../../learning-java/practical/162/lesson.md)
+- Python · [Count pairs](../../learning-python/practical/161/lesson.md) · [Highlight words](../../learning-python/practical/162/lesson.md)
+
+## Report a matching line once in C
+
+[Lesson 127](127/lesson.md) · [Recording script](127/script.md) · [lesson127.c](127/lesson127.c)
+
+## Show the line after a C search match
+
+[Lesson 128](128/lesson.md) · [Recording script](128/script.md) · [lesson128.c](128/lesson128.c)
+
+## Print the line before a C search match
+
+[Lesson 129](129/lesson.md) · [Recording script](129/script.md) · [lesson129.c](129/lesson129.c)

@@ -1,0 +1,30 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/practical-courses/css/02/width.html.txt
+
+PURPOSE:
+  Switch a grid at a chosen width.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en">
+<title>Grid width</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+section { display: grid; gap: 12px;
+          grid-template-columns: 1fr; }
+span { background: #dbe9f9; padding: 1em; }
+@media (min-width: 600px) {
+  section { grid-template-columns: 1fr 1fr; }
+}
+</style>
+<section><span>Input</span><span>Output</span>
+<span>Result</span></section>
+</html>

@@ -1,0 +1,21 @@
+<?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/lessons/practical-courses/zend-framework/escape.php.txt
+ *
+ * PURPOSE:
+ *   Trace HTML escaping from Zend to Laminas.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+use Laminas\Escaper\Escaper;
+require __DIR__ . '/vendor/autoload.php';
+
+$encoder = new Escaper('utf-8');
+echo $encoder->escapeHtml('7 & 9'), PHP_EOL;

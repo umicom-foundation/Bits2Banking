@@ -109,3 +109,5 @@ Five thousand in less twelve thousand out leaves minus seven thousand. The expor
 If your note says a payment failed, look for the record that proves it. With these rows you can say that C is absent from the export. You cannot infer the reason.
 
 [Previous lesson](../025/lesson.md) · [Lesson index](../index.md) · [Treasury Management Systems course](../../../../../lessons/09-treasury-tms-calypso/introduction-to-treasury-management-systems/index.md)
+
+[Next lesson · Rebuild the projected closing balance](../027/lesson.md)

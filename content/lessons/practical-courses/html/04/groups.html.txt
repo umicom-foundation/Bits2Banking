@@ -1,0 +1,33 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/practical-courses/html/04/groups.html.txt
+
+PURPOSE:
+  Group related table headings.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en">
+<title>Grouped readings</title>
+<table>
+  <colgroup span="1"></colgroup>
+  <colgroup span="2"></colgroup>
+  <thead>
+    <tr>
+      <th rowspan="2" scope="col">Index</th>
+      <th colspan="2" scope="colgroup">Readings</th>
+    </tr>
+    <tr><th scope="col">First</th><th scope="col">Last</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">1</th><td>7</td><td>9</td></tr>
+  </tbody>
+</table>
+</html>

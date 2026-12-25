@@ -149,3 +149,5 @@ cleanup:
 ```
 
 [Previous script](../003/script.md) · [Lesson index](../index.md) · [Umicom Framework course](../../../../../lessons/umicom-development/index.md)
+
+[Next script · Reach the block limit before the byte limit](../005/script.md)

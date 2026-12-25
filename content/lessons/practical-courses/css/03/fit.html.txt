@@ -1,0 +1,31 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/practical-courses/css/03/fit.html.txt
+
+PURPOSE:
+  Fit columns to the space available.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en">
+<title>Automatic columns</title>
+<style>
+section {
+  display: grid;
+  width: 312px;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+span { background: #cee2f3; padding: 12px; }
+</style>
+<section>
+  <span>Input</span><span>Output</span><span>Result</span>
+</section>
+</html>

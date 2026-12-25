@@ -131,3 +131,5 @@ print("Matches", matches)
 ```
 
 [Previous script](../159/script.md) · [Lesson index](../index.md) · [Compare the five programs](../../../learning-c/practical/index.md) · [Python course](../../../../../lessons/02-programming/learning-python/index.md)
+
+[Next script · Count overlapping pairs](../161/script.md)

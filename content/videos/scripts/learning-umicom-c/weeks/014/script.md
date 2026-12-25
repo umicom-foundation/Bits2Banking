@@ -131,3 +131,5 @@ int umicom_run(int days)
 ```
 
 [Previous script](../013/script.md) · [Lesson index](../index.md) · [Umicom C course](../../../../../lessons/03-native-code/developing-with-umicom-c/index.md)
+
+[Next script · Preview an ordinary C function](../015/script.md)

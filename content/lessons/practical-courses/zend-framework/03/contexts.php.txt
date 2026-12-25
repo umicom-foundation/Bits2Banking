@@ -1,0 +1,25 @@
+<?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/lessons/practical-courses/zend-framework/03/contexts.php.txt
+ *
+ * PURPOSE:
+ *   Display one string in two HTML contexts.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+use Laminas\Escaper\Escaper;
+require __DIR__ . '/vendor/autoload.php';
+
+$encoder = new Escaper('utf-8');
+$text = 'Reading "7"';
+echo '<!doctype html><meta charset="utf-8">';
+echo '<input readonly value="',
+     $encoder->escapeHtmlAttr($text), '">';
+echo '<p>', $encoder->escapeHtml($text), '</p>';

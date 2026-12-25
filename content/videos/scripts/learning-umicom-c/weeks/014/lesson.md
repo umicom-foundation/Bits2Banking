@@ -123,3 +123,5 @@ There’s no complete week in one day, but it still needs a place. We begin with
 If fourteen gives three, check the comparison against zero. A remainder of zero must leave the week count unchanged.
 
 [Previous lesson](../013/lesson.md) · [Lesson index](../index.md) · [Umicom C course](../../../../../lessons/03-native-code/developing-with-umicom-c/index.md)
+
+[Next lesson · Preview an ordinary C function](../015/lesson.md)

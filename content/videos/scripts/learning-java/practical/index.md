@@ -510,3 +510,24 @@ Use the editor mock-up for @image1. Keep the result covered while the question i
 [Return to the Java course](../../../../lessons/03-native-code/learning-java/index.md) · [C demonstrations](../../learning-c/outline/index.md)
 
 [D](../../learning-d/practical/index.md) · [C++](../../learning-cpp/practical/index.md) · [Java](index.md) · [Python](../../learning-python/practical/index.md)
+
+## Word pairs and text output
+
+Use a flag and a position to count pairs, then assemble a marked line with StringBuilder.
+
+1. [161 · Count overlapping pairs](161/lesson.md) · [Video script](161/script.md)
+2. [162 · Highlight an exact match in the original line](162/lesson.md) · [Video script](162/script.md)
+
+[All practical courses](../../../../lessons/practical-courses/index.md)
+
+## Move the Java match into a method
+
+[Lesson 163](163/lesson.md) · [Recording script](163/script.md) · [Lesson163.java](163/Lesson163.java)
+
+## Keep one line of context in Java
+
+[Lesson 164](164/lesson.md) · [Recording script](164/script.md) · [Lesson164.java](164/Lesson164.java)
+
+## Choose the preceding line with Java indices
+
+[Lesson 165](165/lesson.md) · [Recording script](165/script.md) · [Lesson165.java](165/Lesson165.java)

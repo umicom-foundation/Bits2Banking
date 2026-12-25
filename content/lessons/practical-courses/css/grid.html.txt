@@ -1,0 +1,28 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/practical-courses/css/grid.html.txt
+
+PURPOSE:
+  Arrange three items in a grid.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en">
+<title>Grid</title>
+<style>
+section { display: grid; gap: 12px;
+          grid-template-columns: 1fr 1fr; }
+span { background: #dbe9f9; padding: 1em; }
+</style>
+<section>
+  <span>Input</span><span>Output</span>
+  <span>Result</span>
+</section>
+</html>

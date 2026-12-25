@@ -143,3 +143,5 @@ There’s still a block in use. The first close checks whether anything is outst
 If the peak is zero, check that the snapshot is from the same owner and that the allocation succeeded. Never use a pointer again after releasing its block.
 
 [Previous lesson](../003/lesson.md) · [Lesson index](../index.md) · [Umicom Framework course](../../../../../lessons/umicom-development/index.md)
+
+[Next lesson · Reach the block limit before the byte limit](../005/lesson.md)

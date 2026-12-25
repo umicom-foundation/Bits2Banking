@@ -1,0 +1,29 @@
+<?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/lessons/practical-courses/php/03/labels.php.txt
+ *
+ * PURPOSE:
+ *   Build a list from escaped text.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+$labels = ['7 < 9', '9 > 2'];
+$items = [];
+foreach ($labels as $label) {
+    $items[] = htmlspecialchars(
+        $label, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'
+    );
+}
+echo '<ul>', PHP_EOL;
+if ($items) {
+    echo '<li>', implode('</li><li>', $items),
+         '</li>', PHP_EOL;
+}
+echo '</ul>', PHP_EOL;

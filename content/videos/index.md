@@ -3,6 +3,36 @@
 -->
 # Video scripts
 
+[Practical courses and recording scripts](../lessons/practical-courses/index.md) · Find the illustrated lesson, worked example and practice screen for each recording.
+
+### New demonstrations by subject
+
+- [Algorithms 04 · Merge two sorted arrays](../lessons/practical-courses/algorithms/04/script.md)
+- [Neural networks 04 · Turn a neuron score into a probability](../lessons/practical-courses/neural-networks/04/script.md)
+- [CSS 04 · Make a result span the whole grid](../lessons/practical-courses/css/04/script.md)
+- [OSI model 04 · Choose the most specific IPv4 route](../lessons/practical-courses/osi-model/04/script.md)
+- [OpenCV 04 · Select a band of image intensities](../lessons/practical-courses/opencv/04/script.md)
+- [Qt 04 · Update a Qt label from a click](../lessons/practical-courses/qt/04/script.md)
+- [Introduction to CUDA 04 · Add two vectors and check every GPU result](../lessons/practical-courses/introduction-to-cuda/04/script.md)
+- [C 129 · Print the line before a C search match](scripts/learning-c/practical/129/script.md)
+- [Umicom C 019 · Compare a profile with input coverage](scripts/learning-umicom-c/weeks/019/script.md)
+- [Treasury Management Systems 031 · Separate daily movement from a carried difference](scripts/treasury/reconciliation/031/script.md)
+
+### Demonstrations to try next
+
+- [Data structures 03 · Check pairs of brackets with a stack](../lessons/practical-courses/data-structures/03/script.md)
+- [Model Context Protocol 03 · Read the input description of an MCP tool](../lessons/practical-courses/model-context-protocol/03/script.md)
+- [GTK4 03 · Let a GTK check button control Apply](../lessons/practical-courses/gtk4/03/script.md)
+- [C 128 · Show the line after a C search match](scripts/learning-c/practical/128/script.md)
+- [Umicom C 018 · Check several arguments in one Umicom C run](scripts/learning-umicom-c/weeks/018/script.md)
+- [Umicom Framework 008 · Inspect a refused resize without losing the buffer](scripts/umicom-framework/budgeted-buffer/008/script.md)
+- [Spring Framework 013 · Identify the parameter behind a bad request](scripts/learning-spring-framework/release-groups/013/script.md)
+- [Treasury Management Systems 030 · Compare a cash forecast with recorded movements](scripts/treasury/reconciliation/030/script.md)
+
+### Follow-up demonstrations
+
+[C 127](scripts/learning-c/practical/127/script.md) · [Data structures 02](../lessons/practical-courses/data-structures/02/script.md) · [Transformers 02](../lessons/practical-courses/transformers/02/script.md) · [Databases 02](../lessons/practical-courses/databases/02/script.md) · [React 19 02](../lessons/practical-courses/react-19/02/script.md) · [GTK4 02](../lessons/practical-courses/gtk4/02/script.md) · [Spring Framework 012](scripts/learning-spring-framework/release-groups/012/script.md) · [Treasury Management Systems 029](scripts/treasury/reconciliation/029/script.md)
+
 <!-- The former introduction implied the scripts had recordings. The catalogue below opens the written scripts.
 The video series follows the same subjects as the written lessons. Each script includes a spoken explanation, examples and suggested on-screen demonstrations. Read the corresponding lesson alongside the video and try the practical exercise after watching.
 -->

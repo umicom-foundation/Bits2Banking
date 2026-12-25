@@ -139,3 +139,5 @@ void main()
 ```
 
 [Previous script](../087/script.md) · [Lesson index](../index.md) · [Compare the five programs](../../../learning-c/practical/index.md) · [D course](../../../../../lessons/03-native-code/learning-d/index.md)
+
+[Next script · Count overlapping pairs](../089/script.md)

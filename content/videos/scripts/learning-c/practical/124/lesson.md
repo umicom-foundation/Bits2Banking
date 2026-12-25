@@ -139,3 +139,5 @@ After expected we now read other. That changes what we remember, so the first va
 If a word between the two terms still gives a match, update the previous-word flag on every word. It needs to become false as soon as you read a different word.
 
 [Previous lesson](../123/lesson.md) · [Lesson index](../index.md) · [Compare the five programs](../index.md) · [C course](../../../../../lessons/learning-c/index.md)
+
+[Next lesson · Count overlapping pairs](../125/lesson.md)

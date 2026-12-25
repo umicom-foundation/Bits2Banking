@@ -115,3 +115,5 @@ export,D,payment,7000,
 ```
 
 [Previous script](../025/script.md) · [Lesson index](../index.md) · [Treasury Management Systems course](../../../../../lessons/09-treasury-tms-calypso/introduction-to-treasury-management-systems/index.md)
+
+[Next script · Rebuild the projected closing balance](../027/script.md)
