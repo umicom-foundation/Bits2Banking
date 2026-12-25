@@ -16,13 +16,25 @@ MIT
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Writing and calling a function — Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
 <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
 </head><body><a href="#main">Skip to lesson</a><header><strong>Bits2Banking · Learning C</strong></header><main id="main"><p>First programs · Lesson 6 of 7</p><h1>Writing and calling a function</h1><aside aria-label="Course position"><p>First programs · Lesson 6 of 7.</p><p>Before this lesson: <a href="05-repeat-with-a-boundary.html">Repeating work with a loop</a>.</p></aside>
-<p>You have already called library functions such as <code>puts</code>. Now you will define a small function of your own. It will calculate how many lessons remain, using the rules introduced earlier.</p><h2>1. Give the work a name</h2><pre><code>int RemainingLessons(int total, int completed)
+<p>You have already called library functions such as <code>puts</code>. Now you will define a small function of your own. It will calculate how many lessons remain, using the rules introduced earlier.</p><h2>1. Give the work a name</h2><!-- The complete laboratory also limits the total to 1000. The earlier shorter check remains here to show why the upper boundary matters.
+<pre><code>int RemainingLessons(int total, int completed)
 {
     if (total &lt; 0 || completed &lt; 0 || completed &gt; total) {
         return -1;
     }
     return total - completed;
-}</code></pre><p><code>RemainingLessons</code> is the function's name. The first <code>int</code> is the type of value returned. Inside parentheses are two <strong>parameters</strong>, named inputs available inside the function: total and completed. Each parameter has a type and a name. The function body is the block between braces.</p><p>A <code>return</code> ends the current function call and supplies its result. Here, an invalid input returns -1. Valid inputs return a count of zero or more. We choose -1 as an error result because it cannot be a valid remaining count.</p><h2>2. Call the function</h2><pre><code>int remaining = RemainingLessons(5, 2);</code></pre><p>The numbers 5 and 2 are <strong>arguments</strong>: values supplied for this call. The first goes to total and the second to completed. The function checks them, returns 3, and the calling statement stores that result in remaining.</p><pre>Caller supplies arguments: 5, 2
+}</code></pre>
+-->
+
+<pre><code>int RemainingLessons(int total, int completed)
+{
+    if (total &lt; 0 || total &gt; 1000 || completed &lt; 0 || completed &gt; total) {
+        return -1;
+    }
+    return total - completed;
+}</code></pre>
+
+<p><code>RemainingLessons</code> is the function's name. The first <code>int</code> is the type of value returned. Inside parentheses are two <strong>parameters</strong>, named inputs available inside the function: total and completed. Each parameter has a type and a name. The function body is the block between braces.</p><p>A <code>return</code> ends the current function call and supplies its result. Here, an invalid input returns -1. Valid inputs return a count of zero or more. We choose -1 as an error result because it cannot be a valid remaining count.</p><h2>2. Call the function</h2><pre><code>int remaining = RemainingLessons(5, 2);</code></pre><p>The numbers 5 and 2 are <strong>arguments</strong>: values supplied for this call. The first goes to total and the second to completed. The function checks them, returns 3, and the calling statement stores that result in remaining.</p><pre>Caller supplies arguments: 5, 2
                  ↓
 RemainingLessons: total = 5, completed = 2
                  ↓ check and subtract
@@ -32,7 +44,67 @@ Caller stores remaining = 3</pre><h2>3. Handle the result</h2><pre><code>if (rem
     puts("Please check the counts.");
 } else {
     printf("Remaining: %d\n", remaining);
-}</code></pre><p>The calculation function does not decide how a window should look. Its caller chooses what to display. This separation lets the same calculation serve a terminal program or a graphical application.</p><h2>4. Describe its promise</h2><p>A function's <strong>contract</strong> describes its inputs and result. Our contract is: total and completed are integers; both must be nonnegative and completed must not exceed total; valid input returns total minus completed; invalid input returns -1. Describing this in words makes it possible for another programmer to call the function correctly.</p><h2>5. Follow the real laboratory</h2><ol><li>Open <code>labs/native/first-c-programs/counts.h</code>. It declares <code>BtbRemainingCount</code>, the laboratory's name for this operation. A declaration tells callers how to call it.</li><li>Open <code>counts.c</code> beside it. This contains the definition: the instructions that do the work.</li><li>Open <code>functions.c</code>. Find the call that supplies 5 and 2.</li><li>Compare the result handling with the example above.</li></ol><p>You are following one operation through three files, not learning three unrelated topics. A header shares the declaration; a source file implements it; another source file calls it.</p><h2>Try it</h2><p>Predict the results for (6, 4), (6, 6), (6, 7) and (-1, 0).</p><h3>Answer</h3><p>The results are 2, 0, -1 and -1. The last two are rejected inputs. In the next lesson you will turn predictions like these into tests.</p><section><h2>Complete laboratory source</h2><p>The short example introduces the instructions. Expand this file to compare the complete source, including its purpose and licence comment, with your local laboratory.</p><details><summary>labs/native/first-c-programs/functions.c</summary><pre><code>/*-----------------------------------------------------------------------------
+}</code></pre><p>The calculation function does not decide how a window should look. Its caller chooses what to display. This separation lets the same calculation serve a terminal program or a graphical application.</p><h2>4. Describe its promise</h2><!-- State the limit used by counts.c and by Lesson 4. The shorter statement of the contract is retained for reference.
+<p>A function's <strong>contract</strong> describes its inputs and result. Our contract is: total and completed are integers; both must be nonnegative and completed must not exceed total; valid input returns total minus completed; invalid input returns -1. Describing this in words makes it possible for another programmer to call the function correctly.</p>
+-->
+
+<p>A function’s <strong>contract</strong> tells you what values it accepts and what result you can expect. This function accepts a total from 0 to 1,000 and a completed count from 0 to that total. It returns the difference if both are valid. Otherwise it returns <code>-1</code>.</p>
+<p>Why choose a negative number? A remaining count of zero is a perfectly good answer. Using zero to signal an error would make a completed course look the same as an invalid count.</p>
+
+<h2>Call the function three times</h2>
+<p>Save this complete program as <code>call_count.c</code>. You’ll see two functions in the same file. Execution begins in <code>main</code> even though <code>RemainingLessons</code> appears first on the page. Read the three calls in <code>main</code>, then look back at the calculation each call uses.</p>
+<pre><code>#include &lt;stdio.h&gt;
+
+int RemainingLessons(int total, int completed)
+{
+    if (total &lt; 0 || total &gt; 1000 || completed &lt; 0 || completed &gt; total) {
+        return -1;
+    }
+    return total - completed;
+}
+
+int main(void)
+{
+    int first = RemainingLessons(5, 2);
+    int second = RemainingLessons(5, 5);
+    int third = RemainingLessons(5, 6);
+
+    printf("First result: %d\n", first);
+    printf("Second result: %d\n", second);
+    printf("Third result: %d\n", third);
+    return 0;
+}</code></pre>
+<details><summary>Build and run call_count.c</summary>
+<p>Save the file in <code>bits2banking-c</code>. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.</p>
+<p><strong>PowerShell with GCC</strong></p>
+<pre><code>gcc -std=c17 -Wall -Wextra call_count.c -o call_count.exe
+.\call_count.exe</code></pre>
+<p><strong>Microsoft Developer Command Prompt</strong></p>
+<pre><code>cl /W4 call_count.c
+call_count.exe</code></pre>
+<p><strong>Ubuntu with GCC 14</strong></p>
+<pre><code>gcc-14 -std=c17 -Wall -Wextra call_count.c -o call_count
+./call_count</code></pre>
+<p>On <strong>macOS</strong> use <code>clang</code> in place of <code>gcc-14</code>. On <strong>Raspberry Pi OS</strong> use <code>gcc</code>. Keep the rest of the command and the run line unchanged.</p>
+</details>
+<pre><code>First result: 3
+Second result: 0
+Third result: -1</code></pre>
+<ol><li>The first call supplies 5 and 2. The function gives 3 back to <code>main</code>, which stores it in <code>first</code>.</li><li>The second call supplies two equal numbers. It stores 0 in <code>second</code>. Both counts fit the rule.</li><li>The third call supplies 5 and 6. The first <code>return</code> inside the function sends back <code>-1</code>. The subtraction is skipped. That result tells the caller the input was invalid.</li></ol>
+<p>The example prints the three return values so you can inspect them. In a finished application you would usually explain the problem in words, as you saw in Step 3.</p>
+<p><strong>Try the upper limit.</strong> Replace the arguments of the first call with <code>1000, 0</code>. Build and run. The first result should be 1000. Try <code>1001, 0</code>. The first result should now be −1. Neither change should affect the other two calls.</p>
+<p>If the compiler says <code>RemainingLessons</code> is unknown, check the capital letters and make sure you copied both functions. A call must have a declaration in scope. Here the definition above <code>main</code> supplies it.</p>
+
+<h3>Follow one call back to its caller</h3>
+<pre><code>main calls RemainingLessons(5, 6)
+    total is 5 and completed is 6
+    6 &gt; 5 is true
+    return -1
+main stores -1 in third
+main prints the three results</code></pre>
+<p>A <code>return</code> inside <code>RemainingLessons</code> sends a value back to <code>main</code>. It doesn’t stop the rest of <code>main</code> from running. A <code>return</code> from <code>main</code> ends this program.</p>
+
+<h2>5. Follow the real laboratory</h2><ol><li>Open <code>labs/native/first-c-programs/counts.h</code>. It declares <code>BtbRemainingCount</code>, the laboratory's name for this operation. A declaration tells callers how to call it.</li><li>Open <code>counts.c</code> beside it. This contains the definition: the instructions that do the work.</li><li>Open <code>functions.c</code>. Find the call that supplies 5 and 2.</li><li>Compare the result handling with the example above.</li></ol><p>You are following one operation through three files, not learning three unrelated topics. A header shares the declaration; a source file implements it; another source file calls it.</p><h2>Try it</h2><p>Predict the results for (6, 4), (6, 6), (6, 7) and (-1, 0).</p><h3>Answer</h3><p>The results are 2, 0, -1 and -1. The last two are rejected inputs. In the next lesson you will turn predictions like these into tests.</p><section><h2>Complete laboratory source</h2><p>The short example introduces the instructions. Expand this file to compare the complete source, including its purpose and licence comment, with your local laboratory.</p><details><summary>labs/native/first-c-programs/functions.c</summary><pre><code>/*-----------------------------------------------------------------------------
  * Bits2Banking
  * File: labs/native/first-c-programs/functions.c
  *

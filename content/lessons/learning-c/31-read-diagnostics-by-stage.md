@@ -46,6 +46,29 @@ Use a private working copy for deliberate mistakes. Keep the original example av
 | Embedded source could not be evaluated | The string passed to Umicom C |
 | Boundary test returns nonzero | The specific condition in test_runner.c |
 
+## Work backwards from one message
+
+Two compilers take part in this example. A message from the application gives you a useful clue about which steps have already finished.
+
+1. Open `main.c` and search for the sentence in the terminal below. Find the call immediately above it.
+2. Read `!LessonEvaluate(...)` as “the evaluation failed”. Follow the branch down to `return 1;`.
+3. Open `runner.c`. Find each `return 0;`. Make a list of the reasons this function can report failure.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · application error output</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">The embedded source could not be evaluated.</pre></figure>
+
+You have reached a message printed by the running application. The message does not tell you which check inside the runner failed. If you built more than one copy, confirm the executable path first.
+
+### Try it yourself
+
+Would the same application line appear if GCC could not find `runner.h` while compiling a fresh build? Which file contains a known example of malformed input?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+A missing header stops that compilation before a new executable exists. The malformed string in `test_runner.c` is named `bad`. The test calls the runner directly, so it can observe rejection without going through the application’s print statement.
+
+</details>
+
 ## Follow a runtime rejection
 
 The test passes the text return 6 / 0 inside the supported tiny program. Compiling the outer C file is still valid: the embedded program is a string. Umicom C accepts the grammar and rejects the arithmetic during interpretation. LessonEvaluate reports failure and leaves the caller's old value unchanged.

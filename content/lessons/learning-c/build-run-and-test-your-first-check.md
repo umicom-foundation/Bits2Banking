@@ -21,6 +21,24 @@ You now have `first_check.c` in your practice folder. Before you start, check th
 
 Follow [Set up the C tools](foundations/01-set-up-the-c-tools.md) if you have not installed the compiler. Use PowerShell with the UCRT64 tools on your path, or Bash with GCC 14. Open the terminal in `first-c-check`. `Get-ChildItem -Name` in PowerShell or `ls` in Bash should show `first_check.c`.
 
+### What if PowerShell can’t find GCC?
+
+Before you compile, try `gcc --version`. If the command fails, compare your terminal with the [screenshot of the missing command](foundations/01-set-up-the-c-tools.md#2-check-for-gcc-before-installing-anything). You can have PowerShell installed and still need to tell it where to find the compiler.
+
+```powershell
+Test-Path 'C:\msys64\ucrt64\bin\gcc.exe'
+```
+
+If you see `False`, check where you installed MSYS2. If you haven’t installed the compiler yet, follow [Install the missing tools](foundations/01-set-up-the-c-tools.md#3-install-the-missing-tools). If you see `True`, use these commands in the **same** PowerShell window.
+
+```powershell
+$env:Path = 'C:\msys64\ucrt64\bin;' + $env:Path
+Get-Command gcc -CommandType Application
+gcc --version
+```
+
+Compare the result with the [screenshot after PowerShell finds GCC](foundations/01-set-up-the-c-tools.md#4-let-powershell-find-gcc). Read the **Source** column to see which file PowerShell found. The version column in that screenshot shows `0.0.0.0`. The compiler reports its own version on the first line after `gcc --version`. Your number may differ. This path change lasts for the current session.
+
 ## 2. Compile and run once
 
 A **compiler** turns the source into code your computer can run. These commands also ask GCC to link the program into a single executable file. If GCC reports an error, fix it before running the second line. An old executable can still be present after a failed build.
@@ -44,6 +62,37 @@ PASS: all release checks recorded.
 ```
 
 If GCC says it cannot find the source file, list the files again. Confirm that you saved `first_check.c` and that the terminal is in its folder.
+
+## Does a successful build mean the check passed?
+
+You’ve just seen a successful run. Now use the same source to produce an unsuccessful check. Keep the C syntax correct so you can tell the two outcomes apart.
+
+1. Change `recorded` from 4 to 3. Save the file. Repeat the compiler command in Step 2. Wait for it to finish.
+2. If the build succeeds, run the program. Immediately type `$LASTEXITCODE` in PowerShell or `echo $?` in Bash.
+3. Read the message and the status together. Change 3 back to 4, save, build and run again. Read the status again.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>PowerShell · two runs after rebuilding</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">PS&gt; .\first-check.exe
+FAIL: release check count differs.
+PS&gt; $LASTEXITCODE
+1
+
+PS&gt; .\first-check.exe
+PASS: all release checks recorded.
+PS&gt; $LASTEXITCODE
+0</pre></figure>
+
+GCC accepted both programs. The first run found a mismatch. On these systems the example shows failure as 1 and success as 0. The C source uses `EXIT_FAILURE` and `EXIT_SUCCESS` so it doesn’t need to assume a particular failure number.
+
+### Which file did you run?
+
+After Step 4 you’ll have two executables. If you rebuild only with CMake, which one should you start?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Start `.\build\first-check.exe` in PowerShell or `./build/first-check` in Bash. The program beside the source file is still the one from the direct compiler command. If the outputs disagree, check both paths before changing the code.
+
+</details>
 
 ## 3. Describe the project to CMake
 

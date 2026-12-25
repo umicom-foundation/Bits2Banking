@@ -139,6 +139,31 @@ Check 1
 The last check added appears first. The loop follows links instead of
 counting array positions.
 
+## Watch the front of the list move
+
+The variable `head` always identifies the first node. Inserting a new node takes two assignments, and their order matters.
+
+1. Start with an empty list. Trace the successful insertion of check 1. Its next pointer receives the original empty head.
+2. For check 2, follow `node->next = *head` before tracing `*head = node`.
+3. Repeat for check 3. Begin at the new head and follow one arrow at a time.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>List view · after each insertion</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">head → 1 → NULL
+head → 2 → 1 → NULL
+head → 3 → 2 → 1 → NULL</pre></figure>
+
+The traversal prints 3, 2, 1. While freeing nodes, the program saves the next pointer before it releases the current node. After that release it can no longer read the old node.
+
+### Try it yourself
+
+Extend the loop through check 4. Which pointer in the existing three nodes needs to change?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+None. The new node points at 3 and the head changes to 4. The links from 3 to 2 and 2 to 1 remain intact. This is why adding at the front needs no traversal.
+
+</details>
+
 ## Exercise and explanation
 
 Stop the insertion loop at two. It prints Check 2 and then Check 1.

@@ -1,0 +1,108 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/allocate-a-string.html
+
+PURPOSE:
+Practise C topics 55, 82 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Allocate enough space for a copy | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Allocate enough space for a copy</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 55, 82</p>
+
+<p>A report title arrives as a string. You want to edit a separate copy and leave the original available for comparison. How many bytes should you ask for?</p>
+
+<p><code>strlen</code> counts the bytes up to the first zero. Add one for the zero itself. The copy must include that byte if another function will read it as a string.</p>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Copy plan · source and new storage</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">source         T   o   t   a   l   0
+index          0   1   2   3   4   5
+               └─ five letters ┘   ↑
+                              terminator</pre></figure>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>copy_title.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    const char *title = "Total";
+    size_t bytes = strlen(title) + 1;
+    char *copy = malloc(bytes);
+    if (copy == NULL) {
+        fputs("No space for title\n", stderr);
+        return EXIT_FAILURE;
+    }
+    memcpy(copy, title, bytes);
+    if (bytes &gt; 1)
+        copy[0] = 't';
+    printf("Bytes: %zu\nOriginal: %s\nCopy: %s\n", bytes, title, copy);
+    free(copy);
+    return EXIT_SUCCESS;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/copy_title.c" download>Save copy_title.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>copy_title.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra copy_title.c -o copy_title.exe
+.\copy_title.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra copy_title.c -o copy_title
+./copy_title</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>Calculate the allocation size before calling <code>malloc</code>. Count the letters in Total, then count the terminator.</li><li>Check the returned pointer before copying. <code>memcpy</code> copies exactly the requested bytes between the two separate areas.</li><li>Change the first character only if the string contains a letter. Finally release the allocated area with <code>free</code>.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Bytes: 6
+Original: Total
+Copy: total</pre></figure>
+
+<p>The local variable <code>copy</code> holds an address. Copying that address alone would leave both names referring to the same text. Allocating and copying the bytes gives you independent storage.</p>
+
+<h3>If your result is different</h3>
+
+<p>If the program reports that allocation failed, follow the early return. There is no valid destination on that path. If output contains unexpected characters, check that both the allocation and the copy include the terminator.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Replace the original with <code>""</code>. Does the program still need to allocate anything?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>Yes. The empty string occupies one byte. The guard skips the edit and both output fields are empty.</p>
+
+</details>
+
+<p><strong>2.</strong> Why is <code>sizeof copy</code> the wrong way to decide how many letters to copy?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>It measures the pointer. It does not measure the allocated block or the string it contains.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="text-and-pointers.html">Previous · Which part of a string can I change?</a> · <a href="outline.html">All 120 topics</a> · <a href="search-labels.html">Next workshop · Find a substring in an array of labels</a></nav>
+
+</main></body></html>

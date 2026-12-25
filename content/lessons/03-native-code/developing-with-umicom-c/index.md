@@ -65,3 +65,8 @@ Use one practice recipe to learn how to check source, run it, save a compiled pr
 To follow one value from a source file into an application, [step through a two-unit fee](03-bind-one-input.md#follow-one-amount-through-two-functions), then [call the calculation from a Windows C program](07-link-a-constant.md#pass-an-amount-from-a-c-application).
 
 The workshop uses the bounded Umicom C profiles in the linked tool. Continue into the [checked integer keyword reference](../umicom-c-keyword-reference/index.md) for language details or [the compiler construction course](../../05-engineering/building-a-compiler-in-c/index.md) to read the implementation.
+
+## More practice · Integer input
+
+[Whole weeks and remaining days](../../../videos/scripts/learning-umicom-c/weeks/index.md) · [Start at lesson 11](../../../videos/scripts/learning-umicom-c/weeks/011/lesson.md)
+

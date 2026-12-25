@@ -141,6 +141,33 @@ Checks: 3
 Open `check-row.txt` to see the single line `ready 3`. The program
 prints the two fields on separate lines so you can check them easily.
 
+## Separate reading a field from accepting it
+
+A field is one part of a record. Reading two fields successfully still leaves a question. Is the second field a number from beginning to end?
+
+1. In a practice copy, find the `fprintf` format `"%s %u\n"`. Change it to `"%s %ums\n"`. The extra letters are literal text.
+2. Rebuild. Run with an unused filename. Open that file alongside the source.
+3. Follow the second field into `strtoul`. Look at the character where conversion stopped.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Text editor · field boundaries</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">ready 3ms
+^^^^^ ^^^
+status count text
+       ^
+       conversion stops at m</pre></figure>
+
+Both words fit in the buffers. The reader still rejects `3ms` because the conversion leaves letters behind. Width limits protect the destination space. They do not check the complete record format.
+
+### Try it yourself
+
+Restore the format and put two spaces between the fields. Should a new file still be accepted?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Yes. Whitespace in the scan format can consume the extra space. For this exercise the writer produces one short controlled record. Reading two fields alone would not rule out a third field.
+
+</details>
+
 ## Exercise and explanation
 
 Change the count from `3U` to `5U` in `fprintf`. Rebuild and run with

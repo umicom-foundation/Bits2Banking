@@ -112,6 +112,31 @@ The quotes keep `screen check` together as a single argument. The program checks
 Check 2 (screen check): pending
 ```
 
+## Read the number the way the array sees it
+
+The command uses check numbers starting at one. The array begins at position zero. Write the two rows side by side before following the subtraction.
+
+1. Use the label `"screen check"` in every run. The quotes keep the two words in one argument.
+2. Run with check numbers 1, 2 and 3. Match the result to the corresponding column.
+3. Try 0. Look for the check on the first character before the array is used.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Array view · selecting a status</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Number typed         1         2         3
+Index used           0         1         2
+Result          passed   pending    passed</pre></figure>
+
+The check for a single valid digit comes before the range check. Only after both checks can the program use `selection - 1` as an index.
+
+### Try it yourself
+
+Try `02` and then `2` with the same label. Will they select the same check?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Only `2` is accepted. The example expects exactly one digit from 1 to 9, then limits it to the available entries. The accepted call shows `Check 2 (screen check): pending`.
+
+</details>
+
 ## 4. Check where the limits are
 
 Use these commands from the same folder. In Bash, use `./read_saved_check` in place of `.\read_saved_check.exe`.

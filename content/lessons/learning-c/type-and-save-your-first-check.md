@@ -91,6 +91,32 @@ int main(void)
 
 ![Text editor mock-up with the complete release check program in first_check.c](../../assets/illustrations/learning-c/text-editor-first-check-mockup.png)
 
+## Check what the editor actually saved
+
+The tab tells you which file you’re editing. The compiler will read the copy on disk. Let’s check that copy before we ask a compiler to use it.
+
+1. Save the listing with `Ctrl+S`. In the VS Code screenshot above, the white dot beside the tab name means there’s an unsaved change. The tab in your exercise should say `first_check.c`.
+2. Open a terminal in `first-c-check`. In PowerShell type `Get-ChildItem -Name`, then `Get-Content .\first_check.c`. In Bash use `ls`, then `cat first_check.c`.
+3. Find the two lines beginning with `const int`. Compare the numbers with those in your editor.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Saved file · first_check.c</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">const int expected = 4;
+const int recorded = 4;
+
+if (recorded == expected) {</pre></figure>
+
+The two single equals signs set the initial values. The double equals sign asks a question. Would these two values compare equal? Here they would.
+
+### Practise finding the right file
+
+In your editor, change `recorded` to `3` and save. Read the file again in the terminal. Which number should have changed? Restore `4` before the next lesson.
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Only the second number changes. If both are still 4, check the editor’s full path and the terminal’s current folder. If the name ends in `.c.txt`, use Save As with the file type set to All files.
+
+</details>
+
 ## Exercise and explanation
 
 Close the file tab and reopen `first_check.c` from your practice folder. Check that `recorded` still says `4`. Reopening the file shows what the editor saved to disk. If Windows shows `first_check.c.txt`, turn on **File name extensions** in File Explorer and rename the practice file to `first_check.c` before continuing.

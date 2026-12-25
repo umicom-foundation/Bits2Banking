@@ -49,6 +49,84 @@ input + caller's result → argument check → capacity check → write result �
                          result unchanged  result unchanged
 ```
 
+## Watch an output that stays unchanged
+
+A failed call can leave a perfectly ordinary number in the output variable. This short program shows why a caller needs to look at the return value first.
+
+Create `check_output.c` in your practice folder. For this demonstration, 1 means success and 0 means refusal. Keep the original lab and its status codes unchanged.
+
+```c
+#include <stdio.h>
+
+static int advance(unsigned current, unsigned *next)
+{
+    if (next == NULL || current >= 1000)
+        return 0;
+    *next = current + 1;
+    return 1;
+}
+
+int main(void)
+{
+    unsigned result = 77;
+    if (!advance(1000, &result))
+        printf("Refused, stored value still %u\n", result);
+    if (advance(999, &result))
+        printf("Next value %u\n", result);
+    return 0;
+}
+```
+
+<details markdown="1">
+<summary>Build and run check_output.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra check_output.c -o check_output.exe
+.\check_output.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 check_output.c
+check_output.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra check_output.c -o check_output
+./check_output
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+1. Look at the initial value of `result`. Imagine that you can see only that number after the call.
+2. Follow the call with 1000. Where does execution return before it reaches `*next`?
+3. Compare the next call with 999. This time the function writes the new result before returning.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · a diagnostic and a usable answer</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Refused, stored value still 77
+Next value 1000</pre></figure>
+
+The first line is a diagnostic. The value 77 was already there. Only the second call produced a new answer. The lab uses named status codes so it can also tell you why a request failed.
+
+### Try it yourself
+
+Replace the second argument of the first call with `NULL` and its first argument with 1. Does this reach the assignment?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+No. The condition checks for a missing destination before using it. You still see 77 in the caller. In the lab, look for the specific status that identifies an invalid argument.
+
+</details>
+
 ## Read the exact check
 
 ```c

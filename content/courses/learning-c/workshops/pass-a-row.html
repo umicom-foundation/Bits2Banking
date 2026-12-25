@@ -1,0 +1,111 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/pass-a-row.html
+
+PURPOSE:
+Practise C topics 59–60, 78 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pass a row or a whole table to a function | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Pass a row or a whole table to a function</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 59–60, 78</p>
+
+<p>A two-dimensional array is an array of rows. If each row has three entries, how does the computer know where the next row starts?</p>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Storage · two rows in order</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">                column 0   1   2
+row 0               6     7   8
+row 1               9    10  11
+
+grid + 1 points to the row starting at 9.</pre></figure>
+
+<p>Read <code>int (*row)[3]</code> from the name outwards. The parentheses make <code>row</code> a pointer. The part <code>[3]</code> describes what it points to, an array of three integers. Without the parentheses, <code>int *row[3]</code> declares an array of three pointers.</p>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>rows.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+
+static int sum_row(const int *values, size_t columns)
+{
+    int sum = 0;
+    for (size_t j = 0; j &lt; columns; ++j)
+        sum += values[j];
+    return sum;
+}
+
+static void print_rows(int (*row)[3], size_t count)
+{
+    for (size_t i = 0; i &lt; count; ++i)
+        printf("Row %zu: %d\n", i, sum_row(row[i], 3));
+}
+
+int main(void)
+{
+    int grid[][3] = {{6, 7, 8}, {9, 10, 11}};
+    size_t count = sizeof grid / sizeof grid[0];
+    print_rows(grid, count);
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/rows.c" download>Save rows.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>rows.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra rows.c -o rows.exe
+.\rows.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra rows.c -o rows
+./rows</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>Count the rows where <code>grid</code> is still an array. One element of this outer array is an entire row.</li><li>Follow <code>row[0]</code> into <code>sum_row</code>. Its first element is 6. Add the next two elements.</li><li>When <code>i</code> reaches 1 the pointer advances by a complete row. Follow that row into the same function.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Row 0: 21
+Row 1: 30</pre></figure>
+
+<p>The first function steps by one integer. The second selects a row at a time. The row width is part of the pointed-to type. Passing a pointer to a pointer would describe a different arrangement of storage.</p>
+
+<h3>If your result is different</h3>
+
+<p>If the compiler reports incompatible pointers, compare the width in <code>grid[][3]</code> with the width in <code>(*row)[3]</code>. A cast would hide the mismatch.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Append a row <code>{1, 2, 3}</code> to the initializer. What else needs changing?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>No count needs editing. The size calculation picks up the third row and the extra line is Row 2: 6.</p>
+
+</details>
+
+<p><strong>2.</strong> Change <code>grid[1][0]</code> to 12. Which total changes?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>Only row 1 changes. It now gives 12 + 10 + 11, or 33.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="return-two-results.html">Previous · Return two values through pointers</a> · <a href="outline.html">All 120 topics</a> · <a href="choose-a-callback.html">Next workshop · Choose how to print each result</a></nav>
+
+</main></body></html>

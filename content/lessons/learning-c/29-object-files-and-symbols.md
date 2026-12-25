@@ -62,6 +62,30 @@ Use your own SDK include path on Linux. The -I option adds a directory used when
 
 Inspect runner.o with nm. It defines LessonEvaluate and refers to Umicom C functions. This demonstrates a chain of responsibilities rather than two unrelated successful compiles.
 
+## Match a use to a definition
+
+Which object can supply the function that `main.o` needs? If you have both object files and GNU `nm`, look up the same name twice. You can also follow the comparison in the source files.
+
+1. Look at `runner.h`. The semicolon ends a declaration. It tells the compiler how a caller may use the function.
+2. Look at `runner.c`. Find the opening brace after the corresponding function header. The function body is here.
+3. Run `nm out/main.o` followed by `nm out/runner.o`. Compare only the lines for `LessonEvaluate`.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Symbol table · typical GNU nm entries, addresses omitted</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">main.o      U  LessonEvaluate
+runner.o    T  LessonEvaluate</pre></figure>
+
+In this display `U` means the object refers to a name it does not define. `T` identifies code defined in the text section. The two entries fit together. On some systems you may see a leading underscore on the name.
+
+### Try it yourself
+
+If you add the header to the link command, can it replace `runner.o`? Find a name in `runner.c` that still needs a library.
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The header supplies a declaration. Only the compiled definition supplies the function body here. `umc_compile` and `umc_execute` are called in that body, so resolving `LessonEvaluate` still leaves work for the SDK libraries.
+
+</details>
+
 ## A controlled failure
 
 Try linking only main.o to a new output name. Expect a linker error for LessonEvaluate. This is an intentional exercise, not an instruction to change the production project. Supply runner.o and the libraries in the next lesson to complete the application.

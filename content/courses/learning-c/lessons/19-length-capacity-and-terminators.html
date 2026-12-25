@@ -23,6 +23,7 @@ MIT
 <h2 id="setup-recap">Setup recap</h2>
 <p>You can do the first exercise on paper. For the practical part, install a C23 compiler, CMake and Ninja using <a href="../terminal-lab.html">terminal setup</a>. The Framework exercise also requires the installed SDK described in <a href="../../umicom-development/lessons/37-use-a-framework-function-in-a-lab.html">the hashing lab</a>. That page supplies the complete PowerShell and Bash configure commands. Use a practice copy so experiments do not change your application sources.</p>
 <h2 id="count-the-elements">1. Count the elements</h2>
+<!-- The table now uses the three bytes from the Framework call so the two counts can be compared directly. The earlier example is retained for reference.
 <pre><code class="language-c">char name[8] = &quot;Ada&quot;;
 </code></pre>
 <table>
@@ -47,8 +48,77 @@ MIT
 </tr>
 </tbody>
 </table>
+-->
+
+<pre><code class="language-c">char name[8] = &quot;abc&quot;;
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Index</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4–7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stored value</td>
+<td>a</td>
+<td>b</td>
+<td>c</td>
+<td>zero</td>
+<td>zero</td>
+</tr>
+</tbody>
+</table>
 <p>The capacity is eight characters. The string length is three. The terminator is at index three. Initialising an array this way also zero-initialises the remaining elements. You may not write <code>name[8]</code>: the last valid index is seven.</p>
 <p><code>sizeof(name)</code> is eight because <code>name</code> is an array here. <code>strlen(name)</code> is three because it counts characters before the first zero. <code>strlen</code> requires an accessible terminator; it does not know the capacity and cannot make a damaged buffer safe.</p>
+
+<h2>Move the end of the string</h2>
+<p>What happens if you put a zero between two letters? The array is still eight characters wide. You can see the change by measuring it two ways.</p>
+<p>Create <code>string_end.c</code> in your practice folder. Use the same three letters as the Framework call below. You can do this part with just the C library.</p>
+<pre><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    char name[8] = "abc";
+    printf("%s: length %zu, capacity %zu\n", name, strlen(name), sizeof name);
+    name[1] = '\0';
+    printf("%s: length %zu, capacity %zu\n", name, strlen(name), sizeof name);
+    printf("At index 2: %c\n", name[2]);
+    return 0;
+}</code></pre>
+<details><summary>Build and run string_end.c</summary>
+<p>Save the file in <code>bits2banking-c</code>. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.</p>
+<p><strong>PowerShell with GCC</strong></p>
+<pre><code>gcc -std=c17 -Wall -Wextra string_end.c -o string_end.exe
+.\string_end.exe</code></pre>
+<p><strong>Microsoft Developer Command Prompt</strong></p>
+<pre><code>cl /W4 string_end.c
+string_end.exe</code></pre>
+<p><strong>Ubuntu with GCC 14</strong></p>
+<pre><code>gcc-14 -std=c17 -Wall -Wextra string_end.c -o string_end
+./string_end</code></pre>
+<p>On <strong>macOS</strong> use <code>clang</code> in place of <code>gcc-14</code>. On <strong>Raspberry Pi OS</strong> use <code>gcc</code>. Keep the rest of the command and the run line unchanged.</p>
+</details>
+
+<ol><li>Read the first line of output. <code>sizeof name</code> measures the array here, while <code>strlen</code> walks along it to the first zero.</li><li>Find index 1 in the table above. Replace the letter there with the zero character <code>\0</code>.</li><li>Compare the second line with the first. Then look at the single character printed from index 2.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · before and after one assignment</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">abc: length 3, capacity 8
+a: length 1, capacity 8
+At index 2: c</pre></figure>
+
+<p>Printing with <code>%s</code> stops at the first zero. Printing <code>name[2]</code> with <code>%c</code> reads that position directly. The letter after the new terminator is still there.</p>
+<h3>Try it yourself</h3>
+<p>Restore the original text. Change the assignment to <code>name[2] = '\0';</code> and leave out the last print call. What will the second line say?</p>
+<details><summary>Check your answer</summary>
+<p>It will say <code>ab: length 2, capacity 8</code>. Use the index of the first zero to predict the length. The zero itself still needs a place in the array.</p>
+</details>
+
 <h2 id="follow-a-real-framework-call">2. Follow a real Framework call</h2>
 <p>In the <code>framework-hash</code> lab, <code>UmiSha256Buffer(&quot;abc&quot;, 3U, hex)</code> reads exactly three bytes. It does not search for a terminator. It can therefore hash binary data containing zero bytes. The output <code>hex</code> needs 65 characters: 64 readable digest digits plus one terminator.</p>
 <p>This distinction is essential when an application imports a media file or reads a protocol message. The bytes of a file are not necessarily a C string. The application must preserve the actual byte count.</p>

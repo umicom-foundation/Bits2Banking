@@ -14,6 +14,10 @@ Complete Java classes and methods first. Use a JDK supported by the chosen stabl
 4. [Validate a release-check request](04-validate-a-release-check-request.md)
 5. [Test valid and invalid Spring requests](05-test-valid-and-invalid-spring-requests.md)
 
+## Service and web tests
+
+[Test the release grouping service](../../../videos/scripts/learning-spring-framework/release-groups/index.md) · [Start at lesson 6](../../../videos/scripts/learning-spring-framework/release-groups/006/lesson.md)
+
 ## Course outline: later topics
 
 <!-- Earlier course outline retained. The new lessons teach validation, service boundaries and tests. Validation, service boundaries, tests, persistence and native-service integration. -->

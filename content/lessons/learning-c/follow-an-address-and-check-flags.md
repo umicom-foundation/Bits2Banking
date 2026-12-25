@@ -86,6 +86,32 @@ In `flags & has_header`, the same ampersand has two operands. It means
 bitwise AND. It leaves just the selected bits, which makes the
 comparison with zero a yes-or-no test.
 
+## Which variable does the star change?
+
+Read `unsigned *selected = &flags;` aloud as “selected holds the address of flags”. There’s one set of flags. The pointer gives you another way to reach it.
+
+1. Just after the declaration of `selected`, insert `printf("%u %u\n", flags, *selected);` on a line of its own.
+2. Copy that print instruction after each of the three lines that changes the bits. Build and run with Step 4.
+3. Read the first four output lines in pairs. The left number comes from `flags`. The right number comes from following the pointer.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · first four lines</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">2 2
+3 3
+1 1
+5 5</pre></figure>
+
+Setting the header bit adds 1 to 2 here. Clearing the rows bit removes 2 from 3. Toggling the review bit turns 1 into 5. In every pair the same stored value is read twice.
+
+### Toggle the same bit again
+
+Repeat `*selected ^= reviewed;` just before the final report. Which facts remain true?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The second toggle clears the review bit. Only the header bit remains set. Both ways of reading the value give 1. Repeating an OR with the header mask would leave that bit set.
+
+</details>
+
 ## 3. Trace each change
 
 ```text

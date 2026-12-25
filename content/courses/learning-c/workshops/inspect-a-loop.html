@@ -1,0 +1,110 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/inspect-a-loop.html
+
+PURPOSE:
+Practise C topics 19, 44 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Does register make a loop faster? | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Does register make a loop faster?</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 19, 44</p>
+
+<p>Older C books recommend <code>register</code> for a loop counter. You can check what your compiler does with that suggestion by changing a single word and comparing the assembly.</p>
+
+<p>A register is a small storage location in the processor. In C17 the compiler may ignore a register hint. It can also remove work if it can prove what the result will be.</p>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>loop.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+
+unsigned sum(const unsigned *values, size_t count)
+{
+    unsigned total = 0;
+    for (register size_t i = 0; i &lt; count; ++i)
+        total += values[i];
+    return total;
+}
+
+int main(void)
+{
+    unsigned values[] = {2, 1, 3};
+    printf("Total: %u\n", sum(values, 3));
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/loop.c" download>Save loop.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>loop.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra loop.c -o loop.exe
+.\loop.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra loop.c -o loop
+./loop</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>Follow <code>i</code> from 0 through 2. Write down the total each time.</li><li>Stop when <code>i</code> reaches 3. No element at index 3 belongs to this array.</li><li>Build once to check the arithmetic. Then use the listing commands below.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Total: 6</pre></figure>
+
+<p>The running totals are 2, 3 and 6. A compiler can use registers for <code>total</code> as well, even though the declaration contains no hint.</p>
+
+<h2>Make one controlled comparison</h2>
+
+<p>Use GCC in either terminal. Keep the same optimisation level for the first comparison.</p>
+
+<pre><code class="language-text">gcc -std=c17 -O2 -S loop.c -o with-hint.s</code></pre>
+
+<p>Save a second copy as <code>plain.c</code>. In that copy replace <code>register size_t i</code> with <code>size_t i</code>. Leave the rest alone.</p>
+
+<pre><code class="language-text">gcc -std=c17 -O2 -S plain.c -o without-hint.s
+gcc -std=c17 -O0 -S plain.c -o unoptimised.s</code></pre>
+
+<p>Compare the instructions under <code>sum</code> in the two optimised files first. Ignore file names and line numbers. Then compare the files built from <code>plain.c</code>. That second comparison changes optimisation alone.</p>
+
+<h3>If your result is different</h3>
+
+<p>If you cannot find a loop in <code>main</code>, look for the separate definition of <code>sum</code>. The compiler might already know the answer for this particular array.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Do identical instructions prove that the hint makes the program faster?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>No. They show the compiler chose the same instructions for this build. A performance claim would need measurements on the intended machine.</p>
+
+</details>
+
+<p><strong>2.</strong> What must change if you want to take the address of <code>i</code> in C17?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>Use an ordinary declaration without <code>register</code>. C17 does not permit applying the address operator to a variable declared with that storage class.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="group-expressions.html">Previous · Which operator goes first?</a> · <a href="outline.html">All 120 topics</a> · <a href="leave-a-function.html">Next workshop · Use one exit path to close a file</a></nav>
+
+</main></body></html>

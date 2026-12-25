@@ -1613,6 +1613,20 @@ nav:
           - "Compare two approaches by course": simple-steps/compare/index.md
           - "Acceptance checks by course": simple-steps/check/index.md
           - "Develop with Umicom C": lessons/03-native-code/developing-with-umicom-c/index.md
+          - "011–014 · Whole weeks and remaining days":
+              - "Guide": videos/scripts/learning-umicom-c/weeks/index.md
+              - "011 · Count complete weeks":
+                  - Lesson: videos/scripts/learning-umicom-c/weeks/011/lesson.md
+                  - Script: videos/scripts/learning-umicom-c/weeks/011/script.md
+              - "012 · Find the days left over":
+                  - Lesson: videos/scripts/learning-umicom-c/weeks/012/lesson.md
+                  - Script: videos/scripts/learning-umicom-c/weeks/012/script.md
+              - "013 · Distinguish zero from an invalid input":
+                  - Lesson: videos/scripts/learning-umicom-c/weeks/013/lesson.md
+                  - Script: videos/scripts/learning-umicom-c/weeks/013/script.md
+              - "014 · Count weeks needed to cover every day":
+                  - Lesson: videos/scripts/learning-umicom-c/weeks/014/lesson.md
+                  - Script: videos/scripts/learning-umicom-c/weeks/014/script.md
           - "Build with the installed Framework SDK": simple-steps/framework-sdk-venue-report/index.md
           - "Prepare and verify boot media": simple-steps/boot-media/index.md
           - "Review a virtual PC": simple-steps/boot-media/review-a-pc-guest.md
@@ -1865,6 +1879,177 @@ nav:
                   - "Check the posted total": lessons/02-programming/first-csharp-statements/04-check-the-total.md
           - "Learning C":
               - Overview: lessons/learning-c/index.md
+              - "C video scripts":
+                  - "Series guide": videos/scripts/learning-c/outline/index.md
+                  - "001–010 · The first program":
+                      - "001 · Set up the development environment": videos/scripts/learning-c/outline/001/script.md
+                      - "002 · Compilers and interpreters": videos/scripts/learning-c/outline/002/script.md
+                      - "003 · How a C compiler works": videos/scripts/learning-c/outline/003/script.md
+                      - "004 · ANSI C89, C99, C11 and C17": videos/scripts/learning-c/outline/004/script.md
+                      - "005 · The C language": videos/scripts/learning-c/outline/005/script.md
+                      - "006 · Reserved words and syntax": videos/scripts/learning-c/outline/006/script.md
+                      - "007 · Comments": videos/scripts/learning-c/outline/007/script.md
+                      - "008 · The main function": videos/scripts/learning-c/outline/008/script.md
+                      - "009 · Variables and declarations": videos/scripts/learning-c/outline/009/script.md
+                      - "010 · C keyword table and examples": videos/scripts/learning-c/outline/010/script.md
+                  - "011–021 · Values, input and compilation":
+                      - "011 · int, char, float and double": videos/scripts/learning-c/outline/011/script.md
+                      - "012 · Type conversion": videos/scripts/learning-c/outline/012/script.md
+                      - "013 · Constants and expressions": videos/scripts/learning-c/outline/013/script.md
+                      - "014 · Printing with printf": videos/scripts/learning-c/outline/014/script.md
+                      - "015 · Reading with scanf": videos/scripts/learning-c/outline/015/script.md
+                      - "016 · The assignment statement": videos/scripts/learning-c/outline/016/script.md
+                      - "017 · Preprocess, compile, assemble and link": videos/scripts/learning-c/outline/017/script.md
+                      - "018 · Compile and run a program": videos/scripts/learning-c/outline/018/script.md
+                      - "019 · C to assembly with gcc -S": videos/scripts/learning-c/outline/019/script.md
+                      - "020 · Summary of C rules": videos/scripts/learning-c/outline/020/script.md
+                      - "021 · Headers, #include, #define and macros": videos/scripts/learning-c/outline/021/script.md
+                  - "022–037 · Input, output, expressions and debugging":
+                      - "022 · Operators and input or output": videos/scripts/learning-c/outline/022/script.md
+                      - "023 · Arithmetic operators": videos/scripts/learning-c/outline/023/script.md
+                      - "024 · Formatted output": videos/scripts/learning-c/outline/024/script.md
+                      - "025 · Input and output fields": videos/scripts/learning-c/outline/025/script.md
+                      - "026 · Control characters": videos/scripts/learning-c/outline/026/script.md
+                      - "027 · Octal, hexadecimal and Unicode escapes": videos/scripts/learning-c/outline/027/script.md
+                      - "028 · Character input and output": videos/scripts/learning-c/outline/028/script.md
+                      - "029 · Integer division and the % operator": videos/scripts/learning-c/outline/029/script.md
+                      - "030 · Relational operators": videos/scripts/learning-c/outline/030/script.md
+                      - "031 · The ternary operator": videos/scripts/learning-c/outline/031/script.md
+                      - "032 · Unary operators": videos/scripts/learning-c/outline/032/script.md
+                      - "033 · Address and indirection operators": videos/scripts/learning-c/outline/033/script.md
+                      - "034 · Bitwise operators": videos/scripts/learning-c/outline/034/script.md
+                      - "035 · Compound assignment": videos/scripts/learning-c/outline/035/script.md
+                      - "036 · Operator precedence and associativity": videos/scripts/learning-c/outline/036/script.md
+                      - "037 · Compiler warnings, tracing and GDB": videos/scripts/learning-c/outline/037/script.md
+                  - "038–050 · Control flow":
+                      - "038 · Choosing the next statement": videos/scripts/learning-c/outline/038/script.md
+                      - "039 · The if statement": videos/scripts/learning-c/outline/039/script.md
+                      - "040 · The if and else branches": videos/scripts/learning-c/outline/040/script.md
+                      - "041 · The while loop": videos/scripts/learning-c/outline/041/script.md
+                      - "042 · The for loop": videos/scripts/learning-c/outline/042/script.md
+                      - "043 · Nested loops": videos/scripts/learning-c/outline/043/script.md
+                      - "044 · The register hint and loop speed": videos/scripts/learning-c/outline/044/script.md
+                      - "045 · GCC inline and extended assembly": videos/scripts/learning-c/outline/045/script.md
+                      - "046 · Unconditional branching": videos/scripts/learning-c/outline/046/script.md
+                      - "047 · The goto statement": videos/scripts/learning-c/outline/047/script.md
+                      - "048 · The continue statement": videos/scripts/learning-c/outline/048/script.md
+                      - "049 · The break statement": videos/scripts/learning-c/outline/049/script.md
+                      - "050 · The switch statement": videos/scripts/learning-c/outline/050/script.md
+                  - "051–061 · Arrays, text and searching":
+                      - "051 · Arrays and pointers": videos/scripts/learning-c/outline/051/script.md
+                      - "052 · Defining a string": videos/scripts/learning-c/outline/052/script.md
+                      - "053 · Character arrays": videos/scripts/learning-c/outline/053/script.md
+                      - "054 · Character pointers": videos/scripts/learning-c/outline/054/script.md
+                      - "055 · Allocating space for text": videos/scripts/learning-c/outline/055/script.md
+                      - "056 · Arrays of strings": videos/scripts/learning-c/outline/056/script.md
+                      - "057 · ASCII conversion table": videos/scripts/learning-c/outline/057/script.md
+                      - "058 · Strings and substrings": videos/scripts/learning-c/outline/058/script.md
+                      - "059 · Tables and matrices": videos/scripts/learning-c/outline/059/script.md
+                      - "060 · Subscripted numerical variables": videos/scripts/learning-c/outline/060/script.md
+                      - "061 · Bubble sort, binary search and qsort": videos/scripts/learning-c/outline/061/script.md
+                  - "062–082 · Functions, maths and memory":
+                      - "062 · Functions": videos/scripts/learning-c/outline/062/script.md
+                      - "063 · Standard library headers": videos/scripts/learning-c/outline/063/script.md
+                      - "064 · Standard arithmetic functions": videos/scripts/learning-c/outline/064/script.md
+                      - "065 · sin, cos and tan": videos/scripts/learning-c/outline/065/script.md
+                      - "066 · asin, acos and atan": videos/scripts/learning-c/outline/066/script.md
+                      - "067 · hypot": videos/scripts/learning-c/outline/067/script.md
+                      - "068 · sqrt": videos/scripts/learning-c/outline/068/script.md
+                      - "069 · exp": videos/scripts/learning-c/outline/069/script.md
+                      - "070 · log and log10": videos/scripts/learning-c/outline/070/script.md
+                      - "071 · abs, fabs and labs": videos/scripts/learning-c/outline/071/script.md
+                      - "072 · The non-standard poly function": videos/scripts/learning-c/outline/072/script.md
+                      - "073 · Scope, lifetime and storage classes": videos/scripts/learning-c/outline/073/script.md
+                      - "074 · User-defined functions": videos/scripts/learning-c/outline/074/script.md
+                      - "075 · Pointers and functions": videos/scripts/learning-c/outline/075/script.md
+                      - "076 · Pointers to variables": videos/scripts/learning-c/outline/076/script.md
+                      - "077 · Pointers to strings": videos/scripts/learning-c/outline/077/script.md
+                      - "078 · Pointers to arrays": videos/scripts/learning-c/outline/078/script.md
+                      - "079 · Calling conventions and separate assembly files": videos/scripts/learning-c/outline/079/script.md
+                      - "080 · Function pointers and callbacks": videos/scripts/learning-c/outline/080/script.md
+                      - "081 · Recursion": videos/scripts/learning-c/outline/081/script.md
+                      - "082 · malloc, calloc, realloc and free": videos/scripts/learning-c/outline/082/script.md
+                  - "083–094 · Streams, files and builds":
+                      - "083 · Streams and files": videos/scripts/learning-c/outline/083/script.md
+                      - "084 · Text and binary files": videos/scripts/learning-c/outline/084/script.md
+                      - "085 · File opening modes": videos/scripts/learning-c/outline/085/script.md
+                      - "086 · Library file functions": videos/scripts/learning-c/outline/086/script.md
+                      - "087 · Sequential files": videos/scripts/learning-c/outline/087/script.md
+                      - "088 · Command-line arguments": videos/scripts/learning-c/outline/088/script.md
+                      - "089 · Errors and end of file": videos/scripts/learning-c/outline/089/script.md
+                      - "090 · fread and fwrite": videos/scripts/learning-c/outline/090/script.md
+                      - "091 · fscanf and fprintf": videos/scripts/learning-c/outline/091/script.md
+                      - "092 · Random access": videos/scripts/learning-c/outline/092/script.md
+                      - "093 · Make, CMake and libraries": videos/scripts/learning-c/outline/093/script.md
+                      - "094 · Multiple source files, headers and Makefiles": videos/scripts/learning-c/outline/094/script.md
+                  - "095–103 · Types and records":
+                      - "095 · Defined data types": videos/scripts/learning-c/outline/095/script.md
+                      - "096 · typedef": videos/scripts/learning-c/outline/096/script.md
+                      - "097 · Enumerated types": videos/scripts/learning-c/outline/097/script.md
+                      - "098 · Structures": videos/scripts/learning-c/outline/098/script.md
+                      - "099 · Arrays of structures": videos/scripts/learning-c/outline/099/script.md
+                      - "100 · Unions": videos/scripts/learning-c/outline/100/script.md
+                      - "101 · Bitfields": videos/scripts/learning-c/outline/101/script.md
+                      - "102 · Structure pointers and the arrow operator": videos/scripts/learning-c/outline/102/script.md
+                      - "103 · Linked lists": videos/scripts/learning-c/outline/103/script.md
+                  - "104–110 · Desktop and command-line applications":
+                      - "104 · GTK4 widgets, callbacks and the event loop": videos/scripts/learning-c/outline/104/script.md
+                      - "105 · GtkApplication, buttons and signals": videos/scripts/learning-c/outline/105/script.md
+                      - "106 · Layouts, dialogs and menus": videos/scripts/learning-c/outline/106/script.md
+                      - "107 · Qt for C programmers": videos/scripts/learning-c/outline/107/script.md
+                      - "108 · SQLite, libcurl, SDL2 and ncurses": videos/scripts/learning-c/outline/108/script.md
+                      - "109 · Command-line capstone": videos/scripts/learning-c/outline/109/script.md
+                      - "110 · Undefined behaviour and buffer overflows": videos/scripts/learning-c/outline/110/script.md
+                  - "111–120 · Editing from the terminal":
+                      - "111 · Line editors": videos/scripts/learning-c/outline/111/script.md
+                      - "112 · Opening a file in ed": videos/scripts/learning-c/outline/112/script.md
+                      - "113 · Append with a": videos/scripts/learning-c/outline/113/script.md
+                      - "114 · List with l": videos/scripts/learning-c/outline/114/script.md
+                      - "115 · Write with w": videos/scripts/learning-c/outline/115/script.md
+                      - "116 · Change with c": videos/scripts/learning-c/outline/116/script.md
+                      - "117 · Insert with i": videos/scripts/learning-c/outline/117/script.md
+                      - "118 · Delete with d": videos/scripts/learning-c/outline/118/script.md
+                      - "119 · Move and transcribe with m and t": videos/scripts/learning-c/outline/119/script.md
+                      - "120 · Search and exit": videos/scripts/learning-c/outline/120/script.md
+              - "121–124 · Track words in a report":
+                  - "Guide": videos/scripts/learning-c/practical/index.md
+                  - "121 · Find the first column of each word":
+                      - Lesson: videos/scripts/learning-c/practical/121/lesson.md
+                      - Script: videos/scripts/learning-c/practical/121/script.md
+                  - "122 · Keep the start and end of a match":
+                      - Lesson: videos/scripts/learning-c/practical/122/lesson.md
+                      - Script: videos/scripts/learning-c/practical/122/script.md
+                  - "123 · List every whole-word match":
+                      - Lesson: videos/scripts/learning-c/practical/123/lesson.md
+                      - Script: videos/scripts/learning-c/practical/123/script.md
+                  - "124 · Find two words next to each other":
+                      - Lesson: videos/scripts/learning-c/practical/124/lesson.md
+                      - Script: videos/scripts/learning-c/practical/124/script.md
+              - "C topic guide and workshops":
+                  - "All 120 topics": lessons/learning-c/workshops/outline.md
+                  - "Which C standard is my compiler using?": lessons/learning-c/workshops/check-the-compiler.md
+                  - "Read a C program one statement at a time": lessons/learning-c/workshops/read-a-statement.md
+                  - "How big is an int on this computer?": lessons/learning-c/workshops/measure-c-types.md
+                  - "Why did the average lose its decimal places?": lessons/learning-c/workshops/division-and-conversion.md
+                  - "Read three numbers with scanf": lessons/learning-c/workshops/read-three-numbers.md
+                  - "Set the width and precision of a report": lessons/learning-c/workshops/format-a-report.md
+                  - "Follow a calculation through GCC and Clang": lessons/learning-c/workshops/inside-the-compiler.md
+                  - "Follow a macro through the preprocessor": lessons/learning-c/workshops/trace-a-macro.md
+                  - "Which operator goes first?": lessons/learning-c/workshops/group-expressions.md
+                  - "Does register make a loop faster?": lessons/learning-c/workshops/inspect-a-loop.md
+                  - "Use one exit path to close a file": lessons/learning-c/workshops/leave-a-function.md
+                  - "Which part of a string can I change?": lessons/learning-c/workshops/text-and-pointers.md
+                  - "Allocate enough space for a copy": lessons/learning-c/workshops/allocate-a-string.md
+                  - "Find a substring in an array of labels": lessons/learning-c/workshops/search-labels.md
+                  - "Evaluate a polynomial without a special library": lessons/learning-c/workshops/evaluate-a-polynomial.md
+                  - "Which file owns the counter?": lessons/learning-c/workshops/scope-and-lifetime.md
+                  - "Return two values through pointers": lessons/learning-c/workshops/return-two-results.md
+                  - "Pass a row or a whole table to a function": lessons/learning-c/workshops/pass-a-row.md
+                  - "Choose how to print each result": lessons/learning-c/workshops/choose-a-callback.md
+                  - "Which file mode keeps the earlier entries?": lessons/learning-c/workshops/file-modes.md
+                  - "Choose a file function and check its result": lessons/learning-c/workshops/stream-functions.md
+                  - "Walk through an array of structures": lessons/learning-c/workshops/record-pointers.md
+                  - "Call a C function from a Qt window": lessons/learning-c/workshops/qt-for-c.md
               - "C basics · Equipment loans":
                   - "Course contents": lessons/learning-c/equipment-desk/index.md
                   - "Set up an editor and a C compiler": lessons/learning-c/equipment-desk/01-set-up.md
@@ -4577,6 +4762,20 @@ nav:
               - "Reconcile counts, gross totals and status": lessons/09-treasury-tms-calypso/introduction-to-treasury-management-systems/20-reconcile-counts-gross-totals-and-status.md
               - "Call the Framework treasury contract from C and C++": lessons/09-treasury-tms-calypso/introduction-to-treasury-management-systems/21-call-framework-from-c-and-cpp.md
               - "Use one native treasury service from Java and Kotlin": lessons/09-treasury-tms-calypso/introduction-to-treasury-management-systems/22-use-one-native-service-from-java-and-kotlin.md
+              - "023–026 · Reconcile a cash forecast and an export":
+                  - "Guide": videos/scripts/treasury/reconciliation/index.md
+                  - "023 · Read the direction of a cash movement":
+                      - Lesson: videos/scripts/treasury/reconciliation/023/lesson.md
+                      - Script: videos/scripts/treasury/reconciliation/023/script.md
+                  - "024 · Compare totals before matching rows":
+                      - Lesson: videos/scripts/treasury/reconciliation/024/lesson.md
+                      - Script: videos/scripts/treasury/reconciliation/024/script.md
+                  - "025 · Identify the unmatched references":
+                      - Lesson: videos/scripts/treasury/reconciliation/025/lesson.md
+                      - Script: videos/scripts/treasury/reconciliation/025/script.md
+                  - "026 · Write an exception review":
+                      - Lesson: videos/scripts/treasury/reconciliation/026/lesson.md
+                      - Script: videos/scripts/treasury/reconciliation/026/script.md
       - Software engineering:
           - "Automated Testing with Umicom Framework":
               - Overview: lessons/05-engineering/automated-testing-with-umicom/index.md
@@ -4968,6 +5167,20 @@ nav:
       - Umicom Framework and operating systems:
           - "Umicom Framework Development":
               - Overview: lessons/umicom-development/index.md
+              - "001–004 · Manage a buffer within a byte limit":
+                  - "Guide": videos/scripts/umicom-framework/budgeted-buffer/index.md
+                  - "001 · Read a memory budget":
+                      - Lesson: videos/scripts/umicom-framework/budgeted-buffer/001/lesson.md
+                      - Script: videos/scripts/umicom-framework/budgeted-buffer/001/script.md
+                  - "002 · Keep the original after a refused resize":
+                      - Lesson: videos/scripts/umicom-framework/budgeted-buffer/002/lesson.md
+                      - Script: videos/scripts/umicom-framework/budgeted-buffer/002/script.md
+                  - "003 · Trace a successful copy and resize":
+                      - Lesson: videos/scripts/umicom-framework/budgeted-buffer/003/lesson.md
+                      - Script: videos/scripts/umicom-framework/budgeted-buffer/003/script.md
+                  - "004 · Release the last buffer before closing its owner":
+                      - Lesson: videos/scripts/umicom-framework/budgeted-buffer/004/lesson.md
+                      - Script: videos/scripts/umicom-framework/budgeted-buffer/004/script.md
               - "First application: one example from source to a window":
                   - "Introduction to C programming": lessons/umicom-development/01-introduction-to-c.md
                   - "Introduction to Umicom Framework": lessons/umicom-development/02-introduction-to-framework.md
@@ -5898,6 +6111,20 @@ nav:
                   - "Test a receipt endpoint": "lessons/04-web/learning-spring-framework/03-test-a-receipt-endpoint.md"
                   - "Validate a release-check request": "lessons/04-web/learning-spring-framework/04-validate-a-release-check-request.md"
                   - "Test valid and invalid Spring requests": "lessons/04-web/learning-spring-framework/05-test-valid-and-invalid-spring-requests.md"
+                  - "006–009 · Test the release grouping service":
+                      - "Guide": videos/scripts/learning-spring-framework/release-groups/index.md
+                      - "006 · Test an empty set of checks":
+                          - Lesson: videos/scripts/learning-spring-framework/release-groups/006/lesson.md
+                          - Script: videos/scripts/learning-spring-framework/release-groups/006/script.md
+                      - "007 · Check the largest permitted input":
+                          - Lesson: videos/scripts/learning-spring-framework/release-groups/007/lesson.md
+                          - Script: videos/scripts/learning-spring-framework/release-groups/007/script.md
+                      - "008 · Check both fields in a web response":
+                          - Lesson: videos/scripts/learning-spring-framework/release-groups/008/lesson.md
+                          - Script: videos/scripts/learning-spring-framework/release-groups/008/script.md
+                      - "009 · Explain two different bad requests":
+                          - Lesson: videos/scripts/learning-spring-framework/release-groups/009/lesson.md
+                          - Script: videos/scripts/learning-spring-framework/release-groups/009/script.md
               - "Learning React":
                   - "Components and their inputs": "lessons/04-web/learning-react/01-components-and-inputs.md"
                   - "Clicks and visible state": "lessons/04-web/learning-react/02-clicks-and-visible-state.md"
@@ -7397,6 +7624,1862 @@ nav:
           - Original book catalogue and downloads: books/original-book-catalogue.md
       - Videos:
           - Video series: videos/index.md
+          - "Language demonstrations":
+              - "D":
+                  - "Start here": videos/scripts/learning-d/practical/index.md
+                  - "Compare four languages": videos/scripts/learning-d/practical/compare.md
+                  - "001–006 · From a saved file to a changing value":
+                      - "001 · From a D source file to a program":
+                          - Lesson: videos/scripts/learning-d/practical/001/lesson.md
+                          - Script: videos/scripts/learning-d/practical/001/script.md
+                      - "002 · Read an import and a call":
+                          - Lesson: videos/scripts/learning-d/practical/002/lesson.md
+                          - Script: videos/scripts/learning-d/practical/002/script.md
+                      - "003 · Comments and punctuation":
+                          - Lesson: videos/scripts/learning-d/practical/003/lesson.md
+                          - Script: videos/scripts/learning-d/practical/003/script.md
+                      - "004 · Name a whole number":
+                          - Lesson: videos/scripts/learning-d/practical/004/lesson.md
+                          - Script: videos/scripts/learning-d/practical/004/script.md
+                      - "005 · Choose a type for each field":
+                          - Lesson: videos/scripts/learning-d/practical/005/lesson.md
+                          - Script: videos/scripts/learning-d/practical/005/script.md
+                      - "006 · Update a running count":
+                          - Lesson: videos/scripts/learning-d/practical/006/lesson.md
+                          - Script: videos/scripts/learning-d/practical/006/script.md
+                  - "007–012 · Types, arithmetic and keyboard input":
+                      - "007 · Inferred and fixed values":
+                          - Lesson: videos/scripts/learning-d/practical/007/lesson.md
+                          - Script: videos/scripts/learning-d/practical/007/script.md
+                      - "008 · Divide checks into groups":
+                          - Lesson: videos/scripts/learning-d/practical/008/lesson.md
+                          - Script: videos/scripts/learning-d/practical/008/script.md
+                      - "009 · Keep the fractional part of a mean":
+                          - Lesson: videos/scripts/learning-d/practical/009/lesson.md
+                          - Script: videos/scripts/learning-d/practical/009/script.md
+                      - "010 · Read a line from the keyboard":
+                          - Lesson: videos/scripts/learning-d/practical/010/lesson.md
+                          - Script: videos/scripts/learning-d/practical/010/script.md
+                      - "011 · Convert a typed count":
+                          - Lesson: videos/scripts/learning-d/practical/011/lesson.md
+                          - Script: videos/scripts/learning-d/practical/011/script.md
+                      - "012 · Compare values at a boundary":
+                          - Lesson: videos/scripts/learning-d/practical/012/lesson.md
+                          - Script: videos/scripts/learning-d/practical/012/script.md
+                  - "013–018 · Decisions and loops":
+                      - "013 · Warn when a count exceeds the plan":
+                          - Lesson: videos/scripts/learning-d/practical/013/lesson.md
+                          - Script: videos/scripts/learning-d/practical/013/script.md
+                      - "014 · Choose between two outcomes":
+                          - Lesson: videos/scripts/learning-d/practical/014/lesson.md
+                          - Script: videos/scripts/learning-d/practical/014/script.md
+                      - "015 · Separate invalid, complete and pending":
+                          - Lesson: videos/scripts/learning-d/practical/015/lesson.md
+                          - Script: videos/scripts/learning-d/practical/015/script.md
+                      - "016 · Match a build status with switch":
+                          - Lesson: videos/scripts/learning-d/practical/016/lesson.md
+                          - Script: videos/scripts/learning-d/practical/016/script.md
+                      - "017 · Repeat with while":
+                          - Lesson: videos/scripts/learning-d/practical/017/lesson.md
+                          - Script: videos/scripts/learning-d/practical/017/script.md
+                      - "018 · Count passes with for":
+                          - Lesson: videos/scripts/learning-d/practical/018/lesson.md
+                          - Script: videos/scripts/learning-d/practical/018/script.md
+                  - "019–024 · Arrays, functions and reports":
+                      - "019 · Read an array using foreach":
+                          - Lesson: videos/scripts/learning-d/practical/019/lesson.md
+                          - Script: videos/scripts/learning-d/practical/019/script.md
+                      - "020 · Write and call a function":
+                          - Lesson: videos/scripts/learning-d/practical/020/lesson.md
+                          - Script: videos/scripts/learning-d/practical/020/script.md
+                      - "021 · Choose when to skip or stop":
+                          - Lesson: videos/scripts/learning-d/practical/021/lesson.md
+                          - Script: videos/scripts/learning-d/practical/021/script.md
+                      - "022 · Give a state a name":
+                          - Lesson: videos/scripts/learning-d/practical/022/lesson.md
+                          - Script: videos/scripts/learning-d/practical/022/script.md
+                      - "023 · Group two counts in a struct":
+                          - Lesson: videos/scripts/learning-d/practical/023/lesson.md
+                          - Script: videos/scripts/learning-d/practical/023/script.md
+                      - "024 · Build a short check report":
+                          - Lesson: videos/scripts/learning-d/practical/024/lesson.md
+                          - Script: videos/scripts/learning-d/practical/024/script.md
+                  - "025–030 · Contracts and reusable calculations":
+                      - "025 · Follow a call from main":
+                          - Lesson: videos/scripts/learning-d/practical/025/lesson.md
+                          - Script: videos/scripts/learning-d/practical/025/script.md
+                      - "026 · Separate contracts from unit tests":
+                          - Lesson: videos/scripts/learning-d/practical/026/lesson.md
+                          - Script: videos/scripts/learning-d/practical/026/script.md
+                      - "027 · Group release checks in one result":
+                          - Lesson: videos/scripts/learning-d/practical/027/lesson.md
+                          - Script: videos/scripts/learning-d/practical/027/script.md
+                      - "028 · Reuse a calculation across a sequence":
+                          - Lesson: videos/scripts/learning-d/practical/028/lesson.md
+                          - Script: videos/scripts/learning-d/practical/028/script.md
+                      - "029 · Decide whether to share or copy":
+                          - Lesson: videos/scripts/learning-d/practical/029/lesson.md
+                          - Script: videos/scripts/learning-d/practical/029/script.md
+                      - "030 · Import one function by name":
+                          - Lesson: videos/scripts/learning-d/practical/030/lesson.md
+                          - Script: videos/scripts/learning-d/practical/030/script.md
+                  - "031–037 · Slices, bounds and unit tests":
+                      - "031 · Read through a const slice":
+                          - Lesson: videos/scripts/learning-d/practical/031/lesson.md
+                          - Script: videos/scripts/learning-d/practical/031/script.md
+                      - "032 · Check related lengths before indexing":
+                          - Lesson: videos/scripts/learning-d/practical/032/lesson.md
+                          - Script: videos/scripts/learning-d/practical/032/script.md
+                      - "033 · Read a half-open range":
+                          - Lesson: videos/scripts/learning-d/practical/033/lesson.md
+                          - Script: videos/scripts/learning-d/practical/033/script.md
+                      - "034 · Allocate the result once":
+                          - Lesson: videos/scripts/learning-d/practical/034/lesson.md
+                          - Script: videos/scripts/learning-d/practical/034/script.md
+                      - "035 · Stop a batch on the first error":
+                          - Lesson: videos/scripts/learning-d/practical/035/lesson.md
+                          - Script: videos/scripts/learning-d/practical/035/script.md
+                      - "036 · Accept an empty list":
+                          - Lesson: videos/scripts/learning-d/practical/036/lesson.md
+                          - Script: videos/scripts/learning-d/practical/036/script.md
+                      - "037 · Keep diagnostic checks active":
+                          - Lesson: videos/scripts/learning-d/practical/037/lesson.md
+                          - Script: videos/scripts/learning-d/practical/037/script.md
+                  - "038–044 · Progress, types and C linkage":
+                      - "038 · Calculate progress in the right order":
+                          - Lesson: videos/scripts/learning-d/practical/038/lesson.md
+                          - Script: videos/scripts/learning-d/practical/038/script.md
+                      - "039 · Trace an indexed collection":
+                          - Lesson: videos/scripts/learning-d/practical/039/lesson.md
+                          - Script: videos/scripts/learning-d/practical/039/script.md
+                      - "040 · Compare a struct copy with a class reference":
+                          - Lesson: videos/scripts/learning-d/practical/040/lesson.md
+                          - Script: videos/scripts/learning-d/practical/040/script.md
+                      - "041 · Read a function’s memory promises":
+                          - Lesson: videos/scripts/learning-d/practical/041/lesson.md
+                          - Script: videos/scripts/learning-d/practical/041/script.md
+                      - "042 · Evaluate a template at compile time":
+                          - Lesson: videos/scripts/learning-d/practical/042/lesson.md
+                          - Script: videos/scripts/learning-d/practical/042/script.md
+                      - "043 · Read field names from a type":
+                          - Lesson: videos/scripts/learning-d/practical/043/lesson.md
+                          - Script: videos/scripts/learning-d/practical/043/script.md
+                      - "044 · Give a function C linkage":
+                          - Lesson: videos/scripts/learning-d/practical/044/lesson.md
+                          - Script: videos/scripts/learning-d/practical/044/script.md
+                  - "045–052 · Callbacks, metadata and ownership":
+                      - "045 · Read keywords in context":
+                          - Lesson: videos/scripts/learning-d/practical/045/lesson.md
+                          - Script: videos/scripts/learning-d/practical/045/script.md
+                      - "046 · Compare a pointer with a delegate":
+                          - Lesson: videos/scripts/learning-d/practical/046/lesson.md
+                          - Script: videos/scripts/learning-d/practical/046/script.md
+                      - "047 · Observe cleanup on early return":
+                          - Lesson: videos/scripts/learning-d/practical/047/lesson.md
+                          - Script: videos/scripts/learning-d/practical/047/script.md
+                      - "048 · Check a class conversion":
+                          - Lesson: videos/scripts/learning-d/practical/048/lesson.md
+                          - Script: videos/scripts/learning-d/practical/048/script.md
+                      - "049 · Pass context into a C callback":
+                          - Lesson: videos/scripts/learning-d/practical/049/lesson.md
+                          - Script: videos/scripts/learning-d/practical/049/script.md
+                      - "050 · Read a field label at compile time":
+                          - Lesson: videos/scripts/learning-d/practical/050/lesson.md
+                          - Script: videos/scripts/learning-d/practical/050/script.md
+                      - "051 · Choose a width before running":
+                          - Lesson: videos/scripts/learning-d/practical/051/lesson.md
+                          - Script: videos/scripts/learning-d/practical/051/script.md
+                      - "052 · Keep a snapshot beside a view":
+                          - Lesson: videos/scripts/learning-d/practical/052/lesson.md
+                          - Script: videos/scripts/learning-d/practical/052/script.md
+                  - "053–060 · Validate data and protect state":
+                      - "053 · Tell missing keys from zero":
+                          - Lesson: videos/scripts/learning-d/practical/053/lesson.md
+                          - Script: videos/scripts/learning-d/practical/053/script.md
+                      - "054 · Enforce a declared range":
+                          - Lesson: videos/scripts/learning-d/practical/054/lesson.md
+                          - Script: videos/scripts/learning-d/practical/054/script.md
+                      - "055 · Inspect a bounded binary field":
+                          - Lesson: videos/scripts/learning-d/practical/055/lesson.md
+                          - Script: videos/scripts/learning-d/practical/055/script.md
+                      - "056 · Own a line before advancing":
+                          - Lesson: videos/scripts/learning-d/practical/056/lesson.md
+                          - Script: videos/scripts/learning-d/practical/056/script.md
+                      - "057 · Compare ref and out on failure":
+                          - Lesson: videos/scripts/learning-d/practical/057/lesson.md
+                          - Script: videos/scripts/learning-d/practical/057/script.md
+                      - "058 · Validate a state before dispatch":
+                          - Lesson: videos/scripts/learning-d/practical/058/lesson.md
+                          - Script: videos/scripts/learning-d/practical/058/script.md
+                      - "059 · Count lazy evaluations":
+                          - Lesson: videos/scripts/learning-d/practical/059/lesson.md
+                          - Script: videos/scripts/learning-d/practical/059/script.md
+                      - "060 · Protect a request budget":
+                          - Lesson: videos/scripts/learning-d/practical/060/lesson.md
+                          - Script: videos/scripts/learning-d/practical/060/script.md
+                  - "061–068 · Modules, storage and threads":
+                      - "061 · Give an imported module a short name":
+                          - Lesson: videos/scripts/learning-d/practical/061/lesson.md
+                          - Script: videos/scripts/learning-d/practical/061/script.md
+                      - "062 · Reuse a bounded counter":
+                          - Lesson: videos/scripts/learning-d/practical/062/lesson.md
+                          - Script: videos/scripts/learning-d/practical/062/script.md
+                      - "063 · Copy a grid of colour values":
+                          - Lesson: videos/scripts/learning-d/practical/063/lesson.md
+                          - Script: videos/scripts/learning-d/practical/063/script.md
+                      - "064 · Count UTF-8 bytes and code points":
+                          - Lesson: videos/scripts/learning-d/practical/064/lesson.md
+                          - Script: videos/scripts/learning-d/practical/064/script.md
+                      - "065 · Return a view with the right access":
+                          - Lesson: videos/scripts/learning-d/practical/065/lesson.md
+                          - Script: videos/scripts/learning-d/practical/065/script.md
+                      - "066 · Look for padding in a struct":
+                          - Lesson: videos/scripts/learning-d/practical/066/lesson.md
+                          - Script: videos/scripts/learning-d/practical/066/script.md
+                      - "067 · Wait for the final count":
+                          - Lesson: videos/scripts/learning-d/practical/067/lesson.md
+                          - Script: videos/scripts/learning-d/practical/067/script.md
+                      - "068 · Record which union field is valid":
+                          - Lesson: videos/scripts/learning-d/practical/068/lesson.md
+                          - Script: videos/scripts/learning-d/practical/068/script.md
+                  - "069–076 · Evaluation, operators and named states":
+                      - "069 · See which calls actually run":
+                          - Lesson: videos/scripts/learning-d/practical/069/lesson.md
+                          - Script: videos/scripts/learning-d/practical/069/script.md
+                      - "070 · Choose who owns a counter":
+                          - Lesson: videos/scripts/learning-d/practical/070/lesson.md
+                          - Script: videos/scripts/learning-d/practical/070/script.md
+                      - "071 · Call a rule through an interface":
+                          - Lesson: videos/scripts/learning-d/practical/071/lesson.md
+                          - Script: videos/scripts/learning-d/practical/071/script.md
+                      - "072 · Read a flag from a byte":
+                          - Lesson: videos/scripts/learning-d/practical/072/lesson.md
+                          - Script: videos/scripts/learning-d/practical/072/script.md
+                      - "073 · Compare rounding with truncation":
+                          - Lesson: videos/scripts/learning-d/practical/073/lesson.md
+                          - Script: videos/scripts/learning-d/practical/073/script.md
+                      - "074 · Combine two sets of flags":
+                          - Lesson: videos/scripts/learning-d/practical/074/lesson.md
+                          - Script: videos/scripts/learning-d/practical/074/script.md
+                      - "075 · Find where a comment ends":
+                          - Lesson: videos/scripts/learning-d/practical/075/lesson.md
+                          - Script: videos/scripts/learning-d/practical/075/script.md
+                      - "076 · Check a launch state before dispatch":
+                          - Lesson: videos/scripts/learning-d/practical/076/lesson.md
+                          - Script: videos/scripts/learning-d/practical/076/script.md
+                  - "077–084 · Review a saved report":
+                      - "077 · Pass a report name containing spaces":
+                          - Lesson: videos/scripts/learning-d/practical/077/lesson.md
+                          - Script: videos/scripts/learning-d/practical/077/script.md
+                      - "078 · Count complete lines within a limit":
+                          - Lesson: videos/scripts/learning-d/practical/078/lesson.md
+                          - Script: videos/scripts/learning-d/practical/078/script.md
+                      - "079 · Check the type of a JSON field":
+                          - Lesson: videos/scripts/learning-d/practical/079/lesson.md
+                          - Script: videos/scripts/learning-d/practical/079/script.md
+                      - "080 · Keep the last complete preview":
+                          - Lesson: videos/scripts/learning-d/practical/080/lesson.md
+                          - Script: videos/scripts/learning-d/practical/080/script.md
+                      - "081 · Compare the result with the producer status":
+                          - Lesson: videos/scripts/learning-d/practical/081/lesson.md
+                          - Script: videos/scripts/learning-d/practical/081/script.md
+                      - "082 · Print a repeatable summary":
+                          - Lesson: videos/scripts/learning-d/practical/082/lesson.md
+                          - Script: videos/scripts/learning-d/practical/082/script.md
+                      - "083 · Keep diagnostics out of the summary":
+                          - Lesson: videos/scripts/learning-d/practical/083/lesson.md
+                          - Script: videos/scripts/learning-d/practical/083/script.md
+                      - "084 · Check a saved report in the editor":
+                          - Lesson: videos/scripts/learning-d/practical/084/lesson.md
+                          - Script: videos/scripts/learning-d/practical/084/script.md
+                  - "085–088 · Track words in a report":
+                      - "085 · Find the first column of each word":
+                          - Lesson: videos/scripts/learning-d/practical/085/lesson.md
+                          - Script: videos/scripts/learning-d/practical/085/script.md
+                      - "086 · Keep the start and end of a match":
+                          - Lesson: videos/scripts/learning-d/practical/086/lesson.md
+                          - Script: videos/scripts/learning-d/practical/086/script.md
+                      - "087 · List every whole-word match":
+                          - Lesson: videos/scripts/learning-d/practical/087/lesson.md
+                          - Script: videos/scripts/learning-d/practical/087/script.md
+                      - "088 · Find two words next to each other":
+                          - Lesson: videos/scripts/learning-d/practical/088/lesson.md
+                          - Script: videos/scripts/learning-d/practical/088/script.md
+              - "C++":
+                  - "Start here": videos/scripts/learning-cpp/practical/index.md
+                  - "001–004 · From a saved file to an average":
+                      - "001 · Build a first C++ program":
+                          - Lesson: videos/scripts/learning-cpp/practical/001/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/001/script.md
+                      - "002 · Name a whole number":
+                          - Lesson: videos/scripts/learning-cpp/practical/002/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/002/script.md
+                      - "003 · Update a running count":
+                          - Lesson: videos/scripts/learning-cpp/practical/003/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/003/script.md
+                      - "004 · Keep the fraction in an average":
+                          - Lesson: videos/scripts/learning-cpp/practical/004/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/004/script.md
+                  - "005–008 · Check input and repeat a task":
+                      - "005 · Check the exact boundary":
+                          - Lesson: videos/scripts/learning-cpp/practical/005/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/005/script.md
+                      - "006 · Read and check a completed count":
+                          - Lesson: videos/scripts/learning-cpp/practical/006/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/006/script.md
+                      - "007 · Count down with a while loop":
+                          - Lesson: videos/scripts/learning-cpp/practical/007/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/007/script.md
+                      - "008 · Number a series of checks":
+                          - Lesson: videos/scripts/learning-cpp/practical/008/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/008/script.md
+                  - "009–012 · Organise the report":
+                      - "009 · Total three measurements":
+                          - Lesson: videos/scripts/learning-cpp/practical/009/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/009/script.md
+                      - "010 · Return the remaining count":
+                          - Lesson: videos/scripts/learning-cpp/practical/010/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/010/script.md
+                      - "011 · Keep two counts in one struct":
+                          - Lesson: videos/scripts/learning-cpp/practical/011/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/011/script.md
+                      - "012 · Review every row in a report":
+                          - Lesson: videos/scripts/learning-cpp/practical/012/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/012/script.md
+                  - "Compare the report exercises": videos/scripts/learning-cpp/practical/compare-reports.md
+                  - "013–016 · Check, store and search results":
+                      - "013 · Return a checked remainder":
+                          - Lesson: videos/scripts/learning-cpp/practical/013/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/013/script.md
+                      - "014 · Add an item to a vector":
+                          - Lesson: videos/scripts/learning-cpp/practical/014/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/014/script.md
+                      - "015 · Copy a vector before editing":
+                          - Lesson: videos/scripts/learning-cpp/practical/015/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/015/script.md
+                      - "016 · Search a vector with std::find":
+                          - Lesson: videos/scripts/learning-cpp/practical/016/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/016/script.md
+                  - "017–020 · Identify, count and order rows":
+                      - "017 · Inspect the result of set insertion":
+                          - Lesson: videos/scripts/learning-cpp/practical/017/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/017/script.md
+                      - "018 · Build a tally with std::map":
+                          - Lesson: videos/scripts/learning-cpp/practical/018/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/018/script.md
+                      - "019 · Sort by remaining work with stable_sort":
+                          - Lesson: videos/scripts/learning-cpp/practical/019/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/019/script.md
+                      - "020 · Split a line with a string stream":
+                          - Lesson: videos/scripts/learning-cpp/practical/020/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/020/script.md
+                  - "021–024 · Validate fields and read a file":
+                      - "021 · Build an integer one digit at a time":
+                          - Lesson: videos/scripts/learning-cpp/practical/021/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/021/script.md
+                      - "022 · Check a row in three stages":
+                          - Lesson: videos/scripts/learning-cpp/practical/022/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/022/script.md
+                      - "023 · Read each line with an input stream":
+                          - Lesson: videos/scripts/learning-cpp/practical/023/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/023/script.md
+                      - "024 · Keep blank lines visible in a result file":
+                          - Lesson: videos/scripts/learning-cpp/practical/024/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/024/script.md
+                  - "025–028 · Save, compare and test a report":
+                      - "025 · Create a snapshot with exclusive access":
+                          - Lesson: videos/scripts/learning-cpp/practical/025/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/025/script.md
+                      - "026 · Compare two vectors of saved labels":
+                          - Lesson: videos/scripts/learning-cpp/practical/026/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/026/script.md
+                      - "027 · Run five cases through one function":
+                          - Lesson: videos/scripts/learning-cpp/practical/027/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/027/script.md
+                      - "028 · Build a line-by-line report checker":
+                          - Lesson: videos/scripts/learning-cpp/practical/028/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/028/script.md
+                  - "029–032 · Keep two versions of a row":
+                      - "029 · Give each field a name":
+                          - Lesson: videos/scripts/learning-cpp/practical/029/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/029/script.md
+                      - "030 · Calculate what remains":
+                          - Lesson: videos/scripts/learning-cpp/practical/030/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/030/script.md
+                      - "031 · Reject an impossible count":
+                          - Lesson: videos/scripts/learning-cpp/practical/031/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/031/script.md
+                      - "032 · Keep the previous version":
+                          - Lesson: videos/scripts/learning-cpp/practical/032/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/032/script.md
+                  - "033–036 · Match names and measure change":
+                      - "033 · Tell zero from a missing name":
+                          - Lesson: videos/scripts/learning-cpp/practical/033/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/033/script.md
+                      - "034 · Keep the first accepted value":
+                          - Lesson: videos/scripts/learning-cpp/practical/034/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/034/script.md
+                      - "035 · Read the sign of a change":
+                          - Lesson: videos/scripts/learning-cpp/practical/035/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/035/script.md
+                      - "036 · Match rows after they move":
+                          - Lesson: videos/scripts/learning-cpp/practical/036/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/036/script.md
+                  - "037–040 · Choose and test a comparison rule":
+                      - "037 · Find added and missing rows":
+                          - Lesson: videos/scripts/learning-cpp/practical/037/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/037/script.md
+                      - "038 · Check the plan before comparing":
+                          - Lesson: videos/scripts/learning-cpp/practical/038/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/038/script.md
+                      - "039 · Choose one label for each pair":
+                          - Lesson: videos/scripts/learning-cpp/practical/039/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/039/script.md
+                      - "040 · Catch a change in rule order":
+                          - Lesson: videos/scripts/learning-cpp/practical/040/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/040/script.md
+                  - "041–044 · Read and compare complete files":
+                      - "041 · Turn a line into a checked row":
+                          - Lesson: videos/scripts/learning-cpp/practical/041/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/041/script.md
+                      - "042 · Refuse an incomplete report":
+                          - Lesson: videos/scripts/learning-cpp/practical/042/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/042/script.md
+                      - "043 · Share the comparison rule":
+                          - Lesson: videos/scripts/learning-cpp/practical/043/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/043/script.md
+                      - "044 · Compare two complete reports":
+                          - Lesson: videos/scripts/learning-cpp/practical/044/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/044/script.md
+                  - "045–048 · Pass arguments at the terminal":
+                      - "045 · Pass words to a program":
+                          - Lesson: videos/scripts/learning-cpp/practical/045/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/045/script.md
+                      - "046 · Keep a filename together":
+                          - Lesson: videos/scripts/learning-cpp/practical/046/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/046/script.md
+                      - "047 · Check the requested view":
+                          - Lesson: videos/scripts/learning-cpp/practical/047/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/047/script.md
+                      - "048 · Ask for help and read the exit status":
+                          - Lesson: videos/scripts/learning-cpp/practical/048/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/048/script.md
+                  - "049–052 · Choose which rows to show":
+                      - "049 · Give each view a named value":
+                          - Lesson: videos/scripts/learning-cpp/practical/049/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/049/script.md
+                      - "050 · Find the last space in a row":
+                          - Lesson: videos/scripts/learning-cpp/practical/050/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/050/script.md
+                      - "051 · Decide whether one row belongs":
+                          - Lesson: videos/scripts/learning-cpp/practical/051/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/051/script.md
+                      - "052 · Filter without losing the original":
+                          - Lesson: videos/scripts/learning-cpp/practical/052/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/052/script.md
+                  - "053–056 · Sort, count and test the output":
+                      - "053 · Sort by status and then by name":
+                          - Lesson: videos/scripts/learning-cpp/practical/053/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/053/script.md
+                      - "054 · Count shown rows and changes separately":
+                          - Lesson: videos/scripts/learning-cpp/practical/054/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/054/script.md
+                      - "055 · Join names without a trailing comma":
+                          - Lesson: videos/scripts/learning-cpp/practical/055/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/055/script.md
+                      - "056 · Test the exact output text":
+                          - Lesson: videos/scripts/learning-cpp/practical/056/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/056/script.md
+                  - "057–060 · Read and check a saved report":
+                      - "057 · Keep the summary out of the row count":
+                          - Lesson: videos/scripts/learning-cpp/practical/057/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/057/script.md
+                      - "058 · Check the saved total":
+                          - Lesson: videos/scripts/learning-cpp/practical/058/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/058/script.md
+                      - "059 · Validate a complete report before display":
+                          - Lesson: videos/scripts/learning-cpp/practical/059/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/059/script.md
+                      - "060 · Review a saved report from the terminal":
+                          - Lesson: videos/scripts/learning-cpp/practical/060/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/060/script.md
+                  - "061–064 · Trace brackets and count nesting":
+                      - "061 · Locate brackets in an expression":
+                          - Lesson: videos/scripts/learning-cpp/practical/061/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/061/script.md
+                      - "062 · Catch an early closing parenthesis":
+                          - Lesson: videos/scripts/learning-cpp/practical/062/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/062/script.md
+                      - "063 · Measure the deepest level":
+                          - Lesson: videos/scripts/learning-cpp/practical/063/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/063/script.md
+                      - "064 · Find what a counter misses":
+                          - Lesson: videos/scripts/learning-cpp/practical/064/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/064/script.md
+                  - "065–068 · Use a stack to match pairs":
+                      - "065 · Read and remove the top of a stack":
+                          - Lesson: videos/scripts/learning-cpp/practical/065/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/065/script.md
+                      - "066 · Predict which bracket must close next":
+                          - Lesson: videos/scripts/learning-cpp/practical/066/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/066/script.md
+                      - "067 · Check pairs in the right order":
+                          - Lesson: videos/scripts/learning-cpp/practical/067/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/067/script.md
+                      - "068 · Keep the column with the symbol":
+                          - Lesson: videos/scripts/learning-cpp/practical/068/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/068/script.md
+                  - "069–072 · Locate and test a fault":
+                      - "069 · Report the first bracket error":
+                          - Lesson: videos/scripts/learning-cpp/practical/069/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/069/script.md
+                      - "070 · Test the checker against six cases":
+                          - Lesson: videos/scripts/learning-cpp/practical/070/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/070/script.md
+                      - "071 · Point to a fault with a caret":
+                          - Lesson: videos/scripts/learning-cpp/practical/071/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/071/script.md
+                      - "072 · Start each line with an empty stack":
+                          - Lesson: videos/scripts/learning-cpp/practical/072/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/072/script.md
+                  - "073–076 · Keep diagnostics in file order":
+                      - "073 · Compare a stack with a queue":
+                          - Lesson: videos/scripts/learning-cpp/practical/073/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/073/script.md
+                      - "074 · Queue only the lines that need attention":
+                          - Lesson: videos/scripts/learning-cpp/practical/074/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/074/script.md
+                      - "075 · Show the next two diagnostics":
+                          - Lesson: videos/scripts/learning-cpp/practical/075/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/075/script.md
+                      - "076 · Check an expression file":
+                          - Lesson: videos/scripts/learning-cpp/practical/076/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/076/script.md
+                  - "077–080 · Read a postfix expression":
+                      - "077 · Read a postfix expression":
+                          - Lesson: videos/scripts/learning-cpp/practical/077/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/077/script.md
+                      - "078 · Distinguish numbers from operators":
+                          - Lesson: videos/scripts/learning-cpp/practical/078/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/078/script.md
+                      - "079 · Build a number from its digits":
+                          - Lesson: videos/scripts/learning-cpp/practical/079/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/079/script.md
+                      - "080 · Subtract in the right order":
+                          - Lesson: videos/scripts/learning-cpp/practical/080/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/080/script.md
+                  - "081–084 · Check the stack before calculating":
+                      - "081 · Reuse an intermediate result":
+                          - Lesson: videos/scripts/learning-cpp/practical/081/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/081/script.md
+                      - "082 · Check for two operands":
+                          - Lesson: videos/scripts/learning-cpp/practical/082/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/082/script.md
+                      - "083 · Require exactly one answer":
+                          - Lesson: videos/scripts/learning-cpp/practical/083/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/083/script.md
+                      - "084 · Divide a negative result":
+                          - Lesson: videos/scripts/learning-cpp/practical/084/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/084/script.md
+                  - "085–088 · Build a reusable evaluator":
+                      - "085 · Keep intermediate values in range":
+                          - Lesson: videos/scripts/learning-cpp/practical/085/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/085/script.md
+                      - "086 · Evaluate a complete expression":
+                          - Lesson: videos/scripts/learning-cpp/practical/086/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/086/script.md
+                      - "087 · Find where a calculation failed":
+                          - Lesson: videos/scripts/learning-cpp/practical/087/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/087/script.md
+                      - "088 · Check the answer and the error":
+                          - Lesson: videos/scripts/learning-cpp/practical/088/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/088/script.md
+                  - "089–092 · Test the calculator and read a file":
+                      - "089 · Point to the failing token":
+                          - Lesson: videos/scripts/learning-cpp/practical/089/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/089/script.md
+                      - "090 · Test a rule with several inputs":
+                          - Lesson: videos/scripts/learning-cpp/practical/090/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/090/script.md
+                      - "091 · Keep separate calculations independent":
+                          - Lesson: videos/scripts/learning-cpp/practical/091/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/091/script.md
+                      - "092 · Calculate one line at a time":
+                          - Lesson: videos/scripts/learning-cpp/practical/092/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/092/script.md
+                  - "Compare postfix calculators": videos/scripts/learning-cpp/practical/postfix-calculator.md
+                  - "093–096 · Choose which operation comes first":
+                      - "093 · Why multiplication comes first":
+                          - Lesson: videos/scripts/learning-cpp/practical/093/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/093/script.md
+                      - "094 · Read a number with several digits":
+                          - Lesson: videos/scripts/learning-cpp/practical/094/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/094/script.md
+                      - "095 · Compare two operators":
+                          - Lesson: videos/scripts/learning-cpp/practical/095/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/095/script.md
+                      - "096 · Break a tie from left to right":
+                          - Lesson: videos/scripts/learning-cpp/practical/096/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/096/script.md
+                  - "097–100 · Follow the operator stack":
+                      - "097 · Move waiting operators into the output":
+                          - Lesson: videos/scripts/learning-cpp/practical/097/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/097/script.md
+                      - "098 · Use parentheses to mark a group":
+                          - Lesson: videos/scripts/learning-cpp/practical/098/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/098/script.md
+                      - "099 · Spot two operators in a row":
+                          - Lesson: videos/scripts/learning-cpp/practical/099/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/099/script.md
+                      - "100 · Find the unmatched parenthesis":
+                          - Lesson: videos/scripts/learning-cpp/practical/100/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/100/script.md
+                  - "101–104 · Connect the converter to the calculator":
+                      - "101 · Convert an infix expression to postfix":
+                          - Lesson: videos/scripts/learning-cpp/practical/101/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/101/script.md
+                      - "102 · Separate a missing sign from a long number":
+                          - Lesson: videos/scripts/learning-cpp/practical/102/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/102/script.md
+                      - "103 · Calculate the converted expression":
+                          - Lesson: videos/scripts/learning-cpp/practical/103/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/103/script.md
+                      - "104 · Change the order of division":
+                          - Lesson: videos/scripts/learning-cpp/practical/104/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/104/script.md
+                  - "105–108 · Report and check the results":
+                      - "105 · Point to the operator that failed":
+                          - Lesson: videos/scripts/learning-cpp/practical/105/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/105/script.md
+                      - "106 · Test the conversion before the arithmetic":
+                          - Lesson: videos/scripts/learning-cpp/practical/106/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/106/script.md
+                      - "107 · Check an intermediate result":
+                          - Lesson: videos/scripts/learning-cpp/practical/107/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/107/script.md
+                      - "108 · Read and correct a file of calculations":
+                          - Lesson: videos/scripts/learning-cpp/practical/108/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/108/script.md
+                  - "Compare infix converters": videos/scripts/learning-cpp/practical/infix-expressions.md
+                  - "109–112 · Represent one operation":
+                      - "109 · Give a number a place in a tree":
+                          - Lesson: videos/scripts/learning-cpp/practical/109/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/109/script.md
+                      - "110 · Link an operation to its operands":
+                          - Lesson: videos/scripts/learning-cpp/practical/110/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/110/script.md
+                      - "111 · Take the right operand first":
+                          - Lesson: videos/scripts/learning-cpp/practical/111/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/111/script.md
+                      - "112 · Count unfinished trees":
+                          - Lesson: videos/scripts/learning-cpp/practical/112/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/112/script.md
+                  - "113–116 · Build and measure a tree":
+                      - "113 · Build a tree from postfix tokens":
+                          - Lesson: videos/scripts/learning-cpp/practical/113/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/113/script.md
+                      - "114 · Count the leaves recursively":
+                          - Lesson: videos/scripts/learning-cpp/practical/114/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/114/script.md
+                      - "115 · Measure the height of a tree":
+                          - Lesson: videos/scripts/learning-cpp/practical/115/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/115/script.md
+                      - "116 · Read the root first":
+                          - Lesson: videos/scripts/learning-cpp/practical/116/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/116/script.md
+                  - "117–120 · Read the same tree in four orders":
+                      - "117 · Show every group with parentheses":
+                          - Lesson: videos/scripts/learning-cpp/practical/117/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/117/script.md
+                      - "118 · Visit both children before the operator":
+                          - Lesson: videos/scripts/learning-cpp/practical/118/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/118/script.md
+                      - "119 · Read a tree one level at a time":
+                          - Lesson: videos/scripts/learning-cpp/practical/119/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/119/script.md
+                      - "120 · Replace recursive calls with a stack":
+                          - Lesson: videos/scripts/learning-cpp/practical/120/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/120/script.md
+                  - "121–124 · Explain and check expressions in a file":
+                      - "121 · Find the root in the original expression":
+                          - Lesson: videos/scripts/learning-cpp/practical/121/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/121/script.md
+                      - "122 · Check invalid expressions with a test table":
+                          - Lesson: videos/scripts/learning-cpp/practical/122/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/122/script.md
+                      - "123 · Put a limit on the size of a tree":
+                          - Lesson: videos/scripts/learning-cpp/practical/123/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/123/script.md
+                      - "124 · Show the grouping in a file of expressions":
+                          - Lesson: videos/scripts/learning-cpp/practical/124/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/124/script.md
+                  - "Compare expression trees": videos/scripts/learning-cpp/practical/expression-trees.md
+                  - "125–128 · From a leaf to a complete calculation":
+                      - "125 · Read a number from a leaf":
+                          - Lesson: videos/scripts/learning-cpp/practical/125/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/125/script.md
+                      - "126 · Subtract the right value from the left":
+                          - Lesson: videos/scripts/learning-cpp/practical/126/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/126/script.md
+                      - "127 · Use the answer from a branch":
+                          - Lesson: videos/scripts/learning-cpp/practical/127/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/127/script.md
+                      - "128 · Evaluate a tree with a recursive function":
+                          - Lesson: videos/scripts/learning-cpp/practical/128/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/128/script.md
+                  - "129–132 · Integer division and error checks":
+                      - "129 · Divide a negative integer":
+                          - Lesson: videos/scripts/learning-cpp/practical/129/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/129/script.md
+                      - "130 · Return a value or an error":
+                          - Lesson: videos/scripts/learning-cpp/practical/130/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/130/script.md
+                      - "131 · Check the divisor before dividing":
+                          - Lesson: videos/scripts/learning-cpp/practical/131/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/131/script.md
+                      - "132 · Check each intermediate result":
+                          - Lesson: videos/scripts/learning-cpp/practical/132/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/132/script.md
+                  - "133–136 · Trace each result to its operator":
+                      - "133 · Calculate a complete expression tree":
+                          - Lesson: videos/scripts/learning-cpp/practical/133/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/133/script.md
+                      - "134 · Keep the first error in a branch":
+                          - Lesson: videos/scripts/learning-cpp/practical/134/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/134/script.md
+                      - "135 · Point to the sign that caused the error":
+                          - Lesson: videos/scripts/learning-cpp/practical/135/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/135/script.md
+                      - "136 · Calculate the nodes in list order":
+                          - Lesson: videos/scripts/learning-cpp/practical/136/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/136/script.md
+                  - "137–140 · Check the answers and report them":
+                      - "137 · Compare two ways to calculate an answer":
+                          - Lesson: videos/scripts/learning-cpp/practical/137/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/137/script.md
+                      - "138 · Test values and errors together":
+                          - Lesson: videos/scripts/learning-cpp/practical/138/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/138/script.md
+                      - "139 · Write a report for one expression":
+                          - Lesson: videos/scripts/learning-cpp/practical/139/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/139/script.md
+                      - "140 · Check a file and keep the valid answers":
+                          - Lesson: videos/scripts/learning-cpp/practical/140/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/140/script.md
+                  - "Compare tree calculations": videos/scripts/learning-cpp/practical/tree-evaluation.md
+                  - "141–144 · Read a line and recognise words":
+                      - "141 · Find the first matching characters":
+                          - Lesson: videos/scripts/learning-cpp/practical/141/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/141/script.md
+                      - "142 · Compare text without changing the original":
+                          - Lesson: videos/scripts/learning-cpp/practical/142/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/142/script.md
+                      - "143 · Split a report line into words":
+                          - Lesson: videos/scripts/learning-cpp/practical/143/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/143/script.md
+                      - "144 · Count occurrences and matching lines":
+                          - Lesson: videos/scripts/learning-cpp/practical/144/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/144/script.md
+                  - "145–148 · Build a word index":
+                      - "145 · Count words with a map":
+                          - Lesson: videos/scripts/learning-cpp/practical/145/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/145/script.md
+                      - "146 · Keep each line number once":
+                          - Lesson: videos/scripts/learning-cpp/practical/146/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/146/script.md
+                      - "147 · Group line numbers by word":
+                          - Lesson: videos/scripts/learning-cpp/practical/147/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/147/script.md
+                      - "148 · Look up a word without changing the index":
+                          - Lesson: videos/scripts/learning-cpp/practical/148/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/148/script.md
+                  - "149–152 · Combine two searches":
+                      - "149 · Find lines shared by two lists":
+                          - Lesson: videos/scripts/learning-cpp/practical/149/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/149/script.md
+                      - "150 · Find lines containing either word":
+                          - Lesson: videos/scripts/learning-cpp/practical/150/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/150/script.md
+                      - "151 · Exclude lines containing a second word":
+                          - Lesson: videos/scripts/learning-cpp/practical/151/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/151/script.md
+                      - "152 · Choose a search rule":
+                          - Lesson: videos/scripts/learning-cpp/practical/152/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/152/script.md
+                  - "153–156 · Check a search and display the results":
+                      - "153 · Show the matching text in context":
+                          - Lesson: videos/scripts/learning-cpp/practical/153/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/153/script.md
+                      - "154 · Test the index with known answers":
+                          - Lesson: videos/scripts/learning-cpp/practical/154/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/154/script.md
+                      - "155 · Check the words in a search request":
+                          - Lesson: videos/scripts/learning-cpp/practical/155/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/155/script.md
+                      - "156 · Search a saved report from the terminal":
+                          - Lesson: videos/scripts/learning-cpp/practical/156/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/156/script.md
+                  - "157–160 · Find words and phrases by position":
+                      - "157 · Find the first column of each word":
+                          - Lesson: videos/scripts/learning-cpp/practical/157/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/157/script.md
+                      - "158 · Keep the start and end of a match":
+                          - Lesson: videos/scripts/learning-cpp/practical/158/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/158/script.md
+                      - "159 · List every whole-word match":
+                          - Lesson: videos/scripts/learning-cpp/practical/159/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/159/script.md
+                      - "160 · Find two words next to each other":
+                          - Lesson: videos/scripts/learning-cpp/practical/160/lesson.md
+                          - Script: videos/scripts/learning-cpp/practical/160/script.md
+                  - "Compare report searches": videos/scripts/learning-cpp/practical/search-reports.md
+                  - "Compare bracket checkers": videos/scripts/learning-cpp/practical/bracket-checker.md
+                  - "Four rows, three changes": videos/scripts/learning-cpp/practical/review-reports.md
+                  - "Compare two reports in three languages": videos/scripts/learning-cpp/practical/compare-snapshots.md
+              - "Java":
+                  - "Start here": videos/scripts/learning-java/practical/index.md
+                  - "001–004 · From a saved file to an average":
+                      - "001 · Compile and run a Java class":
+                          - Lesson: videos/scripts/learning-java/practical/001/lesson.md
+                          - Script: videos/scripts/learning-java/practical/001/script.md
+                      - "002 · Give a count a type and a name":
+                          - Lesson: videos/scripts/learning-java/practical/002/lesson.md
+                          - Script: videos/scripts/learning-java/practical/002/script.md
+                      - "003 · Store the result of an addition":
+                          - Lesson: videos/scripts/learning-java/practical/003/lesson.md
+                          - Script: videos/scripts/learning-java/practical/003/script.md
+                      - "004 · Choose the type of a division":
+                          - Lesson: videos/scripts/learning-java/practical/004/lesson.md
+                          - Script: videos/scripts/learning-java/practical/004/script.md
+                  - "005–008 · Check input and repeat a task":
+                      - "005 · Test whether the target was reached":
+                          - Lesson: videos/scripts/learning-java/practical/005/lesson.md
+                          - Script: videos/scripts/learning-java/practical/005/script.md
+                      - "006 · Check keyboard input before subtraction":
+                          - Lesson: videos/scripts/learning-java/practical/006/lesson.md
+                          - Script: videos/scripts/learning-java/practical/006/script.md
+                      - "007 · Follow a while loop to its last pass":
+                          - Lesson: videos/scripts/learning-java/practical/007/lesson.md
+                          - Script: videos/scripts/learning-java/practical/007/script.md
+                      - "008 · Print numbered checks with for":
+                          - Lesson: videos/scripts/learning-java/practical/008/lesson.md
+                          - Script: videos/scripts/learning-java/practical/008/script.md
+                  - "009–012 · Organise the report":
+                      - "009 · Visit each time in an array":
+                          - Lesson: videos/scripts/learning-java/practical/009/lesson.md
+                          - Script: videos/scripts/learning-java/practical/009/script.md
+                      - "010 · Call a static method twice":
+                          - Lesson: videos/scripts/learning-java/practical/010/lesson.md
+                          - Script: videos/scripts/learning-java/practical/010/script.md
+                      - "011 · Create a report with a constructor":
+                          - Lesson: videos/scripts/learning-java/practical/011/lesson.md
+                          - Script: videos/scripts/learning-java/practical/011/script.md
+                      - "012 · Keep valid rows visible":
+                          - Lesson: videos/scripts/learning-java/practical/012/lesson.md
+                          - Script: videos/scripts/learning-java/practical/012/script.md
+                  - "013–016 · Check, store and search results":
+                      - "013 · Check a result in a static method":
+                          - Lesson: videos/scripts/learning-java/practical/013/lesson.md
+                          - Script: videos/scripts/learning-java/practical/013/script.md
+                      - "014 · Grow an ArrayList of results":
+                          - Lesson: videos/scripts/learning-java/practical/014/lesson.md
+                          - Script: videos/scripts/learning-java/practical/014/script.md
+                      - "015 · Take a snapshot with List.copyOf":
+                          - Lesson: videos/scripts/learning-java/practical/015/lesson.md
+                          - Script: videos/scripts/learning-java/practical/015/script.md
+                      - "016 · Find a result with indexOf":
+                          - Lesson: videos/scripts/learning-java/practical/016/lesson.md
+                          - Script: videos/scripts/learning-java/practical/016/script.md
+                  - "017–020 · Identify, count and order rows":
+                      - "017 · Check what HashSet.add returns":
+                          - Lesson: videos/scripts/learning-java/practical/017/lesson.md
+                          - Script: videos/scripts/learning-java/practical/017/script.md
+                      - "018 · Count results with a TreeMap":
+                          - Lesson: videos/scripts/learning-java/practical/018/lesson.md
+                          - Script: videos/scripts/learning-java/practical/018/script.md
+                      - "019 · Order a list with a Comparator":
+                          - Lesson: videos/scripts/learning-java/practical/019/lesson.md
+                          - Script: videos/scripts/learning-java/practical/019/script.md
+                      - "020 · Split a record and keep its last field":
+                          - Lesson: videos/scripts/learning-java/practical/020/lesson.md
+                          - Script: videos/scripts/learning-java/practical/020/script.md
+                  - "021–024 · Validate fields and read a file":
+                      - "021 · Check the spelling before parseInt":
+                          - Lesson: videos/scripts/learning-java/practical/021/lesson.md
+                          - Script: videos/scripts/learning-java/practical/021/script.md
+                      - "022 · Distinguish a missing field from an excess count":
+                          - Lesson: videos/scripts/learning-java/practical/022/lesson.md
+                          - Script: videos/scripts/learning-java/practical/022/script.md
+                      - "023 · Read text with a BufferedReader":
+                          - Lesson: videos/scripts/learning-java/practical/023/lesson.md
+                          - Script: videos/scripts/learning-java/practical/023/script.md
+                      - "024 · Check result labels against a set":
+                          - Lesson: videos/scripts/learning-java/practical/024/lesson.md
+                          - Script: videos/scripts/learning-java/practical/024/script.md
+                  - "025–028 · Save, compare and test a report":
+                      - "025 · Create a snapshot with CREATE_NEW":
+                          - Lesson: videos/scripts/learning-java/practical/025/lesson.md
+                          - Script: videos/scripts/learning-java/practical/025/script.md
+                      - "026 · Compare a saved list using equals":
+                          - Lesson: videos/scripts/learning-java/practical/026/lesson.md
+                          - Script: videos/scripts/learning-java/practical/026/script.md
+                      - "027 · Write a repeatable boundary check":
+                          - Lesson: videos/scripts/learning-java/practical/027/lesson.md
+                          - Script: videos/scripts/learning-java/practical/027/script.md
+                      - "028 · Build a report checker with a helper method":
+                          - Lesson: videos/scripts/learning-java/practical/028/lesson.md
+                          - Script: videos/scripts/learning-java/practical/028/script.md
+                  - "029–032 · Keep two versions of a row":
+                      - "029 · Give each field a name":
+                          - Lesson: videos/scripts/learning-java/practical/029/lesson.md
+                          - Script: videos/scripts/learning-java/practical/029/script.md
+                      - "030 · Calculate what remains":
+                          - Lesson: videos/scripts/learning-java/practical/030/lesson.md
+                          - Script: videos/scripts/learning-java/practical/030/script.md
+                      - "031 · Reject an impossible count":
+                          - Lesson: videos/scripts/learning-java/practical/031/lesson.md
+                          - Script: videos/scripts/learning-java/practical/031/script.md
+                      - "032 · Keep the previous version":
+                          - Lesson: videos/scripts/learning-java/practical/032/lesson.md
+                          - Script: videos/scripts/learning-java/practical/032/script.md
+                  - "033–036 · Match names and measure change":
+                      - "033 · Tell zero from a missing name":
+                          - Lesson: videos/scripts/learning-java/practical/033/lesson.md
+                          - Script: videos/scripts/learning-java/practical/033/script.md
+                      - "034 · Keep the first accepted value":
+                          - Lesson: videos/scripts/learning-java/practical/034/lesson.md
+                          - Script: videos/scripts/learning-java/practical/034/script.md
+                      - "035 · Read the sign of a change":
+                          - Lesson: videos/scripts/learning-java/practical/035/lesson.md
+                          - Script: videos/scripts/learning-java/practical/035/script.md
+                      - "036 · Match rows after they move":
+                          - Lesson: videos/scripts/learning-java/practical/036/lesson.md
+                          - Script: videos/scripts/learning-java/practical/036/script.md
+                  - "037–040 · Choose and test a comparison rule":
+                      - "037 · Find added and missing rows":
+                          - Lesson: videos/scripts/learning-java/practical/037/lesson.md
+                          - Script: videos/scripts/learning-java/practical/037/script.md
+                      - "038 · Check the plan before comparing":
+                          - Lesson: videos/scripts/learning-java/practical/038/lesson.md
+                          - Script: videos/scripts/learning-java/practical/038/script.md
+                      - "039 · Choose one label for each pair":
+                          - Lesson: videos/scripts/learning-java/practical/039/lesson.md
+                          - Script: videos/scripts/learning-java/practical/039/script.md
+                      - "040 · Catch a change in rule order":
+                          - Lesson: videos/scripts/learning-java/practical/040/lesson.md
+                          - Script: videos/scripts/learning-java/practical/040/script.md
+                  - "041–044 · Read and compare complete files":
+                      - "041 · Turn a line into a checked row":
+                          - Lesson: videos/scripts/learning-java/practical/041/lesson.md
+                          - Script: videos/scripts/learning-java/practical/041/script.md
+                      - "042 · Refuse an incomplete report":
+                          - Lesson: videos/scripts/learning-java/practical/042/lesson.md
+                          - Script: videos/scripts/learning-java/practical/042/script.md
+                      - "043 · Share the comparison rule":
+                          - Lesson: videos/scripts/learning-java/practical/043/lesson.md
+                          - Script: videos/scripts/learning-java/practical/043/script.md
+                      - "044 · Compare two complete reports":
+                          - Lesson: videos/scripts/learning-java/practical/044/lesson.md
+                          - Script: videos/scripts/learning-java/practical/044/script.md
+                  - "045–048 · Pass arguments at the terminal":
+                      - "045 · Pass words to a program":
+                          - Lesson: videos/scripts/learning-java/practical/045/lesson.md
+                          - Script: videos/scripts/learning-java/practical/045/script.md
+                      - "046 · Keep a filename together":
+                          - Lesson: videos/scripts/learning-java/practical/046/lesson.md
+                          - Script: videos/scripts/learning-java/practical/046/script.md
+                      - "047 · Check the requested view":
+                          - Lesson: videos/scripts/learning-java/practical/047/lesson.md
+                          - Script: videos/scripts/learning-java/practical/047/script.md
+                      - "048 · Ask for help and read the exit status":
+                          - Lesson: videos/scripts/learning-java/practical/048/lesson.md
+                          - Script: videos/scripts/learning-java/practical/048/script.md
+                  - "049–052 · Choose which rows to show":
+                      - "049 · Give each view a named value":
+                          - Lesson: videos/scripts/learning-java/practical/049/lesson.md
+                          - Script: videos/scripts/learning-java/practical/049/script.md
+                      - "050 · Find the last space in a row":
+                          - Lesson: videos/scripts/learning-java/practical/050/lesson.md
+                          - Script: videos/scripts/learning-java/practical/050/script.md
+                      - "051 · Decide whether one row belongs":
+                          - Lesson: videos/scripts/learning-java/practical/051/lesson.md
+                          - Script: videos/scripts/learning-java/practical/051/script.md
+                      - "052 · Filter without losing the original":
+                          - Lesson: videos/scripts/learning-java/practical/052/lesson.md
+                          - Script: videos/scripts/learning-java/practical/052/script.md
+                  - "053–056 · Sort, count and test the output":
+                      - "053 · Sort by status and then by name":
+                          - Lesson: videos/scripts/learning-java/practical/053/lesson.md
+                          - Script: videos/scripts/learning-java/practical/053/script.md
+                      - "054 · Count shown rows and changes separately":
+                          - Lesson: videos/scripts/learning-java/practical/054/lesson.md
+                          - Script: videos/scripts/learning-java/practical/054/script.md
+                      - "055 · Join names without a trailing comma":
+                          - Lesson: videos/scripts/learning-java/practical/055/lesson.md
+                          - Script: videos/scripts/learning-java/practical/055/script.md
+                      - "056 · Test the exact output text":
+                          - Lesson: videos/scripts/learning-java/practical/056/lesson.md
+                          - Script: videos/scripts/learning-java/practical/056/script.md
+                  - "057–060 · Read and check a saved report":
+                      - "057 · Keep the summary out of the row count":
+                          - Lesson: videos/scripts/learning-java/practical/057/lesson.md
+                          - Script: videos/scripts/learning-java/practical/057/script.md
+                      - "058 · Check the saved total":
+                          - Lesson: videos/scripts/learning-java/practical/058/lesson.md
+                          - Script: videos/scripts/learning-java/practical/058/script.md
+                      - "059 · Validate a complete report before display":
+                          - Lesson: videos/scripts/learning-java/practical/059/lesson.md
+                          - Script: videos/scripts/learning-java/practical/059/script.md
+                      - "060 · Review a saved report from the terminal":
+                          - Lesson: videos/scripts/learning-java/practical/060/lesson.md
+                          - Script: videos/scripts/learning-java/practical/060/script.md
+                  - "061–064 · Trace brackets and count nesting":
+                      - "061 · Locate brackets in an expression":
+                          - Lesson: videos/scripts/learning-java/practical/061/lesson.md
+                          - Script: videos/scripts/learning-java/practical/061/script.md
+                      - "062 · Catch an early closing parenthesis":
+                          - Lesson: videos/scripts/learning-java/practical/062/lesson.md
+                          - Script: videos/scripts/learning-java/practical/062/script.md
+                      - "063 · Measure the deepest level":
+                          - Lesson: videos/scripts/learning-java/practical/063/lesson.md
+                          - Script: videos/scripts/learning-java/practical/063/script.md
+                      - "064 · Find what a counter misses":
+                          - Lesson: videos/scripts/learning-java/practical/064/lesson.md
+                          - Script: videos/scripts/learning-java/practical/064/script.md
+                  - "065–068 · Use a stack to match pairs":
+                      - "065 · Read and remove the top of a stack":
+                          - Lesson: videos/scripts/learning-java/practical/065/lesson.md
+                          - Script: videos/scripts/learning-java/practical/065/script.md
+                      - "066 · Predict which bracket must close next":
+                          - Lesson: videos/scripts/learning-java/practical/066/lesson.md
+                          - Script: videos/scripts/learning-java/practical/066/script.md
+                      - "067 · Check pairs in the right order":
+                          - Lesson: videos/scripts/learning-java/practical/067/lesson.md
+                          - Script: videos/scripts/learning-java/practical/067/script.md
+                      - "068 · Keep the column with the symbol":
+                          - Lesson: videos/scripts/learning-java/practical/068/lesson.md
+                          - Script: videos/scripts/learning-java/practical/068/script.md
+                  - "069–072 · Locate and test a fault":
+                      - "069 · Report the first bracket error":
+                          - Lesson: videos/scripts/learning-java/practical/069/lesson.md
+                          - Script: videos/scripts/learning-java/practical/069/script.md
+                      - "070 · Test the checker against six cases":
+                          - Lesson: videos/scripts/learning-java/practical/070/lesson.md
+                          - Script: videos/scripts/learning-java/practical/070/script.md
+                      - "071 · Point to a fault with a caret":
+                          - Lesson: videos/scripts/learning-java/practical/071/lesson.md
+                          - Script: videos/scripts/learning-java/practical/071/script.md
+                      - "072 · Start each line with an empty stack":
+                          - Lesson: videos/scripts/learning-java/practical/072/lesson.md
+                          - Script: videos/scripts/learning-java/practical/072/script.md
+                  - "073–076 · Keep diagnostics in file order":
+                      - "073 · Compare a stack with a queue":
+                          - Lesson: videos/scripts/learning-java/practical/073/lesson.md
+                          - Script: videos/scripts/learning-java/practical/073/script.md
+                      - "074 · Queue only the lines that need attention":
+                          - Lesson: videos/scripts/learning-java/practical/074/lesson.md
+                          - Script: videos/scripts/learning-java/practical/074/script.md
+                      - "075 · Show the next two diagnostics":
+                          - Lesson: videos/scripts/learning-java/practical/075/lesson.md
+                          - Script: videos/scripts/learning-java/practical/075/script.md
+                      - "076 · Check an expression file":
+                          - Lesson: videos/scripts/learning-java/practical/076/lesson.md
+                          - Script: videos/scripts/learning-java/practical/076/script.md
+                  - "077–080 · Read a postfix expression":
+                      - "077 · Read a postfix expression":
+                          - Lesson: videos/scripts/learning-java/practical/077/lesson.md
+                          - Script: videos/scripts/learning-java/practical/077/script.md
+                      - "078 · Distinguish numbers from operators":
+                          - Lesson: videos/scripts/learning-java/practical/078/lesson.md
+                          - Script: videos/scripts/learning-java/practical/078/script.md
+                      - "079 · Build a number from its digits":
+                          - Lesson: videos/scripts/learning-java/practical/079/lesson.md
+                          - Script: videos/scripts/learning-java/practical/079/script.md
+                      - "080 · Subtract in the right order":
+                          - Lesson: videos/scripts/learning-java/practical/080/lesson.md
+                          - Script: videos/scripts/learning-java/practical/080/script.md
+                  - "081–084 · Check the stack before calculating":
+                      - "081 · Reuse an intermediate result":
+                          - Lesson: videos/scripts/learning-java/practical/081/lesson.md
+                          - Script: videos/scripts/learning-java/practical/081/script.md
+                      - "082 · Check for two operands":
+                          - Lesson: videos/scripts/learning-java/practical/082/lesson.md
+                          - Script: videos/scripts/learning-java/practical/082/script.md
+                      - "083 · Require exactly one answer":
+                          - Lesson: videos/scripts/learning-java/practical/083/lesson.md
+                          - Script: videos/scripts/learning-java/practical/083/script.md
+                      - "084 · Divide a negative result":
+                          - Lesson: videos/scripts/learning-java/practical/084/lesson.md
+                          - Script: videos/scripts/learning-java/practical/084/script.md
+                  - "085–088 · Build a reusable evaluator":
+                      - "085 · Keep intermediate values in range":
+                          - Lesson: videos/scripts/learning-java/practical/085/lesson.md
+                          - Script: videos/scripts/learning-java/practical/085/script.md
+                      - "086 · Evaluate a complete expression":
+                          - Lesson: videos/scripts/learning-java/practical/086/lesson.md
+                          - Script: videos/scripts/learning-java/practical/086/script.md
+                      - "087 · Find where a calculation failed":
+                          - Lesson: videos/scripts/learning-java/practical/087/lesson.md
+                          - Script: videos/scripts/learning-java/practical/087/script.md
+                      - "088 · Check the answer and the error":
+                          - Lesson: videos/scripts/learning-java/practical/088/lesson.md
+                          - Script: videos/scripts/learning-java/practical/088/script.md
+                  - "089–092 · Test the calculator and read a file":
+                      - "089 · Point to the failing token":
+                          - Lesson: videos/scripts/learning-java/practical/089/lesson.md
+                          - Script: videos/scripts/learning-java/practical/089/script.md
+                      - "090 · Test a rule with several inputs":
+                          - Lesson: videos/scripts/learning-java/practical/090/lesson.md
+                          - Script: videos/scripts/learning-java/practical/090/script.md
+                      - "091 · Keep separate calculations independent":
+                          - Lesson: videos/scripts/learning-java/practical/091/lesson.md
+                          - Script: videos/scripts/learning-java/practical/091/script.md
+                      - "092 · Calculate one line at a time":
+                          - Lesson: videos/scripts/learning-java/practical/092/lesson.md
+                          - Script: videos/scripts/learning-java/practical/092/script.md
+                  - "093–096 · Choose which operation comes first":
+                      - "093 · Why multiplication comes first":
+                          - Lesson: videos/scripts/learning-java/practical/093/lesson.md
+                          - Script: videos/scripts/learning-java/practical/093/script.md
+                      - "094 · Read a number with several digits":
+                          - Lesson: videos/scripts/learning-java/practical/094/lesson.md
+                          - Script: videos/scripts/learning-java/practical/094/script.md
+                      - "095 · Compare two operators":
+                          - Lesson: videos/scripts/learning-java/practical/095/lesson.md
+                          - Script: videos/scripts/learning-java/practical/095/script.md
+                      - "096 · Break a tie from left to right":
+                          - Lesson: videos/scripts/learning-java/practical/096/lesson.md
+                          - Script: videos/scripts/learning-java/practical/096/script.md
+                  - "097–100 · Follow the operator stack":
+                      - "097 · Move waiting operators into the output":
+                          - Lesson: videos/scripts/learning-java/practical/097/lesson.md
+                          - Script: videos/scripts/learning-java/practical/097/script.md
+                      - "098 · Use parentheses to mark a group":
+                          - Lesson: videos/scripts/learning-java/practical/098/lesson.md
+                          - Script: videos/scripts/learning-java/practical/098/script.md
+                      - "099 · Spot two operators in a row":
+                          - Lesson: videos/scripts/learning-java/practical/099/lesson.md
+                          - Script: videos/scripts/learning-java/practical/099/script.md
+                      - "100 · Find the unmatched parenthesis":
+                          - Lesson: videos/scripts/learning-java/practical/100/lesson.md
+                          - Script: videos/scripts/learning-java/practical/100/script.md
+                  - "101–104 · Connect the converter to the calculator":
+                      - "101 · Convert an infix expression to postfix":
+                          - Lesson: videos/scripts/learning-java/practical/101/lesson.md
+                          - Script: videos/scripts/learning-java/practical/101/script.md
+                      - "102 · Separate a missing sign from a long number":
+                          - Lesson: videos/scripts/learning-java/practical/102/lesson.md
+                          - Script: videos/scripts/learning-java/practical/102/script.md
+                      - "103 · Calculate the converted expression":
+                          - Lesson: videos/scripts/learning-java/practical/103/lesson.md
+                          - Script: videos/scripts/learning-java/practical/103/script.md
+                      - "104 · Change the order of division":
+                          - Lesson: videos/scripts/learning-java/practical/104/lesson.md
+                          - Script: videos/scripts/learning-java/practical/104/script.md
+                  - "105–108 · Report and check the results":
+                      - "105 · Point to the operator that failed":
+                          - Lesson: videos/scripts/learning-java/practical/105/lesson.md
+                          - Script: videos/scripts/learning-java/practical/105/script.md
+                      - "106 · Test the conversion before the arithmetic":
+                          - Lesson: videos/scripts/learning-java/practical/106/lesson.md
+                          - Script: videos/scripts/learning-java/practical/106/script.md
+                      - "107 · Check an intermediate result":
+                          - Lesson: videos/scripts/learning-java/practical/107/lesson.md
+                          - Script: videos/scripts/learning-java/practical/107/script.md
+                      - "108 · Read and correct a file of calculations":
+                          - Lesson: videos/scripts/learning-java/practical/108/lesson.md
+                          - Script: videos/scripts/learning-java/practical/108/script.md
+                  - "109–112 · Represent one operation":
+                      - "109 · Give a number a place in a tree":
+                          - Lesson: videos/scripts/learning-java/practical/109/lesson.md
+                          - Script: videos/scripts/learning-java/practical/109/script.md
+                      - "110 · Link an operation to its operands":
+                          - Lesson: videos/scripts/learning-java/practical/110/lesson.md
+                          - Script: videos/scripts/learning-java/practical/110/script.md
+                      - "111 · Take the right operand first":
+                          - Lesson: videos/scripts/learning-java/practical/111/lesson.md
+                          - Script: videos/scripts/learning-java/practical/111/script.md
+                      - "112 · Count unfinished trees":
+                          - Lesson: videos/scripts/learning-java/practical/112/lesson.md
+                          - Script: videos/scripts/learning-java/practical/112/script.md
+                  - "113–116 · Build and measure a tree":
+                      - "113 · Build a tree from postfix tokens":
+                          - Lesson: videos/scripts/learning-java/practical/113/lesson.md
+                          - Script: videos/scripts/learning-java/practical/113/script.md
+                      - "114 · Count the leaves recursively":
+                          - Lesson: videos/scripts/learning-java/practical/114/lesson.md
+                          - Script: videos/scripts/learning-java/practical/114/script.md
+                      - "115 · Measure the height of a tree":
+                          - Lesson: videos/scripts/learning-java/practical/115/lesson.md
+                          - Script: videos/scripts/learning-java/practical/115/script.md
+                      - "116 · Read the root first":
+                          - Lesson: videos/scripts/learning-java/practical/116/lesson.md
+                          - Script: videos/scripts/learning-java/practical/116/script.md
+                  - "117–120 · Read the same tree in four orders":
+                      - "117 · Show every group with parentheses":
+                          - Lesson: videos/scripts/learning-java/practical/117/lesson.md
+                          - Script: videos/scripts/learning-java/practical/117/script.md
+                      - "118 · Visit both children before the operator":
+                          - Lesson: videos/scripts/learning-java/practical/118/lesson.md
+                          - Script: videos/scripts/learning-java/practical/118/script.md
+                      - "119 · Read a tree one level at a time":
+                          - Lesson: videos/scripts/learning-java/practical/119/lesson.md
+                          - Script: videos/scripts/learning-java/practical/119/script.md
+                      - "120 · Replace recursive calls with a stack":
+                          - Lesson: videos/scripts/learning-java/practical/120/lesson.md
+                          - Script: videos/scripts/learning-java/practical/120/script.md
+                  - "121–124 · Explain and check expressions in a file":
+                      - "121 · Find the root in the original expression":
+                          - Lesson: videos/scripts/learning-java/practical/121/lesson.md
+                          - Script: videos/scripts/learning-java/practical/121/script.md
+                      - "122 · Check invalid expressions with a test table":
+                          - Lesson: videos/scripts/learning-java/practical/122/lesson.md
+                          - Script: videos/scripts/learning-java/practical/122/script.md
+                      - "123 · Put a limit on the size of a tree":
+                          - Lesson: videos/scripts/learning-java/practical/123/lesson.md
+                          - Script: videos/scripts/learning-java/practical/123/script.md
+                      - "124 · Show the grouping in a file of expressions":
+                          - Lesson: videos/scripts/learning-java/practical/124/lesson.md
+                          - Script: videos/scripts/learning-java/practical/124/script.md
+                  - "125–128 · From a leaf to a complete calculation":
+                      - "125 · Read a number from a leaf":
+                          - Lesson: videos/scripts/learning-java/practical/125/lesson.md
+                          - Script: videos/scripts/learning-java/practical/125/script.md
+                      - "126 · Subtract the right value from the left":
+                          - Lesson: videos/scripts/learning-java/practical/126/lesson.md
+                          - Script: videos/scripts/learning-java/practical/126/script.md
+                      - "127 · Use the answer from a branch":
+                          - Lesson: videos/scripts/learning-java/practical/127/lesson.md
+                          - Script: videos/scripts/learning-java/practical/127/script.md
+                      - "128 · Evaluate a tree with a recursive function":
+                          - Lesson: videos/scripts/learning-java/practical/128/lesson.md
+                          - Script: videos/scripts/learning-java/practical/128/script.md
+                  - "129–132 · Integer division and error checks":
+                      - "129 · Divide a negative integer":
+                          - Lesson: videos/scripts/learning-java/practical/129/lesson.md
+                          - Script: videos/scripts/learning-java/practical/129/script.md
+                      - "130 · Return a value or an error":
+                          - Lesson: videos/scripts/learning-java/practical/130/lesson.md
+                          - Script: videos/scripts/learning-java/practical/130/script.md
+                      - "131 · Check the divisor before dividing":
+                          - Lesson: videos/scripts/learning-java/practical/131/lesson.md
+                          - Script: videos/scripts/learning-java/practical/131/script.md
+                      - "132 · Check each intermediate result":
+                          - Lesson: videos/scripts/learning-java/practical/132/lesson.md
+                          - Script: videos/scripts/learning-java/practical/132/script.md
+                  - "133–136 · Trace each result to its operator":
+                      - "133 · Calculate a complete expression tree":
+                          - Lesson: videos/scripts/learning-java/practical/133/lesson.md
+                          - Script: videos/scripts/learning-java/practical/133/script.md
+                      - "134 · Keep the first error in a branch":
+                          - Lesson: videos/scripts/learning-java/practical/134/lesson.md
+                          - Script: videos/scripts/learning-java/practical/134/script.md
+                      - "135 · Point to the sign that caused the error":
+                          - Lesson: videos/scripts/learning-java/practical/135/lesson.md
+                          - Script: videos/scripts/learning-java/practical/135/script.md
+                      - "136 · Calculate the nodes in list order":
+                          - Lesson: videos/scripts/learning-java/practical/136/lesson.md
+                          - Script: videos/scripts/learning-java/practical/136/script.md
+                  - "137–140 · Check the answers and report them":
+                      - "137 · Compare two ways to calculate an answer":
+                          - Lesson: videos/scripts/learning-java/practical/137/lesson.md
+                          - Script: videos/scripts/learning-java/practical/137/script.md
+                      - "138 · Test values and errors together":
+                          - Lesson: videos/scripts/learning-java/practical/138/lesson.md
+                          - Script: videos/scripts/learning-java/practical/138/script.md
+                      - "139 · Write a report for one expression":
+                          - Lesson: videos/scripts/learning-java/practical/139/lesson.md
+                          - Script: videos/scripts/learning-java/practical/139/script.md
+                      - "140 · Check a file and keep the valid answers":
+                          - Lesson: videos/scripts/learning-java/practical/140/lesson.md
+                          - Script: videos/scripts/learning-java/practical/140/script.md
+                  - "141–144 · Read a line and recognise words":
+                      - "141 · Find the first matching characters":
+                          - Lesson: videos/scripts/learning-java/practical/141/lesson.md
+                          - Script: videos/scripts/learning-java/practical/141/script.md
+                      - "142 · Compare text without changing the original":
+                          - Lesson: videos/scripts/learning-java/practical/142/lesson.md
+                          - Script: videos/scripts/learning-java/practical/142/script.md
+                      - "143 · Split a report line into words":
+                          - Lesson: videos/scripts/learning-java/practical/143/lesson.md
+                          - Script: videos/scripts/learning-java/practical/143/script.md
+                      - "144 · Count occurrences and matching lines":
+                          - Lesson: videos/scripts/learning-java/practical/144/lesson.md
+                          - Script: videos/scripts/learning-java/practical/144/script.md
+                  - "145–148 · Build a word index":
+                      - "145 · Count words with a map":
+                          - Lesson: videos/scripts/learning-java/practical/145/lesson.md
+                          - Script: videos/scripts/learning-java/practical/145/script.md
+                      - "146 · Keep each line number once":
+                          - Lesson: videos/scripts/learning-java/practical/146/lesson.md
+                          - Script: videos/scripts/learning-java/practical/146/script.md
+                      - "147 · Group line numbers by word":
+                          - Lesson: videos/scripts/learning-java/practical/147/lesson.md
+                          - Script: videos/scripts/learning-java/practical/147/script.md
+                      - "148 · Look up a word without changing the index":
+                          - Lesson: videos/scripts/learning-java/practical/148/lesson.md
+                          - Script: videos/scripts/learning-java/practical/148/script.md
+                  - "149–152 · Combine two searches":
+                      - "149 · Find lines shared by two lists":
+                          - Lesson: videos/scripts/learning-java/practical/149/lesson.md
+                          - Script: videos/scripts/learning-java/practical/149/script.md
+                      - "150 · Find lines containing either word":
+                          - Lesson: videos/scripts/learning-java/practical/150/lesson.md
+                          - Script: videos/scripts/learning-java/practical/150/script.md
+                      - "151 · Exclude lines containing a second word":
+                          - Lesson: videos/scripts/learning-java/practical/151/lesson.md
+                          - Script: videos/scripts/learning-java/practical/151/script.md
+                      - "152 · Choose a search rule":
+                          - Lesson: videos/scripts/learning-java/practical/152/lesson.md
+                          - Script: videos/scripts/learning-java/practical/152/script.md
+                  - "153–156 · Check a search and display the results":
+                      - "153 · Show the matching text in context":
+                          - Lesson: videos/scripts/learning-java/practical/153/lesson.md
+                          - Script: videos/scripts/learning-java/practical/153/script.md
+                      - "154 · Test the index with known answers":
+                          - Lesson: videos/scripts/learning-java/practical/154/lesson.md
+                          - Script: videos/scripts/learning-java/practical/154/script.md
+                      - "155 · Check the words in a search request":
+                          - Lesson: videos/scripts/learning-java/practical/155/lesson.md
+                          - Script: videos/scripts/learning-java/practical/155/script.md
+                      - "156 · Search a saved report from the terminal":
+                          - Lesson: videos/scripts/learning-java/practical/156/lesson.md
+                          - Script: videos/scripts/learning-java/practical/156/script.md
+                  - "157–160 · Find words and phrases by position":
+                      - "157 · Find the first column of each word":
+                          - Lesson: videos/scripts/learning-java/practical/157/lesson.md
+                          - Script: videos/scripts/learning-java/practical/157/script.md
+                      - "158 · Keep the start and end of a match":
+                          - Lesson: videos/scripts/learning-java/practical/158/lesson.md
+                          - Script: videos/scripts/learning-java/practical/158/script.md
+                      - "159 · List every whole-word match":
+                          - Lesson: videos/scripts/learning-java/practical/159/lesson.md
+                          - Script: videos/scripts/learning-java/practical/159/script.md
+                      - "160 · Find two words next to each other":
+                          - Lesson: videos/scripts/learning-java/practical/160/lesson.md
+                          - Script: videos/scripts/learning-java/practical/160/script.md
+              - "Python":
+                  - "Start here": videos/scripts/learning-python/practical/index.md
+                  - "001–004 · From a saved file to an average":
+                      - "001 · Save and run a first Python file":
+                          - Lesson: videos/scripts/learning-python/practical/001/lesson.md
+                          - Script: videos/scripts/learning-python/practical/001/script.md
+                      - "002 · Give an integer a name":
+                          - Lesson: videos/scripts/learning-python/practical/002/lesson.md
+                          - Script: videos/scripts/learning-python/practical/002/script.md
+                      - "003 · Record an additional check":
+                          - Lesson: videos/scripts/learning-python/practical/003/lesson.md
+                          - Script: videos/scripts/learning-python/practical/003/script.md
+                      - "004 · Choose between two division operators":
+                          - Lesson: videos/scripts/learning-python/practical/004/lesson.md
+                          - Script: videos/scripts/learning-python/practical/004/script.md
+                  - "005–008 · Check input and repeat a task":
+                      - "005 · Compare counts at the boundary":
+                          - Lesson: videos/scripts/learning-python/practical/005/lesson.md
+                          - Script: videos/scripts/learning-python/practical/005/script.md
+                      - "006 · Convert and validate keyboard input":
+                          - Lesson: videos/scripts/learning-python/practical/006/lesson.md
+                          - Script: videos/scripts/learning-python/practical/006/script.md
+                      - "007 · Stop a loop when the count reaches zero":
+                          - Lesson: videos/scripts/learning-python/practical/007/lesson.md
+                          - Script: videos/scripts/learning-python/practical/007/script.md
+                      - "008 · Choose the endpoints of a range":
+                          - Lesson: videos/scripts/learning-python/practical/008/lesson.md
+                          - Script: videos/scripts/learning-python/practical/008/script.md
+                  - "009–012 · Organise the report":
+                      - "009 · Accumulate times from a list":
+                          - Lesson: videos/scripts/learning-python/practical/009/lesson.md
+                          - Script: videos/scripts/learning-python/practical/009/script.md
+                      - "010 · Return an answer from a function":
+                          - Lesson: videos/scripts/learning-python/practical/010/lesson.md
+                          - Script: videos/scripts/learning-python/practical/010/script.md
+                      - "011 · Keep two counts on one object":
+                          - Lesson: videos/scripts/learning-python/practical/011/lesson.md
+                          - Script: videos/scripts/learning-python/practical/011/script.md
+                      - "012 · Skip an invalid row and keep reading":
+                          - Lesson: videos/scripts/learning-python/practical/012/lesson.md
+                          - Script: videos/scripts/learning-python/practical/012/script.md
+                  - "013–016 · Check, store and search results":
+                      - "013 · Check the counts before returning a number":
+                          - Lesson: videos/scripts/learning-python/practical/013/lesson.md
+                          - Script: videos/scripts/learning-python/practical/013/script.md
+                      - "014 · Append a result to a list":
+                          - Lesson: videos/scripts/learning-python/practical/014/lesson.md
+                          - Script: videos/scripts/learning-python/practical/014/script.md
+                      - "015 · Copy the list before changing a result":
+                          - Lesson: videos/scripts/learning-python/practical/015/lesson.md
+                          - Script: videos/scripts/learning-python/practical/015/script.md
+                      - "016 · Count from one with enumerate":
+                          - Lesson: videos/scripts/learning-python/practical/016/lesson.md
+                          - Script: videos/scripts/learning-python/practical/016/script.md
+                  - "017–020 · Identify, count and order rows":
+                      - "017 · Use a set to flag duplicate names":
+                          - Lesson: videos/scripts/learning-python/practical/017/lesson.md
+                          - Script: videos/scripts/learning-python/practical/017/script.md
+                      - "018 · Count each label with a dictionary":
+                          - Lesson: videos/scripts/learning-python/practical/018/lesson.md
+                          - Script: videos/scripts/learning-python/practical/018/script.md
+                      - "019 · Sort a report with a key function":
+                          - Lesson: videos/scripts/learning-python/practical/019/lesson.md
+                          - Script: videos/scripts/learning-python/practical/019/script.md
+                      - "020 · Split a line and unpack its fields":
+                          - Lesson: videos/scripts/learning-python/practical/020/lesson.md
+                          - Script: videos/scripts/learning-python/practical/020/script.md
+                  - "021–024 · Validate fields and read a file":
+                      - "021 · Accept only the digits in the file format":
+                          - Lesson: videos/scripts/learning-python/practical/021/lesson.md
+                          - Script: videos/scripts/learning-python/practical/021/script.md
+                      - "022 · Decide when subtraction is safe":
+                          - Lesson: videos/scripts/learning-python/practical/022/lesson.md
+                          - Script: videos/scripts/learning-python/practical/022/script.md
+                      - "023 · Number lines while the file is open":
+                          - Lesson: videos/scripts/learning-python/practical/023/lesson.md
+                          - Script: videos/scripts/learning-python/practical/023/script.md
+                      - "024 · Distinguish a blank line from a bad label":
+                          - Lesson: videos/scripts/learning-python/practical/024/lesson.md
+                          - Script: videos/scripts/learning-python/practical/024/script.md
+                  - "025–028 · Save, compare and test a report":
+                      - "025 · Save a new snapshot with mode x":
+                          - Lesson: videos/scripts/learning-python/practical/025/lesson.md
+                          - Script: videos/scripts/learning-python/practical/025/script.md
+                      - "026 · Compare lines from a Path":
+                          - Lesson: videos/scripts/learning-python/practical/026/lesson.md
+                          - Script: videos/scripts/learning-python/practical/026/script.md
+                      - "027 · Make a failed check identify its input":
+                          - Lesson: videos/scripts/learning-python/practical/027/lesson.md
+                          - Script: videos/scripts/learning-python/practical/027/script.md
+                      - "028 · Build a report checker with a reusable function":
+                          - Lesson: videos/scripts/learning-python/practical/028/lesson.md
+                          - Script: videos/scripts/learning-python/practical/028/script.md
+                  - "029–032 · Keep two versions of a row":
+                      - "029 · Give each field a name":
+                          - Lesson: videos/scripts/learning-python/practical/029/lesson.md
+                          - Script: videos/scripts/learning-python/practical/029/script.md
+                      - "030 · Calculate what remains":
+                          - Lesson: videos/scripts/learning-python/practical/030/lesson.md
+                          - Script: videos/scripts/learning-python/practical/030/script.md
+                      - "031 · Reject an impossible count":
+                          - Lesson: videos/scripts/learning-python/practical/031/lesson.md
+                          - Script: videos/scripts/learning-python/practical/031/script.md
+                      - "032 · Keep the previous version":
+                          - Lesson: videos/scripts/learning-python/practical/032/lesson.md
+                          - Script: videos/scripts/learning-python/practical/032/script.md
+                  - "033–036 · Match names and measure change":
+                      - "033 · Tell zero from a missing name":
+                          - Lesson: videos/scripts/learning-python/practical/033/lesson.md
+                          - Script: videos/scripts/learning-python/practical/033/script.md
+                      - "034 · Keep the first accepted value":
+                          - Lesson: videos/scripts/learning-python/practical/034/lesson.md
+                          - Script: videos/scripts/learning-python/practical/034/script.md
+                      - "035 · Read the sign of a change":
+                          - Lesson: videos/scripts/learning-python/practical/035/lesson.md
+                          - Script: videos/scripts/learning-python/practical/035/script.md
+                      - "036 · Match rows after they move":
+                          - Lesson: videos/scripts/learning-python/practical/036/lesson.md
+                          - Script: videos/scripts/learning-python/practical/036/script.md
+                  - "037–040 · Choose and test a comparison rule":
+                      - "037 · Find added and missing rows":
+                          - Lesson: videos/scripts/learning-python/practical/037/lesson.md
+                          - Script: videos/scripts/learning-python/practical/037/script.md
+                      - "038 · Check the plan before comparing":
+                          - Lesson: videos/scripts/learning-python/practical/038/lesson.md
+                          - Script: videos/scripts/learning-python/practical/038/script.md
+                      - "039 · Choose one label for each pair":
+                          - Lesson: videos/scripts/learning-python/practical/039/lesson.md
+                          - Script: videos/scripts/learning-python/practical/039/script.md
+                      - "040 · Catch a change in rule order":
+                          - Lesson: videos/scripts/learning-python/practical/040/lesson.md
+                          - Script: videos/scripts/learning-python/practical/040/script.md
+                  - "041–044 · Read and compare complete files":
+                      - "041 · Turn a line into a checked row":
+                          - Lesson: videos/scripts/learning-python/practical/041/lesson.md
+                          - Script: videos/scripts/learning-python/practical/041/script.md
+                      - "042 · Refuse an incomplete report":
+                          - Lesson: videos/scripts/learning-python/practical/042/lesson.md
+                          - Script: videos/scripts/learning-python/practical/042/script.md
+                      - "043 · Share the comparison rule":
+                          - Lesson: videos/scripts/learning-python/practical/043/lesson.md
+                          - Script: videos/scripts/learning-python/practical/043/script.md
+                      - "044 · Compare two complete reports":
+                          - Lesson: videos/scripts/learning-python/practical/044/lesson.md
+                          - Script: videos/scripts/learning-python/practical/044/script.md
+                  - "045–048 · Pass arguments at the terminal":
+                      - "045 · Pass words to a program":
+                          - Lesson: videos/scripts/learning-python/practical/045/lesson.md
+                          - Script: videos/scripts/learning-python/practical/045/script.md
+                      - "046 · Keep a filename together":
+                          - Lesson: videos/scripts/learning-python/practical/046/lesson.md
+                          - Script: videos/scripts/learning-python/practical/046/script.md
+                      - "047 · Check the requested view":
+                          - Lesson: videos/scripts/learning-python/practical/047/lesson.md
+                          - Script: videos/scripts/learning-python/practical/047/script.md
+                      - "048 · Ask for help and read the exit status":
+                          - Lesson: videos/scripts/learning-python/practical/048/lesson.md
+                          - Script: videos/scripts/learning-python/practical/048/script.md
+                  - "049–052 · Choose which rows to show":
+                      - "049 · Give each view a named value":
+                          - Lesson: videos/scripts/learning-python/practical/049/lesson.md
+                          - Script: videos/scripts/learning-python/practical/049/script.md
+                      - "050 · Find the last space in a row":
+                          - Lesson: videos/scripts/learning-python/practical/050/lesson.md
+                          - Script: videos/scripts/learning-python/practical/050/script.md
+                      - "051 · Decide whether one row belongs":
+                          - Lesson: videos/scripts/learning-python/practical/051/lesson.md
+                          - Script: videos/scripts/learning-python/practical/051/script.md
+                      - "052 · Filter without losing the original":
+                          - Lesson: videos/scripts/learning-python/practical/052/lesson.md
+                          - Script: videos/scripts/learning-python/practical/052/script.md
+                  - "053–056 · Sort, count and test the output":
+                      - "053 · Sort by status and then by name":
+                          - Lesson: videos/scripts/learning-python/practical/053/lesson.md
+                          - Script: videos/scripts/learning-python/practical/053/script.md
+                      - "054 · Count shown rows and changes separately":
+                          - Lesson: videos/scripts/learning-python/practical/054/lesson.md
+                          - Script: videos/scripts/learning-python/practical/054/script.md
+                      - "055 · Join names without a trailing comma":
+                          - Lesson: videos/scripts/learning-python/practical/055/lesson.md
+                          - Script: videos/scripts/learning-python/practical/055/script.md
+                      - "056 · Test the exact output text":
+                          - Lesson: videos/scripts/learning-python/practical/056/lesson.md
+                          - Script: videos/scripts/learning-python/practical/056/script.md
+                  - "057–060 · Read and check a saved report":
+                      - "057 · Keep the summary out of the row count":
+                          - Lesson: videos/scripts/learning-python/practical/057/lesson.md
+                          - Script: videos/scripts/learning-python/practical/057/script.md
+                      - "058 · Check the saved total":
+                          - Lesson: videos/scripts/learning-python/practical/058/lesson.md
+                          - Script: videos/scripts/learning-python/practical/058/script.md
+                      - "059 · Validate a complete report before display":
+                          - Lesson: videos/scripts/learning-python/practical/059/lesson.md
+                          - Script: videos/scripts/learning-python/practical/059/script.md
+                      - "060 · Review a saved report from the terminal":
+                          - Lesson: videos/scripts/learning-python/practical/060/lesson.md
+                          - Script: videos/scripts/learning-python/practical/060/script.md
+                  - "061–064 · Trace brackets and count nesting":
+                      - "061 · Locate brackets in an expression":
+                          - Lesson: videos/scripts/learning-python/practical/061/lesson.md
+                          - Script: videos/scripts/learning-python/practical/061/script.md
+                      - "062 · Catch an early closing parenthesis":
+                          - Lesson: videos/scripts/learning-python/practical/062/lesson.md
+                          - Script: videos/scripts/learning-python/practical/062/script.md
+                      - "063 · Measure the deepest level":
+                          - Lesson: videos/scripts/learning-python/practical/063/lesson.md
+                          - Script: videos/scripts/learning-python/practical/063/script.md
+                      - "064 · Find what a counter misses":
+                          - Lesson: videos/scripts/learning-python/practical/064/lesson.md
+                          - Script: videos/scripts/learning-python/practical/064/script.md
+                  - "065–068 · Use a stack to match pairs":
+                      - "065 · Read and remove the top of a stack":
+                          - Lesson: videos/scripts/learning-python/practical/065/lesson.md
+                          - Script: videos/scripts/learning-python/practical/065/script.md
+                      - "066 · Predict which bracket must close next":
+                          - Lesson: videos/scripts/learning-python/practical/066/lesson.md
+                          - Script: videos/scripts/learning-python/practical/066/script.md
+                      - "067 · Check pairs in the right order":
+                          - Lesson: videos/scripts/learning-python/practical/067/lesson.md
+                          - Script: videos/scripts/learning-python/practical/067/script.md
+                      - "068 · Keep the column with the symbol":
+                          - Lesson: videos/scripts/learning-python/practical/068/lesson.md
+                          - Script: videos/scripts/learning-python/practical/068/script.md
+                  - "069–072 · Locate and test a fault":
+                      - "069 · Report the first bracket error":
+                          - Lesson: videos/scripts/learning-python/practical/069/lesson.md
+                          - Script: videos/scripts/learning-python/practical/069/script.md
+                      - "070 · Test the checker against six cases":
+                          - Lesson: videos/scripts/learning-python/practical/070/lesson.md
+                          - Script: videos/scripts/learning-python/practical/070/script.md
+                      - "071 · Point to a fault with a caret":
+                          - Lesson: videos/scripts/learning-python/practical/071/lesson.md
+                          - Script: videos/scripts/learning-python/practical/071/script.md
+                      - "072 · Start each line with an empty stack":
+                          - Lesson: videos/scripts/learning-python/practical/072/lesson.md
+                          - Script: videos/scripts/learning-python/practical/072/script.md
+                  - "073–076 · Keep diagnostics in file order":
+                      - "073 · Compare a stack with a queue":
+                          - Lesson: videos/scripts/learning-python/practical/073/lesson.md
+                          - Script: videos/scripts/learning-python/practical/073/script.md
+                      - "074 · Queue only the lines that need attention":
+                          - Lesson: videos/scripts/learning-python/practical/074/lesson.md
+                          - Script: videos/scripts/learning-python/practical/074/script.md
+                      - "075 · Show the next two diagnostics":
+                          - Lesson: videos/scripts/learning-python/practical/075/lesson.md
+                          - Script: videos/scripts/learning-python/practical/075/script.md
+                      - "076 · Check an expression file":
+                          - Lesson: videos/scripts/learning-python/practical/076/lesson.md
+                          - Script: videos/scripts/learning-python/practical/076/script.md
+                  - "077–080 · Read a postfix expression":
+                      - "077 · Read a postfix expression":
+                          - Lesson: videos/scripts/learning-python/practical/077/lesson.md
+                          - Script: videos/scripts/learning-python/practical/077/script.md
+                      - "078 · Distinguish numbers from operators":
+                          - Lesson: videos/scripts/learning-python/practical/078/lesson.md
+                          - Script: videos/scripts/learning-python/practical/078/script.md
+                      - "079 · Build a number from its digits":
+                          - Lesson: videos/scripts/learning-python/practical/079/lesson.md
+                          - Script: videos/scripts/learning-python/practical/079/script.md
+                      - "080 · Subtract in the right order":
+                          - Lesson: videos/scripts/learning-python/practical/080/lesson.md
+                          - Script: videos/scripts/learning-python/practical/080/script.md
+                  - "081–084 · Check the stack before calculating":
+                      - "081 · Reuse an intermediate result":
+                          - Lesson: videos/scripts/learning-python/practical/081/lesson.md
+                          - Script: videos/scripts/learning-python/practical/081/script.md
+                      - "082 · Check for two operands":
+                          - Lesson: videos/scripts/learning-python/practical/082/lesson.md
+                          - Script: videos/scripts/learning-python/practical/082/script.md
+                      - "083 · Require exactly one answer":
+                          - Lesson: videos/scripts/learning-python/practical/083/lesson.md
+                          - Script: videos/scripts/learning-python/practical/083/script.md
+                      - "084 · Divide a negative result":
+                          - Lesson: videos/scripts/learning-python/practical/084/lesson.md
+                          - Script: videos/scripts/learning-python/practical/084/script.md
+                  - "085–088 · Build a reusable evaluator":
+                      - "085 · Keep intermediate values in range":
+                          - Lesson: videos/scripts/learning-python/practical/085/lesson.md
+                          - Script: videos/scripts/learning-python/practical/085/script.md
+                      - "086 · Evaluate a complete expression":
+                          - Lesson: videos/scripts/learning-python/practical/086/lesson.md
+                          - Script: videos/scripts/learning-python/practical/086/script.md
+                      - "087 · Find where a calculation failed":
+                          - Lesson: videos/scripts/learning-python/practical/087/lesson.md
+                          - Script: videos/scripts/learning-python/practical/087/script.md
+                      - "088 · Check the answer and the error":
+                          - Lesson: videos/scripts/learning-python/practical/088/lesson.md
+                          - Script: videos/scripts/learning-python/practical/088/script.md
+                  - "089–092 · Test the calculator and read a file":
+                      - "089 · Point to the failing token":
+                          - Lesson: videos/scripts/learning-python/practical/089/lesson.md
+                          - Script: videos/scripts/learning-python/practical/089/script.md
+                      - "090 · Test a rule with several inputs":
+                          - Lesson: videos/scripts/learning-python/practical/090/lesson.md
+                          - Script: videos/scripts/learning-python/practical/090/script.md
+                      - "091 · Keep separate calculations independent":
+                          - Lesson: videos/scripts/learning-python/practical/091/lesson.md
+                          - Script: videos/scripts/learning-python/practical/091/script.md
+                      - "092 · Calculate one line at a time":
+                          - Lesson: videos/scripts/learning-python/practical/092/lesson.md
+                          - Script: videos/scripts/learning-python/practical/092/script.md
+                  - "093–096 · Choose which operation comes first":
+                      - "093 · Why multiplication comes first":
+                          - Lesson: videos/scripts/learning-python/practical/093/lesson.md
+                          - Script: videos/scripts/learning-python/practical/093/script.md
+                      - "094 · Read a number with several digits":
+                          - Lesson: videos/scripts/learning-python/practical/094/lesson.md
+                          - Script: videos/scripts/learning-python/practical/094/script.md
+                      - "095 · Compare two operators":
+                          - Lesson: videos/scripts/learning-python/practical/095/lesson.md
+                          - Script: videos/scripts/learning-python/practical/095/script.md
+                      - "096 · Break a tie from left to right":
+                          - Lesson: videos/scripts/learning-python/practical/096/lesson.md
+                          - Script: videos/scripts/learning-python/practical/096/script.md
+                  - "097–100 · Follow the operator stack":
+                      - "097 · Move waiting operators into the output":
+                          - Lesson: videos/scripts/learning-python/practical/097/lesson.md
+                          - Script: videos/scripts/learning-python/practical/097/script.md
+                      - "098 · Use parentheses to mark a group":
+                          - Lesson: videos/scripts/learning-python/practical/098/lesson.md
+                          - Script: videos/scripts/learning-python/practical/098/script.md
+                      - "099 · Spot two operators in a row":
+                          - Lesson: videos/scripts/learning-python/practical/099/lesson.md
+                          - Script: videos/scripts/learning-python/practical/099/script.md
+                      - "100 · Find the unmatched parenthesis":
+                          - Lesson: videos/scripts/learning-python/practical/100/lesson.md
+                          - Script: videos/scripts/learning-python/practical/100/script.md
+                  - "101–104 · Connect the converter to the calculator":
+                      - "101 · Convert an infix expression to postfix":
+                          - Lesson: videos/scripts/learning-python/practical/101/lesson.md
+                          - Script: videos/scripts/learning-python/practical/101/script.md
+                      - "102 · Separate a missing sign from a long number":
+                          - Lesson: videos/scripts/learning-python/practical/102/lesson.md
+                          - Script: videos/scripts/learning-python/practical/102/script.md
+                      - "103 · Calculate the converted expression":
+                          - Lesson: videos/scripts/learning-python/practical/103/lesson.md
+                          - Script: videos/scripts/learning-python/practical/103/script.md
+                      - "104 · Change the order of division":
+                          - Lesson: videos/scripts/learning-python/practical/104/lesson.md
+                          - Script: videos/scripts/learning-python/practical/104/script.md
+                  - "105–108 · Report and check the results":
+                      - "105 · Point to the operator that failed":
+                          - Lesson: videos/scripts/learning-python/practical/105/lesson.md
+                          - Script: videos/scripts/learning-python/practical/105/script.md
+                      - "106 · Test the conversion before the arithmetic":
+                          - Lesson: videos/scripts/learning-python/practical/106/lesson.md
+                          - Script: videos/scripts/learning-python/practical/106/script.md
+                      - "107 · Check an intermediate result":
+                          - Lesson: videos/scripts/learning-python/practical/107/lesson.md
+                          - Script: videos/scripts/learning-python/practical/107/script.md
+                      - "108 · Read and correct a file of calculations":
+                          - Lesson: videos/scripts/learning-python/practical/108/lesson.md
+                          - Script: videos/scripts/learning-python/practical/108/script.md
+                  - "109–112 · Represent one operation":
+                      - "109 · Give a number a place in a tree":
+                          - Lesson: videos/scripts/learning-python/practical/109/lesson.md
+                          - Script: videos/scripts/learning-python/practical/109/script.md
+                      - "110 · Link an operation to its operands":
+                          - Lesson: videos/scripts/learning-python/practical/110/lesson.md
+                          - Script: videos/scripts/learning-python/practical/110/script.md
+                      - "111 · Take the right operand first":
+                          - Lesson: videos/scripts/learning-python/practical/111/lesson.md
+                          - Script: videos/scripts/learning-python/practical/111/script.md
+                      - "112 · Count unfinished trees":
+                          - Lesson: videos/scripts/learning-python/practical/112/lesson.md
+                          - Script: videos/scripts/learning-python/practical/112/script.md
+                  - "113–116 · Build and measure a tree":
+                      - "113 · Build a tree from postfix tokens":
+                          - Lesson: videos/scripts/learning-python/practical/113/lesson.md
+                          - Script: videos/scripts/learning-python/practical/113/script.md
+                      - "114 · Count the leaves recursively":
+                          - Lesson: videos/scripts/learning-python/practical/114/lesson.md
+                          - Script: videos/scripts/learning-python/practical/114/script.md
+                      - "115 · Measure the height of a tree":
+                          - Lesson: videos/scripts/learning-python/practical/115/lesson.md
+                          - Script: videos/scripts/learning-python/practical/115/script.md
+                      - "116 · Read the root first":
+                          - Lesson: videos/scripts/learning-python/practical/116/lesson.md
+                          - Script: videos/scripts/learning-python/practical/116/script.md
+                  - "117–120 · Read the same tree in four orders":
+                      - "117 · Show every group with parentheses":
+                          - Lesson: videos/scripts/learning-python/practical/117/lesson.md
+                          - Script: videos/scripts/learning-python/practical/117/script.md
+                      - "118 · Visit both children before the operator":
+                          - Lesson: videos/scripts/learning-python/practical/118/lesson.md
+                          - Script: videos/scripts/learning-python/practical/118/script.md
+                      - "119 · Read a tree one level at a time":
+                          - Lesson: videos/scripts/learning-python/practical/119/lesson.md
+                          - Script: videos/scripts/learning-python/practical/119/script.md
+                      - "120 · Replace recursive calls with a stack":
+                          - Lesson: videos/scripts/learning-python/practical/120/lesson.md
+                          - Script: videos/scripts/learning-python/practical/120/script.md
+                  - "121–124 · Explain and check expressions in a file":
+                      - "121 · Find the root in the original expression":
+                          - Lesson: videos/scripts/learning-python/practical/121/lesson.md
+                          - Script: videos/scripts/learning-python/practical/121/script.md
+                      - "122 · Check invalid expressions with a test table":
+                          - Lesson: videos/scripts/learning-python/practical/122/lesson.md
+                          - Script: videos/scripts/learning-python/practical/122/script.md
+                      - "123 · Put a limit on the size of a tree":
+                          - Lesson: videos/scripts/learning-python/practical/123/lesson.md
+                          - Script: videos/scripts/learning-python/practical/123/script.md
+                      - "124 · Show the grouping in a file of expressions":
+                          - Lesson: videos/scripts/learning-python/practical/124/lesson.md
+                          - Script: videos/scripts/learning-python/practical/124/script.md
+                  - "125–128 · From a leaf to a complete calculation":
+                      - "125 · Read a number from a leaf":
+                          - Lesson: videos/scripts/learning-python/practical/125/lesson.md
+                          - Script: videos/scripts/learning-python/practical/125/script.md
+                      - "126 · Subtract the right value from the left":
+                          - Lesson: videos/scripts/learning-python/practical/126/lesson.md
+                          - Script: videos/scripts/learning-python/practical/126/script.md
+                      - "127 · Use the answer from a branch":
+                          - Lesson: videos/scripts/learning-python/practical/127/lesson.md
+                          - Script: videos/scripts/learning-python/practical/127/script.md
+                      - "128 · Evaluate a tree with a recursive function":
+                          - Lesson: videos/scripts/learning-python/practical/128/lesson.md
+                          - Script: videos/scripts/learning-python/practical/128/script.md
+                  - "129–132 · Integer division and error checks":
+                      - "129 · Divide a negative integer":
+                          - Lesson: videos/scripts/learning-python/practical/129/lesson.md
+                          - Script: videos/scripts/learning-python/practical/129/script.md
+                      - "130 · Return a value or an error":
+                          - Lesson: videos/scripts/learning-python/practical/130/lesson.md
+                          - Script: videos/scripts/learning-python/practical/130/script.md
+                      - "131 · Check the divisor before dividing":
+                          - Lesson: videos/scripts/learning-python/practical/131/lesson.md
+                          - Script: videos/scripts/learning-python/practical/131/script.md
+                      - "132 · Check each intermediate result":
+                          - Lesson: videos/scripts/learning-python/practical/132/lesson.md
+                          - Script: videos/scripts/learning-python/practical/132/script.md
+                  - "133–136 · Trace each result to its operator":
+                      - "133 · Calculate a complete expression tree":
+                          - Lesson: videos/scripts/learning-python/practical/133/lesson.md
+                          - Script: videos/scripts/learning-python/practical/133/script.md
+                      - "134 · Keep the first error in a branch":
+                          - Lesson: videos/scripts/learning-python/practical/134/lesson.md
+                          - Script: videos/scripts/learning-python/practical/134/script.md
+                      - "135 · Point to the sign that caused the error":
+                          - Lesson: videos/scripts/learning-python/practical/135/lesson.md
+                          - Script: videos/scripts/learning-python/practical/135/script.md
+                      - "136 · Calculate the nodes in list order":
+                          - Lesson: videos/scripts/learning-python/practical/136/lesson.md
+                          - Script: videos/scripts/learning-python/practical/136/script.md
+                  - "137–140 · Check the answers and report them":
+                      - "137 · Compare two ways to calculate an answer":
+                          - Lesson: videos/scripts/learning-python/practical/137/lesson.md
+                          - Script: videos/scripts/learning-python/practical/137/script.md
+                      - "138 · Test values and errors together":
+                          - Lesson: videos/scripts/learning-python/practical/138/lesson.md
+                          - Script: videos/scripts/learning-python/practical/138/script.md
+                      - "139 · Write a report for one expression":
+                          - Lesson: videos/scripts/learning-python/practical/139/lesson.md
+                          - Script: videos/scripts/learning-python/practical/139/script.md
+                      - "140 · Check a file and keep the valid answers":
+                          - Lesson: videos/scripts/learning-python/practical/140/lesson.md
+                          - Script: videos/scripts/learning-python/practical/140/script.md
+                  - "141–144 · Read a line and recognise words":
+                      - "141 · Find the first matching characters":
+                          - Lesson: videos/scripts/learning-python/practical/141/lesson.md
+                          - Script: videos/scripts/learning-python/practical/141/script.md
+                      - "142 · Compare text without changing the original":
+                          - Lesson: videos/scripts/learning-python/practical/142/lesson.md
+                          - Script: videos/scripts/learning-python/practical/142/script.md
+                      - "143 · Split a report line into words":
+                          - Lesson: videos/scripts/learning-python/practical/143/lesson.md
+                          - Script: videos/scripts/learning-python/practical/143/script.md
+                      - "144 · Count occurrences and matching lines":
+                          - Lesson: videos/scripts/learning-python/practical/144/lesson.md
+                          - Script: videos/scripts/learning-python/practical/144/script.md
+                  - "145–148 · Build a word index":
+                      - "145 · Count words with a map":
+                          - Lesson: videos/scripts/learning-python/practical/145/lesson.md
+                          - Script: videos/scripts/learning-python/practical/145/script.md
+                      - "146 · Keep each line number once":
+                          - Lesson: videos/scripts/learning-python/practical/146/lesson.md
+                          - Script: videos/scripts/learning-python/practical/146/script.md
+                      - "147 · Group line numbers by word":
+                          - Lesson: videos/scripts/learning-python/practical/147/lesson.md
+                          - Script: videos/scripts/learning-python/practical/147/script.md
+                      - "148 · Look up a word without changing the index":
+                          - Lesson: videos/scripts/learning-python/practical/148/lesson.md
+                          - Script: videos/scripts/learning-python/practical/148/script.md
+                  - "149–152 · Combine two searches":
+                      - "149 · Find lines shared by two lists":
+                          - Lesson: videos/scripts/learning-python/practical/149/lesson.md
+                          - Script: videos/scripts/learning-python/practical/149/script.md
+                      - "150 · Find lines containing either word":
+                          - Lesson: videos/scripts/learning-python/practical/150/lesson.md
+                          - Script: videos/scripts/learning-python/practical/150/script.md
+                      - "151 · Exclude lines containing a second word":
+                          - Lesson: videos/scripts/learning-python/practical/151/lesson.md
+                          - Script: videos/scripts/learning-python/practical/151/script.md
+                      - "152 · Choose a search rule":
+                          - Lesson: videos/scripts/learning-python/practical/152/lesson.md
+                          - Script: videos/scripts/learning-python/practical/152/script.md
+                  - "153–156 · Check a search and display the results":
+                      - "153 · Show the matching text in context":
+                          - Lesson: videos/scripts/learning-python/practical/153/lesson.md
+                          - Script: videos/scripts/learning-python/practical/153/script.md
+                      - "154 · Test the index with known answers":
+                          - Lesson: videos/scripts/learning-python/practical/154/lesson.md
+                          - Script: videos/scripts/learning-python/practical/154/script.md
+                      - "155 · Check the words in a search request":
+                          - Lesson: videos/scripts/learning-python/practical/155/lesson.md
+                          - Script: videos/scripts/learning-python/practical/155/script.md
+                      - "156 · Search a saved report from the terminal":
+                          - Lesson: videos/scripts/learning-python/practical/156/lesson.md
+                          - Script: videos/scripts/learning-python/practical/156/script.md
+                  - "157–160 · Find words and phrases by position":
+                      - "157 · Find the first column of each word":
+                          - Lesson: videos/scripts/learning-python/practical/157/lesson.md
+                          - Script: videos/scripts/learning-python/practical/157/script.md
+                      - "158 · Keep the start and end of a match":
+                          - Lesson: videos/scripts/learning-python/practical/158/lesson.md
+                          - Script: videos/scripts/learning-python/practical/158/script.md
+                      - "159 · List every whole-word match":
+                          - Lesson: videos/scripts/learning-python/practical/159/lesson.md
+                          - Script: videos/scripts/learning-python/practical/159/script.md
+                      - "160 · Find two words next to each other":
+                          - Lesson: videos/scripts/learning-python/practical/160/lesson.md
+                          - Script: videos/scripts/learning-python/practical/160/script.md
           - "Office video scripts": videos/scripts/meet-umicom/index.md
           - Faith, service and technology: videos/scripts/04-service-through-technology.md
           - What is a computer?: videos/scripts/01-what-is-a-computer.md

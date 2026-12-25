@@ -108,6 +108,23 @@ Check 3: 15 ms, reviewed: 0
 their pointers to <code>free</code>. Do not read through an old pointer to a
 released block. The counts here are small and fixed. The next lesson
 checks the size calculation for a larger requested capacity.</p>
+
+<h2>Mark one row as reviewed</h2>
+<p>The two allocations have the same number of entries. They do different jobs. One holds measurements and the other records which ones you have examined.</p>
+
+<ol><li>Find the last assignment to <code>times</code>. On the next line type <code>reviewed[1] = 1U;</code> before the loop.</li><li>Save and rebuild. Find the second line of output.</li><li>Compare the human-readable check number with the array position used in your edit.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · second review flag set</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Check 1: 12 ms, reviewed: 0
+Check 2: 18 ms, reviewed: 1
+Check 3: 15 ms, reviewed: 0</pre></figure>
+
+<p>The loop prints the index plus one. <code>calloc</code> supplied zero bits for the unsigned flags. The program had to write each measurement before reading it from the space supplied by <code>malloc</code>.</p>
+<h3>Try it yourself</h3>
+<p>Which two entries should you set if only the first and last checks were reviewed?</p>
+<details><summary>Check your answer</summary>
+<p>Set <code>reviewed[0]</code> and <code>reviewed[2]</code> to 1 and leave the middle flag at zero. Keep both allocation checks and both calls to <code>free</code>. Each allocation has its own lifetime.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Insert <code>reviewed[1] = 1U;</code> after assigning the durations. Only Check 2
 should display <code>reviewed: 1</code> because index one is the second element.

@@ -109,6 +109,23 @@ int main(int argc, char *argv[])
 <p><code>memcpy</code> copies an exact number of bytes. After measuring and checking the label, the program copies the text and its terminator together. The status is read at position <code>2 - 1</code>, so the program prints:</p>
 <pre><code class="language-text">Check 2 (screen check): pending
 </code></pre>
+
+<h2>Read the number the way the array sees it</h2>
+<p>The command uses check numbers starting at one. The array begins at position zero. Write the two rows side by side before following the subtraction.</p>
+
+<ol><li>Use the label <code>"screen check"</code> in every run. The quotes keep the two words in one argument.</li><li>Run with check numbers 1, 2 and 3. Match the result to the corresponding column.</li><li>Try 0. Look for the check on the first character before the array is used.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Array view · selecting a status</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Number typed         1         2         3
+Index used           0         1         2
+Result          passed   pending    passed</pre></figure>
+
+<p>The check for a single valid digit comes before the range check. Only after both checks can the program use <code>selection - 1</code> as an index.</p>
+<h3>Try it yourself</h3>
+<p>Try <code>02</code> and then <code>2</code> with the same label. Will they select the same check?</p>
+<details><summary>Check your answer</summary>
+<p>Only <code>2</code> is accepted. The example expects exactly one digit from 1 to 9, then limits it to the available entries. The accepted call shows <code>Check 2 (screen check): pending</code>.</p>
+</details>
+
 <h2>4. Check where the limits are</h2>
 <p>Use these commands from the same folder. In Bash, use <code>./read_saved_check</code> in place of <code>.\read_saved_check.exe</code>.</p>
 <pre><code class="language-powershell">.\read_saved_check.exe 3 &quot;123456789012345&quot;

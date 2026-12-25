@@ -35,6 +35,50 @@ gcc --version</code></pre>
 <pre><code class="language-text">gcc -std=c23 -E main.c -o out/main.i</code></pre>
 <p>The .i file contains expanded includes and preprocessing results. It can be much larger than main.c because standard library declarations are included. Line markers help tools relate the expanded text to original source locations.</p>
 <p>The two macros LESSON_STRING and LESSON_STRING_INNER deliberately form two steps. The outer step expands LESSON_FACTOR; the inner # operator converts the resulting token to a string literal. Adjacent string literals are combined by C, so the embedded source contains the chosen number.</p>
+
+<h2>See why the macro has two steps</h2>
+<p>What text should appear where the factor belongs? Put the two forms side by side in a small file. This program lets you see the answer without installing an SDK.</p>
+<p>Create <code>factor_text.c</code> in your practice folder. Keep this separate from the supplied <code>main.c</code>. Return to the lab folder before using the next GCC command.</p>
+<pre><code>#include &lt;stdio.h&gt;
+
+#define LESSON_FACTOR 6
+#define LESSON_STRING_INNER(value) #value
+#define LESSON_STRING(value) LESSON_STRING_INNER(value)
+
+int main(void)
+{
+    puts(LESSON_STRING_INNER(LESSON_FACTOR));
+    puts(LESSON_STRING(LESSON_FACTOR));
+    puts("return " LESSON_STRING(LESSON_FACTOR) " * 7;");
+    return 0;
+}</code></pre>
+<details><summary>Build and run factor_text.c</summary>
+<p>Save the file in <code>bits2banking-c</code>. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.</p>
+<p><strong>PowerShell with GCC</strong></p>
+<pre><code>gcc -std=c17 -Wall -Wextra factor_text.c -o factor_text.exe
+.\factor_text.exe</code></pre>
+<p><strong>Microsoft Developer Command Prompt</strong></p>
+<pre><code>cl /W4 factor_text.c
+factor_text.exe</code></pre>
+<p><strong>Ubuntu with GCC 14</strong></p>
+<pre><code>gcc-14 -std=c17 -Wall -Wextra factor_text.c -o factor_text
+./factor_text</code></pre>
+<p>On <strong>macOS</strong> use <code>clang</code> in place of <code>gcc-14</code>. On <strong>Raspberry Pi OS</strong> use <code>gcc</code>. Keep the rest of the command and the run line unchanged.</p>
+</details>
+
+<ol><li>Start with <code>LESSON_STRING_INNER(LESSON_FACTOR)</code>. The <code>#</code> takes the spelling of the argument and puts it in quotes.</li><li>Now follow <code>LESSON_STRING(LESSON_FACTOR)</code>. The outer macro first lets the factor expand to 6. The inner macro receives 6.</li><li>Read the last <code>puts</code> as three neighbouring pieces of text. C joins them into one string.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · spell the name or expand the value</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">LESSON_FACTOR
+6
+return 6 * 7;</pre></figure>
+
+<p>The last line is still text. None of these three calls performs a multiplication. In the lab, the multiplication happens when the embedded program runs.</p>
+<h3>Try it yourself</h3>
+<p>Change the definition from 6 to 5, save and rebuild this small program. Which output line stays the same?</p>
+<details><summary>Check your answer</summary>
+<p>The first still says <code>LESSON_FACTOR</code>. The second says <code>5</code> and the last says <code>return 5 * 7;</code>. When you inspect the lab’s preprocessed file below, look for the quoted 5. The separate strings may still be visible.</p>
+</details>
+
 <h2>Try a configuration change</h2>
 <pre><code class="language-text">gcc -std=c23 -DLESSON_FACTOR=5 -E main.c -o out/main-five.i</code></pre>
 <p>Compare the line containing source in the two intermediate files. The source file has not been edited, but the compiler input has changed because a command-line definition changed. A build identity therefore needs relevant options as well as file content.</p>

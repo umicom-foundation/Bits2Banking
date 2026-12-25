@@ -42,6 +42,34 @@ The `t` command copies line 2 to the position after `$`, the last line. There ar
 
 If a search returns `?`, use `h` to check the reason. Compare the capital `W` in the command with the spelling in the buffer. A quick `1,$n` will show the current text again.
 
+## Find both copies without moving either one
+
+After the copy, “Database: failed” occurs twice. A search can find either one. The starting position decides which match you see first.
+
+1. Enter `1p` to put the current position at the heading. Then type `/Database/n` to find the next matching line.
+2. Type `/Database/n` again. The second search starts after the first match.
+3. Enter `1,$n` to see both copies. Identify the temporary line by its position at the end.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>GNU ed · search from the heading</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">ed&gt; 1p
+Umicom check report
+ed&gt; /Database/n
+2    Database: failed
+ed&gt; /Database/n
+5    Database: failed</pre></figure>
+
+A match tells you that the words occur on that line. It cannot tell you which copy you intended to keep. The numbered listing gives you the context to make that decision.
+
+### Try it yourself
+
+Starting at line 5, where will one more forward search for `Database` land? What should `$=` show before you follow the next step?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The search wraps to line 2. The last line is still 5 because searching does not change the text. If you see a different number, check `1,$n` again and locate the temporary copy before using a delete command.
+
+</details>
+
 ## 3. Remove the temporary copy and exit with the work saved
 
 ```text

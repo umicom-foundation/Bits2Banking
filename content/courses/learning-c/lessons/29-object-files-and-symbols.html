@@ -36,6 +36,22 @@ gcc --version</code></pre>
 <pre><code class="language-text">gcc -std=c23 -Wall -Wextra -Wpedantic -I&quot;C:/umicom/installed/umicom-c/include&quot; -c runner.c -o out/runner.o</code></pre>
 <p>Use your own SDK include path on Linux. The -I option adds a directory used when searching for headers. It does not add a compiled library to the link. Conversely, a library search path does not tell the compiler where headers are.</p>
 <p>Inspect runner.o with nm. It defines LessonEvaluate and refers to Umicom C functions. This demonstrates a chain of responsibilities rather than two unrelated successful compiles.</p>
+
+<h2>Match a use to a definition</h2>
+<p>Which object can supply the function that <code>main.o</code> needs? If you have both object files and GNU <code>nm</code>, look up the same name twice. You can also follow the comparison in the source files.</p>
+
+<ol><li>Look at <code>runner.h</code>. The semicolon ends a declaration. It tells the compiler how a caller may use the function.</li><li>Look at <code>runner.c</code>. Find the opening brace after the corresponding function header. The function body is here.</li><li>Run <code>nm out/main.o</code> followed by <code>nm out/runner.o</code>. Compare only the lines for <code>LessonEvaluate</code>.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Symbol table · typical GNU nm entries, addresses omitted</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">main.o      U  LessonEvaluate
+runner.o    T  LessonEvaluate</pre></figure>
+
+<p>In this display <code>U</code> means the object refers to a name it does not define. <code>T</code> identifies code defined in the text section. The two entries fit together. On some systems you may see a leading underscore on the name.</p>
+<h3>Try it yourself</h3>
+<p>If you add the header to the link command, can it replace <code>runner.o</code>? Find a name in <code>runner.c</code> that still needs a library.</p>
+<details><summary>Check your answer</summary>
+<p>The header supplies a declaration. Only the compiled definition supplies the function body here. <code>umc_compile</code> and <code>umc_execute</code> are called in that body, so resolving <code>LessonEvaluate</code> still leaves work for the SDK libraries.</p>
+</details>
+
 <h2>A controlled failure</h2>
 <p>Try linking only main.o to a new output name. Expect a linker error for LessonEvaluate. This is an intentional exercise, not an instruction to change the production project. Supply runner.o and the libraries in the next lesson to complete the application.</p>
 <h2>Review</h2>

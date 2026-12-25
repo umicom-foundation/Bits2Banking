@@ -1,0 +1,110 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/text-and-pointers.html
+
+PURPOSE:
+Practise C topics 51–54, 77 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Which part of a string can I change? | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Which part of a string can I change?</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 51–54, 77</p>
+
+<p>A program needs to change a report heading. Both <code>char title[] = "Mean";</code> and <code>const char *label = "Mean";</code> display the same word. Which one gives you a place to edit the letters?</p>
+
+<p>An array initialised from a string literal holds its own copy. A pointer can refer directly to the literal. The literal must stay unchanged. Use <code>const char *</code> when the receiving code only reads characters.</p>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Memory · one copy and one reference</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">title          [M][e][a][n][0]
+                ↑
+start ──────────┘
+label ───────→ "Mean"    string literal</pre></figure>
+
+<p>The last box represents a zero byte. The pointer <code>start</code> below points to the first character of the array.</p>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>label.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+
+static void display(const char *text)
+{
+    puts(text);
+}
+
+int main(void)
+{
+    char title[] = "Mean";
+    char *start = title;
+    const char *label = "Mean";
+
+    start[0] = 'm';
+    display(title);
+    display(label);
+    label = "Total";
+    display(label);
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/label.c" download>Save label.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>label.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra label.c -o label.exe
+.\label.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra label.c -o label
+./label</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>Find which object <code>start</code> points to. The assignment writes one letter at index 0.</li><li>Read both strings after that write. Only the copy in <code>title</code> changed.</li><li>Find the second assignment to <code>label</code>. This changes which string the pointer reaches.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">mean
+Mean
+Total</pre></figure>
+
+<p>The parameter in <code>display</code> lets the function read both kinds of string. It receives the address of the first character. It needs a terminating zero because <code>puts</code> keeps reading until it finds one.</p>
+
+<h3>If your result is different</h3>
+
+<p>Use single quotes for the one character assigned to <code>start[0]</code>. Double quotes give you a string. Never attempt to change a literal by casting away <code>const</code>.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Pass <code>title + 1</code> to the first call. What will it display?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>The address starts at the second character, so you see <code>ean</code>. The original zero still ends the string.</p>
+
+</details>
+
+<p><strong>2.</strong> How many elements does <code>title</code> have? Can it hold <code>"Total"</code>?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>There are five elements, including the zero. Total needs six. Reassigning the pointer does not enlarge the array.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="leave-a-function.html">Previous · Use one exit path to close a file</a> · <a href="outline.html">All 120 topics</a> · <a href="allocate-a-string.html">Next workshop · Allocate enough space for a copy</a></nav>
+
+</main></body></html>

@@ -136,6 +136,22 @@ source to keep the code clear.</p>
 Hold after its first character: old
 Group 2, check 1: 22 ms
 </code></pre>
+
+<h2>Find the last letter without losing the terminator</h2>
+<p>Each row in <code>labels</code> has room for eight characters. C needs one position for the zero character that marks the end of a string.</p>
+
+<ol><li>Select row 2. Read <code>Review</code> from left to right, beginning in column 0.</li><li>Count the six letters. The next position is column 6.</li><li>Add <code>printf("%c\n", labels[2][5]);</code> just before <code>return 0;</code> and run again.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Array view · labels[2]</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">column    0   1   2   3   4   5   6   7
+value     R   e   v   i   e   w  \0  \0</pre></figure>
+
+<p>The extra output is <code>w</code>. Column 6 contains the first zero. Printing the row as a string stops there.</p>
+<h3>Try it yourself</h3>
+<p>What would <code>printf("%s\n", labels[2] + 2);</code> display?</p>
+<details><summary>Check your answer</summary>
+<p>It starts at column 2 and prints <code>view</code>. The original row is unchanged. A string eight letters long would need a wider row to include its terminator.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Add <code>&quot;Queued&quot;</code> after Review. It fits because it needs six letters and one
 null character. The loop picks up the extra row from the array size.

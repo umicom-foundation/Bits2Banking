@@ -57,6 +57,37 @@ Database: failed
 
 If the wrong line disappears, enter `u` immediately to undo the last edit, then run `1,$n` to find the correct address. If you see a `?` after a command, type `h` for the editor's explanation.
 
+## Check the edit before you write
+
+Does line 4 still say “pending”? You can check the whole report while the changes are still in memory. Keep the editor open for this step.
+
+1. At `ed>` enter `1,$n`. Read the heading and compare the next three lines with the view below.
+2. Enter `4p`. Check that you changed the database result and kept the window result.
+3. Type `$=` to ask for the number of the final line. You should get 4. If it says 5, list all the lines again and locate the extra entry before editing anything else.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>GNU ed · final check in the buffer</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">ed&gt; 1,$n
+1    Umicom check report
+2    Run: local
+3    Window: passed
+4    Database: failed
+ed&gt; 4p
+Database: failed
+ed&gt; $=
+4</pre></figure>
+
+The entries you see here are the working copy in memory. The file on disk will keep its earlier contents until the write succeeds.
+
+### Try it yourself
+
+How can you check only the last two results in one command? What should you do if you can see a line containing `1,$n` in the text itself?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+With these four lines, `3,$n` shows the two results. A command appearing as text usually means you were still entering text. Finish text entry with a period on its own line, inspect the numbered buffer and correct the affected line before saving.
+
+</details>
+
 ## 4. Write the edited notes to the file
 
 ```text

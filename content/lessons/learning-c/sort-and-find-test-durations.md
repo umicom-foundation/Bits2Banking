@@ -166,6 +166,32 @@ Sorted durations: 11 16 22 30
 Found 22 ms at index 2.
 ```
 
+## Search for a time that is missing
+
+Look for 17 milliseconds. It belongs between two recorded times, but neither is an exact match.
+
+1. Change `wanted` to `17U` and rebuild. Keep the four original times.
+2. Start at position 0 with 4 as the end. The end is just beyond the part still under consideration.
+3. Follow the middle position each time. Stop as soon as the two bounds meet.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Search trace · 11  16  22  30</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">first   end   middle   value
+  0      4       2       22
+  0      2       1       16
+  2      2       —       stop</pre></figure>
+
+The function returns the count, 4. Since 4 isn’t a valid index, the caller can report that 17 was absent without reading a fifth element.
+
+### Try it yourself
+
+Change `wanted` to `30U`. How many values does the search inspect?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Two. It checks 22 at index 2, then 30 at index 3. The line reads `Found 30 ms at index 3.`
+
+</details>
+
 ## Exercise and explanation
 
 Search for 16. The first probe is 22, so keep positions before index 2.

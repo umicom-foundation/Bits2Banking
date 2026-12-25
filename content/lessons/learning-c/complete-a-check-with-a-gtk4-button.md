@@ -142,6 +142,32 @@ gcc-14 -std=c23 -Wall -Wextra -Wpedantic report_button.c $(pkg-config --cflags -
 If the button has no effect, check that the signal is spelled `"clicked"`
 and that you compiled the saved file.
 
+## Follow one click from the button to the label
+
+The window starts with three pending checks. The label and the number stored by the program must agree after every click.
+
+1. Click **Complete one** just once. Find `--*pending` in the callback. It changes the stored count before the program formats the message.
+2. Click again. Read the number before clicking a third time.
+3. When the label shows zero, look at the button. Find the condition passed to `gtk_widget_set_sensitive`.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>GTK4 · three clicks</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Opened      Pending checks: 3   [Complete one]
+Click 1     Pending checks: 2   [Complete one]
+Click 2     Pending checks: 1   [Complete one]
+Click 3     Pending checks: 0   [disabled]</pre></figure>
+
+The button still has its original caption. The final row describes its state. The early return also guards the count before subtraction.
+
+### Try it yourself
+
+Set the starting count to one. Which two places must agree before the first click?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Change the stored value and the initial text in `gtk_label_new`. If only the text changes, the first click can make the number look as though it increased. With both set to one, a single click should reach zero.
+
+</details>
+
 ## Exercise and explanation
 
 Why check for zero before subtracting one? An unsigned value cannot hold

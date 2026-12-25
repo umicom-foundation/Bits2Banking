@@ -1,3 +1,18 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/05-repeat-with-a-boundary.md
+
+PURPOSE:
+Test which statements repeat with for and while and trace the exit from a loop.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 First programs · Lesson 5 of 7
 
 # Repeating work with a loop
@@ -116,6 +131,83 @@ The first change prints Step 2 and Step 3. The second prints Step 1 and Step 2. 
 
 If the value never changes, a true condition may stay true forever. If it grows without a suitable limit, a number can exceed the range of its type. Our loop stops at a small fixed value. When you write another loop, write its start, stopping rule and update in words before trying it.
 
+## Which line runs just once?
+
+Find the closing brace of the loop. The next instruction belongs to `main`, but it sits outside the loop. You can use it to tell when the loop has finished.
+
+Create `steps.c` in your practice folder. Keep an eye on the indentation as you type the two closing braces. They finish different parts of the program.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    for (int step = 1; step <= 3; step = step + 1) {
+        printf("Step %d\n", step);
+    }
+    puts("Finished");
+    return 0;
+}
+```
+
+<details markdown="1">
+<summary>Build and run steps.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra steps.c -o steps.exe
+.\steps.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 steps.c
+steps.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra steps.c -o steps
+./steps
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+```text
+Step 1
+Step 2
+Step 3
+Finished
+```
+
+The last check asks whether 4 is less than or equal to 3. It isn’t, so execution continues at `puts("Finished");`. That line runs once.
+
+### Try moving the last message
+
+1. Move `puts("Finished");` just below `printf`, before the closing brace of the loop. Indent it to line up with `printf`.
+2. Save, build and run. Look for a message after each step.
+3. Move `puts` back outside the loop. Set the starting value to 4 and run the rebuilt program. You should see just `Finished`. The first check stopped the loop before it printed anything.
+
+Here is the output from the second step, with both instructions inside the loop.
+
+```text
+Step 1
+Finished
+Step 2
+Finished
+Step 3
+Finished
+```
+
+It’s the braces that determine what repeats. Indentation helps you see it. Restore the starting value to 1 before trying the `while` version below.
+
 ## Where this appears in the codebase
 
 `labs/native/first-c-programs/repetition.c` contains a count-based loop. Framework uses loops to inspect lists of files and lessons. The larger examples have more checks, but the same three questions let you begin reading them.
@@ -128,7 +220,11 @@ You can trace the value for every iteration, including the check that ends the l
 
 A `while` loop checks a condition before every pass, just as the `for` loop did. Put the starting value before the loop and the update inside it.
 
+<!-- The replacement now identifies the precise lines to edit and preserves the final message. Earlier instructions are kept here.
 Replace the `for` loop in your practice copy with this block. Build and run it. Both versions should print `Step 1`, `Step 2` and `Step 3`, one per line.
+-->
+
+In `steps.c`, select just the `for` line, the `printf` line and the closing brace of the loop. Replace those three lines with the block below. Leave `puts("Finished");` after the loop and keep the final `return 0;`. Save, build and run.
 
 ```c
 int step = 1;
@@ -137,6 +233,15 @@ while (step <= 3) {
     step = step + 1;
 }
 ```
+
+```text
+Step 1
+Step 2
+Step 3
+Finished
+```
+
+If `Finished` appears three times, check which side of the closing brace you put it on. If the counter starts at 4 you’ll still see `Finished`, because it’s outside the loop.
 
 Now start at 4. The condition is false at the first check, so the program prints no step lines. Put the start back at 1 and trace what would happen without the update. The value would stay at 1 and the loop would never reach its stopping point.
 
@@ -151,6 +256,9 @@ Use `for` when the start, test and update belong together. Use `while` when a co
 First programs · Lesson 5 of 7.
 
 [Previous: Making decisions with if](04-decisions-and-valid-input.md) · [Next: Writing and calling a function](06-functions-with-a-contract.md)
+
+<details markdown="1">
+<summary>Compare with the complete laboratory source</summary>
 
 ## Complete laboratory source
 
@@ -189,6 +297,8 @@ int main(void)
 }
 ```
 
+
+</details>
 
 <!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
 [Course outline · Learning C: For beginners](index.md)

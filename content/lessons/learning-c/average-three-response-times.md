@@ -67,6 +67,78 @@ number. Its arguments let it move the reading position and put the number
 into the variable named by the caller. Use the sample inputs first, then
 revisit the helper after the [lesson on pointers](10-pointers-and-borrowing.md).
 
+## Calculate the mean before adding keyboard input
+
+The longer listing has two jobs. It checks what you type and it calculates the mean. We can check the calculation first using the three measurements already on the page.
+
+Create `mean_only.c` in your practice folder. Keep the `average.c` tab from the screenshot open for Step 3. Use a new tab for this shorter program.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    double first = 6.0;
+    double second = 7.5;
+    double third = 9.0;
+    double sum = first + second + third;
+
+    printf("Total: %.1f ms\n", sum);
+    printf("Average response time: %.1f ms\n", sum / 3.0);
+    return 0;
+}
+```
+
+<details markdown="1">
+<summary>Build and run mean_only.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra mean_only.c -o mean_only.exe
+.\mean_only.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 mean_only.c
+mean_only.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra mean_only.c -o mean_only
+./mean_only
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+1. Run this short version. Find the line that adds the readings. All three amounts have the same unit, milliseconds.
+2. Look at the last argument in each `printf` call. The first is the total. The second is the result of dividing that total by three.
+3. Read `%.1f` as a request to display one digit after the decimal point. The stored value has not been rounded to one place by that instruction.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · fixed measurements</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Total: 22.5 ms
+Average response time: 7.5 ms</pre></figure>
+
+In the next listing the values come from the keyboard. If you type `6.0 7.5 9.0` on one line, the average should agree with this result.
+
+### Change one measurement
+
+Replace 9.0 with 12.0. Calculate the increase in the average before you rebuild.
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The total rises by 3.0 ms. Shared across three readings, that adds 1.0 ms to the mean. You should see a total of 25.5 ms and a mean of 8.5 ms.
+
+</details>
+
 ## 3. Enter the complete program
 
 ```c

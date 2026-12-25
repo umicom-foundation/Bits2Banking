@@ -196,6 +196,32 @@ HTTP 200
 
 The first line comes from the status. The second is the body supplied by the server. If the compiler cannot find `curl/curl.h`, check that `pkg-config --cflags libcurl` exits successfully in the same terminal.
 
+## Read a reply that arrives in pieces
+
+The client can receive one response in several calls. The numbers below are a worked example of the copy operation. The library chooses the actual sizes.
+
+1. Begin with `used` at 0. Imagine the first call supplies 5 bytes. Point to positions 0 through 4 in the array.
+2. The next call supplies 3 more bytes. It starts at position 5, immediately after the previous copy.
+3. Subtract the new count from the capacity of 128 to find the remaining space.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Callback trace · byte counts</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Call     New bytes     Used     Free
+Start        —           0      128
+  1          5           5      123
+  2          3           8      120</pre></figure>
+
+The response is printed using a measured length. The client doesn’t need to guess where the text ends. This exercise can be worked out on paper with the existing local example.
+
+### Try it yourself
+
+With 8 bytes stored, would a further 120 bytes fit? Explain what the guard does with 121.
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Exactly 120 fit. A request for 121 exceeds the available space. The callback marks the limit and declines that copy. A partial response should not be presented as a complete reply.
+
+</details>
+
 ## Exercise and explanation
 
 Leave the server running and change `bytes[128]` to `bytes[16]`. Build the client again. The response is longer than 16 bytes, so it should print `Response exceeds 16 bytes.` without showing a partial reply. Restore the array to 128 bytes when you finish.

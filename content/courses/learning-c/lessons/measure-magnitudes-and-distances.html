@@ -125,6 +125,24 @@ values like these, you can check it on paper. Square three and four,
 add 9 and 16, then find the square root of 25. In a program, <code>hypot</code>
 also avoids intermediate range problems that can arise from
 squaring large values yourself. The final result still has to fit.</p>
+
+<h2>Check the distance independently</h2>
+<p>The signs tell you which way you moved. The length of the diagonal tells you how far apart the endpoints are.</p>
+
+<ol><li>Change <code>across</code> to <code>-3.0</code> and leave <code>down</code> at <code>4.0</code>.</li><li>On paper, multiply each value by itself. Add the two products.</li><li>Run the program. Compare the result from <code>hypot</code> with the square root of your sum.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Working · perpendicular distances</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">(-3) × (-3) =  9
+   4 × 4    = 16
+         sum  25
+    distance   5.00</pre></figure>
+
+<p>The sign of the horizontal change reversed. The distance stayed the same. The separate <code>sqrt(25.0)</code> line uses a fixed number.</p>
+<h3>Try it yourself</h3>
+<p>Use 6.0 and 8.0. Should both output lines now change?</p>
+<details><summary>Check your answer</summary>
+<p>Only the result of <code>hypot</code> changes to 10.00. The square root still uses 25.0. Replace that fixed argument with <code>across * across + down * down</code> to check these small values. Prefer <code>hypot</code> for the general calculation.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Change the two grid distances to 5.0 and 12.0. The diagonal becomes
 13.00. The last line still displays 5.00 because it takes the square root

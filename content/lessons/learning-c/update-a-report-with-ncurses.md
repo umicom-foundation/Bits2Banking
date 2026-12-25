@@ -126,6 +126,32 @@ Press `c`, then `c` again and check that the count stays at four. Press `q` and 
 
 If the room for the report is too small, make the terminal at least 36 columns wide and 7 rows high and press a key to redraw. If the terminal capability cannot be found, use an ordinary Ubuntu terminal session rather than an IDE output pane.
 
+## Distinguish a redraw from a second completion
+
+The terminal can redraw the whole report even when the number of completed checks has not changed. Watch the number after each key.
+
+1. Start in a terminal with at least 7 rows and 36 columns. Note the initial count.
+2. Press lowercase `c` once and wait for the next display. Press it again.
+3. Press `q` to leave the full-screen view. Compare the line at the shell prompt with the last view.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · key sequence</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Open       Complete: 3 of 4
+c          Complete: 4 of 4
+c          Complete: 4 of 4
+q          Final status: 4 of 4 complete.</pre></figure>
+
+The condition requires both a matching key and a count below the total. On the second press only the first condition is true.
+
+### Try it yourself
+
+In a fresh run press uppercase `C` followed by `q`. Predict the final count.
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The comparison is with lowercase `c`. Uppercase C leaves the count at three. If the full view is missing, enlarge the terminal and check the starting dimensions.
+
+</details>
+
 ## Exercise and explanation
 
 Run the program again and press `q` without recording any checks. It should print `Final status: 3 of 4 complete.` The loop only increases the count for `c` and only while there is a check left to complete. Other keys leave it alone.

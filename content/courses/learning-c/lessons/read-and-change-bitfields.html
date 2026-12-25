@@ -118,6 +118,25 @@ bitfield&#39;s address. For a file format or protocol, declare the byte
 format explicitly and use <a href="follow-an-address-and-check-flags.html">unsigned masks</a>
 to select known positions. Copying the raw bitfield structure would
 make the format depend on the compiler.</p>
+
+<h2>List the values a field can hold</h2>
+<p>A width after a colon counts bits. It does not specify how many decimal digits to display.</p>
+
+<ol><li>Draw two positions for <code>outcome</code>. Write all patterns beginning with 00.</li><li>Give the left position weight 2 and the right position weight 1.</li><li>Set <code>run.outcome</code> to <code>3U</code>. Build and compare all three lines with the earlier run.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Field view · unsigned outcome</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Pattern     Value
+  00          0
+  01          1
+  10          2
+  11          3</pre></figure>
+
+<p>The two-bit field can hold four different values. The two one-bit fields still print 1. The diagram shows possible values, not the order of fields in a byte of memory.</p>
+<h3>Try it yourself</h3>
+<p>How many different combinations can the three fields describe together?</p>
+<details><summary>Check your answer</summary>
+<p>Two choices for started, four for outcome and two for recorded give 16 combinations. The size of the enclosing structure can include padding. Do not infer a file layout from this count.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Set <code>run.outcome</code> to three. It fits in two bits and changes only the
 outcome line. Four is outside the field&#39;s range. Check a value before

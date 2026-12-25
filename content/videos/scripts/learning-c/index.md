@@ -19,6 +19,10 @@ Follow these scripts after [Computer foundations](../computer-foundations/index.
 
 [Written C course](../../../lessons/learning-c/index.md) · [Recording notes](../computer-foundations/index.md#recording-notes)
 
+## C in 120 short demonstrations
+
+[Open the recording guide and scripts](outline/index.md). Each topic has a code or terminal view, a step-by-step illustration and a link to the written example.
+
 ## Before the first exercise
 
 - [How do you know your C tools are ready?](01-check-your-c-tools.md) · 2:51

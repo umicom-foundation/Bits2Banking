@@ -1,0 +1,108 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/return-two-results.html
+
+PURPOSE:
+Practise C topics 74–76 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Return two values through pointers | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Return two values through pointers</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 74–76</p>
+
+<p>A report can fit four entries on a page. Eleven entries fill two pages and leave three entries over. A function can return a status and write both answers into variables belonging to its caller.</p>
+
+<p><code>&amp;full</code> gives the address of a variable. The function receives a copy of that address in a parameter named <code>pages</code>. The expression <code>*pages</code> refers to the caller’s variable at that address.</p>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Call diagram · before the assignments</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Caller                 Function
+full     = 99  ←────── *pages
+left     = 99  ←────── *extra</pre></figure>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>split_count.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+
+static int split(unsigned count, unsigned size,
+                 unsigned *pages, unsigned *extra)
+{
+    if (size == 0 || pages == NULL || extra == NULL || pages == extra)
+        return 0;
+    *pages = count / size;
+    *extra = count % size;
+    return 1;
+}
+
+int main(void)
+{
+    unsigned full = 99, left = 99;
+    if (!split(11, 4, &amp;full, &amp;left)) {
+        puts("Cannot split the count");
+        return 1;
+    }
+    printf("Full pages: %u\nEntries left: %u\n", full, left);
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/split_count.c" download>Save split_count.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>split_count.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra split_count.c -o split_count.exe
+.\split_count.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra split_count.c -o split_count
+./split_count</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>Find the two addresses in the call. Draw a separate box for each output.</li><li>Check the guard. Both destinations must be writable, valid and distinct. The code can detect null and equal addresses.</li><li>Write 2 in the first box and 3 in the second. Verify that <code>2 * 4 + 3</code> equals 11.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Full pages: 2
+Entries left: 3</pre></figure>
+
+<p>The integer returned by <code>split</code> answers “did the calculation succeed?” The two values written through pointers answer the original question. Using 99 at the start makes an accidental missing assignment easy to see.</p>
+
+<h3>If your result is different</h3>
+
+<p>A warning about converting an integer to a pointer usually means a missing <code>&amp;</code> at the call. Keep the <code>*</code> at the two assignments inside the function.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Try eight entries. Is a remainder of zero a failure?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>No. Two full pages and no leftover entries give a successful return of 1.</p>
+
+</details>
+
+<p><strong>2.</strong> Use <code>&amp;full</code> for both destinations. What happens before the first division?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>The addresses compare equal. The function rejects the call before writing either result. This prevents the remainder from replacing the quotient.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="scope-and-lifetime.html">Previous · Which file owns the counter?</a> · <a href="outline.html">All 120 topics</a> · <a href="pass-a-row.html">Next workshop · Pass a row or a whole table to a function</a></nav>
+
+</main></body></html>

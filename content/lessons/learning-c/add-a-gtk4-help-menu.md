@@ -166,6 +166,32 @@ If the menu opens but the item does nothing, look for the action name.
 The menu refers to `win.about`, and the action it expects on the window
 is named `about`.
 
+## Open Help twice without closing the report
+
+A menu label tells you what you can choose. The action name connects that choice to code. Follow both names before changing either.
+
+1. Open **Help** and select **About this report**. Read the title of the new window.
+2. Try interacting with the original report while the dialog is open. The dialog is modal, so close it first.
+3. Click **Close**. Check the report count and open the dialog once again.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>GTK4 · window relationship</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Check report                        [Help]
+    └─ About this report
+          └─ About Check report
+                    [Close]</pre></figure>
+
+The call to `gtk_window_set_transient_for` identifies the parent. Closing the dialog leaves the original report available.
+
+### Try it yourself
+
+Change only the visible menu item to `"About"`. Why should it still open the same dialog?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The action remains `win.about`. The label changed, but the menu still requests the same action. If it stops working, compare the action name with the name registered on the window.
+
+</details>
+
 ## Exercise and explanation
 
 Change the sentence inside `show_about` and rebuild. The dialog shows the

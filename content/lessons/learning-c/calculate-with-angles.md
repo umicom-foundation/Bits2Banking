@@ -108,6 +108,31 @@ From tangent: 30.0 degrees
 The display rounds the values. Keep the original floating-point results
 for calculations instead of reusing the printed numbers as inputs.
 
+## Why can the inverse give another angle?
+
+Change the angle from 30 to 150 degrees. The two angles are on opposite sides of the vertical direction.
+
+1. Keep the conversion to radians. Build and run at 30 degrees, then again at 150.
+2. Compare the rise first. Now compare the sign of the horizontal distance.
+3. Read the angle recovered from the sine and the one recovered from the cosine.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Calculator · rounded values</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Degrees       sin       cos
+     30     0.500     0.866
+    150     0.500    -0.866</pre></figure>
+
+The same sine belongs to more than one angle. `asin` returns a value between −90 and 90 degrees after conversion. `acos` can return 150 degrees.
+
+### Try it yourself
+
+Which of the inverse functions in the program will return −30 degrees for this second run?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The tangent is negative. `atan` returns the angle in its usual range between −90 and 90 degrees, so the displayed answer is −30.0. The original angle was 150 degrees.
+
+</details>
+
 ## Exercise and explanation
 
 Try 45 degrees. Sine and cosine should each display 0.707 and tangent

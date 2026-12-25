@@ -185,6 +185,35 @@ compiler, check the setup for your shell. If an old build directory
 contains a different compiler choice, choose a new build directory for
 this exercise.
 
+## Find the executable CMake built
+
+If you also used Make, the project folder may contain two programs with almost the same name. One of them can be left over from an earlier exercise.
+
+1. Find `-B build-cmake` in the first command. It names the folder for the generated build files.
+2. Change only the complete count in `main.c` to `7U`. Save and run `cmake --build build-cmake`.
+3. Start the executable inside `build-cmake` using the command for your platform.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Folder view · file locations</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">main.c
+report.c
+report.h
+CMakeLists.txt
+build-cmake/
+    check_report.exe   Windows
+    check_report       Linux</pre></figure>
+
+Your platform normally produces one of those two executable names. The calculation now gives one pending check.
+
+### Try it yourself
+
+If the terminal still prints three, where would you look first?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Check the path of the program you launched. Then check that the build finished and the file you edited belongs to the source directory passed to CMake. Restore `5U` for the library exercises.
+
+</details>
+
 ## Exercise and explanation
 
 Change the completed count to four and build again with

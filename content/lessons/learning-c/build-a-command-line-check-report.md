@@ -166,6 +166,32 @@ If the file cannot be opened, list the practice folder and compare
 the full filename with your command. If the program rejects the report,
 check the spelling of each record and the newline at the end.
 
+## Reconcile the totals with the input file
+
+A check can fail even when the program that reads the report works correctly. Use the four original lines to separate these two results.
+
+1. Save a copy of `check-results.txt` as `second-results.txt`. Change only line 3 from `fail` to `skip`. Keep the final newline.
+2. Run `.\check_report_cli.exe second-results.txt` in PowerShell or `./check_report_cli second-results.txt` in Bash.
+3. Add the three printed counts. Compare the sum with the four input lines.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Report comparison · one changed line</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">              Original   Second file
+Passed            2           2
+Failed            1           0
+Skipped           1           2</pre></figure>
+
+One count goes down while another goes up. The sum remains four. You edited data, so the executable did not need to be rebuilt.
+
+### Try it yourself
+
+Change the last line in the copy to `PASS` and run again. Should this increase the passed count?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The comparisons are case-sensitive. The reader rejects the unrecognised line. Restore lowercase `pass` and make sure the final Enter was saved before running again.
+
+</details>
+
 ## Exercise and explanation
 
 First add another `skip` on its own line and run the executable again.

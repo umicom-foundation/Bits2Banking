@@ -1,3 +1,18 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/14-storage-duration-and-freestanding-code.html
+
+PURPOSE:
+Compare automatic and static storage duration across two calls.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 <!doctype html>
 <html lang="en-GB">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Storage duration and freestanding code | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
@@ -5,6 +20,53 @@
 </head>
 <body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="../../index.html">Umicom · Bits2Banking</a><nav aria-label="Learning navigation"><a href="../../learning-paths.html">Learning map</a></nav></div></header>
 <main id="main" class="simple-page"><article><h1>Storage duration and freestanding code</h1><aside aria-label="Course position"><p>Further study: systems programming · Lesson 3 of 7.</p><p>Before this lesson: <a href="13-function-pointers-and-test-doubles.html">Pass a function to separate policy from mechanism</a>.</p></aside><p class="lead">A C declaration describes a value, but it also affects where the value lives and what work the compiler may generate to initialise it.</p><nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="../glossary.html">Glossary</a> · <a href="../practical-guide.html">Practical guide</a> · <a href="../../learning-paths.html">Learning map</a></p><p><a rel="prev" href="13-function-pointers-and-test-doubles.html">Previous: Pass a function to separate policy from mechanism</a> · <a rel="next" href="16-counts-offsets-and-progress.html">Next: Keep counts, offsets and progress separate</a></p></nav>
+
+<h2>Which value survives the return?</h2>
+<p>Both counters begin at zero. The difference is when the program sets them to zero.</p>
+<p>Create <code>duration.c</code> in your practice folder. A normal terminal program is enough to see what <code>static</code> changes.</p>
+<pre><code>#include &lt;stdio.h&gt;
+
+static void report(void)
+{
+    int local = 0;
+    static int saved = 0;
+    ++local;
+    ++saved;
+    printf("local = %d, saved = %d\n", local, saved);
+}
+
+int main(void)
+{
+    report();
+    report();
+    return 0;
+}</code></pre>
+<details><summary>Build and run duration.c</summary>
+<p>Save the file in <code>bits2banking-c</code>. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.</p>
+<p><strong>PowerShell with GCC</strong></p>
+<pre><code>gcc -std=c17 -Wall -Wextra duration.c -o duration.exe
+.\duration.exe</code></pre>
+<p><strong>Microsoft Developer Command Prompt</strong></p>
+<pre><code>cl /W4 duration.c
+duration.exe</code></pre>
+<p><strong>Ubuntu with GCC 14</strong></p>
+<pre><code>gcc-14 -std=c17 -Wall -Wextra duration.c -o duration
+./duration</code></pre>
+<p>On <strong>macOS</strong> use <code>clang</code> in place of <code>gcc-14</code>. On <strong>Raspberry Pi OS</strong> use <code>gcc</code>. Keep the rest of the command and the run line unchanged.</p>
+</details>
+
+<ol><li>Read down to the first <code>report()</code> call. Add one to each counter.</li><li>When the call ends, draw a line through <code>local</code>. Leave <code>saved</code> alone.</li><li>Start the second call with a fresh <code>local</code>. Write the two values before you run the program.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · two calls in one run</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">local = 1, saved = 1
+local = 1, saved = 2</pre></figure>
+
+<p>The automatic object <code>local</code> lives for this call. The object <code>saved</code> has static storage duration. It exists for the whole run, even though its name is visible only inside <code>report</code>.</p>
+<h3>Try it yourself</h3>
+<p>Add a third call, then run the program twice. Does the second run continue counting from the first?</p>
+<details><summary>Check your answer</summary>
+<p>Each run ends with 1 and 3. Each new run begins with a new <code>saved</code> initialised to zero. In the Kernel table below, <code>const</code> adds a different rule. It prevents assignments through that declaration.</p>
+</details>
+
 <h2>Begin with a real Kernel table</h2><p>The Kernel console's <code>abi</code> command prints labelled metadata. In <code>kernel/console_shell.c</code>, each table row associates a label with a selector:</p><pre><code>static const struct {
     const char *label;
     UmicomU64 selector;

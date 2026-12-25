@@ -118,6 +118,30 @@ Hold after its first character: old
 Group 2, check 1: 22 ms
 ```
 
+## Find the last letter without losing the terminator
+
+Each row in `labels` has room for eight characters. C needs one position for the zero character that marks the end of a string.
+
+1. Select row 2. Read `Review` from left to right, beginning in column 0.
+2. Count the six letters. The next position is column 6.
+3. Add `printf("%c\n", labels[2][5]);` just before `return 0;` and run again.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Array view · labels[2]</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">column    0   1   2   3   4   5   6   7
+value     R   e   v   i   e   w  \0  \0</pre></figure>
+
+The extra output is `w`. Column 6 contains the first zero. Printing the row as a string stops there.
+
+### Try it yourself
+
+What would `printf("%s\n", labels[2] + 2);` display?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+It starts at column 2 and prints `view`. The original row is unchanged. A string eight letters long would need a wider row to include its terminator.
+
+</details>
+
 ## Exercise and explanation
 
 Add `"Queued"` after Review. It fits because it needs six letters and one

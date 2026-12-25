@@ -92,6 +92,24 @@ before we add it to <code>complete_batches</code>.</p>
 Checks left over: 2
 Batches needed: 4
 </code></pre>
+
+<h2>When do you need another batch?</h2>
+<p>Keep the capacity at five. The best place to check the calculation is either side of an exact multiple of five.</p>
+
+<ol><li>Change <code>checks</code> to <code>14U</code>. Save, rebuild and run. Record the number of full batches and the number left over.</li><li>Try <code>15U</code> and <code>16U</code> in turn. Change only the number of checks.</li><li>Read the conditional expression once for each row. When the remainder is zero it adds nothing.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Calculation trace · capacity 5</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Checks    Full    Left over    Needed
+    14       2            4         3
+    15       3            0         3
+    16       3            1         4</pre></figure>
+
+<p>At 15, the third batch is full. At 16, one check has nowhere to go. That single check is enough to require a fourth batch.</p>
+<h3>Try a different capacity</h3>
+<p>Use <code>17U</code> checks and <code>8U</code> places per batch. What changes if one more place is available in each batch?</p>
+<details><summary>Check your answer</summary>
+<p>Eight places give two full batches with one left over, so you need three. Nine places give one full batch with eight left over, so you need two. Keep the capacity positive. C does not define integer division or remainder with a zero divisor.</p>
+</details>
+
 <h2>4. Read expressions in the right order</h2>
 <p>C gives some operators higher <strong>precedence</strong>, meaning they bind to their
 operands first. Use parentheses when they make the rule easier to read.</p>

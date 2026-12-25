@@ -1,0 +1,122 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/read-three-numbers.html
+
+PURPOSE:
+Practise C topics 15, 25 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Read three numbers with scanf | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Read three numbers with scanf</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 15, 25</p>
+
+<p>You can change the measurements without editing your program each time. Let the program ask for three numbers, then check whether it received all three before calculating the mean.</p>
+
+<h2>Open a new file</h2>
+
+<p>Make a fresh practice folder for this example so you keep any earlier <code>average.c</code>. Open a terminal there. If you use Visual Studio Code, type <code>code average.c</code> and press Enter.</p>
+
+<p><img src="../../../assets/screenshots/c-average-open-command.png" alt="Terminal screenshot with the command code average.c ready to run." style="max-width:100%;height:auto"></p>
+
+<p>If the command is unavailable, use <strong>File → New File</strong> in your editor and save it as <code>average.c</code>. Here is the empty tab. The dot beside its name means there is an unsaved change.</p>
+
+<p><img src="../../../assets/screenshots/c-average-empty-editor.png" alt="Visual Studio Code shows an empty average.c tab and a white dot beside its name." style="max-width:100%;height:auto"></p>
+
+<h2>Read the input line first</h2>
+
+<p>A <strong>format</strong> tells <code>scanf</code> what to expect. Each <code>%f</code> here asks for a floating-point number. The three addresses tell it where to store the numbers. Read <code>&amp;a</code> as “the address of a”. The spaces let you separate the numbers with whitespace.</p>
+
+<h2>Type the program</h2>
+
+<p>Type this listing, then save with <strong>Ctrl+S</strong>. On macOS use <strong>Command+S</strong>. The program uses <code>int main(void)</code> and checks the input before adding.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+
+/* Calculate Averages */
+int main(void)
+{
+    float a, b, c, d, average;
+
+    printf("Enter three numbers: ");
+    if (scanf("%f %f %f", &amp;a, &amp;b, &amp;c) != 3) {
+        return 1;
+    }
+
+    d = a + b + c;
+    average = d / 3.0;
+    printf("The average is %f\n", average);
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/average/average.c" download>Save average.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>average.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra average.c -o average.exe
+.\average.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra average.c -o average
+./average</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>When the program asks for three numbers, type <code>6 7.5 9</code> and press Enter. A decimal point separates the whole and fractional parts.</li><li>Check the assignment count. All three conversions succeed, so the condition <code>!= 3</code> is false.</li><li>Add 6, 7.5 and 9. The sum in <code>d</code> is 22.5. Divide by 3.0, then compare your result with the output.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Enter three numbers: 6 7.5 9
+The average is 7.500000</pre></figure>
+
+<p>The six digits after the point come from the default <code>%f</code> output precision. In <code>printf</code>, a <code>float</code> argument is promoted to <code>double</code>. When reading, <code>scanf</code> needs the correct pointer. Use <code>%f</code> for a <code>float *</code> and <code>%lf</code> for a <code>double *</code>.</p>
+
+<h2>See the failed check</h2>
+
+<p>Start the program again and type <code>6 x 9</code>. As soon as the prompt returns, check the exit status. Use <code>$LASTEXITCODE</code> in PowerShell or <code>echo $?</code> in Bash.</p>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>PowerShell · incomplete input</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">PS&gt; .\average.exe
+Enter three numbers: 6 x 9
+PS&gt; $LASTEXITCODE
+1</pre></figure>
+
+<p>The number 1 on the final line comes from <code>return 1;</code>. To see the assignment count instead, save the return from <code>scanf</code> in an <code>int</code> variable and print it before checking it.</p>
+
+<h3>If your result is different</h3>
+
+<p>If you see no mean after entering <code>6 x 9</code>, the program stops at the second field. Only one assignment succeeded. If you enter just two numbers followed by Enter, it can wait for the third on another line. Only try small, representable numbers here. For unchecked input, read a bounded line first and use checked conversion.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Change only the output format to <code>%.2f</code>. What changes?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>The answer appears as 7.50. The calculation and the input fields are unchanged.</p>
+
+</details>
+
+<p><strong>2.</strong> Enter <code>6 7 8 9</code>. Does success mean the whole line contained exactly three numbers?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>No. The first three values give 7.000000. No fourth conversion was requested. A strict line reader also checks what remains after the third value.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="division-and-conversion.html">Previous · Why did the average lose its decimal places?</a> · <a href="outline.html">All 120 topics</a> · <a href="format-a-report.html">Next workshop · Set the width and precision of a report</a></nav>
+
+</main></body></html>

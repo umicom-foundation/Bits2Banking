@@ -118,6 +118,22 @@ record changes its kind.</p>
 <pre><code class="language-text">Checks: 3
 Duration: 7.5 ms
 </code></pre>
+
+<h2>Choose the correct member before printing</h2>
+<p>A count of three checks and a duration of three milliseconds can look identical on paper. The tag tells the print function which meaning applies.</p>
+
+<ol><li>In the duration example replace <code>7.5</code> with <code>3.0</code>. Keep the tag and the chosen member together.</li><li>Follow <code>measurement_duration</code> into its case. Read the format after the percent sign.</li><li>Compare the two lines after rebuilding.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · same magnitude, different units</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Checks: 3
+Duration: 3.0 ms</pre></figure>
+
+<p>The count is stored in the unsigned member. The duration uses a double. The union provides overlapping storage. The surrounding structure keeps a separate tag for the choice.</p>
+<h3>Try it yourself</h3>
+<p>To change the duration entry into a count of 7, which two initialisers should you change?</p>
+<details><summary>Check your answer</summary>
+<p>Use <code>.kind = measurement_count</code> and <code>.value = {.count = 7U}</code> together. Changing the tag alone would leave the printer interpreting the stored representation as the wrong member.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Change the first count to six. The count line changes and the duration
 line stays at 7.5 ms. To make the first record a duration instead, change

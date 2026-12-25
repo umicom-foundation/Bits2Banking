@@ -68,3 +68,5 @@ Sammy Hegab · Umicom Foundation · MIT. Original learning material.
 First application: one example from source to a window · Lesson 4 of 6.
 
 [Previous: Introduction to CMake](03-introduction-to-cmake.md) · [Next: Umicom Framework Development](04-framework-development.md)
+
+[Try the installed base component · Read a memory budget](../../videos/scripts/umicom-framework/budgeted-buffer/001/lesson.md) · [Video script 1](../../videos/scripts/umicom-framework/budgeted-buffer/001/script.md)

@@ -1,0 +1,125 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/stream-functions.html
+
+PURPOSE:
+Practise C topics 86, 88–91 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Choose a file function and check its result | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Choose a file function and check its result</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 86, 88–91</p>
+
+<p>A line counter can miss the final line if the file ends without a newline. Follow the bytes reaching the program and decide when a line is complete.</p>
+
+<h2>Choose a library function</h2>
+
+<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Task</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Functions</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">What to check</th></tr></thead><tbody><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Connect or close</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>fopen</code>, <code>fclose</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">A null pointer on open or a nonzero close result means failure.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">One character</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>fgetc</code>, <code>fputc</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Keep the read result in an <code>int</code> until you check for <code>EOF</code>. Check writes for <code>EOF</code>.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Text</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>fgets</code>, <code>fputs</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">A null read needs an end or error check. A write can return <code>EOF</code>.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Fields</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>fscanf</code>, <code>fprintf</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Check the number of assignments for input. A negative print result signals failure.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Blocks</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>fread</code>, <code>fwrite</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Compare the returned item count with the requested count.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Position</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>ftell</code>, <code>fseek</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Look for <code>-1L</code> from <code>ftell</code> or a nonzero result from <code>fseek</code>.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Status</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>feof</code>, <code>ferror</code>, <code>clearerr</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Inspect the indicators after a read stops. Clearing them does not correct the cause.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Buffered output</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>fflush</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Check for <code>EOF</code>. A successful flush to the stream does not guarantee durable storage.</td></tr></tbody></table></div>
+
+<h2>Prepare the input</h2>
+
+<p>In your editor save <code>lines.txt</code> beside the program. Type the following two lines. If your editor ends the last line automatically, leave that setting alone for the first run.</p>
+
+<pre><code class="language-text">Read: pass
+Write: pass</code></pre>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>count_lines.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main(int argc, char *argv[])
+{
+    if (argc != 2) {
+        fputs("Give one file name\n", stderr);
+        return EXIT_FAILURE;
+    }
+    FILE *in = fopen(argv[1], "r");
+    if (in == NULL) {
+        perror(argv[1]);
+        return EXIT_FAILURE;
+    }
+    int ch;
+    size_t lines = 0;
+    int pending = 0;
+    while ((ch = fgetc(in)) != EOF) {
+        if (ch == '\n') {
+            ++lines;
+            pending = 0;
+        } else {
+            pending = 1;
+        }
+    }
+    int failed = ferror(in);
+    if (fclose(in) != 0 || failed) {
+        fputs("File read or close failed\n", stderr);
+        return EXIT_FAILURE;
+    }
+    if (pending)
+        ++lines;
+    printf("Lines: %zu\n", lines);
+    return EXIT_SUCCESS;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/count_lines.c" download>Save count_lines.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>count_lines.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra count_lines.c -o count_lines.exe
+.\count_lines.exe lines.txt</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra count_lines.c -o count_lines
+./count_lines lines.txt</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>The program name and the input path give <code>argc</code> a value of 2. The first supplied filename is <code>argv[1]</code>.</li><li>Each newline finishes one line and clears <code>pending</code>. Each ordinary character sets it.</li><li>After the loop, check the stream for errors before closing it. Count one extra line only when the final text was still pending.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Lines: 2</pre></figure>
+
+<p>The loop asks the read function whether a character arrived. A check such as <code>while (!feof(in))</code> would ask about the previous read and could let the body run after a failed read.</p>
+
+<h3>If your result is different</h3>
+
+<p>If the program asks for one filename, check the run command. Use quotes around a path with spaces. If it prints three lines, look for a blank row in the file.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Use a new empty file with no encoding mark. Why is the count zero?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>No character set the pending flag and no newline was counted. The first read reaches the end immediately.</p>
+
+</details>
+
+<p><strong>2.</strong> Put a blank line between the two entries. Does that line count?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>Yes. Its newline adds one even though there was no ordinary character on the line. You get three.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="file-modes.html">Previous · Which file mode keeps the earlier entries?</a> · <a href="outline.html">All 120 topics</a> · <a href="record-pointers.html">Next workshop · Walk through an array of structures</a></nav>
+
+</main></body></html>

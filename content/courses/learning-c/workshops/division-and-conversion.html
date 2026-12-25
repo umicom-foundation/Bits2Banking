@@ -1,0 +1,101 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/division-and-conversion.html
+
+PURPOSE:
+Practise C topics 12–13, 16, 23, 29 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Why did the average lose its decimal places? | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Why did the average lose its decimal places?</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 12–13, 16, 23, 29</p>
+
+<p>The total is 22 and you have three measurements. Your calculator gives 7.333… but the program prints 7.00. Why did the decimal part disappear when you used a <code>double</code> for the answer?</p>
+
+<p>A <strong>constant</strong> is a value you intend to keep fixed. In <code>const int count = 3;</code> the compiler will reject a later assignment to <code>count</code>. An <strong>expression</strong> combines values and operations to give you a result.</p>
+
+<p>In a division, look at the types on both sides of the slash. Two integers give an integer quotient, truncated towards zero. Convert one operand to <code>double</code> before dividing if you need the fractional part.</p>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>division.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    const int count = 3;
+    int total = 22;
+    double first = total / count;
+    double second = (double)total / count;
+
+    printf("Whole quotient: %d\n", total / count);
+    printf("Remainder: %d\n", total % count);
+    printf("First mean: %.2f\n", first);
+    printf("Second mean: %.2f\n", second);
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/division.c" download>Save division.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>division.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra division.c -o division.exe
+.\division.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra division.c -o division
+./division</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>Work out how many complete groups of three fit in 22. Multiply that answer by three and subtract from 22.</li><li>Check the first assignment. The division produces 7. Storing that value in a <code>double</code> gives 7.0.</li><li>Look at the cast <code>(double)total</code>. This time the division uses floating point. The <code>.2</code> in the format rounds the displayed answer to two decimal places.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Whole quotient: 7
+Remainder: 1
+First mean: 7.00
+Second mean: 7.33</pre></figure>
+
+<p>Multiply the quotient by the divisor and add the remainder. Here <code>7 * 3 + 1</code> gives you the original 22. The remainder is a whole unit left over. It is not the fractional part of the mean.</p>
+
+<h3>If your result is different</h3>
+
+<p>If both means show 7.00, check where you wrote the cast. In <code>(double)(total / count)</code> the inner brackets make the integer division happen first. Keep the divisor nonzero.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Use a total of 21. Why can that input hide the error?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>Both calculations give 7.00 because 21 divides evenly. Use a total with a remainder to test the difference.</p>
+
+</details>
+
+<p><strong>2.</strong> Try <code>-22</code>. What signs do the integer results have?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>The quotient is -7 and the remainder is -1. Substituting gives <code>(-7 * 3) + (-1)</code>, which is -22.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="measure-c-types.html">Previous · How big is an int on this computer?</a> · <a href="outline.html">All 120 topics</a> · <a href="read-three-numbers.html">Next workshop · Read three numbers with scanf</a></nav>
+
+</main></body></html>

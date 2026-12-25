@@ -1,6 +1,97 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/14-storage-duration-and-freestanding-code.md
+
+PURPOSE:
+Compare automatic and static storage duration across two calls.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 # Storage duration and freestanding code
 
 A C declaration describes a value, but it also affects where the value lives and what work the compiler may generate to initialise it.
+
+## Which value survives the return?
+
+Both counters begin at zero. The difference is when the program sets them to zero.
+
+Create `duration.c` in your practice folder. A normal terminal program is enough to see what `static` changes.
+
+```c
+#include <stdio.h>
+
+static void report(void)
+{
+    int local = 0;
+    static int saved = 0;
+    ++local;
+    ++saved;
+    printf("local = %d, saved = %d\n", local, saved);
+}
+
+int main(void)
+{
+    report();
+    report();
+    return 0;
+}
+```
+
+<details markdown="1">
+<summary>Build and run duration.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra duration.c -o duration.exe
+.\duration.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 duration.c
+duration.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra duration.c -o duration
+./duration
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+1. Read down to the first `report()` call. Add one to each counter.
+2. When the call ends, draw a line through `local`. Leave `saved` alone.
+3. Start the second call with a fresh `local`. Write the two values before you run the program.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · two calls in one run</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">local = 1, saved = 1
+local = 1, saved = 2</pre></figure>
+
+The automatic object `local` lives for this call. The object `saved` has static storage duration. It exists for the whole run, even though its name is visible only inside `report`.
+
+### Try it yourself
+
+Add a third call, then run the program twice. Does the second run continue counting from the first?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Each run ends with 1 and 3. Each new run begins with a new `saved` initialised to zero. In the Kernel table below, `const` adds a different rule. It prevents assignments through that declaration.
+
+</details>
 
 ## Begin with a real Kernel table
 

@@ -33,6 +33,55 @@ sed -n '1,200p' 'labs/native/framework-activity/activity.c'</code></pre>
 <pre><code class="language-text">input + caller's result → argument check → capacity check → write result → success
                               ↓ reject         ↓ reject
                          result unchanged  result unchanged</code></pre>
+
+<h2>Watch an output that stays unchanged</h2>
+<p>A failed call can leave a perfectly ordinary number in the output variable. This short program shows why a caller needs to look at the return value first.</p>
+<p>Create <code>check_output.c</code> in your practice folder. For this demonstration, 1 means success and 0 means refusal. Keep the original lab and its status codes unchanged.</p>
+<pre><code>#include &lt;stdio.h&gt;
+
+static int advance(unsigned current, unsigned *next)
+{
+    if (next == NULL || current &gt;= 1000)
+        return 0;
+    *next = current + 1;
+    return 1;
+}
+
+int main(void)
+{
+    unsigned result = 77;
+    if (!advance(1000, &amp;result))
+        printf("Refused, stored value still %u\n", result);
+    if (advance(999, &amp;result))
+        printf("Next value %u\n", result);
+    return 0;
+}</code></pre>
+<details><summary>Build and run check_output.c</summary>
+<p>Save the file in <code>bits2banking-c</code>. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.</p>
+<p><strong>PowerShell with GCC</strong></p>
+<pre><code>gcc -std=c17 -Wall -Wextra check_output.c -o check_output.exe
+.\check_output.exe</code></pre>
+<p><strong>Microsoft Developer Command Prompt</strong></p>
+<pre><code>cl /W4 check_output.c
+check_output.exe</code></pre>
+<p><strong>Ubuntu with GCC 14</strong></p>
+<pre><code>gcc-14 -std=c17 -Wall -Wextra check_output.c -o check_output
+./check_output</code></pre>
+<p>On <strong>macOS</strong> use <code>clang</code> in place of <code>gcc-14</code>. On <strong>Raspberry Pi OS</strong> use <code>gcc</code>. Keep the rest of the command and the run line unchanged.</p>
+</details>
+
+<ol><li>Look at the initial value of <code>result</code>. Imagine that you can see only that number after the call.</li><li>Follow the call with 1000. Where does execution return before it reaches <code>*next</code>?</li><li>Compare the next call with 999. This time the function writes the new result before returning.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · a diagnostic and a usable answer</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Refused, stored value still 77
+Next value 1000</pre></figure>
+
+<p>The first line is a diagnostic. The value 77 was already there. Only the second call produced a new answer. The lab uses named status codes so it can also tell you why a request failed.</p>
+<h3>Try it yourself</h3>
+<p>Replace the second argument of the first call with <code>NULL</code> and its first argument with 1. Does this reach the assignment?</p>
+<details><summary>Check your answer</summary>
+<p>No. The condition checks for a missing destination before using it. You still see 77 in the caller. In the lab, look for the specific status that identifies an invalid argument.</p>
+</details>
+
 <h2>Read the exact check</h2>
 <pre><code class="language-c">CHECK(BtbActivityAdvance(1000U, &amp;result) == UMI_STATUS_CAPACITY_EXCEEDED &amp;&amp; result == 77U);</code></pre>
 <p>This line is already in test_activity.c; do not add a duplicate. CHECK is the example's small test macro. It reports an error and returns a failing exit status when the expression is false. == compares values; &amp;&amp; requires both comparisons to be true and evaluates the right side only when the left side is true. &amp;result passes the address of caller-owned storage. The U suffix makes 1000U and 77U unsigned integer constants. The case begins with result set to 77U, so an accidental write is visible. Your additional 1001U exercise checks the first invalid count as well as the existing largest-unsigned-value example.</p>

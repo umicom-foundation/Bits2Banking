@@ -1,6 +1,92 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/12-structures-and-complete-results.md
+
+PURPOSE:
+Put two related values in one record.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 # Group related values in a structure
 
 Use the actual Kernel contract record to learn how C keeps related values together.
+
+## Put two related values in one record
+
+The larger declaration below has seven fields. Start with two from the check you already wrote. A field is one named value inside a record.
+
+Create `check_fields.c` in your practice folder. Everything you need for this example is in this one file.
+
+```c
+#include <stdio.h>
+
+struct Check {
+    int expected;
+    int recorded;
+};
+
+int main(void)
+{
+    struct Check run = {4, 3};
+    printf("Expected %d, recorded %d\n", run.expected, run.recorded);
+    return 0;
+}
+```
+
+<details markdown="1">
+<summary>Build and run check_fields.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra check_fields.c -o check_fields.exe
+.\check_fields.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 check_fields.c
+check_fields.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra check_fields.c -o check_fields
+./check_fields
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+1. Read the definition of `struct Check`. The closing brace is followed by a semicolon.
+2. Look at the initial values in `run`. In this order, 4 goes into `expected` and 3 goes into `recorded`.
+3. Read the dot as “the field belonging to”. Compare the two printed values.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · field values</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Expected 4, recorded 3</pre></figure>
+
+The definition describes the shape of the record. The declaration of `run` sets aside space for one such record and gives its fields values.
+
+### Try it yourself
+
+Insert `run.recorded = 4;` before the print call. Did both fields change?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Only `recorded` changes. Both now display 4. Look for the same dot in the Kernel example, where each field describes one part of the environment.
+
+</details>
 
 ## 1. Why separate variables become hard to follow
 

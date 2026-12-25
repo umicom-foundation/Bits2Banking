@@ -1,8 +1,34 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/03-values-and-calculations.md
+
+PURPOSE:
+Trace assignment and recalculation in a complete C program.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 First programs · Lesson 3 of 7
 
 # Variables and simple calculations
 
+<!-- The first calculation uses one type. Keep the earlier introduction and separate the wider type reference from the first example.
 A message can contain a result that changes. This lesson introduces variables: named places for values. We will count unfinished lessons using the same small numbers throughout.
+-->
+
+In `hello.c` the message was fixed. How would you display a number that might be different each time the program runs?
+
+Start with a whole number. In C we call that an **integer** and use the word `int`. A **variable** gives a value a name so that we can use it again. If the program needs to keep track of a total, we can call the variable `total`.
+
+You’ll only need `int` for the first calculation. The reference below shows some other choices you’ll meet later.
+
+<details markdown="1">
+<summary>Reference · other types, number ranges and division</summary>
 
 ## Choose a type for a value
 
@@ -33,6 +59,8 @@ discards the fraction, giving `3`. `7 / 2.0` converts `7` to a `double` for
 the operation, giving `3.5`. Assigning `7 / 2` to a `double` later produces
 `3.0`, because the fraction has already gone. This difference matters when
 you [average three response times](average-three-response-times.md).
+
+</details>
 
 ## 1. Start with the question
 
@@ -87,6 +115,74 @@ remaining = total - completed;
 
 Now `remaining` becomes 2. We omit `int` because we are changing an existing variable, not declaring a new one.
 
+### See all three results in one run
+
+Open a new file and save it as `recalculate.c`. This time, type the whole program. The three `printf` lines are identical. Their position is what matters.
+
+Compare the instructions between the three calls. Which variable does each one change?
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    int total = 5;
+    int completed = 2;
+    int remaining = total - completed;
+
+    printf("Remaining: %d\n", remaining);
+    completed = 3;
+    printf("Remaining: %d\n", remaining);
+    remaining = total - completed;
+    printf("Remaining: %d\n", remaining);
+    return 0;
+}
+```
+
+<details markdown="1">
+<summary>Build and run recalculate.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra recalculate.c -o recalculate.exe
+.\recalculate.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 recalculate.c
+recalculate.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra recalculate.c -o recalculate
+./recalculate
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+```text
+Remaining: 3
+Remaining: 3
+Remaining: 2
+```
+
+![Trace of total, completed and remaining. Updating completed leaves remaining at 3 until the subtraction runs again.](../../assets/diagrams/first-c-value.svg)
+
+The second line can be surprising. The computer has changed `completed`, but the only instruction that writes a new answer into `remaining` comes after that second print.
+
+**Try moving one line.** Move `completed = 3;` up to just before `int remaining = total - completed;`. Leave the three calls to `printf` alone. Save, rebuild and run. All three lines now say `Remaining: 2`. The first subtraction already used 3.
+
+If the compiler says `completed` is undeclared, you’ve moved the assignment too far up. Its declaration, `int completed = 2;`, must come first.
+
 ## 5. Try it
 
 1. Draw a table with columns **total**, **completed** and **remaining**.
@@ -117,6 +213,9 @@ You can explain a declaration, an assignment and the difference between storing 
 First programs · Lesson 3 of 7.
 
 [Previous: Build and run your first C program](02-build-and-run-one-step.md) · [Next: Making decisions with if](04-decisions-and-valid-input.md)
+
+<details markdown="1">
+<summary>Compare with the laboratory program and its output checks</summary>
 
 ## Complete laboratory source
 
@@ -154,6 +253,8 @@ int main(void)
 }
 ```
 
+
+</details>
 
 <!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
 [Course outline · Learning C: For beginners](index.md)

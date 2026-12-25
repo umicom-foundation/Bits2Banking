@@ -1,3 +1,18 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/15-headers-objects-and-linking.html
+
+PURPOSE:
+Build a two-file program before opening the project.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 <!doctype html>
 <html lang="en-GB">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connect declarations, source files and the linker | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
@@ -6,6 +21,38 @@
 <body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="../../index.html">Umicom · Bits2Banking</a><nav aria-label="Learning navigation"><a href="../../learning-paths.html">Learning map</a></nav></div></header>
 <main id="main" class="simple-page"><article><h1>Connect declarations, source files and the linker</h1><aside aria-label="Course position"><p>Working with more information · Lesson 4 of 4.</p><p>Before this lesson: <a href="10-pointers-and-borrowing.html">Let a function read memory you still own</a>.</p></aside><p class="lead">A program can be correct in one file and still fail to build when another file calls it. Follow one real Kernel function from its public declaration to its implementation and final executable.</p><nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="../glossary.html">Glossary</a> · <a href="../practical-guide.html">Practical guide</a> · <a href="../../learning-paths.html">Learning map</a></p><!-- Earlier route retained. The active sequence now follows the standard library and file lessons. <p><a rel="prev" href="10-pointers-and-borrowing.html">Previous: Let a function read memory you still own</a> · <a rel="next" href="11-bounded-spans-and-rejection.html">Next: Connect borrowed memory to bounded system input</a></p> -->
 <p><a rel="prev" href="10-pointers-and-borrowing.html">Previous: Let a function read memory you still own</a> · <a rel="next" href="choose-a-standard-library-header.html">Next: Choose a standard-library header</a> · <a href="11-bounded-spans-and-rejection.html">Next: Connect borrowed memory to bounded system input</a></p></nav>
+
+<h2>Build a two-file program before opening the project</h2>
+<p>Create a fresh subfolder called <code>check-link</code> and open it in your editor and terminal. Save each of the following blocks under its own name.</p>
+<p><strong>left.h</strong></p>
+<pre><code>int left(int total, int completed);</code></pre>
+<p><strong>left.c</strong></p>
+<pre><code>#include "left.h"
+
+int left(int total, int completed)
+{
+    return total - completed;
+}</code></pre>
+<p><strong>show.c</strong></p>
+<pre><code>#include &lt;stdio.h&gt;
+#include "left.h"
+
+int main(void)
+{
+    printf("Remaining: %d\n", left(5, 2));
+    return 0;
+}</code></pre>
+
+<ol><li>Compile in PowerShell with <code>gcc -std=c17 -Wall -Wextra -c left.c show.c</code>. On Ubuntu substitute <code>gcc-14</code>. Look for <code>left.o</code> and <code>show.o</code>.</li><li>Link with <code>gcc show.o left.o -o show.exe</code> on Windows or <code>gcc-14 show.o left.o -o show</code> on Ubuntu.</li><li>Run <code>.\show.exe</code> or <code>./show</code>. Follow the argument values from <code>show.c</code> into <code>left.c</code>.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · linked program</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Remaining: 3</pre></figure>
+
+<p>The header tells both source files what the function accepts and returns. Only one source file supplies its body.</p>
+<h3>Try it yourself</h3>
+<p>Leave <code>left.o</code> out of the link command and give the output a different name. At which stage does the build stop?</p>
+<details><summary>Check your answer</summary>
+<p>The linker still needs the definition of <code>left</code>. The diagnostic can mention an unresolved symbol or an undefined reference. Put <code>left.o</code> back. You don’t need another declaration.</p>
+</details>
 
 <h2>1. Give each build stage a job</h2>
 <p>A <strong>source file</strong> contains the C you write. A <strong>header</strong>, usually ending in <code>.h</code>, describes types and function contracts shared by callers. The <strong>preprocessor</strong> handles directives such as <code>#include</code>. The compiler translates each resulting <strong>translation unit</strong> into an object file. The <strong>linker</strong> combines object files and resolves references to functions and data.</p>

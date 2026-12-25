@@ -1,8 +1,100 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/10-pointers-and-borrowing.md
+
+PURPOSE:
+Let a function read the first two entries.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 # Let a function read memory you still own
 
 Explain what a pointer supplies, what it does not supply and how a caller keeps borrowed storage valid.
 
 **Before you begin:** Read [Keep several values in an array](09-arrays-and-valid-positions.md), or return to it for a refresher.
+
+## Let a function read the first two entries
+
+An array can stay in `main` while another function reads part of it. The function needs to know where to start and how many entries it may use.
+
+Create `borrow_range.c` in your practice folder. This version uses no project headers. The full laboratory later adds input checks.
+
+```c
+#include <stdio.h>
+
+static int sum(const int *p, size_t count)
+{
+    int total = 0;
+    for (size_t i = 0; i < count; ++i) {
+        total += p[i];
+    }
+    return total;
+}
+
+int main(void)
+{
+    int a[] = {2, 1, 3};
+    printf("First two: %d\n", sum(a, 2));
+    printf("All three: %d\n", sum(a, 3));
+    return 0;
+}
+```
+
+<details markdown="1">
+<summary>Build and run borrow_range.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra borrow_range.c -o borrow_range.exe
+.\borrow_range.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 borrow_range.c
+borrow_range.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra borrow_range.c -o borrow_range
+./borrow_range
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+1. Trace the first call. The pointer refers to the first element and the count is 2.
+2. The loop reads 2 and 1, then stops. The third value is still there.
+3. Read the second call. It starts in the same place and allows one more entry.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · two calls</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">First two: 3
+All three: 6</pre></figure>
+
+The function makes no copy of the array. Here `const` prevents a write to an element through `p`. The caller must supply a valid range. This small example uses fixed counts and values that fit in an integer.
+
+### Try it yourself
+
+Replace the first call with `sum(a + 1, 2)`. Update its label to Last two. Which elements are read?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The pointer now starts at 1. The next value is 3, so the answer is 4. Only two elements remain from that starting point.
+
+</details>
 
 ## Pass access without copying every element
 

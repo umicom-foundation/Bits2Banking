@@ -124,6 +124,24 @@ int main(void)
 </code></pre>
 <p>Press <code>c</code>, then <code>c</code> again and check that the count stays at four. Press <code>q</code> and look for <code>Final status: 4 of 4 complete.</code> on your usual terminal. The program calls <code>endwin</code> before printing this line so the terminal can return to its usual mode.</p>
 <p>If the room for the report is too small, make the terminal at least 36 columns wide and 7 rows high and press a key to redraw. If the terminal capability cannot be found, use an ordinary Ubuntu terminal session rather than an IDE output pane.</p>
+
+<h2>Distinguish a redraw from a second completion</h2>
+<p>The terminal can redraw the whole report even when the number of completed checks has not changed. Watch the number after each key.</p>
+
+<ol><li>Start in a terminal with at least 7 rows and 36 columns. Note the initial count.</li><li>Press lowercase <code>c</code> once and wait for the next display. Press it again.</li><li>Press <code>q</code> to leave the full-screen view. Compare the line at the shell prompt with the last view.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · key sequence</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Open       Complete: 3 of 4
+c          Complete: 4 of 4
+c          Complete: 4 of 4
+q          Final status: 4 of 4 complete.</pre></figure>
+
+<p>The condition requires both a matching key and a count below the total. On the second press only the first condition is true.</p>
+<h3>Try it yourself</h3>
+<p>In a fresh run press uppercase <code>C</code> followed by <code>q</code>. Predict the final count.</p>
+<details><summary>Check your answer</summary>
+<p>The comparison is with lowercase <code>c</code>. Uppercase C leaves the count at three. If the full view is missing, enlarge the terminal and check the starting dimensions.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Run the program again and press <code>q</code> without recording any checks. It should print <code>Final status: 3 of 4 complete.</code> The loop only increases the count for <code>c</code> and only while there is a check left to complete. Other keys leave it alone.</p>
 <details><summary>Compare the small calculation in other languages</summary>

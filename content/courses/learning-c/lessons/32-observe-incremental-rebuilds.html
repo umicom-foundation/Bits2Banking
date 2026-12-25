@@ -29,6 +29,25 @@ gcc --version</code></pre>
 <p>Configure once using the README. Then build with command output visible:</p>
 <pre><code class="language-text">cmake --build build --verbose</code></pre>
 <p>Repeat the command without editing anything. An up-to-date build should have no compilation work. If it recompiles, inspect the displayed command and dependency timestamps before deleting the build directory.</p>
+
+<h2>Check that the edited file reached the compiler</h2>
+<p>Have you changed a value in the editor, rebuilt the program and seen the old answer? Check the file on disk first. Use a practice copy of the lab.</p>
+<p>Look just to the right of <code>average.c</code> in this screenshot from the editor lesson. The dot shows an unsaved change. Look for the same mark beside <code>main.c</code> in this exercise.</p>
+<p><img src="../../../assets/screenshots/c-average-empty-editor.png" alt="Visual Studio Code screenshot with a white dot to the right of the average.c tab name" style="max-width:100%;height:auto"></p>
+
+<ol><li>Open <code>main.c</code> and find <code>#define LESSON_FACTOR 6</code>. If another value is already in use, record it first.</li><li>Replace the default 6 with 5 and save with <strong>Ctrl+S</strong>. In the terminal, use <code>Select-String LESSON_FACTOR .\main.c</code> in PowerShell or <code>grep LESSON_FACTOR main.c</code> in Bash.</li><li>Check that the definition on disk now says 5. Run <code>cmake --build build --verbose</code> and look for the line that compiles <code>main.c</code>.</li><li>Run the application from <code>build</code> as in the linking lesson. Restore the original factor, save and rebuild before continuing.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Rebuild notes · with the default configuration</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">saved factor     file to compile     expected answer
+      5               main.c             Value: 35
+      6               main.c             Value: 42</pre></figure>
+
+<p>The compiler reads the saved file. An unsaved edit can look exactly right in the editor while the build system sees no changed input. If the definition on disk is right but the output still differs, check the source folder and the options in the verbose command.</p>
+<h3>Try it yourself</h3>
+<p>Should the test executable’s own <code>6 * 7</code> expression change when you change the factor in <code>main.c</code>? Check its source before answering.</p>
+<details><summary>Check your answer</summary>
+<p>No. The test has a separate string called <code>good</code> in <code>test_runner.c</code>. It still checks for 42. Passing that test alone cannot tell you which factor the application used.</p>
+</details>
+
 <h2>Make controlled observations</h2>
 <ol>
 <li>Edit LESSON_FACTOR in main.c and save. Rebuild. main.c should need compilation and the executable should need relinking.</li>

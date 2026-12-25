@@ -147,6 +147,22 @@ Pending checks: 3
 <p>The linked program does not reopen your <code>libcheckreport.a</code> archive at
 launch. Other runtime dependencies, such as the platform&#39;s C library,
 can still be shared.</p>
+
+<h2>Inspect what went into the archive</h2>
+<p>The compiler, archiver and linker each produce a different file. You can check the middle step without executing the program.</p>
+
+<ol><li>Type <code>ar t libcheckreport.a</code>. The letter <code>t</code> requests a list of archive members.</li><li>Find <code>report_static.o</code>. Open <code>main.c</code> in the editor and locate the call to <code>report_remaining</code>.</li><li>Compare the listing with the last link command. Notice which input contains <code>main</code>.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · archive contents</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">ar t libcheckreport.a
+report_static.o</pre></figure>
+
+<p>The archive supplies the compiled calculation. The final compiler command also reads <code>main.c</code> to supply the caller. A header alone would not supply the calculation.</p>
+<h3>Try it yourself</h3>
+<p>If you change the calculation, is replacing the archive enough to change the program you already built?</p>
+<details><summary>Check your answer</summary>
+<p>No. Recompile <code>report.c</code>, update the archive and link the executable again. The original executable contains the implementation selected during its own link.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Why do we still include <code>report.h</code>? The compiler needs the declaration
 when it reads <code>main.c</code>. The linker uses the archive afterward to find

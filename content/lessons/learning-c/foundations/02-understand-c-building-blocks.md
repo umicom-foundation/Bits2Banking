@@ -15,6 +15,33 @@ MIT
 
 # How a C program fits together
 
+<!-- The opening now shows one change to one file. The compiler internals and the applied example remain available separately.
+C is a general-purpose language used in operating systems, libraries and applications. [Umicom Framework](../../../library/projects/framework.md) uses C to provide services that several applications can share.
+-->
+
+Suppose you’ve saved a program as `hello.c`. You open the file and see the words you typed. Where’s the program you can actually run?
+
+## Two files with different jobs
+
+1. **Edit.** The file `hello.c` holds your instructions as plain text. This is the **source file**. When you want to change a word in your program, open this file.
+2. **Build.** A compiler translates your instructions. A tool called a **linker** connects the translated instructions to the library functions your program uses. You can ask for both steps with one command. The result is an **executable**, a file your computer can run.
+3. **Run.** You tell the operating system to start the executable. The message appears in the terminal. On Windows we’ll call the executable `hello.exe`. On Linux and macOS we’ll call it `hello`.
+
+| What you’ve just done | What you should see |
+| --- | --- |
+| Saved a new file | `hello.c` in your folder |
+| Built it successfully | The source file and the new executable. Some compilers also leave an object file. |
+| Run the executable | A line of text in the terminal. The source file stays as you wrote it. |
+
+## Where does the line of text come from?
+
+C programs often divide work into named groups of instructions called **functions**. The first function you’ll write is called `main`. It asks another function, `puts`, to display a line. You get `puts` from the C standard **library**, a collection of functions you can use in your own programs.
+
+Imagine editing the message and saving the file. Which file changed? Only `hello.c`. Run the old executable and you’ll still see the first message. Build again and the new executable will contain your edit. You’ll see this happen in Lesson 2.
+
+<details markdown="1">
+<summary>Look inside the build · preprocessing, assembly and linking</summary>
+
 C is a general-purpose language used in operating systems, libraries and applications. [Umicom Framework](../../../library/projects/framework.md) uses C to provide services that several applications can share.
 
 ## How C runs
@@ -64,6 +91,11 @@ reserved meanings. Names such as `main` and `printf` serve other roles.
 Later, use the [build stages lab](../26-read-the-build-map.md) to see the
 files one at a time.
 
+</details>
+
+<details markdown="1">
+<summary>Later reading · applying functions and data types to a forecast</summary>
+
 ## How C organises work
 
 C programs often use a **procedural** style. The writer divides a job into steps and gives related steps a name. Those named steps are **functions**. In a cash forecast, one function might check an amount and another might work out the closing balance.
@@ -87,8 +119,18 @@ Suppose a treasury team has an opening balance of 12,500.00, expects 2,450.00 in
 
 **Check your understanding.** Where does the second day's opening balance come from? It is the first day's closing balance, 9,850.00. Which step should catch a payment total that was entered as a negative number? Check it before calculating the daily change.
 
+<!-- The former recap described the later project. This recap follows the source file through its first build.
 ## Recap
 
 Types describe the data, functions organise the work and decisions check the input before a result is used. Reserved words such as `switch` have a meaning in C. Use the [C23 keyword index](../../03-native-code/c23-keyword-reference/index.md#find-a-word) to look up a word and see an example. You can return to the index as you meet new words.
+-->
+
+</details>
+
+## Recap
+
+Edit the source file. Build it to create an executable. Run the executable to see the result. If the words haven’t changed after an edit, check which file you saved and whether the build succeeded.
+
+The [C keyword index](../../03-native-code/c23-keyword-reference/index.md#find-a-word) is there when you need to look up a word.
 
 [Previous · Set up the C tools](01-set-up-the-c-tools.md) · [Course contents](../index.md) · [Next · Your first C program](../01-read-your-first-program.md)

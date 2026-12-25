@@ -1,0 +1,100 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/read-a-statement.html
+
+PURPOSE:
+Practise C topics 5–9, 14, 16, 20 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Read a C program one statement at a time | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Read a C program one statement at a time</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 5–9, 14, 16, 20</p>
+
+<p>When you read a C program for the first time, find the part that runs first. Then follow the value that reaches the screen. Here the program prints the number of measurements in an average.</p>
+
+<h2>Recognise three kinds of text</h2>
+
+<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">What you see</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">How to read it</th></tr></thead><tbody><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>#include &lt;stdio.h&gt;</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Make the declaration of <code>printf</code> available.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>/* ... */</code> or <code>// ...</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Read a note for the next person who opens the file. A line comment runs to the end of that line.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>int main(void)</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Define the starting function of this hosted program. It receives no parameters and returns an integer status.</td></tr></tbody></table></div>
+
+<p>A <strong>keyword</strong> has a meaning fixed by the language. You can choose the name <code>count</code> for a variable. You cannot choose <code>int</code> or <code>return</code>. The library supplies <code>printf</code>. It is a function name.</p>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>report.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+
+/* Report the number of values used in the mean. */
+int main(void)
+{
+    int count = 3;
+    // Include one more measurement.
+    count = count + 1;
+    printf("Measurements: %d\n", count);
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/report.c" download>Save report.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>report.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra report.c -o report.exe
+.\report.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra report.c -o report
+./report</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>On the declaration line, draw a box labelled <code>count</code> and put 3 inside it.</li><li>Read the right side of <code>count = count + 1</code> first. Cross out 3 in the box and write 4.</li><li>At <code>printf</code>, replace <code>%d</code> with the value in the box. The <code>\n</code> moves the following output to a new line.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Measurements: 4</pre></figure>
+
+<p>The declaration introduces the name and gives it its first value. The following assignment changes the same object. The last line sends a success status to the system. That zero does not appear in the output.</p>
+
+<h2>A short check before compiling</h2>
+
+<p>Use matching parentheses for arguments and braces for the function body. End declarations and expression statements with a semicolon. Put text in double quotes and a single character such as <code>A</code> in single quotes. Declare names before using them and check the spelling at every use.</p>
+
+<h3>If your result is different</h3>
+
+<p>If the compiler points at <code>printf</code>, check the semicolon on the line above it too. A missing semicolon can make the next statement look like part of the previous one.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Put <code>//</code> before the assignment only. What gets printed?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>The assignment becomes a comment. The declaration still gives the variable the value 3.</p>
+
+</details>
+
+<p><strong>2.</strong> Replace <code>count</code> with <code>Count</code> only inside the print call. Why does the build stop?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>C distinguishes upper and lower case. The name in the call has no matching declaration. Restore <code>count</code>.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="check-the-compiler.html">Previous · Which C standard is my compiler using?</a> · <a href="outline.html">All 120 topics</a> · <a href="measure-c-types.html">Next workshop · How big is an int on this computer?</a></nav>
+
+</main></body></html>

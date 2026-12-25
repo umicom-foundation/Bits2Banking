@@ -110,6 +110,24 @@ Changing <code>*selected</code> therefore changes <code>flags</code>.</p>
 <p>In <code>flags &amp; has_header</code>, the same ampersand has two operands. It means
 bitwise AND. It leaves just the selected bits, which makes the
 comparison with zero a yes-or-no test.</p>
+
+<h2>Which variable does the star change?</h2>
+<p>Read <code>unsigned *selected = &amp;flags;</code> aloud as “selected holds the address of flags”. There’s one set of flags. The pointer gives you another way to reach it.</p>
+
+<ol><li>Just after the declaration of <code>selected</code>, insert <code>printf("%u %u\n", flags, *selected);</code> on a line of its own.</li><li>Copy that print instruction after each of the three lines that changes the bits. Build and run with Step 4.</li><li>Read the first four output lines in pairs. The left number comes from <code>flags</code>. The right number comes from following the pointer.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · first four lines</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">2 2
+3 3
+1 1
+5 5</pre></figure>
+
+<p>Setting the header bit adds 1 to 2 here. Clearing the rows bit removes 2 from 3. Toggling the review bit turns 1 into 5. In every pair the same stored value is read twice.</p>
+<h3>Toggle the same bit again</h3>
+<p>Repeat <code>*selected ^= reviewed;</code> just before the final report. Which facts remain true?</p>
+<details><summary>Check your answer</summary>
+<p>The second toggle clears the review bit. Only the header bit remains set. Both ways of reading the value give 1. Repeating an OR with the header mask would leave that bit set.</p>
+</details>
+
 <h2>3. Trace each change</h2>
 <pre><code class="language-text">Start with rows             010  (2)
 Set header using |          011  (3)

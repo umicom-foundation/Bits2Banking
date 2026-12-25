@@ -151,6 +151,22 @@ Checks: 3
 lines. If the program says it cannot create the file, check that
 you are in your practice folder and choose a name that does not
 already exist.</p>
+
+<h2>Check the file from outside the program</h2>
+<p>Use a fresh filename so you can inspect the exact file this run produced. The terminal and the editor are two ways of reading the same saved text.</p>
+
+<ol><li>Run <code>.\write_report.exe note-a.txt</code> in PowerShell or <code>./write_report note-a.txt</code> in Bash. Choose another unused name if needed.</li><li>When the prompt returns, use <code>Get-Content .\note-a.txt</code> or <code>cat note-a.txt</code>.</li><li>Run the program once more with the same name. Read the file again.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Text editor · note-a.txt</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Status: ready
+Checks: 3</pre></figure>
+
+<p>The second creation request should fail because the file already exists. The original lines should still be there. The exact operating system message varies.</p>
+<h3>Try it yourself</h3>
+<p>Change the count in the source to 4 and rebuild. How can you compare the two reports without overwriting the first?</p>
+<details><summary>Check your answer</summary>
+<p>Run the new build with a second unused filename, such as <code>note-b.txt</code>. Open both files. Only the count should differ. If both show 3, check which executable and which filenames you used.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Run the program without a filename. It gives usage guidance before
 opening a file. Run it with <code>check-note.txt</code> a second time. The

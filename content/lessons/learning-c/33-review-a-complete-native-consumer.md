@@ -51,6 +51,44 @@ The count is a publication boundary. A compiler may have written partial interna
 
 Add a case for a negative result, such as return 4 - 9, and expect -5. Add a malformed program and require the old caller value to remain unchanged. Keep these tests in the consumer: they check that this wrapper uses the compiler contract correctly. The compiler repository owns deeper grammar and interpreter tests.
 
+## Run each new check on its own result
+
+A negative answer can be perfectly valid. To see the difference between a negative answer and a rejected expression, start both checks with the same value in the output variable.
+
+```c
+{
+    const char negative[] = "int main(void) { return 4 - 9; }";
+    const char missing[] = "int main(void) { return 4 - ; }";
+    value = -99;
+    if (!LessonEvaluate(negative, strlen(negative), &value) || value != -5)
+        return 6;
+    value = -99;
+    if (LessonEvaluate(missing, strlen(missing), &value) || value != -99)
+        return 7;
+}
+```
+
+1. In a practice copy of `test_runner.c`, find the line that prints `Consumer boundary checks completed.` Insert the block above directly before that line, inside `main`. The existing file already declares `value` and includes `string.h`.
+2. Build all targets with `cmake --build build`. Building just the application leaves the new test source out.
+3. Run `ctest --test-dir build --output-on-failure --no-tests=error`. If it reports a failure, run `.\build\btb-stage-test.exe` in PowerShell or `./build/btb-stage-test` in Bash to see the test directly.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Expected results · two separate calls</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">expression     returned   value after call
+4 - 9              1            -5
+4 -                0           -99</pre></figure>
+
+The first condition fails the test if the call was rejected or if the answer was wrong. The second fails it if the call succeeded or if the output changed. Resetting `value` before each call keeps the second test independent of the first.
+
+### Try it yourself
+
+In the practice copy, change the expected `-5` to `5`. Rebuild and run the test. Which check should stop it? Restore the correct expectation and repeat.
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The first new check returns 6 and stops before the success message. If it still passes, check the saved test file and build directory. After restoring the expectation, verify that the test actually ran.
+
+</details>
+
 ## Add useful diagnostics as a separate design
 
 Before exposing error messages, decide who owns their storage and how long they remain valid. A caller-owned diagnostic structure can avoid hidden allocation, but it needs a documented output rule. Do not return the address of a local array from LessonEvaluate; that array's lifetime ends at return.

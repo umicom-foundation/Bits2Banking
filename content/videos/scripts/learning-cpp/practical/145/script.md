@@ -1,0 +1,119 @@
+<!--
+Umicom Bits2Banking
+File: content/videos/scripts/learning-cpp/practical/145/script.md
+
+PURPOSE:
+  Present the C++ demonstration. Count words with a map.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+# C++ 145 · Count words with a map
+
+**Cast** · Sammy (@image2) and Sara (@image5) · **Target time** 3:24 including the demonstration
+
+**@image1** · [Illustration](trace.svg) · [Editor and PowerShell](screen.svg) · [Practice screen](practice.svg)
+
+**Prepare** · [Lesson](lesson.md) · [lesson145.cpp](lesson145.cpp) · [terms.hpp](../143/terms.hpp). Open the files together at the Umicom office desk. Keep the first output covered until the prediction.
+
+**Windows PowerShell**
+
+```powershell
+g++ -std=c++17 -Wall -Wextra lesson145.cpp -o lesson145.exe
+.\lesson145.exe
+```
+
+**Ubuntu Bash**
+
+```bash
+g++-13 -std=c++17 -Wall -Wextra lesson145.cpp -o lesson145
+./lesson145
+```
+
+## 0:00–0:34 · A counter for each word
+
+*Sara turns to Sammy. Show @image1 full screen. Leave time to read the sample input.*
+
+**Sara.** Hey Sammy, what if I want to know which words keep turning up without typing each one into Find?
+
+**Sammy.** Let’s give each word a place to keep its own count. I’m going to start with an empty table. You read the words to me, one at a time. Every time we hear one, we’ll either start a row or change a number.
+
+## 0:34–1:23 · Update the count under the same key
+
+*Zoom in on @image1. Read `expected value expected`. Write `expected` in the first column and 1 beside it. For `value` start a second row. Give it a count of 1 as well. When you see `expected` again, find its existing row. Change 1 to 2. How many rows are in the table now?*
+
+![The three words create two keys. The second expected changes its count from one to two.](trace.svg)
+
+**Sara.** Why don’t we just keep the words in a list and count them afterwards?
+
+**Sammy.** We could do that. Suppose I ask for the count of each word. With this table, as soon as I read a word I know which count to update. When I reach the end I can read the answers straight off the page.
+
+## 1:23–2:22 · Read the C++ program
+
+*Switch @image1 to the editor. Highlight this line in `lesson145.cpp`.*
+
+```cpp
+++counts[word];
+```
+
+**Sara.** What happens when counts[word] sees a new word in C++?
+
+**Sammy.** A new entry is inserted for us. The count is an integer and starts at zero. The two plus signs increase it to one. The next time we see the same word, the entry is already there and we increase the number we saved.
+
+*Show the run command. Pause, then reveal the output beside the editor.*
+
+![Editor and PowerShell mock-up showing lesson145.cpp and the expected result.](screen.svg)
+
+```text
+expected 2
+value 1
+```
+
+**Sammy.** Let’s check the answer without asking the program to do any more work. Two copies of expected and one copy of value. That accounts for all three words we had on the screen when we started.
+
+## 2:22–3:24 · Try the change
+
+**Sara.** If I add another word at the end, will you print it last?
+
+*On @image1 change the example. Add ` end` inside the quotation marks after the last `expected`. Predict where `end` will appear in an alphabetical list. Save, compile and run again.*
+
+
+
+![Practice mock-up. The last word added is the first one printed.](practice.svg)
+
+```plaintext
+end 1
+expected 2
+value 1
+```
+
+**Sammy.** I’ll add the word end after everything else. Now compare the order in which we read the words with the order in which we printed them. We’ve chosen to display the keys alphabetically. That puts end before expected.
+
+**Sammy.** Try putting value in capitals at the end instead. Watch the number of rows as well as the count for that word.
+
+## Files for the demonstration
+
+**lesson145.cpp**
+
+```cpp
+#include <iostream>
+#include <map>
+#include "terms.hpp"
+
+int main() {
+    std::map<std::string, int> counts;
+    for (const auto& word : search::words("expected value expected")) {
+        ++counts[word];
+    }
+    for (const auto& [word, count] : counts)
+        std::cout << word << " " << count << '\n';
+    return 0;
+}
+```
+
+[Practise the example](lesson.md) · [Previous script](../144/script.md) · [C++ lesson index](../index.md) · [Compare the three languages](../search-reports.md) · [Next script](../146/script.md)

@@ -1,5 +1,7 @@
 # Learning D Language
 
+[Worked examples and video scripts in D](../../../videos/scripts/learning-d/practical/index.md). Start with 24 short lessons on syntax, input, decisions and loops. Continue with 60 examples in the order of the D course.
+
 ## Before the first exercise
 
 D is a general-purpose language used for native applications and systems software. D normally compiles to native machine code for the selected platform.
@@ -196,3 +198,8 @@ Read a small saved report, check each record and summarize its completed steps i
 1. [Make grouped step counts reproducible](57-make-grouped-step-counts-reproducible.md)
 1. [Send the summary and diagnostics to their own streams](58-send-summary-and-diagnostics-to-their-own-streams.md)
 1. [Review a saved report in a Studio D starter](59-review-a-saved-report-in-a-studio-d-starter.md)
+
+## More practice · Word positions
+
+[Track words in a report](../../../videos/scripts/learning-d/practical/index.md) · [Start at lesson 85](../../../videos/scripts/learning-d/practical/085/lesson.md)
+

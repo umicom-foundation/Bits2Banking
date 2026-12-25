@@ -16,15 +16,32 @@ MIT
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Your first C program — Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
 <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
 </head><body><a href="#main">Skip to lesson</a><header><strong>Bits2Banking · Learning C</strong></header><main id="main"><p>First programs · Lesson 1 of 7</p><h1>Your first C program</h1><aside aria-label="Course position"><p>First programs · Lesson 1 of 7.</p><p>Read, build, calculate, choose, repeat and call functions.</p></aside>
+<!-- The earlier explanation is kept here. The first exercise now shows exactly how to create the file in the folder prepared during setup.
 <p>This lesson explains what a C program is and how to read a very small one. You do not need to install anything yet. By the end, you will be able to point to the instruction that displays a message and say what that message will be.</p>
 <h2>1. Start with a text file</h2><p>A computer program is a set of instructions. C is a language for writing those instructions. It has rules about words and punctuation, just as a spoken language has rules about sentences. A <strong>source file</strong> holds the instructions as ordinary text. The name <code>hello.c</code> has two parts: <code>hello</code> is the name chosen for the file, and <code>.c</code> tells people and tools that it contains C source.</p><p>A text editor lets you read and change that text. Umicom Studio IDE includes a text editor. Opening a source file does not run the program, just as opening a recipe does not prepare a meal. We will learn how to run it in the next lesson.</p>
-<h2>2. Read this complete program</h2><pre><code>#include &lt;stdio.h&gt;
+-->
+
+<p>When the program finishes, you’ll see one line on screen. Which characters in the file will appear there? Look closely at the full stop and the semicolon. Only one of them belongs to the message.</p>
+<h2>1. Start with a text file</h2>
+<p>A <strong>source file</strong> is a text file containing instructions. We’ll call ours <code>hello.c</code>. The part after the dot tells the compiler we’re writing C. Use the <code>bits2banking-c</code> folder from <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>. If a file called <code>hello.c</code> already exists, open it and compare it with the listing. Keep any work you’ve saved.</p>
+<p>Choose the editor you have open.</p>
+<ul><li><strong>Notepad on Windows.</strong> Open Notepad. Choose <strong>File → Save As</strong>, open the practice folder and choose <strong>All files</strong> in the file type list. Enter <code>hello.c</code> and click <strong>Save</strong>.</li><li><strong>Visual Studio Code.</strong> Choose <strong>File → Open Folder</strong> and select <code>bits2banking-c</code>. In the Explorer pane, choose <strong>New File</strong>, type <code>hello.c</code> and press <strong>Enter</strong>. The name should appear above the empty editing area.</li><li><strong>Nano on Linux or macOS.</strong> In the terminal, type <code>cd "$HOME/bits2banking-c"</code>. Then type <code>nano hello.c</code>. You’ll see the filename at the top and the keyboard shortcuts at the bottom.</li></ul>
+<p>Click in the editing area. Commands such as <code>gcc --version</code> belong in the terminal. Only the C listing below goes into <code>hello.c</code>.</p>
+
+<h2>2. Read this complete program</h2><p>Type the following lines. On the first line, type a hash sign <code>#</code> followed immediately by <code>include</code>. After a space, put <code>stdio.h</code> between the two angle brackets <code>&lt;</code> and <code>&gt;</code>. The dot in <code>stdio.h</code> is part of its name.</p>
+<p>Leave a blank line. In <code>int main(void)</code>, use round brackets around <code>void</code>. The next line starts with an opening brace <code>{</code>. Its partner <code>}</code> belongs at the end of the program.</p>
+
+<pre><code>#include &lt;stdio.h&gt;
 
 int main(void)
 {
     puts("Hello from Bits2Banking.");
     return 0;
 }</code></pre>
+<p><img src="../../../assets/diagrams/first-c-edit.svg" alt="Editor mock-up of hello.c with the full stop inside the quotes and the semicolon after the closing parenthesis." style="max-width:100%;height:auto"></p>
+<p>At the end of the <code>puts</code> line you should see four marks in this order. The full stop finishes the sentence, the double quote closes the text, the round bracket ends the call and the semicolon ends the instruction.</p>
+<p>Save with <strong>Ctrl+S</strong> in Notepad or VS Code on Windows and Linux, or <strong>Command+S</strong> in VS Code on macOS. In Nano, press <strong>Ctrl+O</strong>, <strong>Enter</strong>, then <strong>Ctrl+X</strong>. Saving writes the text to your file. You’ll run it in Lesson 2.</p>
+
 <p>The program asks the computer to display one line:</p><pre>Hello from Bits2Banking.</pre>
 <h2>3. Understand each line</h2><table><thead><tr><th>Source text</th><th>Meaning</th></tr></thead><tbody><tr><td><code>#include &lt;stdio.h&gt;</code></td><td>Make the names for standard input and output operations available. A <strong>library</strong> is a collection of reusable operations. <code>stdio.h</code> is a <strong>header</strong>: a file that describes those operations to the compiler.</td></tr><tr><td><code>int main(void)</code></td><td>Define the function named <code>main</code>. A <strong>function</strong> is a named group of instructions. For this kind of program, execution starts in <code>main</code>. <code>int</code> means it returns a whole number. <code>void</code> here means it receives no input values.</td></tr><tr><td><code>{</code> and <code>}</code></td><td>The braces mark the beginning and end of the function's instructions.</td></tr><tr><td><code>puts("Hello from Bits2Banking.");</code></td><td>Call the library function <code>puts</code>. Calling a function means asking it to do its work. The text between double quotation marks is a <strong>string</strong>. <code>puts</code> displays that text and moves to a new line. The quotation marks are not displayed.</td></tr><tr><td><code>return 0;</code></td><td>Finish the function and report success to the program that started it. This does not print the number zero.</td></tr></tbody></table>
 <p>The semicolon <code>;</code> ends each of the two instructions inside <code>main</code>. Spaces at the beginning of those lines make the grouping easier to see. They are called <strong>indentation</strong>.</p>
@@ -33,7 +50,21 @@ int main(void)
 Display Hello from Bits2Banking.
     ↓
 Finish with success</pre><p>Read the two instructions from top to bottom. The program does not ask for a name or open a window because neither instruction asks it to do so.</p>
+<!-- Keep the former one-line exercise for comparison. The next lesson still uses that edit. This reading exercise demonstrates what puts does each time it runs.
 <h2>5. Try a small change</h2><ol><li>Copy the program onto paper or into your own text file.</li><li>Change only the text inside the quotation marks to <code>I am learning C.</code></li><li>Write the exact output you expect. Do not include the quotation marks.</li><li>Find the semicolon after the closing parenthesis. Leave it in place.</li></ol><h3>Answer</h3><pre>I am learning C.</pre><p>The change affects the message, not the starting function or the success result.</p>
+-->
+
+<h2>5. Try a small change</h2>
+<p>Keep the saved file as it is for the first build. For now, read these two lines as possible replacements for the single <code>puts</code> line.</p>
+<pre><code>    puts("Hello");
+    puts("from Bits2Banking.");</code></pre>
+<p>Would the words still appear on one line? Read each call in turn.</p>
+<h3>Answer</h3>
+<pre><code>Hello
+from Bits2Banking.</code></pre>
+<p>Each call to <code>puts</code> finishes the line it writes. Even though the second statement begins underneath the first in the editor, it’s the two calls that produce two lines of output. Moving both calls onto one line in your editor would give the same result.</p>
+<p>For another practice change, leave the full stop out of the message. The second line will then end with <code>g</code>. Leave the semicolon in place. It’s part of C’s punctuation.</p>
+
 <h2>Where this example lives</h2><p>The complete example is <code>labs/native/first-c-programs/hello.c</code> in Bits2Banking. Its opening comment records its purpose, author and licence. Comments explain code to people and are not instructions to execute. This first example concentrates on displaying a line; later examples check whether output succeeded.</p><h2>Before moving on</h2><p>You are ready when you can explain the difference between the source text, the displayed message and <code>return 0</code>. You do not need to memorise every line.</p><section><h2>Complete laboratory source</h2><p>The short example introduces the instructions. Expand this file to compare the complete source, including its purpose and licence comment, with your local laboratory.</p><details><summary>labs/native/first-c-programs/hello.c</summary><pre><code>/*-----------------------------------------------------------------------------
  * Bits2Banking
  * File: labs/native/first-c-programs/hello.c

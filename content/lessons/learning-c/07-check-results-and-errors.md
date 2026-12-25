@@ -1,14 +1,145 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/07-check-results-and-errors.md
+
+PURPOSE:
+Write a repeatable C check and diagnose a changed boundary condition.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 # Test what you promised and understand failures
 
+<!-- The previous summary is preserved. The worked check starts with a call from Lesson 6 before introducing a test runner.
 Compare expected and observed behaviour without mistaking a missing run for a pass.
 
 **Before you begin:** Read [Give reusable work a clear contract](06-functions-with-a-contract.md), or return to it for a refresher.
+-->
+
+In the last lesson, `RemainingLessons(5, 5)` returned zero. Suppose you change the function next month. How can you find out if it still accepts two equal counts?
+
+You could run it and read the result yourself. This time, let the program do the comparison. First write down what should happen. If all five lessons are complete, there should be zero left. That’s your **expected** result. What the function returns is the **actual** result.
+
+## 1. Make a check that can fail
+
+Save the listing in a new file called `test_limit.c`. It includes the same function as `call_count.c` with a new `main`. Build just this file. If you compile both together, you’ll have two definitions of `main`.
+
+In the comparison, `!=` means “is different from”. If the two numbers differ, the program shows both values and finishes with status 1. Otherwise it reaches `puts("PASS");` and returns 0.
+
+```c
+#include <stdio.h>
+
+int RemainingLessons(int total, int completed)
+{
+    if (total < 0 || total > 1000 || completed < 0 || completed > total) {
+        return -1;
+    }
+    return total - completed;
+}
+
+int main(void)
+{
+    int expected = 0;
+    int actual = RemainingLessons(5, 5);
+
+    if (actual != expected) {
+        printf("FAIL: expected %d, received %d\n", expected, actual);
+        return 1;
+    }
+
+    puts("PASS");
+    return 0;
+}
+```
+
+<details markdown="1">
+<summary>Build and run test_limit.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra test_limit.c -o test_limit.exe
+.\test_limit.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 test_limit.c
+test_limit.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra test_limit.c -o test_limit
+./test_limit
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+The expected display for this first run is one line.
+
+```text
+PASS
+```
+
+## 2. Change the function and leave the expected result alone
+
+In `RemainingLessons`, find `completed > total`. Change it to `completed >= total`. This is the same change you tried in the decisions lesson. Keep `expected` at zero. Save, build and run again.
+
+```text
+FAIL: expected 0, received -1
+```
+
+The new comparison rejects equal counts. That’s why the actual result is −1. The new program built successfully and ran. The check caught the mistake in the calculation rule.
+
+## 3. Correct the comparison and check again
+
+Restore `completed > total`. Save, rebuild and run. You should see `PASS` again. If you saw `PASS` even with the wrong comparison, check whether you saved the right file and ran the newly built `test_limit` program.
+
+## 4. Check the other side of the boundary
+
+Replace only the two lines that set the expected and actual results.
+
+```c
+    int expected = -1;
+    int actual = RemainingLessons(5, 6);
+```
+
+This time a pass means the function correctly refused a count of 6. The function returned −1 to `main`. The program still reports success to the shell because −1 was exactly what you expected.
+
+**Try two more cases.** For `RemainingLessons(1000, 0)` set `expected` to `1000`. For `RemainingLessons(1001, 0)` set it to `-1`. Rebuild after each change. Both checks should pass. The laboratory below keeps cases like these in a table so you can run them together.
+
+### Keep a record of the results
+
+```text
+Total   Completed   Expected   Your result
+    5           5          0   ___________
+    5           6         -1   ___________
+ 1000           0       1000   ___________
+ 1001           0         -1   ___________
+```
+
+Use one row for each run. Record `PASS` or the message you received. If the program didn’t build, write `not run`. A missing result and a wrong answer call for different fixes.
 
 ## Start with an expectation
 
 A test is a repeatable check of a stated expectation. For the greeting program, the expectation includes successful completion, exactly one greeting line and no unexpected diagnostic text. For the count function, the expectation includes valid boundary results and rejection of invalid values.
 
 Write expectations before observing a run when possible. If you change expected output merely to match whatever a broken program prints, the test stops protecting the intended behaviour. A failed check can mean the implementation is wrong, the expectation is wrong or the environment is unsuitable; investigate rather than guessing.
+
+<details markdown="1">
+<summary>Inside the project · how the laboratory runs several checks</summary>
 
 ## There are two kinds of checks here
 
@@ -46,6 +177,8 @@ When you change a rule intentionally, update its explanation and tests together 
 2. List three separate observations: program completion result, stdout and stderr.
 3. Predict what should happen if a built test executable is absent.
 4. If using the practical route, run the README's checks and record actual results without replacing them with predictions.
+
+</details>
 
 ## Check your understanding
 

@@ -143,6 +143,24 @@ gcc -std=c23 -Wall -Wextra -Wpedantic report_button.c -o report_button.exe @libr
 </ol>
 <p>If the button has no effect, check that the signal is spelled <code>&quot;clicked&quot;</code>
 and that you compiled the saved file.</p>
+
+<h2>Follow one click from the button to the label</h2>
+<p>The window starts with three pending checks. The label and the number stored by the program must agree after every click.</p>
+
+<ol><li>Click <strong>Complete one</strong> just once. Find <code>--*pending</code> in the callback. It changes the stored count before the program formats the message.</li><li>Click again. Read the number before clicking a third time.</li><li>When the label shows zero, look at the button. Find the condition passed to <code>gtk_widget_set_sensitive</code>.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>GTK4 · three clicks</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Opened      Pending checks: 3   [Complete one]
+Click 1     Pending checks: 2   [Complete one]
+Click 2     Pending checks: 1   [Complete one]
+Click 3     Pending checks: 0   [disabled]</pre></figure>
+
+<p>The button still has its original caption. The final row describes its state. The early return also guards the count before subtraction.</p>
+<h3>Try it yourself</h3>
+<p>Set the starting count to one. Which two places must agree before the first click?</p>
+<details><summary>Check your answer</summary>
+<p>Change the stored value and the initial text in <code>gtk_label_new</code>. If only the text changes, the first click can make the number look as though it increased. With both set to one, a single click should reach zero.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Why check for zero before subtracting one? An unsigned value cannot hold
 a negative result. Leaving the count at zero keeps the displayed number

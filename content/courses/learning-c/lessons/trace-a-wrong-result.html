@@ -120,6 +120,24 @@ rebuild with <code>-g -O0</code>, and check the path of the executable you loade
 <p>Change the operator in <code>planned + pending</code> to minus, then rebuild.
 The output should be <code>Completed checks: 2</code>. Remove the temporary
 trace from your practice copy once you have used it.</p>
+
+<h2>Choose a second case that can expose the error</h2>
+<p>One correct answer can hide the wrong calculation. With no pending checks, addition and subtraction happen to give the same answer.</p>
+
+<ol><li>Keep the original faulty expression in a separate practice copy. Use <code>completed_checks(5, 0)</code> and record its answer.</li><li>Try <code>completed_checks(5, 5)</code> in that same copy. All five checks are pending, so none can be complete.</li><li>Run both cases again with the corrected subtraction. Compare each result with your prediction.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Debugger watch · planned is 5</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">pending     planned + pending     planned - pending
+      0               5                     5
+      3               8                     2
+      5              10                     0</pre></figure>
+
+<p>The first row can’t distinguish the two expressions. The last row does. Ten completed checks would exceed the whole plan.</p>
+<h3>Find a useful check without a debugger</h3>
+<p>Given a valid plan, which two counts must add up to the planned number? Apply that check to the original answer of 8.</p>
+<details><summary>Check your answer</summary>
+<p>Completed plus pending must equal planned. Eight plus three is eleven, so the answer fails that check. Two plus three gives the planned five. This gives you a second way to verify the fix.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>After correcting the operator, try five planned and five pending. Zero
 checks are complete. Try five planned and zero pending. All five are

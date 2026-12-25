@@ -155,6 +155,31 @@ and whether both files were made for the same target. If the failure
 comes from the linker instead, check the link command and import library
 or shared object before trying to launch.
 
+## Tell the linker file from the runtime file
+
+The Windows command creates two files with similar names. Only one contains the instructions the application loads when it runs.
+
+1. In PowerShell use `Get-ChildItem -Name *checkreport*`. On Linux use `ls -l libcheckreport.so`.
+2. Find the filename mentioned when linking the caller. Compare that name with the output of the command that created the shared library.
+3. Start the program from the practice folder and compare the result with the static version.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Build folder · two platforms</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Windows    libcheckreport.dll.a    link input
+           checkreport.dll         loaded code
+Linux      libcheckreport.so       both roles here</pre></figure>
+
+The import library helps the Windows linker resolve names. On Linux the example sets a search path relative to the executable with `$ORIGIN`.
+
+### Try it yourself
+
+What would happen if you copied the Windows executable and only the file ending in `.dll.a` to an otherwise empty folder?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The import library cannot replace the DLL. If Windows cannot find another matching DLL, the program cannot start. Use the DLL created by the same practice build.
+
+</details>
+
 ## Exercise and explanation
 
 Copy only the executable to a new empty practice folder and try it

@@ -112,6 +112,31 @@ of linking and use `-o register_step.s`. The portable expression can
 be folded into a constant. Inline assembly is useful when you need a
 particular instruction, but it does not guarantee a faster loop.
 
+## Read the register instruction one piece at a time
+
+Two compilers can give the same result without printing the same assembly. Follow one value instead of trying to match every line.
+
+1. Look for `addl` inside the source string. In this syntax `$1` means the number one.
+2. Follow `%0` to the first operand. The `+` says the operation reads and writes it. The `r` requests a general-purpose register.
+3. Start with 7. Add 1 and follow the updated value back to `return value;`.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Instruction trace · x86-64 GCC</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Operand 0 before     7
+Operation           +1
+Operand 0 after      8</pre></figure>
+
+The compiler chooses the register. The `cc` entry tells it that the instruction changes condition codes. The portable branch uses ordinary C to produce the same answer.
+
+### Try it yourself
+
+Start with 15. What should the output be on a system that selects the fallback?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Both values are 16. The second label is `Direct C fallback`. Matching numbers alone cannot tell you which branch was compiled.
+
+</details>
+
 ## Exercise and explanation
 
 Change the starting count to zero. Both lines should now report one.

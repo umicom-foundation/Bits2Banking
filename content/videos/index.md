@@ -21,6 +21,55 @@ Read a script for the explanation, examples and demonstration notes. The times a
 
 [Short scripts from computers to C](scripts/computer-foundations/index.md). Start with a handover note, then follow the computer, binary, Assembly and C lessons.
 
+## Learning C
+
+[Browse the 120 C video scripts](scripts/learning-c/outline/index.md). Follow the lessons in order or choose a question to practise, from finding the compiler to editing a report in the terminal.
+
+## Practical demonstrations by course
+
+Follow a course link for the examples and setup steps. Choose a number to open a recording script with its illustrations and practice screens.
+
+| Course | Topic | Scripts |
+| --- | --- | --- |
+| [C](scripts/learning-c/practical/index.md) | Track words in a report | [121](scripts/learning-c/practical/121/script.md) · [122](scripts/learning-c/practical/122/script.md) · [123](scripts/learning-c/practical/123/script.md) · [124](scripts/learning-c/practical/124/script.md) |
+| [D](scripts/learning-d/practical/index.md) | Track words in a report | [085](scripts/learning-d/practical/085/script.md) · [086](scripts/learning-d/practical/086/script.md) · [087](scripts/learning-d/practical/087/script.md) · [088](scripts/learning-d/practical/088/script.md) |
+| [C++](scripts/learning-cpp/practical/index.md) | Find words and phrases by position | [157](scripts/learning-cpp/practical/157/script.md) · [158](scripts/learning-cpp/practical/158/script.md) · [159](scripts/learning-cpp/practical/159/script.md) · [160](scripts/learning-cpp/practical/160/script.md) |
+| [Java](scripts/learning-java/practical/index.md) | Find words and phrases by position | [157](scripts/learning-java/practical/157/script.md) · [158](scripts/learning-java/practical/158/script.md) · [159](scripts/learning-java/practical/159/script.md) · [160](scripts/learning-java/practical/160/script.md) |
+| [Python](scripts/learning-python/practical/index.md) | Find words and phrases by position | [157](scripts/learning-python/practical/157/script.md) · [158](scripts/learning-python/practical/158/script.md) · [159](scripts/learning-python/practical/159/script.md) · [160](scripts/learning-python/practical/160/script.md) |
+| [Umicom C](scripts/learning-umicom-c/weeks/index.md) | Whole weeks and remaining days | [011](scripts/learning-umicom-c/weeks/011/script.md) · [012](scripts/learning-umicom-c/weeks/012/script.md) · [013](scripts/learning-umicom-c/weeks/013/script.md) · [014](scripts/learning-umicom-c/weeks/014/script.md) |
+| [Umicom Framework](scripts/umicom-framework/budgeted-buffer/index.md) | Manage a buffer within a byte limit | [001](scripts/umicom-framework/budgeted-buffer/001/script.md) · [002](scripts/umicom-framework/budgeted-buffer/002/script.md) · [003](scripts/umicom-framework/budgeted-buffer/003/script.md) · [004](scripts/umicom-framework/budgeted-buffer/004/script.md) |
+| [Spring Framework](scripts/learning-spring-framework/release-groups/index.md) | Test the release grouping service | [006](scripts/learning-spring-framework/release-groups/006/script.md) · [007](scripts/learning-spring-framework/release-groups/007/script.md) · [008](scripts/learning-spring-framework/release-groups/008/script.md) · [009](scripts/learning-spring-framework/release-groups/009/script.md) |
+| [Treasury Management Systems](scripts/treasury/reconciliation/index.md) | Reconcile a cash forecast and an export | [023](scripts/treasury/reconciliation/023/script.md) · [024](scripts/treasury/reconciliation/024/script.md) · [025](scripts/treasury/reconciliation/025/script.md) · [026](scripts/treasury/reconciliation/026/script.md) |
+
+## Worked programming examples
+
+Follow a program from the editor to its first line of output. Choose a language to find the setup guide, source files and illustrated recording scripts.
+
+- [D](scripts/learning-d/practical/index.md) · Start with 24 short lessons on syntax, input, decisions and loops. Continue with 60 examples in the order of the D course.
+- [C++](scripts/learning-cpp/practical/index.md) · Work through 12 examples, from printing a line to checking each row of a report. [Continue with lessons 13–28](scripts/learning-cpp/practical/013/lesson.md). [Compare reports in lessons 29–44](scripts/learning-cpp/practical/029/lesson.md). [Review a saved report in lessons 45–60](scripts/learning-cpp/practical/045/lesson.md). [Check brackets in lessons 61–76](scripts/learning-cpp/practical/061/lesson.md). [Build a calculator in lessons 77–92](scripts/learning-cpp/practical/077/lesson.md). [Read infix expressions in lessons 93–108](scripts/learning-cpp/practical/093/lesson.md). [Build expression trees in lessons 109–124](scripts/learning-cpp/practical/109/lesson.md). [Calculate tree values in lessons 125–140](scripts/learning-cpp/practical/125/lesson.md). [Search a report in lessons 141–156](scripts/learning-cpp/practical/141/lesson.md).
+- [Java](scripts/learning-java/practical/index.md) · Work through 12 examples, from printing a line to checking each row of a report. [Continue with lessons 13–28](scripts/learning-java/practical/013/lesson.md). [Compare reports in lessons 29–44](scripts/learning-java/practical/029/lesson.md). [Review a saved report in lessons 45–60](scripts/learning-java/practical/045/lesson.md). [Check brackets in lessons 61–76](scripts/learning-java/practical/061/lesson.md). [Build a calculator in lessons 77–92](scripts/learning-java/practical/077/lesson.md). [Read infix expressions in lessons 93–108](scripts/learning-java/practical/093/lesson.md). [Build expression trees in lessons 109–124](scripts/learning-java/practical/109/lesson.md). [Calculate tree values in lessons 125–140](scripts/learning-java/practical/125/lesson.md). [Search a report in lessons 141–156](scripts/learning-java/practical/141/lesson.md).
+- [Python](scripts/learning-python/practical/index.md) · Work through 12 examples, from printing a line to checking each row of a report. [Continue with lessons 13–28](scripts/learning-python/practical/013/lesson.md). [Compare reports in lessons 29–44](scripts/learning-python/practical/029/lesson.md). [Review a saved report in lessons 45–60](scripts/learning-python/practical/045/lesson.md). [Check brackets in lessons 61–76](scripts/learning-python/practical/061/lesson.md). [Build a calculator in lessons 77–92](scripts/learning-python/practical/077/lesson.md). [Read infix expressions in lessons 93–108](scripts/learning-python/practical/093/lesson.md). [Build expression trees in lessons 109–124](scripts/learning-python/practical/109/lesson.md). [Calculate tree values in lessons 125–140](scripts/learning-python/practical/125/lesson.md). [Search a report in lessons 141–156](scripts/learning-python/practical/141/lesson.md).
+
+[Compare twelve examples across the four languages](scripts/learning-d/practical/compare.md)
+
+[Compare the C++, Java and Python report exercises](scripts/learning-cpp/practical/compare-reports.md) and follow six input lines through each reader.
+
+[Compare two reports in C++, Java and Python](scripts/learning-cpp/practical/compare-snapshots.md). Check the results of lesson 44 and try five changes to the input.
+
+[Four rows, three changes](scripts/learning-cpp/practical/review-reports.md). Follow the same file through the C++, Java and Python programs in lesson 60.
+
+[Stacks and queues in C++, Java and Python](scripts/learning-cpp/practical/bracket-checker.md). Follow a pair of brackets through the checker and trace the first error.
+
+[Postfix calculations in C++, Java and Python](scripts/learning-cpp/practical/postfix-calculator.md). Work through an expression and compare how each language stores the operands.
+
+[How a calculator reads an expression](scripts/learning-cpp/practical/infix-expressions.md). Follow the operators and compare the programs in C++, Java and Python.
+
+[How to draw and read an expression tree](scripts/learning-cpp/practical/expression-trees.md). Compare the C++, Java and Python examples and trace the order in which the programs visit each node.
+
+[How to calculate with an expression tree](scripts/learning-cpp/practical/tree-evaluation.md). Follow the same calculation and compare error reports in C++, Java and Python.
+
+[Search a report by word](scripts/learning-cpp/practical/search-reports.md). Compare how C++, Java and Python find the same error messages in a file.
+
 ## First scripts
 
 - [What is a computer?](scripts/01-what-is-a-computer.md) — about 7 minutes. [Written lesson](../lessons/01-computers/01-inside-a-computer.md).

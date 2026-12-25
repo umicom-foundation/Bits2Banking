@@ -38,3 +38,5 @@ This boundary does not provide a payment protocol, credentials, persistent audit
 
 <!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
 [Course outline · Introduction to Treasury Management Systems](../../../courses/introduction-to-treasury-management-systems/index.html)
+
+[Continue at lesson 23 · Read the direction of a cash movement](../../../videos/scripts/treasury/reconciliation/023/lesson.md) · [Video script 23](../../../videos/scripts/treasury/reconciliation/023/script.md)

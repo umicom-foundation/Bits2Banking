@@ -1,3 +1,18 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/16-counts-offsets-and-progress.html
+
+PURPOSE:
+Locate the next unread byte.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 <!doctype html>
 <html lang="en-GB">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Keep counts, offsets and progress separate | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
@@ -8,6 +23,63 @@
 <h2>What you need</h2><p>Review <a href="09-arrays-and-valid-positions.html">arrays</a>, <a href="10-pointers-and-borrowing.html">borrowed memory</a> and <a href="07-check-results-and-errors.html">results and errors</a>. You need no finance or operating-system knowledge. An integer is a whole number; a byte is a unit of stored data; a buffer is memory reserved to hold bytes temporarily.</p>
 <h2>One type, several meanings</h2><p>The Kernel uses <code>UmicomSize</code> for byte counts and positions. Sharing a C type does not make the meanings interchangeable.</p><table><thead><tr><th>Name</th><th>Question it answers</th></tr></thead><tbody><tr><td><code>offset</code></td><td>How many file bytes precede the starting position?</td></tr><tr><td><code>bytes</code></td><td>How many bytes did the command request in total?</td></tr><tr><td><code>total</code></td><td>How many real bytes have arrived so far?</td></tr><tr><td><code>got</code></td><td>How many bytes arrived in this one operation?</td></tr></tbody></table>
 <figure><svg viewBox="0 0 700 110" role="img" aria-label="Request size is a limit. Progress counts only the bytes actually returned." style="width:100%;max-width:700px"><title>Request size is a limit. Progress counts only the bytes actually returned.</title><rect x="10" y="15" width="210" height="65" rx="8" fill="#203247"/><text x="115" y="53" text-anchor="middle" fill="white" font-size="17">requested: 600</text><path d="M220 47h18l-7 -6m7 6l-7 6" fill="none" stroke="#287b78" stroke-width="3"/><rect x="240" y="15" width="210" height="65" rx="8" fill="#203247"/><text x="345" y="53" text-anchor="middle" fill="white" font-size="17">received: 256</text><path d="M450 47h18l-7 -6m7 6l-7 6" fill="none" stroke="#287b78" stroke-width="3"/><rect x="470" y="15" width="210" height="65" rx="8" fill="#203247"/><text x="575" y="53" text-anchor="middle" fill="white" font-size="17">remaining: 344</text></svg><figcaption>Request size is a limit. Progress counts only the bytes actually returned.</figcaption></figure>
+
+<h2>Locate the next unread byte</h2>
+<p>Suppose you need six bytes beginning at offset 10. Your buffer can hold four bytes at a time. For this trace the reader allows another call after a short successful read.</p>
+
+<ol><li>Draw six boxes and label them 10 to 15. Draw a bracket over the first four boxes.</li><li>The first call supplies only two bytes. Shade boxes 10 and 11. The next read begins at 12.</li><li>Count the empty boxes. Four still fit in the buffer. A second call supplies all four.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Read trace · positions measured in bytes</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">start   requested   got   total so far
+   10           4     2              2
+   12           4     4              6</pre></figure>
+
+<p>The next position is the original offset plus the number already received. Adding the first request size would have put you at 14 and skipped two bytes.</p>
+<h3>Try it yourself</h3>
+<p>Repeat the trace with a buffer of three bytes. Assume each call fills the buffer. Which offset starts the second call? What if that call returns zero?</p>
+<details><summary>Check your answer</summary>
+<p>The first call covers 10, 11 and 12. The second starts at 13. If it supplies zero, the total stays at three. Check the reader’s end or error indication before deciding what to report. Repeating the same request forever would leave those three boxes empty.</p>
+</details>
+
+<h3>Run the two rows of the trace</h3>
+<p>Save this as <code>read_progress.c</code>. The array holds the two counts a reader could return. Supplying them directly lets you reproduce the same short read each time. There is no file to prepare.</p>
+<pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    const size_t offset = 10, bytes = 6, capacity = 4;
+    const size_t received[] = {2, 4};
+    size_t total = 0;
+    for (size_t i = 0; i &lt; sizeof received / sizeof received[0]; ++i) {
+        if (total == bytes)
+            break;
+        size_t left = bytes - total;
+        size_t request = left &lt; capacity ? left : capacity;
+        size_t got = received[i];
+        if (got == 0 || got &gt; request) {
+            puts("Stopped before the next position");
+            return 1;
+        }
+        printf("At %zu: asked %zu, got %zu\n", offset + total, request, got);
+        total += got;
+    }
+    printf("Received %zu of %zu\n", total, bytes);
+    return total == bytes ? 0 : 1;
+}</code></pre>
+<details><summary>Build and run read_progress.c</summary>
+<p>Save the file in <code>bits2banking-c</code>. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.</p>
+<p><strong>PowerShell with GCC</strong></p>
+<pre><code>gcc -std=c17 -Wall -Wextra read_progress.c -o read_progress.exe
+.\read_progress.exe</code></pre>
+<p><strong>Microsoft Developer Command Prompt</strong></p>
+<pre><code>cl /W4 read_progress.c
+read_progress.exe</code></pre>
+<p><strong>Ubuntu with GCC 14</strong></p>
+<pre><code>gcc-14 -std=c17 -Wall -Wextra read_progress.c -o read_progress
+./read_progress</code></pre>
+<p>On <strong>macOS</strong> use <code>clang</code> in place of <code>gcc-14</code>. On <strong>Raspberry Pi OS</strong> use <code>gcc</code>. Keep the rest of the command and the run line unchanged.</p>
+</details>
+<p>On the first run, look for <code>At 12: asked 4, got 4</code> and <code>Received 6 of 6</code>. Change <code>{2, 4}</code> to <code>{2, 0}</code>. The program now stops before adding the second count. Change it to <code>{2, 5}</code>. Five would exceed the request of four, so the same check stops the calculation.</p>
+
 <h2>Read the loop boundary</h2><p>The real <a href="https://github.com/umicom-foundation/umicom-kernel/blob/main/kernel/console_file_range.inc">console range implementation</a> contains this calculation:</p>
 <pre><code>while (total &lt; bytes) {
     const UmicomSize remaining = bytes - total;

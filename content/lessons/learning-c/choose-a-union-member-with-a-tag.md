@@ -126,6 +126,30 @@ Checks: 3
 Duration: 7.5 ms
 ```
 
+## Choose the correct member before printing
+
+A count of three checks and a duration of three milliseconds can look identical on paper. The tag tells the print function which meaning applies.
+
+1. In the duration example replace `7.5` with `3.0`. Keep the tag and the chosen member together.
+2. Follow `measurement_duration` into its case. Read the format after the percent sign.
+3. Compare the two lines after rebuilding.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · same magnitude, different units</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Checks: 3
+Duration: 3.0 ms</pre></figure>
+
+The count is stored in the unsigned member. The duration uses a double. The union provides overlapping storage. The surrounding structure keeps a separate tag for the choice.
+
+### Try it yourself
+
+To change the duration entry into a count of 7, which two initialisers should you change?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Use `.kind = measurement_count` and `.value = {.count = 7U}` together. Changing the tag alone would leave the printer interpreting the stored representation as the wrong member.
+
+</details>
+
 ## Exercise and explanation
 
 Change the first count to six. The count line changes and the duration

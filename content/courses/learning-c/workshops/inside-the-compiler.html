@@ -1,0 +1,115 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/inside-the-compiler.html
+
+PURPOSE:
+Practise C topics 3, 17–19 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Follow a calculation through GCC and Clang | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Follow a calculation through GCC and Clang</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 3, 17–19</p>
+
+<p>How does a line such as <code>return total - done;</code> become something the processor can run? Start with a small program and stop the compiler at several points. You can inspect the intermediate files without changing the source.</p>
+
+<h2>Separate the jobs</h2>
+
+<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Stage</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">What happens to this line</th></tr></thead><tbody><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Preprocessing</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">The preprocessor supplies the value of the macro in the call.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Parsing</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">The compiler recognises a return statement containing a subtraction with two operands.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Type checking</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Both operands have type int and the function returns an int.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Code generation</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">The compiler selects instructions for the target processor.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Assembly</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">The assembler produces an object file with machine instructions and information for the linker.</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Linking</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">The driver asks the linker to combine the object with startup code and the required library functions.</td></tr></tbody></table></div>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>A small part of the compiler’s syntax tree</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">return
+  └─ subtraction
+       ├─ total   int
+       └─ done    int</pre></figure>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>remaining.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+#define PLANNED 6
+
+int remaining(int total, int done)
+{
+    return total - done;
+}
+
+int main(void)
+{
+    printf("Remaining: %d\n", remaining(PLANNED, 4));
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/remaining.c" download>Save remaining.c</a></p>
+
+<h2>Choose one compiler for the whole exercise</h2>
+
+<p>In a new practice folder, use <code>gcc --version</code> or <code>clang --version</code> to find the compiler you have. These commands assume GCC or the Clang driver with a matching host toolchain. The Windows instructions use the MSYS2 UCRT64 environment. Use a separate folder if you try both compilers.</p>
+
+<h3>GCC</h3>
+
+<pre><code class="language-text">gcc -std=c17 -E remaining.c -o remaining.i
+gcc -O0 -S remaining.i -o remaining.s
+gcc -c remaining.s -o remaining.o
+gcc remaining.o -o remaining</code></pre>
+
+<h3>Clang</h3>
+
+<pre><code class="language-text">clang -std=c17 -E remaining.c -o remaining.i
+clang -O0 -S remaining.i -o remaining.s
+clang -c remaining.s -o remaining.o
+clang remaining.o -o remaining</code></pre>
+
+<p>Run the lines in order and stop if a stage reports an error. In PowerShell use <code>-o remaining.exe</code> on the last line, then run <code>.\remaining.exe</code>. In Bash use the commands as shown and run <code>./remaining</code>.</p>
+
+<h2>Follow the result</h2>
+
+<ol><li>Open <code>remaining.i</code> as text and find the call in <code>main</code>. Look for 6 where the source had <code>PLANNED</code>.</li><li>Open <code>remaining.s</code> and look for the function name. Look for a subtraction or equivalent instructions nearby. The spelling depends on your machine.</li><li>The object file <code>remaining.o</code> contains binary data. Give it to the linker. Run the final program, using the command for your system below.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Remaining: 2</pre></figure>
+
+<p>Loading the executable starts a new process. Startup code calls <code>main</code> and the program prints the result of subtracting four from six. The driver can run all the build stages in one command when you do not need the separate files.</p>
+
+<h2>Inspect just one function with Clang</h2>
+
+<p>If Clang is available, run this optional command in the source folder. It checks syntax and types and prints the tree for the selected name.</p>
+
+<pre><code class="language-text">clang -std=c17 -Xclang -ast-dump -Xclang -ast-dump-filter=remaining -fsyntax-only remaining.c</code></pre>
+
+<p>Find <code>ReturnStmt</code> and the <code>BinaryOperator</code> marked with a minus sign. Ignore internal addresses. Find the two parameter names beneath the subtraction and compare with the drawing.</p>
+
+<h3>If your result is different</h3>
+
+<p>If the first command cannot find <code>stdio.h</code>, check that the compiler has its platform headers installed. If linking reports a missing main, make sure the object was built from the whole file. Do not combine intermediate files from different toolchains.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Change the macro to 9, then link the existing object again. Why does it still print 2?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>Linking reads the existing object. Start again at preprocessing to carry the new value through all four stages. The fresh program prints 5.</p>
+
+</details>
+
+<p><strong>2.</strong> Generate a separate listing with <code>-O2</code> in place of <code>-O0</code>. Why might there be no call to remaining in main?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>The arguments are constants. The compiler can compute the answer while translating the source, so it can pass the result directly to printf. Look for the correct value when you run the program.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="format-a-report.html">Previous · Set the width and precision of a report</a> · <a href="outline.html">All 120 topics</a> · <a href="trace-a-macro.html">Next workshop · Follow a macro through the preprocessor</a></nav>
+
+</main></body></html>

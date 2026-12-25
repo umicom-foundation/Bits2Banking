@@ -104,6 +104,32 @@ add 9 and 16, then find the square root of 25. In a program, `hypot`
 also avoids intermediate range problems that can arise from
 squaring large values yourself. The final result still has to fit.
 
+## Check the distance independently
+
+The signs tell you which way you moved. The length of the diagonal tells you how far apart the endpoints are.
+
+1. Change `across` to `-3.0` and leave `down` at `4.0`.
+2. On paper, multiply each value by itself. Add the two products.
+3. Run the program. Compare the result from `hypot` with the square root of your sum.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Working · perpendicular distances</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">(-3) × (-3) =  9
+   4 × 4    = 16
+         sum  25
+    distance   5.00</pre></figure>
+
+The sign of the horizontal change reversed. The distance stayed the same. The separate `sqrt(25.0)` line uses a fixed number.
+
+### Try it yourself
+
+Use 6.0 and 8.0. Should both output lines now change?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Only the result of `hypot` changes to 10.00. The square root still uses 25.0. Replace that fixed argument with `across * across + down * down` to check these small values. Prefer `hypot` for the general calculation.
+
+</details>
+
 ## Exercise and explanation
 
 Change the two grid distances to 5.0 and 12.0. The diagonal becomes

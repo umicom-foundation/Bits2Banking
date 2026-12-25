@@ -98,6 +98,22 @@ After execution: passed
 fallback for a value outside those cases. When a file or service sends
 a numeric state, validate the number before using it as an application
 state. A name in this C source does not define a file format.</p>
+
+<h2>Separate a state from its description</h2>
+<p>The program stores a state and translates it to text only when it needs to print a message.</p>
+
+<ol><li>Leave the first assignment to <code>current</code> alone.</li><li>Change the later assignment from <code>run_passed</code> to <code>run_failed</code>. Build and run.</li><li>Find the matching <code>case</code> in <code>state_name</code> and read the returned text.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · a failed run</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Before execution: waiting
+After execution: failed</pre></figure>
+
+<p>The first message still says waiting. The second call reads the new state. Changing the words printed by a case would change the description without changing the state itself.</p>
+<h3>Try it yourself</h3>
+<p>Leave the assignment alone. Change the text returned for <code>run_failed</code> to <code>"check failed"</code>. Which line changes?</p>
+<details><summary>Check your answer</summary>
+<p>Only the second line changes. The selected case is still <code>run_failed</code>. The program has two different decisions, which state to store and how to describe it.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Change the assignment after the first line of output to <code>run_failed</code>.
 Waiting still appears first, and failed appears on the second line.

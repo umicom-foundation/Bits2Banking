@@ -103,6 +103,30 @@ fallback for a value outside those cases. When a file or service sends
 a numeric state, validate the number before using it as an application
 state. A name in this C source does not define a file format.
 
+## Separate a state from its description
+
+The program stores a state and translates it to text only when it needs to print a message.
+
+1. Leave the first assignment to `current` alone.
+2. Change the later assignment from `run_passed` to `run_failed`. Build and run.
+3. Find the matching `case` in `state_name` and read the returned text.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · a failed run</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Before execution: waiting
+After execution: failed</pre></figure>
+
+The first message still says waiting. The second call reads the new state. Changing the words printed by a case would change the description without changing the state itself.
+
+### Try it yourself
+
+Leave the assignment alone. Change the text returned for `run_failed` to `"check failed"`. Which line changes?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Only the second line changes. The selected case is still `run_failed`. The program has two different decisions, which state to store and how to describe it.
+
+</details>
+
 ## Exercise and explanation
 
 Change the assignment after the first line of output to `run_failed`.

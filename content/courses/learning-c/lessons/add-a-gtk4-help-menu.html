@@ -167,6 +167,24 @@ gcc -std=c23 -Wall -Wextra -Wpedantic report_help.c -o report_help.exe @libraryF
 <p>If the menu opens but the item does nothing, look for the action name.
 The menu refers to <code>win.about</code>, and the action it expects on the window
 is named <code>about</code>.</p>
+
+<h2>Open Help twice without closing the report</h2>
+<p>A menu label tells you what you can choose. The action name connects that choice to code. Follow both names before changing either.</p>
+
+<ol><li>Open <strong>Help</strong> and select <strong>About this report</strong>. Read the title of the new window.</li><li>Try interacting with the original report while the dialog is open. The dialog is modal, so close it first.</li><li>Click <strong>Close</strong>. Check the report count and open the dialog once again.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>GTK4 · window relationship</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Check report                        [Help]
+    └─ About this report
+          └─ About Check report
+                    [Close]</pre></figure>
+
+<p>The call to <code>gtk_window_set_transient_for</code> identifies the parent. Closing the dialog leaves the original report available.</p>
+<h3>Try it yourself</h3>
+<p>Change only the visible menu item to <code>"About"</code>. Why should it still open the same dialog?</p>
+<details><summary>Check your answer</summary>
+<p>The action remains <code>win.about</code>. The label changed, but the menu still requests the same action. If it stops working, compare the action name with the name registered on the window.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Change the sentence inside <code>show_about</code> and rebuild. The dialog shows the
 new sentence, while the count on the main window stays the same. The help

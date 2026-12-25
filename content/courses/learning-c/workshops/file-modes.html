@@ -1,0 +1,121 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/file-modes.html
+
+PURPOSE:
+Practise C topics 83–85, 87 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Which file mode keeps the earlier entries? | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Which file mode keeps the earlier entries?</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 83–85, 87</p>
+
+<p>You want to add a second result to a report. Open the file in the wrong mode and you can lose the first result before writing a single character. Practise with a fresh filename.</p>
+
+<h2>Choose the behaviour before you open the file</h2>
+
+<p>A <strong>stream</strong> is the connection the C library uses to transfer data. A <strong>file</strong> can still exist after the stream closes. The mode string in <code>fopen</code> tells the library what you intend to do.</p>
+
+<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Mode</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">If the file exists</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">If missing</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Permitted operations</th></tr></thead><tbody><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>r</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Keep contents</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Fail</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Read</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>w</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Truncate to zero</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Create</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Write</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>a</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Keep contents</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Create</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Append writes at end</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>r+</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Keep contents</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Fail</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Read and write</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>w+</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Truncate to zero</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Create</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Read and write</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>a+</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Keep contents</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Create</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Read and append at end</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>wx</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Fail</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Create</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Write a new file only, C11 onwards</td></tr></tbody></table></div>
+
+<p>Add <code>b</code> for a binary stream, for example <code>rb</code>, <code>wb</code> or <code>r+b</code>. Text streams can translate line endings. Binary mode keeps the bytes as data. With an update stream, use a successful positioning call between writing and reading or vice versa. This example closes and reopens to make each step visible.</p>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>modes.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+static int write_line(const char *mode, const char *line)
+{
+    FILE *out = fopen("mode-demo.txt", mode);
+    if (out == NULL) {
+        perror("mode-demo.txt");
+        return 0;
+    }
+    int wrote = fputs(line, out) != EOF;
+    int closed = fclose(out) == 0;
+    return wrote &amp;&amp; closed;
+}
+
+int main(void)
+{
+    if (!write_line("wx", "Read: pass\n"))
+        return EXIT_FAILURE;
+    if (!write_line("a", "Write: pass\n"))
+        return EXIT_FAILURE;
+
+    FILE *in = fopen("mode-demo.txt", "r");
+    if (in == NULL)
+        return EXIT_FAILURE;
+    char line[64];
+    while (fgets(line, sizeof line, in) != NULL)
+        fputs(line, stdout);
+    int failed = ferror(in);
+    if (fclose(in) != 0 || failed)
+        return EXIT_FAILURE;
+    return EXIT_SUCCESS;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/modes.c" download>Save modes.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>modes.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra modes.c -o modes.exe
+.\modes.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra modes.c -o modes
+./modes</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>Use an empty practice folder. The first call asks for a new <code>mode-demo.txt</code> and refuses an existing file.</li><li>The second call reopens that file in append mode and writes one more line.</li><li>Inspect the file with <code>Get-Content .\mode-demo.txt</code> in PowerShell or <code>cat mode-demo.txt</code> in Bash. Compare its contents with the terminal.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Read: pass
+Write: pass</pre></figure>
+
+<p>Each <code>fputs</code> writes a supplied newline. Reading with <code>fgets</code> keeps it when it fits. Printing with <code>fputs</code> preserves the spacing.</p>
+
+<h3>If your result is different</h3>
+
+<p>A second run in the same folder is meant to stop at the first open. Keep that file. Use a fresh practice folder for another run. If the very first run fails, check write permission and support for exclusive create mode.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> What would <code>w</code> do in the second call? Predict the result on paper.</p>
+
+<details><summary>Check your answer</summary>
+
+<p>It would discard the first line as soon as the second open succeeded. Only Write: pass would remain.</p>
+
+</details>
+
+<p><strong>2.</strong> Which mode would let you read and update a report while refusing a missing file?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>Use <code>r+</code> for a text file or <code>r+b</code> for binary data. Check each positioning operation before changing direction.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="choose-a-callback.html">Previous · Choose how to print each result</a> · <a href="outline.html">All 120 topics</a> · <a href="stream-functions.html">Next workshop · Choose a file function and check its result</a></nav>
+
+</main></body></html>

@@ -1,6 +1,74 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/15-headers-objects-and-linking.md
+
+PURPOSE:
+Build a two-file program before opening the project.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 # Connect declarations, source files and the linker
 
 A program can be correct in one file and still fail to build when another file calls it. Follow one real Kernel function from its public declaration to its implementation and final executable.
+
+## Build a two-file program before opening the project
+
+Create a fresh subfolder called `check-link` and open it in your editor and terminal. Save each of the following blocks under its own name.
+
+**left.h**
+
+```c
+int left(int total, int completed);
+```
+
+**left.c**
+
+```c
+#include "left.h"
+
+int left(int total, int completed)
+{
+    return total - completed;
+}
+```
+
+**show.c**
+
+```c
+#include <stdio.h>
+#include "left.h"
+
+int main(void)
+{
+    printf("Remaining: %d\n", left(5, 2));
+    return 0;
+}
+```
+
+1. Compile in PowerShell with `gcc -std=c17 -Wall -Wextra -c left.c show.c`. On Ubuntu substitute `gcc-14`. Look for `left.o` and `show.o`.
+2. Link with `gcc show.o left.o -o show.exe` on Windows or `gcc-14 show.o left.o -o show` on Ubuntu.
+3. Run `.\show.exe` or `./show`. Follow the argument values from `show.c` into `left.c`.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · linked program</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Remaining: 3</pre></figure>
+
+The header tells both source files what the function accepts and returns. Only one source file supplies its body.
+
+### Try it yourself
+
+Leave `left.o` out of the link command and give the output a different name. At which stage does the build stop?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The linker still needs the definition of `left`. The diagnostic can mention an unresolved symbol or an undefined reference. Put `left.o` back. You don’t need another declaration.
+
+</details>
 
 ## 1. Give each build stage a job
 

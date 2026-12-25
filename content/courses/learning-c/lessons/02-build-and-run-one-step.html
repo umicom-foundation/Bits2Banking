@@ -16,6 +16,7 @@ MIT
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Build and run your first C program — Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
 <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
 </head><body><a href="#main">Skip to lesson</a><header><strong>Bits2Banking · Learning C</strong><p><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom" width="220"></p></header><main id="main"><p>First programs · Lesson 2 of 7</p><h1>Build and run your first C program</h1><aside aria-label="Course position"><p>First programs · Lesson 2 of 7.</p><p>Before this lesson: <a href="01-read-your-first-program.html">Your first C program</a>.</p></aside>
+<!-- The previous version sent readers to a second folder. Preserve it for review while the active walkthrough continues with the file saved in Lesson 1.
 <p>In the previous lesson you read <code>hello.c</code>. Now you will turn that text into a program you can run. We will use one file and one command to build it. Project generators and large application builds come later.</p><p><a href="../../../lessons/learning-c/02-build-and-run-one-step.md">Continue with the CMake and Ninja project route</a> when you are ready to work with a project build.</p>
 <h2>1. Understand the three things involved</h2><p>An <strong>editor</strong> changes source text. A <strong>compiler</strong> translates C instructions into machine instructions. An <strong>executable</strong> is a file your operating system can start as a program. On Windows its name often ends in <code>.exe</code>. The GCC command used here also arranges the final <strong>link</strong> step, which connects your program to the library operations it uses.</p><pre>hello.c (source text) → compiler and linker → hello.exe (program)
                                                   ↓ run
@@ -23,7 +24,80 @@ MIT
 <h2>2. Prepare a practice folder</h2><p>The following example uses Windows PowerShell and an already installed C23-capable GCC compiler. A <strong>terminal</strong> is a place to type commands; PowerShell reads them. A command is an instruction to a tool, not a line to paste into a C source file. If you do not yet have the tools, use the <a href="../practical-guide.html">practical setup guide</a> first, or continue by reading the expected results.</p><ol><li>Create a folder for your exercises, for example <code>C:\umicom-learning\first-c</code>, using File Explorer.</li><li>Copy <code>hello.c</code> from the Bits2Banking laboratory into that folder. Keep the original example unchanged. <a href="../../../labs/learning-c/build-one-c-file/hello.c">Open the original hello.c</a> and save a copy as <code>hello.c</code> if you are reading online.</li><li>Open PowerShell. Type the following command, changing the folder if you chose a different one:</li></ol><pre><code>Set-Location "C:\umicom-learning\first-c"</code></pre><p><code>Set-Location</code> chooses the folder in which commands will work. Double quotation marks keep the path together if it contains spaces.</p>
 <h2>3. Build the program</h2><pre><code>gcc -std=c23 -Wall -Wextra hello.c -o hello.exe</code></pre><table><tr><th>Part</th><th>Meaning</th></tr><tr><td><code>gcc</code></td><td>Start the compiler tool.</td></tr><tr><td><code>-std=c23</code></td><td>Ask it to use the C23 language rules.</td></tr><tr><td><code>-Wall -Wextra</code></td><td>Request useful warnings about suspicious code.</td></tr><tr><td><code>hello.c</code></td><td>Read this source file.</td></tr><tr><td><code>-o hello.exe</code></td><td>Name the output program <code>hello.exe</code>.</td></tr></table><p>A successful build may print nothing and return to the prompt, the line where you can enter another command. Confirm that <code>hello.exe</code> exists. If there is an error, read it and fix the source before going on. Running an old executable after a failed build does not show your latest edit.</p>
 <h2>4. Run it</h2><pre><code>.\hello.exe</code></pre><p><code>.\</code> means “in the current folder”. The output should be:</p><pre>Hello from Bits2Banking.</pre><p>Building prepares the executable. Running starts it. These are separate actions. In Studio, the editor shows the same source file, while its build and run commands manage these actions for a configured project.</p>
-<h2>5. Change, build and compare</h2><ol><li>Change the message in <code>hello.c</code> to <code>I am learning C.</code></li><li>Save the file in your editor.</li><li>Repeat the build command.</li><li>When it succeeds, repeat the run command.</li></ol><p>You should now see the new message. Saving alone cannot change an executable that was already built.</p><h2>If a step fails</h2><p><strong>“gcc is not recognised”</strong> means PowerShell cannot find the compiler; return to the setup guide. <strong>“hello.c: No such file”</strong> means the current folder or filename is wrong. A message containing a line number points into the source; check punctuation on that line and the line above it. Do not delete your source folder to fix a compiler error.</p><h2>Check your understanding</h2><p>You changed the message but ran the old executable without rebuilding. Which message appears?</p><h3>Answer</h3><p>The old one. Rebuild successfully after saving before expecting the executable to contain your change.</p><nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="../glossary.html">Glossary</a> · <a href="../practical-guide.html">Practical guide</a> · <a href="../../learning-paths.html">Learning map</a></p><p><a rel="prev" href="01-read-your-first-program.html">Previous: Your first C program</a> · <a rel="next" href="03-values-and-calculations.html">Next: Variables and simple calculations</a></p></nav>
+<h2>5. Change, build and compare</h2><ol><li>Change the message in <code>hello.c</code> to <code>I am learning C.</code></li><li>Save the file in your editor.</li><li>Repeat the build command.</li><li>When it succeeds, repeat the run command.</li></ol><p>You should now see the new message. Saving alone cannot change an executable that was already built.</p><h2>If a step fails</h2><p><strong>“gcc is not recognised”</strong> means PowerShell cannot find the compiler; return to the setup guide. <strong>“hello.c: No such file”</strong> means the current folder or filename is wrong. A message containing a line number points into the source; check punctuation on that line and the line above it. Do not delete your source folder to fix a compiler error.</p><h2>Check your understanding</h2><p>You changed the message but ran the old executable without rebuilding. Which message appears?</p><h3>Answer</h3><p>The old one. Rebuild successfully after saving before expecting the executable to contain your change.</p>
+-->
+
+<p>Look at the name above the code in your editor. It should say <code>hello.c</code>. You’re going to create a second file, run it and then find out what happens if you change the first file without rebuilding.</p>
+<h2>1. Find the source you saved</h2>
+<p>Use the practice folder from <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>. If it’s empty, <a href="01-read-your-first-program.html">create and save hello.c</a> first. Your file should still contain the original message. Expand the listing if you need to check it.</p>
+<details><summary>Compare your file with hello.c</summary>
+<pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    puts("Hello from Bits2Banking.");
+    return 0;
+}</code></pre>
+</details>
+<p>Use just the instructions for the compiler you chose. If you have Microsoft’s compiler or use a Linux or macOS terminal, open the matching section, complete it and continue at <strong>Step 4</strong>.</p>
+<details><summary>Microsoft compiler on Windows</summary>
+<p>Use the <strong>Developer Command Prompt for VS</strong>. You can leave Visual Studio Code open beside it. Enter these commands, one at a time.</p>
+<pre><code>cd /d "%USERPROFILE%\bits2banking-c"
+dir hello.c
+cl /W4 hello.c</code></pre>
+<p>Check that <code>dir</code> lists the correct file. The <code>.c</code> ending tells Microsoft’s compiler to read C. The option <code>/W4</code> asks for extra warnings. You may see the compiler banner, a line naming <code>hello.c</code> and messages from the linker. If you see an error, fix it before running anything.</p>
+<pre><code>hello.exe
+echo %ERRORLEVEL%</code></pre>
+<p>The first command should display the greeting. The second should display <code>0</code>. A file called <code>hello.obj</code> may also appear in the folder. The compiler made it on the way to producing <code>hello.exe</code>.</p>
+</details>
+<details><summary>Ubuntu, macOS and Raspberry Pi OS</summary>
+<p>In the terminal, find the file you saved.</p>
+<pre><code>cd "$HOME/bits2banking-c"
+ls -l hello.c</code></pre>
+<p>If the last line lists <code>hello.c</code>, choose <strong>one</strong> build command from the list below. Stop if the command reports an error.</p>
+<ul><li><strong>Ubuntu 24.04</strong> with GCC 14 · <code>gcc-14 -std=c17 -Wall -Wextra hello.c -o hello</code></li><li><strong>macOS</strong> with Clang · <code>clang -std=c17 -Wall -Wextra hello.c -o hello</code></li><li><strong>Raspberry Pi OS</strong> with GCC · <code>gcc -std=c17 -Wall -Wextra hello.c -o hello</code></li></ul>
+<p>Run the program, then ask the shell for its exit status. Enter the second command immediately after the first.</p>
+<pre><code>./hello
+echo $?</code></pre>
+<p>The first line of output should say <code>Hello from Bits2Banking.</code> and the next should say <code>0</code>. The <code>./</code> tells the shell to use the file here in this folder. For the edit below, repeat the same build command and run <code>./hello</code> again.</p>
+</details>
+<h2>2. Build with GCC in PowerShell</h2>
+<p>In the same PowerShell window you used during setup, type these two commands.</p>
+<pre><code>Set-Location "$HOME\bits2banking-c"
+Get-ChildItem -Name hello*</code></pre>
+<p>Look for <code>hello.c</code>. If you see <code>hello.c.txt</code>, Windows has added a second ending. In File Explorer show <strong>File name extensions</strong> under <strong>View</strong>, check that there isn’t another <code>hello.c</code> and rename the text file to <code>hello.c</code>. Check the list again.</p>
+<p>Now ask GCC to build the program.</p>
+<pre><code>gcc -std=c17 -Wall -Wextra hello.c -o hello.exe</code></pre>
+<p>Read the command from left to right.</p>
+<ul><li><code>gcc</code> starts the compiler tool.</li><li><code>-std=c17</code> selects the C17 language rules. This example works in C17. Later examples call out features that need C23.</li><li><code>-Wall -Wextra</code> asks for warnings that can help you catch mistakes.</li><li><code>hello.c</code> is the file to read.</li><li><code>-o hello.exe</code> names the file to create. The letter after the hyphen is a lowercase <strong>o</strong> for output.</li></ul>
+<p>If PowerShell gives you a fresh prompt without printing a message, that’s normal. Type <code>$LASTEXITCODE</code> immediately after GCC finishes. A zero means the command succeeded. If you see an error, stop here and use the help below. An earlier build may still be in the folder.</p>
+<pre><code>Get-ChildItem -Name hello*</code></pre>
+<p>You should now see both <code>hello.c</code> and <code>hello.exe</code>. You asked GCC to make the second file. You haven’t asked Windows to run it yet.</p>
+<h2>3. Run the program in PowerShell</h2>
+<p>Type a dot, a backslash and the name of the executable. Press <strong>Enter</strong>.</p>
+<pre><code>.\hello.exe</code></pre>
+<pre><code>Hello from Bits2Banking.</code></pre>
+<p>The dot and backslash tell PowerShell to look in this folder. Enter <code>$LASTEXITCODE</code> again. This time <code>0</code> is the value returned by <code>main</code>. The program printed the greeting. PowerShell showed the number only because you asked for it.</p>
+<p><img src="../../../assets/diagrams/first-c-build.svg" alt="PowerShell mock-up showing the new executable, the greeting and the separate exit status." style="max-width:100%;height:auto"></p>
+<h2>4. See what saving changes</h2>
+<ol><li>In your editor, change just the words inside the double quotes to <code>I am learning C.</code> Keep the full stop inside the quotes.</li><li>Save the file. Leave the build command alone for a moment.</li><li>Run the existing executable once more. You’ll still see <code>Hello from Bits2Banking.</code> You saved the source file, but you ran the previously built program.</li><li>Build again with the command for your compiler. When the build succeeds, run the program again.</li></ol>
+<pre><code>I am learning C.</code></pre>
+<p>This time the executable includes the change. If you still see the first message, check the folder shown by your editor against the folder in your terminal.</p>
+<h2>5. Practise reading a compiler message</h2>
+<p>In your practice copy, leave out just the semicolon at the end of the <code>puts</code> line. Save and build again. Don’t run the executable this time.</p>
+<pre><code>    puts("I am learning C.")
+    return 0;</code></pre>
+<p>GCC may report <code>expected ‘;’ before ‘return’</code>. Another compiler may word it differently. Why does the message mention <code>return</code>? The compiler reached the next instruction while it was still expecting the previous one to end.</p>
+<p>Put the semicolon back after the closing round bracket. Save, build and run. You should see <code>I am learning C.</code> again.</p>
+<h2>If a step fails</h2>
+<ul><li><strong>PowerShell cannot find GCC.</strong> <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md#2-check-for-gcc-before-installing-anything">Check the installation and search path</a>. Opening a new PowerShell window can explain why it worked earlier.</li><li><strong>The compiler cannot find hello.c.</strong> List the folder again. Check the exact spelling, including the extension. Linux distinguishes <code>Hello.c</code> from <code>hello.c</code>.</li><li><strong>The compiler reports a missing quote.</strong> Look for two straight double quotes on the <code>puts</code> line. Word processors can substitute curved quotation marks.</li></ul>
+<h2>Check your understanding</h2>
+<p>If the message needs changing, which file do you open?</p>
+<h3>Answer</h3>
+<p>Edit <code>hello.c</code>. Save it, build it and run the new executable. In the next lesson you’ll use the same steps to display the result of a calculation.</p>
+<p><a href="../../../lessons/learning-c/02-build-and-run-one-step.md#prepare-build-and-run-without-mixing-the-steps">Optional project build with CMake and Ninja</a></p>
+
+<nav aria-label="Lesson navigation"><p><a href="../index.html">Course contents</a> · <a href="../glossary.html">Glossary</a> · <a href="../practical-guide.html">Practical guide</a> · <a href="../../learning-paths.html">Learning map</a></p><p><a rel="prev" href="01-read-your-first-program.html">Previous: Your first C program</a> · <a rel="next" href="03-values-and-calculations.html">Next: Variables and simple calculations</a></p></nav>
 <!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
 <nav aria-label="Reading order for Learning C: For beginners"><p><a href="../../c-from-the-beginning/index.html">Course outline · Learning C: For beginners</a></p></nav>
 </main><footer>Sammy Hegab · Umicom Foundation · MIT</footer></body></html>

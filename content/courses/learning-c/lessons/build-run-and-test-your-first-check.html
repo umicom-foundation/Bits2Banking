@@ -36,6 +36,16 @@ MIT
 <p>You now have <code>first_check.c</code> in your practice folder. Before you start, check that <code>recorded</code> is still <code>4</code> and save the file. In this lesson you will compile it directly, build it as a small project, and use a test to check the result.</p>
 <h2>1. Open a terminal in the same folder</h2>
 <p>Follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a> if you have not installed the compiler. Use PowerShell with the UCRT64 tools on your path, or Bash with GCC 14. Open the terminal in <code>first-c-check</code>. <code>Get-ChildItem -Name</code> in PowerShell or <code>ls</code> in Bash should show <code>first_check.c</code>.</p>
+
+<h3>What if PowerShell can’t find GCC?</h3>
+<p>Before you compile, try <code>gcc --version</code>. If the command fails, compare your terminal with the <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md#2-check-for-gcc-before-installing-anything">screenshot of the missing command</a>. You can have PowerShell installed and still need to tell it where to find the compiler.</p>
+<pre><code>Test-Path 'C:\msys64\ucrt64\bin\gcc.exe'</code></pre>
+<p>If you see <code>False</code>, check where you installed MSYS2. If you haven’t installed the compiler yet, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md#3-install-the-missing-tools">Install the missing tools</a>. If you see <code>True</code>, use these commands in the <strong>same</strong> PowerShell window.</p>
+<pre><code>$env:Path = 'C:\msys64\ucrt64\bin;' + $env:Path
+Get-Command gcc -CommandType Application
+gcc --version</code></pre>
+<p>Compare the result with the <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md#4-let-powershell-find-gcc">screenshot after PowerShell finds GCC</a>. Read the <strong>Source</strong> column to see which file PowerShell found. The version column in that screenshot shows <code>0.0.0.0</code>. The compiler reports its own version on the first line after <code>gcc --version</code>. Your number may differ. This path change lasts for the current session.</p>
+
 <h2>2. Compile and run once</h2>
 <p>A <strong>compiler</strong> turns the source into code your computer can run. These commands also ask GCC to link the program into a single executable file. If GCC reports an error, fix it before running the second line. An old executable can still be present after a failed build.</p>
 <p>PowerShell:</p>
@@ -49,6 +59,29 @@ MIT
 <pre><code class="language-text">PASS: all release checks recorded.
 </code></pre>
 <p>If GCC says it cannot find the source file, list the files again. Confirm that you saved <code>first_check.c</code> and that the terminal is in its folder.</p>
+
+<h2>Does a successful build mean the check passed?</h2>
+<p>You’ve just seen a successful run. Now use the same source to produce an unsuccessful check. Keep the C syntax correct so you can tell the two outcomes apart.</p>
+
+<ol><li>Change <code>recorded</code> from 4 to 3. Save the file. Repeat the compiler command in Step 2. Wait for it to finish.</li><li>If the build succeeds, run the program. Immediately type <code>$LASTEXITCODE</code> in PowerShell or <code>echo $?</code> in Bash.</li><li>Read the message and the status together. Change 3 back to 4, save, build and run again. Read the status again.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>PowerShell · two runs after rebuilding</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">PS&gt; .\first-check.exe
+FAIL: release check count differs.
+PS&gt; $LASTEXITCODE
+1
+
+PS&gt; .\first-check.exe
+PASS: all release checks recorded.
+PS&gt; $LASTEXITCODE
+0</pre></figure>
+
+<p>GCC accepted both programs. The first run found a mismatch. On these systems the example shows failure as 1 and success as 0. The C source uses <code>EXIT_FAILURE</code> and <code>EXIT_SUCCESS</code> so it doesn’t need to assume a particular failure number.</p>
+<h3>Which file did you run?</h3>
+<p>After Step 4 you’ll have two executables. If you rebuild only with CMake, which one should you start?</p>
+<details><summary>Check your answer</summary>
+<p>Start <code>.\build\first-check.exe</code> in PowerShell or <code>./build/first-check</code> in Bash. The program beside the source file is still the one from the direct compiler command. If the outputs disagree, check both paths before changing the code.</p>
+</details>
+
 <h2>3. Describe the project to CMake</h2>
 <p>Once the direct run succeeds, add a second file in <code>first-c-check</code> named <code>CMakeLists.txt</code>. CMake uses it to prepare the build. Ninja follows the build instructions. CTest runs the test you register. Check that <code>cmake --version</code>, <code>ninja --version</code>, and <code>ctest --version</code> work in the same terminal. Use CMake 3.24 or newer.</p>
 <pre><code># Umicom Bits2Banking

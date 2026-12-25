@@ -228,6 +228,32 @@ message_size.shared   Passed
 
 If `message_size_export.h` is missing, start with the configure command. CMake puts that header inside `build`, and the two targets tell the compiler where to look. If the shared test cannot find its library, rerun CTest from this build directory with the executable and library in their original locations.
 
+## Make both library tests catch the same mistake
+
+The public rule accepts a nonempty payload up to and including the limit. A 16-byte message is the important case here.
+
+1. Run the original tests first. Locate the row labelled `exactly at limit`.
+2. In a practice copy of `message_size.c`, change `bytes <= limit` to `bytes < limit`. Rebuild both targets.
+3. Repeat the CTest command with failure output enabled. Compare the first differing case from each program.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Test comparison · changed rule</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Bytes    Expected    Static    Shared
+   15    accept      accept    accept
+   16    accept      reject    reject
+   17    reject      reject    reject</pre></figure>
+
+The same failure in both programs points you towards the shared rule. It does not prove that the two libraries were loaded correctly in every environment.
+
+### Try it yourself
+
+Restore the comparison and rebuild. What should the zero-byte case do?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+It still fails the size rule because `bytes > 0U` is false. Both tests should accept that rejection as the correct result.
+
+</details>
+
 ## Check your understanding
 
 In your practice copy, change the expected answer for `one byte over limit` to `true`. Rebuild and run just the shared case. You should see the name of the boundary that failed. Change the answer back to `false`, rebuild and run both cases again.

@@ -1,0 +1,108 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/evaluate-a-polynomial.html
+
+PURPOSE:
+Practise C topics 72 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Evaluate a polynomial without a special library | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Evaluate a polynomial without a special library</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 72</p>
+
+<p>Some older C examples call <code>poly(x, n, c)</code> to evaluate a polynomial. ISO C has no standard function with that name. You can work out the same answer with a loop, one multiplication and one addition per step.</p>
+
+<h2>Start with the equation</h2>
+
+<p>Use <code>P(x) = 2x² + 3x + 4</code>. At <code>x = 5</code>, the separate terms are 50, 15 and 4. Keep their sum, 69, beside you as an independent check.</p>
+
+<p>Arrange the coefficients in ascending order of power. Index zero holds the constant. The degree is 2 and there are three coefficients.</p>
+
+<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Index</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Value</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Term</th></tr></thead><tbody><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">0</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">4</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Constant</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">1</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">3</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>3x</code></td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">2</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">2</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>2x²</code></td></tr></tbody></table></div>
+
+<p>Horner’s method rewrites the formula as <code>(2x + 3)x + 4</code>. Begin at the last coefficient and work towards index zero.</p>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>polynomial.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+
+static double evaluate(double x, size_t degree, const double c[])
+{
+    double value = c[degree];
+    while (degree &gt; 0) {
+        --degree;
+        value = value * x + c[degree];
+    }
+    return value;
+}
+
+int main(void)
+{
+    const double c[] = {4.0, 3.0, 2.0};
+    const size_t count = sizeof c / sizeof c[0];
+    printf("P(5) = %.0f\n", evaluate(5.0, count - 1, c));
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/polynomial.c" download>Save polynomial.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>polynomial.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra polynomial.c -o polynomial.exe
+.\polynomial.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra polynomial.c -o polynomial
+./polynomial</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>Start with <code>c[2]</code>. The running value is 2.</li><li>Move to index 1. Multiply 2 by 5 and add 3 to get 13.</li><li>Move to index 0. Multiply 13 by 5 and add 4. Compare with the separate terms.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">P(5) = 69</pre></figure>
+
+<p>This function expects a nonempty array with at least <code>degree + 1</code> accessible elements. We calculate the degree where the array size is known. The loop checks for zero before subtracting from an unsigned value.</p>
+
+<h3>If your result is different</h3>
+
+<p>If you get 117, check whether you entered <code>{2, 3, 4}</code>. That order represents <code>4x² + 3x + 2</code> here. Always check the coefficient order when reading older code.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Change the argument and printed label to <code>P(0)</code>. Which coefficient survives?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>Each multiplication by zero clears the previous value. The last addition leaves the constant 4.</p>
+
+</details>
+
+<p><strong>2.</strong> Try a single coefficient <code>{8.0}</code>. How often does the loop execute?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>The degree is zero. The first value is 8 and there are no loop iterations.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="search-labels.html">Previous · Find a substring in an array of labels</a> · <a href="outline.html">All 120 topics</a> · <a href="scope-and-lifetime.html">Next workshop · Which file owns the counter?</a></nav>
+
+</main></body></html>

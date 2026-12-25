@@ -44,6 +44,36 @@ cmake --build build --verbose
 
 Repeat the command without editing anything. An up-to-date build should have no compilation work. If it recompiles, inspect the displayed command and dependency timestamps before deleting the build directory.
 
+## Check that the edited file reached the compiler
+
+Have you changed a value in the editor, rebuilt the program and seen the old answer? Check the file on disk first. Use a practice copy of the lab.
+
+Look just to the right of `average.c` in this screenshot from the editor lesson. The dot shows an unsaved change. Look for the same mark beside `main.c` in this exercise.
+
+![Visual Studio Code screenshot with a white dot to the right of the average.c tab name](../../assets/screenshots/c-average-empty-editor.png)
+
+1. Open `main.c` and find `#define LESSON_FACTOR 6`. If another value is already in use, record it first.
+2. Replace the default 6 with 5 and save with **Ctrl+S**. In the terminal, use `Select-String LESSON_FACTOR .\main.c` in PowerShell or `grep LESSON_FACTOR main.c` in Bash.
+3. Check that the definition on disk now says 5. Run `cmake --build build --verbose` and look for the line that compiles `main.c`.
+4. Run the application from `build` as in the linking lesson. Restore the original factor, save and rebuild before continuing.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Rebuild notes · with the default configuration</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">saved factor     file to compile     expected answer
+      5               main.c             Value: 35
+      6               main.c             Value: 42</pre></figure>
+
+The compiler reads the saved file. An unsaved edit can look exactly right in the editor while the build system sees no changed input. If the definition on disk is right but the output still differs, check the source folder and the options in the verbose command.
+
+### Try it yourself
+
+Should the test executable’s own `6 * 7` expression change when you change the factor in `main.c`? Check its source before answering.
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+No. The test has a separate string called `good` in `test_runner.c`. It still checks for 42. Passing that test alone cannot tell you which factor the application used.
+
+</details>
+
 ## Make controlled observations
 
 1. Edit LESSON_FACTOR in main.c and save. Rebuild. main.c should need compilation and the executable should need relinking.

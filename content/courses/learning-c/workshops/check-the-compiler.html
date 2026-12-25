@@ -1,0 +1,127 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/check-the-compiler.html
+
+PURPOSE:
+Practise C topics 1–5 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Which C standard is my compiler using? | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Which C standard is my compiler using?</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 1–5</p>
+
+<p>Two computers can have the same compiler installed and still accept different versions of C. The compiler has a version number. The set of language rules you ask it to use has a separate name, such as C17.</p>
+
+<h2>Check your terminal first</h2>
+
+<p>On Windows, open PowerShell and type <code>gcc --version</code>. The first command in this screenshot reports the version of PowerShell. The red message below it means the shell could not find GCC.</p>
+
+<p><img src="../../../assets/screenshots/windows-gcc-not-found.png" alt="PowerShell displays its version, then reports that gcc is not recognised." style="max-width:100%;height:auto"></p>
+
+<p>If that happens, check for the usual MSYS2 installation.</p>
+
+<pre><code class="language-powershell">Test-Path 'C:\msys64\ucrt64\bin\gcc.exe'</code></pre>
+
+<p>If the answer is <code>True</code>, run the next three commands in the same window. If it is <code>False</code>, check the folder you installed MSYS2 in or use the setup lesson linked below.</p>
+
+<pre><code class="language-powershell">$env:Path = 'C:\msys64\ucrt64\bin;' + $env:Path
+Get-Command gcc -CommandType Application
+gcc --version</code></pre>
+
+<p><img src="../../../assets/screenshots/windows-gcc-found.png" alt="PowerShell locates gcc.exe in the UCRT64 bin folder and GCC prints its version." style="max-width:100%;height:auto"></p>
+
+<p>Read the Source column first. The compiler reports its version on the line below <code>gcc --version</code>. The path change lasts for this PowerShell session. In Bash use <code>cc --version</code> to identify your C compiler.</p>
+
+<h2>Choose a language version</h2>
+
+<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Edition</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">One change you can recognise</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">GCC option</th></tr></thead><tbody><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">ANSI C89 and ISO C90</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Standard library headers and function prototypes</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>-std=c90</code></td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">C99</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Declarations in a for loop and // comments</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>-std=c99</code></td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">C11</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Static assertions and generic selection</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>-std=c11</code></td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">C17</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Corrections to the C11 standard</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>-std=c17</code></td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">C23</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">New spellings such as <code>nullptr</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>-std=c23</code> on a recent compiler</td></tr></tbody></table></div>
+
+<p>A compiler translates a source file. An interpreter reads instructions and carries them out while a program runs. One system can use both techniques. In this exercise you compile first and then ask the operating system to start the result.</p>
+
+<h2>What happens after you save a change?</h2>
+
+<p>Suppose the calculation on your screen is 6 + 3. It prints 9. You change the 3 to a 4 in the source file and save it. Will starting the old executable give you 10?</p>
+
+<figure style="margin:1.3em 0;border-radius:9px;background:#11263b;color:white;padding:1em"><figcaption style="color:#fff;text-align:left;font-weight:600">Two ways to run a calculation · mock-up</figcaption><div style="border-left:4px solid #63c9ff;padding:.45em 1em;margin:.8em 0;color:#eef9ff"><strong>Compile first</strong><br>Source file → compiler and linker → executable<br>Start that executable → result</div><div style="border-left:4px solid #7cdeb9;padding:.45em 1em;margin:.8em 0;color:#eef9ff"><strong>Use an interpreter</strong><br>Start the interpreter → supply instructions → result</div></figure>
+
+<p>The old executable still gives you 9. Saving changes the text. You need to rebuild the executable to include the new calculation. An interpreter that reads the saved source afresh on each run sees the change when you give it the file again.</p>
+
+<p>These are ways to run a program. An interpreter may translate the text to simpler instructions before carrying them out. Later in the course, the C build lab shows a compiled application passing a second program to the Umicom C interpreter.</p>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>standard.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+
+int main(void)
+{
+#ifdef __STDC_VERSION__
+    printf("C version code: %ld\n", (long)__STDC_VERSION__);
+#else
+    puts("No version code supplied");
+#endif
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/standard.c" download>Save standard.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>standard.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra standard.c -o standard.exe
+.\standard.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra standard.c -o standard
+./standard</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>Build in C17 mode. Look for the number after the label.</li><li>Replace only <code>-std=c17</code> with <code>-std=c11</code>. Build again, then run the newly built program.</li><li>Compare the two numbers. The compiler provides the name <code>__STDC_VERSION__</code> before it translates the program.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">C version code: 201710
+C version code: 201112</pre></figure>
+
+<p>Read the first four digits as a year and the last two as a month. C17 is also called C18 because it was published in 2018. The code for that edition is 201710.</p>
+
+<h3>If your result is different</h3>
+
+<p>If the compiler rejects the option, check which compiler the terminal found. If the build succeeds but the number does not change, check the path of the program you ran.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Build with <code>-std=c99</code>. What code should you expect?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>A conforming C99 mode reports 199901. The executable name stays the same.</p>
+
+</details>
+
+<p><strong>2.</strong> Why does this program include an alternative message?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>The original C90 standard did not define this macro. The conditional keeps a missing name out of the expression compiled in that mode.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="outline.html">All 120 topics</a> · <a href="read-a-statement.html">Next workshop · Read a C program one statement at a time</a></nav>
+
+</main></body></html>

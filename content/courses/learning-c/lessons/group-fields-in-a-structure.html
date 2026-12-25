@@ -107,6 +107,22 @@ this function reads through the pointer without changing the record.</p>
 <pre><code class="language-text">Editor smoke checks: 3 pending
 Import checks: 0 pending
 </code></pre>
+
+<h2>Follow the second report through the function</h2>
+<p>There are two records in the array. Watch the same instructions produce a different answer when the pointer refers to the second record.</p>
+
+<ol><li>Find the row beginning with <code>"Import checks"</code>. Read its two counts in declaration order.</li><li>Compare 4 complete with 4 planned. The greater-than test is false.</li><li>Change the final value in this row to <code>5U</code>. Rebuild and compare the lines.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · invalid second record</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Editor smoke checks: 3 pending
+Import checks: invalid counts</pre></figure>
+
+<p>The function returns early for the second record. That keeps a larger unsigned value from being subtracted from a smaller one. The first record stays valid.</p>
+<h3>Try it yourself</h3>
+<p>Set the final value to <code>3U</code>. Which field does <code>report-&gt;complete</code> now read on the second call?</p>
+<details><summary>Check your answer</summary>
+<p>It reads the second record’s value of 3. Four planned minus three complete gives <code>Import checks: 1 pending</code>. The arrow selects a field through a pointer.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Change the completed count in the second record from four to five.
 It now prints <code>Import checks: invalid counts</code>. The first record still

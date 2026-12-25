@@ -130,6 +130,25 @@ Checks: 3
 </code></pre>
 <p>Open <code>check-row.txt</code> to see the single line <code>ready 3</code>. The program
 prints the two fields on separate lines so you can check them easily.</p>
+
+<h2>Separate reading a field from accepting it</h2>
+<p>A field is one part of a record. Reading two fields successfully still leaves a question. Is the second field a number from beginning to end?</p>
+
+<ol><li>In a practice copy, find the <code>fprintf</code> format <code>"%s %u\n"</code>. Change it to <code>"%s %ums\n"</code>. The extra letters are literal text.</li><li>Rebuild. Run with an unused filename. Open that file alongside the source.</li><li>Follow the second field into <code>strtoul</code>. Look at the character where conversion stopped.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Text editor · field boundaries</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">ready 3ms
+^^^^^ ^^^
+status count text
+       ^
+       conversion stops at m</pre></figure>
+
+<p>Both words fit in the buffers. The reader still rejects <code>3ms</code> because the conversion leaves letters behind. Width limits protect the destination space. They do not check the complete record format.</p>
+<h3>Try it yourself</h3>
+<p>Restore the format and put two spaces between the fields. Should a new file still be accepted?</p>
+<details><summary>Check your answer</summary>
+<p>Yes. Whitespace in the scan format can consume the extra space. For this exercise the writer produces one short controlled record. Reading two fields alone would not rule out a third field.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Change the count from <code>3U</code> to <code>5U</code> in <code>fprintf</code>. Rebuild and run with
 a different output filename. The old file keeps three checks. The new

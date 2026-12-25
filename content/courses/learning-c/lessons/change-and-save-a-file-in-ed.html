@@ -58,6 +58,29 @@ Database: failed
 </code></pre>
 <p><img src="../../../assets/illustrations/learning-c/ed-change-report.png" style="max-width:100%;height:auto" alt="Terminal mock-up showing the four report lines in the buffer ready to save"></p>
 <p>If the wrong line disappears, enter <code>u</code> immediately to undo the last edit, then run <code>1,$n</code> to find the correct address. If you see a <code>?</code> after a command, type <code>h</code> for the editor&#39;s explanation.</p>
+
+<h2>Check the edit before you write</h2>
+<p>Does line 4 still say “pending”? You can check the whole report while the changes are still in memory. Keep the editor open for this step.</p>
+
+<ol><li>At <code>ed&gt;</code> enter <code>1,$n</code>. Read the heading and compare the next three lines with the view below.</li><li>Enter <code>4p</code>. Check that you changed the database result and kept the window result.</li><li>Type <code>$=</code> to ask for the number of the final line. You should get 4. If it says 5, list all the lines again and locate the extra entry before editing anything else.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>GNU ed · final check in the buffer</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">ed&gt; 1,$n
+1    Umicom check report
+2    Run: local
+3    Window: passed
+4    Database: failed
+ed&gt; 4p
+Database: failed
+ed&gt; $=
+4</pre></figure>
+
+<p>The entries you see here are the working copy in memory. The file on disk will keep its earlier contents until the write succeeds.</p>
+<h3>Try it yourself</h3>
+<p>How can you check only the last two results in one command? What should you do if you can see a line containing <code>1,$n</code> in the text itself?</p>
+<details><summary>Check your answer</summary>
+<p>With these four lines, <code>3,$n</code> shows the two results. A command appearing as text usually means you were still entering text. Finish text entry with a period on its own line, inspect the numbered buffer and correct the affected line before saving.</p>
+</details>
+
 <h2>4. Write the edited notes to the file</h2>
 <pre><code class="language-text">w
 q

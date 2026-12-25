@@ -19,6 +19,57 @@ MIT
 <h1>Open, read and close a file</h1>
 <h2>What you will make</h2>
 <p>You will run a small command that reads a file and prints a checksum. A file is stored data identified by a path. A stream is the C library object through which a program reads that data. A checksum is calculated from the file's bytes; it helps compare two copies.</p>
+
+<h2>Open the source file you just saved</h2>
+<p>Before you install the SDK, try reading a single byte. You already have a suitable file on your computer as soon as you save this program.</p>
+<p>Create <code>first_byte.c</code> in your practice folder. You only need a desktop C compiler for this exercise.</p>
+<pre><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main(void)
+{
+    FILE *in = fopen("first_byte.c", "rb");
+    if (in == NULL) {
+        perror("first_byte.c");
+        return EXIT_FAILURE;
+    }
+    int byte = fgetc(in);
+    int failed = ferror(in);
+    if (fclose(in) != 0 || failed) {
+        fputs("Read or close failed\n", stderr);
+        return EXIT_FAILURE;
+    }
+    if (byte == EOF)
+        puts("Empty file");
+    else
+        printf("First byte: %c\n", byte);
+    return EXIT_SUCCESS;
+}</code></pre>
+<details><summary>Build and run first_byte.c</summary>
+<p>Save the file in <code>bits2banking-c</code>. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.</p>
+<p><strong>PowerShell with GCC</strong></p>
+<pre><code>gcc -std=c17 -Wall -Wextra first_byte.c -o first_byte.exe
+.\first_byte.exe</code></pre>
+<p><strong>Microsoft Developer Command Prompt</strong></p>
+<pre><code>cl /W4 first_byte.c
+first_byte.exe</code></pre>
+<p><strong>Ubuntu with GCC 14</strong></p>
+<pre><code>gcc-14 -std=c17 -Wall -Wextra first_byte.c -o first_byte
+./first_byte</code></pre>
+<p>On <strong>macOS</strong> use <code>clang</code> in place of <code>gcc-14</code>. On <strong>Raspberry Pi OS</strong> use <code>gcc</code>. Keep the rest of the command and the run line unchanged.</p>
+</details>
+
+<ol><li>Save the listing as plain UTF-8 without a byte order mark. Put <code>#include</code> at the very start of line 1.</li><li>Build and run the program in the folder containing <code>first_byte.c</code>. It opens its own source as data.</li><li>Find the call to <code>fgetc</code>. Keep its result in an <code>int</code> until you have compared it with <code>EOF</code>. Then follow the path to <code>fclose</code>.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · source starts with #include</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">First byte: #</pre></figure>
+
+<p>The program and its source are separate files. The relative path in <code>fopen</code> is resolved from the folder where the program runs. An extra blank line or an encoding mark at the start changes the first byte.</p>
+<h3>Try it yourself</h3>
+<p>Change only the filename inside <code>fopen</code> to one that does not exist. Rebuild and run. Which two library calls does the program skip?</p>
+<details><summary>Check your answer</summary>
+<p>The open fails. You should see the filename and a system message. The program returns before <code>fgetc</code> and <code>fclose</code> because it has no open stream. Restore the filename before trying the larger lab.</p>
+</details>
+
 <h2>Prepare the tools</h2>
 <p>Use a text editor, a C23 compiler, CMake, Ninja and an installed Umicom Framework base SDK. The <a href="https://github.com/umicom-foundation/Bits2Banking/blob/main/labs/native/framework-checksum/README.md">checksum lab guide</a> gives separate PowerShell and Bash commands. Start in the Bits2Banking checkout, configure its checksum lab, build it, and stop if either step reports an error. Nothing in this lesson requires the Studio IDE.</p>
 <h2>Read one lifetime</h2>

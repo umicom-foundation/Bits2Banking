@@ -145,6 +145,33 @@ title bar differently. If the compiler cannot find `gtk/gtk.h`, check the
 GTK version command in the same shell. If the program cannot open a display,
 run it from a terminal inside a desktop session.
 
+## Which instruction changes the title?
+
+Look at the window illustration again. The words across the top belong to the window. The message inside it belongs to a label.
+
+1. Find `gtk_window_set_title`. Change only the quoted title to `"Pending checks"`.
+2. Save, build and start the new executable. Compare the heading with the original illustration.
+3. Close the window. Change the number in `gtk_label_new` to 2, build and run again.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>GTK4 · after the two edits</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">┌─ Pending checks ───────────────── × ┐
+│                                     │
+│   Pending checks: 2                 │
+│                                     │
+└─────────────────────────────────────┘</pre></figure>
+
+The first edit changed the title. The second changed the label. Your desktop decides how the window border and title bar look.
+
+### Try it yourself
+
+Widen the window. Then compare `0.0F` and `1.0F` in the alignment call. What moves?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The label text moves from the left to the right within the space given to the label. The title stays in the title bar. This is easiest to see when the window is much wider than the text.
+
+</details>
+
 ## Exercise and explanation
 
 Change only the label text to `Pending checks: 5`. Save, rebuild, and open the

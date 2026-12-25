@@ -110,6 +110,32 @@ calls can exhaust the call stack. For a large flat list, an ordinary
 loop is easier to bound. If real inputs can be large, check that the
 total fits the result type before adding it.
 
+## Read the calls on the way back
+
+The call with three entries cannot return its answer until the call with two entries finishes. Follow the return values from the smallest call upwards.
+
+1. Write the indexes 0, 1 and 2 above the values 4, 2 and 3.
+2. Begin with count zero. The function returns before it tries to read any element.
+3. For each larger count add the element at `count - 1` to the previous answer.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Call stack · return values</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">count 0    no element          0
+count 1    checks[0] + 0   =   4
+count 2    checks[1] + 4   =   6
+count 3    checks[2] + 6   =   9</pre></figure>
+
+The last element contributes to the final answer. The array stays in place. Each call receives a smaller count.
+
+### Try it yourself
+
+Pass `group_count - 1U` instead of `group_count` for this three-element array. Which number disappears?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The function now handles only the first two entries. The 3 at index 2 disappears from the calculation and the result is 6. For a very long table a loop avoids one pending call per element.
+
+</details>
+
 ## Exercise and explanation
 
 Change the call in `printf` to `sum_checks(checks, 2U)`. Only the first

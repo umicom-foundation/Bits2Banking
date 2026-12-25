@@ -1,3 +1,18 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/16-counts-offsets-and-progress.md
+
+PURPOSE:
+Locate the next unread byte.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 # Keep counts, offsets and progress separate
 
 A small file-reading loop shows why three integers with similar types can mean different things. Read the code with a table of values before trying to change it.
@@ -20,6 +35,93 @@ The Kernel uses `UmicomSize` for byte counts and positions. Sharing a C type doe
  <svg viewbox="0 0 700 110" role="img" aria-label="Request size is a limit. Progress counts only the bytes actually returned." style="width:100%;max-width:700px"><title>Request size is a limit. Progress counts only the bytes actually returned.</title><rect x="10" y="15" width="210" height="65" rx="8" fill="#203247"></rect><text x="115" y="53" text-anchor="middle" fill="white" font-size="17">requested: 600</text><path d="M220 47h18l-7 -6m7 6l-7 6" fill="none" stroke="#287b78" stroke-width="3"></path><rect x="240" y="15" width="210" height="65" rx="8" fill="#203247"></rect><text x="345" y="53" text-anchor="middle" fill="white" font-size="17">received: 256</text><path d="M450 47h18l-7 -6m7 6l-7 6" fill="none" stroke="#287b78" stroke-width="3"></path><rect x="470" y="15" width="210" height="65" rx="8" fill="#203247"></rect><text x="575" y="53" text-anchor="middle" fill="white" font-size="17">remaining: 344</text></svg>
 
 Request size is a limit. Progress counts only the bytes actually returned.
+
+## Locate the next unread byte
+
+Suppose you need six bytes beginning at offset 10. Your buffer can hold four bytes at a time. For this trace the reader allows another call after a short successful read.
+
+1. Draw six boxes and label them 10 to 15. Draw a bracket over the first four boxes.
+2. The first call supplies only two bytes. Shade boxes 10 and 11. The next read begins at 12.
+3. Count the empty boxes. Four still fit in the buffer. A second call supplies all four.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Read trace · positions measured in bytes</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">start   requested   got   total so far
+   10           4     2              2
+   12           4     4              6</pre></figure>
+
+The next position is the original offset plus the number already received. Adding the first request size would have put you at 14 and skipped two bytes.
+
+### Try it yourself
+
+Repeat the trace with a buffer of three bytes. Assume each call fills the buffer. Which offset starts the second call? What if that call returns zero?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The first call covers 10, 11 and 12. The second starts at 13. If it supplies zero, the total stays at three. Check the reader’s end or error indication before deciding what to report. Repeating the same request forever would leave those three boxes empty.
+
+</details>
+
+### Run the two rows of the trace
+
+Save this as `read_progress.c`. The array holds the two counts a reader could return. Supplying them directly lets you reproduce the same short read each time. There is no file to prepare.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    const size_t offset = 10, bytes = 6, capacity = 4;
+    const size_t received[] = {2, 4};
+    size_t total = 0;
+    for (size_t i = 0; i < sizeof received / sizeof received[0]; ++i) {
+        if (total == bytes)
+            break;
+        size_t left = bytes - total;
+        size_t request = left < capacity ? left : capacity;
+        size_t got = received[i];
+        if (got == 0 || got > request) {
+            puts("Stopped before the next position");
+            return 1;
+        }
+        printf("At %zu: asked %zu, got %zu\n", offset + total, request, got);
+        total += got;
+    }
+    printf("Received %zu of %zu\n", total, bytes);
+    return total == bytes ? 0 : 1;
+}
+```
+
+<details markdown="1">
+<summary>Build and run read_progress.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra read_progress.c -o read_progress.exe
+.\read_progress.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 read_progress.c
+read_progress.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra read_progress.c -o read_progress
+./read_progress
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+On the first run, look for `At 12: asked 4, got 4` and `Received 6 of 6`. Change `{2, 4}` to `{2, 0}`. The program now stops before adding the second count. Change it to `{2, 5}`. Five would exceed the request of four, so the same check stops the calculation.
 
 ## Read the loop boundary
 

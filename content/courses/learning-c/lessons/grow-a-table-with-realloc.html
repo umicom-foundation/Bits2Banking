@@ -115,6 +115,24 @@ After writing: [ 12 ][ 18 ][ 15 ]
 <p>This lesson grows a nonempty table. If your program wants to discard
 a table, release it explicitly with <code>free</code>. Do not use a zero size as
 a way to test whether <code>realloc</code> works.</p>
+
+<h2>Give the new position a value</h2>
+<p>Growing a table provides space. It cannot tell you the next measurement. Follow what happens to each position before printing the table.</p>
+
+<ol><li>Find the two values stored before <code>realloc</code>.</li><li>Follow the success path to the assignment that makes <code>times</code> refer to the resized block. Use that pointer from now on.</li><li>Change the assignment for position 2 from <code>15U</code> to <code>21U</code>. Save, rebuild and run.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Memory view · successful growth</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Index                   0      1      2
+Before growth          12     18      —
+Just after growth      12     18    unset
+After assignment       12     18     21</pre></figure>
+
+<p>Read the last row only after the new element has been assigned. The program should print <code>After growth: 12 18 21 ms</code>.</p>
+<h3>Try it yourself</h3>
+<p>Why does the program first store the result in <code>grown</code>?</p>
+<details><summary>Check your answer</summary>
+<p>For this nonzero request a null result means the old allocation is still available. Writing that null pointer straight into <code>times</code> would lose the reference needed to free the old block.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Change <code>needed</code> to 4, assign <code>times[3] = 21U;</code> and add that element to
 the output. The first two numbers stay the same, and the four values

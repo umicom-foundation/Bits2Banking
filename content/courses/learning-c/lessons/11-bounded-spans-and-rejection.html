@@ -1,7 +1,76 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/11-bounded-spans-and-rejection.html
+
+PURPOSE:
+Find the last value the function may read.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 <!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connect borrowed memory to bounded system input | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
 <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
-</head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="../../index.html">Umicom · Bits2Banking</a><nav class="site-nav" aria-label="Learning navigation"><a href="../../index.html">All courses</a><a href="../../learning-computer-architecture/index.html">Start at the beginning</a><a href="../../learning-paths.html">Learning map</a></nav></div></header><main id="main" class="simple-page"><article><h1>Connect borrowed memory to bounded system input</h1><aside aria-label="Course position"><p>Further study: systems programming · Lesson 1 of 7.</p><p>Optional source studies after the introductory modules. These are not required to finish your first C programs.</p></aside><p class="lead">Trace rejection before access and understand why a length check cannot prove memory ownership.</p><section><h2>Combine a location with a length</h2><p>A span is a description of consecutive elements using a starting location and a count. The borrowed-count function uses a span of int elements. Kernel input readers often use byte spans instead. Always identify the unit: three integers and three bytes can describe different amounts of storage.</p><p>BtbSumCounts accepts no more than sixteen elements and permits each value from zero through one thousand. These are explicit educational limits. They are not inferred from the pointer. The function returns minus one for a rejected count or element, and zero for an empty input.</p></section><section><h2>Reject an excessive length before touching memory</h2><p>The first check asks whether count exceeds sixteen. If it does, the function returns immediately. This allows a test to pass a valid pointer to one element with an excessive logical count and confirm rejection without accessing additional elements.</p><p>The next check rejects a missing pointer when count is nonzero. Only after those checks does the loop read values[index]. The ordering is part of the safety argument. If the function read an element before checking an empty or invalid span, a later rejection would not undo the invalid access.</p></section><section><h2>Keep the arithmetic representable</h2><p>Every accepted element is checked before addition. At most sixteen values of at most one thousand can produce a total of at most sixteen thousand. That fits the minimum positive range guaranteed for int. The fixed bound therefore makes every accepted addition representable in this exercise.</p><p>A larger general-purpose summation function would need a different overflow policy, often checking before each addition. Simply changing sixteen to a very large count would invalidate the current argument. When a limit changes, revisit the explanation, implementation and tests together.</p></section><section><h2>Understand what remains the caller's responsibility</h2><p>A count of three passes the logical length rule, but the function still needs three actual live elements. Passing one real element with count three violates the contract. The function cannot safely probe beyond the allocation to discover its boundary.</p><p>Operating-system and Framework APIs often have the same distinction between logical validation and ownership. A parser can check a supplied byte count while relying on its caller to provide that many accessible bytes. The source-reader must establish those caller conditions before invoking the parser.</p></section><section><h2>Read the rejection tests</h2><p>test_borrowed_counts.c checks an empty input, a missing nonempty input, a valid prefix, the maximum accepted total, invalid values and excessive lengths. It also calls the function again after rejected inputs to check that it has not retained state that changes the next answer.</p><p>The tests use valid objects and avoid inventing invalid pointer values. For the count-above-sixteen case, the expected early rejection means the single real element need not be read. This is a test of ordering, not permission to violate the contract for an accepted length.</p></section><section><h2>Return to the OS and Kernel examples</h2><p>You can now read the bounded-input lesson with three separate questions: how much memory is available, what representation is accepted and who owns the storage during the call? A string adds an ending-marker convention; a span supplies an explicit length. Neither guarantees that text is valid in a chosen encoding.</p><p>Use the linked learning map to return to the existing borrowed-memory chapter and the Kernel byte-span lab. Read their contracts before compiling. The hosted sum example does not establish firmware validity or Kernel boot behaviour. It gives you a small, explainable model for the checks you will encounter there.</p></section><section><h2>Complete example</h2><p>Laboratory file: <code>labs/native/first-c-programs/borrowed_counts.c</code>.</p><pre><code>/*-----------------------------------------------------------------------------
+</head><body><a class="skip" href="#main">Skip to content</a><header class="site"><div class="topbar"><a class="logo" href="../../index.html">Umicom · Bits2Banking</a><nav class="site-nav" aria-label="Learning navigation"><a href="../../index.html">All courses</a><a href="../../learning-computer-architecture/index.html">Start at the beginning</a><a href="../../learning-paths.html">Learning map</a></nav></div></header><main id="main" class="simple-page"><article><h1>Connect borrowed memory to bounded system input</h1><aside aria-label="Course position"><p>Further study: systems programming · Lesson 1 of 7.</p><p>Optional source studies after the introductory modules. These are not required to finish your first C programs.</p></aside><p class="lead">Trace rejection before access and understand why a length check cannot prove memory ownership.</p><section><h2>Combine a location with a length</h2><p>A span is a description of consecutive elements using a starting location and a count. The borrowed-count function uses a span of int elements. Kernel input readers often use byte spans instead. Always identify the unit: three integers and three bytes can describe different amounts of storage.</p><p>BtbSumCounts accepts no more than sixteen elements and permits each value from zero through one thousand. These are explicit educational limits. They are not inferred from the pointer. The function returns minus one for a rejected count or element, and zero for an empty input.</p></section>
+
+<h2>Find the last value the function may read</h2>
+<p>If the caller supplies three integers but asks for two, which values should the loop add? Keep the array fixed while you change the count.</p>
+<p>Create <code>sum_range.c</code> in your practice folder. This small version uses the same limits as the lab.</p>
+<pre><code>#include &lt;stdio.h&gt;
+
+static int sum(const int *values, size_t count)
+{
+    if (count &gt; 16 || (count != 0 &amp;&amp; values == NULL))
+        return -1;
+
+    int total = 0;
+    for (size_t i = 0; i &lt; count; ++i) {
+        if (values[i] &lt; 0 || values[i] &gt; 1000)
+            return -1;
+        total += values[i];
+    }
+    return total;
+}
+
+int main(void)
+{
+    int data[] = {2, 1, 1001};
+    printf("First two = %d\n", sum(data, 2));
+    printf("All three = %d\n", sum(data, 3));
+    return 0;
+}</code></pre>
+<details><summary>Build and run sum_range.c</summary>
+<p>Save the file in <code>bits2banking-c</code>. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.</p>
+<p><strong>PowerShell with GCC</strong></p>
+<pre><code>gcc -std=c17 -Wall -Wextra sum_range.c -o sum_range.exe
+.\sum_range.exe</code></pre>
+<p><strong>Microsoft Developer Command Prompt</strong></p>
+<pre><code>cl /W4 sum_range.c
+sum_range.exe</code></pre>
+<p><strong>Ubuntu with GCC 14</strong></p>
+<pre><code>gcc-14 -std=c17 -Wall -Wextra sum_range.c -o sum_range
+./sum_range</code></pre>
+<p>On <strong>macOS</strong> use <code>clang</code> in place of <code>gcc-14</code>. On <strong>Raspberry Pi OS</strong> use <code>gcc</code>. Keep the rest of the command and the run line unchanged.</p>
+</details>
+
+<ol><li>Point to the three elements in <code>data</code>. Their positions are 0, 1 and 2.</li><li>Follow the first call with a count of 2. Cross out each index after the loop reads it.</li><li>Follow the second call. When <code>i</code> reaches 2, the value 1001 breaks the rule. The function returns immediately.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · two calls on the same array</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">First two = 3
+All three = -1</pre></figure>
+
+<p>The first call only inspects 2 and 1. The second call rejects the third value. Here a negative answer signals an error because a sum of accepted values cannot be negative.</p>
+<h3>Try it yourself</h3>
+<p>Replace 1001 with 1000. What will both lines say? How would you pass an empty range?</p>
+<details><summary>Check your answer</summary>
+<p>The first sum stays 3. The second becomes 1003. <code>sum(NULL, 0)</code> returns 0 because no element is needed. Never pass 4 as the count for this array. The limit of 16 cannot tell the function that the caller only has three elements.</p>
+</details>
+
+<section><h2>Reject an excessive length before touching memory</h2><p>The first check asks whether count exceeds sixteen. If it does, the function returns immediately. This allows a test to pass a valid pointer to one element with an excessive logical count and confirm rejection without accessing additional elements.</p><p>The next check rejects a missing pointer when count is nonzero. Only after those checks does the loop read values[index]. The ordering is part of the safety argument. If the function read an element before checking an empty or invalid span, a later rejection would not undo the invalid access.</p></section><section><h2>Keep the arithmetic representable</h2><p>Every accepted element is checked before addition. At most sixteen values of at most one thousand can produce a total of at most sixteen thousand. That fits the minimum positive range guaranteed for int. The fixed bound therefore makes every accepted addition representable in this exercise.</p><p>A larger general-purpose summation function would need a different overflow policy, often checking before each addition. Simply changing sixteen to a very large count would invalidate the current argument. When a limit changes, revisit the explanation, implementation and tests together.</p></section><section><h2>Understand what remains the caller's responsibility</h2><p>A count of three passes the logical length rule, but the function still needs three actual live elements. Passing one real element with count three violates the contract. The function cannot safely probe beyond the allocation to discover its boundary.</p><p>Operating-system and Framework APIs often have the same distinction between logical validation and ownership. A parser can check a supplied byte count while relying on its caller to provide that many accessible bytes. The source-reader must establish those caller conditions before invoking the parser.</p></section><section><h2>Read the rejection tests</h2><p>test_borrowed_counts.c checks an empty input, a missing nonempty input, a valid prefix, the maximum accepted total, invalid values and excessive lengths. It also calls the function again after rejected inputs to check that it has not retained state that changes the next answer.</p><p>The tests use valid objects and avoid inventing invalid pointer values. For the count-above-sixteen case, the expected early rejection means the single real element need not be read. This is a test of ordering, not permission to violate the contract for an accepted length.</p></section><section><h2>Return to the OS and Kernel examples</h2><p>You can now read the bounded-input lesson with three separate questions: how much memory is available, what representation is accepted and who owns the storage during the call? A string adds an ending-marker convention; a span supplies an explicit length. Neither guarantees that text is valid in a chosen encoding.</p><p>Use the linked learning map to return to the existing borrowed-memory chapter and the Kernel byte-span lab. Read their contracts before compiling. The hosted sum example does not establish firmware validity or Kernel boot behaviour. It gives you a small, explainable model for the checks you will encounter there.</p></section><section><h2>Complete example</h2><p>Laboratory file: <code>labs/native/first-c-programs/borrowed_counts.c</code>.</p><pre><code>/*-----------------------------------------------------------------------------
  * Bits2Banking
  * File: labs/native/first-c-programs/borrowed_counts.c
  *

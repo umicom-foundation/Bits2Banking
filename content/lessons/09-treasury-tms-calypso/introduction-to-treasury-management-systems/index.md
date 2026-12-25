@@ -51,3 +51,8 @@ A payment instruction, an approval and a completed transfer describe different e
 - [Reconcile counts, gross totals and status](20-reconcile-counts-gross-totals-and-status.md)
 - [Call the Framework treasury contract from C and C++](21-call-framework-from-c-and-cpp.md)
 - [Use one native treasury service from Java and Kotlin](22-use-one-native-service-from-java-and-kotlin.md)
+
+## Reconciliation practice
+
+[Reconcile a cash forecast and an export](../../../videos/scripts/treasury/reconciliation/index.md) · [Start at lesson 23](../../../videos/scripts/treasury/reconciliation/023/lesson.md)
+

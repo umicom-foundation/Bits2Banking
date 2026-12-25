@@ -116,6 +116,33 @@ If you get a missing-file error, check that the previous stage made the
 file named in this command. Keep the four output files in the same practice
 folder while you are following the exercise.
 
+## Which file still contains the original multiplier?
+
+The source file contains the name `REPORT_MULTIPLIER`. The preprocessor has already replaced it by the time the compiler reads `stage_sample.i`.
+
+1. Keep the successful build from Step 3. Change just `2U` in the definition to `3U` and save `stage_sample.c`.
+2. Open the existing `stage_sample.i` as text. Search for `subtotal *`. Compare the line with your edit.
+3. Repeat the command with `-E`. Reload the file in the editor, then repeat the remaining commands in Steps 2 and 3 in order.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Editor · two versions of stage_sample.i</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Before repeating -E
+    return subtotal * 2U;
+
+After repeating -E
+    return subtotal * 3U;</pre></figure>
+
+The old intermediate file held an earlier translation. Only the preprocessing command reads the edited source in this sequence. The next command reads the result of that step.
+
+### Predict the new line on screen
+
+You still have eight complete checks and four pending. What should the rebuilt program say? Restore the original definition when you finish.
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The subtotal is 12. With three configurations you should see `Planned checks: 36`. If it still says 24, check that you rebuilt the object and linked it into the executable you ran.
+
+</details>
+
 ## 4. Compare an optimised build
 
 ```text

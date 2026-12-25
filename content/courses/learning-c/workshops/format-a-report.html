@@ -1,0 +1,100 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/format-a-report.html
+
+PURPOSE:
+Practise C topics 14, 22, 24–25 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Set the width and precision of a report | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Set the width and precision of a report</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 14, 22, 24–25</p>
+
+<p>In a text report the headings line up until one of the values takes more space than you allowed. Use vertical bars as guides so you can count the places reserved for each field.</p>
+
+<h2>Read one format</h2>
+
+<p>In <code>%8.2f</code> the 8 is a minimum width, including the decimal point and any sign. The 2 asks for two digits after the point. A minus sign before the width moves the value to the left of its field.</p>
+
+<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Value</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Print with printf</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Read with scanf</th></tr></thead><tbody><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>int</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%d</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%d</code> into <code>int *</code></td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>unsigned int</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%u</code> or <code>%x</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%u</code> or <code>%x</code> into <code>unsigned int *</code></td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>long</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%ld</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%ld</code> into <code>long *</code></td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>size_t</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%zu</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%zu</code> into <code>size_t *</code></td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>float</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%f</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%f</code> into <code>float *</code></td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>double</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%f</code>, <code>%e</code> or <code>%g</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%lf</code> into <code>double *</code></td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>long double</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%Lf</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%Lf</code> into <code>long double *</code></td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">One character</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%c</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%c</code> into <code>char *</code>, including whitespace</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">One word in <code>char label[8]</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%s</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%7s</code> into <code>label</code>, leaving room for the terminator</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">A literal per cent sign</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%%</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>%%</code> matches a literal sign without an assignment</td></tr></tbody></table></div>
+
+<p>A field width on output is a minimum. A width for <code>%s</code> on input limits how many characters are read. A plain numeric input field also needs a representable result.</p>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>fields.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    const char label[] = "Mean";
+    double average = 7.5;
+    printf("|%-8s|%8.2f|\n", label, average);
+    printf("|%-8s|%8.2f|\n", "Total", 22.5);
+    printf("|%-8s|%7u%%|\n", "Complete", 100U);
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/fields.c" download>Save fields.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>fields.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra fields.c -o fields.exe
+.\fields.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra fields.c -o fields
+./fields</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>Read the first row. Count four letters in Mean and four spaces after it.</li><li>Compare the position of 7.50 with 22.50. Each number ends immediately before the right-hand bar.</li><li>Find the two per cent signs after <code>%7u</code>. Together they print one character.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">|Mean    |    7.50|
+|Total   |   22.50|
+|Complete|    100%|</pre></figure>
+
+<p>The number 100 uses three of the seven places for the unsigned value. Four spaces and a literal per cent sign complete the eight-character column.</p>
+
+<h3>If your result is different</h3>
+
+<p>If <code>%s</code> prints unwanted bytes, check that the text ends with a zero character. If numbers look wrong, compare each format field with the argument beside it. Keep compiler warnings on.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Replace <code>"Mean"</code> with <code>"Mean time"</code>. Where does the middle bar go?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>It moves one place right because the label needs nine places. To display at most eight bytes of this ASCII label, try <code>%-8.8s</code>.</p>
+
+</details>
+
+<p><strong>2.</strong> Use <code>%08.2f</code> for the first number. What fills the unused places?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>Zero padding gives <code>00007.50</code>. It does not change the stored value.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="read-three-numbers.html">Previous · Read three numbers with scanf</a> · <a href="outline.html">All 120 topics</a> · <a href="inside-the-compiler.html">Next workshop · Follow a calculation through GCC and Clang</a></nav>
+
+</main></body></html>

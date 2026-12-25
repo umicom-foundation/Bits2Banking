@@ -1,3 +1,18 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/09-arrays-and-valid-positions.md
+
+PURPOSE:
+Watch the total grow one entry at a time.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 # Keep several values in an array
 
 Use a collection's element count and distinguish its last valid position from its size.
@@ -15,6 +30,79 @@ Each element has an index, a whole-number position. C array indices begin at zer
 Draw three boxes. Above them write indices zero, one and two. Inside them write the values two, one and three. The array has three elements but no fourth box. activities[3] would try to access a position outside this array.
 
 An out-of-bounds access is not a reliable way to ask for an empty value. In C it can have undefined behaviour, meaning the language does not specify a result for that operation. It may appear to work in one run and fail in another. Prevent the access rather than using a crash as your boundary detector.
+
+## Watch the total grow one entry at a time
+
+The count is three. The first position is zero. Put both facts on screen before trying to remember a rule about indexes.
+
+Create `trace_values.c` in your practice folder. The three columns come from one call to `printf`.
+
+```c
+#include <stdio.h>
+
+int main(void)
+{
+    int values[] = {2, 1, 3};
+    size_t count = sizeof values / sizeof values[0];
+    int total = 0;
+    for (size_t i = 0; i < count; ++i) {
+        total += values[i];
+        printf("%zu   %d   %d\n", i, values[i], total);
+    }
+    return 0;
+}
+```
+
+<details markdown="1">
+<summary>Build and run trace_values.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra trace_values.c -o trace_values.exe
+.\trace_values.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 trace_values.c
+trace_values.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra trace_values.c -o trace_values
+./trace_values
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+1. Find `values[0]` in the first pass through the loop. Its value is 2.
+2. Add the value to the running total and read across each row below.
+3. When `i` becomes 3 the comparison fails. The program never reads position 3.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · index, value and running total</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">0   2   2
+1   1   3
+2   3   6</pre></figure>
+
+The first column tells you where to look, the second what you found and the last how much you have counted so far.
+
+### Try it yourself
+
+Append `4` inside the braces after `3`. Keep the loop unchanged. Predict the final row.
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The new line is `3   4   10`. The expression with `sizeof` counts all four entries because the array itself is still visible here.
+
+</details>
 
 ## Count elements where the array is known
 

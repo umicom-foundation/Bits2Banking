@@ -181,6 +181,22 @@ Start each recipe line with a real Tab. <code>$@</code> stands for the target an
 <p>Expected terminal output after launching the executable (mock-up):</p>
 <pre><code class="language-text">Pending checks: 3
 </code></pre>
+
+<h2>Which files does Make need to rebuild?</h2>
+<p>Look at the part of each rule before the recipe. The name on the left is the file to build. The names after the colon are the files it depends on.</p>
+
+<ol><li>Run Make once with the command for your system. Wait for a successful build.</li><li>In <code>report.h</code> add a short comment above the declaration. Save the header.</li><li>Run the same Make command again. Look for both compiler commands and the final link command.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Dependencies · report.h changed</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">report.h ─┬─ main.c   → main.o   ─┐
+          └─ report.c → report.o ─┴─ check_report</pre></figure>
+
+<p>Both object files depend on the header. A saved change can make both out of date even when the new comment leaves the answer unchanged.</p>
+<h3>Try it yourself</h3>
+<p>Run Make a third time without saving another change. Should it compile both files again?</p>
+<details><summary>Check your answer</summary>
+<p>The existing targets should be current. If they keep rebuilding, check the target names and whether the editor is touching a prerequisite on each save.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Change <code>5U</code> to <code>6U</code> in <code>main.c</code>, save it and run Make again. It should
 recompile <code>main.c</code> and relink the executable. The <code>report.o</code> file can

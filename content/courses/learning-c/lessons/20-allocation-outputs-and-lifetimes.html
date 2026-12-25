@@ -39,6 +39,24 @@ checkpoint → allocate report → print report → rewind checkpoint
 </code></pre>
 <p><code>BtbArenaInitialise</code> receives the backing array. It does not obtain memory from an operating system. <code>BtbArenaAllocate</code> advances the used count after checking the request. <code>BtbArenaCheckpoint</code> records a position. <code>BtbArenaRewind</code> makes later allocations available for reuse.</p>
 <p>After rewind, the array still exists, but its old allocations no longer belong to that report. Another allocation can overwrite them. Do not keep using <code>title</code> or <code>body</code> as report values after that point. Rewinding does not securely erase confidential data.</p>
+
+<h2>Mark the first byte you can reuse</h2>
+<p>Try the calculation with a small drawing before you follow the allocator. Draw 12 adjacent boxes numbered 0 to 11. Each box holds one byte. For this drawing use an alignment of one byte, so you can put the next item immediately after the previous one.</p>
+
+<ol><li>Reserve bytes 0 through 3 for a title and record the next free position, 4, as a checkpoint.</li><li>Use five more bytes for the body. Mark the first free position at 9.</li><li>Rewind to the checkpoint. Move the mark back to 4 without erasing the letters in your drawing.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Arena · dots mark available space</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">index     0 1 2 3 4 5 6 7 8 9 10 11
+saved     T T T T . . . . . .  .  .
+in use    T T T T B B B B B .  .  .
+rewound   T T T T . . . . . .  .  .</pre></figure>
+
+<p>This checkpoint comes after the title. Rewinding leaves the title reserved and makes the body available for reuse. In the lab drawing above, the checkpoint comes before both allocations. Its position changes what survives.</p>
+<h3>Try it yourself</h3>
+<p>After the rewind, can you reserve eight bytes? Could you still read the old body as part of the report?</p>
+<details><summary>Check your answer</summary>
+<p>Eight bytes fit exactly at positions 4 through 11. The next allocation may overwrite the old body. Even if some bytes look unchanged, the old body is no longer yours to use. Move the checkpoint to the beginning and repeat the drawing to see why the title would be released too.</p>
+</details>
+
 <h2 id="receive-the-correct-pointer-type">2. Receive the correct pointer type</h2>
 <p>The allocator's last argument is <code>void **</code>: the address of an actual <code>void *</code> variable. A safe call is:</p>
 <pre><code class="language-c">void *storage = NULL;
@@ -46,6 +64,48 @@ BtbArenaStatus result = BtbArenaAllocate(&amp;arena, 32U, 1U, &amp;storage);
 </code></pre>
 <p>Check <code>result</code> before converting the returned pointer value to the type needed by your program. In C, assigning that <code>void *</code> value to <code>char *</code> is permitted. Casting the address of a <code>char *</code> variable to <code>void **</code> is different: it would let the function write through an incompatible pointer-object type. A cast can hide a diagnostic without fixing the underlying rule.</p>
 <p>The report example now uses <code>titleStorage</code> and <code>bodyStorage</code> of type <code>void *</code>, then assigns their values to character pointers. A disabled section retains the older casts with an explanation for code review. Study the active path when following the exercise.</p>
+
+<h3>Run the drawing with the lab allocator</h3>
+<p>In your practice copy, save the following file as <code>trace_arena.c</code> beside <code>arena.c</code> and <code>arena.h</code>. Each call requests an alignment of one. The program checks the return status before continuing.</p>
+<pre><code>#include "arena.h"
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main(void)
+{
+    unsigned char workspace[12];
+    BtbArena arena;
+    void *title = NULL;
+    void *body = NULL;
+    void *replacement = NULL;
+    if (BtbArenaInitialise(&amp;arena, workspace, sizeof workspace) != BTB_ARENA_OK)
+        return EXIT_FAILURE;
+    if (BtbArenaAllocate(&amp;arena, 4, 1, &amp;title) != BTB_ARENA_OK)
+        return EXIT_FAILURE;
+    size_t saved = BtbArenaCheckpoint(&amp;arena);
+    printf("After title: %zu\n", saved);
+    if (BtbArenaAllocate(&amp;arena, 5, 1, &amp;body) != BTB_ARENA_OK)
+        return EXIT_FAILURE;
+    printf("After body: %zu\n", arena.used);
+    if (BtbArenaRewind(&amp;arena, saved) != BTB_ARENA_OK)
+        return EXIT_FAILURE;
+    printf("Rewound to: %zu\n", arena.used);
+    if (BtbArenaAllocate(&amp;arena, 8, 1, &amp;replacement) != BTB_ARENA_OK) {
+        puts("Replacement refused");
+        return EXIT_FAILURE;
+    }
+    printf("After replacement: %zu\n", arena.used);
+    return EXIT_SUCCESS;
+}</code></pre>
+<p>Compile the two source files together. Use one pair of commands. If the compiler cannot find <code>arena.h</code>, list the files in your current folder and look for all three names before continuing.</p>
+<p><strong>PowerShell</strong></p>
+<pre><code>gcc -std=c23 -Wall -Wextra trace_arena.c arena.c -o trace_arena.exe
+.\trace_arena.exe</code></pre>
+<p><strong>Bash with GCC 14</strong></p>
+<pre><code>gcc-14 -std=c23 -Wall -Wextra trace_arena.c arena.c -o trace_arena
+./trace_arena</code></pre>
+<p>Compare the numbers with your drawing. They should be 4, 9, 4 and 12. Change the request for 8 bytes to 9 and rebuild. With only eight places left, the program should print <code>Replacement refused</code>. Restore the 8 before continuing.</p>
+
 <h2 id="build-and-inspect-the-result">3. Build and inspect the result</h2>
 <p>The commands are the same in PowerShell and Bash:</p>
 <pre><code class="language-text">cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug -DBUILD_TESTING=ON

@@ -26,12 +26,72 @@ MIT
     char output[UMI_SHA256_HEX_CAPACITY]);</code></pre>
 <p><code>UmiStatus</code> is Framework's shared result type. <code>UMI_STATUS_OK</code> means success. The caller supplies a writable buffer of 65 characters: 64 hexadecimal digits and one terminating zero.</p>
 <p>The array notation in a C parameter does not check the caller's buffer size at runtime. It documents a requirement; the caller still has to allocate enough space. Both <code>main.c</code> and the tests use the named capacity rather than guessing.</p>
+
+<h2>Decide when the caller may print</h2>
+<p>Trace a caller that has space for one complete answer. You can make the decision on paper without calculating any digits.</p>
+
+<ol><li>Draw a row with positions 0 to 64. Reserve position 64 for the terminating zero.</li><li>Imagine the file opens and the first read succeeds. Write “waiting” beside the row. The next read reports an error.</li><li>At the return to the caller, check the status before using the row. Repeat with a clean end of file and a successful final calculation.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Caller view · one decision after the call</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">read error      status is an error   report failure
+clean finish    UMI_STATUS_OK        use the result</pre></figure>
+
+<p>The right place to decide whether to use the output is where you still have the return status. A buffer address tells you where storage is. It cannot tell you whether this operation finished.</p>
+<h3>Try it yourself</h3>
+<p>What could go wrong if the caller printed the buffer first and checked the status afterwards? How would you order these operations?</p>
+<details><summary>Check your answer</summary>
+<p>After failure the caller has no new result it can rely on. The buffer might contain an earlier answer or lack a terminator. Check for success first and keep the string operation inside that branch. Report the error on the other path.</p>
+</details>
+
 <h2>Trace the publication point</h2>
 <p>The adapter calculates into local storage. After reading and finalising succeed, it copies the complete result into the caller's buffer. An earlier return leaves that output untouched.</p>
 <pre><code class="language-text">caller output: &quot;unchanged&quot;
 invalid input -&gt; return INVALID_ARGUMENT -&gt; output still &quot;unchanged&quot;
 valid input   -&gt; calculate locally       -&gt; copy result -&gt; return OK</code></pre>
 <p>This promise applies to the output, not every object involved. The stream may already have advanced. Good contracts say exactly which state is preserved.</p>
+
+<h3>Try the same rule with just two digits</h3>
+<p>Save this as <code>complete_result.c</code>. Here we check the first two characters of a string and copy them together only when both are decimal digits. We supply a valid string and three writable places for the answer on each call.</p>
+<pre><code>#include &lt;stdio.h&gt;
+
+static int pair(const char *digits, char output[3])
+{
+    char local[3];
+    for (int i = 0; i &lt; 2; ++i) {
+        if (digits[i] &lt; '0' || digits[i] &gt; '9')
+            return 0;
+        local[i] = digits[i];
+    }
+    local[2] = '\0';
+    for (int i = 0; i &lt; 3; ++i)
+        output[i] = local[i];
+    return 1;
+}
+
+int main(void)
+{
+    char answer[3] = "--";
+    int ok = pair("4?", answer);
+    printf("Accepted %d, stored %s\n", ok, answer);
+    ok = pair("42", answer);
+    printf("Accepted %d, stored %s\n", ok, answer);
+    return 0;
+}</code></pre>
+<details><summary>Build and run complete_result.c</summary>
+<p>Save the file in <code>bits2banking-c</code>. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.</p>
+<p><strong>PowerShell with GCC</strong></p>
+<pre><code>gcc -std=c17 -Wall -Wextra complete_result.c -o complete_result.exe
+.\complete_result.exe</code></pre>
+<p><strong>Microsoft Developer Command Prompt</strong></p>
+<pre><code>cl /W4 complete_result.c
+complete_result.exe</code></pre>
+<p><strong>Ubuntu with GCC 14</strong></p>
+<pre><code>gcc-14 -std=c17 -Wall -Wextra complete_result.c -o complete_result
+./complete_result</code></pre>
+<p>On <strong>macOS</strong> use <code>clang</code> in place of <code>gcc-14</code>. On <strong>Raspberry Pi OS</strong> use <code>gcc</code>. Keep the rest of the command and the run line unchanged.</p>
+</details>
+<p>The first line should be <code>Accepted 0, stored --</code>. The first digit was valid, but the question mark stopped the copy. The second line should be <code>Accepted 1, stored 42</code>. Here it is safe to inspect the buffer after refusal because it started as a string and the function promises to leave it untouched.</p>
+<p>Reverse the inputs and predict the two lines. This time the second call returns 0 and the stored text still reads <code>42</code>. That is the earlier result. Which part of the printout tells you whether it belongs to the current call?</p>
+
 <h2>Lab</h2>
 <ol>
 <li>Find each return in <code>checksum.c</code>.</li>

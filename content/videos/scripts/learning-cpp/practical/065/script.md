@@ -1,0 +1,108 @@
+<!--
+Umicom Bits2Banking
+File: content/videos/scripts/learning-cpp/practical/065/script.md
+
+PURPOSE:
+  Demonstrate the C++ exercise “Read and remove the top of a stack”.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+# C++ 065 · Read and remove the top of a stack
+
+**Cast** · Sammy (@image2) and Adam (@image4) · **Target time** 3:37 including the demonstration
+
+**@image1** · [Illustration](trace.svg) · [Editor and PowerShell](screen.svg) · [Practice screen](practice.svg)
+
+**Prepare** · [Lesson](lesson.md) · [lesson65.cpp](lesson65.cpp). Open the unedited example in the editor and keep the result covered.
+
+**PowerShell on Windows**
+
+```powershell
+g++ -std=c++17 -Wall -Wextra lesson65.cpp -o lesson65.exe
+.\lesson65.exe
+```
+
+**Bash on Ubuntu**
+
+```bash
+g++-13 -std=c++17 -Wall -Wextra lesson65.cpp -o lesson65
+./lesson65
+```
+
+## 0:00–0:30 · Keep the latest unmatched opening on top
+
+*At the Umicom office workstation, Adam points to @image1. Look at the top before and after one removal.*
+
+**Adam.** Sammy, I know which symbol came last while I’m looking at the expression. How does the program remember it?
+
+**Sammy.** Let’s use a stack. We’ll put an opening parenthesis on it, then an opening square bracket. Whichever one we put on last is the one we can take off first. That’s what last in, first out means.
+
+## 0:30–1:19 · Follow the example
+
+*Show the illustration on @image1. Draw the parenthesis in a box and the square bracket in a second box above it. Point to the top box without crossing it out. Count the boxes. Now cross out the top one and look again.*
+
+![Pushing a square bracket above the parenthesis and removing it exposes the parenthesis again.](trace.svg)
+
+**Adam.** I’ve just asked what’s on top. Did I take it off?
+
+**Sammy.** No. That’s why I want to print the size straight after looking. If the size is still two, both openings are there. Now find the separate instruction that removes one item. Follow the change in the drawing.
+
+## 1:19–2:33 · Inspect the top safely
+
+**Adam.** Why do we call top and pop separately?
+
+**Sammy.** In C++ `top` gives access to the item while it’s still there. `pop` removes it and returns no value. If you need that character afterwards, copy it before removing it. Both operations need a nonempty stack.
+
+*Switch @image1 to the editor. Zoom to the line below. `std::stack<char>` stores characters. After the first push the size is 1. After the second it is 2. `top()` reads the newest character. Run the program and pause on the result.*
+
+```cpp
+pending.pop();
+```
+
+![Editor and PowerShell mock-up for lesson65.cpp showing the initial result.](screen.svg)
+
+```text
+Top [
+Size 2
+Next (
+```
+
+**Sammy.** The first line names the square bracket. The size is still two. After a single removal the parenthesis becomes visible. We can now see the earlier opening without searching through a list of characters.
+
+## 2:33–3:37 · Try the change
+
+**Adam.** Does the square bracket always come off first?
+
+**Sammy.** Let’s check. Put the square bracket on first and the parenthesis on second. Keep the three print statements exactly where they were. Predict the top before and after the removal.
+
+*Pause for a prediction. Swap the two lines that put symbols on the stack. Leave the output statements and the removal in place. Save, recompile and rerun the program.*
+
+![The first opening becomes visible after one removal.](practice.svg)
+
+**Sammy.** The parenthesis is on top this time. The size is still two. Once we remove it, the square bracket is visible. The order we put things in controls the order they come back out.
+
+## Source for the recording
+
+```cpp
+#include <iostream>
+#include <stack>
+
+int main() {
+    std::stack<char> pending;
+    pending.push('(');
+    pending.push('[');
+    std::cout << "Top " << pending.top() << '\n';
+    std::cout << "Size " << pending.size() << '\n';
+    pending.pop();
+    std::cout << "Next " << pending.top() << '\n';
+    return 0;
+}
+```
+
+[Practise the example](lesson.md) · [Previous script](../064/script.md) · [Recording guide](../index.md) · [Next script](../066/script.md)

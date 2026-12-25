@@ -184,6 +184,23 @@ gcc -std=c23 -Wall -Wextra -Wpedantic sqlite_report.c -o sqlite_report.exe @libr
 <p>If the SQLite header or library is missing, repeat the package version
 check in the same shell. The command needs the development files as
 well as the runtime library.</p>
+
+<h2>Why does a count of zero still give a row?</h2>
+<p>The database starts with four entries. Each zero means a check is pending. The SQL asks for a single number describing how many rows match.</p>
+
+<ol><li>Read the four values in the insert statement in order. Mark the ones that match <code>completed = 0</code>.</li><li>Replace the values with <code>(1), (1), (1), (1)</code>. Preserve the SQL punctuation and rebuild.</li><li>Follow <code>sqlite3_step</code> and the read of column 0. Compare the printed result with the first run.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>SQLite · count query</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Values           Matching entries    COUNT(*)
+0  1  0  0                3              3
+1  1  1  1                0              0</pre></figure>
+
+<p>In this query the count itself is a result. SQLite returns a row holding zero even though no check matched. The program can read that zero from the first column.</p>
+<h3>Try it yourself</h3>
+<p>Set the first two entries to zero. Will the next run also contain the four entries from the previous run?</p>
+<details><summary>Check your answer</summary>
+<p>No. Each run opens its own in-memory database. You should see <code>Pending checks: 2</code>. The earlier database disappears when its connection is closed.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Change the fourth row from <code>(0)</code> to <code>(1)</code> and rebuild. It now represents
 a completed check, so the program prints two pending checks. The query

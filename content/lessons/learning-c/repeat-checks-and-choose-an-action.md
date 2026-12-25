@@ -128,6 +128,33 @@ Group 2 check 3: stop this group
 Passed: 3
 ```
 
+## Which loop does break leave?
+
+The stop arrives at the last check, where the group would end anyway. Move it earlier to see the effect.
+
+1. In the condition for `stop` change `check == 3` to `check == 1`. Keep `group == 2`.
+2. Save, rebuild and run. Find the first line for Group 2.
+3. Trace the first `break` after the stop message. It leaves the switch. The next `break` leaves the inner loop.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · earlier stop</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Group 1 check 1: pass
+Group 1 check 2: skip
+Group 1 check 3: pass
+Group 2 check 1: stop this group
+Passed: 2</pre></figure>
+
+The program never reaches checks 2 and 3 in the second group. The final total includes the two passes in Group 1.
+
+### Try it yourself
+
+Move that stop to Group 1, check 1. Will Group 2 still run?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Yes. Only the inner loop ends. Group 2 runs all three checks and contributes two passes. The total stays at two but the lines above it change.
+
+</details>
+
 ## 4. Read an unconditional branch
 
 A `goto` jumps to a named label in the same function. You may see a forward

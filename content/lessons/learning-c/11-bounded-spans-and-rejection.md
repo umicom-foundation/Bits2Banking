@@ -1,3 +1,18 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/11-bounded-spans-and-rejection.md
+
+PURPOSE:
+Find the last value the function may read.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 # Connect borrowed memory to bounded system input
 
 Trace rejection before access and understand why a length check cannot prove memory ownership.
@@ -9,6 +24,88 @@ Trace rejection before access and understand why a length check cannot prove mem
 A span is a description of consecutive elements using a starting location and a count. The borrowed-count function uses a span of int elements. Kernel input readers often use byte spans instead. Always identify the unit: three integers and three bytes can describe different amounts of storage.
 
 BtbSumCounts accepts no more than sixteen elements and permits each value from zero through one thousand. These are explicit educational limits. They are not inferred from the pointer. The function returns minus one for a rejected count or element, and zero for an empty input.
+
+## Find the last value the function may read
+
+If the caller supplies three integers but asks for two, which values should the loop add? Keep the array fixed while you change the count.
+
+Create `sum_range.c` in your practice folder. This small version uses the same limits as the lab.
+
+```c
+#include <stdio.h>
+
+static int sum(const int *values, size_t count)
+{
+    if (count > 16 || (count != 0 && values == NULL))
+        return -1;
+
+    int total = 0;
+    for (size_t i = 0; i < count; ++i) {
+        if (values[i] < 0 || values[i] > 1000)
+            return -1;
+        total += values[i];
+    }
+    return total;
+}
+
+int main(void)
+{
+    int data[] = {2, 1, 1001};
+    printf("First two = %d\n", sum(data, 2));
+    printf("All three = %d\n", sum(data, 3));
+    return 0;
+}
+```
+
+<details markdown="1">
+<summary>Build and run sum_range.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra sum_range.c -o sum_range.exe
+.\sum_range.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 sum_range.c
+sum_range.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra sum_range.c -o sum_range
+./sum_range
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+1. Point to the three elements in `data`. Their positions are 0, 1 and 2.
+2. Follow the first call with a count of 2. Cross out each index after the loop reads it.
+3. Follow the second call. When `i` reaches 2, the value 1001 breaks the rule. The function returns immediately.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · two calls on the same array</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">First two = 3
+All three = -1</pre></figure>
+
+The first call only inspects 2 and 1. The second call rejects the third value. Here a negative answer signals an error because a sum of accepted values cannot be negative.
+
+### Try it yourself
+
+Replace 1001 with 1000. What will both lines say? How would you pass an empty range?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The first sum stays 3. The second becomes 1003. `sum(NULL, 0)` returns 0 because no element is needed. Never pass 4 as the count for this array. The limit of 16 cannot tell the function that the caller only has three elements.
+
+</details>
 
 ## Reject an excessive length before touching memory
 

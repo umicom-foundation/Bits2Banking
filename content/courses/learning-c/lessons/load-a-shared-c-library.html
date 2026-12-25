@@ -145,6 +145,23 @@ the program cannot load the library, first check the filename, placement
 and whether both files were made for the same target. If the failure
 comes from the linker instead, check the link command and import library
 or shared object before trying to launch.</p>
+
+<h2>Tell the linker file from the runtime file</h2>
+<p>The Windows command creates two files with similar names. Only one contains the instructions the application loads when it runs.</p>
+
+<ol><li>In PowerShell use <code>Get-ChildItem -Name *checkreport*</code>. On Linux use <code>ls -l libcheckreport.so</code>.</li><li>Find the filename mentioned when linking the caller. Compare that name with the output of the command that created the shared library.</li><li>Start the program from the practice folder and compare the result with the static version.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Build folder · two platforms</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Windows    libcheckreport.dll.a    link input
+           checkreport.dll         loaded code
+Linux      libcheckreport.so       both roles here</pre></figure>
+
+<p>The import library helps the Windows linker resolve names. On Linux the example sets a search path relative to the executable with <code>$ORIGIN</code>.</p>
+<h3>Try it yourself</h3>
+<p>What would happen if you copied the Windows executable and only the file ending in <code>.dll.a</code> to an otherwise empty folder?</p>
+<details><summary>Check your answer</summary>
+<p>The import library cannot replace the DLL. If Windows cannot find another matching DLL, the program cannot start. Use the DLL created by the same practice build.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Copy only the executable to a new empty practice folder and try it
 from there. It can report a missing library if it cannot find another

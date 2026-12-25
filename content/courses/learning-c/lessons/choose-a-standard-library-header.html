@@ -145,6 +145,24 @@ Square root of the count: 5.0
 <p>On the Bash route, <code>-lm</code> names the maths library. Keep it after the
 source file in the GCC command. If a build reports an undefined reference
 to <code>sqrt</code>, check that the library appears in the link command.</p>
+
+<h2>Where did the conversion stop?</h2>
+<p>A line of text can start with a number and still be unsuitable for a count. The library tells you where it stopped reading.</p>
+
+<ol><li>In <code>count_text</code> change <code>"25"</code> to <code>"25ms"</code>. Leave the quotation marks in place.</li><li>Read the call to <code>strtol</code>. It converts the two digits and leaves <code>end</code> pointing at the first letter.</li><li>Rebuild and run. Find the test that looks for the end of the string.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Debugger · after strtol</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">count_text      2   5   m   s   \0
+                        ^
+                       end
+count          25</pre></figure>
+
+<p>The conversion found a number, but <code>*end</code> is <code>'m'</code>. The program requires the entire string to represent a count. It reports <code>Expected a nonnegative count.</code></p>
+<h3>Try it yourself</h3>
+<p>Try <code>"0"</code> and then <code>""</code>. Both conversions return zero. How does the code tell them apart?</p>
+<details><summary>Check your answer</summary>
+<p>The digit advances <code>end</code>. An empty string leaves <code>end == count_text</code> because no digit was consumed. Restore <code>"25"</code> to see the square root again.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Replace <code>&quot;25&quot;</code> with <code>&quot;25ms&quot;</code>. The program rejects it because <code>end</code> points
 to the <code>m</code>. Try <code>&quot;36&quot;</code> next. It is a whole number with nothing left after

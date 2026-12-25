@@ -28,6 +28,21 @@ gcc --version</code></pre>
 <p>A diagnostic describes a problem observed by a particular tool. First identify that tool and the stage it was performing. The same word error can describe a missing include, an invalid C expression, an unresolved symbol or a failed runtime check.</p>
 <p>Use a private working copy for deliberate mistakes. Keep the original example available so you can compare one change at a time.</p>
 <div class="table-scroll"><table><thead><tr><th scope="col">Observation</th><th scope="col">First place to inspect</th></tr></thead><tbody><tr><td>runner.h not found</td><td>Source location and include search paths</td></tr><tr><td>A C syntax diagnostic</td><td>The reported source and preceding statement</td></tr><tr><td>LessonEvaluate unresolved</td><td>Objects and libraries in the link</td></tr><tr><td>Embedded source could not be evaluated</td><td>The string passed to Umicom C</td></tr><tr><td>Boundary test returns nonzero</td><td>The specific condition in test_runner.c</td></tr></tbody></table></div>
+
+<h2>Work backwards from one message</h2>
+<p>Two compilers take part in this example. A message from the application gives you a useful clue about which steps have already finished.</p>
+
+<ol><li>Open <code>main.c</code> and search for the sentence in the terminal below. Find the call immediately above it.</li><li>Read <code>!LessonEvaluate(...)</code> as “the evaluation failed”. Follow the branch down to <code>return 1;</code>.</li><li>Open <code>runner.c</code>. Find each <code>return 0;</code>. Make a list of the reasons this function can report failure.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · application error output</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">The embedded source could not be evaluated.</pre></figure>
+
+<p>You have reached a message printed by the running application. The message does not tell you which check inside the runner failed. If you built more than one copy, confirm the executable path first.</p>
+<h3>Try it yourself</h3>
+<p>Would the same application line appear if GCC could not find <code>runner.h</code> while compiling a fresh build? Which file contains a known example of malformed input?</p>
+<details><summary>Check your answer</summary>
+<p>A missing header stops that compilation before a new executable exists. The malformed string in <code>test_runner.c</code> is named <code>bad</code>. The test calls the runner directly, so it can observe rejection without going through the application’s print statement.</p>
+</details>
+
 <h2>Follow a runtime rejection</h2>
 <p>The test passes the text return 6 / 0 inside the supported tiny program. Compiling the outer C file is still valid: the embedded program is a string. Umicom C accepts the grammar and rejects the arithmetic during interpretation. LessonEvaluate reports failure and leaves the caller's old value unchanged.</p>
 <p>The test also supplies a syntax error and null arguments. These are different causes with the same public success/failure result. A production interface may expose richer diagnostics; this small wrapper deliberately teaches the output contract first.</p>

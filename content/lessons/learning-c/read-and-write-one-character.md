@@ -100,6 +100,32 @@ The program uses just the first character. Pressing Enter on an empty line
 sends a newline, which is rejected as an invalid code. Leading spaces are
 also read as characters.
 
+## How much of a line does getchar read?
+
+The prompt returns after a single character has been examined. You can find out which character by running the same program with different first letters.
+
+1. Start the program. Type `RH` and press Enter. Notice which letter it prints.
+2. Start it again. Type `HR` and press Enter. Compare the result with the first run.
+3. On a third run, type a space followed by `R` and press Enter. This time the space is the first character.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · three separate runs</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Input     Result
+RH        Status: R
+HR        Status: H
+ R        Enter R for ready or H for hold.</pre></figure>
+
+`getchar()` reads one character here. The program makes only one call. Getting `Status: R` for `RH` tells you nothing about whether the rest of the line was valid.
+
+### Try an empty line
+
+Run it again and just press Enter. Does that select the branch for `EOF`?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Enter supplies a newline character. It is neither `R` nor `H`, so the program asks for a valid letter. The `EOF` branch is for a read that could not return a character.
+
+</details>
+
 ## 3. Read the escape spellings
 
 | Spelling | Meaning |

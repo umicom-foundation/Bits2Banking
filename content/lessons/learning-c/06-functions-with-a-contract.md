@@ -1,3 +1,18 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/06-functions-with-a-contract.md
+
+PURPOSE:
+Call the same C function with three inputs and compare valid and invalid results.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 First programs · Lesson 6 of 7
 
 # Writing and calling a function
@@ -6,10 +21,22 @@ You have already called library functions such as `puts`. Now you will define a 
 
 ## 1. Give the work a name
 
+<!-- The complete laboratory also limits the total to 1000. The earlier shorter check remains here to show why the upper boundary matters.
 ```text
 int RemainingLessons(int total, int completed)
 {
     if (total < 0 || completed < 0 || completed > total) {
+        return -1;
+    }
+    return total - completed;
+}
+```
+-->
+
+```c
+int RemainingLessons(int total, int completed)
+{
+    if (total < 0 || total > 1000 || completed < 0 || completed > total) {
         return -1;
     }
     return total - completed;
@@ -52,7 +79,100 @@ The calculation function does not decide how a window should look. Its caller ch
 
 ## 4. Describe its promise
 
+<!-- State the limit used by counts.c and by Lesson 4. The shorter statement of the contract is retained for reference.
 A function's **contract** describes its inputs and result. Our contract is: total and completed are integers; both must be nonnegative and completed must not exceed total; valid input returns total minus completed; invalid input returns -1. Describing this in words makes it possible for another programmer to call the function correctly.
+-->
+
+A function’s **contract** tells you what values it accepts and what result you can expect. This function accepts a total from 0 to 1,000 and a completed count from 0 to that total. It returns the difference if both are valid. Otherwise it returns `-1`.
+
+Why choose a negative number? A remaining count of zero is a perfectly good answer. Using zero to signal an error would make a completed course look the same as an invalid count.
+
+## Call the function three times
+
+Save this complete program as `call_count.c`. You’ll see two functions in the same file. Execution begins in `main` even though `RemainingLessons` appears first on the page. Read the three calls in `main`, then look back at the calculation each call uses.
+
+```c
+#include <stdio.h>
+
+int RemainingLessons(int total, int completed)
+{
+    if (total < 0 || total > 1000 || completed < 0 || completed > total) {
+        return -1;
+    }
+    return total - completed;
+}
+
+int main(void)
+{
+    int first = RemainingLessons(5, 2);
+    int second = RemainingLessons(5, 5);
+    int third = RemainingLessons(5, 6);
+
+    printf("First result: %d\n", first);
+    printf("Second result: %d\n", second);
+    printf("Third result: %d\n", third);
+    return 0;
+}
+```
+
+<details markdown="1">
+<summary>Build and run call_count.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra call_count.c -o call_count.exe
+.\call_count.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 call_count.c
+call_count.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra call_count.c -o call_count
+./call_count
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+```text
+First result: 3
+Second result: 0
+Third result: -1
+```
+
+1. The first call supplies 5 and 2. The function gives 3 back to `main`, which stores it in `first`.
+2. The second call supplies two equal numbers. It stores 0 in `second`. Both counts fit the rule.
+3. The third call supplies 5 and 6. The first `return` inside the function sends back `-1`. The subtraction is skipped. That result tells the caller the input was invalid.
+
+The example prints the three return values so you can inspect them. In a finished application you would usually explain the problem in words, as you saw in Step 3.
+
+**Try the upper limit.** Replace the arguments of the first call with `1000, 0`. Build and run. The first result should be 1000. Try `1001, 0`. The first result should now be −1. Neither change should affect the other two calls.
+
+If the compiler says `RemainingLessons` is unknown, check the capital letters and make sure you copied both functions. A call must have a declaration in scope. Here the definition above `main` supplies it.
+
+### Follow one call back to its caller
+
+```text
+main calls RemainingLessons(5, 6)
+    total is 5 and completed is 6
+    6 > 5 is true
+    return -1
+main stores -1 in third
+main prints the three results
+```
+
+A `return` inside `RemainingLessons` sends a value back to `main`. It doesn’t stop the rest of `main` from running. A `return` from `main` ends this program.
 
 ## 5. Follow the real laboratory
 
@@ -80,6 +200,9 @@ The results are 2, 0, -1 and -1. The last two are rejected inputs. In the next l
 First programs · Lesson 6 of 7.
 
 [Previous: Repeating work with a loop](05-repeat-with-a-boundary.md) · [Next: Test what you promised and understand failures](07-check-results-and-errors.md)
+
+<details markdown="1">
+<summary>Compare with the complete laboratory source</summary>
 
 ## Complete laboratory source
 
@@ -121,6 +244,8 @@ int main(void)
 }
 ```
 
+
+</details>
 
 <!-- Umicom course reading order follows the published outline, including lessons shared by earlier editions. -->
 [Course outline · Learning C: For beginners](index.md)

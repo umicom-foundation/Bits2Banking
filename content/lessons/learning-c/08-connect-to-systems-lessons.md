@@ -1,3 +1,18 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/08-connect-to-systems-lessons.md
+
+PURPOSE:
+Identify what your program gets from its surroundings.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 # Move from small programs to OS and Kernel source
 
 <!-- The old introduction suggested choosing the next required lesson here. The course outline supplies that step.
@@ -13,6 +28,79 @@ See where the OS and Kernel routes lead. Then continue Learning C with strings.
 You have met a hosted entry point, values, expressions, choices, loops, function contracts and checks. You can follow a small result from source through compilation and linking to a run. These are useful foundations, not a requirement to memorise every detail before continuing.
 
 The next challenge is to keep those ideas visible when a file is larger. Start with one function and its declaration. Identify its inputs, outputs and rejected cases. Follow the code called by that function only when you need it. Reading an entire repository in alphabetical order is rarely a useful first exercise.
+
+## Identify what your program gets from its surroundings
+
+A program can calculate a result and display it in two separate steps. That distinction helps when you read code written for a machine without a normal terminal.
+
+Create `space_left.c` in your practice folder. Use your usual desktop compiler. There is no need to boot another operating system.
+
+```c
+#include <stdio.h>
+
+static unsigned remaining(unsigned capacity, unsigned used)
+{
+    if (used > capacity)
+        return 0;
+    return capacity - used;
+}
+
+int main(void)
+{
+    printf("Bytes left = %u\n", remaining(512, 128));
+    return 0;
+}
+```
+
+<details markdown="1">
+<summary>Build and run space_left.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra space_left.c -o space_left.exe
+.\space_left.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 space_left.c
+space_left.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra space_left.c -o space_left
+./space_left
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+1. Find the calculation in `remaining`. It uses only its arguments.
+2. In `main`, underline the statement that displays the answer. Find its declaration in the header named at the top.
+3. Change the second argument to 512. Predict the new answer and run the program again.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · first run, then second run</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Bytes left = 384
+Bytes left = 0</pre></figure>
+
+A hosted C program can use the standard output stream. A kernel may send characters to a serial port or a display through its own functions. The subtraction itself has no dependency on a display.
+
+### Try it yourself
+
+What happens if you pass 513 as the amount used? Why check before subtracting?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The function returns zero. Subtracting 513 from 512 with these unsigned operands would wrap to a large positive value. This example treats an impossible amount as no space left. A caller that needs to diagnose it should get a separate status.
+
+</details>
 
 ## Prepare for memory and input
 

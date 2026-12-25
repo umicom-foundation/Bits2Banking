@@ -80,6 +80,35 @@ The `-p` option gives `ed` a visible prompt. The number printed above `ed>` is t
 
 If the byte count differs, check for an extra blank line, a byte order mark, or Windows CRLF line endings. If `1,$n` displays an unexpected first line, check that you opened `report-notes.txt` in your practice folder.
 
+## Which line is current?
+
+The editor remembers a position even when the screen shows no cursor beside the text. In an address, a single dot means the current line. You can ask for its number without changing the file.
+
+1. At the `ed>` prompt type `2p` and press Enter. You have just made the second line current.
+2. Type `.=` and press Enter. The dot selects the current line and the equals sign asks for its number.
+3. Type `.,$n`. Read the comma as “through”. The command starts at the current line and ends at the last line.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>GNU ed · enter only the text after the prompt</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">ed&gt; 2p
+Window: passed
+ed&gt; .=
+2
+ed&gt; .,$n
+2    Window: passed
+3    Database: pending</pre></figure>
+
+The last line printed is now current. The numbers beside the entries belong to the display. They have not been added to your notes.
+
+### Try it yourself
+
+Type `.=` once more. Then type `1p` followed by `.=`. Predict both numbers before you look.
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+You should see 3, then the heading, then 1. If you see a shell error instead, check that you still have the `ed>` prompt. Use `1,$n` to see all three entries before continuing.
+
+</details>
+
 ## Exercise and explanation
 
 Try `1p`. It prints only the heading. The address `1` tells the editor which line to print.

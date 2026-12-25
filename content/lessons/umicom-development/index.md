@@ -25,6 +25,10 @@ Use the same project to learn incremental builds, diagnostics and test commands.
 1. [Keep test data separate from your work](30-keep-test-data-separate.md)
 1. [Understand skipped tests and host coverage](31-understand-skipped-tests-and-host-coverage.md)
 
+## Framework SDK practice
+
+[Manage a buffer within a byte limit](../../videos/scripts/umicom-framework/budgeted-buffer/index.md) · [Start at lesson 1](../../videos/scripts/umicom-framework/budgeted-buffer/001/lesson.md)
+
 ## Shared services and application lifetimes
 
 Further source studies after the first application. Follow registration and inspection before asynchronous work, waiting and connection boundaries.

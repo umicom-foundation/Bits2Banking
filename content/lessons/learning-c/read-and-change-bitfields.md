@@ -107,6 +107,33 @@ format explicitly and use [unsigned masks](follow-an-address-and-check-flags.md)
 to select known positions. Copying the raw bitfield structure would
 make the format depend on the compiler.
 
+## List the values a field can hold
+
+A width after a colon counts bits. It does not specify how many decimal digits to display.
+
+1. Draw two positions for `outcome`. Write all patterns beginning with 00.
+2. Give the left position weight 2 and the right position weight 1.
+3. Set `run.outcome` to `3U`. Build and compare all three lines with the earlier run.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Field view · unsigned outcome</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Pattern     Value
+  00          0
+  01          1
+  10          2
+  11          3</pre></figure>
+
+The two-bit field can hold four different values. The two one-bit fields still print 1. The diagram shows possible values, not the order of fields in a byte of memory.
+
+### Try it yourself
+
+How many different combinations can the three fields describe together?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Two choices for started, four for outcome and two for recorded give 16 combinations. The size of the enclosing structure can include padding. Do not infer a file layout from this count.
+
+</details>
+
 ## Exercise and explanation
 
 Set `run.outcome` to three. It fits in two bits and changes only the

@@ -25,6 +25,23 @@ MIT for original learning material; linked references retain their own terms.
 <h2>Start with a question</h2>
 <p>Complete the lessons on functions, pointers and structures first. Suppose a learning application counts completed exercises, with a maximum of 1000. What happens at 999? At 1000? A boundary is a point where a rule changes. Checking only a normal value such as 5 leaves these important cases unexplored.</p>
 <p>In the real activity example, <code>BtbActivityAdvance</code> returns a status and writes through an output pointer. A status is a named result explaining whether an operation succeeded. The pointer identifies storage supplied by the caller. On failure, that storage must remain unchanged.</p>
+
+<h2>Design a test that catches an early stop</h2>
+<p>You are checking a rule with a maximum of 1000. Write the last allowed result in the middle of a sheet of paper. Then work backwards to the input that should produce it.</p>
+
+<ol><li>Write 999 in the input column. One more should bring the output to 1000.</li><li>Start a separate check at 1000. This time there is no room to advance.</li><li>For each check, begin with 42 in the output box. Mark whether the function is allowed to write there.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Test plan · compare with the source below</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">input   may write?   expected output
+  999      yes             1000
+ 1000       no               42</pre></figure>
+
+<p>Beginning with an easily recognised value helps you catch a write on a rejected call. If you only checked the return code, you could miss a change to the output.</p>
+<h3>Try it yourself</h3>
+<p>Suppose a change rejects every input greater than or equal to 999. Which of these two checks catches it? Write one more check for a value above the limit.</p>
+<details><summary>Check your answer</summary>
+<p>The first check catches the early stop. It should have produced 1000. At 1001 the input is outside the allowed range. Expect the invalid argument status and the original output value of 42.</p>
+</details>
+
 <h2>Trace the existing implementation</h2>
 <p>Open <code>labs/native/framework-activity/activity.h</code> and <code>activity.c</code>. Find the declaration, the definition and the three return paths. Read this table alongside the code; do not edit the shared checkout during the exercise.</p>
 <pre><code class="language-text">Current  Output storage     Status                 New output
@@ -40,6 +57,58 @@ UmiStatus status = BtbActivityAdvance(1000U, &amp;next);
 assert(status == UMI_STATUS_CAPACITY_EXCEEDED);
 assert(next == 42U);</code></pre>
 <p>This is a fragment for the existing test environment, with <code>activity.h</code> and <code>&lt;assert.h&gt;</code> included. It is not a complete standalone program. The first assertion checks the reported result; the second checks the promised lack of mutation. Read <code>test_activity.c</code> to find how a complete test is arranged. Ordinary <code>assert</code> checks can be disabled by <code>NDEBUG</code>, so understand the build configuration before treating them as always active.</p>
+
+<h3>Run the three boundary checks without the SDK</h3>
+<p>Save this as <code>count_boundary.c</code>. The local function uses shorter status names. Read each row in <code>cases</code> as the input, the status you expect and the value you expect in the output variable.</p>
+<pre><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+enum Status { OK, FULL, INVALID };
+
+static enum Status advance(unsigned current, unsigned *next)
+{
+    if (next == NULL || current &gt; 1000)
+        return INVALID;
+    if (current == 1000)
+        return FULL;
+    *next = current + 1;
+    return OK;
+}
+
+int main(void)
+{
+    const struct {
+        unsigned input;
+        enum Status expected;
+        unsigned output;
+    } cases[] = {{999, OK, 1000}, {1000, FULL, 42}, {1001, INVALID, 42}};
+
+    for (size_t i = 0; i &lt; sizeof cases / sizeof cases[0]; ++i) {
+        unsigned next = 42;
+        enum Status actual = advance(cases[i].input, &amp;next);
+        if (actual != cases[i].expected || next != cases[i].output) {
+            printf("Check failed at %u\n", cases[i].input);
+            return EXIT_FAILURE;
+        }
+        printf("%u passed, output %u\n", cases[i].input, next);
+    }
+    return EXIT_SUCCESS;
+}</code></pre>
+<details><summary>Build and run count_boundary.c</summary>
+<p>Save the file in <code>bits2banking-c</code>. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.</p>
+<p><strong>PowerShell with GCC</strong></p>
+<pre><code>gcc -std=c17 -Wall -Wextra count_boundary.c -o count_boundary.exe
+.\count_boundary.exe</code></pre>
+<p><strong>Microsoft Developer Command Prompt</strong></p>
+<pre><code>cl /W4 count_boundary.c
+count_boundary.exe</code></pre>
+<p><strong>Ubuntu with GCC 14</strong></p>
+<pre><code>gcc-14 -std=c17 -Wall -Wextra count_boundary.c -o count_boundary
+./count_boundary</code></pre>
+<p>On <strong>macOS</strong> use <code>clang</code> in place of <code>gcc-14</code>. On <strong>Raspberry Pi OS</strong> use <code>gcc</code>. Keep the rest of the command and the run line unchanged.</p>
+</details>
+<p>Find the output numbers 1000, 42 and 42 in that order. For a deliberate failure, change only <code>current == 1000</code> to <code>current &gt;= 999</code>. Save, build and run again. The message should identify 999. Restore the original comparison and verify all three rows again.</p>
+
 <h2>Exercise and explanation</h2>
 <p>Predict the result for 998 and a valid output object. The answer is OK with 999. Then explain why returning OK with 1001 at the upper boundary would be a defect even if the window displays a number. A displayed result must satisfy the shared rule. If a check fails, record input, expected result and observed result before changing code. This makes the repair reproducible rather than a guess.</p>
 <p><a href="../../learning-computer-architecture/index.html">Review the prerequisite course</a>.</p>

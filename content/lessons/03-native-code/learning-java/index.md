@@ -1,5 +1,25 @@
 # Learning Java
 
+[Worked examples and video scripts in Java](../../../videos/scripts/learning-java/practical/index.md). Work through 12 examples, from printing a line to checking each row of a report.
+
+[Start part 2 at lesson 13](../../../videos/scripts/learning-java/practical/013/lesson.md). Learn to check the fields in a report, save a copy and test the result in Java.
+
+[Start part 3 at lesson 29](../../../videos/scripts/learning-java/practical/029/lesson.md). Keep the earlier values, find the matching name and check each change against two files.
+
+[Start part 4 at lesson 45](../../../videos/scripts/learning-java/practical/045/lesson.md). Use one command to see all four rows and another to show just the three changes.
+
+[Start part 5 at lesson 61](../../../videos/scripts/learning-java/practical/061/lesson.md). Find a misplaced bracket, point to it in the editor and check each line of a file.
+
+[Start part 6 at lesson 77](../../../videos/scripts/learning-java/practical/077/lesson.md). Build a calculator one operation at a time and check a file of expressions.
+
+[Start part 7 at lesson 93](../../../videos/scripts/learning-java/practical/093/lesson.md). Translate an expression into postfix order and check a file of calculations.
+
+[Start part 8 at lesson 109](../../../videos/scripts/learning-java/practical/109/lesson.md). Draw an expression tree, build it in code and use it to show the grouping in a file of calculations.
+
+[Start part 9 at lesson 125](../../../videos/scripts/learning-java/practical/125/lesson.md). Work out a value from an expression tree and check the answers in a file.
+
+[Start part 10 at lesson 141](../../../videos/scripts/learning-java/practical/141/lesson.md). Look up a word and find the lines where it occurs.
+
 ## Before the first exercise
 
 Java is a general-purpose language used in services, desktop applications and other systems. A Java compiler usually produces **bytecode**.
@@ -130,3 +150,8 @@ An invariant is a rule expected to remain true while a program works. The Java l
 - [Read a test failure and recompile the changed source](08-read-a-test-failure-and-recompile.md)
 - [Test the runnable JAR](09-test-the-runnable-jar.md)
 - [Check a C and Java translation](10-check-a-c-java-translation.md)
+
+## More practice · Word positions
+
+[Find words and phrases by position](../../../videos/scripts/learning-java/practical/index.md) · [Start at lesson 157](../../../videos/scripts/learning-java/practical/157/lesson.md)
+

@@ -1,0 +1,120 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/record-pointers.html
+
+PURPOSE:
+Practise C topics 98–99, 102 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Walk through an array of structures | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Walk through an array of structures</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 98–99, 102</p>
+
+<p>You already know how to read a single record. Now let a function work on one row of an array and check that a change to that row leaves the first one alone.</p>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Array · two records</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">index   label      planned  complete
+  0     Read          4         4
+  1     Write         4         3
+        ↑
+        &amp;reports[1] points to this record</pre></figure>
+
+<p>A structure describes the fields in one record. An array places several records of the same type in order. The expression <code>&amp;reports[1]</code> takes the address of the second record.</p>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>reports.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+
+struct Report {
+    const char *label;
+    unsigned planned;
+    unsigned complete;
+};
+
+static void show(const struct Report *row)
+{
+    if (row-&gt;complete &gt; row-&gt;planned) {
+        printf("%s: invalid count\n", row-&gt;label);
+        return;
+    }
+    printf("%s: %u pending\n", row-&gt;label,
+           row-&gt;planned - row-&gt;complete);
+}
+
+int main(void)
+{
+    struct Report reports[] = {{"Read", 4, 4}, {"Write", 4, 3}};
+    size_t count = sizeof reports / sizeof reports[0];
+    for (size_t i = 0; i &lt; count; ++i)
+        show(&amp;reports[i]);
+
+    struct Report *selected = &amp;reports[1];
+    if (selected-&gt;complete &lt; selected-&gt;planned)
+        ++selected-&gt;complete;
+    show(selected);
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/reports.c" download>Save reports.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>reports.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra reports.c -o reports.exe
+.\reports.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra reports.c -o reports
+./reports</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>Follow the two calls made by the loop. Read <code>row-&gt;complete</code> as <code>(*row).complete</code>.</li><li>The pointer <code>selected</code> now reaches the second record. Compare its counts before increasing the completed field.</li><li>Follow the final call to <code>show</code>. It reads the updated object directly.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Read: 0 pending
+Write: 1 pending
+Write: 0 pending</pre></figure>
+
+<p>The parameter of <code>show</code> points to a record it can only read through that pointer. The pointer in <code>main</code> can update the actual element. Neither operation copies the record.</p>
+
+<h3>If your result is different</h3>
+
+<p>Use the dot when you have the record itself, as in <code>reports[1].complete</code>. Use the arrow for a pointer. Compare counts before subtracting unsigned values.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Set the second completed count to 5 and rebuild. What changes?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>Both displays of the Write record say invalid count. The update condition is false. No subtraction takes place for that record.</p>
+
+</details>
+
+<p><strong>2.</strong> Replace <code>show(selected)</code> with <code>show(&amp;reports[0])</code>. Did that undo the edit?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>No. It changes only which record is printed. Print both again to verify the second one still holds its updated count.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="stream-functions.html">Previous · Choose a file function and check its result</a> · <a href="outline.html">All 120 topics</a> · <a href="qt-for-c.html">Next workshop · Call a C function from a Qt window</a></nav>
+
+</main></body></html>

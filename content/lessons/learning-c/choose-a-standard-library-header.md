@@ -129,6 +129,32 @@ On the Bash route, `-lm` names the maths library. Keep it after the
 source file in the GCC command. If a build reports an undefined reference
 to `sqrt`, check that the library appears in the link command.
 
+## Where did the conversion stop?
+
+A line of text can start with a number and still be unsuitable for a count. The library tells you where it stopped reading.
+
+1. In `count_text` change `"25"` to `"25ms"`. Leave the quotation marks in place.
+2. Read the call to `strtol`. It converts the two digits and leaves `end` pointing at the first letter.
+3. Rebuild and run. Find the test that looks for the end of the string.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Debugger · after strtol</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">count_text      2   5   m   s   \0
+                        ^
+                       end
+count          25</pre></figure>
+
+The conversion found a number, but `*end` is `'m'`. The program requires the entire string to represent a count. It reports `Expected a nonnegative count.`
+
+### Try it yourself
+
+Try `"0"` and then `""`. Both conversions return zero. How does the code tell them apart?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The digit advances `end`. An empty string leaves `end == count_text` because no digit was consumed. Restore `"25"` to see the square root again.
+
+</details>
+
 ## Exercise and explanation
 
 Replace `"25"` with `"25ms"`. The program rejects it because `end` points

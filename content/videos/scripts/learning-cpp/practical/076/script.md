@@ -1,0 +1,154 @@
+<!--
+Umicom Bits2Banking
+File: content/videos/scripts/learning-cpp/practical/076/script.md
+
+PURPOSE:
+  Demonstrate the C++ exercise “Check an expression file”.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+# C++ 076 · Check an expression file
+
+**Cast** · Sammy (@image2) and Islam (@image3) · **Target time** 3:52 including the demonstration
+
+**@image1** · [Illustration](trace.svg) · [Editor and PowerShell](screen.svg) · [Practice screen](practice.svg)
+
+**Prepare** · [Lesson](lesson.md) · [lesson76.cpp](lesson76.cpp) · [brackets.hpp](../069/brackets.hpp) · [expressions.txt](expressions.txt). Put the shared checker beside the main program. Keep the original five-line file visible.
+
+**PowerShell on Windows**
+
+```powershell
+g++ -std=c++17 -Wall -Wextra lesson76.cpp -o lesson76.exe
+.\lesson76.exe expressions.txt
+```
+
+**Bash on Ubuntu**
+
+```bash
+g++-13 -std=c++17 -Wall -Wextra lesson76.cpp -o lesson76
+./lesson76 expressions.txt
+```
+
+## 0:00–0:31 · Read the location as line and column
+
+*At the Umicom office workstation, Islam points to @image1. The first number is the line. The second is the column.*
+
+**Islam.** Sammy, my editor is showing five lines. The first number in the error list is two, then there’s a three. Where do I start?
+
+**Sammy.** Go to line two first. Then count along to column three. The colon separates those two numbers. Put your finger on that closing parenthesis. Now look one place to the left and tell me what kind of bracket was waiting to close.
+
+## 0:31–1:22 · Follow the example
+
+*Show the illustration on @image1. Open `expressions.txt`. Keep the third line blank. Trace the first two lines by hand. Mark the first wrong character on line 2, the opening left on line 4 and the unmatched closing on line 5.*
+
+![The checker reports columns 3, 2 and 1 on lines 2, 4 and 5. The blank line is counted.](trace.svg)
+
+**Islam.** Do we have to stop reading the file when that first expression fails?
+
+**Sammy.** We stop checking that particular line. We keep its first fault in the queue and carry on with a fresh stack for the next line. Once we’ve read the file we can show the messages in the same order you’ll find them in the editor.
+
+## 1:22–2:44 · Connect the checker to a text file
+
+**Islam.** Wouldn’t waiting.size give us the number of errors at the end?
+
+**Sammy.** Look at what happens between reading and printing. We remove a message each time we display it. By the end the queue is empty. Saving its size before the loop gives us the total for the summary and for the program’s exit status.
+
+*Switch @image1 to the editor. Zoom to the line below. `std::getline` reads a whole line, including an empty one. The stream check after the loop distinguishes a read problem from normal end of input. Copy the queue size before printing its contents. Run the program and pause on the result.*
+
+```cpp
+const auto errors = waiting.size();
+```
+
+![Editor and PowerShell mock-up for lesson76.cpp showing the initial result.](screen.svg)
+
+```text
+2:3 expected ] got )
+4:2 unclosed (
+5:1 unexpected ]
+Lines 5
+Errors 3
+```
+
+Check the status immediately after each run. Use `$LASTEXITCODE` in PowerShell or `echo $?` in Bash. For this exercise, 1 means bracket errors, 0 means no bracket errors and 2 means the command or the file could not be used. The first run should return 1.
+
+**Sammy.** The first location is `2:3`. The next is `4:2`, back on the opening parenthesis. The last is `5:1`. The blank third line explains why the final problem is on line five. We checked five lines and found three with bracket errors.
+
+## 2:44–3:52 · Try the change
+
+**Islam.** Can I correct the file and leave the checker exactly as it is?
+
+**Sammy.** Yes. Close the square bracket before the parenthesis on line two. Complete the pair on line four and add an opening square bracket on line five. Save the file. Run the same command again.
+
+*Pause for a prediction. In `expressions.txt` replace line 2 with `([])`, line 4 with `f(x)` and line 5 with `[]`. Keep line 3 blank. Save the file and run the same command. Show the saved file with an empty third line. Check the exit status after the repair.*
+
+![The blank third line still counts. The file now has no bracket errors.](practice.svg)
+
+**Sammy.** The three messages disappear. We still count five lines and now we have zero bracket errors. That’s the check we set out to make. It doesn’t tell us whether any of these expressions would evaluate to the right value.
+
+## Source for the recording
+
+Save [expressions.txt](expressions.txt) alongside the program. Copy these five lines as plain UTF-8 without a byte order mark. Leave line 3 empty. End line 5 with one newline. Do not copy line numbers into the file.
+
+```text
+a[i+(b)]
+([)]
+
+f(x
+]
+```
+
+```cpp
+#include <fstream>
+#include <iostream>
+#include <queue>
+#include <string>
+#include "brackets.hpp"
+
+struct Problem {
+    std::size_t line;
+    brackets::Result error;
+};
+
+int main(int argc, char* argv[]) {
+    if (argc != 2) {
+        std::cerr << "Supply one filename\n";
+        return 2;
+    }
+    std::ifstream input(argv[1]);
+    if (!input) {
+        std::cerr << "Cannot open file\n";
+        return 2;
+    }
+    std::queue<Problem> waiting;
+    std::size_t number = 0;
+    std::string text;
+    while (std::getline(input, text)) {
+        ++number;
+        if (!text.empty() && text.back() == '\r') text.pop_back();
+        auto result = brackets::check(text);
+        if (result.column != 0) waiting.push({number, result});
+    }
+    if (input.bad() || !input.eof()) {
+        std::cerr << "Cannot read file\n";
+        return 2;
+    }
+    const auto errors = waiting.size();
+    while (!waiting.empty()) {
+        auto item = waiting.front();
+        waiting.pop();
+        std::cout << item.line << ":" << item.error.column
+                  << " " << item.error.message << '\n';
+    }
+    std::cout << "Lines " << number << '\n';
+    std::cout << "Errors " << errors << '\n';
+    return errors == 0 ? 0 : 1;
+}
+```
+
+[Practise the example](lesson.md) · [Previous script](../075/script.md) · [Recording guide](../index.md) · [Next script](../077/script.md)

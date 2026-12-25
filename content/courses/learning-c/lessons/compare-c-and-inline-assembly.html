@@ -104,6 +104,23 @@ what your compiler chose, repeat your compile command with <code>-S</code> inste
 of linking and use <code>-o register_step.s</code>. The portable expression can
 be folded into a constant. Inline assembly is useful when you need a
 particular instruction, but it does not guarantee a faster loop.</p>
+
+<h2>Read the register instruction one piece at a time</h2>
+<p>Two compilers can give the same result without printing the same assembly. Follow one value instead of trying to match every line.</p>
+
+<ol><li>Look for <code>addl</code> inside the source string. In this syntax <code>$1</code> means the number one.</li><li>Follow <code>%0</code> to the first operand. The <code>+</code> says the operation reads and writes it. The <code>r</code> requests a general-purpose register.</li><li>Start with 7. Add 1 and follow the updated value back to <code>return value;</code>.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Instruction trace · x86-64 GCC</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Operand 0 before     7
+Operation           +1
+Operand 0 after      8</pre></figure>
+
+<p>The compiler chooses the register. The <code>cc</code> entry tells it that the instruction changes condition codes. The portable branch uses ordinary C to produce the same answer.</p>
+<h3>Try it yourself</h3>
+<p>Start with 15. What should the output be on a system that selects the fallback?</p>
+<details><summary>Check your answer</summary>
+<p>Both values are 16. The second label is <code>Direct C fallback</code>. Matching numbers alone cannot tell you which branch was compiled.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Change the starting count to zero. Both lines should now report one.
 You can also replace <code>register unsigned</code> with <code>unsigned</code> and compare the

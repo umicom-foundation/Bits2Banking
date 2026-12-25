@@ -148,6 +148,31 @@ If the file already exists, choose another new name. To investigate
 a wrong record, draw the byte numbers again. Choosing byte four would
 start at the second character of the second record.
 
+## Find the start of each record
+
+The offset is measured from the start of the file. Each record here contains a letter, a digit and one newline byte.
+
+1. Number the bytes from zero. Count the newline even though you normally see it as a line break.
+2. Trace the call to `fseek`. Position 3 lands on the letter H.
+3. Find the length passed to `fread`. It reads the newline too, although the final print uses only two characters.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Binary file · byte offsets</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Offset     0  1  2   3  4  5   6  7  8
+Byte       R  1 LF   H  2 LF   R  3 LF
+Record     first     second    third</pre></figure>
+
+LF stands for line feed. The letter H is the fourth byte, so there are three bytes before it.
+
+### Try it yourself
+
+Use `0L` as the offset in a practice copy and supply a new output filename. What should appear?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The program should display `Record at byte 0: R1`. Offset 9 would be just beyond the last byte. Seeking there cannot give you a complete fourth record.
+
+</details>
+
 ## Exercise and explanation
 
 Change `second_offset` to `2L * (long)sizeof records[0]`. With a new

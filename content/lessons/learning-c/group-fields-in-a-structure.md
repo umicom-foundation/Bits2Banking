@@ -115,6 +115,30 @@ Editor smoke checks: 3 pending
 Import checks: 0 pending
 ```
 
+## Follow the second report through the function
+
+There are two records in the array. Watch the same instructions produce a different answer when the pointer refers to the second record.
+
+1. Find the row beginning with `"Import checks"`. Read its two counts in declaration order.
+2. Compare 4 complete with 4 planned. The greater-than test is false.
+3. Change the final value in this row to `5U`. Rebuild and compare the lines.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · invalid second record</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Editor smoke checks: 3 pending
+Import checks: invalid counts</pre></figure>
+
+The function returns early for the second record. That keeps a larger unsigned value from being subtracted from a smaller one. The first record stays valid.
+
+### Try it yourself
+
+Set the final value to `3U`. Which field does `report->complete` now read on the second call?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+It reads the second record’s value of 3. Four planned minus three complete gives `Import checks: 1 pending`. The arrow selects a field through a pointer.
+
+</details>
+
 ## Exercise and explanation
 
 Change the completed count in the second record from four to five.

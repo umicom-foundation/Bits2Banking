@@ -131,6 +131,25 @@ gcc -std=c23 -Wall -Wextra -Wpedantic first_window.c -o first_window.exe @librar
 title bar differently. If the compiler cannot find <code>gtk/gtk.h</code>, check the
 GTK version command in the same shell. If the program cannot open a display,
 run it from a terminal inside a desktop session.</p>
+
+<h2>Which instruction changes the title?</h2>
+<p>Look at the window illustration again. The words across the top belong to the window. The message inside it belongs to a label.</p>
+
+<ol><li>Find <code>gtk_window_set_title</code>. Change only the quoted title to <code>"Pending checks"</code>.</li><li>Save, build and start the new executable. Compare the heading with the original illustration.</li><li>Close the window. Change the number in <code>gtk_label_new</code> to 2, build and run again.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>GTK4 · after the two edits</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">┌─ Pending checks ───────────────── × ┐
+│                                     │
+│   Pending checks: 2                 │
+│                                     │
+└─────────────────────────────────────┘</pre></figure>
+
+<p>The first edit changed the title. The second changed the label. Your desktop decides how the window border and title bar look.</p>
+<h3>Try it yourself</h3>
+<p>Widen the window. Then compare <code>0.0F</code> and <code>1.0F</code> in the alignment call. What moves?</p>
+<details><summary>Check your answer</summary>
+<p>The label text moves from the left to the right within the space given to the label. The title stays in the title bar. This is easiest to see when the window is much wider than the text.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Change only the label text to <code>Pending checks: 5</code>. Save, rebuild, and open the
 window again. The label changes to five while the title stays <code>Check report</code>

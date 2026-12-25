@@ -24,6 +24,26 @@ $env:Path = &quot;C:/msys64/ucrt64/bin;&quot; + $env:Path
 gcc --version</code></pre>
 <p>On Linux or another Bash environment, change to your checkout's labs/native/c-build-stages directory and run gcc --version. The commands below use forward slashes accepted by GCC on both hosts. Create the output directory once with New-Item -ItemType Directory -Force out in PowerShell, or mkdir -p out in Bash. Stop when a command reports an error.</p>
 <p>Linking needs a matching Umicom C SDK installed at C:/umicom/installed/umicom-c on Windows, or a prefix you choose on Linux. The lab README explains that one-time preparation. Preprocessing and compiling main.c do not need the SDK. <a href="../../learning-c/index.html">Learning C</a> provides a slower introduction to values and functions.</p>
+
+<h2>Find the right main function</h2>
+<p>There are two occurrences of <code>int main(void)</code> in this lab’s <code>main.c</code>. Why does GCC accept them both? Open the file and follow the quotation marks.</p>
+<p>The screenshot shows the same opening command from the earlier average exercise. For this lab the filename changes to <code>main.c</code>.</p>
+<p><img src="../../../assets/screenshots/c-average-open-command.png" alt="Terminal screenshot showing code followed by a space and average.c" style="max-width:100%;height:auto"></p>
+
+<ol><li>Use <code>Get-ChildItem -Name</code> in PowerShell or <code>ls</code> in Bash. Check for <code>main.c</code>, <code>runner.h</code>, <code>runner.c</code> and <code>test_runner.c</code>. If they are missing, check your folder before opening a file.</li><li>If you use the VS Code command, type <code>code main.c</code>. Otherwise use <strong>File → Open File</strong> and select the existing <code>main.c</code>.</li><li>Search for <code>int main(void)</code>. Find the occurrence outside quotes first. Then find the one on the line beginning <code>const char source[]</code>.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Editor · two places in main.c</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">int main(void)                   outer program
+{
+    const char source[] = "int main(void) { return " ...
+                           ^ text the outer program keeps</pre></figure>
+
+<p>The first occurrence defines a function. The second starts a piece of text stored in an array. Later the program gives that text to <code>LessonEvaluate</code>. The dots in this view mark the rest of the line. Leave the line intact in your file.</p>
+<h3>Try it yourself</h3>
+<p>If you open <code>test_runner.c</code>, you will find another <code>main</code> outside quotes. Is that a duplicate in the application?</p>
+<details><summary>Check your answer</summary>
+<p>It starts a separate test program. Look for the two <code>add_executable</code> lines in <code>CMakeLists.txt</code>. One mentions <code>main.c</code> and the other mentions <code>test_runner.c</code>. Each executable gets its own entry point.</p>
+</details>
+
 <h2>What the program does</h2>
 <p>Open main.c in your editor. The function main is where this hosted C program starts. It prepares text describing a second, very small program: int main(void) { return 6 * 7; }. LessonEvaluate compiles and runs that text through Umicom C. The outer program then prints Value: 42.</p>
 <p>There are two different execution layers. GCC builds the outer application for your processor and operating system. At runtime, Umicom C parses the inner text into a bounded instruction array and interprets it. The inner source is data until that explicit call.</p>

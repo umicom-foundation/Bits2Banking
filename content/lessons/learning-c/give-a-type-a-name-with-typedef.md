@@ -90,6 +90,31 @@ with an unrelated unsigned long. Here the fixed counts are in order.
 When the counts come from a user or a file, check them before
 subtracting as the earlier report did.
 
+## Read a declaration in two passes
+
+An unfamiliar type name is easier to read when you know where it was introduced. Start with `check_count pending` and look up `check_count`.
+
+1. Read the `typedef` from the end back to the beginning. Its last name is the alias.
+2. In the declaration of `pending` alone replace `check_count` with `unsigned long`.
+3. Build again. Compare every line with the original output.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Editor · equivalent declarations</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">check_count pending = planned - completed;
+
+unsigned long pending = planned - completed;</pre></figure>
+
+Use one declaration at a time. Both store the same type. The name makes the purpose clearer to a reader. The underlying type explains why the format is `%lu`.
+
+### Try it yourself
+
+If you change just the planned number to `12UL`, what should this version display?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+With five complete, seven remain. Restore the alias and run again. The same values appear. The alias alone cannot prevent a completed count from exceeding the plan.
+
+</details>
+
 ## Exercise and explanation
 
 Change `completed` to `8UL`. All checks are complete and pending

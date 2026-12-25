@@ -39,6 +39,29 @@ gcc --version</code></pre>
 <li>Follow the executable's dependency back to the runner.</li>
 <li>Compare that graph with the manual command above.</li>
 </ol>
+
+<h2>Build the same program with CMake</h2>
+<p>Try this route from the lab folder after the SDK is installed. Use a new build directory called <code>build</code> or continue in one already configured for this copy and SDK. In CMake, a target is a named item you can ask the build system to produce.</p>
+<p><strong>PowerShell with Ninja</strong></p>
+<pre><code>cmake -S . -B build -G Ninja -DCMAKE_PREFIX_PATH="C:/umicom/installed/umicom-c"
+cmake --build build --target btb-build-stages
+.\build\btb-build-stages.exe</code></pre>
+<p><strong>Bash with Ninja</strong></p>
+<pre><code>cmake -S . -B build -G Ninja -DCMAKE_PREFIX_PATH="/absolute/path/to/umicom-c/installed/lesson-sdk"
+cmake --build build --target btb-build-stages
+./build/btb-build-stages</code></pre>
+
+<ol><li>Run the first line for your operating system. Replace the example SDK prefix with the actual installation folder. Stop if CMake cannot locate <code>UmicomC</code>.</li><li>Use the second line to request the application. The build system also builds the runner it needs.</li><li>Run the third line only after the build finishes successfully. Compare the number with the product of the default factor and 7.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · application output with the default factor</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Value: 42</pre></figure>
+
+<p>The <code>-S .</code> option names the source folder. The <code>-B build</code> option puts the generated build files elsewhere. The path after <code>CMAKE_PREFIX_PATH</code> points CMake to the installed SDK. It should contain the installation’s include and library directories.</p>
+<h3>Try it yourself</h3>
+<p>The executable printed 35. Where would you look before changing the link command?</p>
+<details><summary>Check your answer</summary>
+<p>Check whether the factor was set to 5 in the source or the options for the application. Confirm that you ran the executable you just built. Generating a separate <code>main-five.i</code> file alone cannot change this executable.</p>
+</details>
+
 <h2>Diagnose rather than guess</h2>
 <p>If a header is missing, check include paths and SDK installation. If a library is missing, inspect the prefix's library directory. If symbols remain unresolved, confirm the actual archive and target dependency. If formats are incompatible, compare compiler target, processor architecture and runtime; renaming the archive cannot repair incompatibility.</p>
 <h2>Exercise</h2>

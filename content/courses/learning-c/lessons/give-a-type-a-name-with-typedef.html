@@ -85,6 +85,23 @@ an unsigned long, so the name alone cannot stop you mixing counts
 with an unrelated unsigned long. Here the fixed counts are in order.
 When the counts come from a user or a file, check them before
 subtracting as the earlier report did.</p>
+
+<h2>Read a declaration in two passes</h2>
+<p>An unfamiliar type name is easier to read when you know where it was introduced. Start with <code>check_count pending</code> and look up <code>check_count</code>.</p>
+
+<ol><li>Read the <code>typedef</code> from the end back to the beginning. Its last name is the alias.</li><li>In the declaration of <code>pending</code> alone replace <code>check_count</code> with <code>unsigned long</code>.</li><li>Build again. Compare every line with the original output.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Editor · equivalent declarations</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">check_count pending = planned - completed;
+
+unsigned long pending = planned - completed;</pre></figure>
+
+<p>Use one declaration at a time. Both store the same type. The name makes the purpose clearer to a reader. The underlying type explains why the format is <code>%lu</code>.</p>
+<h3>Try it yourself</h3>
+<p>If you change just the planned number to <code>12UL</code>, what should this version display?</p>
+<details><summary>Check your answer</summary>
+<p>With five complete, seven remain. Restore the alias and run again. The same values appear. The alias alone cannot prevent a completed count from exceeding the plan.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Change <code>completed</code> to <code>8UL</code>. All checks are complete and pending
 becomes zero. Change the spelling of just one declaration from

@@ -95,6 +95,24 @@ int main(void)
 }
 </code></pre>
 <p><img src="../../../assets/illustrations/learning-c/text-editor-first-check-mockup.png" style="max-width:100%;height:auto" alt="Text editor mock-up with the complete release check program in first_check.c"></p>
+
+<h2>Check what the editor actually saved</h2>
+<p>The tab tells you which file you’re editing. The compiler will read the copy on disk. Let’s check that copy before we ask a compiler to use it.</p>
+
+<ol><li>Save the listing with <code>Ctrl+S</code>. In the VS Code screenshot above, the white dot beside the tab name means there’s an unsaved change. The tab in your exercise should say <code>first_check.c</code>.</li><li>Open a terminal in <code>first-c-check</code>. In PowerShell type <code>Get-ChildItem -Name</code>, then <code>Get-Content .\first_check.c</code>. In Bash use <code>ls</code>, then <code>cat first_check.c</code>.</li><li>Find the two lines beginning with <code>const int</code>. Compare the numbers with those in your editor.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Saved file · first_check.c</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">const int expected = 4;
+const int recorded = 4;
+
+if (recorded == expected) {</pre></figure>
+
+<p>The two single equals signs set the initial values. The double equals sign asks a question. Would these two values compare equal? Here they would.</p>
+<h3>Practise finding the right file</h3>
+<p>In your editor, change <code>recorded</code> to <code>3</code> and save. Read the file again in the terminal. Which number should have changed? Restore <code>4</code> before the next lesson.</p>
+<details><summary>Check your answer</summary>
+<p>Only the second number changes. If both are still 4, check the editor’s full path and the terminal’s current folder. If the name ends in <code>.c.txt</code>, use Save As with the file type set to All files.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Close the file tab and reopen <code>first_check.c</code> from your practice folder. Check that <code>recorded</code> still says <code>4</code>. Reopening the file shows what the editor saved to disk. If Windows shows <code>first_check.c.txt</code>, turn on <strong>File name extensions</strong> in File Explorer and rename the practice file to <code>first_check.c</code> before continuing.</p>
 <details><summary>Compare the same decision in other languages</summary>

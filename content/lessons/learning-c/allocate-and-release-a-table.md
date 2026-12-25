@@ -117,6 +117,31 @@ their pointers to `free`. Do not read through an old pointer to a
 released block. The counts here are small and fixed. The next lesson
 checks the size calculation for a larger requested capacity.
 
+## Mark one row as reviewed
+
+The two allocations have the same number of entries. They do different jobs. One holds measurements and the other records which ones you have examined.
+
+1. Find the last assignment to `times`. On the next line type `reviewed[1] = 1U;` before the loop.
+2. Save and rebuild. Find the second line of output.
+3. Compare the human-readable check number with the array position used in your edit.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · second review flag set</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Check 1: 12 ms, reviewed: 0
+Check 2: 18 ms, reviewed: 1
+Check 3: 15 ms, reviewed: 0</pre></figure>
+
+The loop prints the index plus one. `calloc` supplied zero bits for the unsigned flags. The program had to write each measurement before reading it from the space supplied by `malloc`.
+
+### Try it yourself
+
+Which two entries should you set if only the first and last checks were reviewed?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Set `reviewed[0]` and `reviewed[2]` to 1 and leave the middle flag at zero. Keep both allocation checks and both calls to `free`. Each allocation has its own lifetime.
+
+</details>
+
 ## Exercise and explanation
 
 Insert `reviewed[1] = 1U;` after assigning the durations. Only Check 2

@@ -1,0 +1,165 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/qt-for-c.html
+
+PURPOSE:
+Practise C topics 107 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Call a C function from a Qt window | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Call a C function from a Qt window</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 107</p>
+
+<p>In the GTK4 exercise you clicked a button to complete one check. Use the same task to see what changes when a Qt window calls a C function. The count must stop at zero.</p>
+
+<p>Qt Widgets exposes a C++ interface. The counter in this example is a C function. A short C++ file creates the window and connects a click to the function. CMake compiles each file in its own language.</p>
+
+<h2>Prepare the desktop tools</h2>
+
+<p>Use a desktop with a graphical session. Create a new folder named <code>qt-check</code>. You need C and C++ compilers, CMake, Ninja and the Qt 6 Widgets development files built for the same toolchain.</p>
+
+<p><strong>Windows.</strong> In an up-to-date MSYS2 UCRT64 terminal, install the missing packages. Review the package list when prompted.</p>
+
+<pre><code class="language-bash">pacman -S --needed mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-cmake mingw-w64-ucrt-x86_64-ninja mingw-w64-ucrt-x86_64-qt6-base</code></pre>
+
+<p>Then open PowerShell in <code>qt-check</code>. For the default installation, set the path in this window.</p>
+
+<pre><code class="language-powershell">$env:Path = 'C:\msys64\ucrt64\bin;' + $env:Path
+Get-Command gcc, g++, cmake, ninja</code></pre>
+
+<p><strong>Ubuntu 24.04.</strong> In Bash, install the development packages if needed. Open the project folder in the same terminal.</p>
+
+<pre><code class="language-bash">sudo apt update
+sudo apt install build-essential cmake ninja-build qt6-base-dev</code></pre>
+
+<h2>Save four files together</h2>
+
+<p>Use the filenames shown. Start with the shared declaration and C implementation. Then type the window and build files. A button can serve as a window by itself, so this exercise needs no separate layout.</p>
+
+<h3>checks.h</h3>
+
+<pre><code class="language-c">#ifndef CHECKS_H
+#define CHECKS_H
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+unsigned complete_one(unsigned pending);
+
+#ifdef __cplusplus
+}
+#endif
+#endif</code></pre>
+
+<p><a href="../../../labs/native/c-outline/checks.h" download>Save checks.h</a></p>
+
+<h3>checks.c</h3>
+
+<pre><code class="language-c">#include "checks.h"
+
+unsigned complete_one(unsigned pending)
+{
+    return pending == 0 ? 0 : pending - 1;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/checks.c" download>Save checks.c</a></p>
+
+<h3>window.cpp</h3>
+
+<pre><code class="language-cpp">#include "checks.h"
+#include &lt;QApplication&gt;
+#include &lt;QPushButton&gt;
+#include &lt;QString&gt;
+
+int main(int argc, char **argv)
+{
+    QApplication app(argc, argv);
+    QPushButton button;
+    button.setWindowTitle("Check report");
+    button.resize(310, 90);
+    unsigned pending = 3;
+    auto refresh = [&amp;button, &amp;pending]() {
+        button.setText(QString("Pending checks: %1").arg(pending));
+        button.setEnabled(pending != 0);
+    };
+    refresh();
+    QObject::connect(&amp;button, &amp;QPushButton::clicked, &amp;button, [&amp;]() {
+        pending = complete_one(pending);
+        refresh();
+    });
+    button.show();
+    return app.exec();
+}</code></pre>
+
+<h3>CMakeLists.txt</h3>
+
+<pre><code class="language-cmake">cmake_minimum_required(VERSION 3.21)
+project(CheckReport LANGUAGES C CXX)
+find_package(Qt6 REQUIRED COMPONENTS Widgets)
+add_executable(check_report checks.c window.cpp)
+target_compile_features(check_report PRIVATE c_std_17 cxx_std_17)
+target_link_libraries(check_report PRIVATE Qt6::Widgets)</code></pre>
+
+<h2>Build and open the window</h2>
+
+<p>In the folder containing <code>CMakeLists.txt</code> run these lines one at a time. Stop at the first error.</p>
+
+<pre><code class="language-text">cmake -S . -B build -G Ninja
+cmake --build build</code></pre>
+
+<p>In PowerShell run <code>.\build\check_report.exe</code>. In Bash run <code>./build/check_report</code>. The terminal stays occupied while the window is open.</p>
+
+<h2>Follow the result</h2>
+
+<ol><li>Before the window appears, <code>refresh</code> displays 3 and enables the button. A Qt application then waits for events in <code>app.exec()</code>.</li><li>Click once. Qt emits its <code>clicked</code> signal. The connected function calls <code>complete_one</code> in C, stores the result, then refreshes the button.</li><li>Click twice more. At zero the button becomes disabled. Close the window to finish.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Qt Widgets · first and final states</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">┌─ Check report ──────────── × ┐
+│     [ Pending checks: 3 ]    │
+└──────────────────────────────┘
+             ↓ three clicks
+┌─ Check report ──────────── × ┐
+│     [ Pending checks: 0 ]    │
+└──────────────────────────────┘
+          Button disabled</pre></figure>
+
+<p>The shared header uses <code>extern "C"</code> when the C++ compiler reads it. This lets the C++ caller find the name exported by the C file. The small functions inside <code>main</code> are C++ lambdas. They use the same button and counter while the event loop runs.</p>
+
+<figure style="margin:1.3em 0;background:#eef5fb;border:1px solid #b2c6d7;padding:1em;border-radius:10px"><figcaption style="color:#1a3448;font-weight:bold;text-align:left">Check report · window mock-up</figcaption><div style="display:flex;flex-wrap:wrap;gap:1.2em;justify-content:space-evenly"><div style="flex:1 1 220px;max-width:350px"><p style="color:#18324a;margin:.4rem 0;font-weight:600">After the first click</p><div style="background:#f6f6f6;border:1px solid #8496a5;border-radius:8px;overflow:hidden;box-shadow:0 3px 8px #193a5422"><div style="display:flex;justify-content:space-between;padding:.45rem .75rem;font-size:.9em;color:#16304a;background:#e8ebef;border-bottom:1px solid #cad3da"><strong>Check report</strong><span aria-hidden="true">−　□　×</span></div><div style="margin:8px;padding:1.25rem .2rem;border-radius:5px;border:1px solid #006b98;background:#e0f2ff;color:#103850;text-align:center">Pending checks: 2</div></div><p style="color:#24445a;font-size:.9em;margin:.4rem 0">The button accepts a click.</p></div><div style="flex:1 1 220px;max-width:350px"><p style="color:#18324a;margin:.4rem 0;font-weight:600">After the third click</p><div style="background:#f6f6f6;border:1px solid #8496a5;border-radius:8px;overflow:hidden;box-shadow:0 3px 8px #193a5422"><div style="display:flex;justify-content:space-between;padding:.45rem .75rem;font-size:.9em;color:#16304a;background:#e8ebef;border-bottom:1px solid #cad3da"><strong>Check report</strong><span aria-hidden="true">−　□　×</span></div><div style="margin:8px;padding:1.25rem .2rem;border-radius:5px;border:1px solid #bcc4cc;background:#ebedef;color:#575f66;text-align:center">Pending checks: 0</div></div><p style="color:#24445a;font-size:.9em;margin:.4rem 0">The button is disabled.</p></div></div></figure>
+
+<h3>If your result is different</h3>
+
+<p>If CMake cannot find Qt6, check that you installed the development package for your compiler. For a separate Qt installation supply its matching installation prefix with <code>-DCMAKE_PREFIX_PATH=...</code>. On Windows use the same PowerShell window at launch so it can find the Qt libraries.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Set the initial count to 1. Do you need to change a second copy of the label?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>No. The initial display and every click use the same refresh function. One click now disables the button.</p>
+
+</details>
+
+<p><strong>2.</strong> What happens if the count starts at zero? Why keep the check in C?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>The first refresh disables the button. The C function also returns zero when called with zero, so another caller cannot make the unsigned counter wrap by subtracting from zero.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="record-pointers.html">Previous · Walk through an array of structures</a> · <a href="outline.html">All 120 topics</a> · <a href="../index.html">Learning C</a></nav>
+
+</main></body></html>

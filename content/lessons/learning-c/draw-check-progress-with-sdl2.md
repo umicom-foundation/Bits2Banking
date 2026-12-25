@@ -161,6 +161,32 @@ gcc-14 -std=c23 -Wall -Wextra -Wpedantic draw_check_progress.c $(pkg-config --cf
 
 Look for `Release checks: 3 of 4` in the title and a filled bar that ends three quarters of the way across the track. Press Escape to close it. If the Windows executable reports a missing SDL DLL, make sure the UCRT64 `bin` directory is on the same terminal's `Path` when you run it. If SDL cannot start video on Linux, try from a graphical desktop session.
 
+## Separate the width from the position
+
+The track begins 40 pixels from the left of the drawing area. Its width is 400 pixels. The width of the filled section does not include that margin.
+
+1. Divide the track into four equal parts. Each part represents one completed check.
+2. Mark three of those parts. Add the 40-pixel starting position to the filled width to find the boundary.
+3. Set `completed` to 1, rebuild and compare the new window with the original illustration.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>SDL2 · equal sections of the track</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">1 of 4    [████│    │    │    ]   100 px
+2 of 4    [████│████│    │    ]   200 px
+3 of 4    [████│████│████│    ]   300 px
+4 of 4    [████│████│████│████]   400 px</pre></figure>
+
+The original filled region begins at x = 40 and ends just before x = 340. The shorter fill ends just before x = 140. The track stays in the same place.
+
+### Try it yourself
+
+With three checks complete, what happens if integer division is done first in `completed / total * track.w`?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Three divided by four as integers gives zero. Multiplying that zero by 400 leaves the bar empty. The example multiplies first with small values and a positive total.
+
+</details>
+
 ## Exercise and explanation
 
 Change `completed` from `3` to `1`, then build and run again. The title should read `Release checks: 1 of 4` and the fill should be 100 pixels wide. Changing only `completed` works because the title and rectangle use the same value. Try closing the rebuilt window with the title-bar close button as well as with Escape.

@@ -100,6 +100,24 @@ Return values: 0, then 4, then 6, then 9
 calls can exhaust the call stack. For a large flat list, an ordinary
 loop is easier to bound. If real inputs can be large, check that the
 total fits the result type before adding it.</p>
+
+<h2>Read the calls on the way back</h2>
+<p>The call with three entries cannot return its answer until the call with two entries finishes. Follow the return values from the smallest call upwards.</p>
+
+<ol><li>Write the indexes 0, 1 and 2 above the values 4, 2 and 3.</li><li>Begin with count zero. The function returns before it tries to read any element.</li><li>For each larger count add the element at <code>count - 1</code> to the previous answer.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Call stack · return values</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">count 0    no element          0
+count 1    checks[0] + 0   =   4
+count 2    checks[1] + 4   =   6
+count 3    checks[2] + 6   =   9</pre></figure>
+
+<p>The last element contributes to the final answer. The array stays in place. Each call receives a smaller count.</p>
+<h3>Try it yourself</h3>
+<p>Pass <code>group_count - 1U</code> instead of <code>group_count</code> for this three-element array. Which number disappears?</p>
+<details><summary>Check your answer</summary>
+<p>The function now handles only the first two entries. The 3 at index 2 disappears from the calculation and the result is 6. For a very long table a loop avoids one pending call per element.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Change the call in <code>printf</code> to <code>sum_checks(checks, 2U)</code>. Only the first
 two groups count, so the result is six. Then use <code>sum_checks(checks, 0U)</code>:

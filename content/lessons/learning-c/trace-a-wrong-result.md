@@ -142,6 +142,32 @@ Change the operator in `planned + pending` to minus, then rebuild.
 The output should be `Completed checks: 2`. Remove the temporary
 trace from your practice copy once you have used it.
 
+## Choose a second case that can expose the error
+
+One correct answer can hide the wrong calculation. With no pending checks, addition and subtraction happen to give the same answer.
+
+1. Keep the original faulty expression in a separate practice copy. Use `completed_checks(5, 0)` and record its answer.
+2. Try `completed_checks(5, 5)` in that same copy. All five checks are pending, so none can be complete.
+3. Run both cases again with the corrected subtraction. Compare each result with your prediction.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Debugger watch · planned is 5</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">pending     planned + pending     planned - pending
+      0               5                     5
+      3               8                     2
+      5              10                     0</pre></figure>
+
+The first row can’t distinguish the two expressions. The last row does. Ten completed checks would exceed the whole plan.
+
+### Find a useful check without a debugger
+
+Given a valid plan, which two counts must add up to the planned number? Apply that check to the original answer of 8.
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Completed plus pending must equal planned. Eight plus three is eleven, so the answer fails that check. Two plus three gives the planned five. This gives you a second way to verify the fix.
+
+</details>
+
 ## Exercise and explanation
 
 After correcting the operator, try five planned and five pending. Zero

@@ -6,20 +6,31 @@
 [Begin the five-lesson C basics course](equipment-desk/index.md). Set up your tools, work with whole numbers and build a program that keeps an equipment loan count.
 -->
 
+<!-- The first seven lessons now have one concrete outcome. Keep the earlier overview here for comparison.
 Learn how a C program goes from a text file to something your computer can
 run. Then work through short programs before moving on to records, files
 and applications. If files, folders and terminals are new to you, begin with
 [Introduction to Computers](../00-getting-started/index.md).
+-->
+
+You’ll make a program that writes a line of text. You’ll then replace part of the message with a number the program calculates. By the end of the first seven lessons you’ll be able to change a calculation, decide when it should run, repeat it and check its result.
+
+If you’ve never saved a file or opened a terminal, start with [Introduction to Computers](../00-getting-started/index.md).
 
 ## Before the first exercise
 
+<!-- The introduction and setup now form a single sequence. Preserve the original starting links for review.
 C is a general-purpose programming language used in operating systems, embedded devices and libraries. A C **compiler** translates source into another form, usually machine code for a particular processor.
 
 [Read the introduction to C](../../start/language-introductions/c.md)
 
 1. [Set up the C tools](foundations/01-set-up-the-c-tools.md) in PowerShell or Bash.
 2. [Learn how a C program fits together](foundations/02-understand-c-building-blocks.md) before writing code.
+-->
 
+1. [What is C?](../../start/language-introductions/c.md) See where the language is used.
+2. [Set up the C tools](foundations/01-set-up-the-c-tools.md). Stop when the compiler shows its version and you can find the practice folder.
+3. [How a C program fits together](foundations/02-understand-c-building-blocks.md) explains the two files you’ll see when you build your first program.
 
 <!-- The project now follows the lessons that teach its prerequisites. The earlier placement is preserved for review.
 ## Begin with one small project
@@ -36,7 +47,13 @@ After the introductory journey, start with First programs. Leave the systems-pro
 
 [Beginner sequence](../../start/learning-sequence.md) · [Browser course](../../courses/learning-c/index.html)
 
+<!-- The guided average listing remains in project practice below, after readers learn how to display values.
 [Read the first listing with Sammy](../../start/visitor-recovery-c/index.md). Follow `average.c` through the editor, keyboard input, calculation and compiler. Each step includes a short video script and its screen images.
+-->
+
+
+
+[Find a lesson in the 120-topic C guide](workshops/outline.md). Each topic includes a task to try. If you already know the basics, you can go straight to the [workshop on reading three numbers](workshops/read-three-numbers.md).
 
 ## First programs
 
@@ -44,7 +61,11 @@ After the introductory journey, start with First programs. Leave the systems-pro
 Read, build, calculate, choose, repeat and call functions.
 -->
 
+<!-- Keep the former summary. The first two lessons now share a working folder.
 Start here to practise printing, variables, keyboard input, decisions, `for` and `while` loops, and functions. Use the [C23 keyword index](../03-native-code/c23-keyword-reference/index.md) as you meet new words.
+-->
+
+Begin with Lesson 1. Keep the same folder open for Lesson 2. If you come across an unfamiliar word later, look it up in the [C keyword index](../03-native-code/c23-keyword-reference/index.md).
 
 1. [Your first C program](01-read-your-first-program.md)
 2. [Build and run your first C program](02-build-and-run-one-step.md)
@@ -53,8 +74,15 @@ Start here to practise printing, variables, keyboard input, decisions, `for` and
 5. [Repeating work with a loop](05-repeat-with-a-boundary.md)
 6. [Writing and calling a function](06-functions-with-a-contract.md)
 7. [Test what you promised and understand failures](07-check-results-and-errors.md)
+### More practice in your editor
+
+<!-- Keep the earlier numbering. These exercises follow the seven main lessons.
 8. [Type and save a C file in your editor](type-and-save-your-first-check.md)
 9. [Build, run and test your first C check](build-run-and-test-your-first-check.md)
+-->
+
+1. [Type and save a C file in your editor](type-and-save-your-first-check.md)
+2. [Build, run and test your first C check](build-run-and-test-your-first-check.md)
 
 ## Practise with a project
 
@@ -292,3 +320,8 @@ Use GNU `ed` to open, update and check a short practice file from a terminal.
 1. [Open a file and show its lines in ed](open-and-list-a-file-in-ed.md)
 2. [Edit and save the report notes](change-and-save-a-file-in-ed.md)
 3. [Move, copy and find lines in ed](move-copy-and-find-lines-in-ed.md)
+
+## More practice · Word positions
+
+[Track words in a report](../../videos/scripts/learning-c/practical/index.md) · [Start at lesson 121](../../videos/scripts/learning-c/practical/121/lesson.md)
+

@@ -42,3 +42,5 @@ A host application can keep a bounded set of objects. A root is an explicit star
 The arena remains the same fixed size after a collection. The caller still owns that storage. The collector follows its recorded handle edges, and the caller tracks operating-system resources separately.
 
 [Previous step — Display a number and a Boolean](09-print-and-return.md) · [Workshop contents](index.md)
+
+[Continue at lesson 11 · Count complete weeks](../../../videos/scripts/learning-umicom-c/weeks/011/lesson.md) · [Video script 11](../../../videos/scripts/learning-umicom-c/weeks/011/script.md)

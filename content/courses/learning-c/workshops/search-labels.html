@@ -1,0 +1,102 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/search-labels.html
+
+PURPOSE:
+Practise C topics 56, 58, 77 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Find a substring in an array of labels | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Find a substring in an array of labels</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 56, 58, 77</p>
+
+<p>A check report groups entries under headings. You want to find the word “hold” even when it appears after a prefix. A prefix test checks only the start. A substring search can find it further along.</p>
+
+<p>The table below holds pointers to three separate strings. <code>strstr</code> returns the address of the first match in a string, or a null pointer when the text is absent.</p>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Count from the first character</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">index   0 1 2 3 4 5 6 7 8
+text    R u n :   h o l d
+                  ↑ match</pre></figure>
+
+<h2>Type the program</h2>
+
+<p>In your practice folder, create <code>find_label.c</code>. Type the program and save the file. If you need a compiler, follow <a href="../../../lessons/learning-c/foundations/01-set-up-the-c-tools.md">Set up the C tools</a>.</p>
+
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void)
+{
+    const char *labels[] = {"Run: hold", "Run: pass", "File: hold"};
+    const char *key = "hold";
+    size_t count = sizeof labels / sizeof labels[0];
+
+    for (size_t i = 0; i &lt; count; ++i) {
+        const char *hit = strstr(labels[i], key);
+        if (hit != NULL)
+            printf("Row %zu, index %td: %s\n", i + 1, hit - labels[i], hit);
+    }
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/find_label.c" download>Save find_label.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved <code>find_label.c</code>. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra find_label.c -o find_label.exe
+.\find_label.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra find_label.c -o find_label
+./find_label</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>Count the three pointers in the array. Each one starts a separate search.</li><li>On the first row count the colon and space as characters. The match starts at index 5.</li><li>Skip the subtraction on the row with no match. On the last row count the extra letter in File.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Row 1, index 5: hold
+Row 3, index 6: hold</pre></figure>
+
+<p>Subtracting two positions in the same array gives a distance of type <code>ptrdiff_t</code>. The format <code>%td</code> prints that distance. The displayed row numbers start at one, while character indices start at zero.</p>
+
+<h3>If your result is different</h3>
+
+<p>If no entries appear, compare the case of each letter. <code>Hold</code> and <code>hold</code> are different. Subtract positions only after confirming that a match exists.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Search for <code>"Run"</code>. Does the last field contain just the matching letters?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>Both matches start at zero. Printing <code>hit</code> with <code>%s</code> displays the entire suffix, so the lines end with Run: hold and Run: pass.</p>
+
+</details>
+
+<p><strong>2.</strong> Try the empty string as the key. What should an application do with this result?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>An empty string matches at the start of every string. If the intended interface requires a search term, check <code>key[0]</code> before entering the loop.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="allocate-a-string.html">Previous · Allocate enough space for a copy</a> · <a href="outline.html">All 120 topics</a> · <a href="evaluate-a-polynomial.html">Next workshop · Evaluate a polynomial without a special library</a></nav>
+
+</main></body></html>

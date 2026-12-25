@@ -102,6 +102,32 @@ Checks left over: 2
 Batches needed: 4
 ```
 
+## When do you need another batch?
+
+Keep the capacity at five. The best place to check the calculation is either side of an exact multiple of five.
+
+1. Change `checks` to `14U`. Save, rebuild and run. Record the number of full batches and the number left over.
+2. Try `15U` and `16U` in turn. Change only the number of checks.
+3. Read the conditional expression once for each row. When the remainder is zero it adds nothing.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Calculation trace · capacity 5</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Checks    Full    Left over    Needed
+    14       2            4         3
+    15       3            0         3
+    16       3            1         4</pre></figure>
+
+At 15, the third batch is full. At 16, one check has nowhere to go. That single check is enough to require a fourth batch.
+
+### Try a different capacity
+
+Use `17U` checks and `8U` places per batch. What changes if one more place is available in each batch?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+Eight places give two full batches with one left over, so you need three. Nine places give one full batch with eight left over, so you need two. Keep the capacity positive. C does not define integer division or remainder with a zero divisor.
+
+</details>
+
 ## 4. Read expressions in the right order
 
 C gives some operators higher **precedence**, meaning they bind to their

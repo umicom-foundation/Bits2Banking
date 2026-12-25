@@ -44,6 +44,30 @@ gcc -std=c23 -S -O0 -g main.c -o out/main.s
 
 Open the file as text. Search for main and LessonEvaluate. You should find code associated with main and a reference to the external function. Exact labels, prefixes, instruction spelling and calling conventions depend on the target. Do not compare the file byte for byte with a screenshot from another machine.
 
+## Locate a call in the listing
+
+Start with one question you can answer without knowing the processor’s instruction set. Where does the outer program ask someone else to evaluate its text?
+
+1. In `main.c` find the line containing `if (!LessonEvaluate`. Read the three arguments aloud as the source, its length and a place for the answer.
+2. Open `out/main.s` as text. Search for `LessonEvaluate`. If your first match is a declaration or a debug entry, keep looking inside the code for `main`.
+3. Look at the operation near the name. On x86 you might see `call` and on Arm you might see `bl`. Keep the spelling from your own file.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Annotated listing · possible call sites</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">x86 example      call  LessonEvaluate
+Arm example      bl    LessonEvaluate</pre></figure>
+
+These are alternatives for different targets. A toolchain can add a prefix or call through a table. In either case, look for the transfer to the function before trying to explain each instruction around it.
+
+### Try it yourself
+
+Should you expect to see an instruction that multiplies 6 by 7 at this point in `main`? Where does that expression live?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The multiplication belongs to the embedded source. GCC builds code that passes the text to `LessonEvaluate`. Finding a multiply instruction elsewhere would not by itself prove which C expression it came from.
+
+</details>
+
 ## Read in layers
 
 1. Find the text representing the embedded arithmetic program.

@@ -16,7 +16,18 @@ MIT
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Variables and simple calculations — Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
 <link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico">
 </head><body><a href="#main">Skip to lesson</a><header><strong>Bits2Banking · Learning C</strong></header><main id="main"><p>First programs · Lesson 3 of 7</p><h1>Variables and simple calculations</h1><aside aria-label="Course position"><p>First programs · Lesson 3 of 7.</p><p>Before this lesson: <a href="02-build-and-run-one-step.html">Build and run your first C program</a>.</p></aside>
-<p>A message can contain a result that changes. This lesson introduces variables: named places for values. We will count unfinished lessons using the same small numbers throughout.</p><h2>Choose a type for a value</h2>
+<!-- The first calculation uses one type. Keep the earlier introduction and separate the wider type reference from the first example.
+<p>A message can contain a result that changes. This lesson introduces variables: named places for values. We will count unfinished lessons using the same small numbers throughout.</p>
+-->
+
+<p>In <code>hello.c</code> the message was fixed. How would you display a number that might be different each time the program runs?</p>
+<p>Start with a whole number. In C we call that an <strong>integer</strong> and use the word <code>int</code>. A <strong>variable</strong> gives a value a name so that we can use it again. If the program needs to keep track of a total, we can call the variable <code>total</code>.</p>
+<p>You’ll only need <code>int</code> for the first calculation. The reference below shows some other choices you’ll meet later.</p>
+
+<details>
+<summary>Reference · other types, number ranges and division</summary>
+
+<h2>Choose a type for a value</h2>
 <table>
 <thead>
 <tr>
@@ -62,12 +73,53 @@ discards the fraction, giving <code>3</code>. <code>7 / 2.0</code> converts <cod
 the operation, giving <code>3.5</code>. Assigning <code>7 / 2</code> to a <code>double</code> later produces
 <code>3.0</code>, because the fraction has already gone. This difference matters when
 you <a href="average-three-response-times.html">average three response times</a>.</p>
+</details>
+
 <h2>1. Start with the question</h2><p>There are five lessons in a reading plan. Two are complete. How many remain? On paper, calculate <code>5 - 2 = 3</code>. A program can perform the same subtraction.</p><h2>2. Give each value a name</h2><pre><code>int total = 5;
 int completed = 2;
 int remaining = total - completed;</code></pre><p><code>int</code> tells C that a value is an integer: a whole number such as 0, 2 or 5. The name after it identifies the variable. <code>=</code> gives the variable its starting value. Each semicolon ends a statement, which is one complete instruction.</p><p>In the third line, C reads the values of <code>total</code> and <code>completed</code>, subtracts them and stores the result in <code>remaining</code>. The variable names help people understand what the numbers mean.</p><pre>Name        Value after these three statements
 total       5
 completed   2
-remaining   3</pre><h2>3. Display a number</h2><pre><code>printf("Remaining: %d\n", remaining);</code></pre><p><code>printf</code> is another function declared in <code>stdio.h</code>. It can combine fixed text with values. <code>%d</code> marks the position where an integer will be displayed. The comma separates the format string from the value to insert. <code>\n</code> means a new line. Unlike <code>puts</code>, <code>printf</code> does not add a new line automatically.</p><p>With <code>remaining</code> equal to 3, the output is:</p><pre>Remaining: 3</pre><h2>4. Trace a changed value</h2><p>Consider this extra statement after the calculation:</p><pre><code>completed = 3;</code></pre><p>It changes <code>completed</code> to 3. It does not automatically recalculate <code>remaining</code>. A variable stores a value; it does not remember a spreadsheet formula. To calculate the new result, run the assignment again:</p><pre><code>remaining = total - completed;</code></pre><p>Now <code>remaining</code> becomes 2. We omit <code>int</code> because we are changing an existing variable, not declaring a new one.</p><h2>5. Try it</h2><ol><li>Draw a table with columns <strong>total</strong>, <strong>completed</strong> and <strong>remaining</strong>.</li><li>Use total 8 and completed 3. Write the calculated result.</li><li>Change completed to 4, without recalculating remaining. Write all three values again.</li><li>Recalculate remaining. Write the new result.</li></ol><h3>Answer</h3><p>The first result is 5. After changing only completed, the values are 8, 4 and 5. After recalculation they are 8, 4 and 4.</p><h2>Connect this to the laboratory</h2><p>Open <code>labs/native/first-c-programs/values.c</code>. It uses these same names and the numbers 5 and 2. It writes <code>const int</code> instead of <code>int</code>. <strong>const</strong> tells the compiler that the program must not assign another value to that variable after initialisation. Its output checks are explained in the later testing lesson; they are not needed to understand the subtraction.</p><p>Studio can display counts such as open files in the same way: calculate a value, then show it. These small fixed numbers fit in an <code>int</code>. We will not assume that every possible number does; checking inputs is the next lesson.</p><h2>Before moving on</h2><p>You can explain a declaration, an assignment and the difference between storing a result and recalculating it.</p><section><h2>Complete laboratory source</h2><p>The short example introduces the instructions. Expand this file to compare the complete source, including its purpose and licence comment, with your local laboratory.</p><details><summary>labs/native/first-c-programs/values.c</summary><pre><code>/*-----------------------------------------------------------------------------
+remaining   3</pre><h2>3. Display a number</h2><pre><code>printf("Remaining: %d\n", remaining);</code></pre><p><code>printf</code> is another function declared in <code>stdio.h</code>. It can combine fixed text with values. <code>%d</code> marks the position where an integer will be displayed. The comma separates the format string from the value to insert. <code>\n</code> means a new line. Unlike <code>puts</code>, <code>printf</code> does not add a new line automatically.</p><p>With <code>remaining</code> equal to 3, the output is:</p><pre>Remaining: 3</pre><h2>4. Trace a changed value</h2><p>Consider this extra statement after the calculation:</p><pre><code>completed = 3;</code></pre><p>It changes <code>completed</code> to 3. It does not automatically recalculate <code>remaining</code>. A variable stores a value; it does not remember a spreadsheet formula. To calculate the new result, run the assignment again:</p><pre><code>remaining = total - completed;</code></pre><p>Now <code>remaining</code> becomes 2. We omit <code>int</code> because we are changing an existing variable, not declaring a new one.</p><h3>See all three results in one run</h3>
+<p>Open a new file and save it as <code>recalculate.c</code>. This time, type the whole program. The three <code>printf</code> lines are identical. Their position is what matters.</p>
+<p>Compare the instructions between the three calls. Which variable does each one change?</p>
+<pre><code>#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    int total = 5;
+    int completed = 2;
+    int remaining = total - completed;
+
+    printf("Remaining: %d\n", remaining);
+    completed = 3;
+    printf("Remaining: %d\n", remaining);
+    remaining = total - completed;
+    printf("Remaining: %d\n", remaining);
+    return 0;
+}</code></pre>
+<details><summary>Build and run recalculate.c</summary>
+<p>Save the file in <code>bits2banking-c</code>. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.</p>
+<p><strong>PowerShell with GCC</strong></p>
+<pre><code>gcc -std=c17 -Wall -Wextra recalculate.c -o recalculate.exe
+.\recalculate.exe</code></pre>
+<p><strong>Microsoft Developer Command Prompt</strong></p>
+<pre><code>cl /W4 recalculate.c
+recalculate.exe</code></pre>
+<p><strong>Ubuntu with GCC 14</strong></p>
+<pre><code>gcc-14 -std=c17 -Wall -Wextra recalculate.c -o recalculate
+./recalculate</code></pre>
+<p>On <strong>macOS</strong> use <code>clang</code> in place of <code>gcc-14</code>. On <strong>Raspberry Pi OS</strong> use <code>gcc</code>. Keep the rest of the command and the run line unchanged.</p>
+</details>
+<pre><code>Remaining: 3
+Remaining: 3
+Remaining: 2</code></pre>
+<p><img src="../../../assets/diagrams/first-c-value.svg" alt="Trace of total, completed and remaining. Updating completed leaves remaining at 3 until the subtraction runs again." style="max-width:100%;height:auto"></p>
+<p>The second line can be surprising. The computer has changed <code>completed</code>, but the only instruction that writes a new answer into <code>remaining</code> comes after that second print.</p>
+<p><strong>Try moving one line.</strong> Move <code>completed = 3;</code> up to just before <code>int remaining = total - completed;</code>. Leave the three calls to <code>printf</code> alone. Save, rebuild and run. All three lines now say <code>Remaining: 2</code>. The first subtraction already used 3.</p>
+<p>If the compiler says <code>completed</code> is undeclared, you’ve moved the assignment too far up. Its declaration, <code>int completed = 2;</code>, must come first.</p>
+
+<h2>5. Try it</h2><ol><li>Draw a table with columns <strong>total</strong>, <strong>completed</strong> and <strong>remaining</strong>.</li><li>Use total 8 and completed 3. Write the calculated result.</li><li>Change completed to 4, without recalculating remaining. Write all three values again.</li><li>Recalculate remaining. Write the new result.</li></ol><h3>Answer</h3><p>The first result is 5. After changing only completed, the values are 8, 4 and 5. After recalculation they are 8, 4 and 4.</p><h2>Connect this to the laboratory</h2><p>Open <code>labs/native/first-c-programs/values.c</code>. It uses these same names and the numbers 5 and 2. It writes <code>const int</code> instead of <code>int</code>. <strong>const</strong> tells the compiler that the program must not assign another value to that variable after initialisation. Its output checks are explained in the later testing lesson; they are not needed to understand the subtraction.</p><p>Studio can display counts such as open files in the same way: calculate a value, then show it. These small fixed numbers fit in an <code>int</code>. We will not assume that every possible number does; checking inputs is the next lesson.</p><h2>Before moving on</h2><p>You can explain a declaration, an assignment and the difference between storing a result and recalculating it.</p><section><h2>Complete laboratory source</h2><p>The short example introduces the instructions. Expand this file to compare the complete source, including its purpose and licence comment, with your local laboratory.</p><details><summary>labs/native/first-c-programs/values.c</summary><pre><code>/*-----------------------------------------------------------------------------
  * Bits2Banking
  * File: labs/native/first-c-programs/values.c
  *

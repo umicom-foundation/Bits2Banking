@@ -1,0 +1,128 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/workshops/scope-and-lifetime.html
+
+PURPOSE:
+Practise C topics 73 with a worked example and guided exercises.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Which file owns the counter? | Bits2Banking</title><link rel="stylesheet" href="../course.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg"><link rel="alternate icon" type="image/x-icon" href="../../../assets/branding/umicom.ico"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><a href="../index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../../assets/branding/umicom-wordmark-on-dark.svg"><img src="../../../assets/branding/umicom-wordmark.svg" alt="Umicom Foundation" width="146"></picture></a><a href="../index.html">Learning C</a></header>
+<main id="main">
+
+<h1>Which file owns the counter?</h1>
+
+<p><a href="outline.html">C topic guide</a> · Topics 73</p>
+
+<p>The counter inside a function keeps returning to one. You want to know whether the function was called twice. First separate where a name can be used from how long the object exists.</p>
+
+<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Declaration</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">Where the name is visible</th><th style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top" scope="col">How long the object lasts</th></tr></thead><tbody><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>auto unsigned local</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Inside this block</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Until this call leaves the block</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>static unsigned calls</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Inside this block</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">The entire run</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>extern unsigned records</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Where the declaration is in scope</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">The definition in counts.c supplies one object for the run</td></tr><tr><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top"><code>register unsigned i</code></td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Within its block</td><td style="padding:.4em .6em;border-bottom:1px solid #8598a9;text-align:left;vertical-align:top">Automatic duration with a register hint in C17</td></tr></tbody></table></div>
+
+<p><strong>Scope</strong> describes where a name can be used. <strong>Storage duration</strong> describes how long the storage exists. <strong>Linkage</strong> lets declarations in two files refer to the same object. In C17 the word <code>auto</code> is optional in this local declaration. C23 also permits type inference with <code>auto</code> in certain declarations.</p>
+
+<h2>Create three files in one folder</h2>
+
+<p>Use a new folder named <code>report-count</code>. Save each block under its heading. Only <code>show_counts.c</code> contains <code>main</code>. The first two directives in the header prevent repeated declarations from the same header in a single translation unit.</p>
+
+<h3>report_count.h</h3>
+
+<pre><code class="language-c">#ifndef REPORT_COUNT_H
+#define REPORT_COUNT_H
+
+extern unsigned records;
+void record_one(void);
+
+#endif</code></pre>
+
+<p><a href="../../../labs/native/c-outline/report_count.h" download>Save report_count.h</a></p>
+
+<h3>counts.c</h3>
+
+<pre><code class="language-c">#include "report_count.h"
+#include &lt;stdio.h&gt;
+
+unsigned records = 0;
+
+void record_one(void)
+{
+    auto unsigned local = 0;
+    static unsigned calls = 0;
+    ++local;
+    ++calls;
+    ++records;
+    printf("Local %u, calls %u\n", local, calls);
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/counts.c" download>Save counts.c</a></p>
+
+<h3>show_counts.c</h3>
+
+<pre><code class="language-c">#include "report_count.h"
+#include &lt;stdio.h&gt;
+
+int main(void)
+{
+    record_one();
+    record_one();
+    printf("Records %u\n", records);
+    return 0;
+}</code></pre>
+
+<p><a href="../../../labs/native/c-outline/show_counts.c" download>Save show_counts.c</a></p>
+
+<h2>Build and run</h2>
+
+<p>Open a terminal in the folder where you saved the files. Choose one set of commands. If the first command reports an error, correct it before running the second.</p>
+
+<p><strong>PowerShell with GCC</strong></p>
+
+<pre><code class="language-powershell">gcc -std=c17 -Wall -Wextra counts.c show_counts.c -o counts.exe
+.\counts.exe</code></pre>
+
+<p><strong>Bash on Linux, macOS or Raspberry Pi OS</strong></p>
+
+<pre><code class="language-bash">cc -std=c17 -Wall -Wextra counts.c show_counts.c -o counts
+./counts</code></pre>
+
+<h2>Follow the result</h2>
+
+<ol><li>Read the header. It announces the name <code>records</code> to both source files. Find the one definition that gives it storage.</li><li>For each call, initialise <code>local</code> to zero. Keep the previous value of <code>calls</code> on a separate line.</li><li>Return to <code>main</code>. It can read <code>records</code> using the declaration in the header. It cannot name the function’s private <code>calls</code>.</li></ol>
+
+<figure style="margin:1.3em 0;border:1px solid #456078;border-radius:9px;overflow:hidden;background:#102033"><figcaption style="padding:.65em 1em;background:#1b364f;color:#f4faff;text-align:left;font-style:normal"><strong>Terminal</strong> · mock-up</figcaption><pre style="color:#cefae8;background:#102033;line-height:1.55;overflow-x:auto;white-space:pre;margin:0;padding:1em;border:none;text-align:left">Local 1, calls 1
+Local 1, calls 2
+Records 2</pre></figure>
+
+<p>Both persistent counters survive a return. Only one is shared by name between these files. In a larger program you can keep the counter private and provide a function to read it.</p>
+
+<h3>If your result is different</h3>
+
+<p>An undefined reference to <code>record_one</code> can mean that <code>counts.c</code> was left off the command. A multiple-definition error can mean that an initialised definition was placed in the shared header.</p>
+
+<h2>Practise</h2>
+
+<p><strong>1.</strong> Remove <code>static</code> from <code>calls</code> and rebuild. Which line changes?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>The second line becomes Local 1, calls 1. The separately defined records counter still reaches 2.</p>
+
+</details>
+
+<p><strong>2.</strong> Would restarting the program print Records 4?</p>
+
+<details><summary>Check your answer</summary>
+
+<p>No. Static storage lasts for a single execution. A file would be needed to keep the count across separate runs.</p>
+
+</details>
+
+<nav aria-label="C workshops"><a href="evaluate-a-polynomial.html">Previous · Evaluate a polynomial without a special library</a> · <a href="outline.html">All 120 topics</a> · <a href="return-two-results.html">Next workshop · Return two values through pointers</a></nav>
+
+</main></body></html>

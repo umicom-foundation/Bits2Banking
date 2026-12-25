@@ -38,6 +38,33 @@ gcc --version</code></pre>
 <p>The count is a publication boundary. A compiler may have written partial internal output before rejecting a program; the caller must not execute those bytes just because they exist.</p>
 <h2>Extend the tests</h2>
 <p>Add a case for a negative result, such as return 4 - 9, and expect -5. Add a malformed program and require the old caller value to remain unchanged. Keep these tests in the consumer: they check that this wrapper uses the compiler contract correctly. The compiler repository owns deeper grammar and interpreter tests.</p>
+
+<h2>Run each new check on its own result</h2>
+<p>A negative answer can be perfectly valid. To see the difference between a negative answer and a rejected expression, start both checks with the same value in the output variable.</p>
+<pre><code>{
+    const char negative[] = "int main(void) { return 4 - 9; }";
+    const char missing[] = "int main(void) { return 4 - ; }";
+    value = -99;
+    if (!LessonEvaluate(negative, strlen(negative), &amp;value) || value != -5)
+        return 6;
+    value = -99;
+    if (LessonEvaluate(missing, strlen(missing), &amp;value) || value != -99)
+        return 7;
+}</code></pre>
+
+<ol><li>In a practice copy of <code>test_runner.c</code>, find the line that prints <code>Consumer boundary checks completed.</code> Insert the block above directly before that line, inside <code>main</code>. The existing file already declares <code>value</code> and includes <code>string.h</code>.</li><li>Build all targets with <code>cmake --build build</code>. Building just the application leaves the new test source out.</li><li>Run <code>ctest --test-dir build --output-on-failure --no-tests=error</code>. If it reports a failure, run <code>.\build\btb-stage-test.exe</code> in PowerShell or <code>./build/btb-stage-test</code> in Bash to see the test directly.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Expected results · two separate calls</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">expression     returned   value after call
+4 - 9              1            -5
+4 -                0           -99</pre></figure>
+
+<p>The first condition fails the test if the call was rejected or if the answer was wrong. The second fails it if the call succeeded or if the output changed. Resetting <code>value</code> before each call keeps the second test independent of the first.</p>
+<h3>Try it yourself</h3>
+<p>In the practice copy, change the expected <code>-5</code> to <code>5</code>. Rebuild and run the test. Which check should stop it? Restore the correct expectation and repeat.</p>
+<details><summary>Check your answer</summary>
+<p>The first new check returns 6 and stops before the success message. If it still passes, check the saved test file and build directory. After restoring the expectation, verify that the test actually ran.</p>
+</details>
+
 <h2>Add useful diagnostics as a separate design</h2>
 <p>Before exposing error messages, decide who owns their storage and how long they remain valid. A caller-owned diagnostic structure can avoid hidden allocation, but it needs a documented output rule. Do not return the address of a local array from LessonEvaluate; that array's lifetime ends at return.</p>
 <h2>A review checklist</h2>

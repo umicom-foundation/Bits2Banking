@@ -177,3 +177,5 @@ Look for four service tests, five request tests, and a final total of nine tests
 Change the first request test to expect `remaining` equal to `1`. Run only the request tests. The test should fail because the service still returns `2`. Restore the expectation to `2` and rerun. The MockMvc test checks the Spring mapping and response. Keep the actual local request from the preceding lesson as a separate check that the application starts and listens on the expected address and port.
 
 [Previous · Validate a release-check request](04-validate-a-release-check-request.md) · [Course contents](index.md)
+
+[Continue at lesson 6 · Test an empty set of checks](../../../videos/scripts/learning-spring-framework/release-groups/006/lesson.md) · [Video script 6](../../../videos/scripts/learning-spring-framework/release-groups/006/script.md)

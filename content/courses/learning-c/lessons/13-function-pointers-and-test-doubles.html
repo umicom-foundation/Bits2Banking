@@ -1,3 +1,18 @@
+<!--
+Umicom Bits2Banking
+File: content/courses/learning-c/lessons/13-function-pointers-and-test-doubles.html
+
+PURPOSE:
+Pass the function, then call it.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 <!doctype html>
 <html lang="en-GB">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pass a function to separate policy from mechanism | Bits2Banking</title><link rel="stylesheet" href="../../assets/umicom-learning.css"><link rel="icon" type="image/svg+xml" href="../../../assets/branding/umicom-icon.svg">
@@ -11,6 +26,57 @@
     UmicomU64 number, UmicomU64 first,
     UmicomU64 second, UmicomU64 third);</code></pre>
 <p>Read from the name: <code>UmicomUserInvoke</code> describes a pointer to a function taking four unsigned 64-bit values and returning one. The parentheses around <code>*UmicomUserInvoke</code> are important. Without them, the declaration would describe a different type.</p>
+
+<h2>Pass the function, then call it</h2>
+<p>Look at the two uses of brackets in this example. The parentheses around <code>*read_value</code> make it a pointer. The parentheses after <code>read_value</code> inside the function body supply the argument for a call.</p>
+<p>Create <code>read_twice.c</code> in your practice folder. The line <code>(void)number;</code> tells the reader that this version deliberately ignores the argument.</p>
+<pre><code>#include &lt;stdio.h&gt;
+
+static int fixed(int number)
+{
+    (void)number;
+    return 8;
+}
+
+static int read_twice(int (*read_value)(int))
+{
+    int first = read_value(1);
+    int second = read_value(2);
+    return first + second;
+}
+
+int main(void)
+{
+    printf("Total = %d\n", read_twice(fixed));
+    return 0;
+}</code></pre>
+<details><summary>Build and run read_twice.c</summary>
+<p>Save the file in <code>bits2banking-c</code>. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.</p>
+<p><strong>PowerShell with GCC</strong></p>
+<pre><code>gcc -std=c17 -Wall -Wextra read_twice.c -o read_twice.exe
+.\read_twice.exe</code></pre>
+<p><strong>Microsoft Developer Command Prompt</strong></p>
+<pre><code>cl /W4 read_twice.c
+read_twice.exe</code></pre>
+<p><strong>Ubuntu with GCC 14</strong></p>
+<pre><code>gcc-14 -std=c17 -Wall -Wextra read_twice.c -o read_twice
+./read_twice</code></pre>
+<p>On <strong>macOS</strong> use <code>clang</code> in place of <code>gcc-14</code>. On <strong>Raspberry Pi OS</strong> use <code>gcc</code>. Keep the rest of the command and the run line unchanged.</p>
+</details>
+
+<ol><li>Read <code>int (*read_value)(int)</code> from the name outwards. The function it points to takes one integer and returns an integer.</li><li>Find <code>read_twice(fixed)</code>. There are no parentheses after <code>fixed</code> here. The caller passes the function to use.</li><li>Put a finger on each call to <code>read_value</code>. Write down both returned values before adding them.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Call trace · two reads</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">read_value(1)   returns 8
+read_value(2)   returns 8
+Total = 16</pre></figure>
+
+<p>The function that does the adding can work with different readers. A function supplied for another function to call is often called a callback.</p>
+<h3>Try it yourself</h3>
+<p>Change <code>return 8;</code> to <code>return number;</code>. What is the total? Would <code>read_twice(fixed(1))</code> do the same thing?</p>
+<details><summary>Check your answer</summary>
+<p>You get 3 from 1 plus 2. <code>fixed(1)</code> would supply an integer where a function pointer is required. Pass the name <code>fixed</code> and let the receiving function choose the arguments.</p>
+</details>
+
 <h2>2. Use the actual reader</h2><pre><code>UmicomUserContract contract;
 UmicomUserContractStatus status =
     UmicomUserContractDiscover(UmicomProgramSystemCall, &amp;contract);</code></pre>

@@ -126,6 +126,32 @@ This lesson grows a nonempty table. If your program wants to discard
 a table, release it explicitly with `free`. Do not use a zero size as
 a way to test whether `realloc` works.
 
+## Give the new position a value
+
+Growing a table provides space. It cannot tell you the next measurement. Follow what happens to each position before printing the table.
+
+1. Find the two values stored before `realloc`.
+2. Follow the success path to the assignment that makes `times` refer to the resized block. Use that pointer from now on.
+3. Change the assignment for position 2 from `15U` to `21U`. Save, rebuild and run.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Memory view · successful growth</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Index                   0      1      2
+Before growth          12     18      —
+Just after growth      12     18    unset
+After assignment       12     18     21</pre></figure>
+
+Read the last row only after the new element has been assigned. The program should print `After growth: 12 18 21 ms`.
+
+### Try it yourself
+
+Why does the program first store the result in `grown`?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+For this nonzero request a null result means the old allocation is still available. Writing that null pointer straight into `times` would lose the reference needed to free the old block.
+
+</details>
+
 ## Exercise and explanation
 
 Change `needed` to 4, assign `times[3] = 21U;` and add that element to

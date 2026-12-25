@@ -173,6 +173,31 @@ If the SQLite header or library is missing, repeat the package version
 check in the same shell. The command needs the development files as
 well as the runtime library.
 
+## Why does a count of zero still give a row?
+
+The database starts with four entries. Each zero means a check is pending. The SQL asks for a single number describing how many rows match.
+
+1. Read the four values in the insert statement in order. Mark the ones that match `completed = 0`.
+2. Replace the values with `(1), (1), (1), (1)`. Preserve the SQL punctuation and rebuild.
+3. Follow `sqlite3_step` and the read of column 0. Compare the printed result with the first run.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>SQLite · count query</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Values           Matching entries    COUNT(*)
+0  1  0  0                3              3
+1  1  1  1                0              0</pre></figure>
+
+In this query the count itself is a result. SQLite returns a row holding zero even though no check matched. The program can read that zero from the first column.
+
+### Try it yourself
+
+Set the first two entries to zero. Will the next run also contain the four entries from the previous run?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+No. Each run opens its own in-memory database. You should see `Pending checks: 2`. The earlier database disappears when its connection is closed.
+
+</details>
+
 ## Exercise and explanation
 
 Change the fourth row from `(0)` to `(1)` and rebuild. It now represents

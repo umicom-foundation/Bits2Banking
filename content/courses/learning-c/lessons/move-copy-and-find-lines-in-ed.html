@@ -48,6 +48,26 @@ MIT
 <p>The <code>t</code> command copies line 2 to the position after <code>$</code>, the last line. There are now two copies of <code>Database: failed</code>. The search <code>/Window/</code> looks forward for a line containing <code>Window</code>. A forward search wraps past the bottom of the buffer if needed. The <code>n</code> after the closing slash prints the matching line with its number. The result is line 4.</p>
 <p><img src="../../../assets/illustrations/learning-c/ed-search-report.png" style="max-width:100%;height:auto" alt="Terminal mock-up showing the duplicate database entry and the search finding Window at line 4"></p>
 <p>If a search returns <code>?</code>, use <code>h</code> to check the reason. Compare the capital <code>W</code> in the command with the spelling in the buffer. A quick <code>1,$n</code> will show the current text again.</p>
+
+<h2>Find both copies without moving either one</h2>
+<p>After the copy, “Database: failed” occurs twice. A search can find either one. The starting position decides which match you see first.</p>
+
+<ol><li>Enter <code>1p</code> to put the current position at the heading. Then type <code>/Database/n</code> to find the next matching line.</li><li>Type <code>/Database/n</code> again. The second search starts after the first match.</li><li>Enter <code>1,$n</code> to see both copies. Identify the temporary line by its position at the end.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>GNU ed · search from the heading</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">ed&gt; 1p
+Umicom check report
+ed&gt; /Database/n
+2    Database: failed
+ed&gt; /Database/n
+5    Database: failed</pre></figure>
+
+<p>A match tells you that the words occur on that line. It cannot tell you which copy you intended to keep. The numbered listing gives you the context to make that decision.</p>
+<h3>Try it yourself</h3>
+<p>Starting at line 5, where will one more forward search for <code>Database</code> land? What should <code>$=</code> show before you follow the next step?</p>
+<details><summary>Check your answer</summary>
+<p>The search wraps to line 2. The last line is still 5 because searching does not change the text. If you see a different number, check <code>1,$n</code> again and locate the temporary copy before using a delete command.</p>
+</details>
+
 <h2>3. Remove the temporary copy and exit with the work saved</h2>
 <pre><code class="language-text">5d
 1,$n

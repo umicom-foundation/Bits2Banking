@@ -100,6 +100,33 @@ Base-ten log of 1000.0: 3.0
 Calibration at 2.0: 15.0
 ```
 
+## Check two calculations separately
+
+The logarithm and the calibration use different inputs. Changing just one input helps you see which lines depend on it.
+
+1. Set `signal` to `100.0` and rebuild. Count the factors of ten in 100.
+2. Leave that value alone and change `sample` to `3.0`.
+3. Read the inside of the parentheses first. Continue with the multiplication outside them.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Calculation trace · sample 3</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">2 × 3 + 3 = 9
+9 × 3 + 1 = 28
+
+Base-ten log of 100.0: 2.0
+Calibration at 3.0: 28.0</pre></figure>
+
+The logarithm asks which power of ten gives 100. The calibration uses the measured sample twice. Neither expression reads `ratio`.
+
+### Try it yourself
+
+Change only `ratio` to `1.0`. Predict the first two results.
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The natural logarithm is 0.000. Raising the base of the natural logarithm to power zero gives 1, so the recovered ratio displays as 1.0. Use positive inputs for this logarithm exercise.
+
+</details>
+
 ## Exercise and explanation
 
 Set `signal` to 100.0 and `sample` to 3.0. The base-ten logarithm becomes

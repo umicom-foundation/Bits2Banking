@@ -1,3 +1,18 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/learning-c/13-function-pointers-and-test-doubles.md
+
+PURPOSE:
+Pass the function, then call it.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
 # Pass a function to separate policy from mechanism
 
 The native contract reader needs answers, but its host tests do not need a real processor trap.
@@ -13,6 +28,86 @@ typedef UmicomU64 (*UmicomUserInvoke)(
 ```
 
 Read from the name: `UmicomUserInvoke` describes a pointer to a function taking four unsigned 64-bit values and returning one. The parentheses around `*UmicomUserInvoke` are important. Without them, the declaration would describe a different type.
+
+## Pass the function, then call it
+
+Look at the two uses of brackets in this example. The parentheses around `*read_value` make it a pointer. The parentheses after `read_value` inside the function body supply the argument for a call.
+
+Create `read_twice.c` in your practice folder. The line `(void)number;` tells the reader that this version deliberately ignores the argument.
+
+```c
+#include <stdio.h>
+
+static int fixed(int number)
+{
+    (void)number;
+    return 8;
+}
+
+static int read_twice(int (*read_value)(int))
+{
+    int first = read_value(1);
+    int second = read_value(2);
+    return first + second;
+}
+
+int main(void)
+{
+    printf("Total = %d\n", read_twice(fixed));
+    return 0;
+}
+```
+
+<details markdown="1">
+<summary>Build and run read_twice.c</summary>
+
+Save the file in `bits2banking-c`. Open the terminal you used for Lesson 2 in this folder. Choose your compiler below. Type the build command first. If it succeeds, enter the run command on the next line.
+
+**PowerShell with GCC**
+
+```powershell
+gcc -std=c17 -Wall -Wextra read_twice.c -o read_twice.exe
+.\read_twice.exe
+```
+
+**Microsoft Developer Command Prompt**
+
+```bat
+cl /W4 read_twice.c
+read_twice.exe
+```
+
+**Ubuntu with GCC 14**
+
+```bash
+gcc-14 -std=c17 -Wall -Wextra read_twice.c -o read_twice
+./read_twice
+```
+
+On **macOS** use `clang` in place of `gcc-14`. On **Raspberry Pi OS** use `gcc`. Keep the rest of the command and the run line unchanged.
+
+</details>
+
+1. Read `int (*read_value)(int)` from the name outwards. The function it points to takes one integer and returns an integer.
+2. Find `read_twice(fixed)`. There are no parentheses after `fixed` here. The caller passes the function to use.
+3. Put a finger on each call to `read_value`. Write down both returned values before adding them.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Call trace · two reads</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">read_value(1)   returns 8
+read_value(2)   returns 8
+Total = 16</pre></figure>
+
+The function that does the adding can work with different readers. A function supplied for another function to call is often called a callback.
+
+### Try it yourself
+
+Change `return 8;` to `return number;`. What is the total? Would `read_twice(fixed(1))` do the same thing?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+You get 3 from 1 plus 2. `fixed(1)` would supply an integer where a function pointer is required. Pass the name `fixed` and let the receiving function choose the arguments.
+
+</details>
 
 ## 2. Use the actual reader
 

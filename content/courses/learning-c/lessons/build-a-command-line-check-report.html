@@ -162,6 +162,24 @@ input. <code>main</code> closes the file before showing the totals.</p>
 <p>If the file cannot be opened, list the practice folder and compare
 the full filename with your command. If the program rejects the report,
 check the spelling of each record and the newline at the end.</p>
+
+<h2>Reconcile the totals with the input file</h2>
+<p>A check can fail even when the program that reads the report works correctly. Use the four original lines to separate these two results.</p>
+
+<ol><li>Save a copy of <code>check-results.txt</code> as <code>second-results.txt</code>. Change only line 3 from <code>fail</code> to <code>skip</code>. Keep the final newline.</li><li>Run <code>.\check_report_cli.exe second-results.txt</code> in PowerShell or <code>./check_report_cli second-results.txt</code> in Bash.</li><li>Add the three printed counts. Compare the sum with the four input lines.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Report comparison · one changed line</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">              Original   Second file
+Passed            2           2
+Failed            1           0
+Skipped           1           2</pre></figure>
+
+<p>One count goes down while another goes up. The sum remains four. You edited data, so the executable did not need to be rebuilt.</p>
+<h3>Try it yourself</h3>
+<p>Change the last line in the copy to <code>PASS</code> and run again. Should this increase the passed count?</p>
+<details><summary>Check your answer</summary>
+<p>The comparisons are case-sensitive. The reader rejects the unrecognised line. Restore lowercase <code>pass</code> and make sure the final Enter was saved before running again.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>First add another <code>skip</code> on its own line and run the executable again.
 Only the skipped count should increase, to two. Then try a line that

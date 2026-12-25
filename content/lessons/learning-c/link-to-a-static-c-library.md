@@ -159,6 +159,30 @@ The linked program does not reopen your `libcheckreport.a` archive at
 launch. Other runtime dependencies, such as the platform's C library,
 can still be shared.
 
+## Inspect what went into the archive
+
+The compiler, archiver and linker each produce a different file. You can check the middle step without executing the program.
+
+1. Type `ar t libcheckreport.a`. The letter `t` requests a list of archive members.
+2. Find `report_static.o`. Open `main.c` in the editor and locate the call to `report_remaining`.
+3. Compare the listing with the last link command. Notice which input contains `main`.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Terminal · archive contents</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">ar t libcheckreport.a
+report_static.o</pre></figure>
+
+The archive supplies the compiled calculation. The final compiler command also reads `main.c` to supply the caller. A header alone would not supply the calculation.
+
+### Try it yourself
+
+If you change the calculation, is replacing the archive enough to change the program you already built?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+No. Recompile `report.c`, update the archive and link the executable again. The original executable contains the implementation selected during its own link.
+
+</details>
+
 ## Exercise and explanation
 
 Why do we still include `report.h`? The compiler needs the declaration

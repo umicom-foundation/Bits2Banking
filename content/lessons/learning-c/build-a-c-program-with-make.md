@@ -203,6 +203,30 @@ Expected terminal output after launching the executable (mock-up):
 Pending checks: 3
 ```
 
+## Which files does Make need to rebuild?
+
+Look at the part of each rule before the recipe. The name on the left is the file to build. The names after the colon are the files it depends on.
+
+1. Run Make once with the command for your system. Wait for a successful build.
+2. In `report.h` add a short comment above the declaration. Save the header.
+3. Run the same Make command again. Look for both compiler commands and the final link command.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Dependencies · report.h changed</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">report.h ─┬─ main.c   → main.o   ─┐
+          └─ report.c → report.o ─┴─ check_report</pre></figure>
+
+Both object files depend on the header. A saved change can make both out of date even when the new comment leaves the answer unchanged.
+
+### Try it yourself
+
+Run Make a third time without saving another change. Should it compile both files again?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+The existing targets should be current. If they keep rebuilding, check the target names and whether the editor is touching a prerequisite on each save.
+
+</details>
+
 ## Exercise and explanation
 
 Change `5U` to `6U` in `main.c`, save it and run Make again. It should

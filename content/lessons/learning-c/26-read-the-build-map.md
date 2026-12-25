@@ -32,6 +32,36 @@ On Linux or another Bash environment, change to your checkout's labs/native/c-bu
 
 Linking needs a matching Umicom C SDK installed at C:/umicom/installed/umicom-c on Windows, or a prefix you choose on Linux. The lab README explains that one-time preparation. Preprocessing and compiling main.c do not need the SDK. [Learning C](../../courses/learning-c/index.html) provides a slower introduction to values and functions.
 
+## Find the right main function
+
+There are two occurrences of `int main(void)` in this lab’s `main.c`. Why does GCC accept them both? Open the file and follow the quotation marks.
+
+The screenshot shows the same opening command from the earlier average exercise. For this lab the filename changes to `main.c`.
+
+![Terminal screenshot showing code followed by a space and average.c](../../assets/screenshots/c-average-open-command.png)
+
+1. Use `Get-ChildItem -Name` in PowerShell or `ls` in Bash. Check for `main.c`, `runner.h`, `runner.c` and `test_runner.c`. If they are missing, check your folder before opening a file.
+2. If you use the VS Code command, type `code main.c`. Otherwise use **File → Open File** and select the existing `main.c`.
+3. Search for `int main(void)`. Find the occurrence outside quotes first. Then find the one on the line beginning `const char source[]`.
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Editor · two places in main.c</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">int main(void)                   outer program
+{
+    const char source[] = "int main(void) { return " ...
+                           ^ text the outer program keeps</pre></figure>
+
+The first occurrence defines a function. The second starts a piece of text stored in an array. Later the program gives that text to `LessonEvaluate`. The dots in this view mark the rest of the line. Leave the line intact in your file.
+
+### Try it yourself
+
+If you open `test_runner.c`, you will find another `main` outside quotes. Is that a duplicate in the application?
+
+<details markdown="1">
+<summary>Check your answer</summary>
+
+It starts a separate test program. Look for the two `add_executable` lines in `CMakeLists.txt`. One mentions `main.c` and the other mentions `test_runner.c`. Each executable gets its own entry point.
+
+</details>
+
 ## What the program does
 
 Open main.c in your editor. The function main is where this hosted C program starts. It prepares text describing a second, very small program: int main(void) { return 6 * 7; }. LessonEvaluate compiles and runs that text through Umicom C. The outer program then prints Value: 42.

@@ -177,6 +177,24 @@ gcc -std=c23 -Wall -Wextra -Wpedantic read_local_health.c -o read_local_health.e
 {&quot;service&quot;:&quot;bits2banking-http-lab&quot;,&quot;status&quot;:&quot;ready&quot;}
 </code></pre>
 <p>The first line comes from the status. The second is the body supplied by the server. If the compiler cannot find <code>curl/curl.h</code>, check that <code>pkg-config --cflags libcurl</code> exits successfully in the same terminal.</p>
+
+<h2>Read a reply that arrives in pieces</h2>
+<p>The client can receive one response in several calls. The numbers below are a worked example of the copy operation. The library chooses the actual sizes.</p>
+
+<ol><li>Begin with <code>used</code> at 0. Imagine the first call supplies 5 bytes. Point to positions 0 through 4 in the array.</li><li>The next call supplies 3 more bytes. It starts at position 5, immediately after the previous copy.</li><li>Subtract the new count from the capacity of 128 to find the remaining space.</li></ol>
+
+<figure style="margin:1.2em 0;border:1px solid #47617b;border-radius:8px;overflow:hidden;background:#102033;text-align:left"><figcaption style="margin:0;padding:.6em 1em;background:#1c354e;color:#eff8ff;font-style:normal;text-align:left"><strong>Callback trace · byte counts</strong> · mock-up</figcaption><pre style="background:#102033;color:#c2f4e8;margin:0;padding:1em;text-align:left;overflow-x:auto;line-height:1.6">Call     New bytes     Used     Free
+Start        —           0      128
+  1          5           5      123
+  2          3           8      120</pre></figure>
+
+<p>The response is printed using a measured length. The client doesn’t need to guess where the text ends. This exercise can be worked out on paper with the existing local example.</p>
+<h3>Try it yourself</h3>
+<p>With 8 bytes stored, would a further 120 bytes fit? Explain what the guard does with 121.</p>
+<details><summary>Check your answer</summary>
+<p>Exactly 120 fit. A request for 121 exceeds the available space. The callback marks the limit and declines that copy. A partial response should not be presented as a complete reply.</p>
+</details>
+
 <h2>Exercise and explanation</h2>
 <p>Leave the server running and change <code>bytes[128]</code> to <code>bytes[16]</code>. Build the client again. The response is longer than 16 bytes, so it should print <code>Response exceeds 16 bytes.</code> without showing a partial reply. Restore the array to 128 bytes when you finish.</p>
 <p>Now return to the first terminal and stop the server with <strong>Ctrl+C</strong>. Run the client again in the second terminal. The diagnostic should begin <code>Transfer failed:</code>. There is no status or body because no server accepted the request.</p>
