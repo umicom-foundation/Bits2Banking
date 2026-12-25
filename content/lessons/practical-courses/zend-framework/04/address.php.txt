@@ -1,0 +1,26 @@
+<?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/lessons/practical-courses/zend-framework/04/address.php.txt
+ *
+ * PURPOSE:
+ *   Encode a query value before building the link.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+use Laminas\Escaper\Escaper;
+require __DIR__ . '/vendor/autoload.php';
+
+$e = new Escaper('utf-8');
+$label = '7&9';
+$field = $e->escapeUrl($label);
+$path = '/readings?label=' . $field . '&id=2';
+echo $field, PHP_EOL, $path, PHP_EOL;
+echo '<a href="', $e->escapeHtmlAttr($path),
+     '">Readings</a>', PHP_EOL;

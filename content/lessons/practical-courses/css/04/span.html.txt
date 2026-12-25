@@ -1,0 +1,33 @@
+<!--
+Umicom Bits2Banking
+File: content/lessons/practical-courses/css/04/span.html.txt
+
+PURPOSE:
+  Make a result span the whole grid.
+
+AUTHOR AND ORGANISATION:
+Sammy Hegab
+Umicom Foundation
+
+LICENCE:
+MIT
+-->
+
+<!doctype html>
+<html lang="en">
+<title>Grid lines</title>
+<style>
+section {
+  display: grid;
+  width: 312px;
+  gap: 12px;
+  grid-template-columns: repeat(2, 1fr);
+}
+span { padding: 12px; background: #d7eafd; }
+.result { grid-column: 1 / -1; }
+</style>
+<section>
+  <span>Input</span><span>Output</span>
+  <span class="result">Result</span>
+</section>
+</html>

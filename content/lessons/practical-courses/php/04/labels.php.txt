@@ -1,0 +1,21 @@
+<?php
+/*-----------------------------------------------------------------------------
+ * Umicom Bits2Banking
+ * File: content/lessons/practical-courses/php/04/labels.php.txt
+ *
+ * PURPOSE:
+ *   Write labels as CSV fields.
+ *
+ * AUTHOR AND ORGANISATION:
+ * Sammy Hegab
+ * Umicom Foundation
+ *
+ * LICENCE:
+ * MIT
+ *---------------------------------------------------------------------------*/
+
+$row = ['7,9', 'Reading "7"'];
+if (fputcsv(STDOUT, $row, ',', '"', '') === false) {
+    fwrite(STDERR, "Could not write the row\n");
+    exit(1);
+}
